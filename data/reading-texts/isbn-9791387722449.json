@@ -3,45 +3,38 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "De 5 a 6 años, los niños que empiezan a conocer relatos fantásticos pueden seguir el viaje de Dorothy hacia Ciudad Esmeralda. El objetivo de regresar a Kansas organiza una aventura con lugares imaginarios y un personaje capaz de ayudarla. Las ilustraciones de Elizabeta Keci acompañan esta versión del clásico de L. Frank Baum.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "otros_papeles",
-        "autores"
-      ]
-    },
-    {
       "modulo": "edad_y_formato",
-      "texto": "La aventura de Dorothy se desarrolla en una edición ilustrada de 192 páginas recomendada de 5 a 6 años. Su extensión permite recorrer el viaje hacia Ciudad Esmeralda mediante una narración más amplia que la de un álbum breve. Lola Aldamunde firma la traducción y Elizabeta Keci las ilustraciones.",
+      "texto": "Las 192 páginas requieren acompañamiento lector para buena parte del público de 5 a 6 años al que se recomienda esta edición. Elizabeta Keci firma las ilustraciones y Lola Aldamunde la traducción. La extensión permite desarrollar el viaje de Dorothy hasta la Ciudad Esmeralda.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
+        "edad_recomendada",
+        "otros_papeles",
         "traduccion",
-        "otros_papeles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mago de Oz presenta el mismo universo mediante escenas pop-up que se despliegan al pasar las páginas. El maravilloso Mago de Oz desarrolla la aventura en 192 páginas ilustradas, con mayor espacio para la narración. El Mago de Oz ofrece otra edición del clásico, pero con introducción crítica e ilustraciones históricas.",
+      "texto": "El maravilloso Mago de Oz y El mago de Oz presentan la misma aventura de Dorothy desde Kansas hasta un mundo fantástico. Esta edición cuenta con ilustraciones de Elizabeta Keci; El mago de Oz en formato pop-up utiliza escenas tridimensionales para representar la historia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788491056928",
+        "isbn-9788414010587",
         "isbn-9788428575096",
-        "isbn-9791399155754",
-        "isbn-9788428575140"
+        "isbn-9788420482378",
+        "isbn-9791399155754"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fa2e73e9e54a735b",
+  "fuente_hash": "47189ba2e40ccd7e",
   "origen": "copilot-web"
 }

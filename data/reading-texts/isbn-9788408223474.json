@@ -3,23 +3,30 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "El vampiro aristocrático de Polidori interesa a lectores que quieran conocer los orígenes literarios del terror gótico. Lord Ruthven combina una apariencia distinguida con una naturaleza depredadora. El relato permite reconocer una representación temprana del vampiro como figura socialmente seductora y amenazante, vinculada al encuentro literario de 1816 junto al lago Leman.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Ruthven encanta a las mujeres de los círculos más selectos mientras oculta su naturaleza. Esa sofisticación social funda al vampiro literario posterior. El mismo desafío junto a los Shelley dio también Frankenstein o el moderno Prometeo.",
+      "texto": "Lord Ruthven introduce el peligro sobrenatural en los círculos aristocráticos mediante su capacidad de atraer a quienes lo rodean. La amenaza nace del contraste entre sus modales refinados y su condición de bebedor de sangre. El relato pertenece a la tradición gótica surgida del desafío literario que Lord Byron planteó en Suiza durante junio de 1816.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frankenstein, de Mary Shelley, nació en ese mismo verano lluvioso de 1816 junto al lago. El vampiro: El entierro reúne a Polidori con Lord Byron en otra edición. Grupo de apoyo para Final Girls lleva el terror a una voz contemporánea, Grady Hendrix.",
+      "texto": "Frankenstein comparte con El vampiro su origen en el encuentro literario de 1816 y su influencia en la narrativa gótica posterior. Sin embargo, la novela de Mary Shelley desarrolla otra figura del terror. El vampiro concentra su amenaza en Lord Ruthven, un aristócrata cuya posición social y capacidad de seducción encubren su naturaleza sobrenatural.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410037465",
-        "isbn-9788466785365",
-        "isbn-9788445017791"
+        "isbn-9788466785365"
       ]
     }
   ],
@@ -27,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "d67d858d50df8da6",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

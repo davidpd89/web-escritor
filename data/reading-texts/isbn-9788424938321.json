@@ -1,37 +1,39 @@
 {
   "id": "isbn-9788424938321",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiosos de Lope que siguen la impresión de sus piezas en 1621. La Decimaséptima parte salió inesperadamente antes que el tomo decimosexto por un fallo del proceso editorial.",
+      "texto": "Obra mayor para investigadores del repertorio de Lope de Vega: reúne en dos volúmenes y dos mil doscientas doce páginas un muestrario de 1621. Incluye piezas urbanas, palatinas, moriscas y de asunto bíblico.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las piezas palatinas como Lucinda perseguida conviven con urbanas como El ruiseñor de Sevilla. Se suman dramas históricos como El primer rey de Castilla y uno morisco, El hidalgo Bencerraje. Completan la variedad una comedia villana, Santa Ana y Jorge Toledano.",
+      "modulo": "encaje_documentado",
+      "texto": "La entrega responde a una publicación anómala en la imprenta, con títulos como El soldado amante, El sol parado o Jorge Toledano. Su interés reside en observar cómo conviven registros cómicos y graves bajo una misma parte.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comedias. Parte XV apareció al comienzo de 1621 inaugurando un año de inusitada actividad editorial. Comedias. Parte XIX llegó en 1624 con aspiraciones cortesanas y prólogo dialogístico. Esta Parte XVII salió antes que la decimosexta y mezcla palatinas, urbanas e históricos.",
+      "texto": "Continúa el proyecto editorial de Comedias. Parte XIX y de Comedias. Parte xx, pero conserva la singularidad de su orden de impresión. Frente a entregas posteriores del ciclo, destaca por el cruce entre comedia villana y drama histórico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788424929305",
-        "isbn-9788424939342"
+        "isbn-9788424939342",
+        "isbn-9788424939786"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ebfd27399bb0f558",
-  "origen": "meta-web"
+  "fuente_hash": "58e9aaa8a5baff6a",
+  "origen": "gemini-web"
 }

@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, se recomienda a pequeños lectores que disfrutan de las aventuras entre amigos durante las vacaciones. El cuarto libro de Dragonxs convierte el aburrimiento de los días sin colegio en una oportunidad para desarrollar situaciones inesperadas durante una acampada.",
+      "texto": "A partir de 9 años, los Dragonxs vuelven para quien sigue sus líos en grupo. Terminadas las clases, imaginan un verano lleno de aventuras, pero los días en la ciudad pasan sin que ocurra nada reseñable.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
-        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "El cómic reúne 208 páginas de una aventura recomendada a partir de 9 años. La extensión permite avanzar durante varias sesiones de lectura, siguiendo las peripecias de los Dragonxs desde sus jornadas en la ciudad hasta la salida de camping.",
+      "texto": "Desde los 9 años encajan estas 208 páginas en tapa blanda o Kindle sobre el verano. La madre de Daniela propone llevarlos de camping, y esa salida convierte la espera aburrida en las aventuras que soñaban, con más de un lío.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sarah Holmes comparte el protagonismo de la amistad y las situaciones que requieren iniciativa durante una aventura. Su planteamiento concede mayor importancia a la intriga, mientras que Un verano juntos parte de las vacaciones escolares y los contratiempos de una excursión.",
+      "texto": "Brigada Felina 1 - Los guardianes de isla Brumosa se presenta como primer cómic para primeros lectores. Kitty persigue un misterio sigue a una niña de día en clave de misterio, mientras los Dragonxs salen de camping en verano.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491749202"
+        "isbn-9788448873226",
+        "isbn-9788420440231"
       ]
     }
   ],
@@ -39,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "70cdf33b0ed3fc22",
-  "origen": "chatgpt-web"
+  "origen": "meta-web"
 }

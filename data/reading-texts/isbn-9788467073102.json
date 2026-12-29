@@ -1,29 +1,38 @@
 {
   "id": "isbn-9788467073102",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Borroka interesa a lectores de historia reciente de España que quieren conocer el trabajo de la Guardia Civil contra ETA. Alfonso J. Ussía reconstruye los años de mayor violencia terrorista mediante testimonios y datos sobre las investigaciones. La trayectoria de Deva Valdés permite observar la participación de las mujeres en los servicios de información.",
+      "texto": "Interesa a quienes buscan crónicas sobre la ofensiva de la Guardia Civil contra ETA a finales de los ochenta. Alfonso J. Ussía articula el relato en doscientas noventa y seis páginas a partir de testimonios y archivos.",
+      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido sigue la estrategia de socialización del terror y el trabajo de inteligencia a través de Deva Valdés. Su enfoque privilegia el pulso operativo y el testimonio directo sobre el análisis institucional.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Adiós, dictadura, adiós también examina un periodo decisivo de la democracia española, pero se centra en la reforma política iniciada en 1976. Borroka aborda una etapa posterior mediante las operaciones contra ETA y sus consecuencias. Ambos tratan instituciones y conflictos vinculados a la consolidación democrática desde perspectivas históricas diferentes.",
+      "texto": "Comparte memoria política reciente con Ciencias penales, franquismo y memoria democrática, aunque rehúye el prisma penal y académico. Frente a Adiós, dictadura, adiós, desciende del pacto institucional al seguimiento policial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370594411"
+        "isbn-9788410856349"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "175d9e6762ca98dc",
-  "origen": "copilot-web"
+  "fuente_hash": "7c2f96e793f06d29",
+  "origen": "gemini-web"
 }

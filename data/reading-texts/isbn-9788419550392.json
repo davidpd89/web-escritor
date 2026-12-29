@@ -4,36 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer tomo del epistolario interesa a lectores que desean estudiar la formación literaria de H. P. Lovecraft. Sus cartas permiten conocer las circunstancias profesionales y las relaciones personales que acompañaron el desarrollo de su imaginario narrativo.",
+      "texto": "Primer volumen de Escribir contra los hombres para los lectores desde 16 años que quieran rastrear el taller y las amistades de H. P. Lovecraft. Reúne 544 páginas de cartas centradas en su carrera y en el germen de su mitología.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Javier Calvo se ocupa tanto de la preparación editorial como de la traducción de las cartas. La selección procede de un conjunto documental superior a las doce mil páginas y concentra este primer tomo en los aspectos literarios de la correspondencia.",
+      "texto": "Aristas Martínez publica este tomo en tapa blanda y tapa dura con edición y traducción de Javier Calvo a partir de un corpus extenso. Funciona como el reverso documental de los relatos del autor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los proyectos narrativos, las dificultades profesionales y los intercambios con otros escritores permiten reconstruir la evolución creativa de Lovecraft. El enfoque epistolar documenta también la gestación de los Mitos de Cthulhu desde la perspectiva personal de su creador.",
-      "evidencias": [
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Cuentos de H. P. Lovecraft permite acceder directamente a la ficción de terror cuya gestación examina este epistolario. Frente a las historias terminadas de aquella recopilación, Escribir contra los hombres reúne documentos personales sobre los proyectos, las relaciones y las dificultades creativas del escritor.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina los proyectos, las rivalidades, las obsesiones y los fracasos que sostuvieron la escritura cósmica de Lovecraft. Ofrece una lectura biográfica y crítica antes que una antología de ficción.",
       "evidencias": [
         "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Cuentos de H. P. Lovecraft, cambia la ficción acabada por el testimonio directo de sus cartas y planes editoriales. Con El Horror Sobrenatural en la Literatura comparte la reflexión estética, pero ancla el foco en la correspondencia del círculo literario.",
+      "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788417726324",
         "isbn-9788445020616"
       ]
     }
@@ -41,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "67eb6d603f3c3ade",
-  "origen": "chatgpt-web"
+  "fuente_hash": "512d3bef39d5b278",
+  "origen": "gemini-web"
 }

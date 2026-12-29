@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, Peter Conejo interesa a quien busca un cuento clásico ilustrado con humor y naturaleza. Su entrada en el huerto del señor McGregor convierte una desobediencia pequeña en una gran aventura.",
+      "texto": "Desde los 6 años, Peter Conejo ofrece una aventura breve sobre la curiosidad y las consecuencias de desobedecer. El protagonista entra en el huerto del señor McGregor y convierte una travesura en una situación peligrosa. El relato combina humor y naturaleza.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,28 +12,30 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La edad indicada parte de los 6 años y el volumen tiene 80 páginas en tapa dura. Esa extensión da más aire a las ilustraciones minuciosas de Beatrix Potter que un álbum muy breve de primera lectura.",
+      "texto": "Las 80 páginas están recomendadas para lectores desde los 6 años. La historia utiliza animales protagonistas y una situación reconocible de desobediencia. Las ilustraciones características de Beatrix Potter acompañan el recorrido de Peter por el huerto.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El sastre de Gloucester comparte el humor, la naturaleza y el encanto clásico de Beatrix Potter. Peter Conejo se distingue por su travesura concreta: entrar, curioso y desobediente, en el huerto del señor McGregor.",
+      "texto": "El cuento de Peter Conejo comparte con El cuento de Los dos ratoncitos malvados el protagonismo de animales y el humor de Beatrix Potter. Peter se enfrenta a las consecuencias de entrar en un huerto ajeno, mientras el otro relato presenta las travesuras de dos ratones.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387748500"
+        "isbn-9791388154386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d046339001ecd0f7",
-  "origen": "meta-web"
+  "fuente_hash": "86db918af86e7a9f",
+  "origen": "copilot-web"
 }

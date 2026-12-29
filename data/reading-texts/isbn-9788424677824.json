@@ -1,40 +1,33 @@
 {
   "id": "isbn-9788424677824",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adaptación de 24 páginas para primeros lectores que necesitan un primer contacto breve con el hidalgo manchego. Ana Campoy sintetiza las salidas junto a Sancho Panza con apoyo visual de Roser Calafell Serra.",
-      "evidencias": [
-        "numero_paginas",
-        "otros_papeles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Condensa la vocación caballeresca del protagonista en episodios directos, pensados para leerse de una sentada. El choque entre los libros de aventuras y los encuentros del camino sostiene el humor sin exigir tramas secundarias.",
+      "texto": "Don Quijote y Sancho Panza llegan a los lectores infantiles mediante una adaptación de 24 páginas. Ana Campoy conserva las aventuras del hidalgo que interpreta el mundo como si viviera en sus libros de caballerías. Las ilustraciones de Roser Calafell Serra acompañan esta primera aproximación al clásico.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
+        "autores",
         "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Rinconete y Cortadillo, esta propuesta reduce el cuadro picaresco a una entrada episódica y luminosa. Con La española inglesa comparte el tronco cervantino, pero prescinde del enredo cortesano para centrarse en la partida.",
+      "texto": "El Quijote ofrece la obra de Miguel de Cervantes, mientras que la adaptación de Ana Campoy reduce la historia a un relato breve para niños. Una asombrosa aventura de Niñera fantasma también trabaja con personajes y situaciones extraordinarias, pero desarrolla una ficción propia. Aquí el punto de partida es un clásico literario.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788483432754",
-        "isbn-9788483437544"
+        "isbn-9788467585995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d5e6b949d63a3f2b",
-  "origen": "gemini-web"
+  "fuente_hash": "98d0516a00319048",
+  "origen": "copilot-web"
 }

@@ -1,35 +1,33 @@
 {
   "id": "isbn-9788467038255",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cabeza del dragón interesa a lectores infantiles y a quienes trabajan el teatro clásico con jóvenes. Valle-Inclán presenta una farsa con un príncipe, una infantina amenazada y un dragón. Bajo esa apariencia de cuento introduce humor y referencias históricas que permiten una segunda lectura más crítica.",
+      "texto": "Farsa teatral de Ramón María del Valle-Inclán para quienes buscan un cuento con dragones y guiños históricos. Bajo la infanta amenazada y su salvador asoman referencias de la época del autor.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La cabeza del dragón incorpora un prólogo y una guía de lectura de Joaquín del Valle-Inclán. Estos materiales acompañan la única pieza teatral que el autor escribió para niños. La edición permite relacionar la aventura del príncipe y la infantina con las referencias históricas y el humor de la farsa.",
+      "texto": "Volumen de Austral Editorial en tapa blanda que incorpora un prólogo y una guía de lectura de Joaquín del Valle-Inclán. Sus 128 páginas reúnen el texto dramático junto a su marco de la Generación del 98.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El rescate de una infantina amenazada por un dragón proporciona la estructura de cuento tradicional. Valle-Inclán utiliza esa situación para desarrollar una farsa humorística con alusiones a su propia época. La obra combina personajes reconocibles de la fantasía infantil con una mirada satírica sobre las convenciones históricas y sociales.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "edicion",
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luces de Bohemia comparte con La cabeza del dragón la deformación humorística y la crítica de la realidad, aunque utiliza un ambiente urbano y un tono más sombrío. La cabeza del dragón adopta personajes de cuento y una estructura de farsa destinada a niños. Comedias bárbaras permite acercarse a otra vertiente del teatro de Valle-Inclán, con conflictos dramáticos distintos.",
+      "texto": "Frente a Luces de Bohemia, esta pieza cambia el esperpento adulto por la estructura de farsa infantil. Comparte la autoría de Ramón María del Valle-Inclán y su vínculo con la escena de principios del siglo XX.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788467020489",
@@ -40,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8a37788e2d74165a",
-  "origen": "copilot-web"
+  "fuente_hash": "8df1acee5156cd89",
+  "origen": "gemini-web"
 }

@@ -1,42 +1,36 @@
 {
   "id": "isbn-9788497946711",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para las lectoras a partir de 10 años que continúen con las hermanas March tras Mujercitas. Meg quiere formar una familia, Jo sueña con ser escritora famosa y Beth se conforma con tener siempre un piano.",
+      "texto": "A partir de los 10 años, quien ya leyó Mujercitas puede continuar con Louisa May Alcott en esta entrega. La traducción de MARÍA ISABEL CASTELLANOS RUIZ la presenta en tapa dura y en Kindle.",
       "evidencias": [
         "edad_recomendada",
-        "afines_catalogo"
+        "afines_catalogo",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 10 años, en una edición en tapa dura de 304 páginas. El contenido gira sobre sueños, familia y crecimiento de las hermanas, sin el tono de intriga de la enfermera Kate Snow.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 304 páginas piden un lector infantil ya acostumbrado a novelas largas, acorde con la edad recomendada desde los 10 años. La tapa dura de Piel de clásicos lo sitúa junto a Mujercitas en la misma colección.",
       "evidencias": [
         "edad_recomendada",
-        "formatos_disponibles",
         "numero_paginas",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La continuación sigue los caminos de Meg, Jo y Beth hacia la vida adulta, con deseos distintos para cada hermana. Frente a la primera parte, el peso pasa de la infancia compartida a decidir qué hacer con esos sueños.",
-      "evidencias": [
+        "titulo",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujercitas presenta a Meg, Jo y Beth y sus aspiraciones antes de esta continuación. Un cuento de enfermera cambia la casa familiar por Kate Snow cuidando a Elinor Carruth, aquejada de una extraña enfermedad mental.",
+      "texto": "Mujercitas presenta a Meg, Jo y Beth con sus deseos de familia, escritura y piano. Aquellas mujercitas se lee después de ese comienzo, dentro de la misma colección Piel de clásicos y con la misma autora.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788494911590",
         "isbn-9788497944618",
-        "isbn-9788494147579",
         "isbn-9786316925787"
       ]
     }
@@ -44,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6b7958e0f02c60de",
+  "fuente_hash": "f8f4f6e923285468",
   "origen": "meta-web"
 }

@@ -3,36 +3,30 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Los desarrolladores web que trabajan con React o Vue, PHP y MySQL encontrarán aquí un proyecto de agente de IA. Eric Sarrion explica cómo sustituir parte de la navegación por formularios por órdenes en lenguaje natural. El recorrido enseña a conectar un modelo de IA con operaciones sobre datos y a conservar el contexto de las conversaciones.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "contenido_y_uso",
-      "texto": "De una aplicación web a un agente de IA desarrolla un proyecto progresivo con Vue o React, PHP y MySQL. Cada capítulo incorpora componentes para interpretar peticiones, seleccionar herramientas y consultar o modificar registros. También explica cómo mantener memoria conversacional y aplicar controles sobre las operaciones, sin depender de frameworks de agentes que oculten su funcionamiento.",
+      "texto": "Buscar un contacto o modificar un dato sin menús ni formularios marca el objetivo práctico. Capítulo a capítulo se añaden interpretación de peticiones, herramientas para operar datos y memoria para mantener la conversación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "ADG_A_0649_01. Mantenimiento básico de equipos, aplicaciones y red comparte con De una aplicación web a un agente de IA la orientación práctica hacia sistemas informáticos. El manual de Elsa Rubio Duce se centra en comprobar y mantener equipos y aplicaciones. Eric Sarrion aborda una tarea de desarrollo distinta: integrar modelos de IA con bases de datos y herramientas de una aplicación web.",
+      "texto": "ChatGPT para tu clínica dental aplica la inteligencia artificial a un sector concreto y a la protección de datos. Este manual construye el agente desde una web propia, con PHP y MySQL, para que actúe sobre contactos e información.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370274542"
+        "isbn-9788409928231"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "109888f5973a3ca1",
-  "origen": "copilot-web"
+  "fuente_hash": "32217aa31ac66761",
+  "origen": "meta-web"
 }

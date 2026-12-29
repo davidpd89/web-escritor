@@ -3,35 +3,31 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Estudiosos de liturgia interesados en el Jubileo 2025 tienen aquí la penitencia como signo de conversión. El cuaderno introduce ese sacramento según la teología litúrgica de Mons. Pere Tena.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El enfoque sitúa la penitencia como signo de conversión dentro del año de gracia del Jubileo 2025. Desde la teología litúrgica de Pere Tena, examina su peso específico entre las celebraciones características.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las celebraciones jubilares se examinan desde el peso específico de celebrar la penitencia en un año de gracia. Firman Manuel Fernando Sedano, Joan Josep Moré y Aurelio García, especialistas en liturgia y sacramentos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Obras pastorales de san José María Tomasi recupera a un editor de fuentes litúrgicas antiguas. Este volumen, en cambio, se centra en un sacramento concreto y en Pere Tena dentro del Jubileo 2025.",
+      "texto": "Obras pastorales de san José María Tomasi mira a un editor de fuentes litúrgicas antiguas. Formación litúrgica recoge el Congreso de Asís, mientras este cuaderno se concentra en penitencia y jubileo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491657361"
+        "isbn-9788491657361",
+        "isbn-9788491657897"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: empieza con una fórmula gastada («Se dirige a»): abre con el dato propio de este libro",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "834d655a35ec095e",
+  "fuente_hash": "00c269d7b4ac8d2b",
   "origen": "meta-web"
 }

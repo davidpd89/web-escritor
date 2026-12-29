@@ -4,31 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Rebe protagoniza La Sopa de Rebe: Sprout Friends, Book 4, de Rebecca Wilson Schwengber, en 28 páginas infantiles. Language Sprout LLC publica esta entrega en castellano en tapa blanda.",
+      "texto": "De 3 a 7 años, se recomienda a niños que aprenden español identificando alimentos en situaciones cotidianas. Rebe, una mapache, necesita comprobar las verduras que sus amigos aportan para preparar una sopa de fideos. La participación en esa tarea convierte el vocabulario en una actividad de reconocimiento y asociación.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La preparación de una sopa sirve de hilo conductor para una lectura infantil de 28 páginas, recomendada de 3 a 7 años. Este cuarto volumen de Sprout Friends plantea una actividad participativa: relacionar las verduras recibidas con los ingredientes que necesita Rebe. Su extensión permite concentrarse en un grupo concreto de palabras en español.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "¡Tenemos Mascotas!: Sprout Friends, Book 3, de Rebecca Wilson Schwengber, antecede a Book 4 con mascotas frente a la sopa de Rebe. ¡Fruta!: Sprout Friends, Book 5, de Rebecca Wilson Schwengber, continúa la serie con fruta como eje.",
+      "texto": "La Sopa de Rebe y ¡Fruta! trabajan los alimentos mediante situaciones protagonizadas por animales de Sprout Friends. La primera organiza el aprendizaje alrededor de una receta y la comprobación de ingredientes; la segunda utiliza el hambre de Marisol y las frutas que le ofrecen sus amigos. Una introduce la preparación de comida y la otra los gustos alimentarios.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781633545137",
-        "isbn-9781633545113"
+        "isbn-9781633545137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e62ae50cbc3ada07",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "04d839cde1ddee64",
+  "origen": "copilot-web"
 }

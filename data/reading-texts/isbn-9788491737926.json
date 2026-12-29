@@ -1,47 +1,52 @@
 {
   "id": "isbn-9788491737926",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores desde los 9 años interesados en rivalidades entre inventores encontrarán ese componente en el undécimo tomo de Dr. Slump. Los sucesivos intentos del doctor Mashirito por desarrollar máquinas superiores permiten disfrutar de una aventura donde los avances tecnológicos alimentan el conflicto cómico.",
+      "texto": "Undécimo volumen para los lectores desde nueve años atraídos por los planes de villanos torpes: Akira Toriyama plantea en doscientas cuarenta páginas el nuevo intento del doctor Mashirito. Traducción de Jesús Pece.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Indicado a partir de los 9 años, el episodio presenta deseos de venganza y la fabricación de un arma de gran poder. La amenaza contra los personajes y el planeta se integra en una comedia de inventores enfrentados, aunque incorpora situaciones de peligro y violencia fantástica.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se presta a una lectura secuencial como continuación de los experimentos fallidos de Mashirito. Puede retomarse en tramos cortos por su humor de confrontación.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El fracaso de una creación anterior lleva al doctor Mashirito a desarrollar el Hombre Caramelo número 7. La nueva máquina representa otro intento de imponerse a sus adversarios y convierte la rivalidad científica en un conflicto cuyas consecuencias podrían alcanzar a todo el planeta.",
+      "modulo": "edad_y_formato",
+      "texto": "Las doscientas cuarenta páginas en tapa blanda o Kindle encajan bien en la franja desde nueve años con un esquema reconocible. No exige conocer cada detalle previo para seguir el gag.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dr. Slump nº 10/15 ofrece el tramo inmediatamente anterior de las aventuras cómicas ambientadas en Villa Pingüino. El undécimo volumen permite continuar ese recorrido con especial atención a los inventos del doctor Mashirito y al peligro que supone su nueva creación.",
+      "texto": "Retoma la rivalidad con Dr. Slump nº 10/15, pero sustituye el viaje de escolta por un nuevo prototipo de combate. Frente a Dr. Slump nº 07/15, cambia el enredo nupcial por la amenaza de un tirano local.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491737919"
+        "isbn-9788491737919",
+        "isbn-9788491737889"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d4ecd7689a94b1fc",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8a18bf21fda9ba33",
+  "origen": "gemini-web"
 }

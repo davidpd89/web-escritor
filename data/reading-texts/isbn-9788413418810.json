@@ -1,45 +1,45 @@
 {
   "id": "isbn-9788413418810",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La penúltima entrega de Dragon Ball Ultimate interesa a lectores desde los 9 años que siguen el enfrentamiento contra Bu. Es una lectura especialmente vinculada a los acontecimientos previos, con protagonismo de los luchadores más jóvenes y sus capacidades combinadas.",
+      "texto": "Penúltimo tomo de la colección para lectores desde nueve años centrados en el choque definitivo contra Bu: Akira Toriyama articula el tramo en doscientas cuarenta y cuatro páginas. Cuenta con traducción de Daruma Serveis Lingüistics S.L.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Los ataques de Bu han provocado la desaparición de ciudades y numerosas víctimas, lo que intensifica la gravedad del conflicto. Aunque la recomendación comienza a los 9 años, la amenaza contra poblaciones enteras puede resultar angustiosa para algunos niños.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus doscientas cuarenta y cuatro páginas en tapa blanda o Kindle presentan el tramo final del combate en la franja desde nueve años. El volumen concentra la espera y el enfrentamiento dentro de la continuidad de la serie.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La sala del Espíritu y el Tiempo introduce una cuenta atrás en los preparativos de Trunks y Goten. El esfuerzo de Piccolo por conseguirles tiempo adicional convierte la coordinación entre personajes y la administración de sus fuerzas en elementos centrales del suspense.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Ultimate presenta en su tomo 32 la entrega inmediatamente anterior a este enfrentamiento. La continuidad entre ambos volúmenes permite seguir la evolución del conflicto hasta el momento en que la fusión de los guerreros jóvenes adquiere una importancia decisiva.",
+      "texto": "Se apoya directamente en Dragon Ball Ultimate nº 32/34 al llevar a término el enfrentamiento con Bu. Frente a Dragon Ball Ultimate nº 22/34, concentra la acción en una tregua y un choque límite antes que en un tramo intermedio.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413418803",
+        "isbn-9788413418704"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "30bb39ed1a4b8301",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8d01b0bf6d2fb8f6",
+  "origen": "gemini-web"
 }

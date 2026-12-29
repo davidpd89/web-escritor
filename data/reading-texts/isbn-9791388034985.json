@@ -3,39 +3,32 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Para lectores desde los 8 años que disfrutan del humor absurdo y los personajes de temperamentos opuestos. Gato interpreta las situaciones mediante la lógica, mientras que el entusiasmo de Cuesco convierte problemas cotidianos, como preparar limonada, en situaciones disparatadas.",
+      "modulo": "edad_y_formato",
+      "texto": "Gato y Cuesco protagonizan 128 páginas de historias cortas para lectores desde los 8 años. El formato de cómic y los desacuerdos breves permiten leer un episodio suelto sin seguir una trama larga.",
       "evidencias": [
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La sucesión de historias cortas permite repartir las 128 páginas en sesiones independientes de lectura. Su presentación como cómic y los chistes construidos alrededor de malentendidos cotidianos ofrecen una estructura adecuada para lectores infantiles que prefieren episodios breves.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "edad_recomendada"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Gato gafe, 2. Yo también soy yo mantiene el carácter desconfiado del protagonista presentado en Soy yo. Este primer volumen establece el contraste entre su razonamiento pesimista y el entusiasmo de Cuesco mediante episodios relacionados con objetos y situaciones de la vida diaria.",
+      "texto": "Equipo Unicuerno, 1. El ataque del kril sitúa la aventura en Playa Estropajo, con surf y fiestas. Gato gafe, 1. Soy yo se queda en discusiones cotidianas entre lógica pesimista y entusiasmo que empeora cada arreglo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388034992"
+        "isbn-9791388034350"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "917b2e3c0646cead",
-  "origen": "chatgpt-web"
+  "fuente_hash": "965e4ed568ef8556",
+  "origen": "meta-web"
 }

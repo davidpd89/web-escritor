@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788402425218",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Contra los efectos del cambio climático, desde los 12 años, se recomienda a los lectores de Olé! Mortadelo y Filemón afrontan un problema planetario con sus escasas capacidades. El número 218 mantiene el humor ante un asunto delicado.",
+      "texto": "Desde los doce años, lectores de tebeo satírico hallan en esta entrega de cuarenta y ocho páginas una parodia ecológica. Francisco Ibáñez enfrenta a Mortadelo y Filemón a alteraciones globales con su torpeza habitual.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El álbum tiene 48 páginas y edad recomendada desde los 12 años. Olé! nació en 1971 en Bruguera y publica novedades antes aparecidas en Magos del Humor. Viene en tapa dura, blanda o Kindle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de doce años, aborda un problema ambiental grave mediante el chiste rápido y la exageración. No contiene violencia cruda, aunque el trasfondo climático puede resultar árido para quienes busquen solo gag.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La misión encomendada por el Súper sitúa a los agentes ante estragos planetarios que superan su pericia. El conflicto humorístico surge del choque entre la magnitud del encargo y sus recursos limitados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cambio climático | La vuelta al mundo | Mundial 2022 | Mundial de Baloncesto 2023 recopila esta misión con tres viajes y torneos. Aquí el clima ocupa todo el álbum. Misión por España, en cambio, persigue traficantes por ciudades españolas.",
+      "texto": "Reúne material afín a El cambio climático | La vuelta al mundo | Mundial 2022 | Mundial de Baloncesto 2023, pero se lee como episodio aislado. A diferencia de Mortadelo y Filemón. Misterio en el hipermercado, cambia el enigma comercial por el desajuste meteorológico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402428769"
+        "isbn-9788402428769",
+        "isbn-9788402423603"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0cb68d456037a41e",
-  "origen": "meta-web"
+  "fuente_hash": "37ed249e0e1ab684",
+  "origen": "gemini-web"
 }

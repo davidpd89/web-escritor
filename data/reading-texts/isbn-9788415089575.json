@@ -4,23 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los tres mosqueteros interesa a lectores juveniles de aventuras clásicas con duelos, intrigas y lealtades personales. Alexandre Dumas presenta el mundo de los mosqueteros al servicio del rey, donde el valor y la astucia conviven con las rivalidades. La historia desarrolla un modelo de aventura basado en el honor y el compañerismo.",
+      "texto": "A partir de 12 años, encaja con lectores que busquen espadachines, lealtad y lances de corte. Alexandre Dumas fija aquí el arquetipo del mosquetero astuto y cortés al servicio del Rey. La traducción de MARIE MERSOYE presenta el relato en un tomo manejable de Plutón Ediciones.",
+      "evidencias": [
+        "genero_amazon",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El libro ofrece un folletín de acción cortesana condensado en 384 páginas. Su atractivo reside en el ingenio, la camaradería y los códigos de honor más que en el rigor documental. Es una lectura ágil para seguir intrigas palaciegas sin perder el hilo.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Conde de Montecristo también pertenece a las novelas de aventuras de Alexandre Dumas, pero desarrolla una historia centrada en la transformación personal y la venganza. El Horóscopo comparte la ambientación histórica francesa y las intrigas aristocráticas. Los tres mosqueteros se distingue por su protagonismo colectivo y los vínculos de lealtad.",
+      "texto": "Frente a El Collar de la Reina, este volumen de Plutón Ediciones centra la acción en el cuerpo de mosqueteros. Con El Conde de Montecristo comparte la pluma de Alexandre Dumas, pero con tono más ligero.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021255839",
+        "isbn-9788402037466",
         "isbn-9788417928926",
         "isbn-9788413626703"
       ]
@@ -29,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "578cf5b51c29132b",
-  "origen": "copilot-web"
+  "fuente_hash": "65a9010540446f30",
+  "origen": "gemini-web"
 }

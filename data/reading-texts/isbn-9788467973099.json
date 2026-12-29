@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarto tomo de cinco para seguidores de la serie que ya conocen el conflicto central. Sus 444 páginas hacen de puente antes del desenlace de Mo Xiang Tong Xiu.",
+      "texto": "Cuarto tomo de cinco, dirigido a lectores habituales de Mo Xiang Tong Xiu que completan la serie en tapa dura o tapa blanda. Sus 444 páginas mantienen el pulso de la línea editada por Norma Editorial.",
       "evidencias": [
         "saga_amazon",
         "autores",
+        "formatos_disponibles",
         "numero_paginas",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Se apoya en la continuidad de la saga antes que en una premisa aislada, con encuadernación en tapa dura. Resulta más útil para quien ya sigue el hilo desde los primeros volúmenes.",
+      "texto": "Opera como antesala del desenlace dentro de una ficción de largo aliento. Sirve a quien sigue el hilo acumulativo de los clanes y la fantasía asiática.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta primera edición especial en cartoné con sobrecubierta suma dos postales exclusivas creadas por artistas aficionadas. Marca distancia frente a las tiradas sin obsequios de colección.",
       "evidencias": [
         "sinopsis_editorial",
         "formatos_disponibles"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La primera tirada en cartoné con sobrecubierta suma dos postales creadas por artistas aficionadas a la obra. Ese añadido queda restringido a la edición inicial.",
-      "evidencias": [
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El gran maestro de la cultivacion demoniaca 05. Novela ED. Especial toma el relevo inmediato para cerrar la colección. El gran maestro de la cultivacion demoniaca 02. Novela remite a una etapa anterior de investigación compartida.",
+      "texto": "El gran maestro de la cultivación demoniaca 02 comparte el mismo reparto y la estética de la saga. Varía la etapa del relato: aquí se avanza hacia el tramo final con extra de colección, no la investigación inicial en Ciudad Ataúd.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788467973112",
         "isbn-9788467970432"
       ]
     }
@@ -44,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f40ac0da9543be32",
+  "fuente_hash": "865b9d7e89ea5e75",
   "origen": "gemini-web"
 }

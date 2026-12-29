@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de intriga clásica y coleccionistas de Hercule Poirot hallan 272 páginas con traducción de G. Bernard de Ferrer. Editorial Espasa ofrece una tirada con cantos tintados. Conviene a quienes disfruten del juego limpio con pistas.",
+      "texto": "Hercule Poirot y Roger Ackroyd interesan a lectores de detectives clásicos con enigma cerrado. Ackroyd sabía que la mujer amada había envenenado a su primer marido. Ese conocimiento secreto pone en marcha la investigación.",
       "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
-        "numero_paginas",
-        "traduccion",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Roger Ackroyd guardaba un secreto sobre un envenenamiento anterior, y ahí se anuda el conflicto. La lectura avanza hacia la resolución de ese enigma detectivesco. El peso recae en lo que el protagonista sabía y en quién podía temerlo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tapa dura con sobrecubierta y cantos tintados de Editorial Espasa que reserva la resolución en un sobre sellado al final. Frente a reimpresiones corrientes, suma objeto de estantería y factor lúdico. Está disponible en tapa dura, tapa blanda, Kindle y audiolibro.",
+      "texto": "Los cantos tintados y el sobre sellado con la resolución distinguen esta presentación coleccionista. La traducción es de G. Bernard de Ferrer. El sobre final permite guardar la solución hasta terminar la novela.",
       "evidencias": [
-        "edicion",
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Y no quedó ninguno comparte el tirón de edición especial y el cierre sellado, pero aquí domina la investigación de un crimen concreto frente al encierro colectivo. Frente a Asesinato en el campo de golf, cambia el escenario de viaje por el círculo íntimo del asesinado.",
+      "texto": "Y no quedó ninguno comparte edición especial con cantos tintados y sobre sellado, pero cambia el caso de Ackroyd por otro enigma de Agatha Christie. Inocencia trágica se centra en Rachel Argyle, asesinada en la alta sociedad británica. Aquí el secreto previo de la víctima ordena la sospecha.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467079517",
-        "isbn-9788467083507"
+        "isbn-9788467058529"
       ]
     }
   ],
@@ -39,5 +42,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "43873280f6835893",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

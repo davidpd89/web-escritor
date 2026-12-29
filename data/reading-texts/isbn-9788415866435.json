@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788415866435",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los seguidores desde los 9 años que llegan al tomo 43 con el último ataque de Sasuke contra Itachi. Busca provocar su amaterasu bajo un cielo de nubes de tormenta.",
+      "texto": "El enfrentamiento entre Sasuke e Itachi ocupa el centro del volumen 43 de Naruto. Interesa a quienes siguen la rivalidad entre ambos hermanos y las técnicas que emplean. En paralelo, Naruto y sus compañeros intentan superar la intervención de Akatsuki mediante una estrategia conjunta.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 9 años cumplidos, sus 248 páginas superan el tamaño habitual y reparten dos frentes contra Akatsuki. La traducción de Daruma Serveis Lingüistics S.L. sigue la estrategia coordinada de Naruto y sus compañeros contra Tobi.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, este tomo presenta combates ninja de gran intensidad y una confrontación familiar violenta. Sasuke intenta provocar el amaterasu de Itachi mientras otro grupo combate a Tobi. La tensión se sostiene mediante ataques especiales y situaciones de peligro continuado.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "traduccion",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sasuke prepara una ofensiva contra Itachi bajo un cielo de tormenta, buscando obligarlo a utilizar una técnica concreta. Mientras tanto, Naruto y sus aliados permanecen bloqueados por Akatsuki. El volumen alterna el duelo entre hermanos con una operación colectiva destinada a derrotar a Tobi.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 62/72 (Manga Shonen) muestra después a Itachi deteniendo a Kabuto y la resurrección de ultratumba. Naruto nº 25/72 (Manga Shonen) retrocede a Sasuke abandonando la Villa por Orochimaru.",
+      "texto": "Naruto Jump Remix también sigue la persecución de Sasuke e Itachi, pero incorpora la búsqueda del líder de Akatsuki. El volumen 43 concentra la tensión en el duelo entre hermanos y en la estrategia contra Tobi. Naruto nº 46 desplaza después el conflicto hacia un ataque a la Villa de la Hoja.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415866251",
-        "isbn-9788415480761"
+        "isbn-9788411614566"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "efabf848224d16f7",
-  "origen": "meta-web"
+  "fuente_hash": "7d013f4b4be310ba",
+  "origen": "copilot-web"
 }

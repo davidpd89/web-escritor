@@ -4,29 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¡Tenemos Mascotas! anuncia el tema animal de Sprout Friends, Book 3, de Rebecca Wilson Schwengber. Sus 26 páginas infantiles en castellano sirven para una lectura corta sobre mascotas dentro de la serie Sprout Friends.",
+      "texto": "De 3 a 7 años, se recomienda a pequeños lectores que estén aprendiendo español mediante nombres de animales. Los personajes de Sprout Friends presentan mascotas tan diferentes como peces, tortugas y un dinosaurio morado. El reconocimiento de cada animal se combina con ejercicios sencillos de conteo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los niños de 3 a 7 años encuentran en sus 26 páginas una actividad centrada en reconocer y contar mascotas. El formato de cuento breve permite trabajar palabras concretas en español, desde animales habituales como gatos y conejos hasta el inesperado dinosaurio morado. Pertenece al tercer volumen educativo de Sprout Friends.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Contando con los Amigos Sprout: Sprout Friends, Book 2 precede a este Book 3 y pone el foco en contar. La Sopa de Rebe: Sprout Friends, Book 4 sigue después y cambia las mascotas por una sopa.",
+      "texto": "¡Tenemos Mascotas! comparte con ¡Fruta! el aprendizaje de vocabulario español mediante los personajes de Sprout Friends. Aquí se identifican animales domésticos y se practica el conteo; en ¡Fruta!, la llegada de Marisol a Sproutland sirve para reconocer alimentos y expresar gustos. Ambos utilizan situaciones cotidianas con elementos imaginativos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9781633545106",
-        "isbn-9781633545120"
+        "isbn-9781633545137"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f79336280c74571",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "8df06c1097252f54",
+  "origen": "copilot-web"
 }
