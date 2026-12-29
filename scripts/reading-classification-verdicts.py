@@ -210,7 +210,7 @@ def contradictorios(data) -> set[str]:
         import coherencia_clasificacion as coherencia
         datos = coherencia.datos_del_catalogo(data['libros'], data['libro_categorias'])
         return coherencia.dudosos(datos, {b['id']: b.get('titulo') or '' for b in data['libros']})
-    except (OSError, ValueError, KeyError, TypeError, IndexError) as e:
+    except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as e:
         print(f'sin prioridad de contradictorios: {type(e).__name__}: {e}', flush=True)
         return set()
 

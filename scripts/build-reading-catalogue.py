@@ -5153,7 +5153,7 @@ def related_pool(data):
             counts[c] = counts.get(c, 0) + 1
     genre_ids = {c['id'] for c in data['categorias'] if c.get('tipo') == 'genero'}
     pool = {'books': books, 'cats': cats, 'counts': counts, 'genre_ids': genre_ids,
-            'genres': {i: ids & genre_ids for i, ids in cats.items()},
+            'genres': {x['id']: formato_real(x, cats[x['id']] & genre_ids) for x in books},
             'publics': {i: audience(ids) for i, ids in cats.items()}, 'ages': {x['id']: min_age(x) for x in books}}
     # Índices inversos (categoría → posiciones, autor → posiciones): cada ficha solo mira los libros que comparten
     # algo con ella, no el catálogo entero.
@@ -5178,6 +5178,15 @@ def related_pool(data):
         # caché y related_reciprocal se calculaba dos veces por build (52.250 fichas para 26.125 libros, 16/12/2026).
         return _RELATED_POOL
     return pool
+
+
+def formato_real(libro, generos):
+    """Los géneros sin «cómic» si el libro solo trata de cómics (un ensayo): la misma regla que las categorías."""
+    if COMIC_GENRE in generos and generos & coherencia_clasificacion.no_ficcion():
+        propios = coherencia_clasificacion.criterio(libro.get('titulo'), _veredictos().get(libro['id']))[0]
+        if propios and not coherencia_clasificacion.es_comic(propios):
+            return generos - {COMIC_GENRE}
+    return generos
 
 
 def related_fit(a, b):

@@ -805,7 +805,7 @@ def asked_genres(path: Path = CATALOGUE_FILE) -> tuple[tuple[str, str], ...]:
     try:
         # Las categorías están en meta.json: sin cargar los libros ni hacer cola en el candado de la carga.
         cats = (json.loads((catalogue_store.shard_dir(path) / catalogue_store.META).read_text(encoding='utf-8'))
-                if catalogue_store.is_sharded(path) else catalogue_store.load(path))['categorias']
+                if catalogue_store.is_sharded(path) and not Path(path).is_file() else catalogue_store.load(path))['categorias']
     except (OSError, ValueError, KeyError, TypeError):
         cats = []
     found = [(c['id'], ASKED_LABEL.get(c['id'], c['nombre'])) for c in sorted(cats, key=lambda c: (c.get('orden', 0), c['id']))
@@ -832,7 +832,8 @@ def load_opinions(path: Path = OPINIONS_FILE) -> dict:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return {}
-    return data if isinstance(data, dict) else {}
+    # Una opinión mal formada se ignora: un solo libro no para la construcción ni la cola.
+    return {k: v for k, v in data.items() if isinstance(v, dict)} if isinstance(data, dict) else {}
 
 
 def apply_second_opinion(catalogue: dict, by_book: dict, opinions: dict | None = None) -> list:

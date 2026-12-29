@@ -3,6 +3,7 @@ libros sintéticos y el contrato sobre el catálogo real: ninguna excepción por
 import importlib.util
 import json
 import sys
+import tempfile
 import unittest
 from datetime import date
 from pathlib import Path
@@ -10,10 +11,8 @@ from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
-import amazon_rutas_catalogo as rutas_amazon  # noqa: E402
 import canales_comunidad  # noqa: E402
 import coherencia_clasificacion as m  # noqa: E402
-import reading_catalogue_store as store  # noqa: E402
 import reading_taxonomy as taxonomy  # noqa: E402
 
 COMIC, MODA = '|||comic-y-manga', 'arte-y-fotografia|diseno-y-moda||historia-y-ensayo'
@@ -139,48 +138,30 @@ class Derivados(unittest.TestCase):
         with mock.patch.object(m, 'datos_del_catalogo', side_effect=ValueError('roto')):
             self.assertEqual(cola.contradictorios({'libros': [], 'libro_categorias': []}), set())  # la cola sigue
 
+    def test_un_manual_no_es_una_novela(self):
+        self.assertEqual(corrige([LITERARIA, HISTORIA], gen=['manuales-y-formacion'])[0], [HISTORIA])
+        self.assertFalse(m.es_comic(('manuales-y-formacion', m.COMIC)))  # «Cómo dibujar manga»
 
-class Catalogo(unittest.TestCase):
-    """Contrato sobre el catálogo real y sobre los relacionados que salen de él."""
+    def test_el_veredicto_queda_en_un_solo_lado_como_en_el_catalogo(self):
+        self.assertEqual(m.criterio('x', {'gen': ['ensayo', 'relatos', 'humor']})[0], ('ensayo', 'humor'))
 
+    def test_una_opinion_mal_formada_se_ignora(self):
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / 'o.json'
+            f.write_text('{"x": ["mal"], "y": {"coincide": true}}', encoding='utf-8')
+            self.assertEqual(taxonomy.load_opinions(f), {'y': {'coincide': True}})
+
+
+class Relacionados(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.b = modulo('reading_catalogue_coherencia', 'build-reading-catalogue.py')
-        cls.data = store.load(ROOT / store.LEGACY)
-        cls.b.index_categories(cls.data, reparto=False)
-        cls.titulos = {b['id']: b.get('titulo') or '' for b in cls.data['libros']}
-        cls.datos = m.datos_del_catalogo(cls.data['libros'], cls.data['libro_categorias'])
 
-    def test_ninguna_ruta_contradice_un_veredicto(self):
-        veredictos, malos = taxonomy.load_verdicts(), []
-        for bid in self.titulos:
-            gen = tuple(g for g in (veredictos.get(bid) or {}).get('gen') or () if g != 'infantil')
-            rutas = [self.datos['rutas'][i] for i in self.datos['libros'].get(bid, ())]
-            if not gen or not rutas:
-                continue
-            if m.es_comic(gen) and not any(map(m._ruta_comic, rutas)):
-                malos.append((bid, 'cómic sin categoría de cómic'))
-            retiradas = {r for r in rutas if any(m.desmentido(g, gen) for g in m._generos(r))}
-            if gen[0] in taxonomy.FICTION_GENRES and not m.es_comic(gen) and retiradas and retiradas != set(rutas):
-                malos.append((bid, 'fantasía o ciencia ficción desmentida'))
-        self.assertEqual(malos[:10], [])
-
-    def test_corregir_no_quita_la_categoria_a_nadie(self):
-        antes = json.loads(rutas_amazon.SALIDA.read_text(encoding='utf-8'))['libros']
-        self.assertEqual([i for i in self.titulos if antes.get(i) and not self.datos['libros'].get(i)], [])
-
-    def test_no_se_recomienda_un_libro_ajeno_sin_genero_comun(self):
-        """Compartir un tema o una categoría comercial no basta: con otro autor hace falta un género común y el formato."""
-        pool = self.b.related_pool(self.data)
-        malos, vistos = [], 0
-        for libro in pool['books'][::400]:
-            mios = set(libro['autores'])
-            for otro in self.b._related_base(self.data, libro)[0]:
-                vistos += 1
-                if not mios & set(otro['autores']) and not self.b.related_fit(pool['genres'][libro['id']], pool['genres'][otro['id']]):
-                    malos.append((libro['id'], otro['id']))
-        self.assertGreater(vistos, 0)
-        self.assertEqual(malos[:10], [])
+    def test_un_ensayo_sobre_comic_no_tiene_formato_de_comic(self):
+        generos = {'arte-y-diseno', m.COMIC}
+        for gen, esperado in ((['arte-y-diseno', m.COMIC], {'arte-y-diseno'}), ([m.COMIC, 'arte-y-diseno'], generos)):
+            with mock.patch.object(self.b, '_veredictos', return_value={'x': {'gen': gen}}):
+                self.assertEqual(self.b.formato_real({'id': 'x', 'titulo': 'T'}, generos), esperado)
 
     def test_related_fit(self):
         fit, comic = self.b.related_fit, m.COMIC

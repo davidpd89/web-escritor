@@ -48,7 +48,9 @@ FORMAS = {'relatos', 'clasicos', 'humor', 'aventuras', 'infantil', 'juvenil', 'n
 def criterio(titulo, veredicto=None, opinion=None):
     """(géneros propios, el principal primero; fuente) o ((), '') si nadie se ha pronunciado."""
     import reading_taxonomy
-    generos = tuple(g for g in (veredicto or {}).get('gen') or () if g != 'infantil')
+    generos = [g for g in (veredicto or {}).get('gen') or () if g != 'infantil']
+    un_lado = reading_taxonomy.verdict_genres(generos, set(generos))  # ficción o no ficción, como en el catálogo
+    generos = tuple(g for g in generos if g in un_lado)
     if generos:
         return generos, 'veredicto'
     if COLECCION_COMIC.search(titulo or ''):
@@ -68,10 +70,15 @@ def desmentido(genero_amazon, generos, fuente='veredicto'):
     return not set(generos) <= FORMAS | ({'romance', COMIC} if fuente != 'veredicto' else set())
 
 
+def no_ficcion():
+    """Géneros propios de no ficción, con los manuales (la taxonomía los deja fuera de su eje)."""
+    from reading_taxonomy import NON_FICTION_GENRES
+    return NON_FICTION_GENRES | {'manuales-y-formacion'}
+
+
 def es_comic(generos):
     """Cómic de formato: el principal, o acompañando solo a ficción. Un ensayo sobre cómic no lo es."""
-    from reading_taxonomy import NON_FICTION_GENRES
-    return COMIC in generos and (generos[0] == COMIC or not set(generos) & NON_FICTION_GENRES)
+    return COMIC in generos and (generos[0] == COMIC or not set(generos) & no_ficcion())
 
 
 def _tipo(ruta):
@@ -88,28 +95,29 @@ def _ruta_comic(ruta):
 
 def corregir(rutas, generos, fuente, tabla):
     """(rutas coherentes, clave principal «tipo» o «tipo/género» o '') de un libro. Las mismas si nada las contradice."""
-    from reading_taxonomy import FICTION_GENRES, NON_FICTION_GENRES
+    from reading_taxonomy import FICTION_GENRES
     if not rutas or not generos:
         return rutas, ''
+    reales = no_ficcion()
     propios = set(generos)
     if es_comic(generos):
-        ficcion = fuente == 'veredicto' and not propios & NON_FICTION_GENRES
+        ficcion = fuente == 'veredicto' and not propios & reales
         quedan = [r for r in rutas if _ruta_comic(r) or _tipo(r) in NEUTROS or _tipo(r) == NOVELA
                   or not ficcion and not _generos(r) & ESTANTES_DE_COMIC]
         if not any(map(_ruta_comic, quedan)):
             quedan.append(RUTA_COMIC)
         return quedan, TIPO_COMIC if any(_tipo(r) == TIPO_COMIC for r in quedan) else ''
     if generos[0] in FICTION_GENRES:
-        real = bool(propios & NON_FICTION_GENRES)
+        real = bool(propios & reales)
         quedan = [r for r in rutas if _tipo(r) in NEUTROS or real and _tipo(r) != NOVELA
                   or _tipo(r) == NOVELA and not any(desmentido(g, generos, fuente) for g in _generos(r))]
-    elif generos[0] in NON_FICTION_GENRES and not propios & FICTION_GENRES:
+    elif generos[0] in reales and not propios & FICTION_GENRES:
         quedan = [r for r in rutas if _tipo(r) != NOVELA or _generos(r) & NOVELA_REAL]
     else:
         return rutas, ''
     if quedan == rutas:
         return rutas, ''
-    if fuente == 'gpt' and generos[0] in NON_FICTION_GENRES and all(_tipo(r) in NEUTROS for r in quedan):
+    if fuente == 'gpt' and generos[0] in reales and all(_tipo(r) in NEUTROS for r in quedan):
         return rutas, ''  # una sola opinión no saca de novela («La cabaña del tío Tom», «historia»): a `dudosos`
     if all(_tipo(r) == rutas_amazon.TIPO_INFANTIL for r in quedan):
         quedan += [r for r in rutas_amazon.rutas_de_generos(generos, tabla) if r not in quedan]
@@ -160,7 +168,7 @@ def dudosos(datos, titulos, veredictos=None, opiniones=None):
         tipos = {_tipo(datos['rutas'][i]) for i in datos['libros'].get(bid, ())} - NEUTROS
         generos = criterio(titulo, None, opiniones.get(bid))[0]
         if bid in (datos.get('coherencia') or {}) or NOVELA in tipos and (
-                generos[0] in reading_taxonomy.NON_FICTION_GENRES if generos else len(tipos) > 1):
+                generos[0] in no_ficcion() if generos else len(tipos) > 1):
             salida.add(bid)
     return salida
 
