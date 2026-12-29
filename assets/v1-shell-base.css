@@ -173,3 +173,9 @@ html.v1 .explore-unete__btn:hover,html.v1 .explore-unete__btn:focus-visible{filt
 /* Reflow (WCAG 1.4.10, 320 px + texto 200 %): las etiquetas de utilidades parten la palabra antes que salirse del panel. */
 html.v1 .explore-utilities--iconos a.explore-util{min-width:0}
 html.v1 .explore-util span{min-width:0;overflow-wrap:anywhere}
+
+/* Móvil: mientras se baja, nada flotante tapa compras ni precios (v1-shell.js pone data-bajando). */
+@media (max-width:760px){
+  html.v1 :is(.dp-telegram-fab,.dp-guia-boton,.catalogue-mobile-tools,.assistant-widget,.back-to-top){transition:opacity .2s ease,visibility .2s}
+  html.v1[data-bajando] :is(.dp-telegram-fab,.dp-guia-boton,.catalogue-mobile-tools,.assistant-widget,.back-to-top):not(:focus-within){opacity:0;visibility:hidden}
+}
