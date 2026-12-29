@@ -108,13 +108,19 @@ def solo_numero(titulo, clave):
     return re.sub(r'\d+', '', orden_sagas.nombre_serie(resto)).split() == clave.split()
 
 
-EDICION = re.compile(r'\s*[(\[][^)\]]*[)\]]\s*$|\s*[:,–-]?\s*\b(?:edici[oó]n|ediciones)\b.*$', re.I)
+PARENTESIS_FINAL = re.compile(r'[(\[][^()\[\]]*[)\]]$')
+EDICION = re.compile(r'\b(?:edici[oó]n|ediciones)\b.*', re.I)
+
+
+def sin_edicion(nombre):
+    """«Harry Potter (edición ilustrada)» y «Harry Potter, edición ilustrada» son «Harry Potter»."""
+    return EDICION.sub('', PARENTESIS_FINAL.sub('', nombre.strip())).rstrip(' :,–-')
 
 
 def primera_obra(nombre, obras):
     """Título del catálogo que es el libro 1 de esa saga, también si la tienda numera aparte una de sus ediciones:
     «Harry Potter (edición ilustrada)» es la misma saga que «Harry Potter». None si no lo tenemos."""
-    for n in dict.fromkeys((nombre, EDICION.sub('', nombre))):
+    for n in dict.fromkeys((nombre, sin_edicion(nombre))):
         if n and (titulo := obras.titulos.get((orden_sagas.nombre_serie(n), 1))):
             return titulo
     return None
@@ -125,7 +131,7 @@ def contradice(titulo, nombre, numero):
     serie = re.sub(r'[^a-z0-9]+', ' ', orden_sagas._plain(nombre)).strip()
     dicho = re.search(r'\b' + re.escape(serie) + r' (?:(?:libro|vol|volumen|tomo|n|no|num) )?0*(\d{1,3})\b',
                       re.sub(r'[^a-z0-9]+', ' ', orden_sagas._plain(titulo))) if serie else None
-    return bool(dicho) and int(dicho[1]) != numero
+    return dicho is not None and int(dicho[1]) != numero
 
 
 def primero_conocido(clave, nombre, texto, obras):
