@@ -803,7 +803,9 @@ NOT_ASKED = {'romantasy', 'fantasia-juvenil', 'fantasia-oscura'}
 def asked_genres(path: Path = CATALOGUE_FILE) -> tuple[tuple[str, str], ...]:
     """(id, nombre) de los géneros que la segunda opinión puede elegir, en el orden del catálogo."""
     try:
-        cats = catalogue_store.load(path)['categorias']
+        # Las categorías están en meta.json: sin cargar los libros ni hacer cola en el candado de la carga.
+        cats = (json.loads((catalogue_store.shard_dir(path) / catalogue_store.META).read_text(encoding='utf-8'))
+                if catalogue_store.is_sharded(path) and not Path(path).is_file() else catalogue_store.load(path))['categorias']
     except (OSError, ValueError, KeyError, TypeError):
         cats = []
     found = [(c['id'], ASKED_LABEL.get(c['id'], c['nombre'])) for c in sorted(cats, key=lambda c: (c.get('orden', 0), c['id']))
@@ -811,11 +813,13 @@ def asked_genres(path: Path = CATALOGUE_FILE) -> tuple[tuple[str, str], ...]:
     return tuple(found) or tuple((i, n) for n, i in LEGACY_GPT_NAMES.items())
 
 
+@lru_cache(maxsize=None)
 def gpt_genre_id(name: str) -> str | None:
     """Id del género que GPT nombró (lista actual o nombres de opiniones antiguas); None si es «Otro»."""
     key = normalize_text(name or '')
     current = {normalize_text(n): i for i, n in asked_genres()}
-    return current.get(key) or GPT_GENRE_IDS.get(key)
+    slug = key.replace(' ', '-')  # sin catálogo al lado (publicador de Telegram), el nombre normalizado es el id
+    return current.get(key) or GPT_GENRE_IDS.get(key) or (slug if slug in FICTION_GENRES | NON_FICTION_GENRES | {'teatro', 'manuales-y-formacion'} else None)
 
 
 @lru_cache(maxsize=1)
@@ -828,13 +832,16 @@ def load_opinions(path: Path = OPINIONS_FILE) -> dict:
         data = json.loads(path.read_text(encoding='utf-8'))
     except (OSError, ValueError):
         return {}
-    return data if isinstance(data, dict) else {}
+    # Una opinión mal formada se ignora: un solo libro no para la construcción ni la cola.
+    return {k: v for k, v in data.items() if isinstance(v, dict)} if isinstance(data, dict) else {}
 
 
 def apply_second_opinion(catalogue: dict, by_book: dict, opinions: dict | None = None) -> list:
     """Corrige con la segunda opinión de GPT lo que discrepa con motivo: el público infantil que no teníamos y el
-    género que falta. Un género nuestro que solo respaldaba el título se retira si GPT dice otro. Nunca quita un
-    género con materia propia: dos fuentes que discrepan se quedan las dos, y el público infantil manda en el orden."""
+    género que falta. Un género nuestro que solo respaldaba el título se retira si GPT dice otro. Un género con
+    materia propia se queda aunque discrepen, salvo la fantasía o la ciencia ficción de Amazon en una novela que la
+    opinión sitúa en otro género (coherencia_clasificacion.desmentido). El público infantil manda en el orden."""
+    from coherencia_clasificacion import desmentido
     opinions = load_opinions() if opinions is None else opinions
     known = {c['id'] for c in catalogue['categorias']}
     repaired = []
@@ -851,7 +858,8 @@ def apply_second_opinion(catalogue: dict, by_book: dict, opinions: dict | None =
         if gpt_genre and gpt_genre not in assigned:
             add.add(gpt_genre)
         add &= known
-        drop = {i for i in assigned & FICTION_GENRES if gpt_genre and i != gpt_genre and title_only(i, subject_text(book))}
+        drop = {i for i in assigned & FICTION_GENRES if gpt_genre and i != gpt_genre and (
+            title_only(i, subject_text(book)) or gpt_genre in FICTION_GENRES and desmentido(i, (gpt_genre,), 'gpt'))}
         if not add and not drop:
             continue
         edits.remove(book['id'], drop)
@@ -1134,9 +1142,19 @@ def verdict_genres(gen: list, genre_ids: set) -> set:
     return {g for g in gen if g not in other}
 
 
+# Temas que Amazon pone por el estante de venta: un manga en «Diseño y moda» no trata de diseño. En una novela o un
+# cómic con veredicto se van con el género que los trajo; los que sí dicen de qué va (religión, política) se quedan.
+SHELF_THEMES = {'tema-arte-y-diseno', 'tema-ocio-y-tiempo-libre', 'tema-economia-y-empresa', 'tema-derecho', 'tema-viajes'}
+
+
+def shelf_themes(genres: set) -> set:
+    """Temas de estante que sobran con esos géneros: todos en la ficción y el cómic; ninguno en la no ficción."""
+    return SHELF_THEMES if genres & (FICTION_GENRES | {COMIC_ID}) and not genres & NON_FICTION_GENRES else set()
+
+
 def apply_verdicts(catalogue: dict, by_book: dict, verdicts: dict | None = None) -> list:
     """Fija géneros y público de los libros con veredicto. Solo toca géneros y las etiquetas de público
-    (infantil, juvenil); los temas y las edades siguen siendo de los nodos."""
+    (infantil, juvenil); los temas y las edades siguen siendo de los nodos, salvo los de estante (shelf_themes)."""
     verdicts = load_verdicts() if verdicts is None else verdicts
     cat_ids = {c['id'] for c in catalogue['categorias']}
     genre_ids = {c['id'] for c in catalogue['categorias'] if c['tipo'] == 'genero'}
@@ -1165,7 +1183,7 @@ def apply_verdicts(catalogue: dict, by_book: dict, verdicts: dict | None = None)
             want |= assigned & {'fantasia-oscura'} & genre_ids
             if pub == 'j':
                 want |= assigned & {'fantasia-juvenil'} & genre_ids
-        keep = {a for a in assigned if a not in genre_ids and a != JUVENILE_AUDIENCE}
+        keep = {a for a in assigned if a not in genre_ids and a != JUVENILE_AUDIENCE} - shelf_themes(want)
         final = keep | want
         if pub == 'j':
             final.add(JUVENILE_AUDIENCE)

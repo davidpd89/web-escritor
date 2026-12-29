@@ -202,9 +202,10 @@ def candidatos_audio(hoy):
     datos, rutas = main_catalogue(), main_json('reading-amazon-rutas.json')
     desde = (hoy - timedelta(days=canales_comunidad.AUDIO_DIAS)).isoformat()  # clasificar los 30.000 tardaba minutos
     libros = [b for b in datos['libros'] if str(b.get('fecha_publicacion') or '') >= desde and en_la_web(b)]
-    web = canales_comunidad.rutas_por_libro(rutas, libros, datos['libro_categorias'])
-    canales = [g for g in main_json('communities.json')['groups'] if g.get('rutas') and g.get('platform') == 'telegram']
     veredictos = main_json('reading-classification-verdicts.json')
+    web = canales_comunidad.rutas_por_libro(rutas, libros, datos['libro_categorias'], veredictos,
+                                            main_json('reading-classification-gpt.json'))
+    canales = [g for g in main_json('communities.json')['groups'] if g.get('rutas') and g.get('platform') == 'telegram']
     nombres = {c['id']: c['nombre'] for c in datos['categorias'] if c.get('tipo') == 'genero'}
     propias = {}
     for r in datos['libro_categorias']:

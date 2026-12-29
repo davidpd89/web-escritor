@@ -203,11 +203,24 @@ def es_urgente(libro: dict | None, hoy: date) -> bool:
     return desde <= str((libro or {}).get('fecha_publicacion') or '') <= hasta
 
 
-def prioridad(ids, libros: dict, hoy: date, con_veredicto) -> list[str]:
+def contradictorios(data) -> set[str]:
+    """Libros cuya categoría de Amazon choca con lo que se sabe de ellos (coherencia_clasificacion.dudosos). Es una ayuda
+    para el orden: si falla, la cola sigue como siempre."""
+    try:
+        import coherencia_clasificacion as coherencia
+        datos = coherencia.datos_del_catalogo(data['libros'], data['libro_categorias'])
+        return coherencia.dudosos(datos, {b['id']: b.get('titulo') or '' for b in data['libros']})
+    except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as e:
+        print(f'sin prioridad de contradictorios: {type(e).__name__}: {e}', flush=True)
+        return set()
+
+
+def prioridad(ids, libros: dict, hoy: date, con_veredicto, dudosos=frozenset()) -> list[str]:
     """Urgentes delante (urgentes_primero, sin cambios) y, detrás, los que no tienen ningún veredicto antes que los que
     lo tienen caducado: ese se sigue aplicando mientras tanto (apply_verdicts no mira la huella). 26/12/2026: 14.943 en
-    cola tenían uno caducado (11.632 solo porque su ficha ganó sinopsis) y tapaban a 2.895 sin ninguno."""
-    return urgentes_primero(sorted(ids, key=lambda i: i in con_veredicto), libros, hoy)
+    cola tenían uno caducado (11.632 solo porque su ficha ganó sinopsis) y tapaban a 2.895 sin ninguno. Entre los que no
+    tienen, primero los `dudosos`: su categoría de Amazon se contradice y hoy se enseña corregida a medias."""
+    return urgentes_primero(sorted(ids, key=lambda i: (i in con_veredicto, i not in dudosos)), libros, hoy)
 
 
 def etiqueta_txt(gen, pub) -> str:
@@ -459,10 +472,11 @@ def _run(args) -> int:
     cola = pendientes(data, {**en_main, **aceptados(estado)}, estado)
     if carril:  # solo los que no tienen ninguno: releer los 14.943 caducados daba lo mismo en el 85 % de los casos
         cola = [i for i in cola if i not in en_main]
-    cola = prioridad(cola, libros, date.today(), en_main)
+    dudosos = contradictorios(data) & set(cola)
+    cola = prioridad(cola, libros, date.today(), en_main, dudosos)
     if args.max_libros:
         cola = cola[:args.max_libros]
-    print(f'{len(cola)} libros sin veredicto (prompt v{v})' + (f'; franja de {minutos} min en el carril' if carril else ''),
+    print(f'{len(cola)} libros sin veredicto, {len(dudosos)} contradictorios (prompt v{v})' + (f'; franja de {minutos} min en el carril' if carril else ''),
           flush=True)
     if not cola:
         print('FIN: catálogo con veredictos')
@@ -500,7 +514,7 @@ def _run(args) -> int:
             break
         lotes = []
         for fase, ids in trabajo.items():
-            ids = prioridad(orden(ids, f'{date.today()}:{fase}:{vuelta}'), libros, date.today(), en_main)
+            ids = prioridad(orden(ids, f'{date.today()}:{fase}:{vuelta}'), libros, date.today(), en_main, dudosos)
             lotes += [(fase, ids[k:k + args.lote]) for k in range(0, len(ids), args.lote)]
         if not lotes:
             break

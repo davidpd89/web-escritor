@@ -50,6 +50,7 @@ import reading_author_links as third_party_links
 import site_clock
 import amazon_rutas_catalogo
 import canales_comunidad
+import coherencia_clasificacion
 import generos_jerarquia
 import idiomas_libro
 import extras_amazon
@@ -3692,6 +3693,8 @@ ROUTE_GENRES: dict = {}
 # Público infantil o juvenil de cada libro según su grupo antiguo (book_group): los que Amazon pone solo en categorías
 # de adultos reciben además la ruta de Infantil y juvenil (amazon_rutas_catalogo.aplicar_infantil, 24/12).
 ROUTE_CHILDREN: dict = {}
+# Título de cada libro: el sello escribe a veces la colección («(Manga Shonen)») y coherencia_clasificacion la usa.
+ROUTE_TITLES: dict = {}
 
 
 def set_route_genres(data, books=()):
@@ -3713,11 +3716,14 @@ def set_route_ages(books):
     """Edad recomendada de cada libro (ficha de Amazon o editorial) para el primer nivel de Infantil y juvenil; sin
     ella, la que dicen su título o su sinopsis (edad_de_texto) o su colección (edad_de_coleccion). Sin ninguna, «Edad sin
     indicar».
-    Fija también las migas de Amazon de cada libro (ROUTE_MIGAS): las dos cosas dependen de los libros validados."""
+    Fija también las migas de Amazon (ROUTE_MIGAS) y los títulos (ROUTE_TITLES): todo depende de los libros validados."""
     jer = generos_jerarquia.Jerarquia()
     ages = {b['id']: age for b in books if (age := b.get('edad_recomendada') or jer.edad_de_texto(b) or jer.edad_de_coleccion(b))}
     migas = {b['id']: list(b['categorias_amazon']) for b in books if b.get('categorias_amazon')}
-    if ages != ROUTE_AGES or migas != ROUTE_MIGAS:
+    titles = {b['id']: b.get('titulo') or '' for b in books}
+    if ages != ROUTE_AGES or migas != ROUTE_MIGAS or titles != ROUTE_TITLES:
+        ROUTE_TITLES.clear()
+        ROUTE_TITLES.update(titles)
         ROUTE_AGES.clear()
         ROUTE_AGES.update(ages)
         ROUTE_MIGAS.clear()
@@ -3742,6 +3748,7 @@ def amazon_routes():
         return None
     raw = amazon_rutas_catalogo.aplicar_migas(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')), ROUTE_MIGAS)
     raw = amazon_rutas_catalogo.aplicar_equivalencias(raw, ROUTE_GENRES)
+    raw = coherencia_clasificacion.aplicar(raw, ROUTE_TITLES)  # ADR 0013: lo que Amazon coloca donde no es
     raw = route_ages(amazon_rutas_catalogo.aplicar_infantil(raw, ROUTE_CHILDREN))
     names = {k: sorted(((s, t) for s, t in raw['nombres'][k].items() if not route_is_season(s, t)), key=lambda item: genre_sort_key(item[1]))
              for k in ('tipo', 'gen', 'sub')}
@@ -3756,7 +3763,7 @@ def amazon_routes():
     books = {bid: [i for i in idx if 0 <= i < len(routes)] for bid, idx in raw['libros'].items()}
     # «heredadas»: libros cuya ruta sale de sus categorías de antes (sin migas ni barrido de Amazon), para quien la use.
     return {'names': names, 'routes': routes, 'values': values, 'books': books, 'order': raw.get('orden') or {},
-            'heredadas': frozenset(raw.get('heredadas') or ())}
+            'heredadas': frozenset(raw.get('heredadas') or ()), 'principal': raw.get('principal') or {}}
 
 
 def route_ages(raw):
@@ -3811,7 +3818,8 @@ def ordered_routes(b):
     """Rutas del libro como {grande, tipo, gen, sub}, de la principal a la menos: el tipo y el género que más se repiten,
     con los cajones detrás. Una sola regla para la tarjeta, la ficha, la miga y los datos estructurados."""
     data = amazon_routes()
-    return amazon_rutas_catalogo.ordenar([v for i in book_routes(b) if (v := data['values'][i])['grande']])
+    return amazon_rutas_catalogo.ordenar([v for i in book_routes(b) if (v := data['values'][i])['grande']],
+                                         (data or {}).get('principal', {}).get(b['id'], ''))
 
 
 def _route_chip(level, slug, trail):
@@ -5162,7 +5170,9 @@ def related_pool(data):
     for ids in cats.values():
         for c in ids:
             counts[c] = counts.get(c, 0) + 1
-    pool = {'books': books, 'cats': cats, 'counts': counts,
+    genre_ids = {c['id'] for c in data['categorias'] if c.get('tipo') == 'genero'}
+    pool = {'books': books, 'cats': cats, 'counts': counts, 'genre_ids': genre_ids,
+            'genres': {x['id']: formato_real(x, cats[x['id']] & genre_ids) for x in books},
             'publics': {i: audience(ids) for i, ids in cats.items()}, 'ages': {x['id']: min_age(x) for x in books}}
     # Índices inversos (categoría → posiciones, autor → posiciones): cada ficha solo mira los libros que comparten
     # algo con ella, no el catálogo entero.
@@ -5189,6 +5199,22 @@ def related_pool(data):
     return pool
 
 
+def formato_real(libro, generos):
+    """Los géneros sin «cómic» si el libro solo trata de cómics (un ensayo): la misma regla que las categorías."""
+    if COMIC_GENRE in generos and generos & coherencia_clasificacion.no_ficcion():
+        propios = coherencia_clasificacion.criterio(libro.get('titulo'), _veredictos().get(libro['id']))[0]
+        if propios and not coherencia_clasificacion.es_comic(propios):
+            return generos - {COMIC_GENRE}
+    return generos
+
+
+def related_fit(a, b):
+    """¿Dos libros de otros autores se parecen en lo que son? Compartir un tema no basta (29/12/2026: un manga puesto por
+    Amazon en «Diseño y moda» recomendaba manuales de diseño): hace falta un género común y el mismo formato, cómic o
+    no. `a` y `b`: sus géneros; sin dato de alguno no se descarta."""
+    return not a or not b or not a.isdisjoint(b) and (COMIC_GENRE in a) == (COMIC_GENRE in b)
+
+
 def related_reason(data, candidate, authors, weight, mine):
     """Por qué se recomienda, visible para el lector (SEO P1, 08/12): mismo autor o la categoría compartida más rara.
 
@@ -5204,6 +5230,7 @@ def related_reason(data, candidate, authors, weight, mine):
     return f"Comparte «{best['nombre']}»"
 
 
+COMIC_GENRE = coherencia_clasificacion.COMIC
 RELATED_LIMIT = 6        # huecos del carrusel
 RELATED_RECIPROCAL = 5   # huecos como maximo que un libro cede a otros que lo tienen entre sus afines (de los 6)
 RELATED_WEAK = 2         # solo se refuerza a libros con 2 entrantes o menos
@@ -5243,15 +5270,16 @@ def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, w
     """Las RELATED_HEAD primeras filas del orden de _related_base, con la puntuación compartida entre libros.
 
     Dentro del pool, la puntuación de un candidato ajeno y el filtro de público y edad solo dependen de (categorías
-    buscadas, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
+    buscadas, formato real, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
     separado era la fase dominante del build (941 s de 1.540 en local). Se guarda por clave el principio del orden
     ajeno; los libros del mismo autor (siempre delante) se puntúan aparte con las mismas sumas en el mismo orden, así
     que salen los mismos floats. None si las filas guardadas no bastan: entonces se calcula como siempre."""
     books_,ties,order=pool['books'],pool['ties'],sorted(wanted)
-    key=(frozenset(wanted),own_public,age)
+    mine=formato_real(book,wanted&pool['genre_ids'])
+    key=(frozenset(wanted),frozenset(mine),own_public,age)
     rows=shared.get(key)
     if rows is None:
-        publics,ages=pool['publics'],pool['ages']
+        publics,ages,genres=pool['publics'],pool['ages'],pool['genres']
         score={}
         for c in order:
             w=weight[c]
@@ -5261,7 +5289,7 @@ def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, w
         for n,s in score.items():
             cid=books_[n]['id']
             other,other_age=publics[cid],ages[cid]
-            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4) or not related_fit(mine,genres[cid]):
                 continue
             ranked.append((0,-round(s,9),ties[n],n))
         rows=shared[key]=(heapq.nsmallest(RELATED_SHARED_TOP,ranked),len(ranked)>RELATED_SHARED_TOP)
@@ -5345,7 +5373,7 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
     for name in authors:
         near.update(pool['by_author'].get(name,()))
     ranked=[]
-    books_,publics,ages,ties=pool['books'],pool['publics'],pool['ages'],pool['ties']
+    books_,publics,ages,ties,genres,mine=pool['books'],pool['publics'],pool['ages'],pool['ties'],pool['genres'],formato_real(book,wanted&pool['genre_ids'])
     for n in near:
         candidate=books_[n]
         if candidate['id']==book['id']:
@@ -5353,7 +5381,7 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
         same_author=not authors.isdisjoint(candidate['autores'])
         if not same_author:
             other,other_age=publics[candidate['id']],ages[candidate['id']]
-            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4):
+            if (own_public and other and own_public!=other) or (age is not None and other_age is not None and abs(age-other_age)>4) or not related_fit(mine,genres[candidate['id']]):
                 continue
         # Clave de orden ya montada: (autor propio primero, más puntuación, título, id), como la key de antes.
         ranked.append((-same_author,-round(score.get(n,0),9),ties[n],n))
@@ -5398,7 +5426,7 @@ def series_key(b):
 
 def _reinforce_ok(pool, host, weak, hb, wb):
     """Un libro flojo solo entra en el carrusel de otro si encajan: mismo publico (infantil nunca se mezcla, ni con
-    \"sin dato\"), edades a menos de 5 anios, 2 categorias comunes o mismo autor, y no son tomos de una misma serie."""
+    \"sin dato\"), edades a menos de 5 anios, 2 categorias comunes o mismo autor, un genero comun (related_fit), y no son tomos de una misma serie."""
     if set(hb['autores']) & set(wb['autores']):
         return True
     ph, pw = pool['publics'][host], pool['publics'][weak]
@@ -5407,7 +5435,7 @@ def _reinforce_ok(pool, host, weak, hb, wb):
     ah, aw = pool['ages'][host], pool['ages'][weak]
     if ah is not None and aw is not None and abs(ah - aw) > 4:
         return False
-    return len(pool['cats'][host] & pool['cats'][weak]) >= 2
+    return len(pool['cats'][host] & pool['cats'][weak]) >= 2 and related_fit(pool['genres'][host], pool['genres'][weak])
 
 
 def related_reciprocal(data, pool):
@@ -5566,8 +5594,12 @@ def book_carousels(data, book):
         rows = related_ranked(data, book, amazon_related(data, book))
         taken.update(related_work(x) for x, _ in rows)
         seen_html, related_html = '', carousel('related-books', 'También te puede interesar', 'Libros relacionados', 'relacionados', rows, full=True) if rows else ''
+    genres = related_pool(data)['genres']
     for p in best_ranks(book)[:3]:
-        sold = fresh([(x, None) for x in bestsellers_by_category(data).get(p['categoria'], [])])[:CAROUSEL_MAX]
+        top = bestsellers_by_category(data).get(p['categoria'], [])
+        if sum(related_fit(genres.get(book['id']), genres.get(x['id'])) for x in top) < CAROUSEL_MIN:
+            continue  # Amazon lo vende en un estante que no es el suyo: un manga en «Diseño y moda»
+        sold = fresh([(x, None) for x in top])[:CAROUSEL_MAX]
         if len(sold) >= CAROUSEL_MIN:
             return seen_html, related_html, carousel('mas-vendidos', 'Los más vendidos en ' + p['categoria'], 'Los más vendidos en ' + p['categoria'], 'más vendidos', sold, full=True)
     return seen_html, related_html, ''
@@ -7652,7 +7684,8 @@ def parecidos_rutas(data):
     def build():
         if not AMAZON_ROUTES_PATH.exists():
             return {}, {}
-        raw = route_ages(json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8')))
+        raw = json.loads(AMAZON_ROUTES_PATH.read_text(encoding='utf-8'))
+        raw = route_ages(coherencia_clasificacion.aplicar(raw, {b['id']: b.get('titulo') or '' for b in data['libros']}))
         edad = (generos_jerarquia.Jerarquia().cfg.get('edad') or {}).get('tipo') or ''
         parsed = []
         for text in raw['rutas']:

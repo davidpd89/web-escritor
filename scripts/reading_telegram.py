@@ -126,12 +126,13 @@ def resolve_groups(channels: list[dict], groups: dict | None) -> list[dict]:
 def from_reading_catalogue(
     path: Path, channels_path: Path, groups: dict | None = None, cover_root: Path | None = None, links: dict | None = None,
     rutas: dict | None = None, today: date | None = None, comunidades: dict | None = None,
-    veredictos: dict | None = None,
+    veredictos: dict | None = None, opiniones: dict | None = None,
 ) -> dict:
     """Adapt the existing catalogue, preserving reviewed Amazon destinations. `links`: {book id: Amazon URL} for
     editions without one (only the labelled preview uses it). `rutas`: data/reading-amazon-rutas.json; con él, cada
     libro lleva las categorías que enseña la web y su canal sale de ellas. `today` activa los avisos.
-    `veredictos`: data/reading-classification-verdicts.json (por defecto, el del propio árbol si está)."""
+    `veredictos`: data/reading-classification-verdicts.json (por defecto, el del propio árbol si está).
+    `opiniones`: data/reading-classification-gpt.json, igual."""
     veredictos = load_verdicts() if veredictos is None else veredictos
     source = catalogue_store.load(path)
     config = json.loads(channels_path.read_text(encoding="utf-8"))
@@ -165,7 +166,7 @@ def from_reading_catalogue(
         categories.setdefault(relation["libro_id"], []).append(relation["categoria_id"])
     # El género escrito en cada mensaje es el de su canal: se decide con los grupos de la web, no con los destinos.
     tematicos = [g for g in (groups or {}).values() if g.get("rutas") and g.get("platform", "telegram") == "telegram"]
-    web = canales_comunidad.rutas_por_libro(rutas, source["libros"], source["libro_categorias"]) if rutas else {}
+    web = canales_comunidad.rutas_por_libro(rutas, source["libros"], source["libro_categorias"], veredictos, opiniones) if rutas else {}
     books, pending, seen = [], [], set()
     for book in source["libros"]:
         published = book.get("fecha_publicacion", "")
