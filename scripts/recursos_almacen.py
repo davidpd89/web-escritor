@@ -11,8 +11,8 @@ El almacén es la memoria permanente (no se poda al publicar):
   'p:<id>': '<isbn>'   ficha de Planeta ya leída (su mapa web no trae el ISBN): cada una se lee una sola vez
 
 Los enlaces rotos se detectan volviendo a la ficha, escalonado (cada 3-5 meses; a los 10 días si el libro es reciente o
-futuro, que es cuando aparece el capítulo): si la ficha ya no enlaza el recurso, se retira. Cortacircuitos: si una
-editorial «pierde» de golpe la mayoría, ha cambiado su web, no sus libros; no se retira nada y la ejecución falla con
+futuro, que es cuando aparece el capítulo): si la ficha ya no enlaza el recurso, o su destino da 404, se retira.
+Cortacircuitos: si una editorial «pierde» en una pasada 20 libros o más y son la mayoría de los revisados, ha cambiado su web, no sus libros; no se retira nada y la ejecución falla con
 aviso.
 """
 from __future__ import annotations
@@ -252,6 +252,13 @@ class Repaso:
             for tipo in nuevos.keys() - {'ficha_editorial'}:
                 self.cuenta[tipo] += 1
 
+    @staticmethod
+    def _vivos(nuevos, pedir):
+        """Sin los recursos cuyo destino ya no está aunque la ficha los siga enlazando. El `/fragmento` de Penguin no se
+        pregunta: responde 200 siempre."""
+        return {t: u for t, u in nuevos.items()
+                if t == 'ficha_editorial' or urlsplit(u).hostname == PENGUIN or not pedir.retirado(u)}
+
     def _visitar(self, libro, urls, pedir):
         isbn, pasajero = libro['isbn13'], False
         for url in urls:
@@ -274,11 +281,11 @@ class Repaso:
                     if de_quien in self.libros and de_quien not in self.almacen:
                         otros = recursos.en_ficha(pagina, final, de_quien)
                         if otros:
-                            self._anotar(de_quien, otros)
+                            self._anotar(de_quien, self._vivos(otros, pedir))
                     continue
             nuevos = recursos.en_ficha(pagina, final, isbn)
             if nuevos:
-                return self._anotar(isbn, nuevos)
+                return self._anotar(isbn, self._vivos(nuevos, pedir))
         if pasajero:
             self.cuenta['errores'] += 1
         else:

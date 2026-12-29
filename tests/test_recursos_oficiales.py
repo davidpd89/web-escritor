@@ -114,6 +114,10 @@ class PaginaRota(unittest.TestCase):
             self.assertEqual(almacen_r.indice_penguin(leer=lambda _: mapa, dormir=lambda _: None)[1], 0)
         self.assertLess(time.perf_counter() - inicio, 10)
 
+    def test_un_enlace_mal_escrito_no_tira_la_ficha(self):
+        malo = '<a href="https://[">x</a>'
+        self.assertEqual(r.en_ficha(malo + penguin(extra=malo), PEN, PEN_ISBN)['fragmento'], PEN + '/fragmento')
+
     def test_el_mapa_de_penguin_no_ofrece_el_ebook(self):
         mapa = ''.join(f'<url><loc>https://{r.PENGUIN}/es/x/{ruta}</loc></url>' for ruta in (
             '1-libro-uno-9788401028168', '2-ebook-nuevo-libro-dos-9788403522213', '3-ebook-tres-9788403523210'))
@@ -130,6 +134,7 @@ class Contrato(unittest.TestCase):
         bueno = r.lista({'ficha_editorial': PEN, 'fragmento': PEN + '/fragmento'}, '2026-12-29')
         self.assertEqual(r.errores(bueno), [])
         for cambio in ({'url': 'http://www.penguinlibros.com/a'}, {'url': 'https://copia-pirata.com/a.pdf'}, {'tipo': 'otro'},
+                       {'tipo': ['fragmento']}, {'tipo': {}},
                        {'ambito': 'obra'}, {'fuente_url': 'https://blog.com/x'}, {'fecha_verificacion': 'ayer'}, {'nota': 'x'}):
             self.assertTrue(r.errores([bueno[0], {**bueno[1], **cambio}]), cambio)
         self.assertTrue(r.errores([bueno[0], bueno[0]]))
@@ -148,7 +153,14 @@ class Entrevistas(unittest.TestCase):
         self.assertTrue(self.hay('Los nombres propios', 'Entrevista a Marta Jiménez sobre la novela Los nombres propios | Zenda'))
         self.assertTrue(self.hay('Mantequilla', 'Entrevista con Asako Yuzuki sobre su libro Mantequilla'))
 
+        self.assertTrue(self.hay('El camino', 'Entrevista a Miguel Delibes sobre «El camino», su tercera novela'))
+
+    def test_la_fuente_comun_de_dos_coautores_sale_una_vez(self):
+        fuente = {'titulo': 'Entrevista sobre Yo, Julia', 'url': 'https://www.revista.es/e'}
+        self.assertEqual(r.entrevistas({'titulo': 'Yo, Julia'}, [fuente, dict(fuente)]), [fuente])
+
     def test_lo_que_no_lo_es(self):
+        self.assertFalse(self.hay('El camino', 'Entrevista sobre El camino de los reyes'))
         self.assertFalse(self.hay('Conversaciones con mi gato', 'Conversaciones con mi gato'))
         self.assertFalse(self.hay('Poemas', 'Entrevista sobre poemas y canciones'))
         self.assertFalse(self.hay('Otro libro suyo', 'Entrevista a Santiago Posteguillo sobre Yo, Julia'))
@@ -160,7 +172,7 @@ def libro(isbn, titulo='Cómo hacer las cosas bien', editorial='Conecta', fecha=
     return {'isbn13': isbn, 'titulo': titulo, 'editorial': editorial, 'fecha_publicacion': fecha, 'estado': 'publicado', **mas}
 
 
-def pasada(libros, almacen, paginas, indices, hoy=HOY):
+def pasada(libros, almacen, paginas, indices, hoy=HOY, retirados=()):
     """Una pasada con webs de mentira; `paginas[url]` es HTML, None (fallo) o una excepción."""
     leidas, guardados = [], []
 
@@ -170,6 +182,7 @@ def pasada(libros, almacen, paginas, indices, hoy=HOY):
         if isinstance(valor, Exception):
             raise valor
         return None if valor is None else ((url, valor) if valor else ('', ''))
+    pedir.retirado = lambda url: url in retirados
     cuenta, avisos = almacen_r.recoger({'libros': libros}, almacen, hoy, pedir=lambda: pedir, segundos=1000, indices=indices,
                                        guardar=lambda a, c: guardados.append(json.loads(json.dumps(a))))
     return leidas, cuenta, avisos, guardados
@@ -229,6 +242,15 @@ class Recogida(unittest.TestCase):
         self.assertTrue(almacen[PEN_ISBN]['caida'])
         almacen_r.aplicar({'libros': [b]}, almacen)
         self.assertNotIn('recursos_oficiales', b)
+
+    def test_destino_roto_se_retira_aunque_la_ficha_lo_enlace(self):
+        fragmento = 'https://www.planetadelibros.com/libros-primeros-capitulos/ninos-ancestrales/458553'
+        b = libro(PLA_ISBN, 'Niños ancestrales', 'Editorial Planeta')
+        for retirados, quedan in (((), ['ficha_editorial', 'fragmento']), ((fragmento,), ['ficha_editorial'])):
+            almacen = {PLA_ISBN: {'ficha_editorial': PLA, 'fragmento': fragmento, 'mirado': '2026-01-01', 'hasta': '2026-02-01'}}
+            pasada([b], almacen, {PLA: planeta(cuerpo=capitulo())}, {r.PLANETA: lambda: (lambda _b: [], 1)}, retirados=retirados)
+            almacen_r.aplicar({'libros': [b]}, almacen)
+            self.assertEqual([x['tipo'] for x in b['recursos_oficiales']], quedan)
 
     def _muchos(self, n):
         urls = {str(9788400000000 + i): f'https://www.penguinlibros.com/es/x/{i}-libro-t-{9788400000000 + i}' for i in range(n)}

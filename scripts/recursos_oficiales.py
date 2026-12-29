@@ -56,7 +56,7 @@ def errores(recursos):
             fallos.append('campos desconocidos o ausentes')
             continue
         tipo = r['tipo']
-        if tipo not in TIPOS:
+        if not isinstance(tipo, str) or tipo not in TIPOS:
             fallos.append(f'tipo desconocido: {tipo}')
             continue
         ambito, dominios = TIPOS[tipo]
@@ -111,7 +111,10 @@ def _enlaces(pagina, base):
     for m in ENLACE.finditer(pagina):
         a = _atributos(m.group(1))
         if a.get('href') and 'pointer-events:none' not in a.get('style', '').replace(' ', '') and a.get('aria-disabled') != 'true':
-            url = urljoin(base, a['href'].strip()).replace(' ', '%20')  # Planeta nombra ficheros con espacios
+            try:
+                url = urljoin(base, a['href'].strip()).replace(' ', '%20')  # Planeta nombra ficheros con espacios
+            except ValueError:  # «https://[»: un enlace mal escrito no invalida los demás de la página
+                continue
             if _https(url):
                 yield a.get('class', ''), url, _texto(m.group(2))
 
@@ -203,21 +206,23 @@ def entrevistas(libro, fuentes):
     """De las fuentes ya documentadas del autor, las que son una entrevista «sobre <este libro>».
 
     El título de la fuente tiene que nombrar el libro entero justo detrás de «sobre»: que la entrevista lo cite de
-    paso, o que el libro se llame «Conversaciones con…», no basta. Un título de una palabra ha de cerrar la frase."""
+    paso, o que el libro se llame «Conversaciones con…», no basta. Detrás del título solo puede acabar la frase o venir
+    un signo («El camino» no es «El camino de los reyes»); si es de una palabra, solo acabar."""
     titulo = re.sub(r'\([^)]*\)', ' ', libro.get('titulo') or '')
     completo, corto = normalize_text(titulo), normalize_text(titulo.split(':')[0])
     titulos = {t for t in (completo, corto if len(corto.split()) >= 3 else '') if t}
-    halladas = []
+    halladas = {}  # por dirección: dos coautores suelen compartir la misma fuente
     for f in fuentes or []:
         partes = _https(f.get('url'))
         rotulo = f.get('titulo') or ''
         if not partes or NO_ENTREVISTA.search(partes.hostname) or not re.search(r'\bentrevistas?\b', normalize_text(rotulo)):
             continue
-        frases = [normalize_text(x) for x in re.split(r'\s[|–—·-]\s|[|(]', rotulo)]
+        trozos = re.split(r'\s[|–—·-]\s|[|(]', rotulo)
+        frases = [normalize_text(x) for x in trozos]
+        hasta_signo = frases + [normalize_text(x[:m.start()]) for x in trozos for m in re.finditer(r'[,.:;»”"?!]', x)]
         for t in titulos:
-            patron = re.compile(r'\bsobre (?:(?:la|el|su)(?: \w+)? (?:novela|libro) )?' + re.escape(t)
-                                + (r'\b' if len(t.split()) > 1 else '$'))
-            if any(patron.search(x) for x in frases):
-                halladas.append({'titulo': rotulo, 'url': f['url']})
+            patron = re.compile(r'\bsobre (?:(?:la|el|su)(?: \w+)? (?:novela|libro) )?' + re.escape(t) + '$')
+            if any(patron.search(x) for x in (hasta_signo if len(t.split()) > 1 else frases)):
+                halladas.setdefault(f['url'], {'titulo': rotulo, 'url': f['url']})
                 break
-    return halladas
+    return list(halladas.values())
