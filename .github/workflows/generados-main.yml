@@ -28,7 +28,7 @@ jobs:
   construir:
     name: Construir y guardar los generados
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v7
         with:
