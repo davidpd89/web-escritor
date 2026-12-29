@@ -41,6 +41,17 @@ def test_una_pagina_que_no_parece_ficha_se_indexa_entera():
     assert cargar('build-pagefind-index').documento_minimo(pagina) is pagina
 
 
+def test_de_un_listado_solo_se_indexa_su_encabezado_y_descripcion():
+    indice = cargar('build-pagefind-index')
+    pagina = ('<html><head><title>Ana: libros</title><meta name="description" content="Libros de Ana."></head>'
+              '<body><main><h1>Ana</h1><ul><li>Un libro ajeno</li></ul></main></body></html>')
+    reducida = indice.documento_listado(pagina)
+    assert 'Ana: libros' in reducida and '<h1>Ana</h1>' in reducida and 'Libros de Ana.' in reducida
+    assert 'ajeno' not in reducida
+    sin_descripcion = pagina.replace('name="description"', 'name="otra"')
+    assert indice.documento_listado(sin_descripcion) is sin_descripcion
+
+
 def test_el_generador_sigue_usando_las_clases_que_lee_el_indexador():
     generador = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
     for clase in ('catalogue-author', 'catalogue-tags', 'catalogue-synopsis', 'catalogue-edition-data', 'catalogue-grid'):
