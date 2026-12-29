@@ -57,7 +57,7 @@ spec.loader.exec_module(author_photos)
 # (fichas HTML, pagefind, mapas, registro) se reconstruye con el código actual y nunca se arrastra.
 SOURCE_PATHS = ('data/reading-catalogue.json', 'data/reading-catalogue', 'assets/reading-market.json', 'data/reading-authors.json',
                 'data/reading-publishers.json', 'data/reading-intake-state.json', 'data/reading-quarantine.json', 'data/reading-covers-store.json', 'assets/reading-covers', 'assets/reading-audio',
-                'data/reading-authors-wikidata.json', 'data/reading-author-links.json', 'data/reading-works.json', 'data/reading-audiolibros.json')
+                'data/reading-authors-wikidata.json', 'data/reading-premios.json', 'data/reading-author-links.json', 'data/reading-works.json', 'data/reading-audiolibros.json')
 
 
 def command(*args):
@@ -1116,7 +1116,7 @@ SINOPSIS_ENSAYO = 5
 SINOPSIS_MINIMO = 10 * 60           # una publicación previa no consume también todo el tiempo de esta fase
 
 
-AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-author-links.json')
+AUTORES_DATOS = ('data/reading-authors.json', 'data/reading-authors-wikidata.json', 'data/reading-premios.json', 'data/reading-author-links.json')
 # La fase va la última y precios agota el plazo antes: del 08/12 al 11/12 salió «plazo agotado tras 0/2627» y ningún
 # autor nuevo tuvo foto. Tiene siempre este rato, aunque el plazo común ya haya vencido: sobra para las altas de un día.
 AUTORES_MINIMO = 10 * 60
@@ -2019,7 +2019,7 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     # Un contrato de datos que nombra libros (p. ej. una sinopsis que empieza gritando) los aparta y se reconstruye;
     # si un fallo no nombra ningún libro, o vuelve a señalar los mismos, es una regla rota y la carga para (10/11).
     # La cuarentena solo existe si alguna vez apartó un libro: git add falla con una ruta que no existe.
-    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-author-retirements.json', 'data/reading-authors-wikidata.json', 'data/reading-author-texts', 'data/reading-publishers.json', 'data/reading-intake-state.json',
+    staged = ('assets/page-order.generated.js', 'assets/reading-market.json', *catalogue_store.add_pathspecs(ROOT), 'data/reading-authors.json', 'data/reading-author-retirements.json', 'data/reading-authors-wikidata.json', 'data/reading-premios.json', 'data/reading-author-texts', 'data/reading-publishers.json', 'data/reading-intake-state.json',
               'data/reading-quarantine.json', 'data/reading-works.json', 'data/content-registry.json', 'assets/reading-covers', 'assets/reading-audio', 'recomendaciones', 'editoriales', 'editoriales-sitemap.xml', 'mapa-del-sitio/index.html')
     # Register new routes before builders that deliberately consume git ls-files.
     def registrar(_root):
