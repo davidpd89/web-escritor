@@ -436,11 +436,23 @@ class Workflows(unittest.TestCase):
         c = {'workflow': 'radar.yml', 'max_horas': 30}
         self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: T - dt.timedelta(hours=37))[0])
         self.assertTrue(pulso.chequear_workflow(c, T, lambda *_: T - dt.timedelta(hours=2))[0])
-        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None)[0])
+        viejo = lambda *_: T - dt.timedelta(days=40)  # noqa: E731
+        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None, creado=viejo)[0])
 
         def caido(*_):
             raise RuntimeError('HTTP 502')
         self.assertIsNone(pulso.chequear_workflow(c, T, caido)[0])
+
+    def test_workflow_recien_anadido_sin_exito_no_avisa(self):
+        # 30/12: «recursos oficiales» avisó «ningún run con éxito» con su primer run aún en curso.
+        c = {'workflow': 'reading-recursos.yml', 'max_horas': 30}
+        nuevo = lambda *_: T - dt.timedelta(hours=3)  # noqa: E731
+        self.assertTrue(pulso.chequear_workflow(c, T, lambda *_: None, creado=nuevo)[0])
+        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None, creado=lambda *_: T - dt.timedelta(hours=31))[0])
+
+        def sin_fecha(*_):
+            raise RuntimeError('HTTP 404')
+        self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None, creado=sin_fecha)[0])
 
     def test_envio_diario_avisa_si_pasada_la_hora_no_hay_exito_hoy(self):
         """Con desde_hora, sin éxito hoy en Madrid y pasada la hora, el pulso avisa."""
