@@ -67,6 +67,25 @@ class FichaEditorial(unittest.TestCase):
         for cuerpo in (capitulo(estilo='style="opacity:0.5;pointer-events:none"'), capitulo('999')):
             self.assertEqual(r.en_ficha(planeta(cuerpo=cuerpo), PLA, PLA_ISBN), {'ficha_editorial': PLA})
 
+    def test_planeta_el_fragmento_puede_ser_un_pdf_suyo(self):
+        archivos = 'https://proassetspdlcom.cdnstatics2.com/usuaris/libros_contenido/arxius/69/'
+
+        def boton(url, texto='Leer fragmento', estilo=''):
+            return f'<a class="b_buttonPrimary" {estilo} href="{url}"><span class="sr-only">{texto} Entre dos siglos</span>{texto}</a>'
+
+        def fragmento(cuerpo):
+            return r.en_ficha(planeta(cuerpo=cuerpo), PLA, PLA_ISBN).get('fragmento')
+
+        con_espacios = archivos + '1_TPC_Entre dos siglos.pdf'
+        esperado = archivos + '1_TPC_Entre%20dos%20siglos.pdf'
+        # La misma dirección suele repetirse en «Descargas» con el nombre del fichero.
+        self.assertEqual(fragmento(boton(con_espacios) + descarga('TPC_Entre dos siglos.pdf', con_espacios)), esperado)
+        self.assertEqual(r.errores(r.lista({'ficha_editorial': PLA, 'fragmento': esperado}, '2026-12-29')), [])
+        for cuerpo in (boton(con_espacios, estilo='style="pointer-events:none"'), boton(archivos + '1_portada.jpg'),
+                       boton('https://otra.com/a.pdf'), boton(con_espacios, 'Dosier de prensa'),
+                       boton(con_espacios) + boton(archivos + '2_Otro.pdf'), descarga('Fragmento', con_espacios)):
+            self.assertIsNone(fragmento(cuerpo), cuerpo)
+
     def test_planeta_descargas_solo_las_guias(self):
         for texto in ('Dosier de prensa - La enfermera', 'Descargar', 'Bases legales', 'Guía de viaje', 'Primer capítulo'):
             self.assertNotIn('guia_lectura', r.en_ficha(planeta(cuerpo=descarga(texto)), PLA, PLA_ISBN), texto)

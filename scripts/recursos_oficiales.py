@@ -25,7 +25,7 @@ FICHAS = (PENGUIN, PLANETA, MILKYWAY)
 # tipo -> (ámbito, dominios donde puede estar). Añadir una editorial = su lector, su dominio aquí y una prueba.
 TIPOS = {
     'ficha_editorial': ('edicion', FICHAS),
-    'fragmento': ('edicion', (PENGUIN, PLANETA)),
+    'fragmento': ('edicion', (PENGUIN, PLANETA, PLANETA_ARCHIVOS)),
     'avance_obra': ('obra', (MILKYWAY_AVANCES,)),
     'guia_lectura': ('obra', (PLANETA, PLANETA_ARCHIVOS)),
 }
@@ -110,7 +110,7 @@ def _enlaces(pagina, base):
     for m in ENLACE.finditer(pagina):
         a = _atributos(m.group(1))
         if a.get('href') and 'pointer-events:none' not in a.get('style', '').replace(' ', '') and a.get('aria-disabled') != 'true':
-            url = urljoin(base, a['href'])
+            url = urljoin(base, a['href'].strip()).replace(' ', '%20')  # Planeta nombra ficheros con espacios
             if _https(url):
                 yield a.get('class', ''), url, _texto(m.group(2))
 
@@ -135,8 +135,12 @@ def _de_penguin(pagina, isbn):
 
 def isbn_de_planeta(pagina):
     """El ISBN de la ficha técnica (no el de los libros recomendados de la misma página); '' si no lo declara."""
-    from reading_planeta_source import _ficha  # aquí dentro: ese módulo usa este en la carga
-    return isbn13(_ficha(pagina).get('isbn', '')) or ''
+    # Leído aquí y no con reading_planeta_source: el constructor importa este módulo y arrastraría los lectores de la carga.
+    tabla = pagina.partition('fichaTecnicaTablesWrapper')[2][:20000].split('</section>')[0]
+    for rotulo, valor in re.findall(r'<th[^>]*>(.*?)</th>\s*<td[^>]*>(.*?)</td>', tabla, re.S):
+        if _texto(rotulo) == 'isbn':
+            return isbn13(_texto(valor)) or ''
+    return ''
 
 
 def _de_planeta(pagina, isbn):
@@ -146,12 +150,18 @@ def _de_planeta(pagina, isbn):
         return None
     hallados = {'ficha_editorial': ficha}
     capitulo = re.compile(r'/libros-primeros-capitulos/[a-z0-9-]+/' + producto.group(1) + '/?')
+    fragmentos = set()
     for clases, url, texto in _enlaces(pagina, ficha):
         partes = urlsplit(url)
-        if partes.hostname == PLANETA and capitulo.fullmatch(partes.path) and 'leer fragmento' in texto:
-            hallados.setdefault('fragmento', url)
+        # El botón «Leer fragmento» lleva al lector de la web o, en muchos libros, a un PDF de la propia editorial.
+        if texto.startswith('leer fragmento') and (
+                partes.hostname == PLANETA and capitulo.fullmatch(partes.path)
+                or partes.hostname == PLANETA_ARCHIVOS and re.fullmatch(r'/usuaris/libros_contenido/.+\.pdf', partes.path, re.I)):
+            fragmentos.add(url)
         elif 'descargas__link' in clases and partes.hostname in TIPOS['guia_lectura'][1] and GUIA.search(texto):
             hallados.setdefault('guia_lectura', url)
+    if len(fragmentos) == 1:  # con dos distintos, alguno sería de otro libro
+        hallados['fragmento'] = fragmentos.pop()
     return hallados
 
 
