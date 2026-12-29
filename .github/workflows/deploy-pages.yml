@@ -221,15 +221,36 @@ jobs:
       - name: Stop Pages from Jekyll-processing the artifact
         run: touch .preview-dist/.nojekyll
 
-      - name: Configure Pages
-        # Con Workers primario Pages es respaldo: un fallo de su API no puede impedir la publicación en Workers.
-        continue-on-error: ${{ steps.plan.outputs.primario == 'true' }}
-        uses: actions/configure-pages@v6
+      # 29/12: el sitio pesa 6,5 GB y GitHub Pages admite 1 GB, así que Pages ya no publicaba; su paquete solo servía
+      # para pasar el sitio a `deploy` e `indexnow`, y escribía en disco un tar sin comprimir de otros 6,5 GB. Ahora
+      # viaja comprimido. Mismas exclusiones que upload-pages-artifact (ocultos fuera).
+      - name: Empaquetar el sitio
+        timeout-minutes: 15
+        shell: bash
+        run: |
+          set -euo pipefail
+          tar -I 'zstd -T0 -3' --dereference --hard-dereference --exclude='.[^/]*' \
+            -cf "$RUNNER_TEMP/sitio.tar.zst" -C .preview-dist .
+          ls -l "$RUNNER_TEMP/sitio.tar.zst"; df -h /
 
       - name: Upload artifact
-        # Sin continue-on-error ni con Workers primario: el job `deploy` reparte este mismo artefacto; si faltara,
-        # Workers no tendría qué publicar (r26 T05). La subida no usa la API de Pages, solo el almacén de artefactos.
-        # Hoy tarda 11-16 s; el límite de empaquetado de Pages es 10 min. Si se acerca, falla aquí y no a medias.
+        # Sin continue-on-error: `deploy` reparte este mismo paquete; si faltara, Workers no tendría qué publicar.
+        timeout-minutes: 10
+        uses: actions/upload-artifact@v7
+        with:
+          name: sitio-publicado
+          path: ${{ runner.temp }}/sitio.tar.zst
+          compression-level: 0
+          if-no-files-found: error
+          retention-days: 2
+
+      # Solo si Pages vuelve a ser el alojamiento principal (config/workers-reparto.json).
+      - name: Configure Pages
+        if: steps.plan.outputs.primario != 'true'
+        uses: actions/configure-pages@v6
+
+      - name: Upload Pages artifact
+        if: steps.plan.outputs.primario != 'true'
         timeout-minutes: 8
         uses: actions/upload-pages-artifact@v5
         with:
@@ -337,8 +358,8 @@ jobs:
       - name: Download built artifact
         uses: actions/download-artifact@v8
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/pages-artifact
+          name: sitio-publicado
+          path: ${{ runner.temp }}/sitio
 
       - name: Download content registry
         uses: actions/download-artifact@v8
@@ -351,7 +372,8 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p .preview-dist
-          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C .preview-dist
+          tar -I zstd -xf "$RUNNER_TEMP/sitio/sitio.tar.zst" -C .preview-dist
+          rm "$RUNNER_TEMP/sitio/sitio.tar.zst"
 
       # 23/12 (.ci/optimizar-actions-2026-12-23.md): «antes» = el artefacto del último despliegue en verde
       # (scripts/indexnow_anterior.py). Reconstruir la web de BEFORE_SHA costaba 13-23 min por despliegue (~300 min de
@@ -444,7 +466,7 @@ jobs:
     timeout-minutes: 50
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || 'https://davidportodiaz.com/' }}
     steps:
       # La publicación y la verificación van en este job: el grupo pages-deploy solo cubre `deploy` y, en un job
       # aparte, otro despliegue podía publicar un SHA más nuevo antes de verificar este (#1391). Vale igual para
@@ -477,13 +499,13 @@ jobs:
         with:
           node-version: '22'
 
-      # Workers primario: se publica el mismo artefacto que Pages (github-pages) repartido por Workers.
+      # Workers primario: se publica el paquete del build repartido por Workers.
       - name: Download built artifact for Workers
         if: needs.build.outputs.primario == 'true'
         uses: actions/download-artifact@v8
         with:
-          name: github-pages
-          path: ${{ runner.temp }}/pages-artifact
+          name: sitio-publicado
+          path: ${{ runner.temp }}/sitio
 
       - name: Split artifact for Cloudflare Workers
         if: needs.build.outputs.primario == 'true'
@@ -491,7 +513,8 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/dist"
-          tar -xf "$RUNNER_TEMP/pages-artifact/artifact.tar" -C "$RUNNER_TEMP/dist"
+          tar -I zstd -xf "$RUNNER_TEMP/sitio/sitio.tar.zst" -C "$RUNNER_TEMP/dist"
+          rm "$RUNNER_TEMP/sitio/sitio.tar.zst"
           python3 scripts/reparto_workers.py repartir --dist "$RUNNER_TEMP/dist" --out "$RUNNER_TEMP/workers"
 
       - name: Deploy split artifact to Cloudflare Workers (production)
@@ -514,8 +537,7 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
-        # Con Workers primario Pages es respaldo: si pasa de 1 GB falla aquí sin frenar el humo del dominio.
-        continue-on-error: ${{ needs.build.outputs.primario == 'true' }}
+        if: needs.build.outputs.primario != 'true'
         uses: actions/deploy-pages@v5
 
       - name: Smoke test exact public production release
