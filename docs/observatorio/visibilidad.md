@@ -37,7 +37,7 @@ observación puntual, no un indicador.
 | Cloudflare y GoatCounter | Tarea de Windows `WEB_Visibilidad`, cada 12 horas | Sus credenciales viven en el equipo |
 | Acceso de los bots | El mismo workflow, con `robots_politica.py --produccion` | robots.txt servido y respuesta a cada user-agent |
 
-Cada pasada rellena solo las semanas que falten. La tarea se instala con `scripts/install-visibilidad-task.ps1` y su
+Cada pasada rellena solo las semanas que falten o quedaran a medias; `recoger --rehacer` vuelve a medir las ya guardadas. La tarea se instala con `scripts/install-visibilidad-task.ps1` y su
 registro queda en `%LOCALAPPDATA%\web-escritor\visibilidad\visibilidad.log`. Si una fuente deja de llegar, el informe
 lo dice en «Qué mirar esta semana».
 

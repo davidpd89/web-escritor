@@ -9,13 +9,15 @@ Cinco hechos distintos que no se suman ni se convierten en una puntuación:
 - recomendación: que el asistente aconseje un libro del autor. Ninguna fuente lo mide: no se estima.
 
 Semanas cerradas de sábado a viernes: el lunes el viernes ya es definitivo en Search Console y las ventanas no se
-solapan. Cada fuente rellena las semanas que le falten, así que una ejecución perdida se recupera sola mientras la
+solapan. Cada fuente corta el día en su zona: Madrid (GoatCounter), UTC (Cloudflare), Pacífico (Search Console).
+Cada fuente rellena las semanas que le falten, así que una ejecución perdida se recupera sola mientras la
 fuente conserve el dato (Cloudflare, 31 días; Search Console, 16 meses).
 
 El histórico es `visibilidad.json` en la rama `catalogo-estado`. El repo es público: solo agregados y rutas, nunca
 consultas. Solo biblioteca estándar.
 
   python scripts/visibilidad.py recoger --fuentes gsc,cloudflare,goatcounter [--semanas 4]
+  python scripts/visibilidad.py recoger --fuentes goatcounter --rehacer   # vuelve a medir lo ya guardado
   python scripts/visibilidad.py recoger --fuentes gsc --parcial p.json   # y después: fundir p.json
   python scripts/visibilidad.py importar-bing citas.csv --desde 2026-10-01 --hasta 2026-12-28
   python scripts/visibilidad.py informe [--salida informe.md]
@@ -26,6 +28,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import http.client
 import io
 import json
 import os
@@ -35,6 +38,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalogo_estado  # noqa: E402
@@ -44,11 +48,13 @@ import robots_politica  # noqa: E402
 FICHERO = 'visibilidad.json'
 ZONA = 'davidportodiaz.com'
 GRAPHQL = 'https://api.cloudflare.com/client/v4/graphql'
+MADRID = ZoneInfo('Europe/Madrid')   # zona horaria configurada en GoatCounter
 GOAT = 'https://davidportodiaz.goatcounter.com/api/v0/'
 IA_DESDE = dt.date(2026, 5, 18)      # primer día con datos del alcance generativeAi
 CF_DIAS = 30                         # Cloudflare conserva 31 días en el plan gratuito
 RETRASO = {'gsc': 3, 'cloudflare': 1, 'goatcounter': 1}
 TOPE_PAGINAS = 15
+COBERTURA_MINIMA = 0.9               # con menos, una caída por tipo puede ser de filas que Google no devolvió
 
 ASISTENTES = {
     'ChatGPT': ('chatgpt.com', 'chat.openai.com'), 'Gemini': ('gemini.google.com',),
@@ -91,7 +97,7 @@ def pedir(url, token, cuerpo=None, intentos=4, dormir=time.sleep):
         except urllib.error.HTTPError as e:
             if intento == intentos or (e.code != 429 and e.code < 500):
                 raise SinDatos(f'HTTP {e.code} en {urllib.parse.urlsplit(url).netloc}') from e
-        except (OSError, ValueError) as e:
+        except (OSError, ValueError, http.client.HTTPException) as e:
             if intento == intentos:
                 raise SinDatos(f'{type(e).__name__} en {urllib.parse.urlsplit(url).netloc}') from e
         dormir(2 ** intento)
@@ -131,11 +137,19 @@ def leer_gsc(a, b):
     token = os.environ.get('GSC_TOKEN', '').strip()
     if not token:
         raise SinDatos('falta GSC_TOKEN')
-    try:
-        out = {'web': _bloque_gsc(token, a.isoformat(), b.isoformat(), None)}
-        out['ia'] = _bloque_gsc(token, a.isoformat(), b.isoformat(), 'generativeAi') if a >= IA_DESDE else None
-    except urllib.error.HTTPError as e:
-        raise SinDatos(f'Search Console respondió {e.code}') from e
+    def bloque(alcance):
+        try:
+            return _bloque_gsc(token, a.isoformat(), b.isoformat(), alcance)
+        except urllib.error.HTTPError as e:
+            raise SinDatos(f'Search Console respondió {e.code}') from e
+        except (OSError, ValueError, http.client.HTTPException) as e:
+            raise SinDatos(f'{type(e).__name__} en Search Console') from e
+    out = {'web': bloque(None), 'ia': None}
+    if a >= IA_DESDE:
+        try:
+            out['ia'] = bloque('generativeAi')
+        except SinDatos as e:
+            out['pendiente'] = f'funciones de IA: {e}'  # se guarda la web y la semana se vuelve a pedir
     return out
 
 
@@ -245,6 +259,14 @@ def _paginado(ruta, token, pedir_, dormir):
             return filas
 
 
+def _rango_goat(a, b):
+    """De las 00:00 del primer día a las 23:59:59 del último, hora de Madrid. Con solo la fecha, GoatCounter toma la
+    medianoche UTC como fin y pierde el último día (29/12/2026: 20 visitas de 416)."""
+    def utc(dia, hora):
+        return dt.datetime.combine(dia, hora, MADRID).astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    return urllib.parse.urlencode({'start': utc(a, dt.time()), 'end': utc(b, dt.time(23, 59, 59))})
+
+
 def leer_goatcounter(a, b, pedir_=pedir, dormir=time.sleep):
     token = os.environ.get('GOATCOUNTER_TOKEN')
     if not token:
@@ -252,7 +274,7 @@ def leer_goatcounter(a, b, pedir_=pedir, dormir=time.sleep):
         token = pulso._env_local('GOATCOUNTER_TOKEN')
     if not token:
         raise SinDatos('sin GOATCOUNTER_TOKEN')
-    rango = f'start={a}&end={b}'
+    rango = _rango_goat(a, b)
     total = pedir_(f'{GOAT}stats/total?{rango}', token)
     refs = _paginado(f'stats/toprefs?{rango}', token, pedir_, dormir)
     out = {'total': int(total.get('total') or 0) - int(total.get('total_events') or 0),
@@ -362,13 +384,14 @@ def guardar(nuevo, archivo=None):
 LECTORES = {'gsc': leer_gsc, 'cloudflare': leer_cloudflare, 'goatcounter': leer_goatcounter}
 
 
-def recoger(historico, fuentes, n, hoy, lectores=None):
-    """(nuevo, fallos): solo lo que falta. Un fallo de una fuente no impide guardar las demás."""
+def recoger(historico, fuentes, n, hoy, lectores=None, rehacer=False):
+    """(nuevo, fallos): solo lo que falta o quedó a medias (`pendiente`); con `rehacer`, todo. Un fallo de una fuente no impide guardar las demás."""
     lectores = lectores or LECTORES
     nuevo, fallos = {'semanas': {}}, []
     for fuente in fuentes:
         for a, b in semanas_cerradas(hoy, n, RETRASO[fuente]):
-            if fuente in historico['semanas'].get(a.isoformat(), {}):
+            previo = historico['semanas'].get(a.isoformat(), {}).get(fuente)
+            if previo is not None and not rehacer and not previo.get('pendiente'):
                 continue
             if fuente == 'cloudflare' and a < hoy - dt.timedelta(days=CF_DIAS):
                 break
@@ -377,6 +400,8 @@ def recoger(historico, fuentes, n, hoy, lectores=None):
             except SinDatos as e:
                 fallos.append(f'{fuente} {a}: {e}')
                 break
+            if dato.get('pendiente'):
+                fallos.append(f'{fuente} {a}: {dato["pendiente"]}')
             dato['capturado'] = hoy.isoformat()
             nuevo['semanas'].setdefault(a.isoformat(), {})[fuente] = dato
             print(f'{fuente} {a} a {b}: guardado', flush=True)
@@ -399,7 +424,7 @@ def foto_del_sitio(inspecciones, urls):
 
 # --- informe -----------------------------------------------------------------------------------------------------
 
-NOMBRES = {'fija': 'portadas y fijas', 'categoria': 'género', 'paginacion': 'paginación', 'articulo': 'artículo',
+NOMBRES = {'fija': 'portadas y fijas', 'categoria': 'género', 'genero': 'género (URL antigua)', 'paginacion': 'paginación', 'articulo': 'artículo',
            'pantalla': 'en pantalla', 'persona': 'otras personas', 'atlas': 'atlas literario'}
 
 
@@ -462,12 +487,22 @@ def avisos(historico):
     s = _ultima(historico, 'gsc')
     if s:
         for bloque, donde in (('web', 'Google'), ('ia', 'las funciones de IA de Google')):
-            for tipo, f in (_get(historico['semanas'], s, 'gsc', bloque, 'tipos') or {}).items():
+            d = _get(historico['semanas'], s, 'gsc', bloque)
+            if not d:
+                continue
+            cobertura = d['cobertura']['impresiones']
+            if cobertura is not None and cobertura < COBERTURA_MINIMA:
+                out.append(f'El reparto por tipo en {donde} solo explica el {_pct(cobertura)} de las impresiones: esta '
+                           'semana no se comparan los tipos.')
+                continue
+            anterior = (dt.date.fromisoformat(s) - dt.timedelta(days=7)).isoformat()
+            tipos = set(d['tipos']) | set(_get(historico['semanas'], anterior, 'gsc', bloque, 'tipos') or {})
+            for tipo in sorted(tipos):
+                ahora = _get(d, 'tipos', tipo, 'impresiones') or 0  # sin filas: el tipo ha desaparecido
                 previas = _anteriores(historico, s, 'gsc', bloque, 'tipos', tipo, 'impresiones')
-                if None not in previas and min(previas) >= 200 and f['impresiones'] < 0.7 * min(previas):
-                    out.append(f'**{NOMBRES.get(tipo, tipo)}**: {_n(f["impresiones"])} impresiones en {donde}, más de '
+                if None not in previas and min(previas) >= 200 and ahora < 0.7 * min(previas):
+                    out.append(f'**{NOMBRES.get(tipo, tipo)}**: {_n(ahora)} impresiones en {donde}, más de '
                                f'un 30 % por debajo de la peor de las 4 semanas anteriores ({_n(min(previas))}).')
-    s = _ultima(historico, 'sitio')
     for tipo, f in sorted((_get(historico['semanas'], s, 'sitio', 'indexacion') or {}).items()) if s else ():
         if f['miradas'] >= 5 and f['indexadas'] / f['miradas'] < 0.5:
             out.append(f'**{NOMBRES.get(tipo, tipo)}**: {f["indexadas"]} de {f["miradas"]} páginas miradas están '
@@ -501,9 +536,8 @@ def _informe_google(h):
             filas.append([f'{nombre}: {campo}', _n(b[campo]), _cambio(b[campo], prev[0]), _cambio(b[campo], _media(prev))])
         filas.append([f'{nombre}: CTR', _pct(b['clics'] / b['impresiones'] if b['impresiones'] else None), '', ''])
     out += _tabla(['Indicador', 'Semana', 'Frente a la anterior', 'Frente a la media de 4'], filas)
-    sitio = _ultima(h, 'sitio')
-    publicadas = _get(h['semanas'], sitio, 'sitio', 'publicadas') or {}
-    indexacion = _get(h['semanas'], sitio, 'sitio', 'indexacion') or {}
+    publicadas = _get(h['semanas'], s, 'sitio', 'publicadas') or {}
+    indexacion = _get(h['semanas'], s, 'sitio', 'indexacion') or {}
     visitas = _get(h['semanas'], s, 'goatcounter', 'tipos_asistentes')
     web, ia = d['web']['tipos'], (d.get('ia') or {}).get('tipos') or {}
     filas = []
@@ -619,14 +653,22 @@ def informe(h, hoy):
     return '\n'.join(out)
 
 
+def _ruta_escritura(texto):
+    ruta = Path(texto).resolve()
+    if not ruta.is_relative_to(Path.cwd().resolve()):
+        raise argparse.ArgumentTypeError(f'debe quedar dentro del directorio de trabajo: {ruta}')
+    return ruta
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument('--archivo', type=Path)
+    ap.add_argument('--archivo', type=_ruta_escritura)
     sub = ap.add_subparsers(dest='orden', required=True)
     r = sub.add_parser('recoger')
     r.add_argument('--fuentes', default='gsc,cloudflare,goatcounter')
     r.add_argument('--semanas', type=int, default=4)
-    r.add_argument('--parcial', type=Path, help='deja lo nuevo en este fichero en vez de guardarlo (job sin escritura)')
+    r.add_argument('--rehacer', action='store_true', help='vuelve a medir y sustituye las semanas ya guardadas')
+    r.add_argument('--parcial', type=_ruta_escritura, help='deja lo nuevo en este fichero en vez de guardarlo (job sin escritura)')
     r.add_argument('--gsc-json', type=Path, help='salida de gsc_rendimiento.py: añade indexación y páginas publicadas')
     g = sub.add_parser('fundir')
     g.add_argument('parcial', type=Path)
@@ -635,7 +677,7 @@ def main(argv=None):
     i.add_argument('--desde', required=True, type=dt.date.fromisoformat)
     i.add_argument('--hasta', required=True, type=dt.date.fromisoformat)
     f = sub.add_parser('informe')
-    f.add_argument('--salida', type=Path)
+    f.add_argument('--salida', type=_ruta_escritura)
     args = ap.parse_args(argv)
     hoy = dt.datetime.now(dt.timezone.utc).date()
     if args.orden == 'informe':
@@ -665,12 +707,16 @@ def main(argv=None):
     fuentes = [x for x in args.fuentes.split(',') if x]
     if set(fuentes) - set(LECTORES):
         ap.error(f'fuentes válidas: {", ".join(LECTORES)}')
-    nuevo, fallos = recoger(leer_historico(args.archivo), fuentes, args.semanas, hoy)
+    nuevo, fallos = recoger(leer_historico(args.archivo), fuentes, args.semanas, hoy, rehacer=args.rehacer)
     if args.gsc_json and args.gsc_json.is_file():
         semana = semanas_cerradas(hoy, 1, RETRASO['gsc'])[0][0].isoformat()
         dato = json.loads(args.gsc_json.read_text(encoding='utf-8'))
-        nuevo['semanas'].setdefault(semana, {})['sitio'] = foto_del_sitio(
-            dato.get('inspecciones') or [], gsc.urls_del_sitemap())
+        try:
+            urls = gsc.urls_del_sitemap()
+        except (OSError, ValueError, SyntaxError, http.client.HTTPException) as e:  # ParseError de XML es SyntaxError
+            urls = []
+            fallos.append(f'sitemap: {type(e).__name__}')
+        nuevo['semanas'].setdefault(semana, {})['sitio'] = foto_del_sitio(dato.get('inspecciones') or [], urls)
     if args.parcial:
         args.parcial.write_text(json.dumps(nuevo, ensure_ascii=False), encoding='utf-8')
     elif nuevo['semanas']:

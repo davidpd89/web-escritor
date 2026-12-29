@@ -97,7 +97,8 @@ jobs:
 
   visibilidad:
     needs: sitemaps
-    if: ${{ !cancelled() }}
+    # Solo main: una rama de prueba no escribe el histórico. Cloudflare y GoatCounter los recoge la tarea local.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -124,14 +125,9 @@ jobs:
         run: |
           if [ -f medido/visibilidad-gsc.json ]; then python3 scripts/visibilidad.py fundir medido/visibilidad-gsc.json; else echo "::warning::sin datos de Search Console esta semana"; fi
 
-      - name: Rastreo de bots (Cloudflare)
-        env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-        run: python3 scripts/visibilidad.py recoger --fuentes cloudflare || echo "::warning::sin Cloudflare desde Actions; lo recoge la tarea local"
-
       - name: Informe
         run: |
-          informe="$RUNNER_TEMP/visibilidad.md"
+          informe=visibilidad.md
           python3 scripts/visibilidad.py informe --salida "$informe"
           { echo; echo '## Acceso de los rastreadores'; echo; echo 'robots.txt servido y respuesta HTTP con el user-agent de cada bot (no son los bots reales):'; echo; echo '```'; } >> "$informe"
           python3 scripts/robots_politica.py --produccion >> "$informe" 2>&1 || { echo 'FALLO: hay rastreadores sin acceso' >> "$informe"; echo "::warning::robots_politica.py --produccion encontró fallos"; }
@@ -139,7 +135,6 @@ jobs:
           cat "$informe" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Publicar en la issue de visibilidad
-        if: github.ref == 'refs/heads/main'
         run: |
           num=$(gh api --paginate "repos/$GH_REPO/issues?labels=visibilidad&state=open" -q '.[].number' | head -1)
           if [ -z "$num" ]; then
@@ -147,4 +142,4 @@ jobs:
             num=$(gh issue create --title 'Visibilidad en buscadores e IA' --label visibilidad \
               --body 'Informe semanal automático de .github/workflows/gsc-sitemaps.yml. Cómo leerlo: docs/observatorio/visibilidad.md.' | grep -o '[0-9]*$')
           fi
-          gh issue comment "$num" --body-file "$RUNNER_TEMP/visibilidad.md"
+          gh issue comment "$num" --body-file visibilidad.md

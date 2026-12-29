@@ -1,10 +1,14 @@
 """Histórico semanal de visibilidad: semanas cerradas, clasificación, fusión sin pérdidas e informe sin inventar."""
+import contextlib
 import datetime as dt
 import json
 import sys
 import tempfile
 import unittest
+import urllib.error
+import urllib.parse
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -52,6 +56,23 @@ class Recogida(unittest.TestCase):
         self.assertEqual(fallos, ['cloudflare 2026-12-19: HTTP 403'])
         self.assertNotIn('2026-12-19', nuevo['semanas'])
 
+    def test_lo_que_quedo_a_medias_se_repite_y_avisa(self):
+        h = {'semanas': {'2026-12-19': {'gsc': {'pendiente': 'x'}}, '2026-12-12': {'gsc': {}}}, 'bing_ia': {}}
+        nuevo, fallos = v.recoger(h, ['gsc'], 2, LUNES, {'gsc': lambda a, b: {'pendiente': 'IA caída'}})
+        self.assertEqual((list(nuevo['semanas']), fallos), (['2026-12-19'], ['gsc 2026-12-19: IA caída']))
+        rehecho, _ = v.recoger(h, ['gsc'], 2, LUNES, {'gsc': lambda a, b: {}}, rehacer=True)
+        self.assertEqual(len(rehecho['semanas']), 2)
+
+    def test_sin_sitemap_se_guarda_lo_demas(self):
+        with tempfile.TemporaryDirectory() as tmp, contextlib.chdir(tmp), \
+                mock.patch.object(v.gsc, 'urls_del_sitemap', side_effect=urllib.error.URLError('x')), \
+                mock.patch.dict(v.LECTORES, {'gsc': lambda a, b: _gsc(5)}):
+            Path('g.json').write_text('{"inspecciones": []}', encoding='utf-8')
+            self.assertEqual(v.main(['--archivo', 'h.json', 'recoger', '--fuentes', 'gsc', '--semanas', '1',
+                                     '--gsc-json', 'g.json', '--parcial', 'p.json']), 1)
+            fuentes = next(iter(json.loads(Path('p.json').read_text(encoding='utf-8'))['semanas'].values()))
+        self.assertEqual(set(fuentes), {'gsc', 'sitio'})
+
     def test_no_pide_a_cloudflare_lo_que_ya_borro(self):
         pedidas = []
         v.recoger(v._vacio(), ['cloudflare'], 10, LUNES,
@@ -72,6 +93,28 @@ class Recogida(unittest.TestCase):
 
 
 class Fuentes(unittest.TestCase):
+    def test_goatcounter_mide_los_siete_dias_enteros_de_madrid(self):
+        for a, b, esperado in (((2026, 12, 19), (2026, 12, 25), ('2026-12-18T23:00:00Z', '2026-12-25T22:59:59Z')),
+                               ((2026, 10, 24), (2026, 10, 30), ('2026-10-23T22:00:00Z', '2026-10-30T22:59:59Z'))):
+            r = urllib.parse.parse_qs(v._rango_goat(dt.date(*a), dt.date(*b)))
+            self.assertEqual((r['start'][0], r['end'][0]), esperado)
+
+    def test_gsc_conserva_la_web_si_solo_falla_la_ia(self):
+        fallan = {'generativeAi'}
+
+        def bloque(token, a, b, alcance):
+            if alcance in fallan:
+                raise urllib.error.URLError('red')
+            return {'clics': 1}
+        with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x'}), mock.patch.object(v, '_bloque_gsc', bloque):
+            r = v.leer_gsc(dt.date(2026, 12, 19), dt.date(2026, 12, 25))
+            self.assertEqual((r['web'], r['ia']), ({'clics': 1}, None))
+            self.assertIn('pendiente', r)
+            self.assertNotIn('pendiente', v.leer_gsc(dt.date(2026, 5, 9), dt.date(2026, 5, 15)))
+            fallan.add(None)
+            with self.assertRaises(v.SinDatos):
+                v.leer_gsc(dt.date(2026, 12, 19), dt.date(2026, 12, 25))
+
     def test_nombre_largo_antes_que_corto(self):
         self.assertEqual(v.bot_de('Mozilla/5.0 (compatible; Claude-SearchBot/1.0)'), ('Claude-SearchBot', 'respuesta de IA'))
         self.assertEqual(v.bot_de('GPTBot/1.3')[1], 'entrenamiento')
@@ -141,6 +184,25 @@ class Informe(unittest.TestCase):
         self.assertEqual(len(v.avisos(h)), 2)
         self.assertIn('-90 %', v.informe(h, LUNES))
 
+    def test_un_tipo_que_desaparece_avisa_salvo_si_faltan_filas(self):
+        semanas = ('2026-12-19', '2026-12-12', '2026-12-05', '2026-11-28', '2026-11-21')
+        h = {'semanas': {s: {'gsc': _gsc(1000)} for s in semanas}, 'bing_ia': {}}
+        web = h['semanas']['2026-12-19']['gsc']['web']
+        web['tipos'] = {}
+        self.assertIn('**libro**: 0 impresiones en Google', v.avisos(h)[0])
+        web['cobertura']['impresiones'] = 0.4
+        self.assertIn('no se comparan', v.avisos(h)[0])
+
+    def test_la_indexacion_de_otra_semana_no_se_da_por_actual(self):
+        sitio = {'publicadas': {'libro': 777}, 'indexacion': {'libro': {'miradas': 6, 'indexadas': 0}}}
+        h = {'semanas': {'2026-12-12': {'gsc': _gsc(9), 'sitio': sitio}, '2026-12-19': {'gsc': _gsc(9)}}, 'bing_ia': {}}
+        self.assertEqual(v.avisos(h), [])
+        self.assertNotIn('777', v.informe(h, LUNES))
+
+    def test_cada_tipo_tiene_su_nombre(self):
+        tipos = {t for t, _ in v.gsc.TIPOS}
+        self.assertEqual(len({v.NOMBRES.get(t, t) for t in tipos}), len(tipos))
+
     def test_porcentaje_sin_base_no_se_da(self):
         self.assertEqual(v._cambio(9, 3), 'poca base')
         self.assertEqual(v._cambio(9, None), '—')
@@ -159,6 +221,7 @@ class Automatizacion(unittest.TestCase):
         self.assertIn('GSC_SA_JSON', medir)
         self.assertNotIn('contents: write', medir)
         self.assertNotIn('GSC_SA_JSON', escribir)
+        self.assertIn("github.ref == 'refs/heads/main'", escribir.split('steps:')[0])
 
 
 if __name__ == '__main__':
