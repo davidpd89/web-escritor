@@ -631,6 +631,7 @@ const readingOffers = (() => {
         fullCards = [...first, ...parts];
       }
       seed = null;
+      if (tapCards.size) for (const card of fullCards) { const li = card.el ? null : tapCards.get(card.dataset.bookId); if (li) { card.el = li; lazyCards.delete(card); } }
       first.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
@@ -1190,8 +1191,74 @@ const readingOffers = (() => {
     const route = JSON.stringify(ROUTE_ORDER.map(k => v[k]));
     if (route !== shownRoute) { shownRoute = route; renderCascade(true); }
   };
+  // Primera pulsación (29/12): lo que sale al pulsar cada botón de arriba viene ya hecho (tarjetas/inicio-<tipo>.json, lo
+  // escribe catalogue_first_tap_files) y se pinta sin el índice. Al llegar este, apply() da lo mismo y no repinta nada.
+  const tapSlugs = new Set(root.dataset.catalogueIndex && !formatPage && !HUB && grandRow && location.pathname === BASE ? showOnly.filter(s => s.dataset.facetFor === 'grande').map(s => s.value) : []);
+  const tapFiles = new Map(), tapCards = new Map(), tapKey = v => JSON.stringify({...v, grande: []});
+  // tapBase: los filtros sin tocar. tapShown: el tipo pintado. tapLive: la lista ya es la de los filtros marcados.
+  let tapBase = '', tapShown = '', tapLive = false, tapPage = 1, tapSaved = null;
+  const tapFile = (slug, priority = 'low') => {
+    if (!tapSlugs.has(slug)) return null;
+    let file = tapFiles.get(slug);
+    if (!file) {
+      tapFiles.set(slug, file = {data: null, els: null});
+      fetch('/recomendaciones/tarjetas/inicio-' + slug + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), {priority, signal: AbortSignal.timeout(20000)})
+        .then(r => { if (!r.ok) throw new Error('First tap unavailable'); return r.json(); })
+        .then(data => {
+          if (data?.version !== root.dataset.catalogueVersion || data.nivel !== (skipTipo(slug) ? 'gen' : 'tipo')) throw new Error('First tap changed');
+          file.data = data;
+          if (tapBase && !hydrated && !staticFallback && checkedIn('grande').some(b => b.value === slug)) previewState();
+        }).catch(() => tapFiles.delete(slug));
+    }
+    return file;
+  };
+  const tapWait = () => {
+    tapLive = false; setBusy('indice', true);
+    return setTimeout(() => { const count = root.querySelector('[data-catalogue-count]'); if (count && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
+  };
+  const tapPager = base => { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = !base; renderPrePager(); };
+  // Verdadero si la lista queda ya como la dejaría apply().
+  const previewTap = v => {
+    if (!tapBase) return false;
+    const pure = tapKey(v) === tapBase && v.grande.length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
+    const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = root.querySelector('.catalogue-grid');
+    tapPage = 1;
+    if (!grid || !pure || (slug && !file?.data)) { tapWait(); return false; }
+    const at = name => root.querySelector('[data-catalogue-' + name + ']'), texts = ['count', 'refine-count', 'apply'];
+    if (!tapSaved) { if (!slug) return false; tapSaved = {els: [...grid.children], texts: texts.map(name => at(name)?.textContent)}; }
+    if (tapShown !== slug || !slug) {
+      if (slug && !file.els) {
+        const own = new Map(cards.map(card => [card.dataset.bookId, card.el])), box = document.createElement('template');
+        box.innerHTML = file.data.tarjetas.join('');
+        file.els = [...box.content.children].map(li => {
+          const id = li.dataset.bookId, kept = own.get(id) || tapCards.get(id);
+          if (kept) return kept;
+          pruneOffers(li); renderNovelty(li); tapCards.set(id, li);
+          return li;
+        });
+      }
+      const els = slug ? file.els : tapSaved.els;
+      routeTags(els.map(cardFromElement), v);
+      grid.replaceChildren(...els);
+      tapShown = slug;
+    }
+    if (slug) {
+      mountRoute(file.data.nivel);
+      for (const [value, , n] of routeData.names.grande) { const label = routeBoxes('grande').find(b => b.value === value)?.closest('label'); if (label && !label.dataset.count) label.dataset.count = n || 0; }
+      shownRoute = JSON.stringify(ROUTE_ORDER.map(k => v[k]));
+      renderCascade(false, () => new Map(Object.entries(file.data.hijos)));
+    } else previewCascade(v);
+    const said = slug ? [noun(file.data.total), '· 1 activo', 'Ver ' + noun(file.data.total)] : tapSaved.texts;
+    texts.forEach((name, i) => { const el = at(name); if (el) el.textContent = said[i]; });
+    const empty = at('empty'); if (empty) empty.hidden = true;
+    tapPager(!slug);
+    // La dirección cambia ya: quien abre una ficha y vuelve encuentra su filtro.
+    saveUrl(v, touched);
+    tapLive = true; setBusy('indice', false);
+    return true;
+  };
   // Con el índice aún en camino: la categoría elegida, sus casillas y el conmutador se ven ya; la lista llega después.
-  const previewState = () => { const v = values(); syncShowOnly(); previewCascade(v); for (const a of root.querySelectorAll('[data-catalogue-view]')) markView(a, effectiveView(v)); };
+  const previewState = () => { const v = values(); syncShowOnly(); if (!previewTap(v)) previewCascade(v); for (const a of root.querySelectorAll('[data-catalogue-view]')) markView(a, effectiveView(v)); };
   const chooseRoute = (k, value) => {
     const box = routeBoxes(k).find(b => b.value === value); if (!box) return;
     clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
@@ -2028,7 +2095,7 @@ const readingOffers = (() => {
     const pages = Math.ceil(total / pageSize);
     if (!grid || !(pages > 1) || root.querySelector('[data-catalogue-pagination]') || Number(staticNav?.dataset.cataloguePageCount) === pages) return null;
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
-    const link = (text, page, cls) => { const a = el('a', cls, text); a.href = location.pathname + '#pagina=' + page; return a; };
+    const link = (text, page, cls) => { const a = el('a', cls, text); const hash = tapShown ? hashOf(values()) : new URLSearchParams(); hash.set('pagina', String(page)); a.href = location.pathname + '#' + hash; return a; };
     const nav = el('nav', 'catalogue-pagination'); nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
     const prev = el('span', 'catalogue-pagination__step', '← Anterior'); prev.setAttribute('aria-disabled', 'true');
     const numbers = el('span', 'catalogue-pagination__pages'), current = el('span', '', '1'); current.setAttribute('aria-current', 'page');
@@ -2042,6 +2109,8 @@ const readingOffers = (() => {
     // Como el paginador estático (goPage): tras pulsar, el título del listado sube a la vista.
     nav.addEventListener('click', event => {
       if (hydrated || !event.target.closest?.('a[href]') || event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      // Con un filtro recién pintado, la página pedida se aplica al llegar el índice.
+      if (tapShown) { event.preventDefault(); tapWait(); tapPage = Number(new URLSearchParams(event.target.closest('a').hash.slice(1)).get('pagina')) || 1; }
       const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
       if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
     });
@@ -2233,6 +2302,9 @@ const readingOffers = (() => {
   if (!hydrated) {
 
     enableControls(true);
+    // Solo desde los filtros sin tocar: el navegador puede haber repuesto los de una visita anterior.
+    if (tapSlugs.size && !boxes.some(b => b.checked) && fields.every(f => f.tagName === 'SELECT' ? f.selectedIndex === Math.max(0, [...f.options].findIndex(o => o.defaultSelected)) : f.value === f.defaultValue)) tapBase = tapKey(values());
+    for (const type of ['pointerover', 'pointerdown', 'focusin']) grandRow?.addEventListener(type, event => { const slug = event.target.closest?.('label')?.querySelector('input')?.value; if (tapBase && !hydrated && slug) tapFile(slug, 'high'); }, {passive: true});
     // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
     const previewView = () => {
       const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
@@ -2241,7 +2313,7 @@ const readingOffers = (() => {
     };
     previewView(); window.addEventListener('hashchange', previewView);
     // Lo que pide el enlace se marca desde el principio; si ya se ha tocado algo, un enlace solo cambia la vista.
-    const earlyState = () => { for (const k of [...routeLists.keys()]) mountRoute(k); if (!touched) loadState(); else { const p = new URLSearchParams(location.hash.slice(1)), f = viewField(); if (f && p.has('estado')) setField(f, p.get('estado')); } previewState(); };
+    const earlyState = () => { for (const k of [...routeLists.keys()]) mountRoute(k); const p = new URLSearchParams(location.hash.slice(1)); if (!touched || (tapSaved && !p.has('estado') && !p.has('pagina'))) loadState(); else { const f = viewField(); if (f && p.has('estado')) setField(f, p.get('estado')); } previewState(); };
     if (location.hash.slice(1)) earlyState();
     window.addEventListener('hashchange', earlyState);
 
@@ -2252,12 +2324,14 @@ const readingOffers = (() => {
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
     // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
-    let released = Promise.resolve();
+    let released = Promise.resolve(), firstTarget = null;
     // Paginador antes de hidratar (QA del catálogo, 24/12)
     const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
     const link = navigator.connection;
     if (root.dataset.catalogueIndex && !link?.saveData && !/2g/.test(link?.effectiveType || '')) {
-      const idle = () => (window.requestIdleCallback ? requestIdleCallback(warmIndex, {timeout: 4000}) : setTimeout(warmIndex, 2000));
+      // Primero lo que se pinta con la primera pulsación, que es poco; después el índice.
+      const warm = () => { if (tapBase) for (const slug of tapSlugs) tapFile(slug); warmIndex(); };
+      const idle = () => (window.requestIdleCallback ? requestIdleCallback(warm, {timeout: 4000}) : setTimeout(warm, 2000));
       if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, {once: true});
     }
     if (!location.hash.slice(1) && !resume) await new Promise(resolve => {
@@ -2285,6 +2359,7 @@ const readingOffers = (() => {
           const timer = setTimeout(end, 1000);
           ['pointerup', 'pointercancel'].forEach(type => window.addEventListener(type, end, true));
         });
+        firstTarget = event.target;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -2292,11 +2367,13 @@ const readingOffers = (() => {
       events.forEach(type => root.addEventListener(type, go, true));
       window.addEventListener('hashchange', go);
     });
-    const count = root.querySelector('[data-catalogue-count]');
-    const saying = setTimeout(() => { if (count) count.textContent = 'Buscando…'; }, 400);
+    // Con el resultado del botón ya bajado no se atenúa nada: se pinta en el clic de este mismo toque.
+    const tapped = tapBase && !tapLive ? firstTarget?.closest?.('.catalogue-show-only--grandes label')?.querySelector('input')?.value : '';
+    let saying = 0;
+    if (tapped && tapFiles.get(tapped)?.data) saying = setTimeout(() => { if (!tapLive && !hydrated) tapWait(); }, 400);
+    else if (!tapLive) saying = tapWait();
     // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo empeoraba el 18/12, con 4 MB; con el índice partido, no).
-    setBusy('indice', true);
     const afterPaint = () => new Promise(done => { const timer = setTimeout(done, 100); requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); done(); }, 0)); });
     // Casillas de Amazon y mercado mientras llega el índice
     mounting = matchMedia('(max-width:900px)').matches ? released.then(afterPaint).then(() => mountRoutes()) : mountRoutes(true);
@@ -2306,7 +2383,8 @@ const readingOffers = (() => {
     if (!hydratedOk) {
       if (!reloadPending) { setBusy('indice', false); if (chipRow) chipRow.hidden = true; }
       // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
-      if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
+      if (tapShown && !reloadPending) root.querySelector('.catalogue-grid').replaceChildren(...tapSaved.els);
+      if (preNav || tapSaved) { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.
       if (!reloadPending) { enableControls(false); const open = document.querySelector('[data-catalogue-refine]'); if (open?.open) open.close(); }
@@ -2423,7 +2501,9 @@ const readingOffers = (() => {
     // Con texto escrito (o en el enlace) se prepara antes el texto de búsqueda a trozos (warmSearch).
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
     if (touched) {
+      const wanted = tapPage;
       fitMode(); applyStep();
+      if (wanted > 1) { currentPage = wanted; pushNext = true; apply(); pushNext = false; }
       // Quien empezó a escribir antes de cargar sigue en el mismo paso.
       editing = fields.find(f => f === document.activeElement && typed(f) && f.value.trim()) || null;
     } else restore();
