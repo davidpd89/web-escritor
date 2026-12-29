@@ -3,35 +3,30 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Los lectores de fantasía oscura tienen la segunda parte de La corona del oráculo con Leo Vicar. En El Cabracho espera cumplir las cuatro condenas a muerte que le impusieron por sus blasfemias.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Afonso Viniste, escriba de la corte de Torreones, transcribe el relato contra los trece mandamientos del Cristo Ahogado. Theron Leal, inquisidor-procurador, investiga secretos incómodos de su fe mientras Leo espera morir.",
+      "texto": "Theron Leal, inquisidor y rematador real, investiga secretos incómodos de su propia fe. Cristina sobrevivió con medio cuerpo quemado y Eloisa murió al día siguiente. Un hábito puede convertirse en mortaja, descubre Afonso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conan: Las Crónicas Nemedias II trae a Conan el cimerio con espada en mano, ladrón y saqueador. La corte de la reina vampira es romance spicy de vampiros, lejos del hábito y la mortaja.",
+      "texto": "Conan: Las Crónicas Nemedias II trae al cimerio espada en mano como ladrón y asesino. La caída del sol sacude Nueva Aurora con atentados que alertan a su corona. Hábito y mortaja encierra a Leo Vicar entre ejecuciones e inquisición.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055049"
+        "isbn-9791387868864"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "43077313d0bd8a95",
+  "fuente_hash": "db92c57913230b60",
   "origen": "meta-web"
 }

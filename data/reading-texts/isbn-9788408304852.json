@@ -3,48 +3,40 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Las actitudes opuestas de Elinor y Marianne Dashwood interesan a lectores de clásicos sobre sentimientos y normas sociales. La muerte de su padre deja a la familia en una situación vulnerable y obliga a las hermanas a afrontar decisiones difíciles. Jane Austen utiliza el contraste entre prudencia e impulsividad para cuestionar las limitaciones impuestas a las mujeres.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Sentido y sensibilidad desarrolla el conflicto entre dos maneras de responder a la pérdida y las dificultades familiares. Elinor intenta mantener el control racional, mientras Marianne actúa guiada por sus emociones. La novela utiliza sus experiencias para examinar una sociedad rígida donde las mujeres disponen de pocas oportunidades para decidir su futuro.",
+      "texto": "La historia contrapone la contención prudente de una hermana con la entrega impulsiva de la otra en una sociedad restrictiva. Las decisiones de cortejo reflejan límites materiales muy concretos. El conflicto avanza mediante diálogos y silencios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Sentido y sensibilidad forma parte de Biblioteca Jane Austen, una colección conmemorativa del 250 aniversario del nacimiento de la autora. Esta edición de tapa dura incorpora cantos decorados y reúne 464 páginas. La presentación pertenece a una serie que también incluye Orgullo y prejuicio y Emma.",
+      "texto": "Tirada conmemorativa de Austral Editorial por el 250 aniversario de Jane Austen, en tapa dura y con cantos decorados. Conserva la traducción de Juan Bravo Castillo. Ofrece un acabado de biblioteca frente a ediciones de bolsillo.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma comparte con Sentido y sensibilidad la crítica a las convenciones matrimoniales, pero utiliza una protagonista que interviene en las relaciones de los demás. Sentido y sensibilidad contrapone a dos hermanas que reaccionan de manera distinta ante la adversidad. Estuche Jane Austen reúne ambas novelas junto a Orgullo y prejuicio dentro de la colección conmemorativa.",
+      "texto": "A diferencia de Orgullo y prejuicio, aquí el centro es el desamparo compartido de dos hermanas sin el contrapunto de una familia numerosa tan coral. Frente a Emma, rebaja la sátira de la protagonista para acentuar el dilema afectivo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408305200",
-        "isbn-9788467077834",
-        "isbn-9788491058304"
+        "isbn-9788467077834"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bf98a486d6341fc1",
-  "origen": "copilot-web"
+  "fuente_hash": "b2b57c0f115ec890",
+  "origen": "gemini-web"
 }

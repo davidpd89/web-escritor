@@ -3,20 +3,25 @@
   "familia": "no_ficcion",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Los pensamientos personales de Marco Aurelio ofrecen una introducción al estoicismo desde la virtud y el dominio de las emociones. Interesan a lectores de filosofía práctica que buscan reflexiones breves sobre las decisiones y la adversidad. La obra relaciona la conciencia de la muerte con la dignidad y la serenidad ante los problemas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "La vida, la muerte, la virtud y el autocontrol se tratan en breves pensamientos y observaciones. La guía se orienta a la sabiduría, a la dignidad y a la paz interior en el mundo moderno. Se presenta a la vez como clásico filosófico y como manual espiritual.",
+      "texto": "La vida, la muerte y el autocontrol aparecen tratados mediante observaciones breves del emperador romano. Marco Aurelio examina cómo orientar la conducta hacia la virtud sin quedar sometido a las circunstancias. Su enfoque estoico propone trabajar el juicio personal para afrontar las dificultades con mayor equilibrio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La edición Meditaciones: Una invitación a vivir con mayor propósito se ofrece como consuelo y lucidez ante la vida moderna. Esta edición Meditaciones añade tapa dura, ilustrador y traducción de Miquel Dolç en 138 páginas. El enfoque se parece; aquí mandan la brevedad y las ilustraciones.",
+      "texto": "Meditaciones: Una invitación a vivir con mayor propósito presenta las mismas reflexiones estoicas desde su utilidad ante las dificultades actuales. Esta edición de Meditaciones incorpora la traducción de Miquel Dolç. Meditaciones: Consejos estoicos para ser mejor persona también destaca la aplicación de estos principios a la conducta cotidiana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "numero_paginas",
         "traduccion"
       ],
       "enlaces": [
@@ -26,12 +31,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "564bdd1a6e9422e8",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

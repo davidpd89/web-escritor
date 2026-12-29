@@ -3,19 +3,28 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Impuestos, inversiones, tecnología y aplicaciones aparecen actualizados en esta edición revisada. Incorpora además los últimos sistemas de Bach para simplificar el proceso, con traducción de Alejandra Ramos Aragón.",
+      "modulo": "para_quien",
+      "texto": "A la persona a la que le cuesta ahorrar con sus presupuestos y con su fuerza de voluntad le conviene el sistema automático de David Bach. Su plan se pone en marcha en menos de una hora y sigue funcionando mientras duerme. No le exige ganar mucho dinero ni ser experta en sus finanzas.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Aguilar presenta una edición revisada y actualizada, con información nueva sobre impuestos, inversiones, tecnología y aplicaciones. Bach añade sus últimos sistemas para simplificar la organización de las finanzas personales. La traducción es de Alejandra Ramos Aragón.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Padre Rico, padre Pobre explica qué enseñan los ricos a sus hijos sobre el dinero, con un enfoque familiar distinto. El ikigai del dinero une riqueza y propósito, mientras Bach insiste en automatizar sin fuerza de voluntad.",
+      "texto": "Padre Rico, padre Pobre enseña qué aprenden los hijos de los ricos sobre el dinero frente a la clase media. El ikigai del dinero une riqueza y propósito. Aquí el centro es automatizar el ahorro para no depender de la disciplina diaria.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466392747",
@@ -23,10 +32,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "8ac9a5e5fbbb55f2",

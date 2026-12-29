@@ -4,17 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Poemario de 101 páginas de Noelia A. Jaquero para quienes leen lírica contemporánea centrada en el rastro de los afectos. Sus composiciones caben en una lectura pausada por fragmentos.",
+      "texto": "Quien lee poesía sobre amores, despedidas y ausencias que se quedan encontrará 101 páginas de Noelia A. Jaquero. Los poemas cruzan deseo y memoria, fe y duda, lo vivido y lo imaginado. Cuerpos, fantasmas, mitos y símbolos conviven en esa búsqueda.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Algunas presencias dejan huella y algunos recuerdos siguen transformándose con el tiempo en estos poemas. Lo sagrado y lo cotidiano terminan encontrándose entre pérdidas y descubrimientos. El vínculo permanece incluso cuando la otra persona ya no está.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mi soledad comparte el recogimiento ante la pérdida, aunque aquí el tránsito se abre más a lo mítico y lo litúrgico. Agonía Desmedida acentúa el desgarro íntimo frente a la indagación simbólica.",
+      "texto": "Mi soledad recorre amor, memoria, pérdida, silencio y esperanza en clave íntima. Agonía Desmedida añade maternidad y heridas a esa lista de emociones. Expandirse pone el acento en plegarias, revelaciones y lo sagrado cotidiano.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -25,12 +31,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "98efb9641f590a1a",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

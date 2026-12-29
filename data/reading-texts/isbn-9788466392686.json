@@ -3,18 +3,27 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los casos de Juan XII, de Napoleón Bonaparte contra Pío VII y de los papas muertos que permanecen incorruptos articulan el recorrido. Su enfoque se apoya en los testimonios y en los documentos desconocidos que el autor saca a relucir.",
+      "modulo": "para_quien",
+      "texto": "Interesa a los lectores de la historia de la Iglesia que buscan los episodios menos conocidos de los pontífices. José María Zavala reúne testimonios y documentos sobre Juan Pablo II, Juan XII, la papisa Juana y Francisco.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los antipapas, los cismas y los papas muertos incorruptos aparecen junto a las preguntas sobre un posible envenenamiento y un Vaticano francés. Su enfoque se apoya en los testimonios y en los documentos desconocidos que José María Zavala saca a relucir.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Doce se concentra en los Apóstoles que acompañaron a Jesús, no en los pontífices de siglos posteriores. Últimas noticias de Jesús mira a Jesús de Nazaret y a sus orígenes, un periodo anterior al papado tratado aquí.",
+      "texto": "Los Doce retrata a los apóstoles que acompañaron a Jesús con sus misterios ocultos. Últimas noticias de Jesús investiga al Jesús histórico, mientras que este libro recorre a los pontífices hasta el reinado de Francisco.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467075298",
@@ -23,10 +32,7 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c2388961c8f686c8",

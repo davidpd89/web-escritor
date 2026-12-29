@@ -4,28 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 10 años, conviene a quienes buscan el preludio de El Señor de los Anillos en viñetas ágiles. Chuck Dixon y David Wenzel adaptan a J. R. R. Tolkien en 136 páginas. Ocupa el puesto 7504 en Novelas de ciencia ficción de fantasía y terror para jóvenes el 26 de diciembre de 2026.",
+      "texto": "A partir de 10 años, conviene a lectores jóvenes que quieran entrar en el preludio de El señor de los anillos en viñetas, con el trabajo de Chuck Dixon y David Wenzel. La traducción de Manuel Figueroa acompaña la salida de Bilbo Bolsón con Gandalf.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de 10 años encaja con 136 páginas condensadas en tapa dura o bolsillo. La aventura de Bilbo Bolsón mantiene un arco directo. Permite entrar sin afrontar un tomo extenso.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Comunidad del Anillo, de mayor densidad narrativa, aquí se concentra el arranque con dragones y enanos en clave gráfica. El hobbit ofrece otra lectura ilustrada. Esta edición prioriza el ritmo de cómic.",
+      "texto": "Frente a La Comunidad del Anillo, ofrece el viaje iniciático y humorístico de la compañía antes de la gravedad bélica del anillo. En Estuche Tolkien la aventura se integra en un recorrido completo de cuatro títulos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,9 +23,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "edad_y_formato: «transporte» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: edad_y_formato"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bbe334242a7cee55",
+  "fuente_hash": "d9bb3ca1a7279694",
   "origen": "gemini-web"
 }
