@@ -1,0 +1,10 @@
+{
+  "id": "almacen-portadas-mira-cada-dos-horas",
+  "clase": "carga",
+  "invariante": "La tarea que abre el siguiente almacén de portadas pasa más a menudo de lo que dura una carga, y su umbral deja sitio para una carga entera: con una pasada al día, el almacén 4 creció unos 470 MB entre dos y la carga lo encontró lleno (29/12/2026).",
+  "control": [
+    "scripts/install-covers-store-task.ps1",
+    "tests/test_almacen_portadas.py"
+  ],
+  "estado": "automatica"
+}
