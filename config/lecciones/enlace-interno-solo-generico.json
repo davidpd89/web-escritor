@@ -1,0 +1,10 @@
+{
+  "id": "enlace-interno-solo-generico",
+  "clase": "seo",
+  "invariante": "En tarjetas y listas el título y la portada abren Amazon (decisión de David), así que «Ver ficha» es el único enlace a nuestra ficha y su texto lleva el título del libro, oculto a la vista y sin aria-label. Ninguna página enlaza una página nuestra solo con textos genéricos; basta otro enlace descriptivo al mismo destino en esa página.",
+  "control": [
+    "scripts/check-internal-graph.py",
+    "tests/test_internal_graph_ancla_generica.py"
+  ],
+  "estado": "automatica"
+}

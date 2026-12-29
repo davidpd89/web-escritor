@@ -61,7 +61,7 @@ test('todos los eventos están en autoridad y modal de Samuel queda separado', (
 });
 
 // Ejecuta el listener real de script.js con un DOM mínimo simulado.
-function runClick({ follow = false, dataset = {}, href, page = '/', inside = [], throwing = false }) {
+function runClick({ follow = false, dataset = {}, href, page = '/', inside = [], own = '', throwing = false }) {
   const events = [];
   let handler;
   const link = {
@@ -69,7 +69,7 @@ function runClick({ follow = false, dataset = {}, href, page = '/', inside = [],
     dataset,
     getAttribute: () => href,
     closest: (sel) => (inside.includes(sel) ? {} : null),
-    matches: (sel) => follow && sel.includes('amazon-author-follow-link'),
+    matches: (sel) => sel === own || (follow && sel.includes('amazon-author-follow-link')),
   };
   const section = script.slice(script.indexOf('function _readerReviewOutboundCategory('), script.indexOf('// Leer fragmento gratis --'));
   vm.runInNewContext(section, {
@@ -117,4 +117,13 @@ test('listener: el catálogo distingue tarjeta (portada, título, formato, botó
   }
   // La cabecera sigue mandando aunque esté dentro de una página del catálogo.
   assert.deepEqual(runClick({ href: short, page: '/recomendaciones/', inside: [cat, '.header-buy'] }), ['comprar-amazon-header']);
+});
+
+test('listener: «Ver ficha» se cuenta aparte y nunca como compra', () => {
+  const href = 'https://davidportodiaz.com/recomendaciones/libros/coraline/';
+  for (const [own, name] of [['a.catalogue-card__ficha', 'ver-ficha-tarjeta'], ['a.catalogue-list-ficha', 'ver-ficha-lista']]) {
+    assert.deepEqual(runClick({ href, page: '/recomendaciones/', own }), [name]);
+    assert.ok(names.has(name), `${name} sin registrar en data/analytics-events.json`);
+  }
+  assert.deepEqual(runClick({ href, page: '/recomendaciones/' }), []);
 });
