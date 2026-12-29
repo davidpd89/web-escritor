@@ -182,7 +182,7 @@ class EsperaSinRunner(unittest.TestCase):
 
 # Los que dan checks obligatorios (shards) o vigilan main siguen sin tope: esperan en el environment.
 CON_ESPERA = {'content-index-check.yml', 'lighthouse-ci.yml', 'main-contratos.yml', 'pa11y-baseline.yml',
-              'section-context-parity-qa.yml', 'sitewide-reflow-qa.yml'}
+              'sitewide-reflow-qa.yml'}
 # La carga espera su resultado: no puede hacer cola detrás de otras pruebas. Una a la vez por el grupo del workflow.
 SIN_CARRIL = {'contratos-catalogo.yml'}
 CARRILES = 4
