@@ -39,3 +39,11 @@ with tempfile.TemporaryDirectory() as directory:
                 if expected:
                     assert 'ProfilePage requires DateTime precision' in result.stdout
 print('PASS ProfilePage DateTime regression: date-only rejected; precise or absent dates accepted')
+
+# Las fichas de oficio y de pantalla (#3337) se generan con el día de la carga, sin hora: su ProfilePage no lleva
+# dateCreated/dateModified (29/12: 2778 fichas rojas en Public time semantics QA por 'dateModified': anchor).
+catalogue = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
+profiles = [line for line in catalogue.splitlines() if "'@type': 'ProfilePage'" in line]
+assert profiles, 'build-reading-catalogue.py ya no genera ProfilePage: revisa esta prueba'
+for line in profiles:
+    assert "'dateModified'" not in line and "'dateCreated'" not in line, line.strip()

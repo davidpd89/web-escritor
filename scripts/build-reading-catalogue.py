@@ -7936,7 +7936,7 @@ def render_oficio(p, data, template, autores):
     title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
     persona = persona_jsonld(p, data, autores, o['uno'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'mainEntity': {'@id': persona['@id']}},
         persona,
         {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': len(obras), 'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(obras[:OFICIO_TARJETAS])]}, _breadcrumb_schema(trail)]}
@@ -8093,7 +8093,7 @@ def render_persona_pantalla(p, data, template, autores):
     propiedad = {'actores': 'actor', 'directores': 'director', 'musicos': 'musicBy'}[p['oficio']]
     persona = persona_jsonld(p, data, autores, o['schema'])
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
+        {'@type': 'ProfilePage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'mainEntity': {'@id': persona['@id']}},
         persona,
         *({'@type': 'TVSeries' if x['tipo'] in extras_amazon.SERIES else 'Movie', '@id': canonical + '#' + x['id'], 'name': x['titulo'], 'dateCreated': str(x['anio']),
            'sameAs': 'https://www.wikidata.org/wiki/' + x['id'], 'isBasedOn': {'@type': 'Book', 'name': g['nombre']},
