@@ -43,7 +43,8 @@ fantasía o ciencia ficción en un libro que no lo es. Los géneros vecinos se r
 corregidos sin veredicto, los que Amazon pone a la vez en novela y no ficción, y las novelas que la segunda opinión
 cree no ficción (una sola opinión no basta para sacar un libro de novela).
 
-**Relacionados:** un libro de otro autor necesita un género común y el mismo formato (cómic o no). El carrusel «Los
+**Relacionados:** un libro de otro autor necesita un género común y el mismo formato (cómic o no; un ensayo sobre
+cómics no es un cómic). El carrusel «Los
 más vendidos en…» se salta la categoría en la que casi nada se parece al libro. Lo que los lectores de Amazon compraron
 o vieron junto al libro no cambia: es una señal real.
 
@@ -56,8 +57,8 @@ o vieron junto al libro no cambia: es una señal real.
 
 ## Consecuencias
 
-- Medido el 29/12 con 45.887 libros: 2.700 corregidos (2.205 por veredicto, 492 por segunda opinión, 3 por el título),
-  848 dudosos y ninguno sin categoría. En 202 fichas de muestra, todas conservan 6 relacionados y cambian 11.
+- Medido el 29/12 con 50.129 libros: 2.778 corregidos (2.280 por veredicto, 493 por segunda opinión, 5 por el título),
+  1.038 dudosos y ninguno sin categoría. En 202 fichas de muestra, todas conservan 6 relacionados y cambian 11.
 - Los géneros propios (`libro-categorias.json`) se recalculan en la siguiente carga o publicación de veredictos.
 - Matiza la regla del 27/12 «la categoría es la de Amazon»: sigue siendo la de Amazon salvo contradicción demostrada.
 - Límite: un error de Amazon en un libro sin veredicto, sin segunda opinión y sin contradicción interna no se detecta
@@ -65,7 +66,9 @@ o vieron junto al libro no cambia: es una señal real.
 
 ## Control automático
 
-`tests/test_coherencia_clasificacion.py`: un caso por clase de fallo y el contrato sobre el catálogo real.
+`tests/test_coherencia_clasificacion.py`: un caso por clase de fallo.
+`tests/test_coherencia_clasificacion_smoke.py`: el contrato sobre el catálogo real, antes de la PR de la carga y con el
+nombre de cada libro que lo incumple, para apartar solo ese.
 Lección: `config/lecciones/categoria-amazon-sin-contrastar.json`.
 
 ## Fuentes

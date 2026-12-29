@@ -5251,15 +5251,16 @@ def _related_shared_head(pool, shared, book, wanted, own_public, age, authors, w
     """Las RELATED_HEAD primeras filas del orden de _related_base, con la puntuación compartida entre libros.
 
     Dentro del pool, la puntuación de un candidato ajeno y el filtro de público y edad solo dependen de (categorías
-    buscadas, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
+    buscadas, formato real, público, edad mínima): 26.125 libros comparten 1.996 claves (16/12/2026) y puntuar cada ficha por
     separado era la fase dominante del build (941 s de 1.540 en local). Se guarda por clave el principio del orden
     ajeno; los libros del mismo autor (siempre delante) se puntúan aparte con las mismas sumas en el mismo orden, así
     que salen los mismos floats. None si las filas guardadas no bastan: entonces se calcula como siempre."""
     books_,ties,order=pool['books'],pool['ties'],sorted(wanted)
-    key=(frozenset(wanted),own_public,age)
+    mine=formato_real(book,wanted&pool['genre_ids'])
+    key=(frozenset(wanted),frozenset(mine),own_public,age)
     rows=shared.get(key)
     if rows is None:
-        publics,ages,genres,mine=pool['publics'],pool['ages'],pool['genres'],wanted&pool['genre_ids']
+        publics,ages,genres=pool['publics'],pool['ages'],pool['genres']
         score={}
         for c in order:
             w=weight[c]
@@ -5353,7 +5354,7 @@ def _related_head(pool, book, wanted, own_public, age, authors, weight):
     for name in authors:
         near.update(pool['by_author'].get(name,()))
     ranked=[]
-    books_,publics,ages,ties,genres,mine=pool['books'],pool['publics'],pool['ages'],pool['ties'],pool['genres'],wanted&pool['genre_ids']
+    books_,publics,ages,ties,genres,mine=pool['books'],pool['publics'],pool['ages'],pool['ties'],pool['genres'],formato_real(book,wanted&pool['genre_ids'])
     for n in near:
         candidate=books_[n]
         if candidate['id']==book['id']:

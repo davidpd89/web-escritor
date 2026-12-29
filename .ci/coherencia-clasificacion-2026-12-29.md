@@ -8,9 +8,13 @@ web, las páginas de categoría y los relacionados usaban la categoría de Amazo
 **Cambios** (ADR 0013)
 - `scripts/coherencia_clasificacion.py`: corrige lo incompatible al construir, en todas las salidas a la vez.
 - Relacionados de otro autor: género común y mismo formato (cómic o no).
+- Revisión de Codex y CodeRabbit (6 hallazgos, todos corregidos): los manuales cuentan como no ficción, el veredicto queda
+  en un solo lado, un ensayo sobre cómics no es un cómic, una opinión mal formada no para nada y el contrato del catálogo
+  corre antes de la PR y nombra los libros.
 - Los dudosos pasan al principio de la cola diaria de veredictos. No bloquean la carga.
 
-**Medido en local** (45.887 libros): 2.700 corregidos, 848 dudosos, 0 sin categoría, idempotente. En 202 fichas de
+**Medido en local** (50.129 libros, con la carga #3403): 2.778 corregidos, 1.038 dudosos, 0 sin categoría,
+idempotente. En 202 fichas de
 muestra, todas conservan 6 relacionados y cambian 11.
 
 **No probado en local** por la copia ligera (faltan portadas y HTML): test_catalogo_movil_decidido,

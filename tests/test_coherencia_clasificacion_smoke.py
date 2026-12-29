@@ -51,7 +51,9 @@ class CoherenciaDelCatalogo(unittest.TestCase):
         """Compartir un tema o una categoría comercial no basta: con otro autor hace falta un género común y el formato."""
         pool = self.b.related_pool(self.data)
         malos, vistos = {}, 0
-        for libro in pool['books'][::400]:
+        # Una muestra y todos los que tratan de cómics sin serlo (formato_real), que son los delicados.
+        sobre_comic = [b for b in pool['books'] if pool['genres'][b['id']] != pool['cats'][b['id']] & pool['genre_ids']]
+        for libro in pool['books'][::400] + sobre_comic:
             mios = set(libro['autores'])
             for otro in self.b._related_base(self.data, libro)[0]:
                 vistos += 1
