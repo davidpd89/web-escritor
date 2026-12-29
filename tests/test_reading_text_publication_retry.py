@@ -6,6 +6,7 @@ from test_reading_branch_retry import load
 texts=load('texts_concurrent_publication','scripts/reading-texts.py')
 publisher=load('publisher_concurrent_publication','scripts/publish-reading-refresh.py')
 class Stale(RuntimeError):pass
+class Abierta(TimeoutError):pass
 
 class TextPublicationRetryTests(unittest.TestCase):
  def exercise(self,outcomes,texts_saved=True,verdicts=None):
@@ -14,7 +15,7 @@ class TextPublicationRetryTests(unittest.TestCase):
    if texts_saved:(out/'book.json').write_text('{}')
    if verdicts:(root/'veredictos-none.json').write_text(json.dumps(verdicts))
    tree=root/'main';(tree/'data').mkdir(parents=True)
-   pub=types.SimpleNamespace(publication=types.SimpleNamespace(gh=lambda *a:'[]',StaleMerge=Stale),
+   pub=types.SimpleNamespace(publication=types.SimpleNamespace(gh=lambda *a:'[]',StaleMerge=Stale,PrAbierta=Abierta),
      clean_main_tree=Mock(return_value=tree),limpiar_arbol=lambda *a,**k:({},[]),allowed_path=lambda p:True,run=Mock(side_effect=outcomes))
    book={'id':'book','estado':'publicado'}
    patches=[(texts,'load_module',lambda *a:pub),(texts,'ROOT',root),
@@ -102,6 +103,13 @@ class MainPublisherTests(unittest.TestCase):
    own.run.assert_not_called()
   with tempfile.TemporaryDirectory() as tmp:
    self.assertIs(texts._publisher_of(Path(tmp),own),own)
+ def test_una_pr_que_espera_a_la_carga_sale_con_la_clase_del_bucle(self):
+  ajena=type('PrAbierta',(TimeoutError,),{})
+  principal=types.SimpleNamespace(publication=types.SimpleNamespace(StaleMerge=Stale,PrAbierta=ajena),run=Mock(side_effect=ajena('la carga sigue')))
+  propio=types.SimpleNamespace(publication=types.SimpleNamespace(StaleMerge=Stale,PrAbierta=Abierta))
+  with self.assertRaises(Abierta):texts._MainPublisher(propio,principal).run('automation/reading-catalogue-textos-x')
+  with patch.object(texts,'load_module',return_value=propio),patch.object(texts,'_publish_once',side_effect=Abierta('la carga sigue')),patch('builtins.print'):
+   self.assertEqual(texts.publish(Path('.')),texts.DEFERRED)
 
 
 if __name__=='__main__':unittest.main()

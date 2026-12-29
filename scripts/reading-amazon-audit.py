@@ -1433,6 +1433,9 @@ def retomar_huerfana(gh, publisher, textos):
             publisher.run(pr['headRefName'])
             return True
         except Exception as exc:  # noqa: BLE001 - sea cual sea el fallo, la huérfana no debe bloquear cada pasada
+            if type(exc).__name__ == 'PrAbierta':  # la CI o la carga no acabaron a tiempo: la PR vale y no se cierra
+                print(f'La PR #{pr["number"]} sigue abierta: {exc}', flush=True)
+                return True
             print(f'::warning::La PR #{pr["number"]} no se pudo retomar ({type(exc).__name__}: {exc}): sale una nueva', flush=True)
             gh('pr', 'close', str(pr['number']), '--comment',
                f'No se pudo retomar ({type(exc).__name__}); la sustituye una publicación nueva validada antes de abrir su PR.')
@@ -1517,6 +1520,9 @@ def publicar_con_reintentos(publicar=None, intentos=3):
         try:
             return publicar()
         except Exception as exc:  # noqa: BLE001 - StaleMerge vive en publish-radar-refresh.py, cargado dentro
+            if type(exc).__name__ == 'PrAbierta':  # la carga sigue en marcha: se fusiona cuando acabe
+                print(f'Publicación aplazada: {exc}', flush=True)
+                return False
             if type(exc).__name__ != 'StaleMerge' or intento == intentos:
                 raise
             print(f'::warning::{exc} (intento {intento + 1} de {intentos})', flush=True)
