@@ -4,33 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años se sitúa Contar a cidade (Obras de autor/a), de Ailin Monjeau, dentro del tramo de 3 a 5 años. Sus 32 páginas en tapa dura corresponden a un álbum breve para esa edad.",
+      "texto": "A partir de 3 años, convoca a las familias que buscan un álbum en gallego para contar escenas cotidianas. Ailin Monjeau, traducida por Manuela Rodríguez, arma un paseo coral donde la plaza final invita a señalar figuras.",
       "evidencias": [
-        "titulo",
-        "autores",
         "edad_recomendada",
-        "genero_amazon",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Treinta y dos páginas y tapa dura de Kalandraka Editora forman el objeto completo. La edad recomendada, a partir de 3 años, coincide con la franja de 3 a 5 años asignada al título.",
+      "texto": "Con 32 páginas en tapa dura, soporta bien las manos pequeñas de la franja indicada. El volumen de Kalandraka Editora favorece el repaso compartido antes de dormir o en mesa.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Contar la ciudad (Obras de autor/a), también de Ailin Monjeau, celebra la ciudad como espacio diverso y abierto al encuentro. Frente a esa versión, Contar a cidade (Obras de autor/a) presenta el mismo planteamiento urbano con el título en su otra forma.",
+      "texto": "Comparte la misma arquitectura coral de Contar la ciudad, pero esta entrega se lee en gallego con el respaldo de Kalandraka Editora. Cambia sobre todo el idioma de acompañamiento para quien busca mantener el álbum en su lengua.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788413434889"
@@ -39,6 +37,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b756402af0e9d790",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "eecded7951b61a20",
+  "origen": "gemini-web"
 }

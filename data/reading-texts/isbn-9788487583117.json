@@ -1,40 +1,41 @@
 {
   "id": "isbn-9788487583117",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a las compañías y a los estudiosos del montaje que quieran el texto con su puesta en escena. Se publicó con motivo de su estreno en el Teatro de la Comedia en 1996.",
+      "texto": "Interesa a directores, intérpretes y estudiosos de escena que buscan el texto dramático vinculado a un montaje concreto. Este ejemplar reúne el drama de Molière editado con motivo de su estreno en el Teatro de la Comedia en 1996.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El texto de Moliere se lee junto a su montaje de 1996 en el Teatro de la Comedia, dentro de los Textos de Teatro Clásico. Son 98 páginas centradas en esa producción concreta y en las artes escénicas, no en una edición general de la obra. Sirve para comparar lo escrito con lo representado.",
+      "modulo": "encaje_documentado",
+      "texto": "El cruce entre dramaturgia y puesta en escena marca el interés de estas 98 páginas publicadas por el Ministerio de Cultura. Quien busque solo lectura de gabinete se topa con la huella de una representación fechada a mediados de los noventa.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "genero_amazon",
-        "titulo"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teatro I: La escuela de las mujeres / El tartufo / Don Juan / El misántropo / Anfitrión reúne cinco obras de Molière. Textos de Teatro Clasico N 17 (F) El Mi se concentra en una sola y en su montaje de 1996.",
+      "texto": "Frente a Teatro I, que agrupa varias piezas del dramaturgo sin ceñirse a una función concreta, este cuaderno acota el foco en un único montaje. Con Teatro II comparte el linaje escénico de Molière, aunque allí el volumen amplía el repertorio a distintos títulos esenciales.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408173236",
-        "isbn-9788491053736"
+        "isbn-9788491053736",
+        "isbn-9788491053743"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fecaa2e6cf1c0808",
-  "origen": "meta-web"
+  "fuente_hash": "7b775df02c66bf22",
+  "origen": "gemini-web"
 }

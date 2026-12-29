@@ -1,51 +1,48 @@
 {
   "id": "isbn-9783662741955",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para los estudiantes y docentes de matemáticas, física, ingeniería o informática que trabajan con cálculo aplicado. A lo largo de sus 563 páginas, Thomas Richter, Henry Von Wahl y Thomas Wick desarrollan teoría, demostraciones y código en Python.",
+      "texto": "Manual universitario de 563 páginas para estudiantes de matemáticas, física, informática e ingeniería que buscan unir teoría numérica y práctica. Thomas Richter, Henry Von Wahl y Thomas Wick separan el álgebra lineal del análisis.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Traducción al español de la segunda edición alemana de Springer, firmada por Dandy Rueda Castillo y Stefan Frei, en tapa dura de 563 páginas. Incorpora materiales interactivos de Jupyter en GitHub y publicación prevista el 6 de marzo de 2027.",
+      "texto": "Traducción al español de Dandy Rueda Castillo y Stefan Frei sobre la segunda edición alemana de 2024, encuadernada en tapa dura. Mantiene el rigor de Springer y enlaza materiales interactivos de Jupyter en GitHub.",
       "evidencias": [
-        "edicion",
-        "editorial",
         "traduccion",
-        "numero_paginas",
-        "fecha_publicacion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Precisión, eficiencia, robustez y estabilidad se separan por bloques de álgebra lineal y análisis matemático. El enfoque conecta la modelización clásica con redes neuronales y aprendizaje automático.",
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen detalla su precisión, su eficiencia, su robustez y su estabilidad mediante demostraciones, ejemplos y código en Python, además de sus vínculos con el aprendizaje automático. Sirve tanto para el aula como para comprobar sus algoritmos paso a paso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Fundamentos del aprendizaje automático comparte el rigor formal aplicado a cómputo, pero aquí el eje es la discretización y estabilidad numérica. Frente a Desarrollo Multiplataforma con Inteligencia Artificial, prioriza la demostración matemática sobre el despliegue de aplicaciones.",
+      "texto": "Comparte con Ciencia de Datos. Teoría y práctica con Python el uso de código aplicado, pero aquí manda la fundamentación matemática de los métodos. Frente a Fundamentos de la teoría del consumo, cambia el modelado económico por el cálculo científico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783565944484",
-        "isbn-9786630450613"
+        "isbn-9791388334436",
+        "isbn-9791387803193"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "243efc3f9fffefac",
+  "fuente_hash": "b71073edfd187568",
   "origen": "gemini-web"
 }

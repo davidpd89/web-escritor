@@ -1,31 +1,43 @@
 {
   "id": "isbn-9788413843124",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 8 a 12 años, conecta con los chavales que siguen los partidos de la NBA y quieren repasar los hitos de Luka Doncic, Michael Jordan o Pau Gasol. Javier Serrano apoya su recorrido en fotografías en color de las jugadas.",
+      "texto": "Es un repaso ilustrado de 8 a 12 años para los aficionados jóvenes que quieren conocer récords y figuras de la NBA. Javier Serrano reúne 164 páginas en La Esfera de los Libros.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 164 páginas en tapa blanda y fotografías en color de jugadas, se ajusta a la franja de 8 a 12 años con preguntas y datos breves. Su estructura permite saltos entre perfiles de jugadores.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El Manual del Buen Corredor, cambia las pautas de entrenamiento por el escaparate de estrellas del parqué. Con Jugones comparte la estructura de semblanzas rápidas, pero aquí el foco se queda en el aro y no en el fútbol.",
+      "texto": "Frente a Jugones, centrada en futbolistas como Messi, Cristiano, Pelé o Maradona, aquí el catálogo se limita al parqué estadounidense. Con Lebron James vs. Michael Jordan comparte la comparación de estrellas, pero abre el abanico a más nombres.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490602706"
+        "isbn-9798348064846"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0eb61a86eb4d5742",
+  "fuente_hash": "8db2138ef3ca1cda",
   "origen": "gemini-web"
 }

@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 13 años, Viaje a Andrómeda aborda la soledad adolescente mediante la relación entre dos estudiantes aislados. Interesa a lectores de historias sentimentales donde la comunicación y el paso del tiempo modifican los vínculos. Héctor y Andrómeda se acercan durante el instituto, pero su relación cambia después de una separación prolongada.",
+      "texto": "Novela juvenil de 224 páginas, indicada desde los 13 años para quienes buscan un romance pausado sobre la incomunicación. Francesc Miralles sitúa en Crossbooks el reencuentro entre Héctor y Andrómeda.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 13 años, la historia trata el aislamiento social, la timidez y las dificultades para expresar sentimientos. Héctor teme no ser comprendido y Andrómeda mantiene una distancia deliberada respecto a sus compañeros. Un acontecimiento desafortunado altera su relación, por lo que el relato incorpora momentos de tristeza e incertidumbre emocional.",
+      "texto": "A partir de los 13 años, su ritmo es contenido, aunque el suceso que separa a los protagonistas y el peso del duelo pueden tocar fibras sensibles. El tono evita el melodrama extremo para centrarse en la escucha mutua.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,31 +23,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La distancia entre Héctor y Andrómeda comienza en el instituto, donde ambos mantienen formas distintas de aislamiento. Un suceso inesperado provoca un acercamiento que termina interrumpido. Cinco años después, el reencuentro permite explorar cómo han cambiado sus sentimientos y si la amistad puede transformarse en una relación amorosa.",
+      "texto": "Dos compañeros aislados en el instituto vuelven a cruzarse cinco años después de una ruptura marcada por la desgracia. La tensión nace de la dificultad para nombrar lo ocurrido sin quebrar el vínculo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Viaje a Andrómeda se publicó en Crossbooks en enero de 2025, en una edición de tapa blanda de 224 páginas. La novela de Francesc Miralles sigue a Héctor y Andrómeda desde sus años de instituto hasta un reencuentro posterior. Su extensión permite desarrollar ambos momentos de la relación dentro de un único volumen.",
+      "texto": "Edición en tapa blanda dentro de Crossbooks, también disponible en Kindle, con 224 páginas pensadas para una lectura lineal. Mantiene la línea de ficción juvenil del autor sin añadidos críticos.",
       "evidencias": [
         "edicion",
-        "fecha_publicacion",
+        "editorial",
+        "formatos_disponibles",
         "numero_paginas",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Latidos también presenta una relación juvenil que comienza con un encuentro entre desconocidos, Remo y Carol, en un aeropuerto. Viaje a Andrómeda parte de la soledad compartida por Héctor y Andrómeda en el instituto y desarrolla su vínculo a través de una separación y un reencuentro cinco años después. Ambas historias exploran cómo un acercamiento personal puede transformar una relación.",
+      "texto": "Comparte con Tú eres la noche la introspección y el aire enigmático, pero da más espacio al reencuentro romántico. Frente a Pulsaciones, prescinde del sobresalto clínico para centrarse en la distancia emocional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467585889"
+        "isbn-9788467563078",
+        "isbn-9788490437728"
       ]
     }
   ],
@@ -52,5 +56,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "e2e65f0c7629b3b7",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

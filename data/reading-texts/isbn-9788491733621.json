@@ -4,17 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendado a partir de 14 años para seguidores de gags sobre videojuegos: Jose Fonollosa concentra en 72 páginas chistes rápidos en tapa dura. Encaja con quien reconoce los tópicos competitivos y los consume en clave de parodia.",
+      "texto": "Desde los 14 años, los aficionados a los videojuegos competitivos pueden disfrutar de una recopilación humorística sobre situaciones reconocibles durante las partidas. Fornait convierte los incidentes y comportamientos habituales de los jugadores en bromas gráficas, sin plantearse como una guía para mejorar las habilidades de juego.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "El corte de 14 años responde a un humor deslenguado y a burlas de partida multijugador sin carga dramática ni escenas explícitas. Su principal filtro es la familiaridad con el vocabulario y las manías del juego en línea.",
+      "texto": "La recomendación comienza a los 14 años. El contenido se apoya en bromas sobre videojuegos y experiencias de sus participantes. La descripción no señala violencia gráfica ni asuntos especialmente delicados; su principal requisito es conocer las convenciones del juego parodiado para entender las referencias humorísticas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,7 +21,7 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta prescinde de arco narrativo para encadenar situaciones absurdas nacidas de partidas, derrotas y manías colectivas. Funciona como sátira situacional apoyada en el reconocimiento inmediato del medio.",
+      "texto": "La obra reúne situaciones cómicas inspiradas en las experiencias de los jugadores de un videojuego popular. Su estructura se orienta a la sucesión de anécdotas y exageraciones, no a una trama de aventuras continuada. El conflicto humorístico nace del contraste entre las expectativas de quien juega y los imprevistos que aparecen durante las partidas.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
@@ -30,7 +29,7 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Go! comparte el mecanismo de parodiar un fenómeno lúdico de masas, aunque traslada el chiste del callejeo móvil al entorno de arena. Frente a La Chica Bona, deja fuera el costumbrismo familiar para centrarse en el ocio digital.",
+      "texto": "Go! también parodia un videojuego popular mediante incidentes cotidianos y comportamientos exagerados de sus jugadores. La Chica Bona utiliza el humor gráfico para abordar experiencias de maternidad y vida diaria. Fornait mantiene el enfoque cómico, pero concentra sus referencias en las situaciones propias de los videojuegos competitivos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0bf0d2ba9c3270e8",
-  "origen": "gemini-web"
+  "fuente_hash": "3ee85e5499276fd9",
+  "origen": "copilot-web"
 }

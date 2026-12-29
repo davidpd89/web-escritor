@@ -1,40 +1,31 @@
 {
   "id": "isbn-9788468341453",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, para estudiantes que han terminado tercero de ESO y quieren preparar la asignatura de Lengua de cuarto. El cuaderno repasa comprensión lectora, ortografía, gramática, vocabulario y escritura. Su recorrido utiliza un viaje en tren como hilo conductor de las actividades.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación comienza a los 14 años y el contenido corresponde al repaso académico de tercero de ESO. Los ejercicios trabajan destrezas lingüísticas y preparación para el curso siguiente. Su dificultad depende del dominio previo de lectura, gramática y expresión escrita, no de contenidos narrativos sensibles.",
+      "texto": "Al terminar 3.º de ESO, a partir de 14 años, este cuaderno prepara la Lengua castellana de 4.º. Un viaje en tren ordena el repaso de lo aprendido durante el curso anterior.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El cuaderno organiza un repaso de Lengua castellana mediante una secuencia de actividades ambientada en un trayecto ferroviario. Cada etapa permite revisar conocimientos adquiridos durante tercero de ESO. El objetivo es detectar dificultades y consolidar habilidades antes de comenzar cuarto.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Comprensión lectora, ortografía, gramática, léxico y expresión escrita se repasan por estaciones del trayecto. La meta es comprobar qué se sabe antes de empezar el curso siguiente.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pepita Jiménez también puede utilizarse en el estudio de literatura gracias a sus notas e introducción, pero se centra en una obra concreta. Prepara lengua castellana 4 ESO reúne actividades de varias áreas lingüísticas. La vida es sueño ofrece otra lectura anotada, frente al repaso transversal de comprensión, gramática y escritura de este cuaderno.",
+      "texto": "El libro de la selva cuenta a Mowgli huyendo de Shere Khan, una lectura narrativa sin ejercicios de lengua. La vida es sueño y Pepita Jiménez son ediciones con introducción y notas, no cuadernos de repaso de 3.º de ESO.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788468341668",
         "isbn-9788468340081",
         "isbn-9788468340104"
       ]
@@ -43,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aa31899f1ebddc43",
-  "origen": "copilot-web"
+  "fuente_hash": "fbcad00052c204b5",
+  "origen": "meta-web"
 }

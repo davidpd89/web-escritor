@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788498733228",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 10 años que pasean por la sierra de Guadarrama buscando vida animal. Fernando Gómez Velasco parte de que la fauna silvestre evita el contacto humano.",
+      "texto": "Desde los 10 años, los lectores interesados en observar animales durante sus excursiones encontrarán una introducción a las señales de la fauna de la Sierra de Guadarrama. El libro parte de una dificultad habitual: muchos animales evitan a las personas, aunque su presencia puede reconocerse por las huellas y rastros que dejan.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Un lugar de gran biodiversidad puede parecer vacío de vida animal, y nada más lejos de la realidad. Las huellas y los rastros permiten leer esa presencia escondida en 128 páginas.",
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación comienza a los 10 años. Sus 128 páginas en tapa blanda ofrecen una lectura de naturaleza centrada en la observación de fauna silvestre. La extensión resulta manejable para jóvenes interesados en conocer el entorno de la Sierra de Guadarrama y comprender por qué los animales pueden pasar inadvertidos.",
       "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En Guía de fauna venenosa de la Sierra de Guadarrama, sus autores enseñan a conocer e identificar la fauna potencialmente peligrosa de la sierra. En Astronomía en gráficos, Giles Sparrow ofrece sus explicaciones sencillas con gráficos grandes y coloridos para sus estudiantes, mientras que este libro sigue las huellas y los rastros de su fauna escondida.",
+      "texto": "Guía de fauna venenosa de la Sierra de Guadarrama comparte el territorio de observación, pero se concentra en especies potencialmente peligrosas. Las formas de la naturaleza propone una exploración visual más amplia del mundo natural. Huellas y rastros de la Sierra de Guadarrama dirige la atención a las señales de animales difíciles de observar directamente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788498736083",
-        "isbn-9788428218016"
+        "isbn-9780241839348"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0a609b2b7d954fcc",
-  "origen": "meta-web"
+  "fuente_hash": "7d61877b393d10fe",
+  "origen": "copilot-web"
 }

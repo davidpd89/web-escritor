@@ -1,31 +1,40 @@
 {
   "id": "isbn-9789564074160",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Destinado a estudiantes e investigadores de teoría jurídica interesados en el significado de la validez normativa. Alf Ross examina la relación entre las obligaciones legales y morales, cuestionando la utilidad científica de determinadas interpretaciones de la autoridad jurídica.",
+      "texto": "Compendio breve de 128 páginas para juristas y filósofos del derecho que examinan la frontera entre norma y moral. Alf Ross publica estos estudios en Ediciones Olejnik.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Discute cómo la noción normativa de validez sostiene la autoridad estatal frente a lecturas iusnaturalistas y empiristas. Su registro es analítico y de debate doctrinal.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Derecho y Moral comparte la preocupación por los fundamentos normativos del ordenamiento jurídico y su carácter obligatorio. El concepto De Validez Y Otros Estudios concentra el análisis en la noción de validez y en las dificultades que plantea atribuir una cualidad moral a las obligaciones legales.",
+      "texto": "Dialoga con Sobre algunos aspectos fundamentales de la noción de Ley en Francisco Suárez en la disección conceptual, pero adopta una crítica empirista. Frente a En los márgenes del Estado moderno, estrecha el foco hacia la teoría de la norma.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789564077680"
+        "isbn-9788425452932",
+        "isbn-9791370475376"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1583bf73f5cbe741",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3453c1a36252715a",
+  "origen": "gemini-web"
 }

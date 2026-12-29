@@ -1,37 +1,40 @@
 {
   "id": "isbn-9788416461806",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para los lectores que pedalean en solitario por los caminos de sirga del Canal Imperial de Aragón y quieren su historia. José Carlos Arnal hilvana a Goya, Pignatelli, Sender, García Mercadal, Winthuysen y Ramón Acín en un relato personal.",
+      "texto": "Ensayo de 229 páginas para lectores sensibles a la memoria urbana y al legado de la Ilustración en Aragón. José Carlos Arnal teje testimonios en Xordica desde el pulso de la bicicleta.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El homenaje a Zaragoza y a la huella milenaria del agua en su identidad oscila entre la admiración y la desolación. El olvido, la incomprensión y las ambiciones imposibles pesan sobre la gran obra pública de la Ilustración española.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Sigue el rastro del agua en Zaragoza a través de figuras como Goya, Pignatelli, Sender o Ramón Acín. Su mirada oscila entre la admiración por la obra pública y la melancolía ante el olvido.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos recoge el bagaje de Vicente Blasco Ibáñez tras la Primera Guerra Mundial y sus viajes. Rayuela llega en edición conmemorativa de la RAE y la ASALE, frente a los ciclistas solitarios del Canal Imperial y Zaragoza.",
+      "texto": "Comparte con Homenaje a Cataluña el cruce entre testimonio personal y paisaje, pero cambia el frente bélico por una ruta hidráulica. Frente a Madrid brutal 2, sustituye el inventario arquitectónico por una evocación literaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420437484"
+        "isbn-9791387752170",
+        "isbn-9788498736229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "11e76f3120df3e15",
-  "origen": "meta-web"
+  "fuente_hash": "7e1bfe1926a7ac19",
+  "origen": "gemini-web"
 }

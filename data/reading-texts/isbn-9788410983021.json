@@ -1,41 +1,34 @@
 {
   "id": "isbn-9788410983021",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los jóvenes aficionados a los enigmas científicos tienen en Viaje al centro de la tierra una expedición subterránea. El desciframiento de un antiguo mensaje y la participación de un profesor de mineralogía convierten la curiosidad intelectual en el motor de la aventura.",
+      "texto": "Para lectores infantiles atraídos por las expediciones extraordinarias, esta entrega de Julio Verne para niños plantea una aventura de exploración subterránea. Una inscripción antigua impulsa a un profesor, su sobrino y un guía a internarse en un volcán islandés, donde el interés científico se mezcla con el riesgo de lo desconocido.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El volcán islandés Snæfellsjökull sirve de entrada a una expedición que combina conocimientos geológicos e imaginación científica. La inscripción atribuida a Arne Saknussemm proporciona una conexión entre los descubrimientos del pasado y la exploración de territorios desconocidos.",
-      "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viaje al centro de la Tierra, de Austral Intrépida, presenta otra edición de la misma expedición imaginada por Julio Verne. Ambas permiten seguir la exploración de Otto Lidenbrock, aunque la publicación de Austral Intrépida cuenta con una cubierta diseñada por Pete Lloyd.",
+      "texto": "Viaje al centro de la Tierra y El viaje al centro de la tierra comparten la expedición hacia el interior del planeta y el interés por la exploración científica. Esta edición pertenece a la colección Julio Verne para niños y se presenta en tapa dura, mientras que las otras permiten acercarse al mismo relato desde colecciones diferentes.",
       "evidencias": [
-        "titulo",
-        "autores",
         "afines_catalogo",
+        "saga_amazon",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788467756791",
         "isbn-9788467050660",
-        "isbn-9788467756791"
+        "isbn-9788497946124"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "677a1cb259798fd0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2c4a41a215d04e43",
+  "origen": "copilot-web"
 }

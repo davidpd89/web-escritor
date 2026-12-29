@@ -4,21 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La prevención cardiovascular es el punto de partida para lectores interesados en comprender cómo influyen sus hábitos en la salud. El cardiólogo José Abellán aborda la alimentación, el descanso y las relaciones sociales desde una perspectiva centrada en el cuidado del corazón.",
+      "texto": "Manual preventivo de 320 páginas para quienes desean reorganizar su dieta, sus ritmos y su descanso antes de que aparezca la clínica. El cardiólogo José Abellán ordena sus cuatro pilares en Penguin Bolsillo, con la aportación de Jordi Cruz.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tu corazón tiene algo que decirte presta atención a síntomas cotidianos que pueden motivar una reflexión sobre la salud. Lo que tu corazón espera de ti pone mayor énfasis en los hábitos preventivos, especialmente en la alimentación, el descanso y la relación con el entorno.",
+      "texto": "Coincide con Tu corazón tiene algo que decirte en la lectura preventiva de sus señales, pero aquí la estructura gira en torno a un programa de cuatro ejes. Frente a Recetas para vivir con salud, prioriza el marco de hábitos y ritmos sobre el recetario.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408317241"
+        "isbn-9788408317241",
+        "isbn-9788408180623"
       ]
     }
   ],
@@ -26,5 +30,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "10d6ce003d7bebea",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

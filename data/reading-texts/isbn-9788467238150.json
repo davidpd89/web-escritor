@@ -4,30 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien ha seguido a Kurt Wallander hasta su décima entrega en la serie de Henning Mankell. Esta edición de Círculo de Lectores de 2009 se presenta en cartoné con sobrecubierta.",
+      "texto": "Es el décimo y último Kurt Wallander para la lectora o el lector que cierra la serie de Henning Mankell en orden. Esta salida de Círculo de Lectores, en cartoné con sobrecubierta, suma sus 520 páginas al final del recorrido.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El cierre de la serie de Kurt Wallander, en su décimo volumen, marca el lugar de esta novela policiaca. La edición documentada ocupa 520 páginas en tapa dura, según sus datos de publicación.",
+      "texto": "Su lugar es el de cierre: después de nueve entregas, el hombre inquieto del título marca el tono del adiós. Se lee como novela de misterio y thriller violento, con el peso de ser la décima de diez.",
       "evidencias": [
         "saga_amazon",
-        "numero_paginas",
-        "formatos_disponibles"
+        "genero_amazon",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En La leona blanca, Henning Mankell firma una de sus novelas políticamente más comprometidas. En El Hombre Inquieto, el interés se concentra en cambio en cerrar la serie de Kurt Wallander con su décima entrega.",
+      "texto": "La leona blanca es la tercera entrega y una de las novelas políticamente más comprometidas de Mankell. El chino figura como su mayor éxito de ventas; aquí lo decisivo es terminar la serie de Wallander.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
-        "titulo"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788483830956",
         "isbn-9788483102374"
       ]
     }
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9a2de16527865155",
+  "fuente_hash": "f0dc785a6e2099b3",
   "origen": "meta-web"
 }

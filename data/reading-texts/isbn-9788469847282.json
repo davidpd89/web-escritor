@@ -1,49 +1,41 @@
 {
   "id": "isbn-9788469847282",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, La cuchara menguante interesa a lectores que quieren conocer la química mediante historias de sus descubrimientos. Sam Kean relaciona los elementos de la tabla periódica con conflictos científicos, medicina, arte y ambiciones personales. Los episodios de Gandhi y Marie Curie muestran cómo la ciencia se cruza con la historia.",
+      "texto": "A partir de 14 años, anecdotario químico para quienes prefieren entender los elementos por intrigas, guerras y manías humanas. Sam Kean reúne 248 páginas con traducción de Jaime Valero Martínez.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
         "autores",
-        "genero_amazon"
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 14 años, La cuchara menguante presenta la química mediante relatos sobre científicos, rivalidades y descubrimientos. Las referencias a la codicia, la traición y los conflictos históricos introducen aspectos menos amables de la investigación. Sus 248 páginas permiten explorar la tabla periódica sin limitarse a definiciones técnicas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Recorre el yodo, el radio y el resto de la tabla periódica a través de medicina, finanzas, mitología y obsesiones de laboratorio. El enfoque prioriza el relato biográfico sobre el manual escolar.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Los elementos químicos sirven como hilo conductor para reconstruir episodios de la historia científica. Sam Kean examina cómo determinadas sustancias influyeron en la medicina, las finanzas y las reputaciones de investigadores como Marie Curie. La lectura combina explicaciones de química con anécdotas históricas sobre rivalidades, errores y descubrimientos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Lo que los libros de Historia del Arte no quieren que sepas comparte el uso de anécdotas y controversias para acercar conocimientos especializados. La cuchara menguante aplica ese enfoque a los elementos químicos y sus protagonistas históricos. Ambos relacionan el aprendizaje con episodios personales que muestran aspectos poco conocidos de sus disciplinas.",
+      "texto": "A bordo de tu curiosidad comparte el impulso divulgativo ante preguntas científicas, pero este libro ancla cada capítulo en un elemento químico. El cerebro autista se centra en neurodiversidad más que en historia de la materia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418040504"
+        "isbn-9788491996484",
+        "isbn-9788411323512"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "051a5d9929bb20a5",
-  "origen": "copilot-web"
+  "fuente_hash": "3e4ecbcee60e16f8",
+  "origen": "gemini-web"
 }

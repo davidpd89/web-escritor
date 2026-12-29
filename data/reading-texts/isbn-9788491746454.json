@@ -1,38 +1,48 @@
 {
   "id": "isbn-9788491746454",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, el planeta Cereal conviene a quien sigue a Goku y Vegeta en la secuela. Se enfrentan a Granola, convertido en el mejor guerrero del universo y sediento de venganza.",
+      "texto": "A partir de los 9 años, los seguidores de Dragon Ball Super encontrarán en el volumen 17 un enfrentamiento centrado en Goku, Vegeta y Granola. La acción combina combates de enorme poder con una rivalidad alimentada por el deseo de venganza y por malentendidos que los personajes todavía no han conseguido resolver.",
       "evidencias": [
         "edad_recomendada",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Son 192 páginas de manga en tapa blanda y Kindle, recomendadas a partir de 9 años. El choque con Granola resulta inevitable pese a los malentendidos sin resolver entre ellos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 9 años. El tomo presenta combates entre guerreros extraordinariamente poderosos y un antagonista impulsado por la venganza. La violencia forma parte de una aventura fantástica de acción, aunque la intensidad de los enfrentamientos y la hostilidad entre personajes pueden resultar relevantes para lectores más sensibles.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Goku y Vegeta llegan a un enfrentamiento con Granola en el planeta Cereal. Su adversario ha alcanzado un poder excepcional y actúa movido por un resentimiento que los protagonistas no han logrado aclarar. El conflicto enfrenta la fuerza de los combatientes con la dificultad de detener una lucha provocada por interpretaciones equivocadas.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super continúa después con la batalla entre Goku y Vegeta contra Granola en su punto culminante. Este tomo presenta el enfrentamiento en el planeta Cereal, con Granola ya como mejor guerrero.",
+      "texto": "Dragon Ball Serie Roja nº 258 y Dragon Ball Serie Roja nº 266 comparten el protagonismo de los combates y la continuidad de las aventuras del universo Dragon Ball. El volumen 17 de Dragon Ball Super concreta esa acción en la rivalidad con Granola y en el planeta Cereal, con la venganza como principal impulso del enfrentamiento.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413415741",
+        "isbn-9788413416588"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6dcadcc3f37fa1cf",
-  "origen": "meta-web"
+  "fuente_hash": "a5dbf9850badecf7",
+  "origen": "copilot-web"
 }

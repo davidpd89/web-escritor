@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788468471877",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Demasiadas preguntas para Luffy convienen a lectores de la serie desde los 9 años que siguen el misterio. Qué relación tiene el CP9 con Nico Robin y qué es Plutón ordenan este tomo de sospechas.",
+      "texto": "Se lo recomendaría al seguidor de One Piece que ya va por el tomo 36 y quiere el misterio de Nico Robin. Eiichiro Oda plantea la relación del CP9 con la arqueóloga y con los atentados contra el alcalde.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Las armas de la antigüedad y Cutty Flam ocupan 208 páginas de manga shonen desde los 9 años. Los atentados contra el alcalde sostienen un tomo de preguntas dentro de la búsqueda del tesoro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 9 años, sigue siendo manga shonen de piratas para lectoras y lectores jóvenes. La tensión sube con una agencia de inteligencia del Gobierno, atentados y un arma antigua llamada Plutón en el centro.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
         "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Demasiadas preguntas se acumulan para Luffy: qué es Plutón, qué son las armas de la antigüedad y quién era Cutty Flam. El conflicto deja de ser solo navegar y se vuelve conspiración del Gobierno alrededor de Robin.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 032 devuelve la paz a Skypiea tras la derrota de Ener y el toque de la campana de oro. Aquí el tono cambia a misterio: relación del CP9 con Nico Robin, atentados contra el alcalde, Plutón, armas de la antigüedad y Cutty Flam.",
+      "texto": "One Piece nº 039 continúa con Robin en las garras del CP9 por los secretos de Plutón. One Piece nº 06 (3 en 1) todavía sumaba a Chopper a la banda; aquí la tripulación ya carga con un pasado peligroso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471839"
+        "isbn-9788468471907",
+        "isbn-9788411611206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5efa93e56d0dc09b",
+  "fuente_hash": "e129f721ccc87d6e",
   "origen": "meta-web"
 }

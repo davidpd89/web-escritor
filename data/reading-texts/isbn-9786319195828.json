@@ -1,29 +1,40 @@
 {
   "id": "isbn-9786319195828",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La atención y los vínculos humanos centran este ensayo para adultos interesados en las consecuencias de la conexión digital. Sus capítulos pasan de la vida afectiva a la neurobiología de las relaciones y el desencuentro social. El recorrido incorpora datos, una reflexión sobre la delegación de lo humano y un manifiesto final.",
+      "texto": "Docentes y lectores de educación que notan la distracción del otro tienen un ensayo breve de cinco autores. Alejandro Castro Santander y su equipo ordenan el problema en capítulos sobre vida afectiva y conexión.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ilusión por la conexión y la intemperie conectada preceden a la neurobiología de los vínculos humanos. El cierre pasa por reconstruir el nosotros, delegar lo humano y un manifiesto final.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Deshacer la ansiedad también recurre al funcionamiento del cerebro para examinar dificultades humanas, pero se presenta como una guía de entrenamiento personal. Distraídos del otro desplaza la atención hacia las relaciones y el debilitamiento de los vínculos. Su estructura combina datos sobre el desencuentro, neurobiología y propuestas para reconstruir la convivencia.",
+      "texto": "La mente de los justos, de Jonathan Haidt, explica por qué política y religión dividen a gente sensata desde la moral. Rehacer el mundo, materializar la vida, de Lola López Mondéjar, mira síntomas de una enfermedad digital, más amplio que educar la atención.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786076393284"
+        "isbn-9788423440924",
+        "isbn-9788433952325"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "342ac630b69e0cf5",
-  "origen": "copilot-web"
+  "fuente_hash": "fb8fc3cc30cfe837",
+  "origen": "meta-web"
 }

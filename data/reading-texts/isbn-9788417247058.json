@@ -1,29 +1,42 @@
 {
   "id": "isbn-9788417247058",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Versión ilustrada entre 9 y 17 años, adecuada para quien quiere entrar en el relato de Arnau Estanyol a través de la viñeta. Condensa el arranque en la Ribera sin exigir el volumen extenso en prosa.",
+      "texto": "Entre los 9 y los 17 años, los lectores interesados en aventuras históricas ilustradas pueden descubrir la historia de Arnau Estanyol en formato de cómic. La acción transcurre en la Barcelona del siglo XIV, durante la construcción de Santa María de la Mar. El protagonista llega a la ciudad con su padre buscando la libertad y debe encontrar su lugar en una sociedad marcada por las diferencias de clase.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 192 páginas en cartoné y margen de 9 a 17 años, equilibra densidad argumental y lectura visual directa. Su extensión media facilita seguir el salto de siervo a ciudadano en pocas sesiones.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comprende de los 9 a los 17 años. La historia presenta la servidumbre, las desigualdades entre clases sociales y las dificultades de una familia humilde para alcanzar una vida libre. Su ambientación medieval puede requerir explicaciones sobre la posición de los siervos y los privilegios de los grupos acomodados. Las 192 páginas se presentan en formato de novela gráfica.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Arnau llega con su padre a una Barcelona próspera, pero marcada por las diferencias entre los grupos sociales. Su origen humilde contrasta con las oportunidades que ofrece una ciudad en expansión. La construcción de un gran templo sirve de marco a una historia de movilidad social, libertad y relaciones entre personas de distinta condición.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los herederos de la tierra, se queda en el origen de Arnau y en la clave gráfica en vez de abordar la secuela novelada. Con La catedral del mar comparte el mismo punto de partida, cambiando la inmersión de novela larga por el montaje en cómic.",
+      "texto": "La catedral del mar (edición especial con cantos pintados) permite leer la historia de Arnau en su formato de novela, mientras este volumen la presenta mediante viñetas. Los herederos de la tierra continúa la saga y amplía su recorrido histórico. El cómic se concentra en los acontecimientos de la primera historia, con la construcción de Santa María de la Mar como escenario central.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
       ],
       "enlaces": [
         "isbn-9788466388177",
@@ -34,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "700c8a0d57f39c4e",
-  "origen": "gemini-web"
+  "fuente_hash": "10917ff2a74aeb8d",
+  "origen": "copilot-web"
 }

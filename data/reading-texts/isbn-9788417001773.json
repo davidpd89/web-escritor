@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, seguidores de 72 Kilos en redes sociales encuentran sus mejores viñetas reunidas. Los dibujos hablan de seres humanos que piensan, sienten, dudan y aman.",
+      "texto": "Desde los 12 años, puede interesar a quienes disfrutan de las reflexiones emocionales expresadas mediante dibujos. Las viñetas de 72 Kilos abordan sentimientos reconocibles y experiencias afectivas que permiten establecer conexiones entre las situaciones representadas y la propia vida.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es a partir de 12 años, con temas de amor, sentimientos y dudas en clave ilustrada. No hay una trama continua, sino viñetas que funcionan como espejo de quien las mira.",
+      "texto": "La recomendación editorial comienza a los 12 años. El contenido gira alrededor de experiencias afectivas, incertidumbres y sentimientos personales, cuestiones que pueden adquirir especial resonancia emocional durante la adolescencia.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,29 +21,32 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La selección recorre el universo artístico del dibujante entre el amor y las dudas cotidianas. Cada viñeta se lee suelta y propone reconocerse en personajes que sienten como el lector.",
+      "texto": "El conjunto propone una lectura articulada mediante viñetas que representan distintas maneras de sentir, pensar y relacionarse. Su centro de interés es el reconocimiento de las experiencias humanas a través del lenguaje gráfico y de situaciones de carácter íntimo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen incluye material inédito junto a una selección de sus mejores viñetas publicadas. Sus 112 páginas reúnen por fin en libro a un ilustrador popular en las redes sociales.",
+      "texto": "Las ilustraciones difundidas anteriormente en redes sociales conviven en este volumen con material inédito. La recopilación publicada por Ediciones B consta de 112 páginas y está disponible tanto en tapa dura como en Kindle.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pequeño libro de los padres también es de 72 Kilos, pero dedica dibujos y palabras a los padres que dejan huella. El club de los eternos 27 trata el precio de la fama como novela, no como viñetas.",
+      "texto": "El pequeño libro de los padres y El pequeño libro del amor desarrollan mediante ilustraciones cuestiones afectivas presentes también en esta recopilación. El primero se concentra en la figura paterna y el segundo en las distintas manifestaciones amorosas, mientras Las vidas que dibujamos abarca un repertorio emocional más amplio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788466684101",
-        "isbn-9788417114527"
+        "isbn-9788466677387"
       ]
     }
   ],
@@ -51,5 +54,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6ca9b22b028698b2",
-  "origen": "meta-web"
+  "origen": "chatgpt-web"
 }

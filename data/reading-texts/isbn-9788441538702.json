@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788441538702",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El método Mellado enseña técnicas de fotografía digital a aficionados avanzados y profesionales. Esta revisión incorpora cambios tecnológicos y ejercicios al final de cada capítulo. Los archivos originales permiten reproducir los procedimientos explicados con Photoshop y Lightroom CC 2017.",
+      "texto": "Revisión metodológica de 480 páginas, dirigida a fotógrafos aficionados, avanzados o profesionales que actualizan su flujo con Adobe CC 2017. José María Mellado publica el volumen en tapa blanda para Anaya Multimedia.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La actualización de Fotografía de Alta Calidad reorganiza las técnicas de José María Mellado con una orientación más práctica. Cada capítulo combina las explicaciones con ejercicios de aplicación y materiales digitales originales. El enfoque busca que el fotógrafo comprenda los procedimientos y pueda repetirlos directamente en Photoshop y Lightroom CC 2017.",
+      "modulo": "contenido_y_uso",
+      "texto": "Incorpora ejercicios al cierre de cada capítulo y acceso a archivos originales para practicar con Photoshop y Lightroom CC 2017. Sirve para revisar técnica de captura y revelado bajo un criterio único.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El ojo del fotógrafo también enseña a mejorar las imágenes, pero concentra su atención en el diseño y la composición. Los fundamentos de la fotografía trabaja un método más amplio de fotografía digital con ejercicios y archivos para Photoshop y Lightroom CC 2017. Ambos permiten desarrollar criterios técnicos, aunque desde aspectos diferentes del proceso fotográfico.",
+      "texto": "Jetpack Compose con IA. Curso Práctico se orienta al desarrollo móvil, lejos del revelado fotográfico que ordena este manual. Los Diez Libros de Arquitectura plantea teoría constructiva clásica sin el taller digital de Mellado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410469860"
+        "isbn-9781021182104",
+        "isbn-9791388059032"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a89ea48f3d9b1db4",
-  "origen": "copilot-web"
+  "fuente_hash": "19a6c580086a3be3",
+  "origen": "gemini-web"
 }
