@@ -1,4 +1,5 @@
 """Traductores, ilustradores y voces: quién es una persona, qué formas son el mismo nombre y cuántas obras cuentan."""
+import importlib.util
 import sys
 import unittest
 from pathlib import Path
@@ -51,6 +52,42 @@ class OficiosLibro(unittest.TestCase):
         pieza = {'id': 'F1', 'titulo': 'Reina Roja', 'anio': 2024, 'tipo': 'Serie', 'reparto': ['Vicky Luengo', 'Hovik Keuchkerian'],
                  'papeles': {'Vicky Luengo': 'Antonia Scott'}}
         self.assertIn('Vicky Luengo (Antonia Scott) y Hovik Keuchkerian', extras_amazon.lista_piezas([pieza], 'x-21', '2026-12-27'))
+
+
+class ObrasDeOficio(unittest.TestCase):
+    """La página de quien traduce, ilustra o narra cuenta obras, no ediciones: Gemma Rovira salía con 51 y citaba dos veces
+    «Harry Potter y el misterio del príncipe» (29/12)."""
+
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location('builder_oficios', Path(__file__).resolve().parents[1] / 'scripts/build-reading-catalogue.py')
+        cls.b = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.b)
+
+    def claves(self, *titulos):
+        return len({self.b.clave_de_oficio(libro(1, titulo=t)) for t in titulos})
+
+    def test_las_ediciones_de_una_obra_cuentan_una_vez(self):
+        orden = 'Harry Potter y la Orden del Fénix'
+        self.assertEqual(self.claves(
+            orden, orden + ' – Gryffindor (Harry Potter [edición del 20º aniversario] 5)',
+            orden + ' – Ravenclaw (Harry Potter (edición del 20º aniversario) 5)',
+            orden + ' (Harry Potter [edición con la portada ilustrada por Jonny Duddle] 5) (edición con marcapáginas de regalo)'), 1)
+        self.assertEqual(self.claves('Reckless (Saga Powerless 2): Secretos. Traición', 'Reckless (edición especial Pae & Kai) (Saga Powerless 2)'), 1)
+
+    def test_tomos_estuches_y_adaptaciones_son_otra_obra(self):
+        for a, b in (('Derecho Constitucional Español (II): Participación', 'Derecho Constitucional Español (III). Los derechos'),
+                     ('El puño del cielo azul (Souten no Ken) nº 05/14: 5', 'El puño del cielo azul (Souten no Ken) nº 04/14: 4'),
+                     ('Historia Monetaria (La Moneda Macuquina) Tomo III', 'Historia Monetaria (La Moneda Macuquina) Tomo IV'),
+                     ('Dune (Las crónicas de Dune 1)', 'Dune (estuche con: Dune | El mesías de Dune)'),
+                     ('La Pirámide Roja (Los Kane 1)', 'La Pirámide Roja (Los Kane [cómic] 1): Novela gráfica'),
+                     ('Gruñón - Gruñón', 'Gruñón - Gruñón recién exprimido')):
+            self.assertEqual(self.claves(a, b), 2, a)
+
+    def test_quien_tiene_pagina_la_conserva_aunque_cuente_menos(self):
+        libros = [libro(i, titulo=t, traductores=['Ana Ruiz']) for i, t in enumerate(('Uno (A): x', 'Uno (A): y', 'Dos'))]
+        salida = of.personas(libros, 'traductores', lambda b: b['titulo'], lambda ls: len(self.b.obras_de_oficio(ls)))
+        self.assertEqual([p['obras'] for p in salida], [2])
 
 
 if __name__ == '__main__':

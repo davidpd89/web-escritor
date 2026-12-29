@@ -7864,7 +7864,7 @@ OFICIO_TARJETAS = 24  # tarjetas a la vista en la página de quien traduce, ilus
 
 def oficios(data):
     """{oficio: [persona]} de oficios_libro con página propia."""
-    return cached(data, 'oficios', lambda: {o: oficios_libro.personas(published_books(data), o, lambda b: (edition_key(b['titulo']), (b['autores'] or [''])[0]))
+    return cached(data, 'oficios', lambda: {o: oficios_libro.personas(published_books(data), o, lambda b: (edition_key(b['titulo']), (b['autores'] or [''])[0]), lambda libros: len(obras_de_oficio(libros)))
                                             for o in oficios_libro.OFICIOS})
 
 
@@ -7882,13 +7882,39 @@ def oficio_verbo(p):
     return 'ha ilustrado' if p['oficio'] == 'ilustradores' else 'pone voz a'
 
 
+DE_OFICIO_APARTE = re.compile(r'\b(?:tomo|vol|volumen|parte|estuche|contiene|comic|novela grafica|adaptacion)\b')
+
+
+def clave_de_oficio(b):
+    """Obra de un libro para contar las de quien traduce, ilustra o narra. Amazon mete la edición dentro del título: «Harry
+    Potter y la Orden del Fénix – Ravenclaw (…)» y «(…) (edición con marcapáginas)» son la misma obra. Vale el título hasta
+    el primer paréntesis, sin la palabra suelta tras el guion; un tomo («(II)», «nº 07/14») sigue siendo otra obra."""
+    titulo = b['titulo']
+    corto, _, resto = titulo.partition(' (')
+    while resto != (menos := re.sub(r'[(\[][^()\[\]]*[)\]]', ' ', resto)):
+        resto = menos
+    fuera = resto.partition(')')[2]
+    if not corto.strip() or re.match(r'[IVX]+\)', resto) or re.search(r'\d', fuera) or DE_OFICIO_APARTE.search(_plain(titulo)):
+        corto = titulo
+    elif re.fullmatch(r'\S+(?: \S+){2,} [-–] [^\W\d]+', corto):
+        corto = re.split(r' [-–] ', corto)[0]
+    # El estuche que solo lo dice entre paréntesis («Dune (estuche con: …)») perdería esa marca en 'edition_key'.
+    otra = sorted(set(DE_OFICIO_APARTE.findall(_plain(titulo))) - {'tomo', 'vol', 'volumen', 'parte'})
+    return edition_key(corto), adaptation_kind(titulo), tuple(otra), (b['autores'] or [''])[0]
+
+
+def obras_de_oficio(libros):
+    """Un libro por obra, de más a menos vendida: lo que lista la página de la persona y lo que cuenta el índice."""
+    return list({clave_de_oficio(b): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1]
+
+
 def render_oficio(p, data, template, autores):
     """Página de quien traduce, ilustra o narra: a qué autores, qué géneros y todos sus libros. Solo cuenta lo que dicen las
     fichas; el nombre puede ser de dos personas y por eso se habla de «los libros que llevan su nombre»."""
     o, nombre, anchor = oficios_libro.OFICIOS[p['oficio']], esc(p['nombre']), data_anchor(published_books(data))
     canonical, verbo = SITE + p['url'], oficio_verbo(p)
     libros = p['libros']
-    obras = list({(edition_key(b['titulo']), (b['autores'] or [''])[0]): b for b in reversed(best_selling_works(libros, len(libros)))}.values())[::-1]
+    obras = obras_de_oficio(libros)
     mejores = obras[:3]
     por_autor = Counter(a for b in obras for a in b['autores'] if a not in COLLECTIVE_AUTHORS)
     generos = author_genres(data, libros)[:3]
