@@ -611,6 +611,68 @@ class RelanzarDespliegue(unittest.TestCase):
         self.assertFalse(ch.call_args.args[3])
 
 
+class ConstruccionCortada(unittest.TestCase):
+    """29/12: «Construir generados» se quedó sin máquina hasta su tope en tres PR; nadie las relanzó."""
+
+    C = {'nombre': 'construcción cortada', 'relanzar_construccion': 38}
+    CORTADA = (1, 'a', 1, 'completed', 'cancelled')
+
+    def gh(self, runs, minutos=45, conclusion='cancelled', falla=False):
+        self.relanzados = []
+        iso = lambda m: (T + dt.timedelta(minutes=m)).isoformat().replace('+00:00', 'Z')
+
+        def gh(*args):
+            if args[:2] == ('pr', 'list'):
+                return json.dumps([{'number': 7, 'headRefOid': 'a'}])
+            if args[:2] == ('run', 'list'):
+                return json.dumps([{'databaseId': i, 'headSha': sha, 'attempt': n, 'status': s, 'conclusion': c}
+                                   for i, sha, n, s, c in runs])
+            if args[:2] == ('run', 'view'):
+                return json.dumps({'jobs': [{'name': 'Construir generados', 'conclusion': conclusion,
+                                             'startedAt': iso(0), 'completedAt': iso(minutos)}]})
+            if args[:2] == ('run', 'rerun'):
+                if falla:
+                    raise RuntimeError('HTTP 403')
+                self.assertIn('--failed', args)
+                self.relanzados.append(args[2])
+                return ''
+            raise AssertionError(args)
+        return gh
+
+    def test_relanza_la_cortada_por_tiempo(self):
+        bien, texto = pulso.chequear_construccion(self.C, True, self.gh([self.CORTADA]))
+        self.assertTrue(bien)
+        self.assertIn('#7', texto)
+        self.assertEqual(self.relanzados, ['1'])
+
+    def test_no_relanza_lo_que_no_es_un_corte(self):
+        casos = {'segundo intento': dict(runs=[(1, 'a', 2, 'completed', 'cancelled')]),
+                 'en marcha': dict(runs=[(1, 'a', 1, 'in_progress', '')]),
+                 'cabeza vieja': dict(runs=[(1, 'vieja', 1, 'completed', 'cancelled')]),
+                 'hay otro más nuevo': dict(runs=[(2, 'a', 1, 'in_progress', ''), self.CORTADA]),
+                 'cancelada a mano': dict(runs=[self.CORTADA], minutos=5),
+                 'fallo de verdad': dict(runs=[self.CORTADA], conclusion='failure')}
+        for caso, kw in casos.items():
+            with self.subTest(caso):
+                self.assertTrue(pulso.chequear_construccion(self.C, True, self.gh(**kw))[0])
+                self.assertEqual(self.relanzados, [])
+
+    def test_sin_actuar_solo_lo_dice_y_un_rechazo_avisa(self):
+        self.assertFalse(pulso.chequear_construccion(self.C, False, self.gh([self.CORTADA]))[0])
+        self.assertEqual(self.relanzados, [])
+        bien, texto = pulso.chequear_construccion(self.C, True, self.gh([self.CORTADA], falla=True))
+        self.assertFalse(bien)
+        self.assertIn('403', texto)
+
+    def test_configurada_por_debajo_del_tope_del_job_y_tambien_en_actions(self):
+        cfg = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        c, = [c for c in cfg['comprobaciones'] if 'relanzar_construccion' in c]
+        puerta = (ROOT / '.github/workflows' / pulso.PUERTA).read_text(encoding='utf-8')
+        job = puerta.split('name: ' + pulso.JOB_CONSTRUIR, 1)[1]
+        self.assertLess(c['relanzar_construccion'], int(job.split('timeout-minutes:', 1)[1].split()[0]))
+        self.assertIn('relanzar_construccion', pulso.CLAVES_ACTIONS)
+
+
 class Avisos(unittest.TestCase):
     def test_silenciar_no_oculta_el_fallo_ni_lo_marca_entregado(self):
         caidos, _, estado = pulso.decidir_avisos({'interno': (False, 'mal'), 'produccion': (False, 'caída')}, {}, T, {'interno'})
@@ -662,6 +724,7 @@ class Comprobar(unittest.TestCase):
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
                                                 'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
                                                 'frescura', 'relanzar_despliegue', 'carga_publicada',
+                                                'relanzar_construccion',
                                                 'hueco_novedades', 'veredicto_main')), 1, c)
             if 'patron' in c:
                 self.assertIn(c['patron'], pulso.PATRONES, c)

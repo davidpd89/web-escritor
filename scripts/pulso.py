@@ -31,6 +31,8 @@ no el código de salida:
   lo apunta en el registro (sin aviso: relanzar ya es el arreglo), como mucho una vez cada `cada_min` (60). El 23/12 el cron */30 de Deploy
   Pages no saltó de 11:30 a 13:40 y lo fusionado no llegó a producción hasta un despacho a mano. Con `--sin-avisos`
   solo dice que lo relanzaría. No va en `--actions`: el estado del último relanzamiento vive en este PC.
+- `relanzar_construccion`: PR abierta cuyo job «Construir generados» murió por su tope de tiempo en el primer
+  intento: se relanza una vez. El 29/12 la máquina dejó de responder en tres PR (dos de datos) y se quedaron en rojo.
 - `carga_publicada`: horas desde la última PR de carga (automation/reading-catalogue-AAAA-MM-DD-*) FUSIONADA en main.
   Con más de `max_horas` (30) actúa antes de avisar: relanza la carga con motivo=manual (sin carga en curso ni PR de
   carga abierta ni main-contratos en rojo; una cada `cada_h`, nunca con la misma firma y huella de código), la
@@ -72,7 +74,8 @@ RECORDATORIO_H = 24
 # relanzar_despliegue también en Actions (23/12): GitHub descarta casi todos los schedules del repo y el pulso de
 # Windows es una sola máquina; con las dos redes el cron perdido se relanza aunque una falle (en_vuelo evita el doble).
 CLAVES_ACTIONS = ('workflow', 'main_rojo', 'racha_main', 'veredicto_main', 'pr_atascada', 'pr_dirty', 'frescura',
-                  'relanzar_despliegue')
+                  'relanzar_despliegue', 'relanzar_construccion')
+PUERTA, JOB_CONSTRUIR = 'required-merge-gate.yml', 'Construir generados'
 DEDUP_H = 3  # conserva la causa aunque se recupere entre dos pasadas
 _JUNTO = Path(__file__).resolve().with_name('pulso.json')
 CONFIG = _JUNTO if _JUNTO.is_file() else ROOT / 'config/pulso.json'
@@ -541,6 +544,58 @@ def chequear_despliegue(c, t, previo, actuar=True, gh=None):
         return False, f'main {sha[:7]} sin desplegar ({desde}) y no se pudo relanzar: {e}', previo
     texto = f'cron de despliegue perdido, relanzado: main {sha[:7]} sin desplegar ({desde})'
     return True, texto, {**previo, 'relanzado': t.isoformat(), 'sha': sha}
+
+
+def construcciones_cortadas(repo, minutos, gh=None):
+    """[(PR, id del run)] cuya construcción de generados murió por su tope de tiempo en el primer intento.
+
+    Solo el último run de la cabeza actual de cada PR abierta: un push nuevo también deja un `cancelled`, pero de otra
+    cabeza. Y solo si el job duró al menos `minutos`: una cancelación a mano o del grupo corta antes."""
+    gh = gh or _gh
+    prs = {p['headRefOid']: p['number'] for p in gh_listas.lista(
+        gh, 'pr', 'list', '-R', repo, '-s', 'open', '--json', 'number,headRefOid')}
+    runs = gh_listas.ultimas(gh, 'run', 'list', '-R', repo, '-w', PUERTA, '-e', 'pull_request',
+                             '--json', 'databaseId,headSha,attempt,status,conclusion', n=100)
+    vistas, cortadas = set(), []
+    for r in runs:  # de nueva a antigua
+        sha = r['headSha']
+        if sha not in prs or sha in vistas:
+            continue
+        vistas.add(sha)
+        if r['status'] != 'completed' or r['conclusion'] not in ('cancelled', 'failure') or r['attempt'] != 1:
+            continue
+        for j in json.loads(gh('run', 'view', str(r['databaseId']), '-R', repo, '--json', 'jobs'))['jobs']:
+            if j['name'] != JOB_CONSTRUIR or j['conclusion'] != 'cancelled':
+                continue
+            if horas(_fecha(j['startedAt']), _fecha(j['completedAt'])) * 60 >= minutos:
+                cortadas.append((prs[sha], r['databaseId']))
+    return cortadas
+
+
+def chequear_construccion(c, actuar=True, gh=None):
+    """Relanza una sola vez la construcción que se quedó sin máquina hasta su tope: (bien, texto).
+
+    Sin estado propio: el segundo intento ya no es `attempt` 1, así que ni el PC ni Actions lo repiten."""
+    gh = gh or _gh
+    repo = c.get('repo', 'davidpd89/web-escritor')
+    try:
+        cortadas = construcciones_cortadas(repo, c['relanzar_construccion'], gh)
+    except (RuntimeError, ValueError, KeyError) as e:  # gh caído no es una construcción cortada
+        return None, f'gh no responde: {e}'
+    if not cortadas:
+        return True, 'ninguna PR con la construcción cortada por tiempo'
+    lista = ', '.join(f'#{n} (run {i})' for n, i in cortadas)
+    if not actuar:
+        return False, f'construcción cortada por tiempo, se relanzaría: {lista}'
+    fallos = []
+    for n, i in cortadas:
+        try:
+            gh('run', 'rerun', str(i), '-R', repo, '--failed')
+        except RuntimeError as e:
+            fallos.append(f'#{n}: {e}')
+    if fallos:
+        return False, 'construcción cortada por tiempo y no se pudo relanzar: ' + '; '.join(fallos)
+    return True, f'construcción cortada por tiempo, relanzada: {lista}'
 
 
 GRAPHQL_CF = 'https://api.cloudflare.com/client/v4/graphql'
@@ -1111,6 +1166,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
             elif 'relanzar_despliegue' in c:
                 bien, texto, logs[n] = chequear_despliegue(c, t, logs.get(n, {}), actuar)
                 resultados[n] = (bien, texto)
+            elif 'relanzar_construccion' in c:
+                resultados[n] = chequear_construccion(c, actuar)
             elif 'main_rojo' in c:
                 resultados[n] = chequear_main_rojo(c, t)
             elif 'racha_main' in c:
