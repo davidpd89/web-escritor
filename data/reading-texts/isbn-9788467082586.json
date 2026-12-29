@@ -3,23 +3,15 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Interesa a quien quiere un retrato humano de los Doce elegidos tras Últimas noticias de Jesús. Sus 360 páginas preguntan por la cabeza de san Pedro, su tumba y su casa en el Vaticano.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "La falange del dedo índice de Tomás, el brazo amputado de Judas Tadeo y los restos de la Catedral de Santiago de Compostela guían su máquina del tiempo. Su investigación contempla las vidas de los Apóstoles que acompañaron a Jesús.",
+      "texto": "El brazo amputado de Judas Tadeo y una falange de Tomás sirven para seguir el rastro de sus reliquias. La investigación busca el retrato humano de los elegidos, después de Últimas noticias de Jesús.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El enigma Wojtyla también retrata a una figura desconocida en parte, Juan Pablo II, aunque mucho más cercana en el tiempo. La madre es una historia de fe, maternidad y perdón, frente a estos enigmas históricos de los Apóstoles.",
+      "texto": "El enigma Wojtyla se centra en Juan Pablo II, un solo pontífice contemporáneo frente a los Doce del siglo I. La madre cambia la investigación histórica por una historia de fe, maternidad y perdón.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
@@ -30,9 +22,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a88cbd8985435c0e",
+  "fuente_hash": "1c4c06f76f229304",
   "origen": "meta-web"
 }

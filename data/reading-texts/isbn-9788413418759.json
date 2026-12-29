@@ -1,46 +1,52 @@
 {
   "id": "isbn-9788413418759",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para seguidores desde los 9 años, el tomo 27 de Dragon Ball Ultimate combina competición marcial y suspense. Su planteamiento interesa a quienes disfrutan de los enfrentamientos organizados alrededor de un desafío común, con varios guerreros obligados a medir sus posibilidades.",
+      "texto": "Vigesimoséptimo volumen para seguidores desde nueve años que buscan una cuenta atrás con apuestas máximas: Akira Toriyama plantea en doscientas treinta y seis páginas el desafío de Cell. La traducción corresponde a Daruma Serveis Lingüistics S.L.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El campeonato organizado por Cell está condicionado por una amenaza de destrucción planetaria. La lectura se recomienda desde los 9 años, pero la perspectiva de una derrota colectiva y las intenciones destructivas del adversario pueden generar inquietud.",
-      "evidencias": [
-        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La derrota de Trunks establece la superioridad inicial del adversario y obliga a reconsiderar los recursos disponibles. El plazo fijado para el Gran Combate estructura la tensión alrededor de la preparación colectiva y de la incertidumbre sobre las posibilidades de victoria.",
+      "modulo": "como_se_utiliza",
+      "texto": "Se lee como antesala de un desenlace coral, siguiendo los preparativos de los aliados antes de la cita fijada. Conviene consultarlo con los tomos vecinos para no perder el hilo del plazo.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las doscientas treinta y seis páginas en tapa blanda o Kindle mantienen la densidad habitual de la colección para la edad señalada. Exige familiaridad previa con el antagonista y con el grupo.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Ultimate ofrece en los tomos 22 y 30 otros momentos del recorrido de sus guerreros. Esta entrega queda situada entre ambos y posee un conflicto concreto: un campeonato impuesto por el enemigo que convierte la competición en una prueba de supervivencia colectiva.",
+      "texto": "Conecta con Dragon Ball Ultimate nº 26/34 por el mismo arco argumental, aunque cambia el entrenamiento disperso por la convocatoria hacia el combate decisivo. Respecto a Dragon Ball Ultimate nº 30/34, sustituye la competición deportiva por un ultimátum destructivo.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413418780",
+        "isbn-9788411123181"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "df91e67d9813e664",
-  "origen": "chatgpt-web"
+  "fuente_hash": "91cc10c109fbca94",
+  "origen": "gemini-web"
 }

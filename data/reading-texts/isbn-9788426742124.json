@@ -4,14 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La programación de robots con ROS 2 y Python interesa a estudiantes de ingeniería y desarrolladores de robótica. El aprendizaje avanza desde la configuración del entorno en Ubuntu hasta la programación de nodos, la comunicación entre componentes y la simulación de sistemas autónomos.",
+      "texto": "El manual práctico de doscientas cincuenta y seis páginas de Ignacio Diaz Cano está pensado para los ingenieros, los estudiantes universitarios y los desarrolladores que quieren levantar robots autónomos con ROS 2 y Python. La obra exige su familiaridad previa con Ubuntu y con los flujos de código. El volumen sirve tanto para montar sus nodos como para validar sus prototipos en simulación.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Big data e inteligencia artificial ofrece una aproximación a la relación entre el procesamiento de datos y los sistemas inteligentes. Introducción a la robótica inteligente con ROS 2 y Python traslada ese interés tecnológico al diseño de robots, incorporando simulación, visión artificial y aprendizaje automático.",
+      "texto": "Big data e inteligencia artificial. Fundamentos, tecnologías y aplicaciones reales ofrece un panorama conceptual de datos, mientras aquí la prioridad es el control de sensores y actuadores en ROS 2. Unity e inteligencia artificial orienta el aprendizaje automático hacia motores de videojuegos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -24,6 +27,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9165ca5a92b51952",
-  "origen": "chatgpt-web"
+  "fuente_hash": "50129ed5bcbb241a",
+  "origen": "gemini-web"
 }

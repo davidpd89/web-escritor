@@ -1,42 +1,45 @@
 {
   "id": "isbn-9788411618526",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, satisface a quienes siguen el manga de acción con saltos entre épocas. Trunks y su grupo encaran la segunda ronda del torneo frente a los guerreros de negro y el plan de Aeos.",
+      "texto": "A partir de los 9 años, seguidores de Dragon Ball entran en la segunda ronda del supertorneo espaciotemporal. Trunks y su grupo se enfrentan a Aeos y a los guerreros de negro.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 176 páginas en tapa blanda y traducción de Daruma Serveis Lingüistics S.L., mantiene la agilidad habitual para lectores desde 9 años. Su extensión breve favorece una lectura seguida sin pausas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada empieza en los 9 años para un manga de combates y torneo. El plan de eliminar líneas temporales falsas y plantar cara a los guerreros de negro marca el nivel de enfrentamiento.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Aeos, antigua Kaiôshin del Tiempo, quiere restaurar el curso de la historia borrando líneas falsas. Ese objetivo convierte el torneo en una defensa del tiempo, no solo en una sucesión de duelos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Dragon Ball Heroes Ultra God Mission nº 01, aquí ya está planteada la amenaza de borrar líneas falsas en lugar de presentar solo la convocatoria. Con Dragon Ball Heroes Universe Big Bang Mission nº 02/03 comparte el ritmo de fusiones, aunque cambia el experimento cósmico por un certamen temporal.",
+      "texto": "Dragon Ball Heroes Ultra God Mission nº 04 cierra el manga con Demigra y su Factor Oscuro en el supertorneo. Este segundo volumen está aún en la segunda ronda, cuando se descubre el plan de Aeos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411612630",
-        "isbn-9788411401593"
+        "isbn-9791387919801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "816745eaa25ba373",
-  "origen": "gemini-web"
+  "fuente_hash": "55ce33c195099925",
+  "origen": "meta-web"
 }

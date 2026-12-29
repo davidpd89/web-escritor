@@ -1,38 +1,37 @@
 {
   "id": "isbn-9788469623985",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Este diccionario temático de Astérix está pensado para los lectores curiosos que disfrutan rastreando su latín escondido en los álbumes. Bernard-Pierre Molin y René Goscinny glosan las frases de los poetas clásicos con sus guiños a Patapalo.",
+      "texto": "Las expresiones latinas de Astérix reciben una explicación destinada a lectores interesados en la lengua y la cultura romana. El libro recupera citas utilizadas en las aventuras del personaje y aclara su significado. Julio César y Patapalo sirven como referencias para mantener el humor de la serie.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Ordena de la A a la Z las locuciones latinas que salpican las historias de los galos frente a Roma. La propuesta combina consulta rápida y chiste filológico sin exigir lectura secuencial.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El latín presente en los diálogos de Astérix se estudia a través de citas vinculadas a poetas y pensadores antiguos. Horacio aparece entre las referencias culturales mencionadas. La explicación combina el significado de las expresiones con el contexto humorístico en que se utilizan dentro de las historietas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Astérix. Las costumbres explicadas, privilegia el juego idiomático y las citas sobre el retrato de instituciones y banquetes. Con Los laureles del César comparte el guiño a la romanidad, aunque aquí prima la glosa sobre la trama.",
+      "texto": "Astérix. Las costumbres explicadas comparte el uso del universo galo para divulgar historia antigua, pero examina la alimentación, las leyes y la sociedad. Astérix. Las citas latinas explicadas concentra su atención en el lenguaje y las referencias literarias de Roma. Su estructura responde a una consulta temática.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469641705",
-        "isbn-9788469602652"
+        "isbn-9788469641705"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "052a6b262fe05221",
-  "origen": "gemini-web"
+  "fuente_hash": "a266b5db4d142e59",
+  "origen": "copilot-web"
 }

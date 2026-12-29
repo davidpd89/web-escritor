@@ -4,50 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores adultos que quieran reunir en un volumen la poesía de Antonio Machado. Miembro representativo de la Generación del 98, su obra se presenta como uno de los mundos poéticos ricos de la literatura universal.",
+      "texto": "Quienes buscan reunir en un solo tomo la obra lírica de Antonio Machado hallan aquí 416 páginas en tapa dura, blanda o Kindle. Austral Editorial publica el conjunto bajo su sello.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como biblioteca de consulta continuada más que como selección introductoria breve. Su amplitud permite cotejar etapas y motivos a lo largo del siglo XX.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta tirada conmemorativa por el 150 aniversario del nacimiento del poeta reúne su poesía completa en un volumen especial. Se distingue así de las selecciones parciales o de bolsillo.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "No es una antología breve de un solo libro, sino su poesía completa en 416 páginas. Permite recorrer de forma seguida a una figura emblemática de la poesía española del siglo XX sin cambiar de volumen.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición especial en tapa dura se publica con motivo del 150 aniversario de su nacimiento. Reúne la obra completa en 416 páginas y también está disponible en tapa blanda y Kindle según los formatos indicados.",
-      "evidencias": [
-        "edicion",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Campos de Castilla concentra un título machadiano concreto frente a esta reunión completa de su poesía. Poesía completa - Federico García Lorca ofrece el mismo gesto recopilatorio con otro autor español del siglo XX.",
+      "texto": "Campos de Castilla comparte la voz de Antonio Machado y el anclaje en el paisaje español. Cambia la escala de lectura: este tomo abarca toda su trayectoria lírica, no un poemario aislado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9789500354059",
         "isbn-9788420675763",
-        "isbn-9791388236099",
-        "isbn-9791388381607"
+        "isbn-9798690591373"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "03730ae404859c1c",
-  "origen": "meta-web"
+  "fuente_hash": "7649dbc3aa20d3a9",
+  "origen": "gemini-web"
 }

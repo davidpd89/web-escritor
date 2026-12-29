@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de teatro áureo que busquen una reimpresión breve: Francisco de Rojas reúne en 114 páginas una comedia en tres actos. Forgotten Books ofrece este ejemplar en tapa dura o blanda.",
+      "texto": "Puede interesar a lectores de teatro clásico español que buscan una comedia en tres actos. Francisco de Rojas firma esta pieza reeditada por Forgotten Books en 114 páginas. El fragmento muestra enredo, honor y entradas y salidas.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
         "editorial",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Muestra el juego de alcobas, celos y reparos de honra en un diálogo escénico de época, con la tensión de quien teme ver robada su esperanza. Sus 114 páginas en Forgotten Books sirven como texto de lectura dramática o consulta de repertorio antiguo.",
+      "texto": "El enfoque es el de la comedia de enredo, con honor, alcobas y puertas que se cruzan. El texto se lee como obra teatral, con acotaciones de movimiento escénico. Es una reimpresión clásica, sin aparato moderno descrito.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aproxima a Comedias. Parte XIX y Comedias. Parte XVII por su tradición de comedia impresa en el catálogo de Lope de Vega, aunque aquí se trata de una pieza aislada. Frente a Comedias. Parte xx, prescinde del conjunto de partes reunidas.",
+      "texto": "Las manos blancas no ofenden, de Calderón, juega con disfraz y enredo amoroso. Comedias. Parte XIX reúne piezas de Lope de Vega en dos volúmenes. Entre bobos anda el juego ofrece una sola comedia breve de Rojas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788424939342",
-        "isbn-9788424938321",
-        "isbn-9788424939786"
+        "isbn-9788491921479",
+        "isbn-9788424939342"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bfbceff955e5fdee",
-  "origen": "gemini-web"
+  "fuente_hash": "033825587486c013",
+  "origen": "meta-web"
 }

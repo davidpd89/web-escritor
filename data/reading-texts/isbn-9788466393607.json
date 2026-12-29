@@ -3,35 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Solsticio de invierno abre la trilogía del inspector Ander Crespo y se recomienda a lectores de novela negra policial. En Bilbao, el Grupo 4 de homicidios investiga los crímenes de H9, un asesino especialmente violento. Las conexiones con desapariciones de finales de los noventa convierten el pasado del caso y del propio inspector en elementos decisivos.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La investigación de H9 combina asesinatos brutales con la recuperación de desapariciones antiguas. Ander Crespo debe interpretar las pistas de un criminal que parece anticiparse a la Ertzaintza, mientras sus pérdidas personales reaparecen durante el caso. El suspense policial incorpora elementos esotéricos y una relación entre memoria traumática y violencia presente.",
+      "texto": "Una llamada saca de la cama al inspector jefe del Grupo 4 de homicidios y lo mete en una caza sin retorno. Los crímenes se conectan con desapariciones de muchachas a finales de los años noventa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Oscuridad sin sombras continúa los casos de Ander Crespo, pero introduce asesinatos rituales y posibles conexiones con el Gobierno vasco. Solsticio de invierno presenta primero al inspector mediante la persecución de H9 y unas desapariciones de los años noventa. Caso: El novato comparte la investigación de un homicidio, aunque comienza con el cadáver de una universitaria en Cartagena.",
+      "texto": "Oscuridad sin sombras es el segundo caso de Ander Crespo, ya en el verano de 2022 y con asesinatos rituales. MalaEspera cierra la trilogía con el regreso del inspector, después de este debut de Unai Goikoetxea.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466393591"
+        "isbn-9788466393591",
+        "isbn-9791387512996"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "54955c654e2cd66e",
-  "origen": "copilot-web"
+  "fuente_hash": "c7459a1272b6dd3e",
+  "origen": "meta-web"
 }

@@ -1,45 +1,45 @@
 {
   "id": "isbn-9788413418766",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El protagonismo de Son Gohan distingue el tomo 28 de Dragon Ball Ultimate para lectores desde los 9 años. Interesa a quienes disfrutan de los relevos entre héroes y de las historias donde asumir una responsabilidad exige descubrir capacidades personales todavía desconocidas.",
+      "texto": "Vigesimoctavo volumen para seguidores desde nueve años que buscan el cierre de un ciclo con giro de protagonismo: Akira Toriyama despliega en doscientas treinta y seis páginas el turno de Son Gohan. Traduce Daruma Serveis Lingüistics S.L.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Los enfrentamientos con Cell adquieren un carácter sangriento y plantean la posibilidad de perder a un personaje importante. Aunque el manga se recomienda desde los 9 años, las referencias a heridas, regeneración física y muerte merecen atención en lectores sensibles.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus doscientas treinta y seis páginas en tapa blanda o Kindle mantienen la extensión estándar de la serie para la franja desde nueve años. Su carga dramática se entiende mejor tras los enfrentamientos previos.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La capacidad regenerativa de Cell dificulta resolver el conflicto mediante la fuerza convencional. A ello se añade la relación entre el poder de Son Gohan y sus emociones, que convierte el combate en una prueba de responsabilidad y dominio de sus propias capacidades.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Ultimate incluye en su tomo 26 una etapa anterior del mismo recorrido narrativo. El volumen 28 adquiere una función diferente al cerrar una fase de la historia, con un enfrentamiento que concede especial importancia al cambio de responsabilidades entre los héroes.",
+      "texto": "Enlaza con Dragon Ball Ultimate nº 26/34 dentro del mismo conflicto, aunque desplaza el foco de los preparativos hacia una confrontación cruenta. Frente a Dragon Ball Ultimate nº 25/34, marca un cierre de etapa en lugar del rastreo inicial.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413418735",
+        "isbn-9788411123181"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "06a679fd42288ccb",
-  "origen": "chatgpt-web"
+  "fuente_hash": "24d26ee9af0dfa3a",
+  "origen": "gemini-web"
 }

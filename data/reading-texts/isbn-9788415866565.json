@@ -1,42 +1,44 @@
 {
   "id": "isbn-9788415866565",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 9 años que siguen la guerra en el tomo 56 de Naruto. El ejército aliado lucha contra los siete espadachines resucitados y la tropa de Darui encara a Kinkaku y Ginkaku.",
+      "texto": "La guerra ninja del volumen 56 interesa a seguidores de Naruto que buscan batallas entre grandes unidades y enemigos legendarios. Darui dirige la primera línea contra Kinkaku y Ginkaku. El conflicto amplía la escala de la serie y enfrenta al ejército aliado con poderes difíciles de contrarrestar.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 9 años cumplidos, sus 192 páginas ponen chakra de Kyûbi y herramientas ninja temibles en manos rivales. La traducción de Daruma Serveis Lingüistics S.L. acompaña la primera línea del frente capitaneada por Darui.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 9 años y la historia presenta enfrentamientos militares con riesgo de muerte. El ejército aliado combate a espadachines resucitados y a dos ninjas dotados de chakra de Kyûbi. La violencia fantástica y la amenaza constante dominan el contenido.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El frente de batalla se extiende mientras las fuerzas aliadas intentan contener a adversarios resucitados. La unidad de Darui debe enfrentarse a los hermanos Kinkaku y Ginkaku, procedentes de la villa de las Nubes. Sus herramientas y su chakra convierten el choque en un problema de supervivencia y estrategia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 46/72 (Manga Shonen) convierte la Villa de la Hoja en campo de batalla con los seis Pain. Naruto nº 53/72 (Manga Shonen) entrena antes a Naruto para hacerse con el poder de Kyûbi.",
+      "texto": "Naruto nº 46 también presenta una amenaza colectiva, pero concentra el ataque de Pain en la Villa de la Hoja. Naruto nº 50 desarrolla un enfrentamiento entre Sasuke y los Kage. El volumen 56 amplía el conflicto a un frente militar donde combaten unidades enteras.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788415866466",
-        "isbn-9788415866534"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b92612f92b6d68c9",
-  "origen": "meta-web"
+  "fuente_hash": "9e8cedcd24087c32",
+  "origen": "copilot-web"
 }

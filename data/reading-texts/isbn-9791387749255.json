@@ -4,35 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de romantasy oscuro que quieren príncipe infernal, biblioteca mágica y libros que se vuelven pesadilla. Sloth y Lore recorren novelas favoritas recreadas con magia cada vez más oscura. La lágrima de fénix y el libro de las pesadillas elevan la apuesta.",
+      "texto": "Novela de fantasía romántica de 608 páginas para los lectores que disfruten de tramas metaliterarias y alianzas forzadas. Kerri Maniscalco enfrenta a Lore Brimstone y al príncipe Sloth, con traducción de Estíbaliz Montero Iniesta.",
       "evidencias": [
+        "genero_amazon",
+        "numero_paginas",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone carrera contrarreloj en el Infierno: hallar un artefacto capaz de destruir mundos antes de liberar a la diosa de la noche. Lore entra literalmente en historias que adora y debe actuar como protagonista. El conflicto mezcla supervivencia, traición y muro entre dioses y mortales.",
+      "texto": "Una piedra portal arrastra a ambos hacia recreaciones mortales de las novelas favoritas de Lore para impedir la destrucción del Infierno. Umbriel la publica en tapa blanda y Kindle.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El reino de los malditos Vol. 2 comparte príncipes retorcidos e infierno, pero sigue otra saga de Kerri Maniscalco. Zodiac Academy 2. Despiadados aporta edición especial de saga popular sin biblioteca de pesadillas. Aquí leer novelas se convierte en trampa mortal.",
+      "texto": "Frente a El trono de los secretos, cambia el retrato cortesano de la Gula por una carrera contrarreloj entre libros convertidos en pesadilla. Con Zodiac Academy 2. Despiadados comparte el pulso de romantasy acelerada, pero añade el juego de mundos narrativos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9791388001420"
+        "isbn-9788410085695"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "459578f0081dc92a",
-  "origen": "meta-web"
+  "fuente_hash": "10cf252b7685f9a1",
+  "origen": "gemini-web"
 }

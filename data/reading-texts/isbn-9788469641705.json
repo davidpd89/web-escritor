@@ -1,46 +1,38 @@
 {
   "id": "isbn-9788469641705",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Guía cultural a partir de 10 años, indicada para quienes quieren contrastar los chistes de la serie con datos históricos. Bernard-Pierre Molin y René Goscinny cruzan viñetas y apuntes sobre la Galia y Roma.",
+      "texto": "Desde los 10 años, las costumbres de galos y romanos se explican mediante referencias al universo de Astérix. Interesa a lectores que quieran conocer cómo se trabajaba, celebraba y administraba justicia hacia el año 50 a. C. El libro combina curiosidades históricas con situaciones reconocibles de los cómics.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Orientada desde los 10 años, trata ritos, creencias y prácticas sociales del 50 a. C. con tono didáctico y sin escenas cruentas. La densidad de notas históricas puede cansar a quien solo busca una historieta breve.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Desmenuza banquetes, justicia, trabajo y religiosidad tomando como excusa el universo de Astérix. El interés nace de comprobar qué hay de parodia y qué de costumbre documentada en cada apartado.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida cotidiana en la Galia y Roma se examina a través de la alimentación, el trabajo, las leyes y las creencias. Los banquetes galos y las prácticas de los tribunales romanos sirven como ejemplos concretos. Las referencias a Astérix acompañan las explicaciones históricas sobre ambas sociedades.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Astérix. Las citas latinas explicadas comparte la fórmula divulgativa apoyada en el humor de la serie, pero cambia el léxico y la poesía por la rutina social. Frente a Astérix en Hispania, abandona la aventura lineal para organizar el material por temas.",
+      "texto": "Astérix. Las citas latinas explicadas también utiliza las aventuras del personaje como punto de partida para divulgar conocimientos, pero se concentra en expresiones latinas. Astérix. Las costumbres explicadas amplía la mirada a la alimentación, la justicia y las prácticas sociales de galos y romanos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469623985",
-        "isbn-9788469602614"
+        "isbn-9788469623985"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ffe71468484cc633",
-  "origen": "gemini-web"
+  "fuente_hash": "94147cdbe117b488",
+  "origen": "copilot-web"
 }

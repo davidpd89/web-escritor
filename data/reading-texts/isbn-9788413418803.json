@@ -1,45 +1,44 @@
 {
   "id": "isbn-9788413418803",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tomo 32 de Dragon Ball Ultimate interesa a seguidores desde los 9 años que disfrutan de las técnicas de combate. Dentro de una colección de 34 entregas, este tramo concede especial importancia al entrenamiento y a la búsqueda de nuevas capacidades para superar a un adversario.",
+      "texto": "Tramo final de saga para lectores desde nueve años que siguen la devastación causada por Bu: Akira Toriyama reúne el giro en doscientas cuarenta y cuatro páginas. La edición llega traducida por Daruma Serveis Lingüistics S.L.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La muerte de Vegeta introduce una experiencia de pérdida dentro de un manga recomendado desde los 9 años. Los ataques de Bu contra poblaciones enteras y la aparente incapacidad de los héroes para detenerlo pueden inquietar a lectores infantiles sensibles a la destrucción.",
+      "modulo": "edad_y_formato",
+      "texto": "Con doscientas cuarenta y cuatro páginas, ofrece un bloque denso para la franja desde nueve años, pensado para coleccionistas del arco. Requiere conocer las pérdidas previas para captar la urgencia del rescate.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El entrenamiento de Gohan bajo la supervisión de Kaito Shin aporta una dimensión de aprendizaje al conflicto. La preparación de la técnica de fusión plantea otra vía para incrementar la fuerza disponible, de modo que la estrategia importa tanto como el enfrentamiento directo.",
-      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Ultimate continúa en el tomo 33, inmediatamente posterior a esta entrega. Ambos forman parte del mismo recorrido narrativo, pero el volumen presente dedica especial atención a los preparativos de los guerreros y a las posibilidades de aumentar su poder.",
+      "texto": "Enlaza con Dragon Ball Ultimate nº 33/34 por el desenlace frente a Bu, aunque aquí pesa más la preparación de Gohan y la fusión. Respecto a Dragon Ball Ultimate nº 19/34, abandona la caza inicial por una emergencia global.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413418810",
+        "isbn-9788413418674"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c9ac262f4185c437",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7c78351bab3262b5",
+  "origen": "gemini-web"
 }

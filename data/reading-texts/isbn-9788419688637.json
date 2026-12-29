@@ -1,52 +1,61 @@
 {
   "id": "isbn-9788419688637",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De los 9 a los 17 años, esta novela resulta adecuada para los lectores jóvenes que se acercan a los clásicos góticos con un marco guiado. Dorian Gray entrega su alma para conservar la belleza de su pintura mientras el lienzo oculto absorbe su deterioro.",
+      "texto": "Juveniles de nueve a diecisiete años atraídos por el gótico moral encuentran aquí el pacto de Dorian Gray en doscientas noventa y seis páginas. Oscar Wilde entrega la novela en traducción de Alejandro Palomas.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada entre los nueve y los diecisiete años, la historia gira en torno a la degradación ética bajo una fachada intacta. La idea de un alma que se pudre en secreto puede inquietar a los lectores más impresionables.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El relato parte de un deseo de juventud perpetua que traslada las consecuencias de cada acto a un lienzo oculto. Su conflicto nace de comprobar cómo la impunidad física no detiene el deterioro interior.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Dentro de la Colección Alfaguara Clásicos, este tomo en tapa dura incorpora las ilustraciones de Ram Sajnani y un prólogo de Bob Pop. Mantiene la traducción de Alejandro Palomas en una entrega íntegra de 296 páginas.",
+      "texto": "Alfaguara publica este volumen en tapa dura dentro de su colección de clásicos con ilustraciones de Ram Sajnani y prólogo de Bob Pop. Mantiene el texto íntegro en el castellano de Alejandro Palomas.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "saga_amazon",
-        "formatos_disponibles",
         "traduccion",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 296 páginas en tapa dura encajan en la franja de 9 a 17 años para quienes prefieren un volumen de biblioteca antes que la lectura en pantalla. La extensión sostiene el desarrollo progresivo del pacto sin resultar inabarcable.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El fantasma de canterville y otros cuentos, aquí la lectura exige un arco novelado sostenido en torno a la culpa y no piezas breves de sátira doméstica. Con El príncipe feliz y otros cuentos comparte el peso de la alegoría moral, pero cambia la fábula compasiva por el deterioro íntimo.",
+      "texto": "Conecta con El pescador y su alma por el cruce entre deseo y desgarro moral, pero aquí el pacto se encarna en un retrato. Frente a El fantasma de Canterville, abandona el humor doméstico para sostener una atmósfera sombría.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466753784",
-        "isbn-9788410177840"
+        "isbn-9788420712307",
+        "isbn-9788417430054",
+        "isbn-9788411360289"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e43f05d94315ef8",
+  "fuente_hash": "b419b5969022b9b7",
   "origen": "gemini-web"
 }

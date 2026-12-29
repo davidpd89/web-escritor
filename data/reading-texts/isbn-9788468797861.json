@@ -4,23 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo título de Las canciones de nuestra vida para lectores de drama sentimental centrados en el duelo tras una ruptura. Ocupa 336 páginas en torno a la marcha de Connor.",
+      "texto": "Segundo título de Las canciones de nuestra vida para lectores que quieren saber qué ocurre con Connor tras apartarse de Zoe. Anna Garcia traza en 336 páginas un viaje de recomposición ligado a su herencia irlandesa.",
       "evidencias": [
         "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El encargo de su padre convierte el alejamiento de Zoe en un trayecto de recomposición vinculado a las raíces irlandesas de Connor. Sus 336 páginas privilegian la memoria afectiva y los encuentros transformadores sobre la intriga.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Incapaz de aceptar la nueva vida de Zoe, Connor emprende el recorrido pedido por su padre para reconectar con su herencia irlandesa. El conflicto reside en recomponer la identidad cuando el recuerdo sigue presente.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Está sonando nuestra canción, abandona el enredo coral de tres hermanos y el choque inicial con Zoe para centrarse en la retirada íntima del protagonista. Funciona como contrapunto introspectivo del cierre de la serie.",
+      "texto": "Continúa el conflicto abierto en Está sonando nuestra canción, pero cambia el choque frontal con Zoe por la distancia y el tránsito interior. El tono pasa de la fricción inicial a la introspección.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7c88696e88e7108c",
+  "fuente_hash": "4e73722066562d20",
   "origen": "gemini-web"
 }

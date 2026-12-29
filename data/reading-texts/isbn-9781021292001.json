@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de aventura histórica ambientada en Francia durante el siglo XV. Walter Scott sigue a Quentin Durward, joven escocés unido al séquito de Luis XI, entre romance y traición en 170 páginas.",
+      "texto": "La corte de Luis XI en el siglo XV atrae a quienes buscan intrigas históricas breves. En 170 páginas, Walter Scott sigue el recorrido de Quentin Durward dentro del séquito real entre lances, afectos y deslealtades.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "autores",
-        "numero_paginas"
+        "fecha_publicacion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Quentin Durward entra al servicio de Luis XI y queda expuesto a aventuras, romance y traición en la corte francesa del siglo XV. El conflicto nace de moverse como escocés dentro del séquito real, en novela breve de 170 páginas.",
+      "texto": "El relato propone una aventura palaciega donde cada paso dentro del entorno del monarca expone a quien lee a pactos inestables. Su tensión nace del choque entre la ambición cortesana, la traición y el margen de maniobra de un forastero.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Anticuario permanece en Escocia, con comunidad en crisis, historia local y ruinas de una abadía cercana. Quentin Durward, Ó, el Escoces en la Córte de Luis Xi desplaza a su joven escocés a Francia del siglo XV, entre romance y traición.",
+      "texto": "Con Ivanhoe comparte el gusto por la peripecia histórica, aunque aquí el foco se estrecha en la intriga de corte. Frente a El Anticuario, prioriza la acción política sobre el interés arqueológico.",
       "evidencias": [
+        "autores",
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021176004"
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "168d0a73994295f9",
-  "origen": "meta-web"
+  "fuente_hash": "98d62e0f28ed6f33",
+  "origen": "gemini-web"
 }

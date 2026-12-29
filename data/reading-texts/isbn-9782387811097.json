@@ -1,10 +1,10 @@
 {
   "id": "isbn-9782387811097",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a historiadores de la medicina que leen fuentes de 1828 en facsímil. François Joseph Victor Broussais juzga la obra de M. Prus sobre irritación y flegmasía desde su teoría patológica.",
+      "texto": "El tratado de Broussais de 1828 interesa a historiadores de la medicina y estudiosos de sus controversias teóricas. Examina las ideas de M. Prus sobre irritación e inflamación desde una posición crítica. Su valor de consulta reside en conocer directamente el razonamiento médico de aquella época.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,23 +12,15 @@
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Pedro Suárez Pantigo tradujo del francés una edición madrileña de 1828, salida del taller de D. E. Aguado. La reproducción respeta las páginas originales sin recomponer el texto, en 138 páginas.",
+      "texto": "El texto castellano de 1828 se reproduce conservando la disposición de las páginas originales, sin una nueva composición tipográfica. La traducción corresponde a Pedro Suárez Pantigo y procede de la impresión madrileña de D. E. Aguado. Este formato permite estudiar también las características materiales de la publicación histórica.",
       "evidencias": [
-        "traduccion",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Irritación y flegmasía, tal como las planteó M. Prus, reciben el juicio de Broussais. El enfoque es polémico y teórico: contrastar otra doctrina médica con la teoría patológica propia.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tratado teórico-práctico de las heridas de armas de fuego, de 1782, trata cirugía de guerra en Barcelona. Disertación físico-médica para preservar a los pueblos de viruelas busca prevenir epidemias, lejos de la polémica con M. Prus.",
+      "texto": "Tratado teórico-práctico de las heridas de armas de fuego también recupera medicina del siglo XVIII, pero estudia lesiones y cirugía. Disertación físico-médica para preservar a los pueblos de viruelas se centra en la prevención de una enfermedad. Broussais, en cambio, discute los fundamentos de una teoría patológica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e18df970cec86ab6",
-  "origen": "meta-web"
+  "fuente_hash": "44f0d75f91de6358",
+  "origen": "copilot-web"
 }

@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 3 años, Marvel. 5 minutos para soñar reúne aventuras ilustradas de superhéroes pensadas para lecturas breves. Interesa a familias que buscan compartir historias de personajes Marvel antes de dormir. La duración aproximada de cinco minutos por cuento permite incorporar sus aventuras a una rutina de lectura acompañada.",
+      "texto": "A partir de tres años, los pequeños seguidores de los héroes de Marvel tienen aquí piezas cortas para leer antes de dormirse. El volumen reúne doscientas dieciséis páginas ilustradas con ritmo de cinco minutos.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 3 años, los cuentos ilustrados están concebidos para leerse en unos cinco minutos cada uno. El volumen reúne distintas historias de héroes y heroínas Marvel en 216 páginas. La combinación de ilustraciones y episodios breves favorece la lectura compartida con niños que todavía están desarrollando sus habilidades lectoras.",
+      "texto": "Sus doscientas dieciséis páginas en tapa blanda funcionan como antología dosificada para la franja desde tres años. Facilita leer un episodio suelto cada noche sin exigir atención sostenida.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En Marvel. Cuentos de 5 minutos, los superhéroes se enfrentan a villanos que amenazan el mundo, mediante aventuras breves. La guía Marvel. Quién es quién presenta información sobre cuarenta personajes en lugar de contar sus historias. Marvel. 5 minutos para soñar reúne relatos ilustrados de unos cinco minutos, pensados para compartir con los niños antes de dormir.",
+      "texto": "Comparte el formato de antología breve con Marvel. Cuentos de 5 minutos. Volumen 2, aunque aquí el gancho es la rutina nocturna. Frente a Spidey y su superequipo. Aventura pirata, abandona el libro de cartón para ofrecer un volumen más extenso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416914753",
-        "isbn-9788416914920"
+        "isbn-9788418610097"
       ]
     }
   ],
@@ -36,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a59d8e57c9d610a6",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

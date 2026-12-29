@@ -1,40 +1,46 @@
 {
   "id": "isbn-9788468477794",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las historias personales de los habitantes de Dressrosa pesan sobre la batalla final, para lectores desde los 9 años. Cada cual llega al cénit de sus luchas mientras Luffy se ve las caras con Doflamingo en un enfrentamiento sin igual.",
+      "texto": "Lectores desde los 9 años que esperan la batalla final de Dressrosa llegan al tomo 78, El carisma del mal. Luffy se ve las caras con Doflamingo mientras cada compañero culmina su lucha.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 9 años, cada lucha llega a su cénit en la batalla final por Dressrosa. El peso de las historias personales de sus habitantes hace el enfrentamiento de Luffy con Doflamingo más cargado.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Dressrosa y sus habitantes ocupan 208 páginas de manga shonen desde los 9 años. El tomo reparte el cénit entre varias luchas simultáneas y reserva para Luffy el cara a cara con Doflamingo.",
+      "modulo": "encaje_documentado",
+      "texto": "No es un duelo aislado: Luffy carga con lo vivido por los habitantes de Dressrosa al enfrentarse a Doflamingo. Mientras tanto, sus compañeros llegan al cénit de sus propias luchas en la batalla final.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 079: ¡¡Lucy!! centra el grito de Luffy contra la jaula de pájaros de Doflamingo y la libertad de Dressrosa. Este tomo abre antes el abanico a las historias personales de sus habitantes en plena batalla final.",
+      "texto": "One Piece nº 095 prepara un ataque con los combatientes ya reunidos y la alianza de Kaido cerrada. El nº 078 está en plena batalla final, con Dressrosa entera pendiente del duelo con Doflamingo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468477800"
+        "isbn-9788491534464"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a1b9cdcc4333c9bb",
+  "fuente_hash": "53b049a95dfff9e1",
   "origen": "meta-web"
 }

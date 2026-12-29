@@ -4,40 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, interesa a seguidores de Harry Potter dispuestos a continuar la historia mediante un texto teatral. La trama presenta al protagonista durante su vida adulta y concede especial importancia a las dificultades de su hijo para convivir con la herencia familiar.",
+      "texto": "Octava entrega de la saga de Harry Potter, pensada para lectores a partir de doce años que disfrutan con el formato de libreto teatral y el peso adulto de la familia. Gemma Rovira Ortega firma la traducción de este guion en dos partes.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La publicación reúne las partes de la obra teatral escrita por Jack Thorne a partir de una historia original compartida con J.K. Rowling y John Tiffany. Penguin Bolsillo presenta el texto en 368 páginas, traducidas por Gemma Rovira Ortega.",
+      "texto": "Esta salida en bolsillo reúne las dos partes del texto escénico concebido para su estreno en el West End de Londres. Conserva la traducción de Gemma Rovira Ortega en trescientas sesenta y ocho páginas.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "edicion",
-        "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Recomendado desde los 12 años, el volumen contiene 368 páginas de texto dramático. La estructura teatral exige seguir los acontecimientos mediante las intervenciones de los personajes y sus acciones escénicas, en lugar de la narración habitual de una novela.",
+      "texto": "A partir de doce años, el diálogo dramático acelera el paso frente a una novela larga, aunque exige habituarse a las acotaciones. El bolsillo y la tapa blanda resultan cómodos para releer escenas.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los crimenes de Grindelwald comparte la presentación de una historia del mundo mágico mediante un texto destinado a su representación. Aquel volumen contiene un guion cinematográfico, mientras Harry Potter y el legado maldito desarrolla sobre el escenario un conflicto entre generaciones de una familia.",
+      "texto": "Harry Potter y el legado maldito ofrece el mismo texto en otra presentación, mientras Los crimenes de Grindelwald se acerca desde el guion cinematográfico y no desde la puesta en escena teatral.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788498388473",
         "isbn-9788498389081"
       ]
     }
@@ -45,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ef032be403f74f29",
-  "origen": "chatgpt-web"
+  "fuente_hash": "802b4be5f5559227",
+  "origen": "gemini-web"
 }

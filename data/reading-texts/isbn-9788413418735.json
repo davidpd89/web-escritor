@@ -1,45 +1,45 @@
 {
   "id": "isbn-9788413418735",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El componente de investigación distingue el tomo 25 de Dragon Ball Ultimate para aficionados desde los 9 años. Interesa a lectores que disfrutan cuando los combates habituales de la colección se combinan con enigmas sobre criaturas desconocidas y el origen de sus capacidades.",
+      "texto": "Vigesimoquinto tomo para seguidores desde nueve años atraídos por la investigación de un enemigo en gestación: Akira Toriyama articula en doscientas treinta y seis páginas la búsqueda de Cell. Traduce Daruma Serveis Lingüistics S.L.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La desaparición de los habitantes de un pueblo introduce una amenaza especialmente inquietante en esta aventura. Aunque la edad recomendada comienza a los 9 años, los elementos relacionados con criaturas de aspecto extraño y poblaciones desaparecidas pueden impresionar.",
+      "modulo": "edad_y_formato",
+      "texto": "Las doscientas treinta y seis páginas en tapa blanda o Kindle conservan un formato manejable para la edad indicada. Su suspense inicial encaja dentro de la secuencia del arco.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El caparazón encontrado por Son Gohan funciona como una pista que precede a la identificación de Cell. La necesidad de rastrear su energía antes de que complete su transformación concede importancia a la investigación y la anticipación estratégica.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Ultimate recoge en su tomo 24 la entrega inmediatamente anterior a este descubrimiento. La lectura consecutiva permite avanzar hasta un conflicto donde la identificación del adversario y la necesidad de impedir su transformación adquieren especial importancia.",
+      "texto": "Prepara el conflicto de Dragon Ball Ultimate nº 26/34 al introducir el rastreo de Cell tras las desapariciones. Respecto a Dragon Ball Ultimate nº 24/34, pasa del choque frontal con androides a una pesquisa en pueblos.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413418728",
+        "isbn-9788411123181"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "61e030bf0059cd96",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2c6826a7c8f5b1e0",
+  "origen": "gemini-web"
 }

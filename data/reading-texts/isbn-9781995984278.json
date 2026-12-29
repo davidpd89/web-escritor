@@ -4,38 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 5 a 10 años marca la edad recomendada para The Enemies Within: English-Spanish Bilingual Edition, de Mohammed Umar. Su propuesta bilingüe inglés-español lo sitúa en ficción literaria infantil, no en un álbum solo para mirar.",
+      "texto": "Para lectores de 5 a 10 años interesados en cuentos donde el ingenio importa más que la fuerza. También encaja con familias que buscan narrativa infantil en inglés y español, con un conflicto que permite conversar sobre las alternativas a la violencia.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La particularidad de esta edición es su carácter bilingüe, con el relato disponible en inglés y español dentro del mismo volumen. Salaam Publishing presenta en ambos idiomas una historia infantil cuyo conflicto se resuelve mediante una estrategia alternativa al combate.",
+      "evidencias": [
         "titulo",
-        "genero_amazon"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "32 páginas y edición bilingüe English-Spanish definen el manejo para niños de 5 a 10 años. Salaam Publishing lo clasifica además en aventuras, novela histórica e infantil, una combinación breve para leer en dos idiomas.",
+      "texto": "La franja de edad recomendada abarca desde los 5 hasta los 10 años. La edición consta de 32 páginas, está publicada en tapa blanda y contiene un relato bilingüe en inglés y español.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Junto a Nao Victoria. La Primera Vuelta al Mundo (EL HALCÓN MILENARIO), de Antonio Puente Mayor, comparte el marco histórico infantil. Se diferencia porque The Enemies Within: English-Spanish Bilingual Edition se lee en inglés y español en solo 32 páginas.",
+      "texto": "El Tesoro del Pirata comparte la presentación bilingüe en español e inglés y pertenece a una colección destinada a primeros lectores. The Enemies Within propone, en cambio, un conflicto entre reinos cuya resolución depende de encontrar una alternativa al enfrentamiento armado.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788417936501"
+        "isbn-9791387948610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1753eeb234c21197",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "df07994bf91b9fa1",
+  "origen": "chatgpt-web"
 }

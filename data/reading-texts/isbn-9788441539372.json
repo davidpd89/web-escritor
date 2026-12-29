@@ -1,38 +1,30 @@
 {
   "id": "isbn-9788441539372",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un curso técnico de 432 páginas para los estudiantes y los profesionales que necesitan dominar C y C++ desde su nivel más bajo hasta sus objetos. Sirve como un apoyo de asignatura y una consulta de sus entornos de desarrollo.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Repasa aplicaciones en sistemas operativos, bases de datos, redes y servidores con orientación práctica. Su enfoque prioriza la versatilidad del lenguaje frente a marcos de alto nivel.",
+      "texto": "Aprender C y C++ interesa a estudiantes de programación que necesitan comprender distintos niveles de desarrollo de software. Miguel Ángel Acera García presenta estos lenguajes desde su relación con el ensamblador hasta la orientación a objetos. El manual conecta el aprendizaje con aplicaciones como sistemas operativos y bases de datos.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Programación orientada a objetos, amplía el abanico hacia el ensamblador y la arquitectura de sistemas en lugar de acotarse a un módulo. Con Impacto de la Inteligencia Artificial Agéntica cambia el manual de sintaxis por el análisis de autonomía.",
+      "texto": "Programación orientada a objetos también trabaja la construcción de software, pero está vinculada a un módulo de formación profesional específico. Aprende Java desde cero hasta avanzado utiliza otro lenguaje y propone ejercicios para principiantes. C/C++. Curso de programación introduce dos lenguajes empleados en sistemas y aplicaciones de distintos niveles.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788499645094"
+        "isbn-9783989293984"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9561b2c8e9276e76",
-  "origen": "gemini-web"
+  "fuente_hash": "dc10a1af6492015e",
+  "origen": "copilot-web"
 }

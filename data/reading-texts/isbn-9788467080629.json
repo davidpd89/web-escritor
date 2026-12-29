@@ -3,26 +3,18 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Atrae a quien aborda a Jesús de Nazaret desde la arqueología y no solo desde la teología. El estudio de las piedras, el trabajo de campo y el análisis de los expertos guían su investigación histórica.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "Un baño ritual descubierto en 2020 y el Esqueleto 4926 con un clavo en su talón se suman a la corona de espinas y al Santo Grial. Los lienzos que cubrieron su cuerpo tras la crucifixión completan su mezcla de fe y ciencia.",
+      "texto": "La corona de espinas, el Santo Grial y los lienzos tras la crucifixión se examinan como hallazgos materiales. Fe y ciencia se cruzan en el análisis de expertos sobre piedras y restos de hace dos mil años.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Doce desplaza el foco a los Apóstoles que acompañaron a Jesús y a sus misterios ocultos. El profeta se presenta como historia de todos los tiempos, frente a estos hallazgos del osario de Caifás a la Sábana Santa.",
+      "texto": "Los Doce desplaza el foco de Jesús a los Apóstoles, con la cabeza de san Pedro y reliquias de Tomás y Judas Tadeo. El profeta es novela histórica, mientras este volumen se presenta como investigación sobre hallazgos.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467082586",
@@ -31,9 +23,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6f9be35d673be812",
+  "fuente_hash": "5d9c0eee23c45fef",
   "origen": "meta-web"
 }

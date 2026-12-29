@@ -3,40 +3,35 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Las preocupaciones sobre el estrés y la toma de decisiones pueden acercar al lector adulto al pensamiento de Marco Aurelio. La estructura de observaciones breves permite detenerse en cuestiones concretas de conducta personal y examinar su aplicación a las dificultades cotidianas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida, la muerte, la virtud y el autocontrol se tratan en breves pensamientos y observaciones. La guía se orienta a la sabiduría, a la dignidad y a la paz interior en el mundo moderno. Se presenta a la vez como clásico filosófico y como manual espiritual.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La mortalidad humana se vincula con la necesidad de vivir dignamente y actuar conforme a la virtud. Desde la perspectiva estoica, el autocontrol y la reflexión sobre las propias decisiones forman parte de una búsqueda de serenidad ante las dificultades.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Meditaciones para nuestro tiempo ofrece otra presentación de los escritos filosóficos del emperador romano y comparte su fundamento estoico. Meditaciones, en esta versión española de 138 páginas, reúne pensamientos breves que permiten abordar sus enseñanzas de manera pausada.",
+      "texto": "La edición Meditaciones: Una invitación a vivir con mayor propósito se ofrece como consuelo y lucidez ante la vida moderna. Esta edición Meditaciones añade tapa dura, ilustrador y traducción de Miquel Dolç en 138 páginas. El enfoque se parece; aquí mandan la brevedad y las ilustraciones.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas",
+        "traduccion"
       ],
       "enlaces": [
+        "isbn-9788449344268",
         "isbn-9791399285055",
-        "isbn-9788417951245",
-        "isbn-9788466246309",
-        "isbn-9791388182488"
+        "isbn-9788408262459"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "253c2e4361d460b3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "564bdd1a6e9422e8",
+  "origen": "meta-web"
 }

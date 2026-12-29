@@ -1,48 +1,44 @@
 {
   "id": "isbn-9788413418827",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cierre de Dragon Ball Ultimate está pensado para seguidores desde los 9 años que han recorrido la colección. Su posición como tomo 34 de 34 le da especial interés para quienes desean completar la extensa historia iniciada por Son Goku y Bulma.",
+      "texto": "Cierre de la colección para lectores desde nueve años que quieren revisar el origen del viaje de Bulma y Son Goku: Akira Toriyama firma doscientas cincuenta y seis páginas. Traduce Daruma Serveis Lingüistics S.L.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La búsqueda de las Bolas del Dragón enmarca una historia de aventuras fantásticas recomendada desde los 9 años. La presencia de peligros durante el recorrido de sus protagonistas forma parte del componente de acción que caracteriza esta lectura infantil.",
+      "modulo": "edad_y_formato",
+      "texto": "La extensión de doscientas cincuenta y seis páginas redondea el formato de tomo largo para la edad señalada. Funciona tanto como broche de estantería como como evocación del arranque.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El recuerdo del encuentro entre Bulma y Son Goku permite situar este volumen dentro de una trayectoria narrativa extensa. Su condición de cierre invita a apreciar la evolución de una historia cuyo punto de partida fue la búsqueda de unos objetos con propiedades mágicas.",
-      "evidencias": [
-        "saga_amazon",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball nº 00 JACO (Manga Shonen) ofrece a los seguidores de Akira Toriyama una precuela del universo que conocen. Mientras este último tomo de Dragon Ball Ultimate completa el recorrido de la colección, JACO permite explorar acontecimientos anteriores a la historia principal.",
+      "texto": "Comparte mitología de deseos con Dragon Ball SD nº 01, pero conserva el canon original en lugar de virar hacia la parodia infantil. A diferencia de Dragon Ball Color Cell nº 05/06, abarca el recorrido completo en vez de un arco coloreado.",
       "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416090204"
+        "isbn-9788416051793",
+        "isbn-9788416543311"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e44c92ea0effcd20",
-  "origen": "chatgpt-web"
+  "fuente_hash": "374143f4662a2488",
+  "origen": "gemini-web"
 }
