@@ -36,7 +36,7 @@ $orden = "cmd /c `"`"$ejecutar`" >> `"$log`" 2>&1`"".Replace('"', '""')
 Set-Content -LiteralPath $oculto -Value "WScript.Quit CreateObject(`"WScript.Shell`").Run(`"$orden`", 0, True)" -Encoding ASCII
 $action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "`"$oculto`""
 $trigger = New-ScheduledTaskTrigger -Once -At (Get-Date).AddMinutes(1) -RepetitionInterval (New-TimeSpan -Hours 12)
-$settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
+$settings = New-ScheduledTaskSettingsSet -Priority 5 -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 10)
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Settings $settings -Force `
     -Description 'Visitas desde buscadores e IA y rastreo de bots por semana. Ver scripts/visibilidad.py' | Out-Null
