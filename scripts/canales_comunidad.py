@@ -18,6 +18,7 @@ from html import escape
 from urllib.parse import quote_plus, urlsplit
 
 import amazon_rutas_catalogo
+import coherencia_clasificacion
 import generos_jerarquia
 from portada_provisional import TITULO_PROVISIONAL  # noqa: F401 (la usa Telegram)
 from pruebas_amazon import KINDLE_UNLIMITED_TRIAL, audible_trial_url
@@ -36,17 +37,12 @@ KINDLE_MAXIMO = 6  # por envío; el selector local manda menos
 
 
 # Categoría de la web → canal ---------------------------------------------------------------------------------------
-def rutas_por_libro(datos, libros, libro_categorias):
+def rutas_por_libro(datos, libros, libro_categorias, veredictos=None, opiniones=None):
     """{id: [claves de su categoría principal a la menos]}; cada clave es (tipo, género, subgénero) con los slugs de la
-    web. Mismas reglas que build-reading-catalogue.amazon_routes; Infantil y juvenil se queda en dos: infantil y
+    web. Mismas reglas que build-reading-catalogue.amazon_routes, también la coherencia (ADR 0013); Infantil y juvenil se queda en dos: infantil y
     juvenil, según el tramo de edad del libro."""
     jer = generos_jerarquia.Jerarquia()
-    generos = {}
-    for r in libro_categorias:
-        generos.setdefault(r['libro_id'], set()).add(r['categoria_id'])
-    datos = amazon_rutas_catalogo.aplicar_migas(
-        datos, {b['id']: b['categorias_amazon'] for b in libros if b.get('categorias_amazon')})
-    datos = amazon_rutas_catalogo.aplicar_equivalencias(datos, generos)
+    datos = coherencia_clasificacion.datos_del_catalogo(libros, libro_categorias, veredictos, opiniones, datos)
     nombres = datos['nombres']['tipo']
     valores = []
     for texto in datos['rutas']:
@@ -60,7 +56,7 @@ def rutas_por_libro(datos, libros, libro_categorias):
             edad = b.get('edad_recomendada') or jer.edad_de_texto(b) or jer.edad_de_coleccion(b)
             propias = [{**v, 'tipo': [jer.banda_edad(edad, nombres.get((v['tipo'] or [''])[0], ''))]}
                        if v['grande'][0] == INFANTIL else v for v in propias]
-        salida[b['id']] = claves_de(amazon_rutas_catalogo.ordenar(propias))
+        salida[b['id']] = claves_de(amazon_rutas_catalogo.ordenar(propias, datos['principal'].get(b['id'], '')))
     return salida
 
 
@@ -166,7 +162,7 @@ CURSO = re.compile(r'\b(?i:[1-4]\.?\s?[ºo°]\.?\s*(?:de\s+)?eso|bachillerato|se
 VIDEOJUEGO = re.compile(r'\bvideojuegos?\b', re.I)
 # La colección que el sello escribe en el título: «(Novela negra)», «(DARK ROMANCE)», «(Manga Shonen)».
 COLECCION = (
-    (re.compile(r'\([^)]*\b(?:manga|manhwa|manhua|webtoon|sh[oôō]nen|sh[oôō]jo|seinen|josei)\b[^)]*\)', re.I), COMIC),
+    (coherencia_clasificacion.COLECCION_COMIC, COMIC),
     (re.compile(r'\((?:[^)]*\b)?(?:thriller|novela negra|crimen y misterio|novela de intriga)\b[^)]*\)', re.I), 'misterio-y-thriller'),
     (re.compile(r'\([^)]*\b(?:romance|novela rom[aá]ntica)\b[^)]*\)', re.I), 'romance'),
     (re.compile(r'\((?:novela |n\. ?)hist[oó]rica\)', re.I), 'novela-historica'),

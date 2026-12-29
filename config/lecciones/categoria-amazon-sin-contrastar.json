@@ -1,0 +1,10 @@
+{
+  "id": "categoria-amazon-sin-contrastar",
+  "clase": "correccion aplicada solo en una salida",
+  "invariante": "Toda salida que ensena o usa la categoria de Amazon (filtros, paginas de categoria, fichas, relacionados, canales) parte de las rutas ya pasadas por coherencia_clasificacion.aplicar, que las contrasta con el veredicto, la coleccion del titulo y la segunda opinion. Un libro de otro autor solo se recomienda con un genero comun y el mismo formato. Los dudosos se publican y van los primeros a la cola de veredictos (29/12: un manga en Diseno y moda y una novela historica en Fantasia, con la respuesta correcta ya guardada).",
+  "control": [
+    "scripts/coherencia_clasificacion.py",
+    "tests/test_coherencia_clasificacion.py"
+  ],
+  "estado": "automatica"
+}
