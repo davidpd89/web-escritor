@@ -9,6 +9,8 @@ import re
 import subprocess
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location('merge_controller', ROOT / 'scripts/merge_controller.py')
 mc = importlib.util.module_from_spec(SPEC)
@@ -18,6 +20,12 @@ ESPERADO = mc.leer_esperado()
 REQ = ESPERADO['checks']
 VERDE = [{'name': c, 'status': 'COMPLETED', 'conclusion': 'SUCCESS', 'startedAt': '2026-12-15T10:00:00Z'}
          for c in sorted(REQ)]
+
+
+@pytest.fixture(autouse=True)
+def en_sombra(monkeypatch):
+    # Con MERGE_CONTROLLER_MODO=real en el entorno, las pruebas de main() llamarían a GitHub.
+    monkeypatch.delenv('MERGE_CONTROLLER_MODO', raising=False)
 
 
 def pr(n, **k):
