@@ -68,9 +68,8 @@ def euros(cents: int) -> str:
 def amazon_url(asin: str, tag: str = "") -> str:
     if not re.fullmatch(r"[A-Z0-9]{10}", asin):
         raise ValueError("ASIN must contain exactly 10 uppercase letters/digits")
-    return f"https://www.amazon.es/dp/{asin}" + (
-        "?" + urlencode({"tag": tag}) if tag else ""
-    )
+    # Sin etiqueta no se cobra: si no llega ninguna, la general.
+    return f"https://www.amazon.es/dp/{asin}?" + urlencode({"tag": tag or "davidporto-21"})
 
 
 CHANNEL_MODES = {"books", "digest"}
