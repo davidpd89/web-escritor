@@ -38,3 +38,17 @@ def test_relanza_solo_con_las_horas_que_quedan_y_respeta_parar():
     parar.set()
     audit.barrer_vigilado(lambda **kw: vistas.append('no'), parar, horas=1, espera=0)
     assert 'no' not in vistas
+
+
+def test_la_primera_vez_pasa_las_horas_pedidas_tal_cual():
+    """29/12 (main-contratos rojo): con un reloj fino (Linux) restar el reloj daba 23.4999… y no 23.5."""
+    t = [0.0]
+
+    def reloj():
+        t[0] += 0.001
+        return t[0]
+
+    vistas = []
+    audit.barrer_vigilado(lambda horas=None, parar=None, **kw: vistas.append(horas), threading.Event(), horas=23.5,
+                          espera=0, reloj=reloj)
+    assert vistas == [23.5]
