@@ -5032,14 +5032,15 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     description=own_meta_description(b,data) or book_meta_description(data,b)
     cats=categories(data,b)
     trail=book_trail(b,data,published_books(data))
-    upcoming=b in cached(data,'upcoming',lambda:upcoming_books(published_books(data)))
+    anchor=ancla_publicados(data)
+    # Comparación directa: buscar `b` en la lista de próximos recorría miles de libros por cada ficha.
+    upcoming=b.get('fecha_publicacion','') > anchor and portada_provisional.en_la_web(b)
     reviews=approved_reviews_for(b)
     extra=render_approved_reviews(reviews)
     external=[r for r in b.get('resenas', []) if not r['url'].startswith('https://www.goodreads.com/search?')]
     if external:
         extra+='<details class="catalogue-details"><summary>Opiniones y referencias externas ('+str(len(external))+')</summary><ul>'+''.join(f'<li><a href="{esc(r["url"])}" target="_blank" rel="noopener noreferrer">{esc(r["titulo"])}{NEW_TAB}</a></li>' for r in external)+'</ul></details>'
     destination=amazon_destination(b)
-    anchor=ancla_publicados(data)
     offer=main_offer(b, anchor)
     # Botón «Ver en Amazon · precio» (diseño D4 tarea 8). El nombre accesible empieza por el texto visible (WCAG 2.5.3)
     # y añade el formato al que lleva, que la caja de formatos ya enseña.
