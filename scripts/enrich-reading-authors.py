@@ -811,16 +811,22 @@ def entidad_para_foto(entity: dict) -> dict:
 
 
 def premios_de_autores(payload: dict, report: dict, root: Path, today: dt.date, only, stop, log) -> int:
-    """fill_awards_by_qid sobre los ficheros de `root`. Wikidata caída no tumba la pasada: quedan los premios que había."""
+    """fill_awards_by_qid sobre los ficheros de `root`. Wikidata caída no tumba la pasada: quedan los premios que había y
+    los de los lotes ya leídos, que el informe da por hechos y no se volverían a pedir hasta el repaso."""
     path = root / premios_libros.DATOS
     if not (root / premios_libros.LISTA).is_file():
         return 0
+    premios, antes = None, None
     try:
         premios = premios_libros.leer(root)
-        cambios = fill_awards_by_qid(payload, report, premios, premios_libros.lista(root), today=today, only=only, stop=stop)
+        antes = json.dumps(premios, sort_keys=True)
+        fill_awards_by_qid(payload, report, premios, premios_libros.lista(root), today=today, only=only, stop=stop)
     except Exception as exc:
         log(f'Premios: error {type(exc).__name__}: {exc}')
+    if premios is None:
         return 0
+    previos = json.loads(antes)
+    cambios = sum(previos.get(slug) != premios.get(slug) for slug in previos.keys() | premios.keys())
     if cambios:
         path.write_text(json.dumps({'autores': premios}, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='')
     return cambios

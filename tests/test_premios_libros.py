@@ -215,6 +215,26 @@ class Recolector(unittest.TestCase):
             enrich.fill_awards_by_qid({'autores': gente}, report, {}, CONF, today=HOY, stop=lambda: next(avisos))
         self.assertEqual((pedido.call_count, sum('premios' in r for r in report.values())), (1, 50))
 
+    def test_si_wikidata_cae_a_mitad_se_guardan_los_lotes_leidos(self):
+        """Codex en #3402: el informe daba por leídos a los del primer lote y sus premios se perdían."""
+        gente = [autor(n) for n in range(60)]
+        report = {a['slug']: {'qid': a['wikidata']} for a in gente}
+        lote = lambda ids: {q: {'claims': {'P166': [premio_wd('Q1', 2010)]}} for q in ids}  # noqa: E731
+        respuestas = iter([lote, None])
+
+        def pide(ids):
+            return next(respuestas)(ids)  # el segundo lote revienta
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            for ruta, dato in ((pl.LISTA, CONF), (pl.DATOS, {'autores': {}})):
+                (root / ruta).parent.mkdir(parents=True, exist_ok=True)
+                (root / ruta).write_text(json.dumps(dato), encoding='utf-8')
+            with patch.object(enrich, 'entities', side_effect=pide), patch.object(enrich, 'place_labels', return_value={}):
+                n = enrich.premios_de_autores({'autores': gente}, report, root, HOY, frozenset(), lambda: False, lambda _: None)
+            guardados = pl.leer(root)
+        self.assertEqual((n, len(guardados)), (50, 50))
+        self.assertEqual(set(guardados), {s for s, r in report.items() if 'premios' in r})
+
     def test_quien_no_responde_se_reintenta(self):
         report = {'autor-1': {'qid': 'Q101'}}
         self.pasada({'autores': [autor(1)]}, report, {}, {})
