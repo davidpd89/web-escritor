@@ -273,6 +273,9 @@ const readingOffers = (() => {
   }
   const asked = continuation.length > 0 && [...askedFor.values()].some(Boolean);
   if (asked) root.classList.add('catalogue-is-loading');
+  // La fila de filtros aplicados guarda su sitio desde ya: al aparecer empujaba 50 px las tarjetas ya pintadas (recarga en móvil, 28/12).
+  const chipRow = root.querySelector('[data-catalogue-active]');
+  if (asked && chipRow && [...askedFor].some(([k, value]) => value && !['pagina', 'orden', 'tipo', 'gen', 'sub', 'grande'].includes(k))) chipRow.hidden = false;
 
   const MARK = '<li class="catalogue-card" data-catalogue-book';
   const decode = s => s.replace(/&(?:#x([0-9a-f]+)|#(\d+)|(amp|lt|gt|quot|apos));/gi, (m, hex, dec, name) => hex ? String.fromCodePoint(parseInt(hex, 16)) : dec ? String.fromCodePoint(Number(dec)) : ({amp: '&', lt: '<', gt: '>', quot: '"', apos: "'"})[name.toLowerCase()]);
@@ -739,7 +742,7 @@ const readingOffers = (() => {
       if (typeof value !== 'string' || typeof name !== 'string') continue;
       const label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span'), small = document.createElement('small');
       label.className = 'catalogue-check';
-      input.type = 'checkbox'; input.id = k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
+      input.type = 'checkbox'; input.id = 'casilla-' + k + '=' + value; input.name = k; input.value = value; input.dataset.facet = k;
       span.textContent = name; small.dataset.facetCount = ''; small.textContent = '(' + fmt(Number(count) || 0) + ')';
       // Sin libros, oculta desde la primera pintura, como la deja renderFacets: si no, aparecía y desaparecía al cargar.
       if (!(Number(count) > 0)) { label.hidden = true; input.disabled = true; }
@@ -779,6 +782,8 @@ const readingOffers = (() => {
   const mountRoutes = (now = false) => routesMounted || (routesMounted = (async () => { for (const k of [...routeLists.keys()]) { if (!now) await ceder(); mountRoute(k); } })());
   // Abrir Tipo, Género o Subgénero antes de que estén creadas (clic o teclado en su cabecera): se crean en ese mismo toque.
   form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.parentElement; if (group && routeLists.has(group.dataset.facetGroup)) mountRoute(group.dataset.facetGroup); }, true);
+  // Una sección baja del panel se despliega bajo el borde: al abrirla a mano se sube lo justo para que se vea lo que trae.
+  form?.addEventListener('click', event => { const group = event.target.closest?.('summary')?.closest('details.catalogue-facet'); if (group) { delete group.dataset.sola; setTimeout(() => { if (group.open) group.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); }, 50); } });
   await ceder();
   const boxesOf = k => boxesByFacet.get(k) || [];
   const labelOfBox = new WeakMap(), labelOf = box => { let label = labelOfBox.get(box); if (label === undefined) labelOfBox.set(box, label = box.closest('label')); return label; };
@@ -1581,6 +1586,8 @@ const readingOffers = (() => {
       if (!barren && !offstage) group.dataset.seen = '';
       group.hidden = offstage || (barren && !('seen' in group.dataset));
       group.classList.toggle('is-empty', barren);
+      // La que se abrió sola al marcar en la anterior no se queda abierta sin nada dentro
+      if (barren && 'sola' in group.dataset) { group.open = false; delete group.dataset.sola; }
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
       // Marcar un tipo abre «Género» con solo los suyos
       const parent = pick(v.tipo).length || pick(v.grande).length;
@@ -1602,8 +1609,9 @@ const readingOffers = (() => {
   const viewField = () => fields.find(f => f.dataset.filter === 'estado');
   let facetJob = 0, restoredHash = null, lastPath = location.pathname, textWait = 0, restWait = false;
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
-  // «Preparando la búsqueda…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba.
-  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Preparando la búsqueda en todo el catálogo…'; }, 400);
+  // «Buscando…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba. Corto a propósito:
+  // la frase larga no cabía junto a los botones y la cabecera entera bajaba y volvía a subir.
+  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Buscando…'; }, 400);
   // Sin «Sagas» se quita también el «Incluir próximamente» que puso ella. Si después se apaga o se cambia a mano, ya no es
   // suyo: quitarlo, volver a ponerlo y desmarcar «Sagas» lo apagaba igual (QA de #3216, 26/12).
   const sagaLeft = () => { if (sagaView && viewField()?.value !== 'todos') sagaView = false; if (sagaView && !boxesOf('saga').some(b => b.checked)) { sagaView = false; viewField().value = ''; } };
@@ -2150,7 +2158,7 @@ const readingOffers = (() => {
       window.addEventListener('hashchange', go);
     });
     const count = root.querySelector('[data-catalogue-count]');
-    const saying = setTimeout(() => { if (count) count.textContent = 'Preparando la búsqueda en todo el catálogo…'; }, 400);
+    const saying = setTimeout(() => { if (count) count.textContent = 'Buscando…'; }, 400);
     // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo empeoraba el 18/12, con 4 MB; con el índice partido, no).
     setBusy('indice', true);
@@ -2161,7 +2169,7 @@ const readingOffers = (() => {
     const hydratedOk = await hydrate(() => released.then(afterPaint));
     clearTimeout(saying);
     if (!hydratedOk) {
-      if (!reloadPending) setBusy('indice', false);
+      if (!reloadPending) { setBusy('indice', false); if (chipRow) chipRow.hidden = true; }
       // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
       if (preNav) { preNav.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
@@ -2229,7 +2237,7 @@ const readingOffers = (() => {
       if (b.checked && !ROUTE_KEYS.includes(b.dataset.facet)) {
         const sections = [...form.querySelectorAll('details.catalogue-facet')], here = sections.indexOf(b.closest('details.catalogue-facet'));
         const next = here >= 0 ? sections[here + 1] : null;
-        if (next && !next.open) { next.open = true; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
+        if (next && !next.open) { next.open = true; next.dataset.sola = ''; if (matchMedia('(max-width:900px)').matches) setTimeout(() => next.scrollIntoView({block: 'nearest', behavior: 'smooth'}), 50); }
       }
     }));
     root.querySelector('[data-catalogue-clear]')?.addEventListener('click', clearAll);
@@ -2242,6 +2250,12 @@ const readingOffers = (() => {
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
     window.addEventListener('popstate', () => { clearTimeout(typing); typedPending = false; editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });
+
+    // Un enlace de filtro dentro de una tarjeta («Relato» → #genero=relato) enseña el principio de sus resultados.
+    root.addEventListener('click', event => {
+      const a = event.target.closest?.('a[href*="#"]');
+      if (a?.hash.includes('=') && a.pathname === location.pathname && !event.defaultPrevented && !event.ctrlKey && !event.metaKey && !event.shiftKey) setTimeout(showResultsTop, 0);
+    });
 
     root.addEventListener('click', event => {
       const a = event.target.closest?.('[data-format-view]');

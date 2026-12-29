@@ -2,7 +2,9 @@
 # (scripts/telegram_kindle.py). Va en el PC porque Amazon no responde a GitHub Actions.
 # El envoltorio copia scripts/ y config/ de origin/main en cada pasada, así que un arreglo fusionado llega solo. La copia
 # vive dentro del repositorio (.local, ignorado) para que Node encuentre node_modules/cheerio.
-# 17:30, fuera de las horas del envío diario (11:30); 18:45 solo actúa si la primera pasada falló.
+# 17:30, fuera de las horas del envío diario (11:30); 18:45, 20:15 y 21:45 solo actúan si las anteriores fallaron
+# («ya se lanzó hoy»). 27 y 28/12: Amazon frenó a las 17:30 y a las 18:45 y los canales se quedaron sin envío; a las
+# 20:40 la lista ya respondía.
 $ErrorActionPreference = 'Stop'
 $taskName = 'WEB_Libros_Telegram_Kindle'
 $repo = (Split-Path (& git -C $PSScriptRoot rev-parse --path-format=absolute --git-common-dir)).Replace('/', '\')
@@ -27,9 +29,9 @@ tar -xf "%DIR%\codigo.tar" -C "%DIR%" >> "%LOG%" 2>&1 || exit /b 1
 "$python" -u "%DIR%\scripts\telegram_kindle.py" >> "%LOG%" 2>&1
 "@ | Set-Content -LiteralPath $cmd -Encoding Ascii
 $action = New-ScheduledTaskAction -Execute 'wscript.exe' -Argument "//B //NoLogo `"$oculto\oculto.vbs`" `"$cmd`""
-$triggers = @((New-ScheduledTaskTrigger -Daily -At '17:30'), (New-ScheduledTaskTrigger -Daily -At '18:45'))
+$triggers = @('17:30', '18:45', '20:15', '21:45' | ForEach-Object { New-ScheduledTaskTrigger -Daily -At $_ })
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -MultipleInstances IgnoreNew -ExecutionTimeLimit (New-TimeSpan -Minutes 15) -Priority 5
 Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $triggers -Settings $settings -Force `
     -Description 'Elige 3 libros Kindle gratis y 2 rebajados y lanza su envío a Telegram y Discord. Ver scripts/telegram_kindle.py' | Out-Null
-Write-Output "Tarea $taskName registrada (17:30 y 18:45). Log: $logDir\kindle.log"
+Write-Output "Tarea $taskName registrada (17:30, con reintentos a las 18:45, 20:15 y 21:45). Log: $logDir\kindle.log"

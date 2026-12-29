@@ -174,13 +174,20 @@ class Locales(unittest.TestCase):
 
     def test_colgada_fallida_o_vieja_avisan(self):
         self.assertFalse(self.local(status='in_progress', createdAt=hace(7))[0])
-        self.assertFalse(self.local(status='completed', conclusion='failure', createdAt=hace(1))[0])
+        self.assertFalse(self.local(status='completed', conclusion='failure', createdAt=hace(13))[0])
         # Amazon: el último estado era del 18/11 y nadie lo miraba
         self.assertFalse(self.local(status='completed', conclusion='success', createdAt=hace(24 * 15))[0])
 
     def test_reciente_y_bien_no_avisa(self):
         self.assertTrue(self.local(status='completed', conclusion='success', createdAt=hace(2))[0])
         self.assertTrue(self.local(status='in_progress', createdAt=hace(2))[0])
+
+    def test_fallida_reciente_no_avisa_porque_la_reintenta_la_siguiente(self):
+        # 24-28/12: 8 avisos de fallos de GitHub que la pasada siguiente arregló sola (lote 20261228-1744)
+        bien, texto = self.local(status='completed', conclusion='failure', createdAt=hace(4))
+        self.assertTrue(bien)
+        self.assertIn('reintenta', texto)
+        self.assertFalse(pulso.chequear_local({'local': 'pub', 'max_fallida_h': 2}, T, self.dir)[0])
 
     def test_sin_fichero_avisa(self):
         self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])

@@ -95,7 +95,7 @@ class FormatPagesTest(unittest.TestCase):
             self.assertIn(f'data-catalogue-total="{len(self.ctx["books"])}"', root)
             # La casilla de la vista llega marcada; las demás, de cualquier filtro, no.
             faceta, valor = builder.view_facet(f)
-            self.assertIn(f'id="{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}" checked>', html)
+            self.assertIn(f'id="{builder.ID_CASILLA}{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}" checked>', html)
             self.assertEqual(len(re.findall(r'data-facet="[^"]*" checked', html)), 1)
             # Solo libros de esa casilla, en el orden del catálogo y con las mismas tarjetas.
             ids = re.findall(r'<li class="catalogue-card" [^>]*data-book-id="([^"]+)"', html)

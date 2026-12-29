@@ -106,6 +106,23 @@ class BuiltHubTests(unittest.TestCase):
 
 
 
+class IdDeCasillaTests(unittest.TestCase):
+    """El estado va en el hash (#tipo=fantasia): si una casilla lleva ese id, el navegador salta a ella al volver atrás."""
+
+    def test_el_id_no_coincide_con_el_hash_del_filtro(self):
+        html = m.facet_group('tipo', 'Género', [('fantasia', 'Fantasía'), ('terror', 'Terror')])
+        self.assertEqual(re.findall(r'id="([^"]+)" name', html), [m.ID_CASILLA + 'tipo=fantasia', m.ID_CASILLA + 'tipo=terror'])
+
+    def test_el_js_crea_las_casillas_con_el_mismo_id(self):
+        js = (Path(__file__).resolve().parents[1] / 'assets/reading-catalogue.js').read_text(encoding='utf-8')
+        self.assertIn("input.id = '" + m.ID_CASILLA + "' + k + '=' + value;", js)
+
+    def test_ninguna_pagina_ni_generador_usa_el_hash_como_id(self):
+        rutas = [ROOT / 'atlas-literario/index.html', ROOT / 'convocatorias-escritores/index.html', *(ROOT / 'scripts').glob('*.py')]
+        malas = [r.name for r in rutas if re.search(r'type="checkbox" id="(?:[a-z_]+|\{\w+\})=', r.read_text(encoding='utf-8'))]
+        self.assertEqual(malas, [])
+
+
 class GenreSectionTests(unittest.TestCase):
     """Géneros bajo su tipo de libro (David, 21/12): cada género va bajo el tipo que más libros le da."""
 
@@ -121,7 +138,7 @@ class GenreSectionTests(unittest.TestCase):
         heads = re.findall(r'data-section-head="([^"]+)"', html)
         self.assertEqual(heads, ['novela', 'cocina', 'otros'])
         self.assertLess(html.index('data-section-head="novela"'), html.index('value="fantasia"'))
-        self.assertIn('data-section="cocina"><input type="checkbox" id="genero=cocina"', html)
+        self.assertIn('data-section="cocina"><input type="checkbox" id="casilla-genero=cocina"', html)
 
 
 if __name__ == '__main__':

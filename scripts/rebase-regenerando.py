@@ -138,6 +138,28 @@ def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | No
     return json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
 
 
+# Veredictos de clasificación: {id de libro: veredicto}, un libro por línea (reading-classification-verdicts.py,
+# escribir_veredictos). 28/12 (#3384, run 52382728649): la tanda de textos traía veredictos nuevos mientras main recibía
+# otros y regenerar-pr abortaba con «Conflictos que no son generados: data/reading-classification-verdicts.json».
+# Si los dos lados cambian el mismo libro vale main; el publicador lo ve distinto de main y lo vuelve a publicar.
+VEREDICTOS = 'data/reading-classification-verdicts.json'
+
+
+def unir_veredictos(base: str | None, main: str | None, rama: str | None) -> str | None:
+    unido = unir_cache(base, main, rama)
+    if unido is None:
+        return None
+    texto = '{\n' + ',\n'.join(f' {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}'
+                                for k, v in sorted(json.loads(unido).items())) + '\n}\n'
+    return texto.replace('\n', '\r\n') if '\r\n' in main else texto
+
+
+# Recuentos del atlas que reading-texts.py rehace con atlas_ciudades.py al cambiar libros-lugares.json. Son derivados
+# (ciudades por libro, caché de Wikidata y el atlas de ciudades): si chocan se queda el de main y la siguiente tanda con
+# lugares nuevos los recuenta, como cuando Wikidata no responde. 28/12 (#3384, run 52382728649).
+RECUENTOS_ATLAS = frozenset({'data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json'})
+
+
 # Fichas de texto (una por libro, autor o sello) y segunda opinión de clasificación. 24/12 (PR #2975): la tanda
 # anterior (#2955) se fusionó con la siguiente ya creada; las dos traían 96 fichas en común y regenerar-pr abortaba
 # con «Conflictos que no son generados» en cada pasada. Cada ficha es una unidad que se escribe entera, y publicar
@@ -402,6 +424,8 @@ def _unir_registros(lados: list, clave: str) -> list[dict] | None:
                 nuevo = vr if str(r[i].get('amazon_leido', '')) > str(m[i].get('amazon_leido', '')) else vm
             elif len(bloque) == 1 and isinstance(vm[0], list) and isinstance(vr[0], list):
                 nuevo = [_unir_lista(vb[0] if isinstance(vb[0], list) else [], vm[0], vr[0], por='url')]
+                if bloque == ['fuentes'] and vm[0] and vr[0] and not nuevo[0]:
+                    nuevo = vm  # cada lado quitó una fuente distinta: vacía no valida, se queda la de main
             elif bloque == ['fecha_verificacion'] and isinstance(vm[0], str) and isinstance(vr[0], str):
                 nuevo = [max(vm[0], vr[0])]
             ficha.update(zip(bloque, nuevo))
@@ -472,6 +496,10 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
             como = 'fichas unidas campo a campo'
         elif ruta == LUGARES and (texto := unir_lugares(*lados)) is not None:
             como = 'lugares unidos por libro (los que cambió la rama, de la rama)'
+        elif ruta == VEREDICTOS and (texto := unir_veredictos(*lados)) is not None:
+            como = 'veredictos unidos por libro (si chocan, el de main; se vuelve a publicar)'
+        elif ruta in RECUENTOS_ATLAS and lados[1] is not None:
+            texto, como = lados[1], 'recuento del atlas de main (lo rehace la siguiente tanda con lugares nuevos)'
         elif (de_textos and (ruta == OPINIONES or ruta.startswith(FICHAS_DE_TEXTO))
               and (texto := unir_textos(ruta, *lados)) is not None):
             como = 'tanda de textos: gana la ficha de la rama'
