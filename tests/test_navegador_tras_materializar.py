@@ -116,9 +116,7 @@ def test_arbol_publicado_no_materializa_antes_que_la_accion():
 
 
 # Listan el árbol solo donde materializar sin caché no frena a nadie (ni PR ni push a main).
-SIN_ACCION = {
-    'small-ui-audit.yml:audit': 'en la PR audita solo lo cambiado (--base, sin listar); el semanal materializa a propósito',
-}
+SIN_ACCION = {}  # 29/12: small-ui-audit también lleva ya la acción (sin caché el job tardaba 19-43 min)
 
 
 def test_quien_lista_el_arbol_publicado_lleva_la_accion():
