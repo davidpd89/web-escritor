@@ -13,6 +13,10 @@ def esc(value):
     return html.escape(str(value), quote=True)
 
 
+# El id de una casilla no puede ser «tipo=fantasia»: con ese filtro la dirección acaba en #tipo=fantasia y el navegador lo
+# toma por un ancla. Al volver atrás (o al llegar desde un enlace) la página saltaba hasta la casilla.
+ID_CASILLA = 'casilla-'  # = input.id de assets/reading-catalogue.js
+
 FIXED_FACET_ORDER = ('grupo', 'edad', 'formato', 'idioma', 'premio', 'plazo')  # = FIXED_ORDER de assets/reading-catalogue.js
 
 
@@ -30,7 +34,7 @@ def facet_group(key, label, options, opened=False, counts=None, sections=None):
         options.sort(key=lambda o: -counts.get((key, o[0]), 0))
     def box(v, t, section=''):
         attr = f' data-section="{esc(section)}"' if section else ''
-        return f'<label class="catalogue-check"{attr}><input type="checkbox" id="{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
+        return f'<label class="catalogue-check"{attr}><input type="checkbox" id="{ID_CASILLA}{key}={esc(v)}" name="{key}" value="{esc(v)}" data-facet="{key}"><span>{esc(t)}</span><small data-facet-count>{badge(v)}</small></label>'
     if sections:
         # Géneros bajo su tipo de libro (David, 21/12): subtítulo por tipo en el orden del panel y, dentro, de más a
         # menos libros. El JS conserva este orden (renderFacets) y oculta los subtítulos sin casillas visibles.

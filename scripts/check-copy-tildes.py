@@ -200,6 +200,32 @@ AUTHORS_LIST_BEFORE = re.compile(r"(?:\bAutor(?:es|a)?:\s(?:[^:]*[\s,])?|^\s*Lib
 MID_SENTENCE_BEFORE = re.compile(r"\b([a-zß-öø-ÿ][\w'’-]*)\s+$")
 FUNCTION_WORDS = {"a", "al", "de", "del", "en", "para", "por", "sobre", "con", "sin", "desde", "hacia", "y", "e", "o",
                   "u", "el", "la", "los", "las", "un", "una", "lo", "su", "sus", "que", "es", "como", "entre"}
+NAME_PAIR_AFTER = re.compile(r"\s+y\s+([^\W\d_a-zß-öø-ÿ][\w'’-]*)")
+
+
+def names_in(texts) -> set[str]:
+    """Palabras de SURNAMES que un mismo documento usa sin duda como nombre: «la estudiante Frances», «Frances y Bobbi».
+
+    28/12 (run 52343182256): la página de «Conversaciones entre amigos» habla de su protagonista, Frances, también tras una
+    palabra de enlace («la voz interior de Frances»), donde sola no se distingue de «traducida del Ingles». Si el mismo
+    documento la nombra así en otro sitio, en mayúscula es ella."""
+    languages = set(ACCENTED_FORM) | {v.lower() for v in ACCENTED_FORM.values()}
+    out: set[str] = set()
+    for text in texts:
+        for m in WORD_RE.finditer(text):
+            word = m.group()
+            if word.lower() not in SURNAMES or not word[0].isupper() or word.isupper():
+                continue
+            pair = NAME_PAIR_AFTER.match(text, m.end())
+            before = MID_SENTENCE_BEFORE.search(text[:m.start()])
+            if (before and before.group(1).lower() not in FUNCTION_WORDS) or (pair and pair.group(1).lower() not in languages):
+                out.add(word.lower())
+    return out
+
+
+def named(text: str, word: str, names: set[str]) -> bool:
+    """`word` es en todo `text` el nombre que el documento ya ha reconocido (ver names_in): siempre en mayúscula."""
+    return word in names and all(w[0].isupper() for w in re.findall(r"\b" + re.escape(word) + r"\b", text, re.IGNORECASE))
 
 
 @functools.lru_cache(maxsize=1)
@@ -207,22 +233,31 @@ def screen_names() -> dict[str, tuple[str, ...]]:
     """{«frances»: («Frances de la Tour»,)}: quienes salen en data/reading-pantalla.json con una palabra de la lista en el nombre.
 
     28/12: «Frances de la Tour» (Harry Potter, Outlander) dejó en rojo «Check content indexes» en unas 15 páginas. La frase que
-    la rodea no basta para reconocerla («de» también sigue a un idioma); el dato dice que es una persona."""
+    la rodea no basta para reconocerla («de» también sigue a un idioma); el dato dice que es una persona.
+
+    28/12: y el título de cada banda sonora (`obras.*.musica[].titulo`), que es el nombre del producto en Amazon Music y se
+    publica tal cual (obras_pantalla.leer no le pone tildes): «Alice In Wonderland Original Soundtrack (English Version)»
+    dejó «Check content indexes» en rojo con 199 «version» (run 52343182256)."""
     path = ROOT / "data/reading-pantalla.json"
     found: dict[str, set[str]] = {}
     if path.is_file():
         for work in (json.loads(path.read_text(encoding="utf-8")).get("obras") or {}).values():
+            discs = [disc["titulo"] for disc in work.get("musica") or () if disc.get("titulo")]
+            # Y sus paréntesis sueltos: el texto de la obra cita «Barou Theme (Epic Version)» sin «BLUE LOCK Soundtrack:».
+            names = discs + [part for title in discs for part in re.findall(r"[(\[][^()\[\]]+[)\]]", title)]
             for piece in work.get("piezas") or ():
-                for name in (*piece.get("reparto", ()), *piece.get("direccion", ()), *piece.get("creacion", ()), *piece.get("musica", ())):
-                    for word in WORD_RE.findall(name):
-                        found.setdefault(word.lower(), set()).add(name)
+                names += (*piece.get("reparto", ()), *piece.get("direccion", ()), *piece.get("creacion", ()), *piece.get("musica", ()))
+            for name in names:
+                for word in WORD_RE.findall(name):
+                    found.setdefault(word.lower(), set()).add(name)
     return {word: tuple(sorted(names)) for word, names in found.items()}
 
 
 def technical_occurrence(text: str, m: re.Match) -> bool:
     """Una aparición concreta donde la forma sin tilde es la correcta (ver is_technical_use)."""
     for name in screen_names().get(m.group().lower(), ()):
-        if any(n.start() <= m.start() and m.end() <= n.end() for n in re.finditer(r"\b" + re.escape(name) + r"\b", text)):
+        # Sin \b en los bordes: un título puede acabar en «)» o «]» («(English Version)»), y ahí \b no casa.
+        if any(n.start() <= m.start() and m.end() <= n.end() for n in re.finditer(r"(?<!\w)" + re.escape(name) + r"(?!\w)", text)):
             return True
     before = text[max(0, m.start() - 1):m.start()]
     after = text[m.end():m.end() + 5]
@@ -470,13 +505,14 @@ def scan(rel: str, path: Path) -> list[tuple[str, int, str, str]]:
     """(ruta, línea, palabra sin tilde, texto) de un fichero; lo usa también el contrato previo a la PR de la carga."""
     src = path.read_text(encoding="utf-8", errors="replace")
     pieces = html_visible_text(src) if path.suffix == ".html" else js_strings(src)
-    titles = None
+    titles = names = None
     out = []
     for line, text, context in pieces:
         for word in flagged_words(text, context):
             if titles is None:
                 titles = own_title_words(rel) | own_title_words(about_author_page(rel, src)) | author_name_words(rel, src)
-            if word in titles:
+                names = names_in(t for _, t, _ in pieces)
+            if word in titles or named(text, word, names):
                 continue
             out.append((rel, line, word, re.sub(r"\s+", " ", text).strip()))
     return out

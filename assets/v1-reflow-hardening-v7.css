@@ -58,11 +58,13 @@
     overflow-wrap:anywhere;
     line-height:1.2;
     border-right:0;
-    padding:.5rem .8rem 0;
+    /* Mismo margen que el contenido: con 0 el rótulo de la sección salía pegado al borde del móvil. */
+    padding:.5rem var(--page-gutter,1.25rem) 0;
     margin-right:0;
   }
   html.v1 .section-context__links{
     min-width:0;
+    padding-inline:calc(var(--page-gutter,1.25rem) - .65rem);
     flex-wrap:wrap;
     overflow-x:visible;
     overscroll-behavior-inline:auto;

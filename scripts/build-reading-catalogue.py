@@ -36,7 +36,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
-from panel_catalogo import date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
+from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
 import reading_evidence
@@ -1312,11 +1312,21 @@ def edition_date(e):
     return str(e.get('fecha_publicacion') or e.get('fecha_publicacion_parcial') or e.get('anio_publicacion') or '')
 
 
+PAPERBACKS = ('tapa-blanda', 'bolsillo')
+
+
 def edition_price(e, anchor):
     """Oferta vigente del formato de la propia edición (no la de otro formato que agrupe la ficha), o None."""
     own = e.get('formato_edicion')
-    return next((o for o in purchase_formats(e) if o.get('formato') == own and o.get('precio_centimos')
-                 and offer_is_current(o, anchor)), None)
+    found = next((o for o in purchase_formats(e) if o.get('formato') == own and o.get('precio_centimos')
+                  and offer_is_current(o, anchor)), None)
+    if found or own not in PAPERBACKS:
+        return found
+    # La editorial llama «tapa blanda» a lo que Amazon vende como «bolsillo» (más de 500 libros el 28/12): es el mismo
+    # ejemplar, y la tabla decía «Precio —» debajo de un botón con su precio. Vale el del botón si es rústica y es este
+    # mismo ISBN: en 17 libros el botón lleva a otra edición, y su precio no es el de esta.
+    offer = main_offer(e, anchor)
+    return offer if offer and offer['formato'] in PAPERBACKS and own_isbn(e, offer['url']) else None
 
 
 def edition_format(e):
@@ -1643,17 +1653,46 @@ def record_titles(node, key=''):
         yield node
 
 
-def repair_text_record(node, titles=(), key=''):
+def repair_text_record(node, titles=(), key='', prose=PROSE_KEYS):
     """El mismo registro limpio (prosa y también títulos, nombres y URL), o None si algo no puede publicarse."""
     if isinstance(node, str):
-        return publishable_prose(node, titles) if key in PROSE_KEYS else copy_tildes.clean_generated(node)
+        return publishable_prose(node, titles) if key in prose else copy_tildes.clean_generated(node)
     if isinstance(node, dict):
-        out = {k: repair_text_record(v, titles, k) for k, v in node.items()}
+        out = {k: repair_text_record(v, titles, k, prose) for k, v in node.items()}
         return None if any(out[k] is None and node[k] is not None for k in out) else out
     if isinstance(node, list):
-        out = [repair_text_record(v, titles, key) for v in node]
+        out = [repair_text_record(v, titles, key, prose) for v in node]
         return None if any(o is None and v is not None for o, v in zip(out, node)) else out
     return node
+
+
+# Lo que pinta la página «del libro a la pantalla». El título de una fuente también: la página no lo exime y la fuente es
+# la misma Wikipedia que se cita en español («Captain Tsubasa - Wikipedia en ingles», run 52343182256).
+SCREEN_PROSE_KEYS = PROSE_KEYS + ('diferencias', 'leer_o_ver', 'musica', 'texto', 'titulo')
+
+
+def record_strings(node):
+    if isinstance(node, dict):
+        for v in node.values():
+            yield from record_strings(v)
+    elif isinstance(node, list):
+        for v in node:
+            yield from record_strings(v)
+    elif isinstance(node, str):
+        yield node
+
+
+def publishable_screen_text(t, name=''):
+    """El texto propio de una obra con sus tildes, o None: como los de autor y sello, uno escrito entero sin tildes se vuelve
+    a pedir, no se repara. 28/12: #3357 publicó 463 y «Check content indexes» se quedó en rojo con 13 de sus páginas."""
+    prose = ' '.join([t['intro'], t['diferencias'], t['leer_o_ver'], t.get('musica') or '', *(p['texto'] for p in t['piezas']),
+                      *(q['pregunta'] + ' ' + q['respuesta'] for q in t['faq'])])
+    # El nombre de un personaje («Frances») no se «repara»: el comprobador lo reconoce igual (copy_tildes.names_in).
+    names = tuple(w.capitalize() for w in copy_tildes.names_in(list(record_strings(t))))
+    out = None if copy_tildes.unaccented_prose(prose) else repair_text_record(t, titles=names, prose=SCREEN_PROSE_KEYS)
+    if out is None:
+        print(f'::warning::{name or t["slug"]}: texto de película ignorado (marcado, nombres internos o tildes sin arreglo)', flush=True)
+    return out
 
 
 PUBLISHER_TEXTS_DIR = 'data/reading-publisher-texts'
@@ -2005,11 +2044,19 @@ def title_that_fits(options, limit=62):
     return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit - 1].rsplit(' ', 1)[0]) + '…'
 
 
+def sin_parentesis_abierto(t):
+    """El corte puede caer dentro de un paréntesis («…(Harry Potter [edición ilustrada] 6)»): se quita también lo abierto."""
+    for abre, cierra in ('()', '[]'):
+        while t.count(abre) > t.count(cierra):
+            t = t[:t.rindex(abre)].rstrip(' -–—:.,([')
+    return t
+
+
 def short_titles(title):
     """Versiones cada vez más cortas del título: sin la nota de edición, sin la serie entre paréntesis y sin subtítulo."""
     out = [title]
     for pattern in (r'\s*[(\[]?\s*\bedici[oó]n\s+(?:especial|limitada|coleccionista|ilustrada|exclusiva|aniversario|conmemorativa|deluxe|serie)\b.*$', r'\s*\([^()]*\)\s*$', r'\s*:[^:]*$'):
-        t = re.sub(pattern, '', out[-1], flags=re.I).strip(' -–—:.,')
+        t = sin_parentesis_abierto(re.sub(pattern, '', out[-1], flags=re.I).strip(' -–—:.,'))
         if t and t != out[-1]:
             out.append(t)
     return out
@@ -2600,14 +2647,19 @@ def amazon_destination(b):
     same = next((o['url'] for o in usable if own and amazon_asin(o['url']) and amazon_asin(o['url']) == amazon_asin(own)), None)
     # Delante de todo, la oferta con el ISBN de esta ficha: el bolsillo de «El palacio del agua» consta como tapa blanda y su
     # botón vendía la tapa dura, 21,75 € en vez de 11,35 € (28/12; 666 ediciones de bolsillo).
-    isbn = b.get('isbn13') or ''
-    propia = next((o['url'] for o in usable if isbn[:3] == '978' and (amazon_asin(o['url']) or '')[:9] == isbn[3:12]), None)
+    propia = next((o['url'] for o in usable if own_isbn(b, o['url'])), None)
     return amazon_es(propia or same or own or edition or b.get('amazon_busqueda_isbn'))
 
 
 def amazon_asin(link):
     match = re.search(r'amazon\.es/(?:[^?#]*/)?(?:dp|gp/product)/([A-Z0-9]{10})', link or '')
     return match[1] if match else None
+
+
+def own_isbn(b, link):
+    """El enlace lleva a la ficha de este mismo ISBN: el ASIN de un libro impreso es su ISBN-10."""
+    isbn = b.get('isbn13') or ''
+    return isbn[:3] == '978' and (amazon_asin(link) or '')[:9] == isbn[3:12]
 
 
 def amazon_action_label(b):
@@ -4639,7 +4691,7 @@ def render_hub(data, books, template, page_number=1, ctx=None, fmt=None):
             counts = {k: n for k, n in counts.items() if k[0] == faceta} | {k: n for k, n in facet_counts(data, pool, anchor).items() if k[0] != faceta}
     filters = render_filters(data, group_options(groups), counts, SHOW_ONLY_GROUPS, category_pages(data, books)).replace('<form class=', '<form id="catalogue-search-form" class=',1) if page_number == 1 else ''
     if fmt:
-        checkbox = f'id="{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}">'
+        checkbox = f'id="{ID_CASILLA}{faceta}={valor}" name="{faceta}" value="{valor}" data-facet="{faceta}">'
         require(filters.count(checkbox) == 1, 'Falta la casilla de la vista')
         filters = filters.replace(checkbox, checkbox[:-1] + ' checked>')
     if page_number > 1:
@@ -7684,7 +7736,7 @@ PANTALLA_VISTA = 9  # adaptaciones antes del desplegable
 def paginas_pantalla(data, root=ROOT):
     """[{…obras_pantalla.grupos, url, texto}] de las obras con texto propio, con una dirección por nombre."""
     def build():
-        textos, vistas, out = obras_pantalla.leer_textos(root), set(), []
+        textos, vistas, out = {k: t for k, v in obras_pantalla.leer_textos(root).items() if (t := publishable_screen_text(v, k)) is not None}, set(), []
         if not textos:
             return out
         for g in grupos_pantalla(data, root):

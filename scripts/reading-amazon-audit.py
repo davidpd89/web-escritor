@@ -1524,6 +1524,27 @@ def publicar_con_reintentos(publicar=None, intentos=3):
     return False
 
 
+def barrer_vigilado(barrer, parar, horas=None, espera=60, reloj=time.monotonic, **kwargs):
+    """El barrido, que vuelve a arrancar si su hilo cae por una excepción, hasta agotar `horas` o hasta `parar`.
+
+    28/12 (avisos lote 2349): a las 09:26 un «Acceso denegado» de Windows mató el hilo y el barrido estuvo parado hasta
+    que acabó el bucle (23,5 h): el resto del proceso seguía y nadie lo relanzaba. #3353 quitó esa excepción; esta guarda
+    es para la siguiente que no conozcamos."""
+    import traceback
+    fin = reloj() + horas * 3600 if horas else None
+    while not parar.is_set():
+        quedan = None if fin is None else (fin - reloj()) / 3600
+        if quedan is not None and quedan <= 0:
+            return
+        try:
+            barrer(horas=quedan, parar=parar, **kwargs)
+            return
+        except Exception:  # noqa: BLE001 - cualquier fallo del barrido: se anota y se vuelve a empezar
+            print('Barrido caído; se relanza en ' + str(espera) + ' s:\n' + traceback.format_exc(), flush=True)
+            if parar.wait(espera):
+                return
+
+
 def arrancar_barrido(args, amazon_edge):
     """23/12 (David): un solo Edge y un solo puerto para todo Amazon. El barrido rápido de categorías corre en un hilo
     de este proceso con sus pestañas en el Edge del lector (fichas, autores y novedades se turnan en otra pestaña).
@@ -1535,9 +1556,9 @@ def arrancar_barrido(args, amazon_edge):
     except OSError as exc:  # el barrido lo vuelve a intentar al abrir sus pestañas
         print(f'Edge sin abrir antes del barrido: {exc}', flush=True)
     parar = threading.Event()
-    hilo = threading.Thread(target=amazon_barrido.barrer, name='barrido', daemon=True, kwargs={
+    hilo = threading.Thread(target=barrer_vigilado, name='barrido', daemon=True, args=(amazon_barrido.barrer, parar), kwargs={
         'pestanas': args.barrido, 'puerto': amazon_edge.PUERTO, 'horas': args.hours, 'perfil': amazon_edge.PERFIL,
-        'cerrar_edge': False, 'parar': parar})
+        'cerrar_edge': False})
     hilo.start()
     return parar, hilo
 
