@@ -5,6 +5,9 @@ name: Search Console sitemaps
 # ya trae el runner: sin acciones de terceros ni dependencias nuevas.
 # Desde el 05/12 también deja rendimiento (consultas, páginas, oportunidades) e indexación de una muestra del sitemap
 # (gsc_rendimiento.py): informativo, un fallo suyo avisa sin tumbar el envío del sitemap.
+# Desde el 29/12, el job `visibilidad` guarda el histórico semanal (scripts/visibilidad.py, rama catalogo-estado) y
+# publica el informe comparado en la issue fija «Visibilidad en buscadores e IA». El job que tiene la credencial de
+# Google no puede escribir en el repo y el que escribe no la ve.
 on:
   workflow_dispatch:
     inputs:
@@ -15,7 +18,11 @@ on:
       muestra:
         description: URL del sitemap a inspeccionar, repartidas por tipo de página (además de las fijas)
         type: number
-        default: 40
+        default: 84
+      semanas:
+        description: Semanas cerradas de visibilidad que se rellenan si faltan (las de IA existen desde el 18/05/2026)
+        type: number
+        default: 4
   schedule:
     - cron: '17 5 * * 1'
 
@@ -41,7 +48,8 @@ jobs:
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
           ENVIAR: ${{ inputs.enviar }}
-          GSC_MUESTRA: ${{ inputs.muestra || 40 }}
+          GSC_MUESTRA: ${{ inputs.muestra || 84 }}
+          SEMANAS: ${{ inputs.semanas || 4 }}
         run: |
           set -euo pipefail
           test -n "$GSC_SA_JSON" || { echo "::error::Falta el secreto GSC_SA_JSON"; exit 1; }
@@ -57,6 +65,7 @@ jobs:
           altas="$RUNNER_TEMP/altas.json"  # el checkout solo trae scripts/: se lee de git
           timeout 120 git show HEAD:data/reading-intake-state.json > "$altas" 2>/dev/null || { rm -f "$altas"; echo "::warning::sin registro de altas"; }
           python3 scripts/gsc_rendimiento.py --altas "$altas" --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
+          python3 scripts/visibilidad.py recoger --fuentes gsc --semanas "$SEMANAS" --gsc-json gsc-rendimiento.json --parcial visibilidad-gsc.json || echo "::warning::visibilidad.py falló (rc=$?)"
 
       - name: Grupos de medición SEO (D4)
         # GSC clásico y generativeAi por grupo de tratamiento/control (scripts/seo_grupos.py). Solo hace falta el
@@ -82,5 +91,55 @@ jobs:
             gsc-rendimiento.json
             crux-campo.json
             seo-grupos.md
+            visibilidad-gsc.json
           if-no-files-found: ignore
           retention-days: 90
+
+  visibilidad:
+    needs: sitemaps
+    # Solo main: una rama de prueba no escribe el histórico. Cloudflare y GoatCounter los recoge la tarea local.
+    if: ${{ !cancelled() && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write  # solo la rama de datos catalogo-estado
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          filter: blob:none
+          sparse-checkout: scripts
+
+      - name: Traer lo medido en Search Console
+        uses: actions/download-artifact@v8
+        with:
+          pattern: gsc-rendimiento
+          path: medido
+          merge-multiple: true
+
+      - name: Guardar el histórico
+        run: |
+          if [ -f medido/visibilidad-gsc.json ]; then python3 scripts/visibilidad.py fundir medido/visibilidad-gsc.json; else echo "::warning::sin datos de Search Console esta semana"; fi
+
+      - name: Informe
+        run: |
+          informe=visibilidad.md
+          python3 scripts/visibilidad.py informe --salida "$informe"
+          { echo; echo '## Acceso de los rastreadores'; echo; echo 'robots.txt servido y respuesta HTTP con el user-agent de cada bot (no son los bots reales):'; echo; echo '```'; } >> "$informe"
+          python3 scripts/robots_politica.py --produccion >> "$informe" 2>&1 || { echo 'FALLO: hay rastreadores sin acceso' >> "$informe"; echo "::warning::robots_politica.py --produccion encontró fallos"; }
+          echo '```' >> "$informe"
+          cat "$informe" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publicar en la issue de visibilidad
+        run: |
+          num=$(gh api --paginate "repos/$GH_REPO/issues?labels=visibilidad&state=open" -q '.[].number' | head -1)
+          if [ -z "$num" ]; then
+            gh label create visibilidad --color 1D76DB --description 'Informe semanal de visibilidad en buscadores e IA' 2>/dev/null || true
+            num=$(gh issue create --title 'Visibilidad en buscadores e IA' --label visibilidad \
+              --body 'Informe semanal automático de .github/workflows/gsc-sitemaps.yml. Cómo leerlo: docs/observatorio/visibilidad.md.' | grep -o '[0-9]*$')
+          fi
+          gh issue comment "$num" --body-file visibilidad.md
