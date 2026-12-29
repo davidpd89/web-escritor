@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const guia = readFileSync(path.join(ROOT, 'assets', 'guia-web.js'), 'utf8');
 const popup = readFileSync(path.join(ROOT, 'assets', 'newsletter-popup.js'), 'utf8');
 assert.match(popup, /function userIsInteracting\(\)/);
 assert.match(popup, /if \(userIsInteracting\(\)\) return false;/);
@@ -58,6 +59,33 @@ try {
   await page.addScriptTag({ content: popup });
   await page.evaluate(() => { document.querySelector('#next').click(); document.activeElement.blur(); });
   assert.equal(await abre(), false, 'no debe abrirse por bajar la página después de usar la paginación');
+  // Con la guía abierta (Driver.js) el modal la dejaba inerte y ningún botón respondía: atrapado en el móvil (29/12).
+  await page.reload();
+  await page.evaluate(() => localStorage.clear());
+  await page.addScriptTag({ content: stubs });
+  await page.addScriptTag({ content: popup });
+  await page.evaluate(() => document.documentElement.setAttribute('data-guia-abierta', ''));
+  assert.equal(await abre(), false, 'no debe abrirse encima de la guía');
+  await page.evaluate(() => document.documentElement.removeAttribute('data-guia-abierta'));
+  assert.equal(await abre(), false, 'ni al cerrarla, por el desplazamiento que hizo la guía');
+  // La guía de verdad: pone la marca, la quita al cerrarse y se retira sola si se abre cualquier ventana modal.
+  await page.route('**/assets/**', (route) => route.fulfill({ path: path.join(ROOT, new URL(route.request().url()).pathname) }));
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.reload();
+  await page.evaluate(() => {
+    document.body.innerHTML = '<main id="main"><h1>Prueba</h1><form data-catalogue-filters><input data-filter="q" type="search"></form>'
+      + '<nav class="section-context">Otras formas</nav></main><dialog id="otra"><button onclick="this.parentNode.close()">Cerrar</button></dialog>';
+  });
+  await page.addScriptTag({ content: guia });
+  await page.evaluate((ancla) => { location.hash = ancla; }, guia.match(/ANCLA = '([^']+)'/)[1]);
+  const abierta = () => page.evaluate(() => [document.documentElement.hasAttribute('data-guia-abierta'), Boolean(document.querySelector('.driver-popover'))]);
+  await page.waitForSelector('.driver-popover');
+  assert.deepEqual(await abierta(), [true, true], 'la guía avisa de que está abierta');
+  await page.evaluate(() => document.querySelector('#otra').showModal());
+  await page.waitForFunction(() => !document.querySelector('.driver-popover'), null, { timeout: 5000 });
+  assert.deepEqual(await abierta(), [false, false], 'una ventana modal retira la guía y su marca');
+  await page.click('#otra button', { timeout: 3000 });
+  assert.equal(await page.evaluate(() => document.querySelector('#otra').open), false, 'los botones de la ventana responden');
   console.log('ok');
 } finally {
   if (browser) await browser.close();
