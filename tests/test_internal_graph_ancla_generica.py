@@ -35,6 +35,14 @@ class SinAnclasGenericas(unittest.TestCase):
         self.assertEqual(codigo, 2, salida)
         self.assertIn('[generic-anchor] index.html -> /a/ solo como «Ver ficha»', salida)
 
+    def test_un_libro_que_se_titula_como_un_texto_generico_pasa(self):
+        """«Aquí» (Coetzee) paró la puerta en 57.716 páginas: el texto era el nombre exacto del libro enlazado."""
+        portada = pagina(DOMAIN + '/').replace('>x</a>', '>Aquí</a>')
+        for titulo, esperado in (('Aquí', 0), ('<span>AQUÍ</span>', 0), ('Aquí y ahora', 2), ('Coraline', 2)):
+            destino = pagina(DOMAIN + '/a/', href='/').replace('<body>', f'<body><h1 class="t">{titulo}</h1>')
+            codigo, salida = correr(sitio(**{'index.html': portada, 'a/index.html': destino}))
+            self.assertEqual(codigo, esperado, titulo + salida)
+
     def test_marcado_antiguo_y_variantes_fallan(self):
         for enlace in (f'<a class="c" href="{FICHA}" aria-label="Ver ficha de Coraline (otra pestaña)">Ver ficha</a>',
                        f'<a href="{DOMAIN}{FICHA}#x">Ver ficha<span class="sr-only"> (otra pestaña)</span></a>',

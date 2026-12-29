@@ -185,14 +185,27 @@ TAG = re.compile(r"<[^>]+>")
 NOT_CONTENT = re.compile(r"<(script|template|style)\b.*?</\1>", re.S)
 
 
+H1 = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.I | re.S)
+
+
+def plain_text(inner: str) -> str:
+    text = html.unescape(TAG.sub(" ", inner) + " " + " ".join(IMG_ALT.findall(inner)))
+    return re.sub(r"[\W_]+", " ", text.replace("(otra pestaña)", " ")).strip()
+
+
 @lru_cache(maxsize=65536)
 def generic_anchor(inner: str) -> str:
     """El texto del enlace si es genérico; si no, «». Cuentan el texto oculto a la vista y el alt de las imágenes."""
     if not GENERIC_HINT.search(inner):
         return ""
-    text = html.unescape(TAG.sub(" ", inner) + " " + " ".join(IMG_ALT.findall(inner)))
-    text = re.sub(r"[\W_]+", " ", text.replace("(otra pestaña)", " ")).strip()
+    text = plain_text(inner)
     return text if GENERIC_ANCHOR.fullmatch(text) else ""
+
+
+def names_target(name: str, target: Path | None) -> bool:
+    """True si ese texto es el nombre real del destino (su h1): el libro «Aquí» de Coetzee se enlaza como «Aquí»."""
+    h1 = H1.search(read_text(target)) if target else None
+    return bool(h1) and plain_text(h1.group(1)).casefold() == name.casefold()
 
 
 def generic_only_links(text: str) -> list[tuple[str, str]]:
@@ -346,6 +359,8 @@ def main() -> int:
     for key, meta in pages.items():
         src = meta["path"]
         for link, name in meta["generic"]:
+            if names_target(name, url_to_file(root, DOMAIN + link.split("?", 1)[0])):
+                continue
             findings.append(Finding("ERROR", "generic-anchor", f"{short(src, root)} -> {link} solo como «{name}»"))
         for link in meta["links"]:
             resolved = resolve_link(src, link, root)
