@@ -35,6 +35,11 @@ assert.equal(destino('/recomendaciones/catalogo/'), ORIGEN + '/recomendaciones/'
 assert.equal(destino('/recomendaciones/generos/no-existe/'), null);
 assert.equal(destino('/recomendaciones/autores/nadie'), null);
 assert.equal(destino('/recomendaciones/generos/'), null);
+// Dirección de ficha recortada: al catálogo, no a «Libros de texto» (29/12); una ficha que no existe sigue en 404.
+assert.equal(destino('/recomendaciones/libros/', '?a=1'), ORIGEN + '/recomendaciones/?a=1');
+assert.equal(destino('/recomendaciones/libros'), ORIGEN + '/recomendaciones/');
+assert.equal(destino('/recomendaciones/autor/'), ORIGEN + '/recomendaciones/autores/');
+assert.equal(destino('/recomendaciones/libros/no-existe/'), null);
 // Mayúsculas primero: un solo paso cada vez (el siguiente 404 aplica el atajo).
 assert.equal(destino('/Novedades/'), ORIGEN + '/novedades/');
 // Lo que no es atajo sigue siendo 404 (sin bucle).

@@ -40,6 +40,16 @@
       return;
     }
   }
+  // Dirección de ficha recortada ("/recomendaciones/libros/") o en singular ("/recomendaciones/autor/"): a su sección.
+  // Solo la ruta exacta: una ficha que no existe sigue en 404. Antes que la búsqueda por categoría, que llevaba
+  // "libros" a "Libros de texto" (29/12).
+  var SECCIONES = { libros: "", libro: "", autor: "autores/", editorial: "editoriales/", saga: "sagas/", audiolibro: "audiolibros/",
+    pelicula: "peliculas/", categoria: "categorias/" };
+  var s = location.pathname.match(/^[/]recomendaciones[/]([a-z]+)[/]?$/);
+  if (s && Object.prototype.hasOwnProperty.call(SECCIONES, s[1])) {
+    location.replace(aqui("recomendaciones/" + SECCIONES[s[1]]) + location.search + location.hash);
+    return;
+  }
   // "/recomendaciones/fantasia/" (hallazgo FUN-05 de Copilot QA): la categoría vive en /recomendaciones/categorias/novela/fantasia/.
   // Se busca en el índice de categorías publicado; si no está, se queda el 404 (sin saltar a otro 404).
   // Nombres aproximados ("/recomendaciones/thriller/", "romantica", "novela-negra", 23/12): una única categoría cuyo
