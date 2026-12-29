@@ -205,7 +205,9 @@ def generic_anchor(inner: str) -> str:
 def names_target(name: str, target: Path | None) -> bool:
     """True si ese texto es el nombre real del destino (su h1): el libro «Aquí» de Coetzee se enlaza como «Aquí»."""
     h1 = H1.search(read_text(target)) if target else None
-    return bool(h1) and plain_text(h1.group(1)).casefold() == name.casefold()
+    if h1 is None:
+        return False
+    return plain_text(h1.group(1)).casefold() == name.casefold()
 
 
 def generic_only_links(text: str) -> list[tuple[str, str]]:
