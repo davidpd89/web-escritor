@@ -9,8 +9,8 @@ filtros, las páginas de categoría, las fichas, los relacionados y los canales 
 Quién decide, de más a menos: el veredicto (dos lecturas a ciegas y desempate), la colección que el sello escribe en el
 título («(Manga Shonen)») y la segunda opinión de GPT (si discrepa, solo con motivo). Sin ninguna, manda Amazon.
 
-Qué se corrige: solo lo incompatible (un cómic sin categoría de cómic, una novela en no ficción o al revés, fantasía o
-ciencia ficción en un libro que no lo es). Los géneros vecinos (suspense romántico, terror gótico) se respetan. Los
+Qué se corrige: solo lo incompatible (un cómic sin categoría de cómic, un cómic de ficción en «No ficción» o en «Cómo
+crear cómics», una novela en no ficción o al revés, fantasía o ciencia ficción en un libro que no lo es). Los géneros vecinos (suspense romántico, terror gótico) se respetan. Los
 datos de Amazon (`categorias_amazon`, data/reading-amazon-rutas.json) no se tocan: la corrección se calcula al construir
 y desaparece sola si cambia el dato o el veredicto. Los dudosos no bloquean la carga: `dudosos` los pone los primeros en
 la cola de veredictos.
@@ -37,6 +37,9 @@ NOVELA = 'novela'
 NOVELA_REAL = {'biografica-y-autoficcion', 'humor'}
 # Donde Amazon mete los cómics por el dibujo o por el sello, no por el tema.
 ESTANTES_DE_COMIC = {'arte-y-fotografia', 'universitarios', 'consulta', 'ensayo-y-critica-literaria'}
+# Estante de manuales de dibujo donde Amazon mete también los tebeos («Astérix», «Thorgal»); el título delata al manual.
+COMO_CREAR = 'como-crear-comics-y-manga'
+DIDACTICO = re.compile(r'\b(?:dibuj|aprend|crear\b|curso\b|manual\b|gu[ií]a\b|t[eé]cnicas\b|taller\b|draw|how to\b)', re.I)
 _FANTASTICO = {'fantasia', 'fantasia-oscura', 'fantasia-juvenil', 'romantasy', 'ciencia-ficcion', 'terror'}
 # Género de Amazon → géneros propios que lo respaldan. Solo los dos que Amazon reparte sin criterio (mitos y sagas en
 # novela histórica, «historia y crítica» en thrillers); en los demás, lo no respaldado suele ser un género vecino.
@@ -93,7 +96,21 @@ def _ruta_comic(ruta):
     return _tipo(ruta) == TIPO_COMIC or COMIC in ruta.split('|')[1].split(',')
 
 
-def corregir(rutas, generos, fuente, tabla):
+def en_como_crear(ruta, titulo):
+    """¿El libro está entre los manuales para dibujar cómics sin que su título diga que lo sea?"""
+    return _tipo(ruta) == TIPO_COMIC and ruta.split('|')[1] == COMO_CREAR and not DIDACTICO.search(titulo or '')
+
+
+def comic_desmentido(ruta, generos, titulo):
+    """¿Es una ruta de cómic de no ficción que los géneros propios de un cómic niegan? «Cómic» a secas basta para sacarlo
+    de los manuales; de «No ficción», solo un género de ficción. Las biografías se respetan (memorias noveladas)."""
+    from reading_taxonomy import FICTION_GENRES
+    if not es_comic(generos) or set(generos) & no_ficcion():
+        return False
+    return en_como_crear(ruta, titulo) or ruta == f'no-ficcion|||{TIPO_COMIC}' and bool(set(generos) & FICTION_GENRES)
+
+
+def corregir(rutas, generos, fuente, tabla, titulo=''):
     """(rutas coherentes, clave principal «tipo» o «tipo/género» o '') de un libro. Las mismas si nada las contradice."""
     from reading_taxonomy import FICTION_GENRES
     if not rutas or not generos:
@@ -102,8 +119,9 @@ def corregir(rutas, generos, fuente, tabla):
     propios = set(generos)
     if es_comic(generos):
         ficcion = fuente == 'veredicto' and not propios & reales
-        quedan = [r for r in rutas if _ruta_comic(r) or _tipo(r) in NEUTROS or _tipo(r) == NOVELA
-                  or not ficcion and not _generos(r) & ESTANTES_DE_COMIC]
+        quedan = [r for r in rutas if not comic_desmentido(r, generos, titulo) and (
+            _ruta_comic(r) or _tipo(r) in NEUTROS or _tipo(r) == NOVELA
+            or not ficcion and not _generos(r) & ESTANTES_DE_COMIC)]
         if not any(map(_ruta_comic, quedan)):
             quedan.append(RUTA_COMIC)
         return quedan, TIPO_COMIC if any(_tipo(r) == TIPO_COMIC for r in quedan) else ''
@@ -143,7 +161,7 @@ def aplicar(datos, titulos, veredictos=None, opiniones=None, tabla=None):
         if not rutas:
             continue
         generos, fuente = criterio(titulo, veredictos.get(bid), opiniones.get(bid))
-        nuevas, clave = corregir(rutas, generos, fuente, tabla)
+        nuevas, clave = corregir(rutas, generos, fuente, tabla, titulo)
         if clave:
             principal[bid] = clave
         if nuevas != rutas:
@@ -156,7 +174,8 @@ def aplicar(datos, titulos, veredictos=None, opiniones=None, tabla=None):
 
 def dudosos(datos, titulos, veredictos=None, opiniones=None):
     """Libros sin veredicto que se contradicen: los corregidos con una fuente más débil, los que Amazon pone a la vez
-    en novela y en no ficción sin que nadie lo haya aclarado y las novelas que la segunda opinión cree no ficción.
+    en novela y en no ficción sin que nadie lo haya aclarado, las novelas que la segunda opinión cree no ficción y los
+    que siguen entre los manuales de cómic sin parecerlo.
     `datos`: las rutas ya pasadas por `aplicar`."""
     import reading_taxonomy
     veredictos = reading_taxonomy.load_verdicts() if veredictos is None else veredictos
@@ -165,9 +184,10 @@ def dudosos(datos, titulos, veredictos=None, opiniones=None):
     for bid, titulo in titulos.items():
         if (veredictos.get(bid) or {}).get('gen'):
             continue
-        tipos = {_tipo(datos['rutas'][i]) for i in datos['libros'].get(bid, ())} - NEUTROS
+        rutas = [datos['rutas'][i] for i in datos['libros'].get(bid, ())]
+        tipos = {_tipo(r) for r in rutas} - NEUTROS
         generos = criterio(titulo, None, opiniones.get(bid))[0]
-        if bid in (datos.get('coherencia') or {}) or NOVELA in tipos and (
+        if bid in (datos.get('coherencia') or {}) or any(en_como_crear(r, titulo) for r in rutas) or NOVELA in tipos and (
                 generos[0] in no_ficcion() if generos else len(tipos) > 1):
             salida.add(bid)
     return salida

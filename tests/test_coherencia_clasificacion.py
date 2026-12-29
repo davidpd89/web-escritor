@@ -50,6 +50,22 @@ class Metodos(unittest.TestCase):
     def test_ensayo_sobre_comic_no_es_comic(self):
         self.assertEqual(corrige([MODA], gen=['arte-y-diseno', 'comic-y-novela-grafica'])[0], [MODA])
 
+    def test_un_comic_de_ficcion_sale_de_la_no_ficcion_del_comic(self):
+        crear, real = 'no-ficcion|como-crear-comics-y-manga|manga|comic-y-manga', 'no-ficcion|||comic-y-manga'
+        vida, manga = 'no-ficcion|biografias||comic-y-manga', 'manga|shonen||comic-y-manga'
+        propio, fantasia = ['comic-y-novela-grafica'], ['comic-y-novela-grafica', 'fantasia']
+        self.assertEqual(corrige([crear], gen=propio)[0], [COMIC])
+        self.assertEqual(corrige([crear, manga], gen=fantasia)[0], [manga])
+        self.assertEqual(corrige([real], gen=fantasia)[0], [COMIC])
+        # Lo no demostrado se respeta: manuales, no ficción, «cómic» a secas en «No ficción» y biografías.
+        for rutas, caso in (([crear], {'gen': propio, 'titulo': 'Cómo dibujar manga'}), ([real], {'gen': propio}),
+                            ([crear, real], {'gen': propio + ['arte-y-diseno']}), ([vida], {'gen': fantasia})):
+            self.assertEqual(corrige(rutas, **caso)[0], rutas, caso)
+        # Sin veredicto no se toca, pero va a la cola; el manual, no.
+        for titulo, cola in (('Un tebeo', {'x'}), ('Aprende a dibujar manga', set())):
+            rutas, out = corrige([crear], titulo=titulo)
+            self.assertEqual((rutas, m.dudosos(out, {'x': titulo}, {}, {})), ([crear], cola))
+
     def test_novela_realista_sale_de_fantasia_y_conserva_lo_demas(self):
         for caso in ({'gen': ['novela-historica']}, {'gpt': 'Novela histórica'}):
             self.assertEqual(corrige([FANTASIA, LITERARIA], **caso)[0], [LITERARIA], caso)

@@ -36,6 +36,8 @@ class CoherenciaDelCatalogo(unittest.TestCase):
             if m.es_comic(gen):
                 if not any(map(m._ruta_comic, rutas)):
                     malos[bid] = 'cómic sin categoría de cómic'
+                elif any(m.comic_desmentido(r, gen, titulo) for r in rutas):
+                    malos[bid] = 'cómic de ficción en no ficción'
                 continue
             fuera = {r for r in rutas if any(m.desmentido(g, gen) for g in m._generos(r))}
             if gen[0] in taxonomy.FICTION_GENRES and fuera and fuera != set(rutas):
