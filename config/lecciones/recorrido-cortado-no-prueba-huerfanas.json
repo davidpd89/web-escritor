@@ -1,0 +1,9 @@
+{
+  "id": "recorrido-cortado-no-prueba-huerfanas",
+  "clase": "qa",
+  "invariante": "Un recorrido de enlaces cortado con cola pendiente no prueba que una URL del sitemap sea huérfana si su árbol tiene páginas sin visitar: queda como sin evaluar (visible en el informe), nunca como hallazgo. La regla sale de la cola, no de una lista de secciones. Caso 29/12 (#3429): la lista fija libros|autores|parecidos|editoriales (24/12) dejó fuera /en-pantalla/ y /premios/ y dio 596 «huérfanas» que enlazan las fichas de libro.",
+  "control": [
+    "tests/test_qa_fichas_en_la_web.py"
+  ],
+  "estado": "automatica"
+}
