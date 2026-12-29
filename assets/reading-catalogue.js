@@ -318,14 +318,58 @@ const readingOffers = (() => {
     if (!panel()?.open) { location.reload(); return; }
     document.addEventListener('close', function again() { if (!panel()?.open) { document.removeEventListener('close', again, true); location.reload(); } }, true);
   };
-  // La web cambió mientras se leía: se recarga una vez; true = recargando.
-  const stale = version => {
+  // Último recurso si no se consigue la versión nueva sin recargar: una sola recarga; true = recargando.
+  const reloadOnce = version => {
     const target = String(version);
     let retry = false;
     try { retry = sessionStorage.getItem('catalogue-reload') !== target; sessionStorage.setItem('catalogue-reload', target); } catch {   }
-        if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (touched || !location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
+    if (retry) { try { sessionStorage.setItem('catalogue-hydrate', '1'); } catch {   } if (touched || !location.hash.slice(1)) { const pending = stateHash(values()); if (pending.size) history.replaceState(null, '', location.pathname + '#' + pending); } reloadWhenPanelClosed(); return true; }
     throw new Error('Catalogue changed');
   };
+  // <version-nueva> La web se publica varias veces al día y una página ya abierta (o el HTML a medio propagar) se encuentra
+  // datos de otra versión. Antes se recargaba con el filtro recién pulsado: la lista se iba, volvía sin filtrar y otra vez a
+  // empezar (David, 29/12). Ahora se baja el HTML nuevo por detrás y se cambian los datos sin tocar la página ni lo marcado.
+  const pause = ms => new Promise(done => setTimeout(done, ms));
+  const PAGE = location.pathname; // la del documento abierto: «Kindle» o «Audiolibros» cambian luego la dirección
+  let seed = null, syncing = null, syncs = 0;
+  const adoptVersion = async () => {
+    const response = await fetch(PAGE, { cache: 'no-cache', signal: AbortSignal.timeout(20000) });
+    if (!response.ok) return false;
+    const next = new DOMParser().parseFromString(await response.text(), 'text/html').querySelector('[data-reading-catalogue]');
+    const version = next?.dataset.catalogueVersion;
+    if (!version || version === root.dataset.catalogueVersion || next.dataset.catalogueHub !== root.dataset.catalogueHub) return false;
+    const routes = JSON.parse(next.querySelector('script[data-catalogue-routes]')?.textContent || 'null');
+    if (routeData && !(routes?.names && Array.isArray(routes.routes))) return false;
+    Object.assign(root.dataset, next.dataset);
+    seed = [...next.querySelectorAll('[data-catalogue-book]')].map(el => cardFromElement(document.importNode(el, true)));
+    if (routeData) adoptRoutes(routes);
+    early = restCols = restJob = restAdd = textsJob = shardOf = null;
+    shardCache.clear(); pageCache.clear();
+    return true;
+  };
+  // Lee datos y, si son de otra versión que la página, se pone al día y vuelve a leer; unos segundos de margen porque el HTML
+  // y los datos no llegan a la vez a todos los servidores de Cloudflare.
+  const readCurrent = async read => {
+    let data = await read();
+    for (let n = 0; data && data.version !== root.dataset.catalogueVersion && n < 4; n++) {
+      if (n) await pause(n * 500);
+      await adoptVersion().catch(() => false);
+      if (data.version !== root.dataset.catalogueVersion) data = await read();
+    }
+    return data;
+  };
+  // Con el catálogo ya en marcha: se prepara la versión nueva y se repinta lo que esté marcado en ese momento.
+  const resync = version => syncing || (syncing = (async () => {
+    if (++syncs > 3) throw new Error('Catalogue changed');
+    if (syncs > 1) await pause(syncs * 1000);
+    early = null;
+    if (!await hydrate()) throw new Error('Catalogue changed');
+    indexCards(fullCards); pruneOffers(); adoptMarket(); renderNovelty(); renderMarket();
+  })().catch(() => { try { reloadOnce(version); } catch {   } }).finally(() => { syncing = null; setBusy('version', false); if (ready) apply(false); }));
+  // Datos de otra versión al pedir algo suelto (textos, resto del índice, tarjetas). Antes de hidratar no hay nada que
+  // hacer: hydrate ya se pone al día por su cuenta.
+  const stale = version => { if (hydrated) resync(version); throw new Error('Catalogue changed'); };
+  // </version-nueva>
   // Formato 2 (23/12, encode_catalogue_index): por columnas, con diccionario en las repetidas y book-id 0 = «isbn-» + ISBN.
   // Se deshace aquí a las filas de texto del formato 1, así el resto del script no cambia.
   const decodeIndex = data => {
@@ -400,7 +444,7 @@ const readingOffers = (() => {
   const readTexts = () => textsJob || (textsJob = (async () => {
     const data = decodeIndex(HUB ? await hubFetch('-textos').catch(() => hubFetch('-textos')) : await (await fetchIndex(TEXTS_PATH).catch(() => fetchIndex(TEXTS_PATH))).json());
     if (!data || !Array.isArray(data.rows) || !data.cols.every(col => (HUB ? ['search'] : ['title', 'author', 'publisher']).includes(col))) throw new Error('Invalid catalogue texts');
-    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) stale(data.version);
     return data;
   })().catch(error => { textsJob = null; throw error; }));
   const addTexts = async () => {
@@ -418,9 +462,10 @@ const readingOffers = (() => {
   let restCols = null, restJob = null, restAdd = null;
   const readRest = () => restJob || (restJob = (async () => {
     const ahead = await (await early)?.rest;
-    const data = ahead || decodeIndex(await (await fetchIndex(REST_PATH).catch(() => fetchIndex(REST_PATH))).json());
+    let data = ahead || decodeIndex(await (await fetchIndex(REST_PATH).catch(() => fetchIndex(REST_PATH))).json());
+    if (data && data.version !== root.dataset.catalogueVersion) data = decodeIndex(await (await fetchIndex(REST_PATH)).json());
     if (!data || !Array.isArray(data.rows) || data.cols.join(' ') !== restCols.join(' ')) throw new Error('Invalid catalogue rest');
-    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) { stale(data.version); throw new Error('Catalogue changed'); }
+    if (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal)) stale(data.version);
     return data;
   })().catch(error => { restJob = null; throw error; }));
   const addRest = () => !restCols ? Promise.resolve() : restAdd || (restAdd = (async () => {
@@ -475,7 +520,7 @@ const readingOffers = (() => {
     let job = pageCache.get(page);
     if (!job) {
       job = readPage({href: formatPage && page === 1 ? BASE : `${BASE.slice(0, -1)}/pagina/${page}/`}).then(result => {
-        if (result.version !== root.dataset.catalogueVersion) { stale(result.version); throw new Error('Catalogue changed'); }
+        if (result.version !== root.dataset.catalogueVersion) stale(result.version);
         return new Map(result.cards.map(({attrs, html}) => [attrs.find(([name]) => name === 'data-book-id')?.[1], html]));
       });
       job.catch(() => pageCache.delete(page));
@@ -505,7 +550,7 @@ const readingOffers = (() => {
     if (!job) {
       job = fetch('/recomendaciones/tarjetas/' + (HUB ? HUB + '-' : '') + id + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), { priority, signal: AbortSignal.timeout(20000) })
         .then(r => { if (!r.ok) throw new Error('Cards unavailable'); return r.json(); })
-        .then(data => { if (data?.version !== root.dataset.catalogueVersion) throw new Error('Catalogue changed'); return new Map(Object.entries(data.tarjetas)); });
+        .then(data => { if (data?.version !== root.dataset.catalogueVersion) stale(data?.version); return new Map(Object.entries(data.tarjetas)); });
       job.catch(() => shardCache.delete(id));
       shardCache.set(id, job);
     }
@@ -529,15 +574,19 @@ const readingOffers = (() => {
       let parts = null, data = null, ahead = null;
       if (root.dataset.catalogueIndex) {
         // Sin la vista (o con una que no se entiende) se lee el índice entero, como antes.
-        ahead = await early;
-        try { data = ahead ? ahead.data : await readIndex(beforeParse, VIEW_PATH); if (!isView(data)) data = null; } catch { data = null; }
-        if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }
+        const read = async () => {
+          let out = null; ahead = await early;
+          try { out = ahead ? ahead.data : await readIndex(beforeParse, VIEW_PATH); if (!isView(out)) out = null; } catch { out = null; }
+          if (!out) { try { out = await readIndex(beforeParse); } catch { out = null; } }
+          return out;
+        };
+        data = await readCurrent(read);
       }
-      // La web se actualizó con la pestaña abierta: se recarga una vez con lo ya elegido. Antes se leían las casi 500
-      // páginas del catálogo para acabar recargando igual (26/12). Si ya se recargó, se lee de las páginas.
-      if (data && data.version !== root.dataset.catalogueVersion) { try { if (stale(data.version)) return false; } catch {   } }
+      // Sin forma de ponerse al día se recarga una vez con lo ya elegido; si ya se recargó, se lee de las páginas.
+      if (data && data.version !== root.dataset.catalogueVersion) { try { if (reloadOnce(data.version)) return false; } catch {   } }
+      const original = () => seed || cards;
       // Un índice de otra versión o total no se usa: se lee de las páginas.
-      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && cards.length !== Math.min(data.page_size, data.rows.length)))) data = null;
+      if (data && (data.version !== root.dataset.catalogueVersion || data.rows.length !== Number(root.dataset.catalogueTotal) || (!formatPage && original().length !== Math.min(data.page_size, data.rows.length)))) data = null;
       if (data) {
         await yieldTask();
         parts = ahead ? ahead.parts : await cardsFromIndex(data, formatPage ? 0 : data.page_size);
@@ -548,8 +597,8 @@ const readingOffers = (() => {
         // Con texto buscado los textos se piden a la vez que el índice.
         if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) readTexts().catch(() => {});
         try {
-          const hub = decodeIndex(await hubFetch(''));
-          if (hub?.schema_version !== 1 || !Array.isArray(hub.rows) || hub.version !== root.dataset.catalogueVersion || hub.rows.length !== Number(root.dataset.catalogueTotal) || cards.length !== Math.min(hub.page_size, hub.rows.length) || !hub.cols.includes('book-id') || !hub.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid hub index');
+          const hub = await readCurrent(async () => decodeIndex(await hubFetch('')));
+          if (hub?.schema_version !== 1 || !Array.isArray(hub.rows) || hub.version !== root.dataset.catalogueVersion || hub.rows.length !== Number(root.dataset.catalogueTotal) || original().length !== Math.min(hub.page_size, hub.rows.length) || !hub.cols.includes('book-id') || !hub.cols.every(col => /^[a-z][a-z-]*$/.test(col))) throw new Error('Invalid hub index');
           await yieldTask();
           parts = await cardsFromIndex(hub, hub.page_size);
           textsMissing = true;
@@ -558,7 +607,7 @@ const readingOffers = (() => {
       if (!data && !parts) {
         const pages = await Promise.all(continuation.map(link => readPage(link)));
         const other = pages.find(page => page.version !== root.dataset.catalogueVersion);
-        if (other && stale(other.version)) return false;
+        if (other && reloadOnce(other.version)) return false;
         parts = pages.flatMap(page => page.cards).map(({attrs, html}) => {
           const dataset = {};
           for (const [name, value] of attrs) if (name.startsWith('data-')) dataset[camel(name.slice(5))] = value;
@@ -568,20 +617,21 @@ const readingOffers = (() => {
         });
       }
       try { sessionStorage.removeItem('catalogue-reload'); } catch {   }
-      const original = cards;
+      const first = original();
       if (formatPage) {
         // Vista de formato: el catálogo entero llega leído; las tarjetas ya pintadas sustituyen a las suyas.
-        const shown = new Map(original.map(card => [card.dataset.bookId, card]));
+        const shown = new Map(first.map(card => [card.dataset.bookId, card]));
         parts = parts.map(card => shown.get(card.dataset.bookId) || card);
         const ids = new Set(parts.map(card => card.dataset.bookId));
-        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || original.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
+        if (ids.has(undefined) || ids.size !== parts.length || ids.size !== Number(root.dataset.catalogueTotal) || first.some(card => !ids.has(card.dataset.bookId))) throw new Error('Incomplete catalogue');
         fullCards = parts;
       } else {
-        const ids = new Set([...original, ...parts].map(card => card.dataset.bookId));
-        if (ids.has(undefined) || ids.size !== original.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
-        fullCards = [...original, ...parts];
+        const ids = new Set([...first, ...parts].map(card => card.dataset.bookId));
+        if (ids.has(undefined) || ids.size !== first.length + parts.length || ids.size !== Number(root.dataset.catalogueTotal)) throw new Error('Incomplete catalogue');
+        fullCards = [...first, ...parts];
       }
-      cards.slice(pageSize).forEach(card => { card.el.hidden = true; });
+      seed = null;
+      first.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
       staticFallback = true;
@@ -671,7 +721,7 @@ const readingOffers = (() => {
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
     try { await addTexts(); } catch {
       searchWarm = null;
-      const count = root.querySelector('[data-catalogue-count]'); if (count) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
+      const count = root.querySelector('[data-catalogue-count]'); if (count && !syncing) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
       return false;
     }
     if (await inSlices(list, compactOf, () => epoch !== cardsEpoch) && epoch === cardsEpoch) searchWarmed = true;
@@ -730,6 +780,12 @@ const readingOffers = (() => {
     const order = [...ROUTE_NAMES[up].keys()];
     return new Map([...of].map(([x, ys]) => [x, order.filter(y => ys.has(y))]));
   })());
+  const adoptRoutes = next => {
+    routeData.names = next.names; routeData.routes = next.routes; routeData.orden = next.orden;
+    routeTable.length = 0; for (const r of catalogueRules.routeTable(next)) routeTable.push(r);
+    for (const k of ROUTE_KEYS) { delete routeParents[k]; for (const [value, name] of next.names[k] || []) ROUTE_NAMES[k].set(value, name); }
+    indexRoutes();
+  };
   // Tipo, Género y Subgénero no se crean al cargar (26/12)
   const routeLists = new Map(routeData && form ? ROUTE_KEYS.map(k => [k, form.querySelector('[data-facet-group="' + k + '"] .catalogue-facet__options')])
     .filter(([k, list]) => list && !list.children.length && Array.isArray(routeData.names[k]) && routeData.names[k].some(([value, name]) => typeof value === 'string' && typeof name === 'string')) : []);
@@ -1407,7 +1463,9 @@ const readingOffers = (() => {
   };
   // Cada valor de las rutas tiene un número (sin contar dos veces el mismo valor dentro de una ruta).
   const routeIds = new Map(), routeNames = [];
-  const routeVals = routeTable.map((r, n) => { r.n = n; return ROUTE_FACETS.map(k => [...new Set(r[k])].map(x => { const key = k + '|' + x; let id = routeIds.get(key); if (id === undefined) { routeIds.set(key, id = routeNames.length); routeNames.push([k, x]); } return id; })); });
+  let routeVals = [];
+  const indexRoutes = () => { routeVals = routeTable.map((r, n) => { r.n = n; return ROUTE_FACETS.map(k => [...new Set(r[k])].map(x => { const key = k + '|' + x; let id = routeIds.get(key); if (id === undefined) { routeIds.set(key, id = routeNames.length); routeNames.push([k, x]); } return id; })); }); };
+  indexRoutes();
   // De cada ruta, qué falla con lo marcado (un bit por nivel): 0 cumple entera; un solo bit, solo le falta ese nivel.
   const routeState = v => {
     const chosen = ROUTE_FACETS.map(k => new Set(pick(v[k])));
@@ -1692,6 +1750,8 @@ const readingOffers = (() => {
   function apply(save = true) {
     sagaLeft();
     const v = values(), wait = ++textWait;
+    // Llegando la versión nueva: lo marcado queda en la dirección y se filtra con ella (resync llama a apply al acabar).
+    if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
       const push = pushNext;
       sayWaiting(wait);
@@ -1706,7 +1766,7 @@ const readingOffers = (() => {
       sayWaiting(wait);
       restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', true); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
       addRest().then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
-        if (wait !== textWait) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
+        if (wait !== textWait || syncing) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
         root.querySelector('[data-catalogue-count]').textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
       return;
