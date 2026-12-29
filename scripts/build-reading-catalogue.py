@@ -2043,11 +2043,19 @@ def title_that_fits(options, limit=62):
     return re.sub(r'(?:[\s,;:·–-]+\w{0,3})+$', '', options[-1][:limit - 1].rsplit(' ', 1)[0]) + '…'
 
 
+def sin_parentesis_abierto(t):
+    """El corte puede caer dentro de un paréntesis («…(Harry Potter [edición ilustrada] 6)»): se quita también lo abierto."""
+    for abre, cierra in ('()', '[]'):
+        while t.count(abre) > t.count(cierra):
+            t = t[:t.rindex(abre)].rstrip(' -–—:.,([')
+    return t
+
+
 def short_titles(title):
     """Versiones cada vez más cortas del título: sin la nota de edición, sin la serie entre paréntesis y sin subtítulo."""
     out = [title]
     for pattern in (r'\s*[(\[]?\s*\bedici[oó]n\s+(?:especial|limitada|coleccionista|ilustrada|exclusiva|aniversario|conmemorativa|deluxe|serie)\b.*$', r'\s*\([^()]*\)\s*$', r'\s*:[^:]*$'):
-        t = re.sub(pattern, '', out[-1], flags=re.I).strip(' -–—:.,')
+        t = sin_parentesis_abierto(re.sub(pattern, '', out[-1], flags=re.I).strip(' -–—:.,'))
         if t and t != out[-1]:
             out.append(t)
     return out
