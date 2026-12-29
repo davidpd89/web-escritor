@@ -111,11 +111,22 @@ def nombre_saga(amazon, textos=()):
                 if not v.isupper():
                     votos[v] = votos.get(v, 0) + 1
         return max(sorted(votos), key=votos.get) if votos else ''
+
+    def tildes(palabra):
+        """Las tildes que le ponen los textos aunque la griten: «BIBLIOTECA CLASICA» con el título «(BIBLIOTECA CLÁSICA
+        SIGLO XXI)» da «clásica» (28/12, check-copy-tildes en rojo con «Biblioteca clasica de siglo veintiuno»)."""
+        patron = re.compile(r'\b' + re.escape(_mismo_largo(palabra)) + r'\b')
+        for original, plano in planos:
+            for m in patron.finditer(plano):
+                v = original[m.start():m.end()]
+                if _mismo_largo(v) != v.lower():
+                    return ''.join(o.upper() if c.isupper() else o.lower() for o, c in zip(v, palabra))
+        return palabra
     if entero := escrito(t, dentro=False):
         return entero[:1].upper() + entero[1:]
     if corto:
         return t
-    palabras = [escrito(p, dentro=True) or p if len(p) > 3 else p for p in t.split()]
+    palabras = [escrito(p, dentro=True) or tildes(p) if len(p) > 3 else p for p in t.split()]
     t = ' '.join(palabras)
     return t[:1].upper() + t[1:]
 
