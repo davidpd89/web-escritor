@@ -97,7 +97,7 @@ def obras_del_titulo(conf, ganadores, libros_de) -> None:
     for premio in conf['premios']:
         if premio['grupo'] == 'trayectoria':
             continue
-        corto = re.sub(r'^(?:el )?premio | de novela$', '', _llano(premio['nombre']))
+        corto = re.sub(r'(?:^(?:el )?premio )|(?: de novela$)', '', _llano(premio['nombre']))
         for fila in ganadores.get(premio['slug'], ()):
             if fila['obra']:
                 continue
