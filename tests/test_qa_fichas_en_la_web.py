@@ -8,7 +8,8 @@ cola pendiente, daba 41 /parecidos/ «huérfanas» que sí enlaza su ficha. Este
 1. Ningún QA que construya rutas /recomendaciones/libros/ filtra el catálogo solo por `estado`: usa
    `en_la_web` (Python) o `enLaWeb` (qa/lib/reading-catalogue.mjs).
 2. El muestreo de fichas no devuelve libros de portada provisional, autopublicados ni borradores.
-3. Con el recorrido incompleto, una ficha profunda (libro, autor, parecidos, editorial) no cuenta como huérfana.
+3. Con el recorrido incompleto, una URL de un árbol con páginas en cola (sea la sección que sea) no cuenta como
+   huérfana (29/12, #3429: la lista fija libro/autor/parecidos/editorial dejó fuera /en-pantalla/ y /premios/).
 
 24/12: tampoco los QA que comparan con el total del catálogo (`data-catalogue-total`), que el generador cuenta
 con `en_la_web`. «Catalogue failure resilience» salió rojo en main (run 51324675811: 26032 !== 28156) porque
@@ -89,12 +90,32 @@ def test_mas_del_autor_espera_al_contador_y_no_a_un_tiempo_fijo():
     assert 'wait_for_timeout(400)' not in fuente
 
 
-def test_recorrido_incompleto_no_da_huerfanas_profundas():
+def test_recorrido_incompleto_no_da_huerfanas_en_arbol_con_cola():
+    """#3429 (29/12): la lista fija de secciones profundas no seguía a las nuevas (/en-pantalla/, /premios/) y
+    cada una salía entera como huérfana. La regla no depende del nombre de la sección: cualquier URL de un árbol
+    con páginas pendientes en la cola queda sin evaluar, sea la sección que sea."""
     mod = _cargar('enlaces_internos_recorrido')
-    for ruta in ('libros/x-9788400000000', 'autores/ana', 'parecidos/x-9788400000000', 'editoriales/anagrama'):
-        assert mod.ruta_profunda(f'https://davidportodiaz.com/recomendaciones/{ruta}/'), ruta
-    for ruta in ('/recomendaciones/', '/recomendaciones/categorias/', '/herramientas/x/'):
-        assert not mod.ruta_profunda(f'https://davidportodiaz.com{ruta}'), ruta
+    b = 'https://davidportodiaz.com'
+    secciones = ('libros', 'autores', 'parecidos', 'editoriales', 'en-pantalla', 'premios', 'seccion-que-no-existe-aun')
+    sitemap = {f'{b}/recomendaciones/{s}/x/' for s in secciones} | {f'{b}/recomendaciones/en-pantalla/',
+                                                                    f'{b}/herramientas/olvidada/'}
+    pendientes = {f'{b}/recomendaciones/libros/otra-9788400000000/'}
+    huerfanas, sin_evaluar = mod.huerfanas_sitemap(sitemap, alcanzadas={f'{b}/'}, enlazadas={}, pendientes=pendientes)
+    assert huerfanas == [f'{b}/herramientas/olvidada/']          # su árbol no tiene cola: sí es huérfana
+    assert sin_evaluar == {'recomendaciones': len(secciones) + 1}  # visible en el informe, no como hallazgo
+    # Recorrido completo: nada pendiente, toda URL del sitemap no alcanzada ni enlazada es huérfana.
+    huerfanas, sin_evaluar = mod.huerfanas_sitemap(sitemap, alcanzadas=set(), enlazadas={}, pendientes=set())
+    assert huerfanas == sorted(sitemap) and sin_evaluar == {}
+    # Alcanzada o enlazada nunca es huérfana.
+    u = f'{b}/herramientas/olvidada/'
+    assert mod.huerfanas_sitemap({u}, alcanzadas={u}, enlazadas={}, pendientes=set())[0] == []
+    assert mod.huerfanas_sitemap({u}, alcanzadas=set(), enlazadas={u: [f'{b}/']}, pendientes=set())[0] == []
+
+
+def test_recorrido_no_lista_secciones_a_mano():
+    """La clase: una lista de secciones del catálogo en el QA se queda atrás cuando la web crece."""
+    fuente = (QA / 'enlaces_internos_recorrido.py').read_text(encoding='utf-8')
+    assert 'PROFUNDA' not in fuente and 'ruta_profunda' not in fuente
 
 
 if __name__ == '__main__':
