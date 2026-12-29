@@ -318,6 +318,9 @@ def umbral(hilos: int, media: float | None = None) -> int:
     return max(UMBRAL_MINIMO, int(PRESUPUESTO_S * max(1, hilos) / media))
 
 
+NORMA_WORKFLOWS = 'tests/test_workflow_policy.py'
+
+
 def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dict[str, str], int]:
     """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
     verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
@@ -332,6 +335,9 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     for c in ANTES_DE_PUSH:
         if (raiz / c).is_file():
             propios.setdefault(c, 'ANTES DE CADA PUSH')
+    # Fuera del reparto: con el cupo lleno de contratos tocados, un workflow cambiado salía sin su norma (29/12).
+    if NORMA_WORKFLOWS in elegidos:
+        propios.setdefault(NORMA_WORKFLOWS, elegidos[NORMA_WORKFLOWS])
     veces = collections.Counter(elegidos.values())
     cercanos = sorted((c for c, m in elegidos.items() if c not in propios
                        and m.startswith(('recorre ', 'nombra '))),
@@ -498,7 +504,7 @@ def main(argv: list[str] | None = None) -> int:
                         lentos.append(contrato)
                     elif rc and (arbol != raiz and PIDE_RECOMENDACIONES.search(salida)
                                  or LEE_GENERADO.search(salida)):
-                        sin_recomendaciones.append(contrato)
+                        sin_recomendaciones.append((contrato, salida))
                     elif rc:
                         fallos.append((contrato, salida))
             if fallos and a.contra_base:
@@ -516,7 +522,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f'\n::warning::{len(heredados)} contrato(s) ya fallan en {a.base} y no los rompe esta PR: {", ".join(heredados)}')
     if sin_recomendaciones:
         print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen lo generado, que en local puede ir por detrás '
-              f'de main; los comprobará la CI: {", ".join(sin_recomendaciones)}')
+              f'de main; los comprobará la CI: {", ".join(c for c, _ in sin_recomendaciones)}')
+        for contrato, salida in sin_recomendaciones:      # con el motivo: sin él, un fallo de la PR pasa por «lo generado»
+            print(f'\n----- {contrato} (aviso) -----\n{salida[-1500:]}')
     if lentos:
         print(f'\naviso: {len(lentos)} contrato(s) sin terminar en {PLAZO_S} s; los comprobará la CI: '
               f'{", ".join(lentos)}')

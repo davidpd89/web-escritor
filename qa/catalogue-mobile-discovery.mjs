@@ -40,11 +40,11 @@ try {
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false');
     assert.equal(await page.locator('[data-catalogue-refine]').isVisible(), false, `${width}px: los filtros no se pliegan`);
     assert.equal(await page.locator('[data-catalogue-mobile-sort]').isVisible(), true, `${width}px: el orden no está accesible`);
-    await page.evaluate(()=>{const aviso=document.createElement('aside');aviso.className='dp-guia-aviso';aviso.dataset.qaGuide='';aviso.style.width='280px';aviso.style.height='120px';document.body.append(aviso);});
+    await page.evaluate(()=>{const aviso=document.createElement('aside');aviso.className='dp-guia-aviso';aviso.dataset.qaGuide='';aviso.style.width='280px';aviso.style.height='120px';document.body.append(aviso);document.documentElement.setAttribute('data-guia-aviso','catalogo');});
     const guideBottom=await page.locator('[data-qa-guide]').evaluate(el=>el.getBoundingClientRect().bottom);
     const toolsTop=await page.locator('.catalogue-mobile-tools').evaluate(el=>el.getBoundingClientRect().top);
     assert.ok(guideBottom<=toolsTop,`${width}px: la guía tapa Ordenar/Filtrar`);
-    await page.locator('[data-qa-guide]').evaluate(el=>el.remove());
+    await page.locator('[data-qa-guide]').evaluate(el=>{el.remove();document.documentElement.removeAttribute('data-guia-aviso');});
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     assert.ok(overflow <= 0, `${width}px: scroll horizontal de ${overflow} px`);
     console.log(`${width}px: primera tarjeta a ${card} px`);

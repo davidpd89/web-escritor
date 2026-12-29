@@ -279,7 +279,8 @@ try {
   await finder.fill(term);
   await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
   assert.ok(await searchableLabel.isVisible(), `buscar «${term}» oculta su propia opción`);
-  const matchingOptions = await genre.locator('label[data-count]:visible').allInnerTexts();
+  // Un subgénero también se encuentra por el género al que pertenece (data-context, a la vista bajo su nombre).
+  const matchingOptions = await genre.locator('label[data-count]:visible').evaluateAll(labels => labels.map(l => l.textContent + ' ' + (l.querySelector('[data-context]')?.dataset.context || '')));
   assert.ok(matchingOptions.length > 0 && matchingOptions.length < facetState.shown, `buscar «${term}» no acota las opciones`);
   assert.ok(matchingOptions.every(text => normalized(text).includes(normalized(term))), `la búsqueda de faceta conserva opciones que no coinciden con «${term}»`);
   assert.equal(await resultCount(), countBefore, 'buscar una opción de faceta aplicó un filtro sin marcarlo');
