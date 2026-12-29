@@ -1,41 +1,44 @@
 {
   "id": "isbn-9788415866329",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, para quien sigue el tomo 32 y quiere ver cómo queda el grupo sin Kakashi, que descansa, y sin Sasuke. Yamato, de las fuerzas de élite, toma el mando y Sai entra en el hueco, así que el interés está en el nuevo equilibrio del escuadrón.",
+      "texto": "Los cambios en el equipo de Kakashi marcan el volumen 32 de Naruto y alteran las relaciones entre sus integrantes. Interesa a seguidores de la serie que disfrutan de conflictos internos entre compañeros. Yamato asume el mando y Sai ocupa el lugar de Sasuke, provocando desconfianza por su comportamiento distante.",
       "evidencias": [
-        "edad_recomendada",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, sus 184 páginas presentan a Sai, miembro del cuerpo de élite en formación, en concreto del grupo raíz. Su actitud, sin emoción humana aparente, choca a Naruto y sus amigos y convierte la convivencia en el conflicto principal del tomo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, el conflicto se centra en la incorporación de un compañero que parece incapaz de expresar emociones. Naruto y sus amigos reaccionan con rechazo ante la actitud de Sai. La tensión procede de la desconfianza y de las dificultades para trabajar juntos.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El descanso de Kakashi obliga a reorganizar su escuadrón bajo el mando de Yamato. La llegada de Sai, procedente del grupo raíz, introduce un problema de convivencia y cooperación. Su aparente falta de emociones complica la relación con Naruto y los demás integrantes.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 12/72 (Manga Shonen) vuelve al examen contra Neji, con el equipo original intacto. Naruto nº 04/72: 4 (Manga Shonen) recuerda a Sasuke protegiendo a Naruto, el hueco que ahora llena Sai.",
+      "texto": "Naruto nº 20 también presenta cambios importantes en la organización ninja, con el regreso de Tsunade como Hokage. El volumen 32 traslada esa transformación al interior del equipo de Kakashi. Naruto nº 46 desarrolla un conflicto exterior de mayor escala, centrado en la defensa de la aldea.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788415821892",
-        "isbn-9788415866121"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "83ec320def30ca9a",
-  "origen": "meta-web"
+  "fuente_hash": "5eeef8435f4d13e6",
+  "origen": "copilot-web"
 }

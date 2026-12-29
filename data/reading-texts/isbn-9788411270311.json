@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788411270311",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a quien practica yoga y quiere ir de las posturas al control de la mente y la meditación. Swami Vivekananda presenta la vía real del yoga basándose en los Yoga Sutra de Patañjali, con mirada moderna y práctica. Da instrucciones concretas hacia la serenidad interior y el samadhi en 228 páginas.",
+      "texto": "Swami Vivekananda presenta la vía real del yoga a un público global desde los Yoga Sutra de Patañjali. Sirve a quien busca principios de control mental con instrucciones concretas de meditación.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La serenidad interior y el samadhi se plantean como meta de una ciencia de la conciencia. La tradición antigua se combina con una mirada moderna y práctica, atenta también a su influencia en Occidente.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Karma Yoga expone su vía de la acción desinteresada, distinta a la meditación y el samadhi de este. El origen de los Âsanas pregunta por sus posturas físicas y su crecimiento interior.",
+      "texto": "Karma Yoga expone del mismo autor la vía de la acción desinteresada. Raja Yoga toma en cambio el camino del control mental y la meditación, apoyado en Patañjali.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788411270328",
-        "isbn-9791399252712"
+        "isbn-9788411270328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "31e81b222271bca4",
+  "fuente_hash": "6eca26522fa50428",
   "origen": "meta-web"
 }

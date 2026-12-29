@@ -4,42 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La comedia negra interesa a lectores de teatro contemporáneo que buscan situaciones cotidianas convertidas en conflictos absurdos. Juan afronta una crisis personal y debe defender su inocencia tras la caída de una niña, mientras las apariencias y los equívocos alteran las relaciones entre los personajes.",
+      "texto": "Pieza breve de 113 páginas para los aficionados al humor negro, la sátira doméstica y las situaciones embarazosas. Rui Díaz plantea en torno a Juan un cumpleaños olvidado, una crisis de pareja y una sospecha ridícula tras la caída de una niña. Su edición bilingüe en tapa blanda, a cargo de la Editora Regional de Extremadura, encaja con quienes disfrutan del teatro irónico sin solemnidad.",
+      "evidencias": [
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "formatos_disponibles",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El desánimo de un protagonista con zapatillas de oso choca con la sospecha de sus amistades tras la caída de una niña. Expone el desgaste afectivo y la victimización con ironía teatral.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El cumpleaños olvidado de Juan y la caída de una niña desencadenan una situación en la que el protagonista debe defenderse de una acusación. La comedia negra utiliza este equívoco para abordar las apariencias, las dificultades personales y las relaciones de pareja.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "La publicación presenta la obra en edición bilingüe y forma parte de una colección orientada a establecer vínculos con el teatro portugués. Esta dimensión editorial acompaña una obra cuyo autor mantiene relación profesional con compañías de ambos lados de la Raya.",
+      "texto": "La Editora Regional de Extremadura edita este volumen en tapa blanda como una propuesta bilingüe que acerca el teatro portugués. Refuerza el puente escénico entre ambos lados de la Raya.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edicion"
+        "editorial",
+        "edicion",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No somos ni Romeo ni Julieta también parte de una situación sentimental que condiciona las relaciones entre sus protagonistas, aunque su planteamiento se orienta hacia el desencuentro amoroso. El salto se distingue por su comedia negra y por el conflicto entre la depresión de Juan y la acusación que debe afrontar.",
+      "texto": "En relación con No somos ni Romeo ni Julieta, sustituye el choque romántico de comedia moderna por una farsa sombría sobre la sospecha. Con Entre Bobos Anda el Juego comparte el enredo escénico, pero cambia el equívoco amoroso por la comedia negra.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ],
       "enlaces": [
-        "isbn-9791388581120"
+        "isbn-9791388581120",
+        "isbn-9780428926595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3206232bfcc3c0e5",
-  "origen": "chatgpt-web"
+  "fuente_hash": "47f63d2726d7efa7",
+  "origen": "gemini-web"
 }

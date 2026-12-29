@@ -3,37 +3,31 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "para_quien",
-      "texto": "Resulta adecuada para quienes prefieren novelas de interioridad y archivo doméstico antes que tramas de acción. Ana Viladomiu sitúa en 208 páginas a Martina Meseguer en La Pedrera mientras la fachada queda envuelta en obras.",
-      "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Hace dialogar el desgaste matrimonial con el rescate de confidencias de antiguos residentes del edificio. El conflicto surge del contraste entre el encierro en penumbra y la memoria viva de la finca.",
+      "texto": "El andamiaje de la restauración oscurece el piso de la protagonista y funciona como espejo de su desgaste matrimonial. Para escapar de esa penumbra, ella reconstruye vidas pasadas tras los muros. El conflicto avanza entre archivo y soledad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Cuando me disuelva una atmósfera cargada y poco complaciente, pero ancla la observación en un inmueble concreto y su crónica vecinal. Frente a Contigo en mí, prescinde del giro místico para apoyarse en la documentación de la propia autora.",
+      "texto": "Frente a Volver la vista atrás, este título ficciona la memoria desde un edificio emblemático y una crisis de pareja antes que desde el ensayo familiar. Con Cuando el cielo diga mi nombre comparte una escritora en el centro, pero cambia la enfermedad por el cerco arquitectónico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388519024",
-        "isbn-9788412837933"
+        "isbn-9788420455600",
+        "isbn-9788419800602"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "para_quien: «quien prefiera» vale para cualquier libro o es un descarte obvio: usa un dato propio de este",
+    "faltan módulos: para_quien"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3ee7b05da17cc886",
+  "fuente_hash": "b37677267b83a9e5",
   "origen": "gemini-web"
 }

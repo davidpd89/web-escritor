@@ -1,37 +1,39 @@
 {
   "id": "isbn-9791370844370",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien le interesa la tragicomedia histórico-legendaria de Lope de Vega le conviene su Tobías bíblico. La escribió probablemente alrededor de 1609, se publicó en 1621 y pone al viejo patriarca frente al decreto de exterminio del rey Senaquerib de Asiria.",
+      "texto": "Tragicomedia bíblica para lectores del teatro áureo interesados en el relato veterotestamentario: Lope de Vega lleva a escena las pruebas de Tobías en ciento setenta y cuatro páginas. El conflicto nace del decreto de Senaquerib.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La persecución del pueblo judío por sus enemigos es la médula de la intriga y nace del odio del tirano Senaquerib. Tobías supera los peligros y las penalidades con el ejercicio de sus virtudes y con la intervención y la protección divinas, en un enfoque de ejemplaridad religiosa.",
+      "modulo": "encaje_documentado",
+      "texto": "La amenaza de exterminio sobre el pueblo judío marca el pulso de una obra centrada en la resistencia moral. El anciano patriarca afronta el acoso sostenido por su conducta y por la intervención sobrenatural.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En El mejor alcalde, el rey, la versión en prosa está pensada para facilitar la lectura a los jóvenes y conserva la fuerza de su historia. En Fuenteovejuna, la escritura de Lope de Vega se presenta como liviana y perspicaz, sin el patriarca Tobías ni el decreto de exterminio de Senaquerib contra los judíos.",
+      "texto": "Se emparenta con La corona derribada y vara de Moisés y con La madre de la mejor por su base escritural, pero concentra el arco en la supervivencia del patriarca. Frente a la amplitud épica de esos títulos, la trama se ciñe al cerco sobre la comunidad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412746020",
-        "isbn-9788410374751"
+        "isbn-9791370844332",
+        "isbn-9791370844714"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1e33d5af3b73f6a3",
-  "origen": "meta-web"
+  "fuente_hash": "38960ea8153f84d2",
+  "origen": "gemini-web"
 }

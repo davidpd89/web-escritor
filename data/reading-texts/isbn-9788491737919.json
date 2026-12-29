@@ -1,40 +1,38 @@
 {
   "id": "isbn-9788491737919",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados desde los 9 años a los inventos extravagantes tienen en el décimo tomo de Dr. Slump una lectura afín. La aparición de un robot concebido para igualar las capacidades de Arale introduce situaciones cómicas donde la tecnología y los sentimientos interfieren entre sí.",
+      "texto": "Décimo tomo para los lectores desde nueve años atraídos por la comedia de enredo sin solemnidad: Akira Toriyama despliega en doscientas treinta y dos páginas el viaje de Arale y Gatchan con traducción de Jesús Pece.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La lectura está recomendada desde los 9 años e incluye rivalidades entre inventores y robots dotados de una fuerza extraordinaria. El posible peligro derivado de esas capacidades aparece acompañado de situaciones sentimentales inesperadas y del tratamiento humorístico característico de la serie.",
+      "modulo": "edad_y_formato",
+      "texto": "Con doscientas treinta y dos páginas en tapa blanda o Kindle, ofrece un bloque ligero para la franja desde nueve años. Su estructura episódica admite lecturas salteadas dentro de la serie.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El robo de los diseños de Arale permite al doctor Mashirito construir un nuevo competidor robótico. Sin embargo, los sentimientos de su creación hacia la protagonista alteran el propósito inicial del invento y convierten la rivalidad tecnológica en una situación de enredo sentimental.",
-      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dr. Slump nº 01/15 introduce a Arale mediante el invento robótico de Senbei Norimaki y establece la relación entre tecnología y humor. El décimo volumen desarrolla esa misma premisa desde otra perspectiva, cuando un inventor rival utiliza sus diseños para fabricar un competidor.",
+      "texto": "Comparte el disparatado escenario de Villa Pingüino con Dr. Slump nº 11/15, pero antepone el encargo de devolver a un animal perdido a un gran duelo robótico. Frente a Dr. Slump nº 01/15, da por sentado el reparto antes que presentarlo.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491737926",
         "isbn-9788491737827"
       ]
     }
@@ -42,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cad839456fbd4050",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f2bf305c9f230aa9",
+  "origen": "gemini-web"
 }

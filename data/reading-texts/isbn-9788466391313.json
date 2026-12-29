@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corredor de la muerte de Cold Mountain en 1932 es el escenario de una novela para lectores de terror con trasfondo moral. Stephen King relaciona la espera de la ejecución con la violencia y la venganza. La vida de los condenados permite examinar el funcionamiento de un sistema penal marcado por decisiones irreversibles.",
+      "texto": "La novela de cuatrocientas cuarenta y ocho páginas de Stephen King está pensada para los lectores que buscan un drama carcelario atravesado por lo inexplicable. Su extensión permite desarrollar la convivencia diaria entre los guardias y los reclusos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los presos de Cold Mountain esperan su traslado a la silla eléctrica mientras conviven con las consecuencias de sus delitos y condenas. La novela convierte ese espacio cerrado en un escenario de tensión permanente. El conflicto enfrenta la aplicación del castigo con las preguntas sobre justicia, crueldad y responsabilidad humana.",
+      "texto": "En la penitenciaría de Cold Mountain de 1932, la rutina del corredor de la muerte expone la violencia legal y moral del castigo. El conflicto confronta la obediencia al sistema con lo que ocurre entre rejas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La Milla Verde se presenta en una edición especial limitada de bolsillo, con traducción de Eugenia Ciocchini. Sus 448 páginas reúnen la historia ambientada en la penitenciaría de Cold Mountain durante 1932. El volumen permite leer de forma independiente esta novela de Stephen King sobre los condenados a muerte y la violencia del sistema penal.",
+      "texto": "Esta edición limitada de bolsillo de Penguin Bolsillo reúne el texto completo de la novela de Stephen King en su traducción al español. Conserva cuatrocientas cuarenta y ocho páginas en tapa blanda o bolsillo dentro de la campaña de verano. Ajusta el conjunto a un formato de campaña sin recortar la historia de Cold Mountain.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "traduccion",
+        "editorial",
+        "autores",
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cadena perpetua también sitúa a un condenado dentro del sistema penitenciario y cuestiona la justicia de su encarcelamiento. La Milla Verde se concentra en presos que esperan la ejecución. Misery comparte la experiencia de indefensión y encierro, pero desarrolla el conflicto mediante una relación de dependencia entre personajes.",
+      "texto": "Cadena perpetua comparte el escenario penitenciario y la firma del autor, pero prescinde del elemento sobrenatural de este título. El fugitivo desplaza la condena hacia un espectáculo televisivo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466380997"
+        "isbn-9788466380997",
+        "isbn-9788497930147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e913ee89be5c945",
-  "origen": "copilot-web"
+  "fuente_hash": "eb41b60ca43fdc5d",
+  "origen": "gemini-web"
 }

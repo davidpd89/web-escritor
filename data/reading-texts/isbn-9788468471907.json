@@ -1,41 +1,46 @@
 {
   "id": "isbn-9788468471907",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Robin en las garras del CP9 marca este tomo para lectores de la serie desde los 9 años. Junto a ella están arrestados Usuff y Franky, y Sanji les sigue los pasos en solitario para liberarles.",
+      "texto": "Lectores desde los 9 años que siguen la persecución para liberar a Robin llegan al tomo 39, La disputa. El CP9 la tiene arrestada junto a Usuff y Franky, y Sanji les sigue los pasos en solitario.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación desde los 9 años incluye los arrestos de Robin, Usuff y Franky por el CP9. La amenaza del arma Plutón y la persecución de Sanji en solitario sostienen la tensión del tomo.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La persecución de Galley la Company, el clan de Franky y el grupo de Luffy ocupa 204 páginas de manga shonen desde los 9 años, solo en tapa blanda. Robin, única capaz de desvelar los secretos de Plutón, está arrestada con Usuff y Franky.",
+      "modulo": "encaje_documentado",
+      "texto": "Robin es la única capaz de desvelar los secretos de Plutón, y eso la convierte en objetivo del CP9. Los aliados de Franky y la banda de Luffy se suman a Sanji en la persecución para liberarla.",
       "evidencias": [
-        "numero_paginas",
-        "edad_recomendada",
-        "genero_amazon",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 036 pregunta qué relación tienen los miembros del CP9 con Nico Robin, la joven arqueóloga, y con los atentados al alcalde. Aquí Robin ya ha caído en sus garras junto a Usuff y Franky, y Sanji les sigue los pasos en solitario.",
+      "texto": "One Piece nº 087 pone a Luffy, Bege y Caesar huyendo del ataque de Mom tras fracasar su plan. El nº 039 invierte el movimiento y persigue al CP9 para liberar a Robin, Usuff y Franky arrestados.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788468471877"
+        "isbn-9788491532071"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2515f5d8e086c3a3",
+  "fuente_hash": "7a6360bad1d9132c",
   "origen": "meta-web"
 }

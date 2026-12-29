@@ -4,18 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta idóneo para ingenieros, arquitectos cloud y equipos técnicos que ya conocen la nube y deben desplegar modelos generativos. Cubre ajuste fino, RAG, agentes, seguridad y servicios como Foundry o Copilot. En 316 páginas prioriza la operación empresarial sobre la teoría básica.",
+      "texto": "Esta guía técnica orienta a los arquitectos cloud, los equipos de datos y los desarrolladores que lleven su IA generativa a producción en Azure. Adrián González Sánchez, Jaime De Mora y Jorge García cubren el despliegue en 316 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conecta con Gestión de proyectos de inteligencia artificial en la meta de entregar resultados, pero baja al detalle técnico de Azure y código. Frente a Liderando la era de la IA generativa, deja el tablero directivo para resolver arquitecturas y gobernanza.",
+      "texto": "Frente a Liderando la era de la IA generativa, abandona el enfoque directivo de productividad para entrar en ingeniería de prompts, RAG, ajuste fino y servicios como Foundry o Copilot. Con Gestión de proyectos de inteligencia artificial comparte la firma de Adrián González Sánchez, pero prioriza la arquitectura operativa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788426742827",
@@ -26,6 +29,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "79cad9e1af29b051",
+  "fuente_hash": "bc064b76ae65bc1a",
   "origen": "gemini-web"
 }

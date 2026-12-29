@@ -4,35 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La búsqueda de seguridad se examina como una forma de limitar el pensamiento y conservar relaciones de poder. Laurent de Sutter propone una reflexión filosófica sobre el miedo cotidiano y su dimensión política. Interesa a lectores que estudian la libertad intelectual y los mecanismos mediante los que se define lo peligroso.",
+      "texto": "Adecuado para lectores de ensayo crítico que sigan la colección Salto de Fondo y el pulso especulativo de Laurent de Sutter. La traducción de Luis Alfonso Palau articula una defensa del riesgo intelectual.",
       "evidencias": [
+        "saga_amazon",
         "sinopsis_editorial",
-        "autores"
+        "traduccion"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El peligro no aparece como una anomalía que deba eliminarse, sino como una condición de la experiencia humana. De Sutter relaciona el miedo con los discursos políticos que convierten la seguridad en una exigencia permanente. Para desarrollar su argumento combina referencias al derecho romano, la música, el psicoanálisis y la teología.",
+      "texto": "El texto lee la obsesión por la seguridad como un dispositivo de control soberano que estrecha lo pensable. Mezcla música, derecho romano, psicoanálisis y teología para discutir la administración cotidiana del mundo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "Magia también cuestiona conceptos jurídicos aparentemente evidentes, aunque se concentra en la obligación y el vínculo social. Elogio del peligro examina cómo la seguridad puede convertirse en instrumento de poder. Libertad de pensamiento en la era del borrego feliz comparte el interés por revisar ideas aceptadas y preservar la autonomía intelectual.",
-      "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9791388467035"
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "lecturas_afines: no nombra ningún título de afines_catalogo",
+    "faltan módulos: lecturas_afines"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d2c94bfd33e110c1",
-  "origen": "copilot-web"
+  "fuente_hash": "077c72912edf4ac4",
+  "origen": "gemini-web"
 }

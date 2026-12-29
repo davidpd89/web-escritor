@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, esta adaptación acerca un clásico literario a lectores juveniles mediante una narración breve e ilustrada. Marlow recorre el río Congo para encontrar a Kurtz, responsable de una explotación de marfil. El viaje permite aproximarse a la violencia del contexto colonial.",
+      "texto": "A partir de 12 años, encaja en lectores juveniles que buscan un clásico breve. Esta adaptación de Joseph Conrad, con texto de Ariadna Hernández, condensa el viaje de Marlow por el río Congo. La extensión contenida facilita entrar en su atmósfera.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "otros_papeles",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada desde los 12 años, aborda la colonización belga del Congo y una actividad económica basada en la explotación del marfil. Aunque la adaptación tiene 72 páginas, el contexto histórico y sus implicaciones de abuso y dominación pueden requerir explicación o acompañamiento.",
+      "texto": "Desde los 12 años, el relato toca la explotación colonial y el comercio de marfil en África. El tono sombrío de la expedición hacia Kurtz puede resultar duro para lectores que prefieran aventuras ligeras. Las ilustraciones de Toni Rodríguez acompañan el recorrido.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El viaje fluvial de Marlow sostiene una narración de avance lento y tensión moral. No es una travesía de acción limpia, sino el seguimiento de un rastro humano en territorio colonizado. Sus 72 páginas concentran el núcleo del encargo.",
+      "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El capitán Marlow relata una expedición fluvial cuyo objetivo es localizar a Kurtz. La búsqueda se desarrolla en el Congo sometido al dominio colonial belga. La adaptación conserva el viaje como eje narrativo y ofrece una vía breve de acceso a un clásico de aventuras de contenido histórico inquietante.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Corsario Negro comparte la tradición de aventuras relacionadas con viajes y experiencias marítimas, aunque El corazón de las tinieblas sitúa su recorrido en el Congo colonial. Historias de detectives reúne investigaciones centradas en resolver enigmas; aquí la búsqueda de Kurtz conduce a un entorno de explotación.",
+      "texto": "Con El Corsario Negro comparte el horizonte marítimo y la adaptación juvenil, aunque aquí manda la investigación fluvial sobre el combate naval. En cambio, Las aventuras de Sherlock Holmes desplaza el viaje hacia el enigma deductivo urbano.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467777123",
-        "isbn-9788414334485"
+        "isbn-9788467722215"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fdf5bac10eabfb0e",
-  "origen": "copilot-web"
+  "fuente_hash": "98f3da7e9f879c00",
+  "origen": "gemini-web"
 }

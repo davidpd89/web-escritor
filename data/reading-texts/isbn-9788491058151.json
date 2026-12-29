@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rebelión de Montag contra la quema de libros interesa a lectores de distopías sobre censura y control social. Ray Bradbury construye el conflicto alrededor de un bombero que descubre las consecuencias de prohibir la lectura. Su decisión de desobedecer enfrenta la seguridad de pertenecer al sistema con la libertad de pensar.",
+      "texto": "La prohibición de leer convierte Fahrenheit 451 en una distopía sobre la censura y la obediencia colectiva. Interesa a lectores de ciencia ficción política que buscan conflictos relacionados con el pensamiento independiente. Montag, encargado de destruir libros, debe decidir qué hacer cuando empieza a cuestionar el sistema al que sirve.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los bomberos provocan incendios para destruir libros en una sociedad que considera peligroso el pensamiento independiente. Montag comienza a cuestionar su trabajo cuando entra en contacto con una organización clandestina que conserva obras mediante la memoria. La historia examina cómo la obediencia colectiva permite sostener la censura.",
+      "texto": "Montag trabaja para una brigada que provoca incendios con el objetivo de eliminar los libros. Su contacto con personas dedicadas a conservar textos mediante la memoria altera su percepción del orden establecido. El conflicto enfrenta la seguridad de obedecer con el riesgo de defender la lectura y la libertad intelectual.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Fahrenheit 451 incorpora una nueva traducción al español que busca trasladar la fuerza expresiva del original de Ray Bradbury. Esta versión de Penguin Clásicos recupera la distopía sobre la censura y el conformismo mediante una revisión de su lenguaje. El texto mantiene como eje el conflicto de Montag entre obedecer las normas y cuestionar la prohibición de leer.",
+      "texto": "Fahrenheit 451 aparece en la presentación Ediciones icónicas de Penguin Clásicos con una nueva traducción. La versión busca recuperar la intensidad expresiva del texto de Ray Bradbury. Esta publicación de bolsillo ofrece la novela en 192 páginas y mantiene su reflexión sobre el conformismo y la censura.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "editorial"
+        "editorial",
+        "edicion",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otras crónicas marcianas comparte con Fahrenheit 451 la ciencia ficción de Ray Bradbury, aunque sustituye la distopía política por cuentos sobre la colonización de Marte. Fahrenheit 451, en su versión de novela gráfica, conserva el conflicto de Montag y lo desarrolla mediante imágenes, con una experiencia de lectura distinta de la novela.",
+      "texto": "Fahrenheit 451, en su versión de novela gráfica, cuenta el mismo conflicto sobre la destrucción de libros mediante una adaptación visual. La novela de Ray Bradbury desarrolla ese mundo exclusivamente a través de la narración escrita. Otras crónicas marcianas comparte el interés por la ciencia ficción, aunque reúne relatos relacionados con Marte.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9791399205572",
@@ -42,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "31371cbc11faedb6",
+  "fuente_hash": "8933f596b063a933",
   "origen": "copilot-web"
 }

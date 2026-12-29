@@ -1,31 +1,33 @@
 {
   "id": "isbn-9791370845230",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a lectores de teatro clásico interesados en el travestismo dramático. El viaje de doña Mencía desde Salamanca hasta Madrid, con hábito de San Juan y su criada Leonor, arma un enredo de honor y engaño.",
+      "texto": "Comedia de capa y espada para lectores atentos a los juegos de identidad: sigue un viaje de reparación entre Salamanca, Valencia y Madrid. Antonio Mira de Amescua articula el recorrido en ciento ochenta y seis páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El recorrido de doña Mencía tras Don Garcerán examina la defensa de la honra sin tutela masculina. Mira de Amescua contrapone el arrojo de la señora con el recelo de Leonor en un juego de máscaras.",
+      "modulo": "encaje_documentado",
+      "texto": "Doña Mencía asume el hábito de San Juan para perseguir a Don Garcerán tras ser abandonada, acompañada por una criada temerosa. El contraste entre el arrojo de ambas y el disfraz sostiene la tensión.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Cuatro milagros de amor en el peso del deseo y las convenciones del Siglo de Oro. Difiere en la mecánica: aquí manda la persecución itinerante por Valencia y Madrid; allí, la materia amorosa.",
+      "texto": "Comparte el pulso dramático de Lo que no es casarse a gusto y de Cuatro milagros de amor, pero apoya el avance en la persecución itinerante. Frente a los enredos más estáticos de esos títulos, aquí el disfraz sirve para abrir camino.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411261029",
         "isbn-9788411261838"
       ]
     }
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b9fcc4876e507418",
+  "fuente_hash": "b2a8170653ce0077",
   "origen": "gemini-web"
 }

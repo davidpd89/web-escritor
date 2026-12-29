@@ -1,38 +1,48 @@
 {
   "id": "isbn-9788418174377",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de 9 a 12 años, el cuarto año culmina desde Slytherin con la reaparición de lord Voldemort. El Torneo de los Tres Magos lleva a Harry a dragones y magos tenebrosos con Ron y Hermione.",
+      "texto": "Cuarto volumen para los lectores de nueve a doce años que buscan una fantasía escolar con sus pruebas mortales y su giro sombrío: J.K. Rowling entrega setecientas veinte páginas traducidas por Nieves Martín Azofra y Adolfo Muñoz García.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada entre nueve y doce años, la novela endurece el tono respecto a entregas anteriores con combates letales y el retorno de lord Voldemort. El desenlace del torneo puede resultar duro para lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La selección inesperada de Harry en el cáliz de fuego lo arrastra a una competición pensada para mayores. El conflicto combina la supervivencia en cada prueba con el avance de una amenaza mayor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Slytherin recibe el homenaje del 20º aniversario por su orgullo, ambición y astucia en el cuarto volumen. La traducción es de Nieves Martín Azofra y Adolfo Muñoz García.",
+      "texto": "Salamandra edita en tapa dura este vigésimo aniversario con identidad dedicada a Slytherin, resaltando los episodios y figuras ligados a la casa. Conserva la traducción de Nieves Martín Azofra y Adolfo Muñoz García.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "El cáliz mágico elige a Harry en Halloween dentro de 720 páginas en tapa dura, de 9 a 12 años. La competición reserva la participación a mayores de diecisiete, pese a su elección.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada"
+        "editorial",
+        "edicion",
+        "saga_amazon",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y el cáliz de fuego – Gryffindor pone el acento en valor, coraje y audacia. Harry Potter y las reliquias de la muerte en edición Slytherin lleva la casa hasta el séptimo volumen.",
+      "texto": "Repite argumento y traducción con Harry Potter y el cáliz de fuego – Gryffindor y con Harry Potter y el cáliz de fuego – Ravenclaw, cambiando el enfoque de casa. Frente a Harry Potter y las reliquias de la muerte, sitúa el clímax en un torneo escolar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -41,14 +51,14 @@
         "isbn-9788418174360",
         "isbn-9788418174384",
         "isbn-9788418797033",
-        "isbn-9788419275837",
-        "isbn-9788418797040"
+        "isbn-9788498389944",
+        "isbn-9788419275837"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "848b74280dd8cd8b",
-  "origen": "meta-web"
+  "fuente_hash": "3df3b61233702a64",
+  "origen": "gemini-web"
 }

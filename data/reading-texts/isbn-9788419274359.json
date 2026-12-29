@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Antonio Caro Cals mezcla fantasía y novela histórica en El demonio enjaulado, de 324 páginas. Quien busque esa combinación en una novela adulta encuentra aquí el cruce anunciado por Editorial Baker Street.",
+      "texto": "A lectores de fantasía épica les encaja el recorrido de Tarban en el 1855 antes de Cristo. Tras aprender las técnicas de combate de Lakún con el maestro Kurima, huye hacia el sur cargado de deudas y sombras. Sus 324 páginas unen combate, huida y disputas por las minas de cobre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La historia propone una aventura de supervivencia y expiación, marcada por el coste personal de un adiestramiento severo. El conflicto crece cuando el refugio hallado más allá de las sierras Umbrías atrae la codicia de los devotos de Durgugui. Ofrece un recorrido clásico de fuga y confrontación.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un collar de dientes comparte autor, Juan Antonio Caro Cals, con El demonio enjaulado. La comparación útil está en seguir al mismo novelista cambiando de título y de objeto central, del collar al demonio enjaulado.",
+      "texto": "Con Un collar de dientes, del propio Juan Antonio Caro Cals, comparte el marco prehistórico peninsular y el pulso de supervivencia, pero aquí el foco recae en la persecución de Tarban. Frente a Los Forasteros del Tiempo, prescinde del viaje contemporáneo para quedarse en un pasado áspero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419274991"
@@ -28,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6d7b797489ffd35",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a054b03f25d317ca",
+  "origen": "gemini-web"
 }

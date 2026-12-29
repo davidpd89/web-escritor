@@ -1531,8 +1531,8 @@ def barrer_vigilado(barrer, parar, horas=None, espera=60, reloj=time.monotonic, 
     es para la siguiente que no conozcamos."""
     import traceback
     fin = reloj() + horas * 3600 if horas else None
+    quedan = horas or None  # 29/12: la primera vez, las horas pedidas tal cual (restar el reloj daba 23,4999… en Linux)
     while not parar.is_set():
-        quedan = None if fin is None else (fin - reloj()) / 3600
         if quedan is not None and quedan <= 0:
             return
         try:
@@ -1542,6 +1542,7 @@ def barrer_vigilado(barrer, parar, horas=None, espera=60, reloj=time.monotonic, 
             print('Barrido caído; se relanza en ' + str(espera) + ' s:\n' + traceback.format_exc(), flush=True)
             if parar.wait(espera):
                 return
+        quedan = None if fin is None else (fin - reloj()) / 3600
 
 
 def arrancar_barrido(args, amazon_edge):

@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coleccionistas de Astérix recuperan su primera aventura, aparecida en la revista Pilote en octubre de 1959. René Goscinny y Albert Uderzo crearon entonces al guerrero galo que pronto pasó a álbum. La edición celebra los sesenta años de esa creación.",
+      "texto": "A partir de 10 años, esta edición de Astérix el galo interesa a lectores del personaje y aficionados a la historia del cómic. Recupera su primera aventura y añade las páginas originales entintadas por Albert Uderzo. Los materiales complementarios permiten conocer cómo se presentó el personaje en Pilote en 1959 y cómo se desarrolló su publicación.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La primera aparición de Astérix en Pilote sirve de punto de partida para conocer al guerrero galo creado por René Goscinny y Albert Uderzo. El álbum permite leer su aventura inicial y examinar después los dibujos originales. La combinación de historieta y documentación editorial ofrece una aproximación tanto al personaje como al proceso de creación del cómic.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
@@ -12,16 +21,8 @@
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El álbum en castellano se acompaña de las planchas originales entintadas por Uderzo. Páginas con contenidos extras e inéditos completan las 128 páginas de la edición de lujo. El lomo entelado marca su carácter de objeto para guardar.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Astérix en Hispania. Edición de lujo lleva a Astérix y Obélix a entregar a Pepe a su padre en 1969. Astérix y los Juegos Olímpicos. Edición 2024 celebra las Olimpiadas de París 2024. Este volumen vuelve al debut de 1959 con planchas originales.",
+      "texto": "Astérix en Hispania comparte el formato de edición de lujo y recupera una aventura situada en territorio ibérico. Astérix y los Juegos Olímpicos también presenta una historia clásica en una edición conmemorativa. Astérix el galo se distingue porque reúne la primera aventura del personaje y materiales sobre su creación gráfica y editorial.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "1324d1f8408cad38",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

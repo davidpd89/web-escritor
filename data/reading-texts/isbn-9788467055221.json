@@ -1,33 +1,35 @@
 {
   "id": "isbn-9788467055221",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores interesados en la tragedia isabelina con aparato crítico tienen en esta edición de William Shakespeare el estudio de Ángel-Luis Pujante. La corte concentra el dilema de la venganza y la duda.",
+      "texto": "Interesa a quien quiere leer Hamlet despacio, con ayuda para sus lagunas e indefiniciones. Ángel-Luis Pujante traduce la obra y la precede con un estudio sobre su carácter incoherente e incierto. Clara Calvo añade una guía de lectura para seguir la duda y la simulación de cada personaje.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En el castillo de Elsenor, un ambiente de corrupción y desconfianza rodea la venganza por la muerte del padre de Hamlet. Él pasa de la cortesía y la reflexión a la pasión, la burla y la posible locura. La corte lo empuja a vencer su tensión interna mientras todos simulan.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora la traducción y el estudio preliminar de Ángel-Luis Pujante junto con una guía de lectura de Clara Calvo. Ese andamiaje sitúa las ambigüedades del texto antes de pasar a escena.",
+      "texto": "Es la edición en tapa dura de Austral Singular, con 256 páginas y la traducción de Ángel-Luis Pujante. Su estudio previo sitúa el atractivo de la tragedia en su halo de misterio y en la meditación que exige. La guía de lectura de Clara Calvo ayuda a no perderse entre sus indefiniciones.",
       "evidencias": [
+        "edicion",
+        "numero_paginas",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina el desdoblamiento, la desconfianza palaciega y la frontera entre cordura y fingimiento en el protagonista. El enfoque subraya las lagunas interpretativas más que una lectura lineal.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Romeo y Julieta, desplaza el conflicto del impulso amoroso juvenil a la parálisis política y el duelo. Con Sueño de noche de verano comparte el taller dramático, pero con un clima claustrofóbico.",
+      "texto": "La obra Romeo y Julieta sitúa en Verona el matrimonio clandestino de sus dos jóvenes enamorados. La obra Sueño de noche de verano es la comedia popular de su autor. La obra Hamlet se lee en esta edición como la tragedia enigmática de su castillo y de su venganza.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ba33f949e8d4b7ec",
-  "origen": "gemini-web"
+  "fuente_hash": "0050ac5892ce1363",
+  "origen": "meta-web"
 }

@@ -4,37 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Librojuego de 216 páginas para aficionados al terror interactivo que prefieren tomar decisiones en lugar de seguir un relato lineal. Alcanzó el nº 5066 en Thrillers sobrenaturales el 26 de diciembre de 2026. Aunque admite lectura suelta, dialoga con un título previo.",
+      "texto": "La propuesta interactiva de doscientas dieciséis páginas de Fran Moreno está indicada para los lectores que quieren tomar sus decisiones dentro de un entorno hostil. La obra funciona por sí sola, aunque conviene haber leído antes Motel Discordia.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "mas_vendidos_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una estancia marcada por amenazas sobrenaturales donde el avance depende de elecciones del lector. Amplía el universo de Motel Discordia con un suspense de supervivencia.",
+      "texto": "Plantea una estancia donde el terror marca cada desvío y amplía el territorio narrativo de Motel Discordia en doscientas dieciséis páginas. El interés reside en recorrer las ramificaciones del encierro mediante decisiones de librojuego. Aunque funciona como experiencia independiente, su premisa dialoga con la novela previa de Fran Moreno.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Motel Discordia comparte la autoría de Fran Moreno y el escenario de carretera nocturna, pero funciona como base previa recomendada. El horror acecha lleva el miedo de Fran Moreno hacia una huida por el bosque.",
+      "texto": "Motel Discordia ofrece la novela base de este universo con el descenso de Drévor, mientras aquí el lector interviene en el recorrido. Amor e Morte cambia el juego de decisiones por ciento trece microrrelatos surrealistas sin continuidad de motel.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399246902",
-        "isbn-9791399038156"
+        "isbn-9791399038156",
+        "isbn-9788412957273"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "caa2e7cbe3837365",
+  "fuente_hash": "1156c60b4fb8e5eb",
   "origen": "gemini-web"
 }
