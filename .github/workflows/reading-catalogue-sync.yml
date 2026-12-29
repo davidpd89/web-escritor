@@ -4,10 +4,8 @@ run-name: ${{ inputs.dry_run && 'Ensayo sin publicar' || 'Reading catalogue inta
 
 on:
   schedule:
-    # Una sola carga nocturna, fuera de la hora en punto (23:17 Madrid en invierno, 00:17 en verano; David, 21/12:
-    # antes empezaba a las 01:17 y, con un fallo, la noche se acababa sin terminar).
-    # Si hay más novedades que cupo, la propia carga encadena la siguiente hasta las 06:00 Madrid, y de día
-    # Actions queda libre para el código. Hasta el 06/11 había 8 cron diarios que competían con las PR de código.
+    # Una sola carga por noche (David, 29/12: calidad antes que cantidad). 23:17 Madrid en invierno, 00:17 en verano.
+    # Sin cadena, sin reintento propio y sin carga de mediodía: si hace falta otra, se lanza a mano.
     - cron: '17 22 * * *'
     # Respaldo: GitHub descarta crons con carga (07/11: el de las 00:17 no saltó y no entró ningún libro) y retrasa
     # otros horas (06/11: uno a las 03:52). Los tres cargan solo si esta noche no hay otra carga en verde según el
@@ -15,9 +13,6 @@ on:
     # intake con el turno del grupo, así un cron retrasado no repite la de un respaldo.
     - cron: '47 23 * * *'
     - cron: '17 1 * * *'
-    # Carga de mediodía (12:17 Madrid en invierno; David, 21/12: es un portal de novedades y lo de hoy no puede
-    # esperar a la noche). Carga siempre, como una manual: no la frena la carga de la noche publicada.
-    - cron: '17 11 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -83,7 +78,6 @@ jobs:
             workflow_dispatch:true:*) python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
             workflow_dispatch:*) echo run=true >> "$GITHUB_OUTPUT" ;;
             schedule:*:'17 22 * * *'|schedule:*:'47 23 * * *'|schedule:*:'17 1 * * *') python3 scripts/ci_intake_backup.py >> "$GITHUB_OUTPUT" ;;
-            schedule:*:'17 11 * * *') echo run=true >> "$GITHUB_OUTPUT" ;;
             *) echo run=false >> "$GITHUB_OUTPUT" ;;
           esac
   contratos:
@@ -196,7 +190,6 @@ jobs:
           MOTIVO="${PEDIDO:-manual}"
           if [ "$RESPALDO" = 'true' ]; then MOTIVO=respaldo; fi
           if [ "$EVENT" = 'schedule' ]; then MOTIVO=cron; fi
-          if [ "$RELOJ" = '17 11 * * *' ]; then MOTIVO=mediodia; fi
           python scripts/noche.py abrir --motivo "$MOTIVO" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v7
         if: inputs.dry_run || steps.libro.outputs.cargar == 'true'
@@ -324,45 +317,6 @@ jobs:
           RESULTADO="$CARGA"
           if [ -z "$RESULTADO" ] || [ "$RESULTADO" = 'skipped' ]; then RESULTADO="$JOB"; fi
           python scripts/noche.py cerrar --resultado "$RESULTADO"
-      - name: Chain the next night batch
-        # GitHub drops most hourly crons under load (2026-11-04: one scheduled run all night), so a
-        # batch that published new books dispatches the next one itself. Night only (00-06 Madrid, the
-        # same night as the clocks and the retry: scripts/noche.py), so daytime merges from other work never
-        # wait behind a load. A batch with nothing new or a failure stops the chain; the next cron picks up again.
-        if: success() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
-          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
-          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          # Also while saved data branches remain (Fable F8): several checkpoints used to need several nights.
-          read -r accepted saved query <<< "$(python -c "import json,pathlib;p=pathlib.Path('.ci/reading-intake/publisher-report.json');s=json.loads(p.read_text(encoding='utf-8')).get('stats',{}) if p.exists() else {};print(int(s.get('accepted',0)),int(s.get('checkpoints_restantes',0)),int(s.get('consulta_pendiente',0)))")"
-          if python scripts/noche.py cadena --aceptados "$accepted" --guardadas "$saved" --consulta-pendiente "$query"; then
-            bash scripts/despachar_carga.sh cadena
-            echo "Next night batch dispatched (accepted $accepted, saved $saved, query pending $query)." >> "$GITHUB_STEP_SUMMARY"
-          fi
-      - name: Retry a failed night batch
-        # 2026-11-14: two batches failed after accepting 200 books each and the chain stopped until the
-        # next night. A failed batch leaves its data on automation/reading-datos-*, so a new run publishes
-        # it without querying the sources again (and a fixed main may already be in place). Night only,
-        # and at most three failed loads per night, counted in the night book (scripts/noche.py), so a
-        # broken rule never loops.
-        if: failure() && !inputs.dry_run && steps.libro.outputs.cargar == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPARADOR_APP_ID: ${{ vars.REPARADOR_APP_ID }}
-          REPARADOR_APP_INSTALLATION_ID: ${{ vars.REPARADOR_APP_INSTALLATION_ID }}
-          REPARADOR_APP_PRIVATE_KEY: ${{ secrets.REPARADOR_APP_PRIVATE_KEY }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          if python scripts/noche.py reintento; then
-            bash scripts/despachar_carga.sh reintento
-            echo "Failed batch: one retry dispatched (recovers the saved data branch)." >> "$GITHUB_STEP_SUMMARY"
-          fi
       - name: Read-only live provider pilot
         if: inputs.dry_run && inputs.live_provider_pilot
         env:
