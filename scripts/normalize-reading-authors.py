@@ -266,7 +266,8 @@ def unify_variants(catalogue, authors):
     llegaban a ficha (pide 2) y «Hyuganatsu»/«Hyūga Natsu» tenían dos. Devuelve (id, antes, después) por libro cambiado."""
     books = [b for b in catalogue['libros'] if b['estado'] == 'publicado']
     mapping = unify_spellings([b['autores'] for b in books], [a['nombre'] for a in authors['autores']],
-                              [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'])
+                              [a['nombre'] for a in authors['autores'] if a.get('tipo') != 'bibliografico'],
+                              [a['nombre'] for a in authors['autores'] if a.get('wikidata')])
     cuenta = collections.Counter(mapping.get(n, n) for b in books for n in b['autores'])
     iguales, avisos = mismo_identificador(authors, cuenta, [b['autores'] for b in books if len(b['autores']) > 1])
     for aviso in avisos:
