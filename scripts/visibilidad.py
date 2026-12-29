@@ -403,8 +403,9 @@ def importar_bing(textos, hoy):
         raise SinDatos('falta el CSV por día: sin él no se sabe qué periodo cubren los demás')
     partes['diario'] = {'citas': sum(dias.values())}
     nuevo = {'semanas': {}, 'bing_ia': {f'{min(dias)}/{max(dias)}': partes}}
-    for a, b in semanas_cerradas(max(dias), len(dias) // 7, 0):
-        if a >= min(dias):
+    # Con el retraso de la fuente: un viernes recién publicado aún puede cambiar, y lo guardado no se vuelve a bajar.
+    for a, b in semanas_cerradas(hoy, (hoy - min(dias)).days // 7 + 1, RETRASO['copilot']):
+        if a >= min(dias) and b <= max(dias):
             citas = sum(dias[a + dt.timedelta(days=i)] for i in range(7))
             nuevo['semanas'][a.isoformat()] = {'copilot': {'citas': citas, 'capturado': hoy.isoformat()}}
     return nuevo

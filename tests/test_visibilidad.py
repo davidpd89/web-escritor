@@ -176,6 +176,8 @@ class Fuentes(unittest.TestCase):
         self.assertEqual(consultas, {'consultas': {'citas': 3, 'distintas': 1}})
 
     def test_citas_de_copilot_por_semanas_completas(self):
+        sabado = v.importar_bing([_csv_dias(dt.date(2026, 12, 10), 16), PAGINAS], dt.date(2026, 12, 26))
+        self.assertEqual(list(sabado['semanas']), ['2026-12-12'])  # el viernes 25 aún puede cambiar
         nuevo = v.importar_bing([_csv_dias(dt.date(2026, 12, 10), 18), PAGINAS], LUNES)
         self.assertEqual({s: f['copilot']['citas'] for s, f in nuevo['semanas'].items()},
                          {'2026-12-19': 7, '2026-12-12': 7})
