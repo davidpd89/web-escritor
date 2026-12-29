@@ -852,5 +852,22 @@ class GenreGroupingTests(unittest.TestCase):
         self.assertEqual(len(keys), len(set(keys)))
 
 
+class TagTelegramTests(unittest.TestCase):
+    def test_todo_enlace_de_amazon_sale_con_el_tag_de_telegram(self):
+        texto = (
+            '<a href="https://www.amazon.es/dp/8498382378?tag=davidporto-21">a</a> '
+            '<a href="https://www.amazon.es/s?k=1&amp;tag=davidporto-21">b</a> '
+            'https://davidportodiaz.com/x?tag=davidporto-21'
+        )
+        ok = Mock(status_code=200)
+        ok.json.return_value = {"ok": True, "result": {"message_id": 1}}
+        with patch("reading_telegram.requests.post", return_value=ok) as post:
+            send("t", "@c", texto)
+        enviado = post.call_args.kwargs["json"]["text"]
+        self.assertIn("/dp/8498382378?tag=davidportotg-21", enviado)
+        self.assertIn("k=1&amp;tag=davidportotg-21", enviado)
+        self.assertIn("davidportodiaz.com/x?tag=davidporto-21", enviado)
+
+
 if __name__ == "__main__":
     unittest.main()

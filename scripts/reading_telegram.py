@@ -747,12 +747,24 @@ def padded_cover(photo_url: str, get=requests.get) -> bytes | None:
         return None
 
 
+# ID de seguimiento propio de Telegram: separa en los informes de Amazon lo que traen los canales.
+TAG_TELEGRAM = "davidportotg-21"
+_TAG_EN_ENLACE_AMAZON = re.compile(
+    r"""(https://(?:www\.)?amazon\.es/[^\s"'<>]*?[?&](?:amp;)?tag=)davidporto-21(?![\w-])"""
+)
+
+
+def con_tag_telegram(texto: str) -> str:
+    return _TAG_EN_ENLACE_AMAZON.sub(lambda m: m.group(1) + TAG_TELEGRAM, texto)
+
+
 def send(
     token: str, chat_id: str, text: str, photo_url: str | None = None, silent: bool = False
 ) -> tuple[str, int | None]:
     """Never expose requests exceptions: they can contain the bot token in the URL.
 
     `silent`: llega al canal sin sonido ni vibración."""
+    text = con_tag_telegram(text)
     try:
         method = "sendPhoto" if photo_url else "sendMessage"
         payload = {"chat_id": chat_id, "parse_mode": "HTML"}
