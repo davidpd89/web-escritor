@@ -547,9 +547,10 @@ class UnSoloEdge(unittest.TestCase):
             hilo.join(5)
         self.assertFalse(hilo.is_alive())
         lector.abrir.assert_called_once()
-        self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'horas', 'perfil', 'cerrar_edge')},
-                         {'pestanas': 4, 'puerto': 9275, 'horas': 23.5, 'perfil': Path('perfil-lector'),
+        self.assertEqual({k: visto[k] for k in ('pestanas', 'puerto', 'perfil', 'cerrar_edge')},
+                         {'pestanas': 4, 'puerto': 9275, 'perfil': Path('perfil-lector'),
                           'cerrar_edge': False})
+        self.assertAlmostEqual(visto['horas'], 23.5, places=2)  # recibe las que quedan: unas milésimas menos
 
 
 class FichaDeOtraObra(unittest.TestCase):
