@@ -478,3 +478,16 @@ def test_main_frena_la_adopcion_con_una_carga_en_marcha(monkeypatch, capsys):
     mc.main()
     salida = capsys.readouterr().out
     assert 'carga en curso' in salida and '"adoptar"' not in salida
+
+
+def test_una_tanda_frenada_no_tapa_a_la_siguiente_de_la_cola(monkeypatch, capsys):
+    # Codex P2 (#3407): la de datos espera a la carga; la de solo código que va detrás entra ya.
+    monkeypatch.setattr(mc, 'leer_prs', lambda: [pr(1, headRefName=TEXTOS), pr(2)])
+    monkeypatch.setattr(mc, 'leer_ruleset', lambda: {'checks': REQ, 'strict': False})
+    monkeypatch.setattr(mc, 'hay_carga', lambda: True)
+    monkeypatch.setattr(mc, 'leer_ficheros', lambda n: list(DATOS) if n == 1 else ['scripts/a.py'])
+    monkeypatch.setattr(mc, 'acciones_huerfanas', lambda *a: [])
+    monkeypatch.setattr(mc.sys, 'argv', ['merge_controller.py'])
+    mc.main()
+    hechas = [mc.json.loads(x) for x in capsys.readouterr().out.splitlines() if x.startswith('{')]
+    assert [(a['accion'], a['pr']) for a in hechas] == [('esperar', 1), ('fusionar', 2)]

@@ -220,14 +220,18 @@ def _min(td: dt.timedelta) -> int:
     return round(td.total_seconds() / 60)
 
 
-def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora: dt.datetime | None = None) -> list[dict]:
+def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora: dt.datetime | None = None,
+            frenada=lambda pr: None) -> list[dict]:
     """Acciones de esta pasada: las `apartar` de las candidatas rojas por delante y UNA acción de avance (en serie:
     nunca se actualiza ni fusiona más de una PR por pasada).
 
     Contra la inanición (ADR 0008): una cabeza que solo espera o se actualiza sin efecto, y que lleva más que el plazo
     de la CI (p90, `plazo_ci`) sin SHA nuevo ni check que cambie, `cede` el turno a la siguiente que SÍ puede avanzar
     (actualizar o fusionar). Vuelve a ir la primera en cuanto cambia su SHA o su estado, porque la actividad se lee de
-    nuevo en cada pasada. Sin ninguna que pueda avanzar, o con una sola PR, la decisión es la de siempre."""
+    nuevo en cada pasada. Sin ninguna que pueda avanzar, o con una sola PR, la decisión es la de siempre.
+
+    `frenada(pr)`: por qué hoy no puede entrar (choca con la carga), o None. Una frenada espera sin ocupar el
+    turno: avanza la siguiente de la cola (Codex P2 #3407)."""
     cambio = diferencia_ruleset(ruleset, esperado)
     if cambio:
         return [{'accion': 'detenido', 'motivo': f'el ruleset no es el de config/ruleset-esperado.json: {cambio}'}]
@@ -240,6 +244,9 @@ def decidir(prs: list[dict], ruleset: dict, esperado: dict, sombra: bool, ahora:
         a['origen'] = es_candidata(pr, sombra)
         if a['accion'] == 'apartar':
             acciones.append(a)
+            continue
+        if motivo := frenada(pr):
+            acciones.append({**a, 'accion': 'esperar', 'motivo': motivo})
             continue
         parada = estancada(pr, plazo, ahora) if a['accion'] in ('esperar', 'actualizar') else None
         if parada:
@@ -437,9 +444,10 @@ def main() -> int:
     sombra = not (args.real or os.environ.get('MERGE_CONTROLLER_MODO', 'sombra') == 'real')
     try:
         prs, ruleset = leer_prs(), leer_ruleset()
-        acciones = decidir(prs, ruleset, leer_esperado(), sombra)
+        cargando = hay_carga()
+        acciones = decidir(prs, ruleset, leer_esperado(), sombra, frenada=lambda p: choque_con_carga(
+            p, lambda: leer_ficheros(p['number'])) if cargando else None)
         if acciones[0]['accion'] != 'detenido':
-            cargando = hay_carga()
             pausas = acciones_pausa(prs, cargando)
             tocadas = {a['pr'] for a in pausas} | {p['number'] for p in prs if PAUSADA in {
                 l.get('name') for l in p.get('labels') or []}}  # una pausada no es huérfana
