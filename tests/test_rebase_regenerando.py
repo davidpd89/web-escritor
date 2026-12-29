@@ -375,6 +375,18 @@ class UnirLibrosTest(unittest.TestCase):
         from datetime import date
         self.assertEqual([precio_incumple(salida, o, date(2026, 12, 28)) for o in salida['formatos_compra']], [None, None])
 
+    def test_un_libro_retirado_no_recupera_el_precio_de_main(self):
+        # 29/12 (#3403): la carga retiró «El doble» y le quitó el precio; main lo había actualizado ese mismo día.
+        def libro(estado, dia, **precio):
+            return {'id': 'a', 'estado': estado, 'formatos_compra': [
+                {'formato': 'ebook', 'url': 'u', 'fecha_verificacion': f'2026-12-{dia}', **precio}]}
+        b = libro('publicado', 28, precio_centimos=1300, precio_referencia_centimos=1500)
+        m = libro('publicado', 29, precio_centimos=1400, precio_referencia_centimos=1500)
+        r = libro('borrador', 28)
+        self.assertEqual(self.unir([b], [m], [r]), [libro('borrador', 29)])
+        self.assertEqual(self.unir([b], [r], [m]), [libro('borrador', 29)])
+        self.assertEqual(self.unir([b], [m], [libro('publicado', 28)]), [m])  # publicado: el precio se conserva
+
     def test_lo_que_no_es_un_trozo_de_libros_no_se_une(self):
         self.assertTrue(rr.es_trozo_de_libros('data/reading-catalogue/libros/07.json'))
         self.assertFalse(rr.es_trozo_de_libros('data/reading-catalogue/meta.json'))

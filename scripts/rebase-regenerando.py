@@ -295,6 +295,18 @@ def revision_al_dia(libro: dict) -> dict:
     return libro
 
 
+def sin_precio_en_borrador(libro: dict) -> dict:
+    """Un borrador no lleva precio (contrato test_market_catalogue_offer_references). 29/12 (#3403, contratos en rojo en
+    main): la carga retiró tres libros y les quitó el precio mientras el barrido de main lo actualizaba; al unir campo a
+    campo quedaban el estado de la rama y la oferta de main. Lo mismo que hace reading_quarantine.unprice al retirar."""
+    if libro.get('estado') == 'borrador':
+        for oferta in libro.get('formatos_compra') or ():
+            if isinstance(oferta, dict):
+                oferta.pop('precio_centimos', None)
+                oferta.pop('precio_referencia_centimos', None)
+    return libro
+
+
 def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | None:
     """Un trozo del catálogo tocado por los dos lados: se une libro a libro y campo a campo.
 
@@ -330,7 +342,7 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
                 libro[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr)
             if libro.get(campo) is NO_ESTA:
                 libro.pop(campo)
-        out.append(revision_al_dia(libro))
+        out.append(revision_al_dia(sin_precio_en_borrador(libro)))
     texto = catalogue_store.dumps(out)
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
