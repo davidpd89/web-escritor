@@ -23,6 +23,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.error import HTTPError
@@ -111,24 +112,53 @@ def prueba_kindle(leer=fetch_amazon_page):
     return m.group(1) if m else ''
 
 
+# Amazon frena a ratos una petición normal. Un fallo suelto nunca deja sin envío el día (28/12: cinco pasadas seguidas
+# perdidas, cada una por la primera ficha o lista que no llegó): se reintenta, se salta esa ficha y solo se deja de pedir
+# cuando fallan FALLOS_SEGUIDOS a la vez, que ya es un freno y no un tropiezo.
+ESPERAS = (20, 60)
+FALLOS_SEGUIDOS = 3
+SIN_LEER = 'no se pudo leer'
+
+
+def con_paciencia(leer, *args, sirve=bool):
+    """Lo que devuelve `leer`, reintentando; si no llega, el motivo como OSError."""
+    for espera in (*ESPERAS, None):
+        try:
+            resultado = leer(*args)
+            if sirve(resultado):
+                return resultado
+            motivo = OSError('respuesta vacía')
+        except (OSError, ValueError) as exc:
+            motivo = exc
+        if espera is None:
+            raise OSError(str(motivo)) from motivo
+        time.sleep(espera)
+
+
 def seleccionar(enviados, leer_pagina=fetch_amazon_page, leer_ficha=ficha, leer_ofertas=lambda: pedir_json(OFERTAS)):
     """(libros, descartes). Primero los gratuitos en el orden de la lista; después, las rebajas de mayor descuento."""
     libros, descartes, abiertas = [], [], 0
-    gratis = [(a, 0) for a, _t in lista_gratis(leer_pagina(GRATIS))]
-    if not gratis:
-        raise OSError('La lista de Kindle gratis ha llegado vacía')
+    try:  # sin la lista de gratuitos todavía quedan las rebajas
+        gratis = [(a, 0) for a, _t in con_paciencia(lambda: lista_gratis(leer_pagina(GRATIS)))]
+    except OSError as exc:
+        gratis = []
+        descartes.append(('lista-gratis', f'{SIN_LEER}: {exc}'))
     ofertas = [(asin_from_url(o['url']), o['precio_antes_centimos']) for o in leer_ofertas()['ofertas']
                if o['formato'] == 'ebook' and o['descuento_pct'] >= DESCUENTO_MINIMO]
     # Las rebajas tienen su propio hueco de fichas: si no, un mal día de gratuitos las dejaba sin mirar.
     for candidatos, cuantos, tope in ((gratis, NUM_GRATIS, MAX_FICHAS - 4), (ofertas, NUM_OFERTAS, MAX_FICHAS)):
-        elegidos = 0
+        elegidos = seguidos = 0
         for asin, antes in candidatos:
-            if elegidos >= cuantos or abiertas >= tope:
+            if elegidos >= cuantos or abiertas >= tope or seguidos >= FALLOS_SEGUIDOS:
                 break
             if not asin or asin in enviados:
                 continue
             abiertas += 1
-            libro = leer_ficha(asin)
+            try:
+                libro = con_paciencia(leer_ficha, asin)
+                seguidos = 0
+            except OSError as exc:
+                libro, seguidos = f'{SIN_LEER}: {exc}', seguidos + 1
             if isinstance(libro, str):
                 descartes.append((asin, libro))
             elif not antes and libro['precio_centimos'] != 0:
@@ -189,14 +219,18 @@ def candidatos_audio(hoy):
 
 def seleccionar_audio(enviados, candidatos, hoy, leer_ficha=ficha_audio):
     """(audiolibros, descartes): los más recientes que hoy se pueden escuchar en español."""
-    libros, descartes, abiertas = [], [], 0
+    libros, descartes, abiertas, seguidos = [], [], 0, 0
     for candidato in candidatos:
-        if len(libros) >= canales_comunidad.AUDIO_AL_DIA or abiertas >= MAX_FICHAS_AUDIO:
+        if len(libros) >= canales_comunidad.AUDIO_AL_DIA or abiertas >= MAX_FICHAS_AUDIO or seguidos >= FALLOS_SEGUIDOS:
             break
         if f'audio-{candidato["asin"]}' in enviados:
             continue
         abiertas += 1
-        libro = leer_ficha(candidato, hoy)
+        try:
+            libro = con_paciencia(leer_ficha, candidato, hoy)
+            seguidos = 0
+        except OSError as exc:
+            libro, seguidos = f'{SIN_LEER}: {exc}', seguidos + 1
         if isinstance(libro, str):
             descartes.append((candidato['asin'], libro))
         else:
@@ -234,6 +268,9 @@ def main(argv=None):
     if args.ver:
         print('  prueba de Kindle+ hoy:', prueba_kindle() or 'sin duración')
         return 0
+    if not libros and not audios and any(motivo.startswith(SIN_LEER) for _asin, motivo in descartes):
+        print('ERROR: Amazon no ha dejado leer nada; lo reintenta la pasada siguiente')
+        return 1
     if not libros and not audios:
         print('nada que publicar hoy')
         return 0

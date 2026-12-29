@@ -889,3 +889,16 @@
     initLrbHeaderV2();
   }
 })();
+
+/* Móvil: los botones flotantes (filtros, Telegram, guía, asistente) se apartan mientras se baja, porque tapaban «Comprar en
+   Amazon», «Pruébalo gratis» y precios; vuelven en cuanto se sube (29/12/2026). El estilo está en v1-shell-base.css. */
+(() => {
+  const root = document.documentElement;
+  let antes = window.scrollY;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (Math.abs(y - antes) < 8) return;
+    root.toggleAttribute('data-bajando', y > antes && y > 200);
+    antes = y;
+  }, { passive: true });
+})();

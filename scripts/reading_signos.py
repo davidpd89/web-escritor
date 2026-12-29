@@ -1,14 +1,15 @@
-"""Signos que la fuente rompe al copiar un texto: comillas de Windows, frases pegadas y espacios convertidos en «á».
+"""Signos que la fuente rompe al copiar un texto: comillas de Windows, frases pegadas, espacios convertidos en «á» y tildes sueltas.
 
 Medido el 28/12/2026 sobre 41.292 fichas: 105 textos con caracteres invisibles donde iban comillas o rayas, unos 1.250
 con dos frases pegadas («los minerales.Los metales») y un puñado como «enáTambién esto pasaráádesatará». Las tres
-clases se deshacen sin adivinar nada; un texto sano sale idéntico y una segunda pasada no cambia nada.
+clases (y la tilde suelta, medida aparte) se deshacen sin adivinar nada; un texto sano sale idéntico y una segunda pasada no cambia nada.
 
 La cuarta, vista recorriendo la web ese mismo día: la letra con tilde se perdió y dejó un hueco («cat logo», «Colecci N»).
 Solo se une cuando las dos mitades no son palabras y con una única letra dan una del vocabulario de las sinopsis.
 """
 import functools
 import re
+import unicodedata
 from pathlib import Path
 
 # Windows-1252 leído como Latin-1: «“» llega como U+0093, que no se ve. Los cinco bytes sin letra asignada se quitan.
@@ -33,10 +34,37 @@ PEGADAS = re.compile(f'(?:(?<=[{_MINUSCULA}]{{3}})|(?<=[{_MINUSCULA}][»”]))([
 DIRECCION = re.compile(r'https?:|www\.|[@/#_]|\.(?:com|org|net|es|cat|info|exe)\b', re.I)
 
 
+# La tecla de la tilde suelta («´», «`»), en vez de un apóstrofo («O´Keeffe», «d´urgència») o de la tilde de la vocal
+# («evolucio´n», «ma`s»). Lo que no es claramente una de las dos («Ihya `ulum», «`discurso´», «p´racticas», y todo en
+# mayúsculas tras más de una letra: «EVOLUCIO´N») se queda.
+APOSTROFOS = (
+    re.compile(rf'(\b[^\W\d_]|[{_MINUSCULA}])[´`](?=[{_MAYUSCULA}])'),  # O´Keeffe, O´KEEFFE, Ana´D
+    re.compile(r'([^\W\d_])[´`](?=(?:re|ve|ll)\b)'),          # You´re, We´ve, He´ll
+    re.compile(r'\b([DdLl])[´`](?=[^\W\d_])'),                # d´urgència, l´obispu
+    re.compile(r'([^\W\d_])[´`](?=[ltd]\b)'),                 # Li´l, Vela´l
+    re.compile(r'([b-df-hj-np-tv-z])[´`](?=s\b)'),            # audry´s, Benjamin´s
+)
+TILDES_EN_VOCAL = (
+    re.compile(rf'(?<=[^\W\d_])([aeiou])´(?=[{_MINUSCULA}]{{2}}|[an]\b)'),       # ine´ditos, di´a, evolucio´n
+    re.compile(r'\b((?:[Mm]|[Jj]am|[Aa]dem|[Dd]etr|[Aa]tr|[Qq]uiz)a)[´`](?=s\b)'),  # ma`s
+)
+
+
 def controles_de_windows(texto):
     if not any('\x80' <= c <= '\x9f' for c in texto):
         return texto
     return ELIPSIS.sub('…', texto).translate(CONTROLES)
+
+
+def tildes_sueltas(texto):
+    if '´' not in texto and '`' not in texto:
+        return texto
+    texto = unicodedata.normalize('NFC', texto)  # «Can\u0303o´n»: con la ñ en dos signos la vocal no se reconoce
+    for patron in APOSTROFOS:
+        texto = patron.sub(r"\1'", texto)
+    for patron in TILDES_EN_VOCAL:
+        texto = patron.sub('\\1\u0301', texto)
+    return unicodedata.normalize('NFC', texto)
 
 
 def _separar(m):
@@ -115,7 +143,7 @@ def letras_perdidas(texto):
 
 def reparar_signos(texto):
     """El texto con las cuatro clases deshechas."""
-    texto = controles_de_windows(texto)
+    texto = tildes_sueltas(controles_de_windows(texto))  # antes que la «á» de relleno: «pasara´ádesatará»
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:
             texto = patron.sub(bien, texto)
