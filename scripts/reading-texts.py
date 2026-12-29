@@ -106,7 +106,9 @@ META = re.compile(r'informaci[oó]n disponible|no se (detalla|especifica|indica|
                   # 27/12: «la edad indicada en evidencias es de 5 a 9 años», «los datos disponibles no permiten…». «Medicina basada en
                   # evidencias» es del libro.
                   r'(?<!basad[oa] )(?<!basad[oa]s )\ben evidencias(?=[.,;]| (?:es|son|va|consta|figura)\b)|'
-                  r'\blos datos (disponibles|facilitados|aportados|proporcionados)\b', re.I)
+                  r'\blos datos (disponibles|facilitados|aportados|proporcionados)\b|'
+                  # 29/12: «el JSON de referencia recoge por error el año 2002» se publicó en la ficha de una película.
+                  r'\bJSON de (?:referencia|entrada|datos)\b|\ben el JSON\b|\bel registro inicial\b', re.I)
 # Muletillas de texto generado en español: suenan a plantilla y no informan.
 # «Comparte las categorías Infancia e Infantil y juvenil» describe el menú de la web, no el libro.
 TAXONOMY = re.compile(r'\bcategor[ií]as?\b', re.I)
