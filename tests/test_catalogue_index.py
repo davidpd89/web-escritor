@@ -163,8 +163,8 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertIn("VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json'", js)
         self.assertIn("REST_PATH = '/recomendaciones/indice-catalogo-resto.json'", js)
         self.assertIn('await readIndex(beforeParse, VIEW_PATH)', js)
-        self.assertIn("if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }", js,
-                      'sin vista (despliegue viejo, caché) se lee el índice entero')
+        self.assertRegex(js, r'readIndex\(beforeParse, VIEW_PATH\)[^\n]*\n\s*if \(!(\w+)\) \{ try \{ \1 = await readIndex\(beforeParse\);',
+                         'sin vista (despliegue viejo, caché) se lee el índice entero')
         self.assertRegex(js, r'(fetch|read)Index\([^()]*REST_PATH\)', 'el resto se pide por su ruta')
         self.assertIn('if (restCols && needsRest(v))', js, 'un filtro que necesita el resto lo espera')
 
