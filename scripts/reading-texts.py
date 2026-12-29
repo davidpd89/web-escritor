@@ -2502,6 +2502,8 @@ class _MainPublisher:
             return self._main.run(branch)
         except self._main.publication.StaleMerge as exc:
             raise self._own.publication.StaleMerge(str(exc)) from exc
+        except self._main.publication.PrAbierta as exc:
+            raise self._own.publication.PrAbierta(str(exc)) from exc
 
 
 def _publisher_of(tree, own):
@@ -2759,6 +2761,10 @@ def publish(out=OUT):
     for attempt in range(1, 4):
         try:
             return _publish_once(out, publisher)
+        except publisher.publication.PrAbierta as exc:
+            # La PR sigue abierta y los textos guardados: aplazada, no fallida.
+            print(f'Publicación aplazada: {exc}', flush=True)
+            return DEFERRED
         except publisher.publication.StaleMerge:
             if attempt == 3:
                 raise

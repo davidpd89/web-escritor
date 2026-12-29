@@ -9,6 +9,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import textwrap
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -215,7 +216,36 @@ class WorkflowRetryContractTests(unittest.TestCase):
             source = (ROOT / rel).read_text(encoding='utf-8')
             self.assertRegex(source, r'for attempt in 1 2\b', rel)
             self.assertIn('-ne 75', source, rel)
-            self.assertIn('switch --quiet --detach origin/main', source, rel)
+            self.assertIn('reset --quiet --hard origin/main', source, rel)
+
+
+class SegundoIntento(unittest.TestCase):
+    """El bucle del workflow, tal como está escrito: el segundo intento arranca en main aunque el primero deje cambios."""
+
+    @staticmethod
+    def bucle():
+        texto = (ROOT / '.github/workflows/reading-catalogue-sync.yml').read_text(encoding='utf-8')
+        cuerpo = texto[texto.index('            for attempt in 1 2; do'):]
+        return textwrap.dedent(cuerpo[:cuerpo.index('            done') + len('            done')])
+
+    def test_arbol_sucio_no_impide_el_segundo_intento(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Repo(tmp)
+            repo.main_moves({'recomendaciones/index.html': '<p>main nuevo</p>\n', 'nueva.html': 'de main\n'})
+            script = """set -euo pipefail
+python() {
+  if [ -e ../primero ]; then cp recomendaciones/index.html ../segundo; git status --porcelain > ../estado; return 0; fi
+  touch ../primero
+  echo sucio > recomendaciones/index.html
+  echo sobra > suelta.html
+  echo choca > nueva.html
+  return 75
+}
+""" + self.bucle()
+            hecho = subprocess.run(['bash', '-c', script], cwd=repo.work, capture_output=True, text=True)
+            self.assertEqual(hecho.returncode, 0, hecho.stderr)
+            self.assertEqual(Path(tmp, 'segundo').read_text(encoding='utf-8'), '<p>main nuevo</p>\n')
+            self.assertEqual(Path(tmp, 'estado').read_text(encoding='utf-8'), '')
 
 
 if __name__ == '__main__':

@@ -343,6 +343,19 @@ class PublicacionDeAmazon(unittest.TestCase):
         self.assertEqual(len(self.ordenes('pr', 'create')), 1)
         self.assertNotIn('sin-fuentes', self.authors.read_text(encoding='utf-8'))
 
+    def test_la_huerfana_que_espera_a_la_carga_no_se_cierra(self):
+        self.abiertas = [{'number': 3148, 'headRefName': HUERFANA, 'autoMergeRequest': None}]
+        self.publisher.run.side_effect = type('PrAbierta', (TimeoutError,), {})('la carga sigue en marcha')
+        self.assertTrue(self.publicar())
+        self.assertEqual(self.ordenes('pr', 'close'), [])
+        self.assertEqual(self.ordenes('pr', 'create'), [])
+
+    def test_una_publicacion_que_espera_a_la_carga_queda_aplazada_no_fallida(self):
+        aplazada = mock.Mock(side_effect=type('PrAbierta', (TimeoutError,), {})('la carga sigue en marcha'))
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertFalse(audit.publicar_con_reintentos(aplazada))
+        aplazada.assert_called_once_with()
+
     def test_una_pr_con_auto_merge_no_se_retoma(self):
         self.abiertas = [{'number': 3200, 'headRefName': HUERFANA, 'autoMergeRequest': {'mergeMethod': 'SQUASH'}}]
         self.assertTrue(self.publicar())

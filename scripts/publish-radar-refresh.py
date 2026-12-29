@@ -511,16 +511,29 @@ def recortar_al_job(deadline, entorno=None):
     return deadline if limite is None else min(deadline, limite)
 
 
-def esperar_escritores(ceder_a, deadline, poll=60):
-    # Tras el corte (ADR 0002) la PR no lleva páginas generadas: fusionar en mitad de la carga ya no le repite nada.
-    if not materializar.versionado():
+ESPERA_CARGA = 6 * 3600  # segundos: más que la carga más larga medida con su despliegue
+
+
+def plazo_de_carga(deadline, entorno=None):
+    """En el PC no hay límite de job: la PR ya en verde aguarda a que acabe la carga, no lo que quede de su CI."""
+    return deadline if limite_del_job(entorno) is not None else max(deadline, time.monotonic() + ESPERA_CARGA)
+
+
+def esperar_escritores(ceder_a, deadline, poll=60, datos=False):
+    # Tras el corte (ADR 0002) la PR no lleva páginas generadas: fusionarla en mitad de la carga no le repite nada,
+    # salvo que lleve datos de libros (`datos`), que siguen en git y los reescribe la carga. 29/12: la #3401 y la
+    # #3408, de textos, entraron en plena carga y dejaron la #3403 en conflicto.
+    if not datos and not materializar.versionado():
         return
     propio = os.environ.get('GITHUB_RUN_ID', '')
     while True:
-        activos = [f"{wf}#{item['databaseId']}" for wf in ceder_a
-                   for item in gh_listas.lista(gh, 'run', 'list', '--workflow', wf, '--status', 'in_progress',
-                                                     '--json', 'databaseId', tope=100)
-                   if str(item['databaseId']) != propio]
+        try:
+            activos = [f"{wf}#{item['databaseId']}" for wf in ceder_a
+                       for item in gh_listas.lista(gh, 'run', 'list', '--workflow', wf, '--status', 'in_progress',
+                                                   '--json', 'databaseId', tope=100)
+                       if str(item['databaseId']) != propio]
+        except (subprocess.SubprocessError, OSError) as error:  # sin saberlo no se fusiona: se vuelve a preguntar
+            activos = [f'sin respuesta de GitHub: {type(error).__name__}']
         if not activos:
             return
         if time.monotonic() >= deadline:
@@ -766,7 +779,7 @@ def publish_generated(branch, allowed_path, workflows, **opciones):
 
 
 def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_before=False, pr_wait=120,
-                       ceder_a=(), qa_refreshes=QA_REFRESHES, tras_fusion=(), abiertos):
+                       ceder_a=(), ceder_datos=False, qa_refreshes=QA_REFRESHES, tras_fusion=(), abiertos):
     # La rama acaba como argumento de `gh`: solo ramas generadas, sin espacios ni opciones.
     if not GENERATED_BRANCH.fullmatch(branch):
         raise ValueError(f'Rama no generada: {branch!r}')
@@ -996,7 +1009,7 @@ def _publish_generated(branch, allowed_path, workflows, *, timeout=5400, deploy_
         if pending:
             time.sleep(30)
 
-    esperar_escritores(ceder_a, deadline)
+    esperar_escritores(ceder_a, plazo_de_carga(deadline) if ceder_datos else deadline, datos=ceder_datos)
     movidas = main_cambio_entradas(repo, sha)
     if movidas:
         raise StaleMerge(f'main cambió entradas de lo generado durante la CI de #{pr["number"]} '

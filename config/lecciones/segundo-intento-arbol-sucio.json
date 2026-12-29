@@ -1,0 +1,10 @@
+{
+  "id": "segundo-intento-arbol-sucio",
+  "clase": "integración",
+  "invariante": "El segundo intento de la carga empieza siempre en main limpio, aunque el primero deje ficheros regenerados sin confirmar o sueltos que chocan con los de main.",
+  "control": [
+    ".github/workflows/reading-catalogue-sync.yml",
+    "tests/test_reading_branch_retry.py"
+  ],
+  "estado": "automatica"
+}
