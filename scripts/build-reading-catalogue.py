@@ -4517,6 +4517,54 @@ CATALOGUE_CARDS_SIZE = 12
 _CARD_START = '<li class="catalogue-card" data-catalogue-book'
 
 
+def _static_cards(hubs):
+    """{id: (atributos del <li>, contenido)} de todas las tarjetas, tal como están en las páginas."""
+    cards = {}
+    for page in hubs:
+        start = page.index('<ul class="catalogue-grid">')
+        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
+        for piece in page[start:end].split(_CARD_START)[1:]:
+            attrs, inner = piece.split('>', 1)
+            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = (attrs, inner[:inner.rindex('</li>')])
+    return cards
+
+
+def catalogue_first_tap_files(ctx, hubs):
+    """El resultado de pulsar un botón de la fila de arriba, ya hecho: total, recuento de sus hijos y primera página.
+
+    La primera pulsación esperaba a bajar y leer el índice de los 44.000 libros (3-6 s, 29/12). Con esto el JS pinta el
+    filtro sin el índice, que se lee después. Tiene que dar lo mismo que apply() con solo ese tipo de libro marcado:
+    vista por defecto, orden del catálogo y, por hijo, los libros con alguna ruta que pase por los dos."""
+    data = amazon_routes()
+    if not data:
+        return {}
+    values, mine, tipos = data['values'], {}, {}
+    for route in values:
+        for g in route['grande']:
+            tipos.setdefault(g, set()).update(route['tipo'])
+    for b in ctx['books']:
+        if not in_default_view(b, ctx['anchor'], ctx['group_of'][b['id']]):
+            continue
+        routes = [values[i] for i in book_routes(b)]
+        for g in {g for route in routes for g in route['grande']}:
+            mine.setdefault(g, []).append((b, [route for route in routes if g in route['grande']]))
+    cards, files = _static_cards(hubs), {}
+    for _name, group in top_row_groups(data['names']['grande']):
+        slug = next((t for t in group if t in mine), None)  # el que marca el botón (route_chips)
+        if slug is None:
+            continue
+        # Un tipo de libro con un solo género no enseña ese paso (skipTipo en el JS): sus hijos son los subgéneros.
+        level, kids = 'tipo' if len(tipos[slug]) > 1 else 'gen', {}
+        for _book, routes in mine[slug]:
+            for value in {v for route in routes for v in route[level]}:
+                kids[value] = kids.get(value, 0) + 1
+        shown = [cards[b['id']] for b, _routes in mine[slug][:CATALOGUE_PAGE_SIZE]]
+        files[f'{CATALOGUE_CARDS_DIR}/inicio-{slug}.json'] = json.dumps(
+            {'version': ctx['version'], 'total': len(mine[slug]), 'nivel': level, 'hijos': dict(sorted(kids.items())),
+             'tarjetas': [f'{_CARD_START}{attrs}>{inner}</li>' for attrs, inner in shown]}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return files
+
+
 def catalogue_card_files(ctx, hubs):
     """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
 
@@ -4524,13 +4572,7 @@ def catalogue_card_files(ctx, hubs):
     8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
     lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
     routes = (amazon_routes() or {}).get('routes') or []
-    cards = {}
-    for page in hubs:
-        start = page.index('<ul class="catalogue-grid">')
-        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
-        for piece in page[start:end].split(_CARD_START)[1:]:
-            attrs, inner = piece.split('>', 1)
-            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = inner[:inner.rindex('</li>')]
+    cards = {i: inner for i, (_attrs, inner) in _static_cards(hubs).items()}
     groups, files, total = {}, {}, 0
     for b in ctx['books']:
         own = book_routes(b)
@@ -9915,7 +9957,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)})
+    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs), **catalogue_first_tap_files(hub_ctx, hubs)})
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
