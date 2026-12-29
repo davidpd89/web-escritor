@@ -67,5 +67,24 @@ class UltimaObra(unittest.TestCase):
         self.assertEqual([w['titulo'] for w in m.obras_en_orden(OWN)], ['Vieja', 'Uno', 'Dos', 'Suelta'])
 
 
+class LoQueViene(unittest.TestCase):
+    """28/12: Stephen King anunciaba «Próximo: Misery», una reedición de 1987, como si fuera libro nuevo."""
+    def ver(self, *libros):
+        return m.release_milestones(list(libros), '2026-12-26')
+
+    def test_una_reedicion_se_dice(self):
+        html = self.ver(libro('Misery', '2010-01-01'), libro('Misery', '2027-04-08'))
+        self.assertIn('Próxima reedición:</span> <a href="/recomendaciones/libros/s-2027-04-08/">Misery', html)
+
+    def test_el_libro_nuevo_va_antes_que_la_reedicion(self):
+        html = self.ver(libro('Misery', '2010-01-01'), libro('Misery', '2027-02-08'), libro('Inédita', '2027-05-01'))
+        self.assertIn('Próximo libro:</span> <a href="/recomendaciones/libros/s-2027-05-01/">Inédita', html)
+        self.assertNotIn('s-2027-02-08', html)
+
+    def test_las_preguntas_dicen_lo_mismo(self):
+        faq = dict(m.author_faq({'nombre': 'Ana'}, [libro('Misery', '2010-01-01'), libro('Misery', '2027-04-08')], [], '2026-12-26'))
+        self.assertTrue(faq['¿Hay nuevas ediciones de Ana?'].startswith('La próxima reedición en España es «Misery»'))
+
+
 if __name__ == '__main__':
     unittest.main()
