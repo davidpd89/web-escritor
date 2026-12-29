@@ -95,7 +95,7 @@ jobs:
     runs-on: ubuntu-latest
     # 28/12: 45 no bastaban tras medianoche: esperar a los generados de main (22 min),
     # rehacerlos con el día (18), empaquetar y subir (6).
-    timeout-minutes: 80  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
+    timeout-minutes: 150  # rehacer la cadena con el día (~4-8 min), construir, subir a Pages y a Workers
     outputs:
       primario: ${{ steps.plan.outputs.primario }}
     steps:
