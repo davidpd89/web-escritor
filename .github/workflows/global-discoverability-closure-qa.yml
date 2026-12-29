@@ -26,7 +26,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-2' || format('qa-{0}-contracts', github.run_id) }}
       queue: max
-    timeout-minutes: 25
+    # 29/12: 90 (antes 25). Esperar la caché o construir en frío (19-33 min) + chequeos; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - name: Checkout full history for authoritative tracked inventory
         uses: actions/checkout@v7
