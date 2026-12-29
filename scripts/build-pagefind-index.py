@@ -243,12 +243,26 @@ def documento_minimo(source: str) -> str:
             + "</head>\n<body><main>\n" + cuerpo + "\n</main></body>\n</html>\n")
 
 
+# Lo mismo con los listados generados (recomendaciones/<tipo>/<nombre>/: autor, editorial, categoría, saga, persona,
+# paginación): tras la ficha mínima el indexador seguía en 8,0 GiB (61.771 páginas) por ellos.
+def documento_listado(source: str) -> str:
+    """El listado reducido a título, encabezado y descripción; si le falta alguno, lo deja entero."""
+    title = re.search(r"<title>.*?</title>", source, re.S)
+    h1 = _PARTES_FICHA["titulo"].search(source)
+    descripcion = re.search(r'<meta name="description" content="([^"]+)"', source)
+    if not (title and h1 and descripcion):
+        return source
+    return ('<!DOCTYPE html>\n<html lang="es">\n<head><meta charset="utf-8">' + title.group(0)
+            + "</head>\n<body><main>\n" + h1.group(0) + "\n<p>" + descripcion.group(1)
+            + "</p>\n</main></body>\n</html>\n")
+
+
 def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
     if src_dir.exists():
         shutil.rmtree(src_dir)
     src_dir.mkdir(parents=True)
     by_source = load_registry_by_source(root)
-    fichas = enteras = 0
+    fichas = enteras = listados = listados_enteros = 0
     for rel in pages:
         dst = src_dir / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
@@ -257,6 +271,10 @@ def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
             reducida = documento_minimo(source)
             fichas, enteras = fichas + 1, enteras + (reducida is source)
             source = reducida
+        elif rel.startswith("recomendaciones/") and rel.count("/") >= 3:
+            reducida = documento_listado(source)
+            listados, listados_enteros = listados + 1, listados_enteros + (reducida is source)
+            source = reducida
         dst.write_text(
             separate_blocks(inject_registry_public_url(
                 inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel))),
@@ -264,8 +282,10 @@ def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
         )
     if fichas:
         print(f"Fichas para el indice: {fichas - enteras} reducidas, {enteras} enteras.", flush=True)
-    if enteras * 20 > fichas:
-        print("::warning title=Buscador::la ficha cambió de estructura y se indexa entera (documento_minimo)")
+    if listados:
+        print(f"Listados para el indice: {listados - listados_enteros} reducidos, {listados_enteros} enteros.", flush=True)
+    if enteras * 20 > fichas or listados_enteros * 20 > listados:
+        print("::warning title=Buscador::cambió la estructura de las fichas o listados y se indexan enteros")
 
 
 def run_pagefind(src_dir: Path, out_dir: Path) -> None:
