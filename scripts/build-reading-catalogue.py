@@ -46,6 +46,7 @@ import texto_fuentes  # fuentes que no lo son y frases sobre lo que no se encont
 import edicion_especial
 import seo_grupos
 import portada_provisional
+import registro_contenido
 import reading_author_links as third_party_links
 import site_clock
 import amazon_rutas_catalogo
@@ -10247,7 +10248,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] += [{'id':f'reading-page-editorial-{p["slug"]}-{n}','url':publisher_page_url(p, n),'label':f'{p["nombre"]}: página {n}','shortLabel':f'{p["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':publisher_page_url(p, n).lstrip('/')+'index.html'} for p in active_publishers for n in range(2, publisher_pages[p['slug']] + 1)]
     registry['entries'] += [{'id':f'reading-page-autor-{a["slug"]}-{n}','url':author_page_url(a, n),'label':f'{a["nombre"]}: página {n}','shortLabel':f'{a["nombre"]} · página {n}','type':'article','territory':'recomendaciones','parentId':'recommendations-hub','hubId':'recommendations-hub','discoverability':'secondary','searchIndex':False,'sourceFile':author_page_url(a, n).lstrip('/')+'index.html'} for a in active_authors for n in range(2, author_pages_of[a['slug']] + 1)]
     registry['entries'] = merge_registry(previous, registry['entries'])
-    outputs['data/content-registry.json'] = json.dumps(registry, ensure_ascii=False, indent=2) + '\n'
+    outputs['data/content-registry.json'] = registro_contenido.serializar(registry)
     fases.marca('registro')
     fases.cierra()
     return books, outputs
