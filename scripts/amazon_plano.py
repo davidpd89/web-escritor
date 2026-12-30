@@ -25,6 +25,8 @@ DOM = Path(__file__).with_name('amazon_plano_dom.mjs')
 RAIZ = DOM.parents[1]
 OCULTA = getattr(subprocess, 'CREATE_NO_WINDOW', 0)  # sin ventana de consola en Windows
 
+PLAZO = 60  # s por ficha: una página retorcida puede colgar el lector de HTML (avisos de parse5 y domutils)
+
 
 def carpeta_modulos():
     """El package.json con node_modules al lado: el de este árbol, uno por encima o el del checkout principal del repo."""
@@ -70,6 +72,11 @@ class Extractor:
                 self.proceso = subprocess.Popen(['node', str(DOM), str(modulos)], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                                 encoding='utf-8', creationflags=OCULTA)
             self.fichero.write_text(html, encoding='utf-8')
+            vencido = threading.Event()
+            proceso = self.proceso
+            alarma = threading.Timer(PLAZO, lambda: (vencido.set(), proceso.kill()))
+            alarma.daemon = True
+            alarma.start()
             try:
                 self.proceso.stdin.write(json.dumps({'url': url, 'fichero': str(self.fichero)}) + '\n')
                 self.proceso.stdin.flush()
@@ -77,8 +84,12 @@ class Extractor:
             except OSError as exc:
                 self.cerrar()
                 raise OSError(f'Extractor de fichas: {exc!r}') from exc
+            finally:
+                alarma.cancel()
             if not linea:
                 self.cerrar()
+                if vencido.is_set():
+                    raise OSError(f'Extractor de fichas: sin respuesta en {PLAZO} s con {url}')
                 raise OSError('Extractor de fichas: node terminó sin responder')
         datos = json.loads(linea)
         if datos.get('error'):

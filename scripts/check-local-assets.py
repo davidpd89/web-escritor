@@ -17,6 +17,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import html
 import sys
 import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))  # html_eventos al importarse por ruta
 from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
@@ -51,50 +52,52 @@ IGNORED_SCHEMES = {"http", "https", "mailto", "tel", "javascript", "data", "sms"
 
 
 class AssetParser(HTMLParser):
+    # Sin trocear el resto de la página: con 81.000 páginas el control ya no acababa en 1.200 s (30/12/2026).
+    SOLO = ("script", "link", "img", "source")
+
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
-        self.refs: list[tuple[str, str, int]] = []  # (kind, url, line)
+        self.refs: list[tuple[str, str]] = []  # (kind, url)
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         tag = tag.lower()
         data = {k.lower(): (v or "") for k, v in attrs}
-        line = self.getpos()[0]
 
         if tag == "link":
             rel = data.get("rel", "").strip().lower()
             href = data.get("href", "")
             if rel in RELEVANT_LINK_RELS and href:
-                self.refs.append(("link", href, line))
+                self.refs.append(("link", href))
             return
 
         if tag == "script":
             src = data.get("src", "")
             if src:
-                self.refs.append(("script", src, line))
+                self.refs.append(("script", src))
             return
 
         if tag == "img":
             src = data.get("src", "")
             if src:
-                self.refs.append(("img", src, line))
+                self.refs.append(("img", src))
             srcset = data.get("srcset", "")
             if srcset:
                 for entry in srcset.split(","):
                     url = entry.strip().split(" ")[0].strip()
                     if url:
-                        self.refs.append(("img-srcset", url, line))
+                        self.refs.append(("img-srcset", url))
             return
 
         if tag == "source":
             src = data.get("src", "")
             if src:
-                self.refs.append(("source", src, line))
+                self.refs.append(("source", src))
             srcset = data.get("srcset", "")
             if srcset:
                 for entry in srcset.split(","):
                     url = entry.strip().split(" ")[0].strip()
                     if url:
-                        self.refs.append(("source-srcset", url, line))
+                        self.refs.append(("source-srcset", url))
             return
 
 
@@ -137,7 +140,21 @@ def is_noindex(text: str) -> bool:
     return "noindex" in m.group(1).lower()
 
 
-def audit_file(path: Path, root: Path) -> list[str]:
+def line_of(text: str, url: str) -> int:
+    """Primera línea donde aparece la referencia (solo se busca al informar de un fallo)."""
+    at = next((i for i in (text.find(url), text.find(html.escape(url))) if i >= 0), 0)
+    return text.count("\n", 0, at) + 1
+
+
+def is_missing(target: Path, root: Path) -> bool:
+    return not target.is_file() and not cover_store.is_stored(
+        '/' + target.relative_to(root).as_posix() if root in target.parents else '', root)
+
+
+def audit_file(path: Path, root: Path, known: dict[str, bool] | None = None) -> list[str]:
+    """Referencias rotas de una página. `known` guarda, entre páginas, el veredicto de cada ruta desde la raíz: las
+    mismas portadas y guiones se citan en miles de páginas y basta mirar el disco una vez."""
+    known = {} if known is None else known
     try:
         text = path.read_text(encoding="utf-8", errors="replace")
     except OSError:
@@ -151,16 +168,20 @@ def audit_file(path: Path, root: Path) -> list[str]:
     rel = path.relative_to(root).as_posix()
     errors = []
     seen = set()
-    for kind, url, line in parser.refs:
-        if not is_local(url):
-            continue
+    for kind, url in parser.refs:
         key = (url, kind)
         if key in seen:
             continue
         seen.add(key)
-        target = resolve_local(url, path, root)
-        if not target.is_file() and not cover_store.is_stored('/' + target.relative_to(root).as_posix() if root in target.parents else '', root):
-            errors.append(f"{rel}:{line}: missing local {kind} target: {url} -> {target.relative_to(root) if root in target.parents or target == root else target}")
+        absolute = url.startswith("/")
+        missing = known.get(url) if absolute else None
+        if missing is None:
+            missing = is_local(url) and is_missing(resolve_local(url, path, root), root)
+            if absolute:
+                known[url] = missing
+        if missing:
+            target = resolve_local(url, path, root)
+            errors.append(f"{rel}:{line_of(text, url)}: missing local {kind} target: {url} -> {target.relative_to(root) if root in target.parents or target == root else target}")
     return errors
 
 
@@ -237,9 +258,10 @@ def main() -> int:
 
     all_errors: list[str] = []
     scanned = 0
+    known: dict[str, bool] = {}
     for path in find_html_files(root):
         scanned += 1
-        all_errors.extend(audit_file(path, root))
+        all_errors.extend(audit_file(path, root, known))
 
     js_errors = audit_js_imports(root)
     all_errors.extend(js_errors)

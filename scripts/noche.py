@@ -612,7 +612,7 @@ def _huerfana(now, _run, _intento, args) -> int:
         if not huerfano:
             _resumen_job(f'Carga {args.run_muerto}: su apunte ya estaba cerrado; no hay nada que recoger.')
             return 1
-        escribir(libro, f'Noche {dia(now)}: {args.run_muerto} murió sin cerrar' + ('; reintento despachado' if toca else ''),
+        escribir(libro, f'Noche {dia(now)}: {args.run_muerto} murió sin cerrar' + ('; toca reintento' if toca else ''),
                  recoge)
         huerfano, toca, porque = decision['r']
         if not huerfano:  # al rehacerlo, el abrir de la siguiente carga ya lo había cerrado como corte
