@@ -5924,16 +5924,17 @@ def _start_saga_item(data, b, authors):
         if not hits and not numbered:
             return None
         shown = ('<a href="' + url(hits[0]) + '">' + esc(display_title(hits[0]['titulo'])) + '</a>') if hits else esc(first)
-        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»; este es el ' + str(numero) + '.º en el orden de lectura.'
+        sin_ficha = '' if hits else ', aunque todavía no tiene ficha en este catálogo'
+        return '<strong>' + shown + '</strong>', 'Es el primer libro de la saga «' + name + '»' + sin_ficha + '; este es el ' + str(numero) + '.º en el orden de lectura.'
     page = saga_page_of(data, b)
     if page and page['entregas'][0]['numero'] == 1:
         entry = page['entregas'][0]
         name = page['nombre']
         if any(e['id'] == b['id'] for e in entry['ediciones']):
             return '<strong>' + esc(display_title(b['titulo'])) + '</strong>', 'Es el libro 1 de la saga «' + name + '»: puedes empezar por aquí.'
-        first = entry['libro']
+        first, numero = entry['libro'], saga_number_of(page, b)
         return ('<strong><a href="' + url(first) + '">' + esc(display_title(first['titulo'])) + '</a></strong>',
-                'Es el libro 1 de la saga «' + name + '»; este es el libro ' + str(saga_number_of(page, b)) + '.')
+                'Es el libro 1 de la saga «' + name + '»' + ('; este es el libro ' + str(numero) if numero else '') + '.')
     if page:
         return _start_missing_first(data, b, page['nombre'], saga_number_of(page, b), authors)
     if numbered and not amazon_coleccion(data, b):
@@ -5945,7 +5946,7 @@ def _start_missing_first(data, b, name, numero, authors):
     """Entrada de «Por dónde empezar» de un tomo del que consta el número pero cuya lista no trae el libro 1. Si el 1 ya
     tiene ficha (entró después de escribirse el texto del autor) se enlaza; si no, se dice, con su título solo si consta
     en la lista contrastada del autor. None si el 1 solo está en otro idioma o si ese tipo de libro no se lee en orden."""
-    if numero < 2 or not b.get('autores'):
+    if not numero or numero < 2 or not b.get('autores'):
         return None
     clave = orden_sagas.nombre_serie(name)
     obras = author_obras(data, {'nombre': b['autores'][0]})
@@ -7382,7 +7383,9 @@ def amazon_saga_name(b):
 def sagas_de_ficha(data, con_pagina, anchor):
     """Sagas que la ficha ya numera y se quedaban sin página porque Amazon da el nombre de la serie y no el número (28/12: 92,
     con «La asistenta», «Cincuenta sombras» y «Taberna Kamogawa»). Vale si Amazon nombra así dos entregas o si los tres primeros
-    números van seguidos: «Cumbres borrascosas» 1, 2 y 5 son números de colección, no una saga."""
+    números van seguidos: «Cumbres borrascosas» 1, 2 y 5 son números de colección, no una saga.
+    Un libro de la lista del autor cuyo número no consta ocupa su sitio con `numero` None: callar un número no borra la página
+    (29/12/2026: «Shetland», «Nate el Grande» y ocho más se quedaban sin la suya)."""
     ya, vistas, extra = {e['id'] for s in con_pagina for x in s['entregas'] for e in x['ediciones']}, set(), []
     corto = lambda titulo: _saga_name_key(re.split(r'[:(]', titulo)[0])  # noqa: E731
     por_titulo = {}
@@ -7395,17 +7398,20 @@ def sagas_de_ficha(data, con_pagina, anchor):
             continue
         vistas.add(id(entregas))
         numeradas = [(n, ediciones) for n, ediciones in entregas if type(n) is int and n > 0]
+        con_sitio = [(n, ediciones) for n, ediciones in entregas if n is None or type(n) is int and n > 0]  # ya en orden de lectura
         libros = [b for _, ediciones in entregas for b in ediciones]
-        if len(numeradas) < SAGA_MIN_ENTRIES or any(b['id'] in ya or b.get('idioma') != 'es' for b in libros):
+        if not numeradas or len(con_sitio) < SAGA_MIN_ENTRIES or any(b['id'] in ya or b.get('idioma') != 'es' for b in libros):
             continue
         numeros, clave = sorted(n for n, _ in numeradas), orden_sagas.nombre_serie(nombre)
-        nombradas = sum(any(orden_sagas.nombre_serie((b.get('saga_amazon') or {}).get('nombre') or '') == clave for b in ediciones) for _, ediciones in numeradas)
-        if len(set(numeros)) < len(numeros) or numeros[-1] > 4 * len(numeros) or not (nombradas >= 2 or numeros[2] - numeros[0] == 2):
+        nombradas = sum(any(orden_sagas.nombre_serie((b.get('saga_amazon') or {}).get('nombre') or '') == clave for b in ediciones) for _, ediciones in con_sitio)
+        seguidos = len(numeros) >= 3 and numeros[2] - numeros[0] == 2
+        de_lista = len(con_sitio) > len(numeradas)  # sin número solo se entra por la lista contrastada del autor: es una saga
+        if len(set(numeros)) < len(numeros) or numeros[-1] > 4 * len(con_sitio) or not (nombradas >= 2 or seguidos or de_lista):
             continue
         filas = []
-        claves = Counter(corto(ediciones[0]['titulo']) for _, ediciones in numeradas)
+        claves = Counter(corto(ediciones[0]['titulo']) for _, ediciones in con_sitio)
         firman = {a for b in libros for a in b['autores'] if a not in COLLECTIVE_AUTHORS}
-        for n, ediciones in sorted(numeradas, key=lambda x: x[0]):
+        for n, ediciones in con_sitio:
             # La edición que ya se vende no siempre dice el número: «La asistenta» de 2023 frente al bolsillo de 2027, que sí.
             if claves[clave_libro := corto(ediciones[0]['titulo'])] == 1:
                 suyas = {b['id'] for b in ediciones}
@@ -7419,6 +7425,40 @@ def sagas_de_ficha(data, con_pagina, anchor):
     return extra
 
 
+def completa_huecos(data, sagas, anchor):
+    """Pone en la página de su saga los libros del catálogo cuyo número solo consta en la lista contrastada del autor. Sin
+    esto la página decía «no está en el catálogo el libro 4» y la ficha enseñaba ese 4 («Nadie vale más que otro», 29/12/2026).
+    Un número al que aspiran dos obras distintas no se reparte: se queda como hueco."""
+    ya = {e['id'] for s in sagas for x in s['entregas'] for e in x['ediciones']}
+    perfiles = author_records()
+    ficha_de, por_autor = _author_by_name(perfiles), {}
+    for b in published_books(data):
+        if b['id'] not in ya and b.get('idioma') == 'es' and b.get('autores') and not orden_sagas.es_pack(b['titulo']):
+            por_autor.setdefault(b['autores'][0], []).append(b)
+    for s in sagas:
+        if saga_sin_numero(s):  # sale de esa misma lista: ya los trae todos
+            continue
+        clave, tiene, nuevos = orden_sagas.nombre_serie(s['nombre']), {x['numero'] for x in s['entregas']}, {}
+        # Solo los títulos que el autor lista en esta saga: contrastar los textos de todos los autores costaba minutos.
+        listados = {a: {edition_key(x) for t in (AUTHOR_TEXTS.get((ficha_de.get(a) or {}).get('slug')) or {}).get('sagas') or []
+                        if orden_sagas.nombre_serie(t['nombre']) == clave for x in t['libros']} for a in s['autores']}
+        for b in (b for a in s['autores'] if listados[a] for b in por_autor.get(a, ()) if edition_key(b['titulo']) in listados[a]):
+            propia = book_saga(b, perfiles, data)
+            if b['id'] not in ya and propia and orden_sagas.nombre_serie(propia['nombre']) == clave:
+                n = numero_en_saga(data, b, propia)
+                if n and n not in tiene and not coherencia_sagas.contradice(b['titulo'], propia['nombre'], n):
+                    nuevos.setdefault(n, []).append(b)
+        for n, libros in nuevos.items():
+            if len({edition_key(b['titulo']) for b in libros}) > 1:
+                continue
+            ya.update(b['id'] for b in libros)
+            fuera = sorted((b for b in libros if is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '', b['id']), reverse=True)
+            espera = sorted((b for b in libros if not is_released(b, anchor)), key=lambda b: (b.get('fecha_publicacion') or '9999', b['id']))
+            s['entregas'].append({'numero': n, 'libro': (fuera + espera)[0], 'ediciones': fuera + espera})
+        s['entregas'].sort(key=lambda x: x['numero'])
+    return sagas
+
+
 def amazon_sagas(data):
     def todas():
         anchor = ancla_publicados(data)
@@ -7428,6 +7468,7 @@ def amazon_sagas(data):
             if s['slug'] and s['slug'] not in usadas and '[' not in s['nombre']:
                 usadas.add(s['slug'])
                 sagas.append(s)
+        completa_huecos(data, sagas, anchor)
         nombres = Counter(s['nombre'].casefold() for s in sagas)
         for s in sagas:
             s['homonima'] = nombres[s['nombre'].casefold()] > 1
@@ -7455,7 +7496,7 @@ def saga_siguiente(data, b):
     if not page:
         return None
     numero = saga_number_of(page, b)
-    x = next((x for x in page['entregas'] if x['numero'] == numero + 1), None)
+    x = next((x for x in page['entregas'] if numero and x['numero'] == numero + 1), None)
     cifras = [re.search(r'\d+', faq_title(l)) for l in (b, x['libro'])] if x else []
     return None if cifras and all(cifras) and int(cifras[1][0]) != int(cifras[0][0]) + 1 else x
 
@@ -7472,7 +7513,7 @@ def siguiente_pregunta(b, data):
     return detail_question(f'¿Qué libro va después de {faq_title(b)}?',
                            '<p><a href="' + url(libro) + '">' + esc(faq_title(libro)) + '</a>, el libro ' + str(x['numero'])
                            + ' de la saga «' + esc(page['nombre']) + '»' + (', que sale el ' + esc(publication_date_label(libro)) if nuevo else '')
-                           + '. Aquí está el <a href="' + saga_url(page) + '">orden de lectura' + ('' if saga_missing_numbers(page) else ' completo') + '</a>.</p>')
+                           + '. Aquí está el <a href="' + saga_url(page) + '">orden de lectura' + ('' if saga_missing_numbers(page) or saga_sin_numero(page) else ' completo') + '</a>.</p>')
 
 
 def saga_link(data, b):
@@ -7486,8 +7527,15 @@ def saga_link(data, b):
             + ('<br><a href="' + url(x['libro']) + '" data-gc="saga-siguiente">Siguiente: ' + esc(faq_title(x['libro']) if faq_title(x['libro']) != faq_title(b) else f'libro {x["numero"]}') + '</a>' if (x := saga_siguiente(data, b)) else '') + '</p>')
 
 
+def saga_sin_numero(saga):
+    """Entregas que están en la lista del autor y de las que no consta qué número llevan."""
+    return [x for x in saga['entregas'] if x['numero'] is None]
+
+
 def saga_missing_numbers(saga):
-    """Números de la numeración de Amazon, del 1 al último que tenemos, sin entrega en el catálogo."""
+    """Números, del 1 al último que tenemos, sin entrega en el catálogo. Nada si alguna no lleva número: podría ser esa."""
+    if saga_sin_numero(saga):
+        return []
     have = {x['numero'] for x in saga['entregas']}
     return [n for n in range(1, max(have) + 1) if n not in have]
 
@@ -7521,7 +7569,7 @@ def saga_estuches(saga, data):
     """[(estuche, números, formato, céntimos, céntimos sueltos)] de los que dicen qué tomos traen y se pueden comparar: el
     estuche en papel (o en Kindle) con la edición más barata de cada uno de esos tomos. El de más tomos, primero."""
     packs = cached(data, 'estuches', lambda: [b for b in published_books(data) if b.get('idioma') == 'es' and orden_sagas.es_pack(b['titulo'])])
-    tomos = {x['numero']: x for x in saga['entregas']}
+    tomos = {x['numero']: x for x in saga['entregas'] if x['numero']}
     out = []
     for b in packs:
         if not set(b['autores']) & set(saga['autores']):
@@ -7549,6 +7597,8 @@ def saga_suscripcion(saga):
         dentro = saga_incluidas(saga, fmt)
         if len(dentro) == total:
             frases.append(f'Los {total} libros están incluidos en {plan}.')
+        elif None in dentro:
+            frases.append(f'En {plan} {"está 1" if len(dentro) == 1 else f"están {len(dentro)}"} de los {total} libros; el resto se compra aparte.')
         elif dentro:
             frases.append(f'En {plan} {"está el libro" if len(dentro) == 1 else "están los libros"} {_spanish_list([str(n) for n in dentro])}; el resto se compra aparte.')
     return [(f'¿Está {saga["nombre"]} en Kindle+ o en Audible?', ' '.join(frases) + ' Conviene confirmarlo en Amazon, porque el catálogo cambia.')] if frases else []
@@ -7600,22 +7650,25 @@ def render_saga(saga, data, template):
     own_name = name + (by if saga.get('homonima') else '')
     title = title_that_fits(own_name + tail_ for tail_ in (': orden de lectura de la saga', ': orden de lectura', ' en orden'))
     summary = ('Orden de lectura de la saga «' + name + '»' + by + ': ' + str(count) + ' libros en castellano en el catálogo, '
-               'por su número de tomo, con edición, fecha y precio de cada uno.')
+               + ('' if saga_sin_numero(saga) else 'por su número de tomo, ') + 'con edición, fecha y precio de cada uno.')
     meta_summary = saga_meta_description(name, authors, count)
     missing = saga_missing_numbers(saga)
     author_html = _spanish_list(['<a href="' + author_url(profiles[a]) + '">' + esc(a) + '</a>' if a in profiles else esc(a) for a in authors]) if authors else ''
     facts = '<p>La numeración es la que lleva el título y, si no la dice, la de Amazon.'
     if missing:
         facts += ' No están en el catálogo los libros ' + esc(_spanish_list(missing)) + ' de esa numeración.'
+    if saga_sin_numero(saga):
+        facts += ' Los que no llevan número van en el lugar que ocupan en la lista de su autor: ese número no consta.'
     facts += '</p>'
     # «La asistenta», sin la frase de la portada; en un manga todos quedarían en «Boruto» y se deja el título entero.
     repes = Counter(map(faq_title, shown))
     corto = lambda b: faq_title(b) if repes[faq_title(b)] == 1 else display_title(b['titulo'])  # noqa: E731
     first = saga['entregas'][0]
+    numerado = lambda x: f' (libro {x["numero"]})' if x['numero'] else ''  # noqa: E731
     facts += ('<p>Para empezar por el principio: «' + esc(corto(first['libro'])) + '» (libro 1).</p>' if first['numero'] == 1
-              else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(corto(first['libro'])) + '» (libro ' + str(first['numero']) + ').</p>')
+              else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(corto(first['libro'])) + '»' + numerado(first) + '.</p>')
     orden = ''.join('<li><a href="' + url(x['libro']) + '">' + esc(corto(x['libro'])) + '</a> <small>' + esc(' · '.join(v for v in (
-        f'Libro {x["numero"]} de la saga', publication_date_label(x['libro']),
+        f'Libro {x["numero"]} de la saga' if x['numero'] else 'Número sin confirmar', publication_date_label(x['libro']),
         f'{len(x["ediciones"])} ediciones en el catálogo' if len(x['ediciones']) > 1 else '') if v)) + '</small></li>' for x in saga['entregas'])
     faq = [(f'¿Por qué libro se empieza {name}?', f'Por «{corto(first["libro"])}», que es el número {first["numero"]}.')] if first['numero'] == 1 else []
     faq.append((f'¿Cuántos libros tiene {name}?', f'En este catálogo hay {count} en castellano' + (f', numerados hasta el {max(x["numero"] for x in saga["entregas"])}.' if missing else '.')))
@@ -7625,7 +7678,7 @@ def render_saga(saga, data, template):
     pendientes = [x for x in saga['entregas'] if not is_released(x['libro'], anchor) and len(x['ediciones']) == 1
                   and (audit_ratings().get(x['libro']['id']) or (0, 0))[1] < 10]  # con opiniones es una reedición, no «el siguiente»
     if pendientes:
-        faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}» (libro {x["numero"]}): {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
+        faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}»{numerado(x)}: {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
     faq += saga_suscripcion(saga)
     estuches = saga_estuches(saga, data)
     en_estuche = list({x[0]['id']: x[0] for x in estuches}.values())[:4]
@@ -7688,7 +7741,7 @@ def render_sagas_index(sagas, data, template):
         if len(suyas) >= 6:
             filas += fila(slug, 'Sagas de ' + g['nombre'], suyas)
     for ident, titulo, fmt in (('kindle', 'Sagas enteras en Kindle+', 'ebook'), ('audible', 'Sagas enteras para escuchar en Audible', 'audiolibro')):
-        enteras = [s for s in orden if not saga_missing_numbers(s) and len(saga_incluidas(s, fmt)) == len(s['entregas'])]
+        enteras = [s for s in orden if not saga_missing_numbers(s) and not saga_sin_numero(s) and len(saga_incluidas(s, fmt)) == len(s['entregas'])]
         if len(enteras) >= 6:
             filas += fila(ident, titulo, enteras)
     letras = {}

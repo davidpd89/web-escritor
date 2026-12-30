@@ -23,6 +23,9 @@ PARENTESIS = re.compile(r'\(([^()\d]*[^\W\d_][^()\d]*?)[\s,.:;#-]*(\d{1,3})\)')
 # seguido de puntuación. «Los 7 hábitos…» no es una entrega, ni «Electromedicina 5.0» (decimal) ni «(La Palma, 5-7 de
 # mayo)» o «No. 1-[3]» (intervalos).
 TOMO = re.compile(r'^(\D*?[^\W\d_]\D*?)[\s,.:;#-]*\b(\d{1,3})(?![.,]\d)(?!\s*[-–/]\s*\[?\d)(?=\s*(?:$|[:.,;(\[–—-]))')
+# «Rin-ne nº 10/40 (Manga Shonen)»: el tomo 10 de 40. Así titula Planeta sus mangas y cómics (945 fichas el 29/12/2026) y no
+# se leía ninguno. Exige el «nº»: «22/11/63» o «Ley 1/2025» no son tomos. Aquí el nombre sí puede llevar cifras («Eyeshield 21»).
+DE_TANTOS = re.compile(r'^(.*?[^\W\d_].*?)[\s,.:;-]*\bn[º°?]\s*(\d{1,3})/(\d{1,3})(?![\d/])', re.I)
 # Lo que acompaña al número sin ser el nombre de la serie («(Module 3)» de un libro de texto tampoco es una serie).
 ROTULO = re.compile(r'\b(?:libro|tomo|vol|volumen|volume|num|numero|n|no|parte|book|module|modulo|unidad)$')
 # Un número que no es de entrega aunque cierre el paréntesis: edad de una colección editorial («(Tucán +10)»,
@@ -136,8 +139,10 @@ def nombre_saga(amazon, textos=()):
 @functools.lru_cache(maxsize=1 << 17)
 def _dice(titulo):
     """(clave de la serie, número, nombre como está escrito) que dice el título, o None."""
-    for patron in (PARENTESIS, TOMO):
+    for patron in (DE_TANTOS, PARENTESIS, TOMO):
         for m in patron.finditer(titulo):
+            if patron is DE_TANTOS and not 0 < int(m.group(2)) <= int(m.group(3)):
+                continue
             if patron is PARENTESIS and NO_ENTREGA.search(titulo[m.start(1):m.start(2)].lower()):
                 continue
             if nombre := nombre_serie(m.group(1)):
@@ -316,6 +321,27 @@ ABRE_SAGA = re.compile(r'\b(?:primer[ao]? (?:entrega|novela|libro|tomo|volumen|t
 SOLO_CATALOGO = re.compile(r'\b(?:disponible|catalogo|recientes?)\b')
 
 
+def suma_sin_subtitulo(dichos, explicitos, obras, edition_key):
+    """Añade a `explicitos` y a `obras` cada título sin su subtítulo, que es como lo cita la lista del autor.
+
+    «El umbral de la mentira: Los huesos nunca mienten» declara el 2 y la lista dice «El umbral de la mentira»: sin
+    esto el 2 se perdía, se contaba por posición y «El secreto del rey cuervo» salía como el 16 (29/12/2026).
+    `dichos`: [(título, (clave de serie, número) o None)]. No cuenta lo que va delante de los dos puntos si es la
+    propia serie («Los Compas: …») ni si dos libros con números distintos empiezan igual."""
+    series = {dicho[0] for _, dicho in dichos if dicho}
+    numeros = {}
+    for titulo, dicho in dichos:
+        corto = titulo.partition(': ')[0]
+        obra = edition_key(corto) if corto != titulo and nombre_serie(corto) not in series else ''
+        if obra:
+            obras.add(obra)
+            if dicho:
+                numeros.setdefault((obra, dicho[0]), set()).add(dicho[1])
+    for clave, vistos in numeros.items():
+        if len(vistos) == 1:
+            explicitos.setdefault(clave, *vistos)
+
+
 def _declarado(titulo, clave, explicitos, edition_key):
     """El número de este título en la serie `clave`: el que declara el catálogo o el que lleva escrito; None si ninguno."""
     n = explicitos.get((edition_key(titulo), clave))
@@ -327,13 +353,33 @@ def _declarado(titulo, clave, explicitos, edition_key):
 def _desde_el_principio(saga, texto, edition_key):
     """¿Algo confirma que la lista empieza en el primer libro? Que se llame trilogía y sean tres, o que el texto diga que
     su primer título abre la serie."""
-    dichas = re.findall('|'.join(CUENTA_SAGA), _plain(saga['nombre']))
-    if any(CUENTA_SAGA[x] == len(saga['libros']) for x in dichas):
+    if _cuenta_cerrada(saga):
         return True
     primero = edition_key(saga['libros'][0])
     motivos = [_plain(x.get('motivo') or '') for x in (texto or {}).get('por_donde_empezar') or []
                if edition_key(x.get('titulo') or '') == primero]
     return any(ABRE_SAGA.search(m) and not SOLO_CATALOGO.search(m) for m in motivos)
+
+
+ROMANOS = ((10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I'))
+
+
+def _lo_escribe(titulo, numero):
+    """¿El título lleva escrito ese número, en cifras («Yona 45, princesa del amanecer») o en romanos («Libro XXIV»)?
+    Un romano de una sola letra no cuenta: «X» o «V» pueden ser cualquier cosa."""
+    if str(numero) in [x.lstrip('0') for x in re.findall('[0-9]+', titulo)]:
+        return True
+    romano, resto = '', numero
+    for valor, letras in ROMANOS:
+        romano += letras * (resto // valor)
+        resto %= valor
+    return len(romano) > 1 and romano in re.findall('[A-Z]+', titulo)
+
+
+def _cuenta_cerrada(saga):
+    """¿El nombre dice cuántos libros son (trilogía…) y la lista tiene justo esos?"""
+    dichas = re.findall('|'.join(CUENTA_SAGA), _plain(saga['nombre']))
+    return any(CUENTA_SAGA[x] == len(saga['libros']) for x in dichas)
 
 
 def numeros_de_lista(saga, edition_key, explicitos=None, catalogo=(), texto=None):
@@ -344,6 +390,10 @@ def numeros_de_lista(saga, edition_key, explicitos=None, catalogo=(), texto=None
     declarado; lo demás se deduce solo si la cuenta cuadra con lo declarado a su alrededor. Sin nada declarado, la
     posición vale salvo que la lista sea un trozo: todos sus títulos son de nuestro catálogo y nada dice que empiece
     por el primero.
+    Pasado el último número declarado no se sigue contando: las listas acaban en precuelas, novelas cortas y derivados
+    («Holly», spin-off, salía como el 4 de «Belladonna»). Medido el 29/12/2026 contra lo declarado: entre dos números
+    fallan 2 de 3.744; a varios pasos del último, 35 de 132. Ahí solo vale si el propio título lleva ese número o si la
+    serie se llama trilogía y la lista tiene los tres.
     `explicitos`: {(clave de edición, clave de serie): número}; `catalogo`: claves de edición de los libros del autor."""
     libros, clave = saga['libros'], nombre_serie(saga['nombre'])
     dados = [_declarado(x, clave, explicitos or {}, edition_key) for x in libros]
@@ -360,7 +410,8 @@ def numeros_de_lista(saga, edition_key, explicitos=None, catalogo=(), texto=None
         if antes is None:
             vale = dados[despues] == despues + 1
         elif despues is None:
-            vale = dados[antes] == antes + 1
+            vale = (_lo_escribe(libros[i], dados[antes] + i - antes)
+                    or dados[antes] == antes + 1 and _cuenta_cerrada(saga))
         else:
             vale = dados[despues] - dados[antes] == despues - antes
         if vale:
@@ -402,7 +453,7 @@ def con_nombre(libros, autores, textos, b=None):
     slug_de = {}
     for a in autores:
         slug_de.setdefault(a['nombre'], a.get('slug'))
-    candidatos, explicitos, sub, catalogo_de, numero_de = [], {}, subseries(libros), {}, {}
+    candidatos, explicitos, sub, catalogo_de, numero_de, dichos = [], {}, subseries(libros), {}, {}, {}
     for libro in libros:
         if (libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS
                 or es_pack(libro['titulo'])):
@@ -412,6 +463,12 @@ def con_nombre(libros, autores, textos, b=None):
         catalogo_de.setdefault(autor, set()).add(obra)
         if dicho:
             explicitos.setdefault(autor, {}).setdefault((obra, dicho[0]), dicho[1])
+        dichos.setdefault(autor, []).append((libro['titulo'], dicho))
+    for autor, obra, _, libro in candidatos:  # el título, cuando Amazon habla de otra serie: «The Defender (Dioses del juego, 2)»
+        if escrito := del_titulo(libro['titulo']):
+            explicitos.setdefault(autor, {}).setdefault((obra, escrito[0]), escrito[1])
+    for autor, suyos in dichos.items():
+        suma_sin_subtitulo(suyos, explicitos.setdefault(autor, {}), catalogo_de[autor], b.edition_key)
     grupos, sueltos, claves_texto, nombres = {}, {}, {}, {}
     for autor, obra, explicito, libro in candidatos:
         dicho, del_texto = None, ''
