@@ -1,4 +1,4 @@
-# La otra solapa: entrevistas
+# La voz del libro: entrevistas
 
 Sección de entrevistas por correo. Listado en `/recomendaciones/entrevistas/`, cada una en `/recomendaciones/entrevistas/<slug>/`.
 Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): `/recomendaciones/entrevistas/ejemplo/`.
@@ -16,7 +16,7 @@ Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): 
 
 Asunto: Re: Entrevista
 
-> ¡Hola, [nombre]! Qué alegría que te animes. Mi sección se llama «La otra solapa»: la solapa del libro cuenta lo oficial y aquí quiero contar lo demás.
+> ¡Hola, [nombre]! Qué alegría que te animes. Mi sección se llama «La voz del libro»: conversaciones con quienes escriben, traducen, ilustran y narran.
 > Contesta con tus palabras y sáltate lo que no encaje contigo. Así quedará: https://davidportodiaz.com/recomendaciones/entrevistas/ejemplo/
 >
 > **Una frase que te defina** (15 palabras como máximo).

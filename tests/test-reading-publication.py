@@ -16,7 +16,7 @@ for path in ['data/reading-catalogue.json', 'recomendaciones/libros/obra-9780140
              'recomendaciones/autores/autora/index.html', 'assets/reading-covers/isbn-9780140328721-320.webp',
              'editoriales/salamandra/index.html', 'pagefind/fragment/es_test.pf_fragment',
              'data/reading-publishers.json', 'recomendaciones/editoriales/debate/index.html',
-             'recomendaciones/autores/index.html', 'recomendaciones/editoriales/index.html', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/llms.txt',
+             'recomendaciones/autores/index.html', 'recomendaciones/entrevistas/index.html', 'recomendaciones/entrevistas/ejemplo/index.html', 'recomendaciones/editoriales/index.html', 'recomendaciones/proximos-lanzamientos.ics', 'recomendaciones/llms.txt',
              'assets/page-order.generated.js', 'recomendaciones/pagina/2/index.html',
              'assets/reading-covers/isbn-9781021169068-v06df4a22.webp', 'assets/reading-covers/isbn-9781021169068-v06df4a22-320.webp']:
     assert m.allowed_path(path), path
