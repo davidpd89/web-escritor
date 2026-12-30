@@ -98,14 +98,65 @@ class PorDondeEmpezarTest(unittest.TestCase):
         orilla = ficha(2, 'La orilla')
         self.assertEqual(self.block([orilla], orilla), '')  # ni el primero en el catálogo ni número de Amazon
         confirmed = ficha(3, 'La orilla', saga=('Trilogía del río', 2))
-        self.assertIn('Es el primer libro de la saga «Trilogía del río»; este es el 2.º en el orden de lectura.', self.block([confirmed], confirmed))
+        # «Las fuerzas contrarias» (29/12/2026): nombraba el primero de la saga sin decir que no tiene ficha
+        self.assertIn('Es el primer libro de la saga «Trilogía del río», aunque todavía no tiene ficha en este catálogo; este es el 2.º en el orden de lectura.',
+                      self.block([confirmed], confirmed))
         rio = ficha(1, 'El río')
         html = self.block([rio, orilla], orilla)
+        self.assertIn('Es el primer libro de la saga «Trilogía del río»; este es el 2.º en el orden de lectura.', html)
         self.assertIn('href="' + builder.url(rio) + '"', html)
         self.assertIn('puedes empezar por aquí', self.block([rio, orilla], rio))
         self.assertEqual(self.block([rio], rio), '')  # sin otro tomo en el catálogo ni número de Amazon
         disagree = ficha(4, 'La orilla', saga=('Trilogía del río', 3))
         self.assertEqual(self.block([rio, disagree], disagree), '')
+
+    def sagas(self, books, libros):
+        builder.AUTHOR_TEXTS['autora-sintetica'] = {'sagas': [{'nombre': 'El faro', 'libros': libros}]}
+        data = {'libros': books, 'libro_categorias': [], 'categorias': []}
+        with mock.patch.object(builder, 'HOY', HOY), mock.patch.object(builder, 'author_records', lambda root=None: [AUTORA]):
+            return {s['nombre']: [(x['numero'], [e['id'] for e in x['ediciones']]) for x in s['entregas']] for s in builder.amazon_sagas(data)}
+
+    def test_la_pagina_de_la_saga_no_niega_un_libro_que_la_ficha_numera(self):
+        # «Nadie vale más que otro» (Bevilacqua, 4): Amazon no le pone número y la página decía que el 4 no está en el catálogo
+        faro = [ficha(n, f'El faro {n}', saga=('El faro', n)) for n in (1, 2, 4)]
+        lista = ['El faro 1', 'El faro 2', 'La niebla', 'El faro 4']
+        niebla, bolsillo = ficha(5, 'La niebla'), ficha(6, 'La niebla (Bolsillo)', fecha_publicacion='2021-03-01')
+        entregas = dict(self.sagas([*faro, niebla, bolsillo], lista)['El faro'])
+        self.assertEqual(sorted(entregas), [1, 2, 3, 4])
+        self.assertEqual(entregas[3], [bolsillo['id'], niebla['id']])  # sus ediciones, juntas y la última delante
+
+    def test_callar_un_numero_no_borra_la_pagina(self):
+        # «Shetland» o «Nate el Grande»: el número de los últimos era supuesto; al callarlo se quedaban con dos y sin página
+        faro = [ficha(1, 'La llegada', saga=('El faro', 1)), ficha(2, 'La tormenta', saga=('El faro', 2))]
+        libros = [*faro, ficha(3, 'La niebla'), ficha(4, 'La marea')]
+        lista = ['La llegada', 'La tormenta', 'La niebla', 'La marea']
+        self.assertEqual(self.sagas(libros, lista)['El faro'], [(1, [libros[0]['id']]), (2, [libros[1]['id']]), (None, [libros[2]['id']]), (None, [libros[3]['id']])])
+        data = {'libros': libros, 'libro_categorias': [], 'categorias': []}
+        with mock.patch.object(builder, 'HOY', HOY), mock.patch.object(builder, 'author_records', lambda root=None: [AUTORA]), \
+                mock.patch.object(builder, 'audit_ratings', lambda root=None: {}):
+            saga = builder.amazon_sagas(data)[0]
+            pagina = builder.render_saga(saga, data, TEMPLATE)
+            fichas = ' '.join(builder.render_book(data, b, TEMPLATE) for b in libros)
+        self.assertEqual(pagina.count('Número sin confirmar'), 2)
+        self.assertIn('ese número no consta', pagina)
+        for html in (pagina, fichas):
+            self.assertNotRegex(html, r'[Ll]ibro None|número None|[Ll]ibro [34] de la saga')
+        self.assertNotIn('No están en el catálogo los libros', pagina)
+        self.assertNotIn('por su número de tomo', pagina)
+        self.assertNotIn('orden de lectura completo', fichas)
+
+    def test_una_lista_sin_ningun_numero_declarado_no_gana_pagina(self):
+        libros = [ficha(n, t) for n, t in enumerate(('La llegada', 'La tormenta', 'La niebla'), 1)]
+        self.assertEqual(self.sagas(libros, [b['titulo'] for b in libros]), {})
+
+    def test_un_hueco_no_se_rellena_sin_numero_seguro(self):
+        faro = [ficha(n, f'El faro {n}', saga=('El faro', n)) for n in (1, 2, 5)]
+        lista = ['El faro 1', 'El faro 2', 'La niebla', 'El faro 5']  # la niebla puede ser el 3 o el 4
+        self.assertEqual([n for n, _ in self.sagas([*faro, ficha(6, 'La niebla')], lista)['El faro']], [1, 2, 5])
+        seguro = ['El faro 1', 'El faro 2', 'La niebla', 'La marea', 'El faro 5']
+        ingles = ficha(7, 'La marea', idioma='en')
+        ajeno = ficha(8, 'La niebla', autores=('Otra Persona',))
+        self.assertEqual([n for n, _ in self.sagas([*faro, ingles, ajeno], seguro)['El faro']], [1, 2, 5])
 
     def test_block_in_the_questions_at_the_end(self):
         books = [ficha(1, 'El faro 1', saga=('El faro', 1)), ficha(2, 'El faro 2', saga=('El faro', 2)), ficha(3, 'El faro 3', saga=('El faro', 3))]

@@ -38,6 +38,36 @@ class NombreYNumero(unittest.TestCase):
                                          libro('La jefa (La asistenta 3)'), **{'autora-uno': texto})
         self.assertEqual((nombre, [n for n, _ in entregas]), ('La asistenta', [1, 2, None, 3]))
 
+    def test_tras_el_ultimo_declarado_no_se_sigue_contando(self):
+        """Las listas acaban en derivados y novelas cortas: «Holly», spin-off, salía como el 4 de «Belladonna»."""
+        def numeros(nombre, dados, libros):
+            clave = orden_sagas.nombre_serie(nombre)
+            return orden_sagas.numeros_de_lista({'nombre': nombre, 'libros': libros}, str.casefold,
+                                                {(t.casefold(), clave): n for t, n in dados.items()})
+        self.assertEqual(numeros('Belladonna', {'Belladonna': 1, 'Foxglove': 2, 'Wisteria': 3}, ['Belladonna', 'Foxglove', 'Wisteria', 'Holly']), [1, 2, 3, None])
+        self.assertEqual(numeros('Belladonna', {'Belladonna': 1, 'Wisteria': 3}, ['Belladonna', 'Foxglove', 'Wisteria']), [1, 2, 3])
+        # El propio título lo confirma, en cifras o en romanos.
+        self.assertEqual(numeros('Yona', {'Alba': 1}, ['Alba', 'Yona 02, princesa del amanecer', 'Los reinos: parte III', 'Un epílogo']), [1, 2, 3, None])
+        # Una trilogía con sus tres libros no tiene derivados; con cuatro, alguno sobra.
+        self.assertEqual(numeros('Trilogía irlandesa', {'Uno': 1, 'Dos': 2}, ['Uno', 'Dos', 'Tres']), [1, 2, 3])
+        self.assertEqual(numeros('Trilogía irlandesa', {'Uno': 1, 'Dos': 2}, ['Uno', 'Dos', 'Tres', 'Cuatro']), [1, 2, None, None])
+
+    def test_el_subtitulo_no_pierde_el_numero_declarado(self):
+        dichos = [('El umbral: Los huesos nunca mienten', ('ruth', 2)), ('Una tumba: Algunos secretos', ('ruth', 3)),
+                  ('Ruth: La primera', ('ruth', 7)), ('Mapa: del norte', ('ruth', 8)), ('Mapa: del sur', ('ruth', 9)), ('El rey: Otro caso', None)]
+        explicitos, obras = {}, set()
+        orden_sagas.suma_sin_subtitulo(dichos, explicitos, obras, str.casefold)
+        self.assertEqual(explicitos, {('el umbral', 'ruth'): 2, ('una tumba', 'ruth'): 3})
+        self.assertIn('el rey', obras)
+        lista = {'nombre': 'Ruth', 'libros': ['The Marsh', 'The Stone', 'El umbral', 'Una tumba', 'El rey']}
+        self.assertEqual(orden_sagas.numeros_de_lista(lista, str.casefold, explicitos, obras), [None, None, 2, 3, None])
+
+    def test_el_titulo_cuenta_aunque_amazon_nombre_otra_serie(self):
+        texto = {'autora-uno': {'sagas': [{'nombre': 'Dioses', 'libros': ['The Striker', 'The Defender', 'The Keeper']}]}}
+        ajena = {'saga_amazon': {'nombre': 'Romance deportivo', 'numero': 7}}
+        salida = self.saga(libro('The Striker (Dioses, 1)', **ajena), libro('The Defender (Dioses, 2)', **ajena), libro('The Keeper'), **texto)
+        self.assertEqual([[n for n, _ in entregas] for nombre, entregas in salida if nombre == 'Dioses'], [[1, 2, None]])
+
     def test_sin_libros_del_principio_no_se_renumera(self):
         texto = {'autora-uno': {'sagas': [{'nombre': 'La casa', 'libros': ['La casa', 'El secreto', 'Vigila']}]}}
 
@@ -79,6 +109,15 @@ class EntregaDelTitulo(unittest.TestCase):
                        'ELECTROMEDICINA 5.0: Del mantenimiento al conocimiento',
                        'IV Congreso Internacional (Santa Cruz de La Palma, 5-7 de noviembre)',
                        'Libro De Lectura No. 1-[3], Volume 2', 'Eureka Math Grade 1 Learn Workbook #4 (Module 6)'):
+            with self.subTest(titulo):
+                self.assertIsNone(orden_sagas.del_titulo(titulo))
+
+    def test_tomo_de_un_total(self):
+        """Planeta titula «nº 10/40»: no se leía en ninguna de sus 945 fichas."""
+        for titulo, esperado in {'Rin-ne nº 10/40 (Manga Shonen)': ('rin ne', 10), 'Eyeshield 21 nº 04/15': ('eyeshield 21', 4)}.items():
+            with self.subTest(titulo):
+                self.assertEqual(orden_sagas.del_titulo(titulo), esperado)
+        for titulo in ('22/11/63', 'Ley 1/2025', 'Ley nº 1/2025', 'Ranma 1/2', 'Serie nº 9/3', 'Agenda nº 1/2/27'):
             with self.subTest(titulo):
                 self.assertIsNone(orden_sagas.del_titulo(titulo))
 
