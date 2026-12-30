@@ -72,6 +72,8 @@ MAX_REGLAS_DINAMICAS = 100   # ídem, con comodín o marcador (`*`, `:slug`)
 # - `Speculation-Rules`: el navegador pide la página de un enlace al ir a tocarlo (Chrome y Edge; los demás lo ignoran).
 #   Por cabecera vale para todo el sitio sin tocar el HTML ni la CSP. Servir assets no gasta cupo.
 # - `/*` va la última y una sola vez: `repartir` le añade noindex, y un segundo bloque `/*` borra el primero (wrangler dev, 25/12).
+# - La CSP completa va en el <meta> de cada página (lleva la huella de sus scripts). `frame-ancestors` no vale en un <meta>:
+#   va aquí y el navegador aplica las dos (30/12). Si la web llega a usar cámara, micrófono o ubicación, se abre en Permissions-Policy.
 # - Texto sin `charset` se lee como ISO-8859-1 en muchos clientes: llms.txt salía «David Porto DÃ­az».
 JS_CON_VERSION = ('/script.js', *(f'/assets/{n}.js' for n in (
     'reading-catalogue', 'v1-shell', 'v1-editorial', 'v1-editorial-interior-v4', 'v1-portal', 'guia-web', 'newsletter-general',
@@ -110,6 +112,10 @@ CABECERAS_SITIO = ''.join(f'''
 /*
   Strict-Transport-Security: max-age=31556952
   X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Content-Security-Policy: frame-ancestors 'self'
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Speculation-Rules: "{REGLAS_PRECARGA}"
 '''
 CABECERA_REDIRECTS = '# Generado por scripts/reparto_workers.py: canonicas /x (rutas_publicas), /x.html -> /x 301 y generos retirados.\n'
