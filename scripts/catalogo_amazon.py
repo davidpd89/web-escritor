@@ -654,22 +654,27 @@ def dia_valido(value):
 
 
 def seed_order(queue, isbns, day):
-    """Primero las que tienen fecha, de la más cercana a hoy a la más lejana (en empate, la futura: es la que
-    aún se puede anunciar); después las del sitemap, las altas más recientes primero."""
+    """Orden de entrada (David, 29/12): primero lo presente y lo futuro, de lo más cercano a hoy a lo más lejano (en
+    empate, lo futuro: es lo que aún se puede anunciar); después el fondo, por escalón (más vendidos, autores de
+    novedades, autores con ficha y el resto). Un libro que salió hace más de FRESH_BACK días es fondo aunque se
+    sepa su fecha: antes, uno de 1990 con fecha pasaba delante de lo más vendido de la semana sin ella."""
     today = date.fromisoformat(day)
-    dated, undated = [], []
+    fresh, backlog = [], []
     for isbn in isbns:
+        row = queue[isbn]
         try:
-            gap = (date.fromisoformat(queue[isbn]['fecha']) - today).days
+            gap = (date.fromisoformat(row['fecha']) - today).days
         except (KeyError, TypeError, ValueError):
-            undated.append((queue[isbn].get('primera', ''), isbn))
-            continue
-        dated.append((abs(gap), gap < 0, isbn))
-    # Sin fecha: primero por escalón guardado al encolar (0 autor de novedades, 1 autor con ficha; las demás, sin escalón,
-    # detrás), así el orden no depende de qué noche entró; dentro del escalón, las altas más recientes primero.
-    recent = sorted(undated, reverse=True)
-    recent.sort(key=lambda row: queue[row[1]].get('escalon', 9))
-    return [isbn for *_, isbn in sorted(dated)] + [isbn for _, isbn in recent]
+            gap = None
+        if gap is not None and gap >= -FRESH_BACK:
+            fresh.append((abs(gap), gap < 0, isbn))
+        else:
+            backlog.append((row.get('primera', ''), isbn, gap))
+    # Dentro del escalón (guardado al encolar, así el orden no depende de qué noche entró): los de fecha conocida, del
+    # más reciente al más viejo, y luego los que no la tienen, las altas más recientes primero.
+    backlog.sort(reverse=True)
+    backlog.sort(key=lambda b: (queue[b[1]].get('escalon', 9), b[2] is None, -(b[2] or 0)))
+    return [isbn for *_, isbn in sorted(fresh)] + [isbn for _, isbn, _ in backlog]
 
 
 ILEGIBLE = object()   # marca de una línea JSONL que no se pudo decodificar ni leer
