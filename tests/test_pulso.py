@@ -454,6 +454,26 @@ class Workflows(unittest.TestCase):
             raise RuntimeError('HTTP 404')
         self.assertFalse(pulso.chequear_workflow(c, T, lambda *_: None, creado=sin_fecha)[0])
 
+    def test_workflow_pausado_a_mano_no_avisa(self):
+        # 30/12: carga pausada a mano el 29/12; el pulso avisaba «último éxito hace 30 h» sin nada que hacer.
+        c = {'workflow': 'reading-catalogue-sync.yml', 'max_horas': 30}
+        viejo = lambda *_: T - dt.timedelta(hours=37)  # noqa: E731
+        bien, texto = pulso.chequear_workflow(c, T, viejo, pausa=lambda *_: True)
+        self.assertTrue(bien)
+        self.assertIn('pausado a mano', texto)
+        self.assertFalse(pulso.chequear_workflow(c, T, viejo, pausa=lambda *_: False)[0])
+
+    def test_workflow_pausado_solo_cuenta_disabled_manually(self):
+        estados = {'disabled_manually': True, 'disabled_inactivity': False, 'active': False}
+        for estado, esperado in estados.items():
+            with unittest.mock.patch.object(pulso, '_gh', return_value=estado + '\n'):
+                self.assertIs(pulso.workflow_pausado('x.yml', 'a/b'), esperado, estado)
+
+        def caido(*_):
+            raise RuntimeError('HTTP 502')
+        with unittest.mock.patch.object(pulso, '_gh', caido):
+            self.assertFalse(pulso.workflow_pausado('x.yml', 'a/b'))
+
     def test_envio_diario_avisa_si_pasada_la_hora_no_hay_exito_hoy(self):
         """Con desde_hora, sin éxito hoy en Madrid y pasada la hora, el pulso avisa."""
         c = {'workflow': 'tg.yml', 'max_horas': 30, 'desde_hora': 13}
