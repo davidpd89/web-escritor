@@ -115,7 +115,8 @@ def join_button(platform: str, name: str, invite: str, label: str = "") -> str:
             f'target="_blank" rel="noopener noreferrer">{ICONS[platform]}<span>{esc(label)}</span></a>')
 
 
-def render_group(group: dict, platform_name: str) -> str:
+def render_group(group: dict, platform_name: str, nivel: int = 4) -> str:
+    """`nivel`: el del encabezado de la tarjeta; 3 cuando la plataforma no agrupa sus canales bajo un h3."""
     status = group["status"]
     invite = group.get("invite", "")
     if invite:
@@ -130,7 +131,7 @@ def render_group(group: dict, platform_name: str) -> str:
         action += join_button("discord", "Discord", group["discord_invite"], "Mismo canal en Discord")
     return (
         f'<li class="community-card" id="{esc(group["id"])}" data-status="{status}">'
-        f'<div class="community-card__head">{avatar(group)}<h4>{esc(group["name"])}</h4>'
+        f'<div class="community-card__head">{avatar(group)}<h{nivel}>{esc(group["name"])}</h{nivel}>'
         f'<span class="community-badge community-badge--{status}">{STATUS_LABEL[status]}</span></div>'
         f'<p>{esc(group["description"])}</p>'
         f'<p class="community-card__cadence">{esc(group["cadence"])}</p>'
@@ -177,7 +178,7 @@ def render_telegram(config: dict) -> str:
 
 def render_whatsapp(config: dict) -> str:
     platform = config["platforms"]["whatsapp"]
-    cards = "".join(render_group(g, platform["name"]) for g in config["groups"] if g["platform"] == "whatsapp")
+    cards = "".join(render_group(g, platform["name"], nivel=3) for g in config["groups"] if g["platform"] == "whatsapp")
     return (
         '<section class="community-platform community-platform--whatsapp" id="whatsapp" aria-labelledby="whatsapp-title">'
         '<h2 id="whatsapp-title">Canales de WhatsApp</h2>'
@@ -274,7 +275,7 @@ def render(config: dict) -> str:
   <link rel="stylesheet" href="/assets/v1-base.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-shell.css?v=23" />
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
-  <link rel="stylesheet" href="/assets/v1-community.css?v=4" />
+  <link rel="stylesheet" href="/assets/v1-community.css?v=5" />
   <script type="application/ld+json">
   {json_ld(config)}
   </script>
