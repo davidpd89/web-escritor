@@ -35,12 +35,14 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import oficios_libro  # noqa: E402
 from rutas_publicas import CON_EXTENSION  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 PLAN = ROOT / 'config' / 'workers-reparto.json'
 RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
 AUTORES_RETIRADOS = ROOT / 'data' / 'reading-author-retirements.json'
+REGISTRO = ROOT / 'data' / 'content-registry.json'  # las fichas que dejaron de publicarse siguen como «deprecated»
 SELLOS = ROOT / 'data' / 'reading-publishers.json'  # su lista `retiradas`: fichas de sello unidas a otra
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
@@ -210,6 +212,20 @@ def reglas_retiradas(todos, retiradas, seccion):
         else:
             destino = indice
         reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
+    return reglas
+
+
+def reglas_oficios(todos, registro=None):
+    """301 de quien traduce, ilustra, narra o actúa y perdió su página: a la de su nombre completo si ahora está ahí
+    («Kirsti Baggethun» → «Kirsti Baggethun Kristensen»), y si no, a la lista de su oficio."""
+    if registro is None:
+        registro = json.loads(REGISTRO.read_text(encoding='utf-8'))['entries']
+    reglas = []
+    for seccion, o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.items():
+        vivas = ['/' + rel.removesuffix('index.html') for rel in todos if rel.startswith(o['base'].lstrip('/')) and rel.endswith('/index.html')]
+        retiradas = [{'url': e['url'], 'sustituidaPor': [v for v in vivas if v.startswith(e['url'].rstrip('/') + '-')]}
+                     for e in registro if e.get('status') == 'deprecated' and e['url'].startswith(o['base'])]
+        reglas += reglas_retiradas(todos, retiradas, seccion)
     return reglas
 
 
@@ -441,7 +457,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     if out.exists():
         shutil.rmtree(out)
     todos = {r for rs in asignacion.values() for r in rs}
-    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos), plan)
+    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos) + reglas_oficios(todos), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
