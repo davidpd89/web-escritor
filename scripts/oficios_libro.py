@@ -7,6 +7,7 @@ páginas las pinta scripts/build-reading-catalogue.py.
 import re
 import unicodedata
 from collections import Counter
+from functools import lru_cache
 
 MIN_OBRAS = 3  # con menos, una búsqueda ya da las fichas de sus libros: sería una página vacía
 
@@ -21,12 +22,13 @@ OFICIOS = {
 NO_PERSONA = re.compile(
     r'\b(?:s\.? ?l\.?(?: ?u\.?)?|s\.? ?a\.?|s\.? ?c\.? ?p\.?|inc|ltd|llc|gmbh|serveis|servicios|services|ling[uü][ií]stics?|traducci(?:on|ón)(?:es)?|traductors?|'
     r'translations?|studios?|estudio|editorial|ediciones|editors?|books|libros|publishing|press|grupo|group|equipo|team|colectivo|asociaci[oó]n|'
-    r'universidad|instituto|fundaci[oó]n|varios|varias|various|staff|full cast|elenco|an[oó]nimo|desconocido|virtual voice|voz virtual|ai|ia|dk|a\.a\.v\.v|aa\.? ?vv|vv\.? ?aa)\b', re.I)
+    r'universidad|instituto|fundaci[oó]n|varios|varias|various|staff|full cast|elenco|an[oó]nimo|desconocido|virtual voice|voz virtual|www|ai|ia|dk|a\.a\.v\.v|aa\.? ?vv|vv\.? ?aa)\b', re.I)
 
 
 PARTICULAS = {'de', 'del', 'la', 'las', 'los', 'y', 'i', 'da', 'dos'}
 
 
+@lru_cache(maxsize=None)
 def llave(nombre):
     """El nombre sin tildes ni la «i» o la «y» entre apellidos: «Albert Vitó i Godina» es «Albert Vitó Godina»."""
     llano = re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', nombre).encode('ascii', 'ignore').decode().lower()).strip('-')
@@ -48,15 +50,38 @@ def es_persona(nombre):
     return len(nombre.split()) >= 2 and len(nombre) <= 60 and not re.search(r'\d|[|/@&+,;]', nombre) and not NO_PERSONA.search(nombre)
 
 
-def _formas(por_llave):
+def homonimos_esperados(books):
+    """Función {llave: cuántas personas cabe esperar que se llamen así}, según lo corrientes que son su nombre de pila y su
+    apellido entre toda la gente del catálogo: «Kirsti Baggethun», ninguna más; «Ana Isabel Sánchez», varias."""
+    gente = {llave(n) for b in books for campo in ('autores', *(o['campo'] for o in OFICIOS.values())) for n in nombres_de(b, campo) if es_persona(n)}
+    pila, apellidos = Counter(), Counter()
+    for k in gente:
+        nombre, *resto = k.split('-')
+        pila[nombre] += 1
+        apellidos.update(set(resto))
+    return lambda k: pila[k.split('-')[0]] * apellidos[k.split('-')[-1]] / max(len(gente), 1)
+
+
+# Medido el 30/12/2026 con las 409 parejas de forma corta y larga sin autor en común. Con un sello en común se admite un
+# nombre algo más corriente.
+HOMONIMO_IMPROBABLE, HOMONIMO_IMPROBABLE_MISMO_SELLO = 0.1, 0.5
+
+
+def _formas(por_llave, homonimos):
     """{llave: llave principal}. «Cristina Macía» es «Cristina Macía Orio» si es la única que empieza igual y comparten autor
-    traducido; con dos candidatas no se decide."""
-    alias = {}
-    for corta in por_llave:
-        if corta.count('-') < 1:
+    traducido o el nombre es tan poco corriente que no cabe esperar a otra persona; con dos candidatas no se decide."""
+    alias, por_inicio = {}, {}
+    for k in por_llave:
+        partes = k.split('-')
+        for i in range(2, len(partes)):
+            por_inicio.setdefault('-'.join(partes[:i]), []).append(k)
+    for corta, p in por_llave.items():
+        largas = por_inicio.get(corta, ())
+        if len(largas) != 1:
             continue
-        largas = [k for k in por_llave if k.startswith(corta + '-')]
-        if len(largas) == 1 and por_llave[corta]['autores'] & por_llave[largas[0]]['autores']:
+        larga = por_llave[largas[0]]
+        tope = HOMONIMO_IMPROBABLE_MISMO_SELLO if p['sellos'] & larga['sellos'] else HOMONIMO_IMPROBABLE
+        if p['autores'] & larga['autores'] or homonimos(corta) <= tope:
             alias[corta] = largas[0]
     return alias
 
@@ -77,11 +102,12 @@ def personas(books, oficio, obra, cuenta=None):
             # Quien firma el libro y además lo ilustra o lo lee ya tiene su página de autor.
             if not es_persona(nombre) or nombre in b['autores']:
                 continue
-            p = por_llave.setdefault(llave(nombre), {'nombres': Counter(), 'libros': {}, 'autores': set()})
+            p = por_llave.setdefault(llave(nombre), {'nombres': Counter(), 'libros': {}, 'autores': set(), 'sellos': set()})
             p['nombres'][nombre] += 1
             p['libros'][b['id']] = b
             p['autores'] |= set(b['autores'])
-    for corta, larga in _formas(por_llave).items():
+            p['sellos'] |= {b['editorial']} if b.get('editorial') else set()
+    for corta, larga in _formas(por_llave, homonimos_esperados(books)).items():
         if corta in por_llave and larga in por_llave:
             sale = por_llave.pop(corta)
             por_llave[larga]['libros'].update(sale['libros'])

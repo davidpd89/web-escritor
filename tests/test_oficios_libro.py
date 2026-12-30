@@ -37,6 +37,14 @@ class OficiosLibro(unittest.TestCase):
         otra = personas(base + [libro(9, autor='Otra Persona', traductores=['Cristina Macía'])])
         self.assertEqual(otra[0]['obras'], 3)
 
+    def test_un_nombre_poco_corriente_es_la_misma_persona_y_uno_corriente_no(self):
+        """«Kirsti Baggethun» y «Kirsti Baggethun Kristensen» tenían dos páginas; «Ana Sánchez» pueden ser varias personas (30/12)."""
+        nombres, apellidos = ('Ana', 'Luis', 'Eva', 'Juan', 'Rosa'), ('Sánchez', 'Gil', 'Ruiz', 'Mora', 'Sanz', 'Vega')
+        relleno = [libro(f'r{n}{a}{b}', autor=f'{n} {a} {b}') for n in nombres for a in apellidos for b in apellidos if a != b]
+        for corto, largo, paginas in (('Kirsti Baggethun', 'Kirsti Baggethun Kristensen', 1), ('Ana Sánchez', 'Ana Sánchez Ibarra', 2)):
+            libros = [libro(i, autor=f'Autora{i} Una', traductores=[corto]) for i in 'abc'] + [libro(i, autor=f'Autora{i} Otra', traductores=[largo]) for i in 'def']
+            self.assertEqual(len(personas(relleno + libros)), paginas, corto)
+
     def test_dos_personas_en_un_mismo_nombre_se_separan(self):
         self.assertEqual(of.nombres_de({'traductores': ['Bente Teigen y Mónica Sainz', 'José Ortega y Gasset', 'Fabio Ferreras;María Pagés;']}, 'traductores'),
                          ['Bente Teigen', 'Mónica Sainz', 'José Ortega y Gasset', 'Fabio Ferreras', 'María Pagés'])

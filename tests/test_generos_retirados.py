@@ -165,6 +165,17 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertNotIn(base + 'viva/', reglas)
         self.assertEqual(rw.reglas_sellos([], retiradas), [])
 
+    def test_quien_traduce_va_a_la_pagina_de_su_nombre_completo(self):
+        """La página del nombre corto se junta con la del completo y daría 404; sin heredera, va a la lista (30/12)."""
+        base = 'recomendaciones/traductores/'
+        todos = [base + 'index.html', base + 'kirsti-baggethun-kristensen/index.html', base + 'ana-ruiz/index.html']
+        registro = [{'url': f'/{base}{s}/', 'status': e} for s, e in
+                    (('kirsti-baggethun', 'deprecated'), ('alberto-ciria', 'deprecated'), ('ana-ruiz', 'deprecated'), ('otra-viva', 'live'))]
+        reglas = tabla(rw.reglas_oficios(todos, registro))
+        self.assertEqual(reglas[f'/{base}kirsti-baggethun/'], f'/{base}kirsti-baggethun-kristensen/')
+        self.assertEqual(reglas[f'/{base}alberto-ciria/'], f'/{base}')
+        self.assertEqual(len(reglas), 4)
+
 
 if __name__ == '__main__':
     unittest.main()
