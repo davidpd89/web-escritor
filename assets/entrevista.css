@@ -1,16 +1,17 @@
 /* La voz del libro: listado y página de entrevista. Todo cuelga de #contenido.solapa para ganar a los títulos globales. */
-#contenido.solapa{--azul:#1d4f96;--cielo:#E3F1F6;--petroleo:#55798A;--tinta:#171412;max-width:74rem;margin-inline:auto;padding:var(--space-5) var(--page-gutter) var(--space-8);color:var(--tinta)}
+#contenido.solapa{--azul:var(--color-accent);--cielo:#E3F1F6;--petroleo:#55798A;--tinta:#171412;max-width:74rem;margin-inline:auto;padding:var(--space-5) var(--page-gutter) var(--space-8);color:var(--tinta)}
 #contenido.solapa .solapa-etiqueta{margin:0 0 var(--space-2);font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo)}
 #contenido.solapa .solapa-aviso{margin:0 0 var(--space-4);padding:var(--space-3) var(--space-4);border-left:4px solid var(--azul);background:var(--cielo);font-size:var(--text-sm)}
 #contenido.solapa .solapa-rotulo{text-align:center;padding:var(--space-5) 0;border-bottom:3px double var(--azul);margin-bottom:var(--space-6)}
 #contenido.solapa .solapa-rotulo p{margin:0}
 #contenido.solapa .solapa-rotulo__sobre{font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--petroleo)}
-#contenido.solapa .solapa-rotulo__nombre{margin:.1em 0;font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(2.9rem,1.6rem + 5.6vw,5.6rem)!important;line-height:1!important}
-#contenido.solapa .solapa-rotulo__nombre a{color:var(--azul);text-decoration:none}
+#contenido.solapa .solapa-rotulo__nombre{margin:.1em 0}
+#contenido.solapa .solapa-rotulo__nombre a{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.9rem,1.6rem + 5.6vw,5.6rem);line-height:1;letter-spacing:0;color:var(--azul);text-decoration:none}
 #contenido.solapa .solapa-rotulo__lema{font-family:var(--font-reading);font-style:italic;font-size:var(--text-lg);color:var(--petroleo)}
 #contenido.solapa .solapa-cabecera{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--space-7);align-items:center;background:var(--cielo);padding:var(--space-7);position:relative}
 #contenido.solapa .solapa-cabecera::after{content:"";position:absolute;left:0;bottom:var(--space-5);width:var(--space-6);height:1px;background:var(--azul);box-shadow:0 0 0 0 var(--azul)}
-#contenido.solapa .solapa-cabecera h1{margin:0;font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(2.6rem,1.6rem + 3.6vw,4.4rem)!important;line-height:1!important;color:var(--tinta)}
+#contenido.solapa .solapa-cabecera h1{margin:0}
+#contenido.solapa .solapa-nombre{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.6rem,1.6rem + 3.6vw,4.4rem);line-height:1;letter-spacing:0;color:var(--tinta)}
 #contenido.solapa .solapa-frase{margin:var(--space-4) 0 var(--space-6);font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.15rem);line-height:1.2;color:var(--azul)}
 #contenido.solapa .solapa-retrato{margin:0;position:relative;isolation:isolate}
 #contenido.solapa .solapa-retrato::before{content:"";position:absolute;inset:var(--space-4) calc(var(--space-4)*-1) calc(var(--space-4)*-1) var(--space-4);background:var(--azul);z-index:-1}
@@ -72,7 +73,7 @@
 #contenido.solapa .solapa-lado__participa .solapa-etiqueta{margin-bottom:var(--space-2);font-family:var(--font-ui)}
 #contenido.solapa .solapa-lado__participa .solapa-boton{background:#fff;color:var(--azul)}
 #contenido.solapa .solapa-lado__comunidad{padding:var(--space-5);background:var(--cielo)}
-#contenido.solapa .solapa-lado__comunidad a{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) 0;border-top:1px solid rgba(29,79,150,.2);color:var(--tinta);text-decoration:none}
+#contenido.solapa .solapa-lado__comunidad a{display:flex;align-items:center;gap:var(--space-3);padding:var(--space-3) 0;border-top:1px solid color-mix(in srgb,var(--color-accent) 20%,transparent);color:var(--tinta);text-decoration:none}
 #contenido.solapa .solapa-lado__comunidad li:first-child a{border-top:0}
 #contenido.solapa .solapa-red{display:grid;place-items:center;flex:none;width:2.5rem;height:2.5rem;border-radius:50%;background:var(--azul);color:#fff}
 #contenido.solapa .solapa-red svg{fill:currentColor}

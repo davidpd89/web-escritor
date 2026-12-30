@@ -117,7 +117,7 @@ def cuerpo(item, url, canales):
                if item.get('libro_portada') else '')
     comprar = _enlace(item['libro_enlace'], item.get('libro_boton', 'Ver el libro'), 'solapa-boton') if item.get('libro_enlace') else ''
     cabecera = (f'<header class="solapa-portada">{cabecera_seccion("p")}<div class="solapa-cabecera"><div class="solapa-cabecera__texto">'
-                f'<p class="solapa-etiqueta">Entrevista · {escape(item["profesion"])}</p><h1>{escape(nombre)}</h1>'
+                f'<p class="solapa-etiqueta">Entrevista · {escape(item["profesion"])}</p><h1><span class="solapa-nombre">{escape(nombre)}</span></h1>'
                 f'<p class="solapa-frase">«{escape(item["frase"])}»</p>{compartir(url, nombre)}</div>'
                 f'<figure class="solapa-retrato"><img src="{escape(item["foto"])}" alt="{escape(nombre)}" width="800" height="1000" decoding="async" '
                 'fetchpriority="high"></figure></div></header>')
