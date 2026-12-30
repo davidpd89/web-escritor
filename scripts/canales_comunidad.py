@@ -362,7 +362,7 @@ def texto_kindle(b, euros, acortar):
 
 # Avisos de una sola vez --------------------------------------------------------------------------------------------
 def anuncios(comunidades, hoy):
-    """Avisos vigentes de data/communities.json (`anuncios`: id, desde, hasta, titulo, grupos). Cada canal lo publica una
+    """Avisos vigentes de data/communities.json (`anuncios`: id, desde, hasta, titulo, grupos y, si lo leen otros canales, destinos). Cada canal lo publica una
     vez, con los enlaces de los grupos que ya tienen invitación; sin ninguno, no hay aviso."""
     grupos = {g['id']: g for g in comunidades.get('groups', []) if isinstance(g, dict)}
     out = []
@@ -374,6 +374,6 @@ def anuncios(comunidades, hoy):
             continue
         lineas = [f'{escape(g.get("emoji", "👉"))} <a href="{escape(g["invite"], quote=True)}">{escape(g["name"])}</a>: '
                   f'{escape(g["description"])}' for g in con_enlace]
-        out.append({'asin': f'anuncio-{a["id"]}', 'digest': True, 'release_date': hoy.isoformat(), 'ids': set(a['grupos']),
+        out.append({'asin': f'anuncio-{a["id"]}', 'digest': True, 'release_date': hoy.isoformat(), 'ids': set(a.get('destinos') or a['grupos']),
                     'text': f'🆕 <b>{escape(a["titulo"])}</b>\n\n' + '\n\n'.join(lineas)})
     return out
