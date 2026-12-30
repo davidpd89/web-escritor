@@ -27,6 +27,7 @@ from urllib.parse import unquote, urljoin, urlsplit
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from panel_catalogo import ID_CASILLA  # noqa: E402
+from registro_contenido import serializar as serializar_registro  # noqa: E402
 from site_shell import inject_shell_auto  # noqa: E402
 
 
@@ -1322,7 +1323,7 @@ def sync_registry(root: Path, atlas: Atlas, write: bool) -> bool:
     stale = [e for e in registry["entries"] if e.get("parentId") == "atlas-hub" and e.get("id") not in wanted_ids]
     if (missing or stale) and write:
         registry["entries"] = [e for e in registry["entries"] if e not in stale] + missing
-        path.write_text(json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
+        path.write_text(serializar_registro(registry), encoding="utf-8", newline="\n")
     return not (missing or stale)
 
 

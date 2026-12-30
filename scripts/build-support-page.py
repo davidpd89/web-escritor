@@ -21,6 +21,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
+from registro_contenido import serializar as serializar_registro  # noqa: E402
 from site_shell import inject_shell_auto  # noqa: E402
 from support_channels import render_channels, validate_config, validate_channel  # noqa: E402
 
@@ -159,7 +160,7 @@ def activate(root: Path, channels: list[dict]) -> None:
     registry = read_json(reg_path)
     if not any(e.get("id") == ENTRY_ID for e in registry["entries"]):
         registry["entries"].append(ENTRY)
-        write_json(reg_path, registry)
+        reg_path.write_text(serializar_registro(registry), encoding="utf-8", newline="\n")
     nav_path = root / "data/navigation.json"
     nav = read_json(nav_path)
     info = nav["footer"]["Información"]
