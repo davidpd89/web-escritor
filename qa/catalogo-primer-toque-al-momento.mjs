@@ -8,6 +8,8 @@
 //   quitar     poner y quitar el filtro vuelve a la lista de partida; «Atrás», también.
 //   pagina     la página 2 pedida antes del índice es la página 2 de Novela.
 //   sin-datos  si esos ficheros fallan, el filtro funciona como siempre, con el índice.
+//   buscador   si lo primero es buscar, los precios y las listas de los botones no se bajan hasta tener los textos
+//              (con red lenta le quitaban la mitad del ancho de banda, 30/12).
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogo-primer-toque-al-momento.mjs   (QA_CHANNEL=msedge en local)
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
@@ -149,6 +151,31 @@ try {
       await painted(page, '#grande=novela', 60000); await settled(page);
       assert.deepEqual(await state(page), wanted.novela, 'sin los ficheros de la primera pulsación el filtro no llega');
       await run.close('sin-datos');
+    })(),
+    (async () => {
+      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'es-ES', serviceWorkers: 'block' });
+      const page = await context.newPage(), asked = [], errors = [];
+      let release; const free = new Promise(done => { release = done; });
+      page.on('pageerror', e => errors.push(e.message));
+      page.on('request', r => { const m = /reading-market|tarjetas\/inicio-|indice-textos/.exec(r.url()); if (m) asked.push(m[0]); });
+      await page.route(/indice-textos/, async route => { await free; await route.continue().catch(() => {}); });
+      // El reposo del navegador se retiene hasta haber tocado el buscador: así el orden no depende de la máquina.
+      await page.addInitScript(() => { window.__idle = []; window.requestIdleCallback = fn => window.__idle.push(fn); });
+      await page.goto(HUB, { waitUntil: 'load', timeout: 60000 });
+      await page.waitForFunction(() => window.__idle.length > 1);
+      await page.evaluate(() => {
+        const box = document.querySelector('[data-reading-catalogue] [data-filter="q"]');
+        box.focus(); box.value = 'quijote'; box.dispatchEvent(new Event('input', { bubbles: true }));
+        window.requestIdleCallback = fn => setTimeout(fn, 0); for (const fn of window.__idle) fn();
+      });
+      await page.waitForTimeout(1500);
+      assert.deepEqual(asked, ['indice-textos'], 'con la búsqueda esperando a los textos se baja algo que no necesita');
+      const market = page.waitForRequest(/reading-market/, { timeout: 30000 });
+      release(); await market; await settled(page);
+      const found = await state(page);
+      assert.match(found.recuento, /^\d+ libros?$/); assert.ok(found.tarjetas.length, 'la búsqueda no pinta nada');
+      assert.deepEqual(errors, [], 'buscador: errores de JavaScript');
+      await context.close(); console.log('ok', 'buscador');
     })(),
   ]);
 } finally { await browser.close(); }

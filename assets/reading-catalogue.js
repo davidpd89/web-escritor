@@ -2357,8 +2357,9 @@ const readingOffers = (() => {
   // oyentes: se aplican ahora, como cuando todo el arranque iba en una sola tarea.
   if (document.readyState === 'complete') refresh(); else if (!readingOffers.pending) renderMarket();
   // El mercado (reading-market.json, 260 KB comprimidos y una tarea de ~0,3 s al leerlo con CPU 4x) no lo usa la primera pantalla
-  let marketJob = null;
-  const loadMarket = () => marketJob || (marketJob = root.dataset.catalogueMarket === 'off' ? Promise.resolve() : fetch('/assets/reading-market.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); return warmMarket().then(() => { renderMarket(); if (ready) restore(); }); } }).catch(() => {   }));
+  // Si lo primero que se toca es el buscador, va detrás de los textos: con red lenta le quitaba ancho de banda a la búsqueda (30/12).
+  let marketJob = null, searchFirst = false;
+  const loadMarket = () => marketJob || (marketJob = root.dataset.catalogueMarket === 'off' ? Promise.resolve() : (searchFirst && textsJob ? textsJob.catch(() => {}) : Promise.resolve()).then(() => fetch('/assets/reading-market.json', { cache: 'no-cache' })).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); return warmMarket().then(() => { renderMarket(); if (ready) restore(); }); } }).catch(() => {   }));
   const whenIdle = () => globalThis.requestIdleCallback ? requestIdleCallback(loadMarket, { timeout: 2000 }) : setTimeout(loadMarket, 0);
   if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle, { once: true });
   refresh();
@@ -2405,7 +2406,7 @@ const readingOffers = (() => {
     const link = navigator.connection;
     if (root.dataset.catalogueIndex && !link?.saveData && !/2g/.test(link?.effectiveType || '')) {
       // Primero lo que se pinta con la primera pulsación, que es poco; después el índice.
-      const warm = () => { if (tapBase) for (const slug of tapSlugs) tapFile(slug); warmIndex(); };
+      const warm = () => { if (tapBase && !searchFirst) for (const slug of tapSlugs) tapFile(slug); warmIndex(); };
       const idle = () => (window.requestIdleCallback ? requestIdleCallback(warm, {timeout: 4000}) : setTimeout(warm, 2000));
       if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle, {once: true});
     }
@@ -2414,7 +2415,7 @@ const readingOffers = (() => {
       const events = ['pointerdown', 'focusin', 'keydown', 'click', 'change'], controls = 'input, select, textarea, button, summary, label, [data-catalogue-view]';
       const go = event => {
         if (event.type !== 'hashchange' && !event.target.closest?.(controls)) return;
-        if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && (root.dataset.catalogueIndex || HUB)) readTexts().catch(() => {});
+        if (event.type !== 'hashchange' && event.target.closest('[data-filter="q"]') && (root.dataset.catalogueIndex || HUB)) { searchFirst = true; readTexts().catch(() => {}); }
 
         if (event.target.closest?.('[data-catalogue-jump]')) return;
         // El aviso de carga cambia el recuento y desplaza la fila de pestañas entre pointerdown y click:
