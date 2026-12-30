@@ -66,6 +66,25 @@ def marca_titulo(titulo: str) -> str:
     return ''
 
 
+_NOTA_ENTRE_PARENTESIS = re.compile(r'\s*[(\[][^()\[\]]*[)\]]')
+_NOTA_SUELTA = re.compile(
+    r'[\s\-–—:.,|]+(?:(?:una|en)\s+)?(?:'
+    r'edici[oó]n\s+(?:[a-záéíóúñ]+\s+)?(?:especial|limitada|coleccionista|ilustrada|conmemorativa|deluxe|de\s+lujo|numerada|'
+    r'con\s+cantos|(?:del?\s+)?\d+\s*\.?\s*[ºo°]?\s+aniversario)\b'
+    r'|(?:con\s+)?cantos?\s+(?:tintad|pintad|decorad)[oa]s?\b|(?:limited|special|deluxe|collector\'?s?)\s+edition\b)'
+    r'(?![^:]*(?:\bvol|\btomo|\bn[ºo°]|\d))[^:]*', re.I)
+
+
+def sin_nota_edicion(titulo: str) -> str:
+    """El nombre de la obra, sin la nota de su edición: «El día de la Trilla (Empíreo) Edición limitada con cantos
+    tintados» → «El día de la Trilla (Empíreo)». Conserva subtítulo, serie y número de tomo; sin nota, el mismo título."""
+    if not marca_titulo(titulo):
+        return titulo
+    corto = _NOTA_ENTRE_PARENTESIS.sub(lambda m: '' if marca_titulo(m.group()) else m.group(), titulo)
+    corto = _NOTA_SUELTA.sub('', corto).strip(' -–—:.,|')
+    return corto if len(corto) > 2 else titulo
+
+
 @functools.lru_cache(maxsize=1 << 17)
 def marca_sinopsis(texto: str) -> str:
     """Texto de la banda que pide la sinopsis de la editorial ('' si no habla de una edición especial)."""

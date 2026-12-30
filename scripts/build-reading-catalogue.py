@@ -6976,7 +6976,10 @@ def release_milestones(selected, anchor, own=None):
             if b is not viene and own:
                 b, label = ultima_obra(past, own)
             day = publication_date_label(b)
-            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(display_title(b['titulo'])) + '</a>'
+            titulo = display_title(b['titulo'])
+            if label in ('Última publicación', 'Próximo libro'):  # anuncia la obra; la edición se dice en su ficha
+                titulo = edicion_especial.sin_nota_edicion(titulo)
+            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(titulo) + '</a>'
                         + (' <span class="catalogue-milestone-date">(' + esc(day) + ')</span>' if day else '') + '</li>')
     return ('<ul class="catalogue-milestones">' + ''.join(rows) + '</ul>') if rows else ''
 
