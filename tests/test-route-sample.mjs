@@ -23,7 +23,9 @@ assert.deepEqual(elegirRutas(['/a/b/c/', '/a/b/d/'], 3), ['/a/b/c/', '/a/b/d/'])
 
 assert.equal(turnoDelDia({ GITHUB_RUN_NUMBER: '42' }), 42);
 
-// El recorrido del sitio entero tiene que usar la muestra (si no, vuelve a crecer sin tope con el catálogo).
-const src = fs.readFileSync(new URL('../qa/sitewide-console-errors-browser.mjs', import.meta.url), 'utf8');
-assert(/elegirRutas\(/.test(src), 'sitewide-console-errors debe auditar una muestra rotatoria');
+// Los recorridos del sitio entero tienen que usar la muestra (si no, vuelven a crecer sin tope con el catálogo).
+for (const qa of ['sitewide-console-errors-browser.mjs', 'section-context-parity.mjs']) {
+  const src = fs.readFileSync(new URL(`../qa/${qa}`, import.meta.url), 'utf8');
+  assert(/elegirRutas\(/.test(src), `${qa} debe auditar una muestra rotatoria`);
+}
 console.log('route-sample OK');

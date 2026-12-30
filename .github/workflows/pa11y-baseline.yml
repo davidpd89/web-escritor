@@ -40,7 +40,7 @@ jobs:
     # El sitemap completo (~1140 URL) tardaba 33 min en un solo job y con 5.160 URL (14/11) cada uno de los 4 shards
     # agotaba los 30 min. La vía completa audita las páginas sueltas y una muestra rotatoria de cada plantilla.
     # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
-    timeout-minutes: 95
+    timeout-minutes: 105
     strategy:
       fail-fast: false
       matrix:
