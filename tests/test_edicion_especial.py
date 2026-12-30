@@ -84,5 +84,23 @@ class Taxonomia(unittest.TestCase):
             self.assertEqual('edicion-especial' in derived_categories(set(), titulo), bool(e.marca_titulo(titulo)), titulo)
 
 
+class SinNota(unittest.TestCase):
+    def test_sin_nota_edicion_deja_la_obra(self):
+        """Rebecca Yarros anunciaba «El día de la Trilla (Empíreo) Edición limitada con cantos tintados» (30/12)."""
+        casos = {
+            'El día de la Trilla (Empíreo) Edición limitada con cantos tintados': 'El día de la Trilla (Empíreo)',
+            'Phantasma (EDICIÓN ESPECIAL LIMITADA): Juegos crueles, 1': 'Phantasma: Juegos crueles, 1',
+            'Orgullo y prejuicio (Novela gráfica) Edición especial': 'Orgullo y prejuicio (Novela gráfica)',
+            'Meditaciones - Edición ilustrada: El libro del estoicismo': 'Meditaciones: El libro del estoicismo',
+            # Se quedan como están: número de tomo, nota al principio y títulos sin nota.
+            'El guerrero del antifaz: Edición 80º aniversario vol. 03': 'El guerrero del antifaz: Edición 80º aniversario vol. 03',
+            'Bakuman. Edición coleccionista 01': 'Bakuman. Edición coleccionista 01',
+            'Edición especial. Dioses del juego 3. The Keeper': 'Edición especial. Dioses del juego 3. The Keeper',
+            'En El Chozo...': 'En El Chozo...',
+        }
+        for titulo, obra in casos.items():
+            self.assertEqual(e.sin_nota_edicion(titulo), obra)
+
+
 if __name__ == '__main__':
     unittest.main()
