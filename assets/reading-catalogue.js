@@ -214,6 +214,7 @@ const readingOffers = (() => {
   document.addEventListener('load', e => { if (e.target.tagName === 'IMG' && e.target.closest('.catalogue-card__cover')) markWideCover(e.target); }, true);
   document.querySelectorAll('.catalogue-card__cover img').forEach(img => { if (img.complete) markWideCover(img); });
   const root = document.querySelector('[data-reading-catalogue]');
+  const countLine = () => root.querySelector('[data-catalogue-count]'), gridBox = () => root.querySelector('.catalogue-grid');
   if (!root) return;
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
@@ -561,7 +562,7 @@ const readingOffers = (() => {
   const busy = new Set();
   const setBusy = (why, on) => {
     if (on) busy.add(why); else busy.delete(why);
-    const grid = root.querySelector('.catalogue-grid');
+    const grid = gridBox();
     root.classList.toggle('catalogue-is-loading', busy.size > 0);
     if (busy.size) grid?.setAttribute('aria-busy', 'true'); else grid?.removeAttribute('aria-busy');
   };
@@ -636,7 +637,7 @@ const readingOffers = (() => {
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
       staticFallback = true;
-      const count = root.querySelector('[data-catalogue-count]');
+      const count = countLine();
       if (count) count.textContent = 'No se pudo preparar la búsqueda completa. Puedes recorrer las páginas del catálogo.';
       return false;
     }
@@ -668,7 +669,8 @@ const readingOffers = (() => {
   const searchOf = card => card.search ?? (card.search = normalize(sourceOf(card)));
   // Relevancia (19/12, David): «alana» debe traer primero a la autora Alana, no títulos con «catalana».
   // Palabra exacta > inicio de palabra; el autor pesa más que el título y este más que la editorial.
-  const wordsOf = s => normalize(s || '').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const NO_WORD = /[^\p{L}\p{N}]+/u;
+  const wordsOf = s => normalize(s || '').split(NO_WORD).filter(Boolean);
   // Autores y editoriales se repiten de un libro a otro: sus palabras se sacan una vez por nombre (30/12).
   const nameWords = new Map(), wordsOfName = (s = '') => { let words = nameWords.get(s); if (!words) nameWords.set(s, words = wordsOf(s)); return words; };
   const fieldWords = card => card.fieldWords ?? (card.fieldWords = [wordsOfName(card.dataset.author), wordsOf(card.dataset.title), wordsOfName(card.dataset.publisher)]);
@@ -691,7 +693,7 @@ const readingOffers = (() => {
     if (asked && (fieldsOfCard[1].join(' ') + ' ').startsWith(asked + ' ')) { const head = titleHead(card); if (head === asked) score += 6; else if (head.startsWith(asked + ' ')) score += 2; }
     // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
     const own = raw.length ? `${card.dataset.author || ''} ${card.dataset.title || ''}` : '', written = w => w.length >= 3 && raw.includes(w);
-    if (own && (/^[\x00-\x7f]*$/.test(own) ? fieldsOfCard[0].some(written) || fieldsOfCard[1].some(written) : own.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(written))) score += 1;
+    if (own && (/^[\x00-\x7f]*$/.test(own) ? fieldsOfCard[0].some(written) || fieldsOfCard[1].some(written) : own.toLocaleLowerCase('es').split(NO_WORD).some(written))) score += 1;
     return score;
   };
   // Erratas: solo si la búsqueda exacta no encuentra nada, una palabra vale con 1 cambio (2 desde 7 letras).
@@ -784,7 +786,7 @@ const readingOffers = (() => {
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
     try { await addTexts(); } catch {
       searchWarm = null;
-      const count = root.querySelector('[data-catalogue-count]'); if (count && !syncing) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
+      const count = countLine(); if (count && !syncing) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
       return false;
     }
     const texts = [];
@@ -1278,14 +1280,14 @@ const readingOffers = (() => {
   };
   const tapWait = () => {
     tapLive = false; setBusy('indice', true);
-    return setTimeout(() => { const count = root.querySelector('[data-catalogue-count]'); if (count && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
+    return setTimeout(() => { const count = countLine(); if (count && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
   };
   const tapPager = base => { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = !base; renderPrePager(); };
   // Verdadero si la lista queda ya como la dejaría apply().
   const previewTap = v => {
     if (!tapBase) return false;
     const pure = tapKey(v) === tapBase && v.grande.length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
-    const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = root.querySelector('.catalogue-grid');
+    const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = gridBox();
     tapPage = 1;
     if (!grid || !pure || (slug && !file?.data)) { tapWait(); return false; }
     const at = name => root.querySelector('[data-catalogue-' + name + ']'), texts = ['count', 'refine-count', 'apply'];
@@ -1879,7 +1881,7 @@ const readingOffers = (() => {
   const saveUrl = (v, push) => { const hash = hashOf(v); if (currentPage > 1) hash.set('pagina', String(currentPage)); const next = routeOf(v) + location.search + (hash.size ? '#' + hash : ''); if (push && next !== location.pathname + location.search + location.hash) history.pushState(null, '', next); else history.replaceState(null, '', next); restoredHash = location.hash; lastPath = location.pathname; };
   // «Buscando…» solo si de verdad hay que esperar: con el índice ya bajado son décimas y el texto parpadeaba. Corto a propósito:
   // la frase larga no cabía junto a los botones y la cabecera entera bajaba y volvía a subir.
-  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) root.querySelector('[data-catalogue-count]').textContent = 'Buscando…'; }, 400);
+  const sayWaiting = wait => setTimeout(() => { if (wait === textWait) countLine().textContent = 'Buscando…'; }, 400);
   // Sin «Sagas» se quita también el «Incluir próximamente» que puso ella. Si después se apaga o se cambia a mano, ya no es
   // suyo: quitarlo, volver a ponerlo y desmarcar «Sagas» lo apagaba igual (QA de #3216, 26/12).
   const sagaLeft = () => { if (sagaView && viewField()?.value !== 'todos') sagaView = false; if (sagaView && !boxesOf('saga').some(b => b.checked)) { sagaView = false; viewField().value = ''; } };
@@ -1903,7 +1905,7 @@ const readingOffers = (() => {
       restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', true); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
       addRest().then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
         if (wait !== textWait || syncing) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
-        root.querySelector('[data-catalogue-count]').textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
+        countLine().textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
       return;
     }
@@ -1954,9 +1956,9 @@ const readingOffers = (() => {
     if (catalogueRules.priceSortFormat(v)) hits = hits.filter(card => catalogueRules.pricedForSort(card.dataset, v));
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
-    const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean) : [];
+    const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(NO_WORD).filter(Boolean) : [];
     const asked = askedOf(terms), score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q, asked)])) : null;
-    const grid = root.querySelector('.catalogue-grid'), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
+    const grid = gridBox(), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
     if (score) found.sort((a, b) => score.get(b) - score.get(a));
 
     if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const t = routeTally(routeState(v)); hits.forEach(t.add); return t.into(new Map(ROUTE_FACETS.map(x => [x, new Map()]))).get(k); });
@@ -2007,7 +2009,7 @@ const readingOffers = (() => {
       const daily = root.querySelector('[data-catalogue-daily]'); if (daily) daily.hidden = effectiveView(v) !== 'novedades';
       syncMode(v);
       if (refineCount) { const active = fields.filter(f => !['q', 'orden', 'estado'].includes(f.dataset.filter) && fieldValue(f) && !f.disabled).length + boxes.filter(b => b.checked && !isMode(b, mode)).length; refineCount.textContent = active ? '· ' + active + (active === 1 ? ' activo' : ' activos') : ''; }
-      root.querySelector('[data-catalogue-count]').textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
+      countLine().textContent = noun(visible) + (visible && fuzzyQuery && fuzzyQuery === v.q ? ' parecidos (sin coincidencia exacta)' : ''); root.querySelector('[data-catalogue-empty]').hidden = visible !== 0;
       const applyButton = root.querySelector('[data-catalogue-apply]'); if (applyButton) applyButton.textContent = 'Ver ' + noun(visible);
       renderActive(v); renderRelax(v, visible);
       const state = JSON.stringify(v); if (save && ready && shownState !== null && shownState !== state) { filterMoved = true; showResultsTop(); } shownState = state;
@@ -2090,7 +2092,7 @@ const readingOffers = (() => {
     lead.textContent = options.length ? 'Amplía tu búsqueda quitando un filtro:' : 'Quitar un solo filtro no es suficiente. Prueba a combinar menos filtros.';
     holder.append(lead);
 
-    const count = root.querySelector('[data-catalogue-count]');
+    const count = countLine();
     if (count) { const said = document.createElement('span'); said.className = 'sr-only'; said.textContent = options.length ? '. ' + (options.length === 1 ? 'Hay una opción' : 'Hay ' + options.length + ' opciones') + ' para ampliar la búsqueda' : '. Quitar un solo filtro no es suficiente'; count.append(said); }
     if (!options.length) return;
     const list = document.createElement('ul'); list.className = 'catalogue-relax__list';
@@ -2160,7 +2162,7 @@ const readingOffers = (() => {
   // Paginador de la página 1 antes de hidratar (ver su llamada): mismas clases que el estático, páginas de la vista
   // que se ve (recuento pregenerado / tamaño de página) y enlaces #pagina=N en la ruta actual.
   function renderPrePager() {
-    const grid = root.querySelector('.catalogue-grid'), total = Number((root.querySelector('[data-catalogue-count]')?.textContent || '').replace(/\D/g, ''));
+    const grid = gridBox(), total = Number((countLine()?.textContent || '').replace(/\D/g, ''));
     const pages = Math.ceil(total / pageSize);
     if (!grid || !(pages > 1) || root.querySelector('[data-catalogue-pagination]') || Number(staticNav?.dataset.cataloguePageCount) === pages) return null;
     const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
@@ -2196,7 +2198,7 @@ const readingOffers = (() => {
     if (!nav) {
       nav = document.createElement('nav'); nav.className = 'catalogue-pagination';
       nav.dataset.cataloguePagination = ''; nav.setAttribute('aria-label', 'Páginas del catálogo');
-      root.querySelector('.catalogue-grid').after(nav);
+      gridBox().after(nav);
     }
     nav.replaceChildren(); nav.hidden = pages <= 1;
     const move = (label, page, disabled) => {
@@ -2452,7 +2454,7 @@ const readingOffers = (() => {
     if (!hydratedOk) {
       if (!reloadPending) { setBusy('indice', false); if (chipRow) chipRow.hidden = true; }
       // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
-      if (tapShown && !reloadPending) root.querySelector('.catalogue-grid').replaceChildren(...tapSaved.els);
+      if (tapShown && !reloadPending) gridBox().replaceChildren(...tapSaved.els);
       if (preNav || tapSaved) { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = false; }
       // «Ver resultados» vive en el fieldset: deshabilitado, el lector quedaba atrapado.
       // Si va a recargarse, los controles siguen vivos hasta cerrar el panel.

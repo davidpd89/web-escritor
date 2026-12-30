@@ -11,7 +11,7 @@ const line = name => { const found = new RegExp(`\\n {2}const ${name} = .*\\n`).
 
 const build = texts => new Function('texts', `
   const cards = texts.map((text, order) => ({text, order, dataset: {}})), sourceOf = card => card.text;
-  ${line('normalize')}${line('compact')}${line('searchOf')}${line('wordsOf')}${line('compactOf')}${line('hasTerm')}
+  ${line('normalize')}${line('compact')}${line('searchOf')}${line('NO_WORD')}${line('wordsOf')}${line('compactOf')}${line('hasTerm')}
   ${cut('  const nearWord = ', '  const fuzzyTerm = ')}
   ${cut('  // <pajar-busqueda>', '  // </pajar-busqueda>')}
   return {cards, normalize, compact, searchOf, wordsOf, nearTerm, fuzzyMax, formsOf, rowsWith, rowsNear, hasTerm, setHaystack, start: v => { fuzzyStart = v; }};`)(texts);
