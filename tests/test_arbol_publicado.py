@@ -63,6 +63,8 @@ class Repo(unittest.TestCase):
         siempre = unittest.mock.patch.dict(os.environ, CONSTRUIR_SIEMPRE="1")  # el builder de estas pruebas es de mentira
         siempre.start()
         self.addCleanup(siempre.stop)
+        # La puerta de la PR exporta «no construyas»; este repositorio es de mentira y sí construye en él.
+        os.environ.pop('WEB_ESCRITOR_LLAMANTE', None)  # patch.dict lo repone al terminar
         self.dir = Path(tempfile.mkdtemp())
         _git(self.dir, 'init', '-q')
         for rel in ('index.html', 'libros/index.html', 'recomendaciones/a/index.html', 'recomendaciones/año.html',
