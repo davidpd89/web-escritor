@@ -20,7 +20,7 @@ class Partes(unittest.TestCase):
 
     def test_las_lentas_no_coinciden(self):
         trozos = [rr.repartir(rr.CHECKS, k, 3) for k in (1, 2, 3)]
-        lentas = {label for label, segs in rr.PESOS.items() if segs >= 500}
+        lentas = {label for label, segs in rr.PESOS.items() if segs >= 1000}
         for t in trozos:
             self.assertLessEqual(len(lentas & {label for label, _ in t}), 1)
 

@@ -161,6 +161,13 @@ LAUNCH_STALE = [
     re.compile(r"[\"']status[\"']\s*:\s*[\"'](?:announced|scheduled|prelaunch)[\"']", re.I),
 ]
 
+# Buscar estas expresiones costaba ~40 ms por página (1.983 s en la puerta 52765730525) y casi ninguna página las
+# lleva. Antes se mira, en minúsculas, si está alguna de las palabras sin las que la expresión no puede casar.
+FRASES_PRELANZAMIENTO = ("próxima novela", "próximamente", "en proceso de publicación",
+                         "fecha de publicación por confirmar", "avísame")
+LAUNCH_STALE_NECESITA = [FRASES_PRELANZAMIENTO, FRASES_PRELANZAMIENTO, ("announced", "scheduled", "prelaunch")]
+PLACEHOLDERS_NECESITA = [("[[",), ("replace_me", "changeme", "your_"), ("example.com",)]
+
 PLACEHOLDERS = [
     (re.compile(r"\[\[[A-ZÁÉÍÓÚÜÑ0-9_ -]{2,80}\]\]"), "placeholder [[...]]"),
     (re.compile(r"\b(?:REPLACE_ME|CHANGEME|YOUR_[A-Z0-9_]+)\b"), "placeholder técnico"),
@@ -357,6 +364,25 @@ def manecillas_offer_present(rel: str, text: str) -> bool:
     return False
 
 
+def entornos(text: str, lower: str, titulo: str, radio: int = 700) -> list[str]:
+    """Los trozos de `text` alrededor de cada aparición del título, unidos si se tocan.
+
+    Las expresiones de FORBIDDEN_SAMUEL_CANON miran como mucho 260 caracteres desde el título, que sale en el marco de
+    todas las páginas: recorrer la página entera siete veces era la mitad del tiempo."""
+    if len(lower) != len(text):   # alguna mayúscula rara cambia de longitud: las posiciones no valdrían
+        return [text]
+    tramos: list[list[int]] = []
+    i = lower.find(titulo)
+    while i >= 0:
+        inicio, fin = max(0, i - radio), i + len(titulo) + radio
+        if tramos and inicio <= tramos[-1][1]:
+            tramos[-1][1] = fin
+        else:
+            tramos.append([inicio, fin])
+        i = lower.find(titulo, i + 1)
+    return [text[a:b] for a, b in tramos]
+
+
 def errores_de_superficie(rel: str, text: str, mode: str) -> list[str]:
     """Todo lo que se comprueba de una página, de una vez.
 
@@ -379,8 +405,9 @@ def errores_de_superficie(rel: str, text: str, mode: str) -> list[str]:
                 errors.append(f"{rel}: {reason}")
 
     if SAMUEL.get("title", "").lower() in lower:
+        cerca = entornos(text, lower, SAMUEL["title"].lower())
         for pattern, reason in FORBIDDEN_SAMUEL_CANON:
-            if pattern.search(text):
+            if any(pattern.search(trozo) for trozo in cerca):
                 errors.append(f"{rel}: {reason}")
         errors.extend(samuel_semantic_errors(rel, text))
 
@@ -395,8 +422,8 @@ def errores_de_superficie(rel: str, text: str, mode: str) -> list[str]:
             errors.append(f"{rel}: Offer de Manecillas antes de existir purchaseUrl canónica")
 
     if mode == "launch":
-        for pattern in LAUNCH_STALE:
-            if pattern.search(text):
+        for pattern, necesita in zip(LAUNCH_STALE, LAUNCH_STALE_NECESITA, strict=True):
+            if any(n in lower for n in necesita) and pattern.search(text):
                 errors.append(f"{rel}: estado prepublicación de Manecillas sobrevivió al lanzamiento")
         # La publicación no depende de que una tienda haya creado ya su ficha.
         # Si purchaseUrl o format siguen sin verificar, deben omitirse; nunca inventarse.
@@ -404,8 +431,8 @@ def errores_de_superficie(rel: str, text: str, mode: str) -> list[str]:
             errors.append(f"{rel}: Offer de Manecillas sin purchaseUrl canónica")
 
     # Ningún placeholder estructurado debe llegar a superficies públicas, en ningún modo.
-    for pattern, reason in PLACEHOLDERS:
-        if pattern.search(text):
+    for (pattern, reason), necesita in zip(PLACEHOLDERS, PLACEHOLDERS_NECESITA, strict=True):
+        if any(n in lower for n in necesita) and pattern.search(text):
             errors.append(f"{rel}: {reason} sin resolver")
     return errors
 

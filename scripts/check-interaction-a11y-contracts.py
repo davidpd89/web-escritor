@@ -4,6 +4,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import paginas_en_paralelo  # noqa: E402
 import re
 import subprocess
 import sys
@@ -113,22 +114,25 @@ class AuditParser(HTMLParser):
                 break
 
 
+def revisar_pagina(path: Path) -> tuple[bool, list[str]]:
+    """(se ha podido leer, errores) de una página."""
+    rel = path.relative_to(ROOT).as_posix()
+    parser = AuditParser(rel)
+    try:
+        parser.feed(path.read_text(encoding="utf-8"))
+        parser.close()
+    except Exception as exc:
+        return False, [f"{rel}: parser failure: {exc}"]
+    errors = []
+    if parser.viewport_count > 1:
+        errors.append(f"{rel}: duplicate viewport meta tags ({parser.viewport_count})")
+    return True, errors + parser.errors
+
+
 def main() -> int:
-    errors: list[str] = []
-    checked = 0
-    for path in tracked_html():
-        rel = path.relative_to(ROOT).as_posix()
-        parser = AuditParser(rel)
-        try:
-            parser.feed(path.read_text(encoding="utf-8"))
-            parser.close()
-        except Exception as exc:
-            errors.append(f"{rel}: parser failure: {exc}")
-            continue
-        checked += 1
-        if parser.viewport_count > 1:
-            errors.append(f"{rel}: duplicate viewport meta tags ({parser.viewport_count})")
-        errors.extend(parser.errors)
+    resultados = paginas_en_paralelo.revisar(revisar_pagina, tracked_html())
+    checked = sum(1 for leida, _ in resultados if leida)
+    errors = [error for _, suyos in resultados for error in suyos]
 
     if errors:
         print("INTERACTION/A11Y CONTRACTS: FAIL")

@@ -21,7 +21,7 @@ import os
 import sys
 from collections import defaultdict
 from dataclasses import dataclass, field
-from html_eventos import HTMLParser  # noqa: E402  (caché de eventos compartida por job)
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse, unquote
 
@@ -101,7 +101,11 @@ def parse_html(path: Path) -> MetaParser | None:
     except (OSError, UnicodeDecodeError):
         return None
     parser = MetaParser()
-    parser.feed(text[:250_000])
+    # Solo se mira el <head>: se para al llegar a <body>. Trocear la página entera costaba 1.313 s en la puerta.
+    for inicio in range(0, min(len(text), 250_000), 8_192):
+        parser.feed(text[inicio:min(inicio + 8_192, 250_000)])
+        if parser._done:
+            break
     return parser
 
 
