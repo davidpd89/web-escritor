@@ -112,8 +112,10 @@
   },
   {
    "nombre": "publicación textos",
+   "_motivo": "30/12 (avisos lotes 28/12, 29/12 y 30/12 a las 14:40): la tanda de la mañana tarda unas 7 h en local (rederivar el catálogo y contratos) antes de abrir la PR, y después espera su CI y la fusión (07:36 → PR 14:51 → fusión 17:27). Con el máximo por defecto de 6 h avisaba de «colgada» cada día sin estarlo.",
    "local": "publicacion-textos",
-   "max_horas": 30
+   "max_horas": 30,
+   "max_en_marcha": 12
   },
   {
    "nombre": "publicación auditoría Amazon",
