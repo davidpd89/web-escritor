@@ -1,43 +1,48 @@
 {
   "id": "isbn-9788499989549",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectura a partir de 14 años para curiosos de la mitología en tono coloquial: Pol Gise revisa la fama de Hades y su rivalidad con Zeus. Sus 208 páginas condensan episodios clave del inframundo sin exigir base clásica.",
+      "texto": "A partir de los 14 años, Hades ofrece una entrada humorística a los conflictos familiares de los dioses griegos. Pol Gise revisa la reputación del señor del inframundo mediante sus enfrentamientos con Zeus y las intervenciones de Gea, Cronos y Poseidón. Su estilo acerca los relatos clásicos al lenguaje informal de Salseo Griego.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen cuestiona la etiqueta de villano del dios de los muertos y repasa sus vínculos con Cronos, Poseidón, Hidra y Gea. Su enfoque privilegia la lectura ágil y el chismorreo mitológico sobre el ensayo filológico.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años, la historia de Hades presenta rivalidades divinas y episodios vinculados al inframundo. El tratamiento es humorístico, con discusiones familiares y personajes como Zeus, Gea y Cronos. Aunque aparecen conflictos propios de la mitología griega, el enfoque busca explicar y reinterpretar las leyendas mediante un lenguaje cercano al público juvenil.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Hades aparece como una figura cuya mala reputación merece ser revisada a partir de los relatos mitológicos. Pol Gise reconstruye sus relaciones con Zeus, Poseidón y otros miembros de su familia divina, utilizando el humor para explicar sus enfrentamientos. La lectura combina divulgación de mitos griegos y una interpretación contemporánea de sus protagonistas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Hércules, el héroe que no quiso serlo, aquí el eje pasa del semidiós maldito al soberano del inframundo con menor extensión. Con Los mitos eternos comparte el repertorio de Pol Gise, aunque este título funciona como pieza independiente.",
+      "texto": "Los mitos eternos incluye Hades, el dios menos malo junto con otras historias de Pol Gise sobre Hércules, Sísifo y las criaturas mitológicas. Comparte, por tanto, el tratamiento narrativo de la tradición griega, pero reúne varios protagonistas en un volumen. Troya, la guerra que acabó con los dioses desplaza el interés hacia un conflicto colectivo y el desenlace de la saga ANTHROPOS.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387869625",
-        "isbn-9788419812063"
+        "isbn-9791388279218",
+        "isbn-9788410293557"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88c550ae9caf174f",
-  "origen": "gemini-web"
+  "fuente_hash": "edfe4136565dc165",
+  "origen": "copilot-web"
 }

@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788423655427",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El conde Lucanor interesa a estudiantes de literatura medieval y lectores de narrativa didáctica clásica. Esta edición incorpora una introducción y notas de Rafael M. Mérida Jiménez, doctor en Filología Hispánica. El aparato crítico facilita el estudio de una obra cuya lectura exige atención a las convenciones literarias de su época.",
+      "texto": "Quienes busquen el repertorio de ejemplos morales medievales con aparato crítico encontrarán en este volumen de 400 páginas un respaldo filológico. Edebé reúne la firma de Don Juan Manuel Edebé con edición y notas de Rafael M. Mérida Jiménez.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "editorial",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La tradición narrativa medieval se estudia mediante los relatos de El conde Lucanor y su finalidad didáctica. La introducción y las notas de Rafael M. Mérida Jiménez proporcionan apoyo para interpretar el texto. El volumen permite relacionar las enseñanzas de las narraciones con las convenciones culturales y literarias de su tiempo.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como lectura fragmentaria de consulta y estudio antes que como novela continua. El interés recae en el diálogo didáctico y en el comentario académico que acompaña a los relatos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El divino Narciso también pertenece a la tradición literaria clásica en español, aunque utiliza una forma dramática y religiosa. El conde Lucanor reúne narraciones medievales con finalidad didáctica. Antonio Machado y Baeza a través de la crítica comparte el interés por el estudio literario, pero se concentra en la recepción de un autor posterior.",
+      "texto": "El conde Lucanor ofrece el mismo núcleo didáctico sin el andamiaje editorial de este tomo, mientras que El pueblo aereo traslada al lector hacia la ficción científica decimonónica.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433816382",
-        "isbn-9788431322601"
+        "isbn-9788468340098",
+        "isbn-9788467591354",
+        "isbn-9788445900253"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dbd5a51113ebb1b2",
-  "origen": "copilot-web"
+  "fuente_hash": "9776e88442c3cc4f",
+  "origen": "gemini-web"
 }

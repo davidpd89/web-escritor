@@ -1,42 +1,37 @@
 {
   "id": "isbn-9788416076604",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores atraídos por relatos de regresión y reencuentro: Brian Weiss narra en 224 páginas el caso de Pedro y Elizabeth. Vergara publica la traducción de Elena Vilallonga Serra.",
+      "texto": "La historia de Pedro y de Elizabeth interesa a quien lee sobre el amor y las vidas pasadas. Brian Weiss usa las sesiones de hipnosis para que los dos recuperen unos recuerdos que empiezan a coincidir.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Presenta las sesiones de hipnosis clínica como un puente hacia las memorias compartidas de sus existencias anteriores. Funciona para quien acepte la premisa esotérica como el motor romántico del relato.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La regresión a vidas anteriores enfoca el amor como un lazo que une destinos separados. El doctor Weiss transgrede el marco de la ciencia al uso para unir a dos pacientes infelices.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la consulta terapéutica del autor con Muchas vidas, muchos maestros, pero enfoca el relato en una pareja concreta. Frente a Muchos cuerpos, una misma alma, mira hacia el pasado común en lugar de las vidas futuras.",
+      "texto": "Muchas vidas, muchos maestros cuenta la terapia de regresión de un psiquiatra con su joven paciente. Lazos de amor aplica esa regresión a dos pacientes, Pedro y Elizabeth, destinados a encontrarse.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791388038495",
-        "isbn-9788416076208",
-        "isbn-9788490706817"
+        "isbn-9788416076208"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35f83a64e41e776b",
-  "origen": "gemini-web"
+  "fuente_hash": "50caf229592f6aed",
+  "origen": "meta-web"
 }

@@ -4,34 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Puede interesar a lectores de teatro clásico español que buscan una comedia en tres actos. Francisco de Rojas firma esta pieza reeditada por Forgotten Books en 114 páginas. El fragmento muestra enredo, honor y entradas y salidas.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El enfoque es el de la comedia de enredo, con honor, alcobas y puertas que se cruzan. El texto se lee como obra teatral, con acotaciones de movimiento escénico. Es una reimpresión clásica, sin aparato moderno descrito.",
+      "texto": "Los equívocos amorosos de Entre bobos anda el juego interesan a lectores de comedias teatrales clásicas. Francisco de Rojas construye las situaciones mediante diálogos sobre el honor, los encuentros inesperados y las relaciones entre personajes. La división en tres actos permite seguir la progresión del conflicto como una pieza destinada a la representación.",
       "evidencias": [
         "sinopsis_editorial",
+        "autores",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Las manos blancas no ofenden, de Calderón, juega con disfraz y enredo amoroso. Comedias. Parte XIX reúne piezas de Lope de Vega en dos volúmenes. Entre bobos anda el juego ofrece una sola comedia breve de Rojas.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El honor aparece como una preocupación que condiciona las palabras y los movimientos de los personajes. Las referencias a las alcobas, las puertas y la llegada de otras personas muestran cómo el espacio escénico participa en los malentendidos. El diálogo convierte las tensiones sentimentales y las apariencias sociales en materia de comedia.",
       "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Las manos blancas no ofenden comparte el recurso al enredo amoroso y las identidades equívocas, aunque Pedro Calderón de la Barca desarrolla otra situación dramática. Dos comedias y dos entremeses reúne varias piezas de Miguel de Cervantes y permite alternar formas teatrales. Entre bobos anda el juego ofrece una sola comedia organizada en tres actos.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491921479",
-        "isbn-9788424939342"
+        "isbn-9788491050872",
+        "isbn-9788491921479"
       ]
     }
   ],
@@ -39,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "033825587486c013",
-  "origen": "meta-web"
+  "origen": "copilot-web"
 }

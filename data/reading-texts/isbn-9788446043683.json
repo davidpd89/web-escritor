@@ -1,50 +1,54 @@
 {
   "id": "isbn-9788446043683",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conmemorativa del 150 aniversario, esta tirada atrae a lectores que quieren profundizar en el aparato crítico detrás de los dos textos de Lewis Carroll. Suma 416 páginas en tapa dura con traducción de Francisco Torres Oliver.",
+      "texto": "Las notas de Martin Gardner interesan a quien lee a Lewis Carroll con los comentarios al lado del texto. Las dos obras maestras se acompañan de las ilustraciones de Tenniel en 416 páginas. La traducción es de Francisco Torres Oliver, en edición de lujo en tapa dura.",
       "evidencias": [
-        "autores",
         "sinopsis_editorial",
+        "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "traduccion"
+        "traduccion",
+        "titulo",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura alterna el texto de Carroll con las notas y los comentarios de Martin Gardner. Ese aparato convierte las dos obras en objeto de estudio, además de relato fantástico. Las ilustraciones de Tenniel mantienen la referencia visual clásica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Añade a las obras y a los grabados de Tenniel las notas y comentarios de Martin Gardner, traducidos por Francisco Torres Oliver. Es una edición de lujo en tapa dura pensada para consulta prolongada.",
+      "texto": "El 150 aniversario se celebra en tapa dura de Ediciones Akal con traducción de Francisco Torres Oliver. Martin Gardner aporta las notas y Tenniel mantiene sus ilustraciones magistrales.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "edicion",
         "traduccion",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Examina la arquitectura de ambos clásicos desde la erudición anotada, aclarando alusiones y juegos ocultos. El enfoque prioriza el comentario filológico y conceptual sobre la lectura corrido.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Alicia en el Pais de las Maravillas N/e, sustituye el formato escolar por un aparato crítico exhaustivo de aniversario. A diferencia de Alicia (Panorama), ofrece una lectura de estudio mucho más densa.",
+      "texto": "Alicia en el País de las Maravillas reúne también Alicia a través del espejo en una edición de lujo para coleccionar. Alicia anotada 150 aniversario añade a ese conjunto las notas de Martin Gardner. La traducción de Francisco Torres Oliver acompaña a las ilustraciones de Tenniel.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788410206779",
-        "isbn-9788468200392"
+        "isbn-9791387788773",
+        "isbn-9788493869243",
+        "isbn-9788417430429"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f6be71d4de308720",
-  "origen": "gemini-web"
+  "fuente_hash": "8f4528ad2e15358f",
+  "origen": "meta-web"
 }

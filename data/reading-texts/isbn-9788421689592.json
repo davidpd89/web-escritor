@@ -4,29 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 7 a 9 años, los lectores que disfruten con aventuras de humor e ingenio encontrarán una nueva peripecia de Astérix y Obélix. Los protagonistas deben recuperar el dinero desaparecido de un caldero, un problema que exige recurrir a su astucia y que mantiene el tono cómico característico de la serie.",
+      "texto": "Para los chavales de 7 a 9 años que ya conocen la pareja de Astérix y Obélix, esta entrega gira en torno a recuperar el dinero sustraído de un caldero. René Goscinny y A. Uderzo sostienen la trama en el ingenio frente a la fuerza bruta.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La recomendación comprende de los 7 a los 9 años. El álbum tiene 56 páginas y está disponible en tapa dura, tapa blanda y Kindle. Su extensión breve y el formato de cómic facilitan seguir una aventura centrada en resolver un robo mediante situaciones humorísticas y personajes recurrentes.",
+      "texto": "Sus 56 páginas en tapa dura, tapa blanda o Kindle encajan con el tramo de 6 a 8 años que marca el catálogo, algo por debajo de la recomendación de 7 a 9 años. Editorial Bruño mantiene un álbum ágil para lecturas cortas.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "genero_amazon",
+        "edad_recomendada",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix en Bretaña también desarrolla una aventura de los protagonistas fuera de su entorno habitual. El regalo del César pertenece igualmente a La Gran Colección y ofrece otra historia del mismo universo. Astérix y el caldero concentra su conflicto en recuperar una cantidad de dinero robada mediante recursos cómicos e ingenio.",
+      "texto": "El regalo del César comparte el mismo formato de colección y humor galo, pero cambia el robo del caldero por una provocación política en la aldea. Astérix en Bretaña traslada la acción fuera de su entorno habitual.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -37,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "da36f39bd22c73a4",
-  "origen": "copilot-web"
+  "fuente_hash": "1a08674c382e2be0",
+  "origen": "gemini-web"
 }

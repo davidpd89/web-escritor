@@ -1,44 +1,51 @@
 {
   "id": "isbn-9788432249983",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las crónicas íntimas de Pedro Lemebel interesan a quienes buscan literatura autobiográfica sobre la identidad homosexual y la vida urbana chilena. Los encuentros con amantes, las visitas de amigos a Bellavista y las experiencias nocturnas en Santiago permiten conocer su mirada personal, más allá de la denuncia social.",
+      "texto": "Quien lea la crónica callejera sin rodeos hallará en Pedro Lemebel una voz afilada y cercana. Sus estampas pasan de Bellavista y el norte de Chile a Buenos Aires o Cuba.",
       "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Reúne 232 páginas entre el testimonio íntimo, la escena nocturna y el pulso político. El hilo no es una trama cerrada, sino el roce constante entre deseo, precariedad y calle.",
+      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cynthia Rimsky firma el prólogo de este volumen de Pedro Lemebel. Su intervención acompaña una recopilación de textos que recorren Santiago, el norte de Chile, Cuba y Buenos Aires, entre experiencias personales y encuentros afectivos. El libro reúne la vertiente íntima del autor, con el deseo y la memoria como elementos recurrentes.",
+      "texto": "Seix Barral publica esta edición en tapa blanda dentro de Biblioteca Breve, con prólogo de Cynthia Rimsky. Llegó a librerías el 3 de junio de 2026 en formato impreso y digital.",
       "evidencias": [
+        "editorial",
+        "edicion",
         "sinopsis_editorial",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La vida nocturna de Santiago sirve de punto de partida para explorar el deseo, la amistad y las relaciones homosexuales. Lemebel alterna experiencias domésticas en Bellavista con viajes y episodios de violencia. Su escritura parte de situaciones vividas y observadas para relacionar la intimidad con el entorno social.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tengo miedo torero comparte con este volumen la atención de Pedro Lemebel a la homosexualidad y las tensiones sociales. Allí desarrolla una historia amorosa vinculada a la militancia política mediante una novela; Adiós mariquita linda reúne experiencias personales, encuentros y desplazamientos en una escritura más fragmentaria.",
+      "texto": "Mantiene el cruce entre afecto y militancia de Tengo miedo torero, también de Pedro Lemebel, pero abandona la novela unitaria por piezas breves. Cambia el registro si se pasa a El fin de los buenos tiempos, centrado en lazos familiares.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788432249990"
+        "isbn-9788432249990",
+        "isbn-9788432220753"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "106db64c9dc8f4c9",
-  "origen": "copilot-web"
+  "fuente_hash": "ea329bad905fd52a",
+  "origen": "gemini-web"
 }

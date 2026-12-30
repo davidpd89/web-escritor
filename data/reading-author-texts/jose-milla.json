@@ -1,106 +1,147 @@
 {
-  "biografia": "José Milla y Vidaurre nació el 4 de agosto de 1822 en la ciudad de Guatemala y murió en la misma ciudad el 30 de septiembre de 1882. Desarrolló su actividad como escritor, periodista, historiador, político y diplomático. Publicó buena parte de su ficción con el seudónimo Salomé Jil, formado como anagrama de José Milla, y también fue conocido como Pepe Milla.\n\nSu producción incluye poesía narrativa, cuadros de costumbres, novela e historia. Don Bonifacio apareció en 1862 y Cuadros de costumbres guatemaltecas en 1865. Con La hija del adelantado (1866) inició la serie de novelas históricas de ambiente colonial que continuó con Los nazarenos (1867) y El visitador (1868). Después publicó, entre otras obras, Un viaje al otro mundo pasando por otras partes (1875), Memorias de un abogado (1876) e Historia de la América Central (1879), dedicada al periodo desde la llegada de los españoles hasta la independencia.\n\nMilla fue el novelista guatemalteco más popular hasta bien entrado el siglo XX. Su nombre figura en los catálogos de autoridad de bibliotecas como la Biblioteca Nacional de España y VIAF, y sus novelas siguen editándose en español.",
-  "faq": [
+  "slug": "jose-milla",
+  "identificado": true,
+  "intro": "José Milla y Vidaurre (1822-1882) fue un novelista, periodista, historiador y diplomático guatemalteco. Está considerado uno de los iniciadores de la novela en Guatemala, especialmente por sus relatos ambientados en la época colonial. Escribió novelas históricas, narraciones costumbristas, poesía y estudios sobre Centroamérica. Entre sus títulos destacan La hija del Adelantado, Los nazarenos, El visitador y Memorias de un abogado. También publicó bajo el seudónimo Salomé Jil y desempeñó cargos diplomáticos durante el gobierno de Rafael Carrera.",
+  "biografia": "José Milla y Vidaurre nació el 4 de agosto de 1822 en la Ciudad de Guatemala. Fue hijo del militar hondureño José Justo Milla y de Mercedes Vidaurre Molina. Estudió en el Colegio Seminario y posteriormente inició la carrera de Derecho en la Universidad de San Carlos de Guatemala, aunque abandonó los estudios jurídicos para dedicarse a la literatura. Su formación estuvo influida por el romanticismo europeo y por su conocimiento de la historia y las costumbres guatemaltecas.\n\nDesarrolló una carrera paralela como escritor, periodista y funcionario público. Colaboró con el gobierno conservador de Rafael Carrera, ocupó cargos en el Ministerio de Relaciones Exteriores y representó diplomáticamente a Guatemala ante Estados Unidos. Dirigió el periódico La Semana, donde publicó relatos costumbristas y novelas por entregas. Entre 1866 y 1868 aparecieron La hija del Adelantado, Los nazarenos y El visitador, tres novelas históricas ambientadas en la Guatemala colonial. También escribió bajo el seudónimo Salomé Jil.\n\nTras la revolución liberal de 1871 abandonó Guatemala y viajó por Estados Unidos y Europa. Durante ese periodo escribió Un viaje al otro mundo pasando por otras partes (1875), obra protagonizada por Juan Chapín, personaje que representa determinadas costumbres y actitudes guatemaltecas. Después de regresar a su país publicó Memorias de un abogado (1876) y comenzó una Historia de la América Central por encargo del gobierno de Justo Rufino Barrios. También participó en la fundación del Diario de Centro América en 1880. Falleció en la Ciudad de Guatemala el 30 de septiembre de 1882.",
+  "por_donde_empezar": [
     {
-      "pregunta": "¿Quién fue Salomé Jil?",
-      "respuesta": "Salomé Jil fue el seudónimo de José Milla y Vidaurre, escritor guatemalteco nacido en 1822 y fallecido en 1882. El nombre es un anagrama de José Milla."
+      "titulo": "La hija del Adelantado",
+      "motivo": "Publicada en 1866, es la primera de sus tres novelas históricas sobre la Guatemala colonial. Recrea acontecimientos relacionados con Pedro de Alvarado y su familia, combinando personajes históricos, conflictos amorosos e intrigas políticas. Es una entrada adecuada para conocer su narrativa histórica."
     },
     {
-      "pregunta": "¿Cuál es el libro más conocido de José Milla?",
-      "respuesta": "La hija del adelantado, publicada en 1866. Se la considera la primera novela histórica guatemalteca y centroamericana."
+      "titulo": "Obras Completas: El Visitador",
+      "motivo": "El visitador, publicada originalmente en 1868, desarrolla una intriga política y personal en la Guatemala colonial. La llegada de un funcionario encargado de investigar a las autoridades desencadena enfrentamientos, secretos y conflictos de poder. Puede leerse de forma independiente, aunque pertenece al conjunto de sus tres novelas históricas."
     },
     {
-      "pregunta": "¿En qué orden se leen sus novelas históricas?",
-      "respuesta": "No forman una saga, pero por orden de publicación son La hija del adelantado (1866), Los nazarenos (1867) y El visitador (1868)."
-    },
-    {
-      "pregunta": "¿De qué nacionalidad era José Milla y Vidaurre?",
-      "respuesta": "Era guatemalteco. Nació y murió en la ciudad de Guatemala, en 1822 y 1882 respectivamente."
-    },
-    {
-      "pregunta": "¿José Milla escribió solo novelas?",
-      "respuesta": "No. También escribió cuadros de costumbres, poesía narrativa y obras históricas como Historia de la América Central, publicada en 1879."
+      "titulo": "Memorias de un abogado",
+      "motivo": "Publicada en 1876, permite conocer su narrativa costumbrista. A través de las experiencias de un abogado, presenta personajes, relaciones sociales y situaciones de la vida guatemalteca con elementos de humor y observación de las costumbres."
     }
   ],
-  "fecha_revision": "2026-12-22",
+  "obras": [
+    {
+      "titulo": "Don Bonifacio",
+      "anio": 1862
+    },
+    {
+      "titulo": "El canasto del sastre",
+      "anio": 1864
+    },
+    {
+      "titulo": "Cuadros de costumbres",
+      "anio": 1865
+    },
+    {
+      "titulo": "La hija del Adelantado",
+      "anio": 1866,
+      "saga": "Trilogía de novelas históricas de José Milla"
+    },
+    {
+      "titulo": "Los nazarenos",
+      "anio": 1867,
+      "saga": "Trilogía de novelas históricas de José Milla"
+    },
+    {
+      "titulo": "El libro sin nombre",
+      "anio": 1868
+    },
+    {
+      "titulo": "El visitador",
+      "anio": 1868,
+      "saga": "Trilogía de novelas históricas de José Milla"
+    },
+    {
+      "titulo": "Un viaje al otro mundo pasando por otras partes",
+      "anio": 1875
+    },
+    {
+      "titulo": "Memorias de un abogado",
+      "anio": 1876
+    },
+    {
+      "titulo": "Historia de la América Central, desde su descubrimiento hasta su independencia",
+      "anio": 1879
+    },
+    {
+      "titulo": "El esclavo de don Dinero",
+      "anio": 1881
+    },
+    {
+      "titulo": "Historia de un Pepe",
+      "anio": 1882
+    }
+  ],
+  "sagas": [
+    {
+      "nombre": "Trilogía de novelas históricas de José Milla",
+      "libros": [
+        "La hija del Adelantado",
+        "Los nazarenos",
+        "El visitador"
+      ]
+    }
+  ],
+  "parecidos": [
+    {
+      "nombre": "Agustín Tejada Navas",
+      "motivo": "Ambos escriben novelas históricas que combinan acontecimientos documentados con personajes ficticios, conflictos políticos y aventuras. Sus narraciones reconstruyen sociedades del pasado mediante tramas personales."
+    },
+    {
+      "nombre": "Alaa al Aswani",
+      "motivo": "Comparte con José Milla el interés por retratar las costumbres, las diferencias sociales y las tensiones políticas de su país mediante novelas protagonizadas por personajes de distintos ambientes."
+    },
+    {
+      "nombre": "Adolfo Hamer Flores",
+      "motivo": "Ambos estudian la historia política y social de territorios vinculados a la monarquía española, especialmente sus instituciones, autoridades y transformaciones durante la época colonial."
+    }
+  ],
+  "faq": [
+    {
+      "pregunta": "¿Quién fue José Milla y Vidaurre?",
+      "respuesta": "Fue un escritor, historiador, periodista y diplomático guatemalteco nacido en 1822 y fallecido en 1882. Se le considera uno de los iniciadores de la novela guatemalteca por sus narraciones históricas y costumbristas."
+    },
+    {
+      "pregunta": "¿Cuál es la obra más conocida de José Milla?",
+      "respuesta": "Entre sus novelas más conocidas figuran La hija del Adelantado (1866), Los nazarenos (1867) y El visitador (1868). Esta última es una de sus principales novelas históricas y recrea las intrigas políticas de la Guatemala colonial."
+    },
+    {
+      "pregunta": "¿En qué orden se leen las novelas históricas de José Milla?",
+      "respuesta": "El orden de publicación es La hija del Adelantado (1866), Los nazarenos (1867) y El visitador (1868). Las tres forman una trilogía temática sobre la Guatemala colonial, pero presentan argumentos independientes y no requieren una lectura consecutiva."
+    },
+    {
+      "pregunta": "¿De qué trata El visitador de José Milla?",
+      "respuesta": "La novela está ambientada en la Guatemala colonial y gira alrededor de don Juan de Ibarra, un visitador enviado para investigar la actuación de las autoridades. Su llegada provoca enfrentamientos políticos, intrigas personales y conflictos relacionados con el poder y la justicia."
+    },
+    {
+      "pregunta": "¿Qué seudónimo utilizaba José Milla y Vidaurre?",
+      "respuesta": "Publicó parte de su producción literaria y periodística bajo el nombre de Salomé Jil, un anagrama de José Milla. También era conocido popularmente como Pepe Milla. Su personaje Juan Chapín aparece en Un viaje al otro mundo pasando por otras partes."
+    }
+  ],
   "fuentes": [
     {
-      "titulo": "José Milla y Vidaurre - Wikipedia",
+      "titulo": "José Milla y Vidaurre - Centro Virtual Cervantes",
+      "url": "https://cvc.cervantes.es/artes/ciudades_patrimonio/antigua/personalidades/milla.htm"
+    },
+    {
+      "titulo": "José Milla y Vidaurre - Wikipedia en español",
+      "url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Milla_y_Vidaurre"
+    },
+    {
+      "titulo": "José Milla y Vidaurre - Wikipedia en inglés",
       "url": "https://en.wikipedia.org/wiki/Jos%C3%A9_Milla_y_Vidaurre"
     },
     {
-      "titulo": "Milla y Vidaurre, José (1822-1882) - Encyclopedia.com",
+      "titulo": "El visitador - Wikipedia en español",
+      "url": "https://es.wikipedia.org/wiki/El_Visitador"
+    },
+    {
+      "titulo": "José Milla y Vidaurre - Encyclopedia.com",
       "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/milla-y-vidaurre-jose-1822-1882"
     },
     {
-      "titulo": "Books by José Milla y Vidaurre - Goodreads",
-      "url": "https://www.goodreads.com/author/list/1201471.Jos_Milla_y_Vidaurre"
+      "titulo": "Memorias de un abogado - eP Investiga",
+      "url": "https://epinvestiga.com/dominical/memorias-de-un-abogado/"
     }
   ],
-  "identificado": true,
-  "intro": "Salomé Jil es el seudónimo de José Milla y Vidaurre (1822-1882), escritor, periodista, historiador y diplomático guatemalteco, también conocido como Pepe Milla. Escribió novela histórica ambientada en la época colonial, cuadros de costumbres y obras de historia de América Central. Se le conoce sobre todo por La hija del adelantado, publicada en 1866 y considerada la primera novela histórica guatemalteca y centroamericana, y por Los nazarenos y El visitador.",
-  "obras": [
-    {
-      "anio": 1862,
-      "titulo": "Don Bonifacio"
-    },
-    {
-      "anio": 1864,
-      "titulo": "El canasto del sastre"
-    },
-    {
-      "anio": 1865,
-      "titulo": "Cuadros de costumbres guatemaltecas"
-    },
-    {
-      "anio": 1866,
-      "titulo": "La hija del adelantado"
-    },
-    {
-      "anio": 1867,
-      "titulo": "Los nazarenos"
-    },
-    {
-      "anio": 1868,
-      "titulo": "El visitador"
-    },
-    {
-      "anio": 1875,
-      "titulo": "Un viaje al otro mundo pasando por otras partes"
-    },
-    {
-      "anio": 1876,
-      "titulo": "Memorias de un abogado"
-    },
-    {
-      "anio": 1879,
-      "titulo": "Historia de la América Central"
-    },
-    {
-      "anio": 1881,
-      "titulo": "El esclavo de don Dinero"
-    },
-    {
-      "anio": 1882,
-      "titulo": "Historia de un Pepe"
-    }
-  ],
-  "origen": "meta-web",
-  "parecidos": [],
-  "por_donde_empezar": [
-    {
-      "motivo": "Es su novela más conocida y la primera de sus novelas históricas coloniales, por lo que sirve como entrada a su obra narrativa.",
-      "titulo": "La hija del adelantado"
-    },
-    {
-      "motivo": "Es otra de sus novelas históricas principales y permite continuar con el mismo periodo y tipo de relato tras La hija del adelantado.",
-      "titulo": "El Visitador"
-    },
-    {
-      "motivo": "Es una de sus obras narrativas tardías más difundidas y muestra una faceta distinta de las novelas coloniales de los años sesenta.",
-      "titulo": "Historia de un Pepe"
-    }
-  ],
-  "sagas": [],
-  "slug": "jose-milla"
+  "fecha_revision": "2026-12-30",
+  "origen": "copilot-web"
 }

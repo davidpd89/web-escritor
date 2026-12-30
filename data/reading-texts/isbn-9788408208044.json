@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 14 años, Laura Gallego escribe para los lectores juveniles de los secretos y de las investigaciones con una muerte repentina. Alguien se oculta muy cerca y no se sabe si es una amenaza o una luz en la oscuridad.",
+      "texto": "A partir de los 14 años, encaja con quien busca fantasía juvenil pegada a su entorno cotidiano. Sus 384 páginas piden una lectura continuada, con tiempo para seguir una investigación y no solo un susto breve.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad parte de los 14 años y el caso del chico de la azotea añade una muerte repentina. Los extraños sucesos inexplicables sostienen la inquietud sin resolver qué intenciones tiene quien se oculta.",
+      "texto": "La edad recomendada es a partir de 14 años. Una muerte repentina, una amenaza desconocida y la duda de si quien se oculta es una luz en la oscuridad pueden inquietar a lectores sensibles a lo inexplicable.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,23 +21,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La investigación avanza preguntando quién o qué se oculta y qué relación guarda con la azotea. El secreto se plantea como amenaza desconocida o como luz, y esa duda ordena la lectura.",
+      "texto": "El misterio gira en torno a una presencia cercana de intenciones dudosas. Los extraños sucesos y su posible vínculo con el caso del chico de la azotea hacen que cada avance plantee si hay peligro o ayuda.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Memorias de Idhún: Panteón. Convulsión [1ª Parte]. Cómic: 3 muestra a Victoria perdiendo la magia de su mirada en cómic. Cuando me veas es novela juvenil de investigación y sucesos inexplicables cerca de casa.",
+      "texto": "Frente a Memorias de Idhún, donde el regreso del Séptimo y la coronación de Aslan mueven un mundo de fantasía, aquí lo inexplicable irrumpe muy cerca del lector. El conflicto no es una lucha por un reino, sino descubrir quién se oculta y qué quiere.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "medidas_y_peso"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467591811",
         "isbn-9788467585773",
-        "isbn-9788467577600",
         "isbn-9788491078081"
       ]
     }
@@ -44,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b9e81ffcf6c3e030",
+  "fuente_hash": "cfedf4772f9f0144",
   "origen": "meta-web"
 }

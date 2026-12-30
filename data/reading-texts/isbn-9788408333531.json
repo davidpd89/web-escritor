@@ -4,9 +4,8 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a lectores de misterio histórico sobre libros en 584 páginas. Kai Meyer cruza Leipzig en 1943, un niño encerrado de diez años y Robert Steinfeld casi treinta años después. Traduce María José Díez Pérez.",
+      "texto": "Atrae a lectores de intriga histórica que disfrutan con tramas de archivos, talleres y dobles líneas temporales. Kai Meyer enlaza la Leipzig bombardeada de 1943 con la pesquisa de Robert Steinfeld y Marie, en traducción de María José Díez Pérez.",
       "evidencias": [
-        "numero_paginas",
         "autores",
         "sinopsis_editorial",
         "traduccion"
@@ -14,20 +13,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Manuscrito misterioso a cambio de libertad y volúmenes encuadernados tras la muerte del padre abren la investigación. Marie acompaña a Robert hacia el ascenso del nazismo y una sociedad de encuadernadores. Secretos familiares atraviesan cuatro décadas europeas.",
+      "texto": "Un niño criado entre libros acepta recuperar un manuscrito durante el asedio, y décadas después aparecen volúmenes con el sello paterno encuadernados tras su muerte. La tensión combina una sociedad secreta de encuadernadores con el peso del nazismo sobre la memoria familiar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esperanza en París arranca el 14 de junio de 1940 en la capital francesa. Los libros, el niño y la noche empieza en Leipzig bombardeada en 1943 y salta casi treinta años. París ocupado frente a biblioteca familiar y encuadernadores.",
+      "texto": "La biblioteca de la niebla comparte el universo de Kai Meyer en tiempos convulsos, pero esta novela alterna el encierro de 1943 con una investigación de compraventa de libros antiguos. Frente a Esperanza en París, anclada en la ocupación de 1940, aquí el recorrido abarca cuatro décadas y el enigma de los lomos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408323419",
         "isbn-9791399311907"
       ]
     }
@@ -35,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0df73ae24699b624",
-  "origen": "meta-web"
+  "fuente_hash": "8ea51a8a9d39549b",
+  "origen": "gemini-web"
 }

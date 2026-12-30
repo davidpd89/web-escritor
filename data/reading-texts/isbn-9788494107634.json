@@ -1,35 +1,32 @@
 {
   "id": "isbn-9788494107634",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un manual universitario de nivel intermedio sirve a estudiantes de Economía y Finanzas que necesitan base analítica y casos aplicados. Hal R. Varian reúne el programa en 864 páginas, traducidas por Esther Rabasco Espáriz.",
+      "texto": "La microeconomía intermedia de Hal R. Varian está pensada para estudiantes universitarios que necesitan dominar el análisis económico. La novena edición incorpora ejemplos actuales, casos prácticos y un capítulo sobre estimación mediante datos observacionales y experimentales. Su organización por objetivos facilita el uso como manual de asignatura.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "traduccion",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Incorpora ejemplos contemporáneos, lectura de la crisis y un capítulo sobre datos observacionales y experimentales. Antoni Bosch Editor añade ejercicios, guía docente y diapositivas descargables.",
+      "modulo": "contenido_y_uso",
+      "texto": "La novena edición de Microeconomía intermedia añade un capítulo dedicado a estimar relaciones económicas con datos experimentales y observacionales. También incluye casos prácticos y referencias a la crisis económica. Los capítulos están dimensionados para sesiones docentes y cuentan con materiales descargables de apoyo: ejercicios, recursos para profesores y presentaciones PowerPoint.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial"
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Animal Spirits, no prioriza el sesgo psicológico narrativo sino el modelado formal por lecciones. Comparte el terreno cuantitativo con MATEMÁTICAS APLICADAS A LA ECONOMÍA Y LA EMPRESA, con foco teórico más amplio.",
+      "texto": "Matemáticas aplicadas a la economía y la empresa complementa Microeconomía intermedia con ejercicios resueltos de álgebra y cálculo. El manual de Hal R. Varian utiliza el análisis económico y los datos experimentales para estudiar las relaciones microeconómicas. Sistema fiscal español I_2026 aborda, en cambio, la normativa tributaria española y su aplicación al ámbito fiscal.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788498750393",
         "isbn-9788411922715"
       ]
     }
@@ -37,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "30ff68553f6fb09d",
-  "origen": "gemini-web"
+  "fuente_hash": "b8e693e73cf79608",
+  "origen": "copilot-web"
 }

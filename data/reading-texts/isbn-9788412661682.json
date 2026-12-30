@@ -1,32 +1,29 @@
 {
   "id": "isbn-9788412661682",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a los lectores interesados en la criminología aplicada: la autora desglosa diez móviles de homicidio en un volumen de 384 páginas. Sus mapas, fotografías y fichas examinan la codicia, la envidia o la frustración de cada caso.",
+      "texto": "Diez motivos para matar interesan a quien sigue los libros de criminología de Paz Velasco. La jurista y criminóloga ordena la codicia, la envidia, la soledad, el amor y el placer de matar en un decálogo de relatos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Estructura el estudio como un catálogo de conductas letales, apoyado en criterios forenses y documentales. El interés reside en clasificar lo que empuja a matar más que en construir un enigma de intriga.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Cada móvil se disecciona con fotografías, mapas y fichas de perfiles criminológicos. El enfoque es profesional: qué lleva a una persona a convertirse en asesino y qué se oculta tras actos difíciles de explicar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de La manzana podrida, renuncia al suspense narrativo para trabajar con casos y perfiles analíticos. Con Criminal-mente comparte el enfoque forense de su decálogo, pero acota el recorrido a diez tipologías de asesino.",
+      "texto": "Criminal-mente presenta la criminología, la ciencia forense y la psicología criminal en general. Muertes nada accidentales baja a diez modelos concretos de asesinar, con sus fichas y mapas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410649293",
         "isbn-9788434438279"
       ]
     }
@@ -34,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "714ff38113acaabd",
-  "origen": "gemini-web"
+  "fuente_hash": "b8fd6ea194b91c8a",
+  "origen": "meta-web"
 }

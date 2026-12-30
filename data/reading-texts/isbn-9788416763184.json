@@ -4,33 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adam Smith llega aquí en 200 páginas de Herder & Herder, clasificado por la editorial en cómic y novela gráfica. Esa presentación gráfica distingue esta La Riqueza de Las Naciones de las ediciones solo textuales de la misma obra.",
+      "texto": "El manga de Adam Smith ofrece una vía de entrada a quienes quieren conocer los fundamentos del liberalismo económico. La adaptación permite acercarse a sus argumentos sobre el capital, la especialización laboral y la formación de la riqueza mediante una presentación gráfica.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La defensa del libre mercado se presenta junto a las objeciones de Adam Smith al mercantilismo. El planteamiento incorpora las dimensiones morales e históricas de la economía y examina el papel que corresponde al Estado en su funcionamiento.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) ofrece el texto de Adam Smith en selección de libros, sin el envoltorio de cómic y novela gráfica. La mano invisible (Serie Great Ideas) reduce el foco a ese concepto dentro de la Serie Great Ideas.",
+      "texto": "La riqueza de las naciones, en su versión textual, permite estudiar directamente los argumentos económicos de Adam Smith. La adaptación al manga trabaja sobre esas mismas ideas mediante recursos gráficos, adecuados para un primer acercamiento a su pensamiento.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798174107830",
         "isbn-9788420650968",
-        "isbn-9788430601011"
+        "isbn-9798174107830"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f7a136898419546",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d75b71fb58542110",
+  "origen": "chatgpt-web"
 }

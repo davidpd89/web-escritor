@@ -1,35 +1,31 @@
 {
   "id": "isbn-9788446034711",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a los lectores de ficción especulativa que busquen un clásico distópico de trescientas cuatro páginas. Jack London plantea el relato con la traducción de Julio García Mardomingo.",
+      "texto": "Interesa a lectores de ciencia ficción distópica y crítica social que buscan una historia de anticipación centrada en las consecuencias políticas y económicas del capitalismo. La novela plantea un futuro imaginado desde una perspectiva que permite examinar críticamente la sociedad de su tiempo.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
-        "traduccion"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Plantea un futuro narrado como un pasado ya superado para examinar el capitalismo y sus mecanismos de control. El enfoque es visionario y combativo, apoyado en la traducción de Julio García Mardomingo sobre sus trescientas cuatro páginas. Funciona más como ficción política de anticipación que como crónica histórica.",
+      "modulo": "encaje_documentado",
+      "texto": "La obra utiliza la ficción de anticipación para construir una visión distópica del futuro. Su conflicto intelectual gira alrededor del capitalismo y de las transformaciones sociales que el autor proyecta mediante una narración concebida para cuestionar el orden económico imperante.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La gente del abismo, cambia el reportaje en los barrios londinenses por la fábula política de anticipación. Con El vagabundo de las estrellas comparte la ambición literaria de su autor, aunque aquí pesa más la denuncia social.",
+      "texto": "La llamada de lo salvaje presenta una aventura protagonizada por un animal, mientras que El Talón de Hierro se centra en una visión distópica de las transformaciones sociales y económicas. El vagabundo de las estrellas también propone una narración de carácter imaginativo, aunque parte de un planteamiento diferente al de esta reflexión sobre el futuro.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413375090",
+        "isbn-9788497944182",
         "isbn-9788491041184"
       ]
     }
@@ -37,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "38b5c43fcc189aa3",
-  "origen": "gemini-web"
+  "fuente_hash": "79a77859102726ee",
+  "origen": "chatgpt-web"
 }

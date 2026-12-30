@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuarto volumen de El Elfo Oscuro, pensado para lectores juveniles que buscan el origen completo de Drizzt Do`Urden en un solo tomo. Reúne tres novelas sobre su formación y su ruptura con una sociedad subterránea.",
+      "texto": "Conviene a lectores juveniles de fantasía oscura. Reúne en un tomo La morada, El exilio y El refugio, centrados en la formación de Drizzt Do'Urden bajo la guía de Zaknafein en Menzoberranzan.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Con el umbral de 14 años, plantea crueldad sistémica, intrigas familiares letales y combates constantes bajo el dominio de la reina Araña. La frialdad moral de Menzoberranzan puede resultar áspera para quien prefiere héroes sin sombras.",
+      "texto": "A partir de 14 años encaja por su violencia de espada y su intriga política. El entorno regido por la reina Araña impone una moral despiadada que puede resultar áspera para lectores más jóvenes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,22 +21,25 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Su premisa sigue el aprendizaje de armas de un príncipe drow junto a Zaknafein en la Antípoda Oscura. El conflicto nace de sostener la integridad personal allí donde la traición es norma.",
+      "texto": "El conflicto gira en torno a un príncipe que conserva su integridad en una ciudad sin principios. La trama sigue su madurez en la Antípoda Oscura hasta el choque inevitable con su propio pueblo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Compilación de Minotauro que agrupa La morada, El exilio y El refugio bajo la traducción de Emilio Muñiz y Olaya Muñiz Fondevilla. Evita comprar por separado las tres piezas que arman el recorrido inicial de Drizzt.",
+      "texto": "Esta entrega de Minotauro reúne tres novelas en tapa dura y figura como cuarto tramo de El Elfo Oscuro. Incorpora la traducción de Emilio Muñiz y Olaya Muñiz Fondevilla para quienes buscan el ciclo completo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
+        "editorial",
+        "edicion",
+        "saga_amazon",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Maestro comparte el universo de Reinos Olvidados y el rastro de Drizzt, aunque este ómnibus retrocede a su etapa formativa en Menzoberranzan. Frente a El siervo de la piedra, conserva la épica de mazmorra pero cambia el foco de los mercenarios por el dilema de casta.",
+      "texto": "Maestro comparte el universo de Reinos Olvidados y el rastro de Drizzt, aunque aquí pesa más el origen en Menzoberranzan. El siervo de la piedra abre otro frente del mismo mundo con un enfoque más fragmentado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -49,6 +52,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "60ad6360e8562482",
+  "fuente_hash": "9f8f304eb302a7aa",
   "origen": "gemini-web"
 }
