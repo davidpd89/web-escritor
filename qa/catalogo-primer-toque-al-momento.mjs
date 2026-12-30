@@ -31,7 +31,9 @@ const settled = page => page.waitForFunction(() => {
   return r.dataset.catalogueReady === 'true' && !r.dataset.facetsPending && !r.dataset.cataloguePainting && !r.classList.contains('catalogue-is-loading');
 }, null, { timeout: 60000 });
 const chip = (page, slug) => page.locator(`.catalogue-show-only--grandes label:has(input[value="${slug}"])`).first();
-// La etiqueta «Novela ×» sale donde estaba el botón: un segundo toque ahí mismo antes de 0,7 s no cuenta (doble toque).
+// La etiqueta «Novela ×» sale donde estaba el botón, y al quitarla vuelve el botón: un segundo toque ahí mismo antes de
+// 0,7 s no cuenta (doble toque). Vale en los dos sentidos, así que se espera antes de poner y antes de quitar.
+const press = async (page, slug) => { await page.waitForTimeout(800); await chip(page, slug).click(); };
 const drop = async page => { await page.waitForTimeout(800); await page.locator('.catalogue-cascade__chip').first().click(); };
 const painted = (page, hash, timeout = LIMITE) => page.waitForFunction(h => {
   const r = document.querySelector('[data-reading-catalogue]');
@@ -67,7 +69,7 @@ try {
   assert.ok(slugs.includes('novela') && slugs.length > 3, 'faltan los botones de arriba');
   await full.page.locator('[data-filter="q"]').first().focus(); await settled(full.page);
   for (const slug of slugs) {
-    await chip(full.page, slug).click(); await full.page.waitForFunction(h => location.hash === h, '#grande=' + slug); await settled(full.page);
+    await press(full.page, slug); await full.page.waitForFunction(h => location.hash === h, '#grande=' + slug); await settled(full.page);
     wanted[slug] = await state(full.page);
     await drop(full.page); await full.page.waitForFunction(() => !location.hash); await settled(full.page);
   }
@@ -78,7 +80,7 @@ try {
     (async () => {
       const run = await open(browser), { page } = run;
       for (const slug of slugs) {
-        await chip(page, slug).click(); await painted(page, '#grande=' + slug);
+        await press(page, slug); await painted(page, '#grande=' + slug);
         assert.deepEqual(await state(page), wanted[slug], `${slug}: lo pintado sin el índice no es lo del filtro completo`);
         if (slug !== slugs.at(-1)) { await drop(page); await painted(page, ''); }
       }
@@ -114,10 +116,10 @@ try {
   await Promise.all([
     (async () => {
       const run = await open(browser), { page } = run;
-      await chip(page, 'novela').click(); await painted(page, '#grande=novela');
+      await press(page, 'novela'); await painted(page, '#grande=novela');
       await drop(page); await painted(page, '');
       assert.deepEqual(await state(page), start, 'quitar el filtro no devuelve la lista de partida');
-      await chip(page, 'novela').click(); await painted(page, '#grande=novela');
+      await press(page, 'novela'); await painted(page, '#grande=novela');
       await page.goBack(); await painted(page, '');
       assert.deepEqual(await state(page), start, '«Atrás» no devuelve la lista de partida');
       run.release(); await settled(page);
@@ -126,7 +128,7 @@ try {
     })(),
     (async () => {
       const run = await open(browser), { page } = run;
-      await chip(page, 'novela').click(); await painted(page, '#grande=novela');
+      await press(page, 'novela'); await painted(page, '#grande=novela');
       await page.locator('[data-catalogue-pagination] a').first().click();
       run.release();
       await page.waitForFunction(() => /grande=novela/.test(location.hash) && /pagina=2/.test(location.hash), null, { timeout: 30000 }); await settled(page);
@@ -138,7 +140,7 @@ try {
     })(),
     (async () => {
       const run = await open(browser, { broken: true }), { page } = run;
-      await chip(page, 'novela').click(); run.release();
+      await press(page, 'novela'); run.release();
       await painted(page, '#grande=novela', 60000); await settled(page);
       assert.deepEqual(await state(page), wanted.novela, 'sin los ficheros de la primera pulsación el filtro no llega');
       await run.close('sin-datos');
