@@ -179,6 +179,21 @@ def _collective(name: str) -> str:
 # dos; quien entraba en una no veía los libros de la otra. Lista cerrada y comprobada libro a libro: quitar iniciales
 # por regla juntaría a James Robinson (cómic) con James A. Robinson (economía). Grafía que se muestra: variantes.
 AUTORES_UNIFICADOS = {
+    # 30/12: mismo identificador de Amazon o de Wikidata, comprobado libro a libro.
+    'Sun Tzu': ('Sunzi',),
+    'Aristóteles': ('Aristotle',),
+    'Yevgueni Zamiatin': ('Evgueni Zamiatin',),
+    'Disney': ('Disney Disney',),
+    'Neal Shusterman': ('Shusterman',),
+    'Baltasar Gracián': ('Baltasar Gracian y. Morales',),
+    'Javier Bizarro': ('Francisco Javier Bizarro Benítez',),
+    'Carlo Collodi': ('Collodi',),
+    'Lena Valenti': ('Valenti',),
+    'Raquel Rossis Alfonso': ('Rossis Alfo',),
+    'Ibn Hazm de Córdoba': ('Abu Muhammad Alí Ibn Hazm',),
+    'Antón Gómez-Escolar': ('Gómez Escolar',),
+    'Ernesto Ariganello': ('Ariganello',),
+    'Bonalletra Alcompàs': ('Bonalletra',),
     # 30/12: nombre y apellido cambiados de sitio, sin tilde o con tratamiento en la fuente.
     'William James': ('James William',),
     'Kintto Lucas': ('Lucas Kintto',),
@@ -438,6 +453,25 @@ def _split_pair(name: str, pattern: str) -> list[str]:
     if pattern.startswith(r"\s*,") and len(parts) == 2 and len(parts[0].split()) >= 3 and len(parts[1].split()) == 1:
         return parts
     return [name]
+
+
+# Dos personas con la misma firma: su ficha juntaba los libros de las dos. Aquí se dice, libro a libro, de quién es cada
+# uno: el nombre completo de la persona, o None si la firma sobra. Se comprueba en la editorial antes de añadirlo.
+HOMONIMOS = {
+    # 30/12: el de los Inklings; «Calma total» es del novelista estadounidense.
+    'isbn-9791387521486': {'Charles Williams': 'Charles Walter Stansby Williams'},
+    # 30/12: el físico de la Complutense; «Ruta del alba» y «Pais del noroeste» son del poeta.
+    'isbn-9791387941017': {'Antonio Moreno': 'Antonio Moreno González'},
+    # 30/12: el jurista de Almodóvar del Río. En el de la toxina la firma sobra: es solo de Manuel Antonio Rubio Sánchez.
+    'isbn-9788411315661': {'Antonio Manuel': 'Antonio Manuel Rodríguez Ramos'},
+    'isbn-9788491494171': {'Antonio Manuel': None},
+}
+
+
+def separar_homonimos(ident, names) -> list[str]:
+    """Las firmas de un libro con cada homónimo por su nombre completo (`HOMONIMOS`). Idempotente."""
+    tabla = HOMONIMOS.get(ident, {})
+    return list(dict.fromkeys(n for n in (tabla.get(name, name) for name in names or []) if n))
 
 
 def split_authors(names) -> list[str]:

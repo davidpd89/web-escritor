@@ -27,7 +27,7 @@ AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from amazon_autores import quitar_id_compartido  # noqa: E402
-from reading_intake_core import _name_words, persona_unica, author_index, canonical_authors, display_author, grafia_de_ficha, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, persona_unica, author_index, canonical_authors, display_author, grafia_de_ficha, separar_homonimos, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_normalizar import firma_limpia  # noqa: E402
@@ -148,8 +148,11 @@ def record_retirements(retired, changed, authors, today):
     known = {r['url'] for r in payload['retiradas']}
     for author in retired:
         url = AUTHOR_URL.format(author['slug'])
-        heirs = sorted({AUTHOR_URL.format(slugs[n]) for _, old, new in changed if author['nombre'] in old
-                        for n in new if n in slugs})
+        # Heredan las firmas que sustituyen a la retirada, no los coautores que ya estaban en el libro (30/12: «Rossis
+        # Alfo» apuntaba también a Vicente del Rosario). Si en ningún libro aparece una firma nueva, los que quedan.
+        cambios = [(set(old), set(new)) for _, old, new in changed if author['nombre'] in old]
+        nombres = set().union(*(new - old for old, new in cambios)) or set().union(*(new for _, new in cambios))
+        heirs = sorted({AUTHOR_URL.format(slugs[n]) for n in nombres if n in slugs})
         # La ficha nueva puede heredar la misma dirección («Stanislaw Lem» → «Stanisław Lem»): sigue viva, no es una baja.
         if url not in known and url not in vivas and heirs:
             payload['retiradas'].append({'url': url, 'nombre': author['nombre'], 'retirada': today,
@@ -204,6 +207,7 @@ FIRMAS_DISTINTAS = [
     {'Jean Giraud', 'MOEBIUS'}, {'Amelia Mayo', 'Júlia Díez'}, {'Benedicto XVI', 'Joseph Ratzinger'},
     {'El Torres', 'Juan Antonio Torres García'}, {'Tres Iniciados', 'William Walker Atkinson'},
     {'Cyndarion', 'Cyndarion y Galitica'}, {'Luis Fresno', 'Fresno, Carlos y Luis'},
+    {'Ricarda Jordan', 'Sarah Lark'}, {'Buronson', 'Sho Fumimura'}, {'Pierdomenico Baccalario', 'Ulysses Moore'},
 ]
 
 
@@ -373,6 +377,11 @@ def rename_in_descriptions(catalogue, changed):
     for ident, old, new in changed:
         book = books[ident]
         text = book.get('descripcion_breve')
+        if text and set(new) < set(old):  # una firma que sobraba: «de Antonio Manuel, Manuel Antonio Rubio Sánchez»
+            for sobra in set(old) - set(new):
+                text = text.replace(f'{sobra}, ', '', 1)
+            book['descripcion_breve'] = text
+            continue
         if not text or len(old) != len(new):
             continue
         for before, after in zip(old, new):
@@ -416,7 +425,7 @@ def normalizar():
     indice = author_index([display_author(a['nombre']) for a in authors['autores']])  # las fichas ya corregidas, como se muestran
     taken = collections.Counter(work_key(b, b['autores']) for b in catalogue['libros'])
     for book in catalogue['libros']:
-        fixed = canonical_authors(split_authors(book['autores']), indice)
+        fixed = separar_homonimos(book['id'], canonical_authors(split_authors(book['autores']), indice))
         if fixed != book['autores']:
             # Como en `unify_variants`: si la grafía de la ficha dejara dos ediciones con el mismo título y autores,
             # esta se queda como estaba (el contrato las pide en una ficha; lo decide la carga). 14/12: isbn-9788419356871.

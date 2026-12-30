@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
-from reading_intake_core import AUTORES_UNIFICADOS, author_index, canonical_authors, display_author_page, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import AUTORES_UNIFICADOS, HOMONIMOS, author_index, canonical_authors, display_author_page, separar_homonimos, split_authors, unify_spellings  # noqa: E402
 
 
 class AuthorVariantsTest(unittest.TestCase):
@@ -121,6 +121,16 @@ class AuthorVariantsTest(unittest.TestCase):
             self.assertEqual(split_authors([name]), [name], "la grafía elegida no puede cambiar ni ser variante de otra")
             for variant in variants:
                 self.assertEqual(split_authors([variant]), [name])
+
+    def test_homonimos_se_separan_libro_a_libro(self):
+        # 30/12: la ficha de Charles Williams juntaba al novelista de «Calma total» con el de los Inklings.
+        self.assertEqual(separar_homonimos("isbn-9791387521486", ["Charles Williams"]), ["Charles Walter Stansby Williams"])
+        self.assertEqual(separar_homonimos("isbn-9791399109115", ["Charles Williams"]), ["Charles Williams"])
+        self.assertEqual(separar_homonimos("isbn-9788491494171", ["Antonio Manuel", "Manuel Antonio Rubio Sánchez"]),
+                         ["Manuel Antonio Rubio Sánchez"])
+        for ident, tabla in HOMONIMOS.items():
+            for completa in filter(None, tabla.values()):
+                self.assertEqual(separar_homonimos(ident, split_authors([completa])), [completa], "idempotente")
 
     def test_mismo_identificador(self):
         import importlib.util
@@ -485,6 +495,25 @@ class AuthorSplitTest(unittest.TestCase):
                                       {"autores": [{"nombre": "Stanisław Lem", "slug": "stanislaw-lem"}]}, "2026-12-26")
             self.assertEqual(module.read(module.RETIREMENTS)["retiradas"], [])
 
+    def test_el_coautor_no_hereda_la_ficha_retirada(self):
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_coautor", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        fichas = {"autores": [{"nombre": "Ana Ruiz Gil", "slug": "ana-ruiz-gil"}, {"nombre": "Luis Paz", "slug": "luis-paz"}]}
+        for cambios, heredera in (
+                ([("x", ["Luis Paz", "Ruiz Gi"], ["Luis Paz", "Ana Ruiz Gil"])], "ana-ruiz-gil"),
+                # La firma sobraba en un libro y se sustituye en otro: hereda la que la sustituye.
+                ([("x", ["Ruiz Gi", "Luis Paz"], ["Luis Paz"]), ("y", ["Ruiz Gi"], ["Ana Ruiz Gil"])], "ana-ruiz-gil"),
+                # Solo sobraba: queda quien firma el libro.
+                ([("x", ["Ruiz Gi", "Luis Paz"], ["Luis Paz"])], "luis-paz")):
+            with tempfile.TemporaryDirectory() as tmp:
+                module.RETIREMENTS = Path(tmp) / "bajas.json"
+                module.record_retirements([{"nombre": "Ruiz Gi", "slug": "ruiz-gi"}], cambios, fichas, "2026-12-30")
+                self.assertEqual([r["sustituidaPor"] for r in module.read(module.RETIREMENTS)["retiradas"]],
+                                 [[module.AUTHOR_URL.format(heredera)]])
+
     def test_heir_chains_resolve_to_live_profiles(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("normalize_authors", ROOT / "scripts/normalize-reading-authors.py")
@@ -504,6 +533,15 @@ class AuthorSplitTest(unittest.TestCase):
                                 {"id": "b", "autores": ["A", "B"], "descripcion_breve": "X, de A/B."}]}
         module.rename_in_descriptions(catalogue, [("a", ["Lim Lina"], ["Lina Lim"]), ("b", ["A/B"], ["A", "B"])])
         self.assertEqual([b["descripcion_breve"] for b in catalogue["libros"]], ["Unholy Blood 01, de Lina Lim.", "X, de A/B."])
+
+    def test_la_descripcion_pierde_la_firma_que_sobraba(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_sobra", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        cat = {"libros": [{"id": "x", "descripcion_breve": "Protocolo, de Ana Gil, Luis Sanz. Edición de Sur."}]}
+        module.rename_in_descriptions(cat, [("x", ["Ana Gil", "Luis Sanz"], ["Luis Sanz"])])
+        self.assertEqual(cat["libros"][0]["descripcion_breve"], "Protocolo, de Luis Sanz. Edición de Sur.")
 
     def test_retired_page_is_removed_only_when_the_retirement_is_recorded(self):
         import importlib.util
