@@ -45,7 +45,8 @@ class Entrevistas(unittest.TestCase):
     def test_pagina_vacia_invita_y_lleva_la_pestana(self):
         html = self.pagina([])
         self.assertIn('https://davidportodiaz.com/recomendaciones/entrevistas/', html)
-        self.assertIn('davidportodiaz@gmail.com', html)
+        self.assertIn('data-email-reveal data-email-subject="Entrevista"', html)
+        self.assertNotIn('davidportodiaz@gmail.com', html.split('<main')[1].split('</main>')[0])
         self.assertIn('aria-current="page">Entrevistas</a>', html)
         self.assertNotIn('{{', html.split('<main')[1].split('</main>')[0])
 

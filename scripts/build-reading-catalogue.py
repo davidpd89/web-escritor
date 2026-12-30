@@ -9828,7 +9828,6 @@ def render_interviews_page(data, template, items):
     canonical = SITE + entrevistas.BASE
     crumbs = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE)]
     nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{crumbs[-1][0]}</li>'
-    mailto = 'mailto:davidportodiaz@gmail.com?subject=Entrevista&body=Nombre%3A%0D%0AProfesi%C3%B3n%3A%0D%0ALibros%20o%20trabajos%3A%0D%0A'
     cards = []
     for i in items:
         ficha = entrevistas.BASE + i['slug'] + '/'
@@ -9845,7 +9844,7 @@ def render_interviews_page(data, template, items):
             '<h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
             '<p class="catalogue-intro">Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
             'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
-            '<p class="catalogue-intro">Escríbeme a <a href="' + esc(mailto) + '">davidportodiaz@gmail.com</a> con el asunto «Entrevista» y cuéntame '
+            '<p class="catalogue-intro"><a href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a> con el asunto «Entrevista» y cuéntame '
             'tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p>'
             + listado + f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
             '<p><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></main>')
