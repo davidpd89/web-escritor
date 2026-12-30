@@ -81,6 +81,9 @@ REGENERADOS_VERSIONADOS = ('data/content-registry.json', 'mapa-del-sitio/index.h
 # rebase). 25/12, #3055: la PR diaria del directorio del Atlas chocaba con main en atlas-literario/index.html (nuevo
 # ?v= del CSS) y regenerar-pr abortaba con «Conflictos que no son generados», sin nada que mirar a mano.
 REGENERADAS_POR_SECUNDARIOS = ('atlas-literario/index.html', 'atlas-literario/*/index.html')
+# Las convocatorias dependen del día y build-radar-opportunities.py las reescribe en cada montaje (también al desplegar).
+DEL_DIA = ('convocatorias-escritores/index.html', 'convocatorias-escritores/opportunities.json',
+           'convocatorias-escritores/deadlines.ics')
 
 
 def generado(path: str) -> bool:
@@ -92,6 +95,11 @@ def regenerable(path: str) -> bool:
     """Un conflicto aquí se resuelve con la versión de main y se reconstruye, no lo mira una persona."""
     return (generado(path) or path in REGENERADOS_VERSIONADOS
             or any(fnmatch.fnmatch(path, patron) for patron in REGENERADAS_POR_SECUNDARIOS))
+
+
+def rehecho(path: str) -> bool:
+    """Lo reescribe cada montaje, también el del despliegue: que una carga no lo suba no pierde nada."""
+    return regenerable(path) or path in DEL_DIA
 
 
 def entrada(path: str) -> bool:

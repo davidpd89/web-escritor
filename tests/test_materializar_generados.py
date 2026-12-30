@@ -36,6 +36,18 @@ class UnaSolaCadena(unittest.TestCase):
         rebase = (ROOT / 'scripts' / 'rebase-regenerando.py').read_text(encoding='utf-8')
         self.assertIn("('build-atlas-pages.py'", rebase, 'regenerable sin builder que las rehaga tras el rebase')
 
+    def test_la_carga_no_avisa_de_lo_que_rehace_cada_montaje(self):
+        """#3362: el atlas y las convocatorias salían en cada carga como «sin permiso para publicarse»."""
+        for pagina in ('atlas-literario/index.html', 'atlas-literario/paris/index.html', *mat.DEL_DIA):
+            self.assertTrue(mat.rehecho(pagina), pagina)
+        for perdida in ('data/atlas/catalogue.json', 'data/radar-opportunities.json', 'scripts/nuevo.py'):
+            self.assertFalse(mat.rehecho(perdida), perdida)
+        # Un conflicto en las convocatorias sigue siendo un conflicto: el rebase no las rehace.
+        self.assertFalse(mat.regenerable('convocatorias-escritores/index.html'))
+        versionado = subprocess.run(['git', 'ls-files', 'convocatorias-escritores'], cwd=ROOT, capture_output=True,
+                                    text=True, check=True).stdout.split()
+        self.assertEqual(set(versionado), set(mat.DEL_DIA), 'fichero de convocatorias sin declarar en DEL_DIA')
+
     def test_el_codigo_de_recomendaciones_no_es_generado(self):
         self.assertFalse(mat.generado('recomendaciones/reading-catalogue.js'))
         self.assertTrue(mat.generado('recomendaciones/libro/x/index.html'))

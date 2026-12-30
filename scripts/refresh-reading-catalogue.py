@@ -2173,10 +2173,13 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     paths = git_estado.rutas(ROOT)
     outside = [p for p in paths if not publisher.allowed_path(p)]
     if outside:
-        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros.
-        print(f'::warning title=Ficheros que no se suben::{outside}'[:900], flush=True)
-        avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
-                     'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
+        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros. El atlas y las
+        # convocatorias los rehace el propio montaje y salían en el aviso en cada carga (#3362): solo se avisa del resto.
+        perdidos = [p for p in outside if not materializar.rehecho(p)]
+        if perdidos:
+            print(f'::warning title=Ficheros que no se suben::{perdidos}'[:900], flush=True)
+            avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
+                         'No se han subido: ' + ', '.join(f'`{p}`' for p in perdidos[:40]))
         paths = [p for p in paths if publisher.allowed_path(p)]
         git_estado.soltar(ROOT, outside)
     if not paths:
