@@ -29,10 +29,13 @@ OCCUPATION = re.compile(
     r'profesor|profesora|cient[ií]fic[oa]|bi[oó]log[oa]|f[ií]sic[oa]|qu[ií]mic[oa]|abogad[oa])\b', re.I)
 MAX_CHARS = 600
 MIN_CHARS = 60
+# El resumen llega a veces con las frases pegadas al quitar las notas («boliviano.Su obra», Alcides Arguedas, 29/12).
+PEGADAS = re.compile(r'(?<=[a-záéíóúüñ]{2}|\d{2}|.[)»”])\.(?=[¿¡«“]?[A-ZÁÉÍÓÚÑ][a-záéíóúüñ ])')
 
 
 def clean_extract(text: str) -> str:
     text = re.sub(r'\s*\[[0-9a-z ]{1,4}\]', '', ' '.join(str(text).split()))
+    text = PEGADAS.sub('. ', text)
     if len(text) <= MAX_CHARS:
         return text
     cut = text[:MAX_CHARS]

@@ -37,6 +37,8 @@ PREGUNTAN_AL_INDICE = {
     'tests/test_source_control_bytes.py',
     # Comprueban qué deja en el índice de un repo temporal la bisección (rutas fantasma) y git_estado (quitar/preparar).
     'tests/test_biseccion_carga.py', 'tests/test_carga_r22_latentes.py',
+    # Compara las páginas guardadas en git, no el árbol publicado.
+    'tests/test_section_context_espejo_js.py',
     # El lector único de rutas (CI-027) lee con -z las rutas raras de un repo temporal.
     'tests/test_git_rutas_nul.py',
     # El catálogo troceado: si git aún sigue el JSON único (borrado pendiente) y si la cuarentena lo sacó del índice.
@@ -61,6 +63,8 @@ class Repo(unittest.TestCase):
         siempre = unittest.mock.patch.dict(os.environ, CONSTRUIR_SIEMPRE="1")  # el builder de estas pruebas es de mentira
         siempre.start()
         self.addCleanup(siempre.stop)
+        # La puerta de la PR exporta «no construyas»; este repositorio es de mentira y sí construye en él.
+        os.environ.pop('WEB_ESCRITOR_LLAMANTE', None)  # patch.dict lo repone al terminar
         self.dir = Path(tempfile.mkdtemp())
         _git(self.dir, 'init', '-q')
         for rel in ('index.html', 'libros/index.html', 'recomendaciones/a/index.html', 'recomendaciones/año.html',

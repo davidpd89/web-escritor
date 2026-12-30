@@ -52,6 +52,8 @@ html.v1 .bk-perfil .bk-plegada>summary h2{font-size:1.05rem;}
 html.v1 .bk-perfil .bk-plegada__cuerpo{padding:0 1.5rem 1.3rem;font:400 .93rem/1.6 var(--font-ui);}
 html.v1 .bk-perfil .bk-plegada__cuerpo>*+*{margin-top:.6rem;}
 html.v1 .bk-perfil .bk-plegada__cuerpo ul:not([class]){padding-left:1.2rem;list-style:disc;}
+/* Fuentes: el enlace mide 20 px de alto; el relleno llega a los 24 que pide WCAG 2.5.8 sin mover el texto. */
+html.v1 .bk-perfil :is(.bk-plegada__cuerpo li,.bk-ranking li,.bk-ranking li>span)>a{padding-block:2px;}
 html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
 
 /* Próximos y novedades: una fila que se desliza (también en escritorio, 27/12 p19), con la tarjeta del catálogo, su

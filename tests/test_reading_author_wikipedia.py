@@ -38,6 +38,13 @@ class WikipediaBioTests(unittest.TestCase):
         self.assertLessEqual(len(cut), 600)
         self.assertTrue(cut.endswith('.'))
 
+    def test_glued_sentences_are_separated_and_cut_without_ellipsis(self):
+        # Alcides Arguedas (29/12): sin espacio tras el punto no se veía el final de frase y quedaba cortada con «…».
+        cut = clean_extract('Alcides Arguedas fue un escritor boliviano.Su obra abordó la identidad nacional. ' + 'palabra ' * 90)
+        self.assertEqual(cut, 'Alcides Arguedas fue un escritor boliviano. Su obra abordó la identidad nacional.')
+        self.assertEqual(clean_extract('J.R.R. Tolkien publicó en Booket.com y S.A. de C.V. sus obras (1998).También más.'),
+                         'J.R.R. Tolkien publicó en Booket.com y S.A. de C.V. sus obras (1998). También más.')
+
     def test_manual_and_already_filled_authors_are_not_touched_and_misses_are_not_retried_daily(self):
         authors = {'autores': [
             {'nombre': 'Manual', 'tipo': 'manual', 'nacimiento': '1960-01-01'},
