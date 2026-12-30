@@ -68,6 +68,12 @@ class FuentesDeEditorialTests(unittest.TestCase):
         self.assertIn('corazon', tildes.own_title_words('recomendaciones/editoriales/100-acres/index.html'))
         self.assertEqual(self.escanea('100-acres'), [])
 
+    def test_nombre_de_saga_del_autor_es_titulo_de_obra(self):
+        """30/12, run 52796291660: «The Taylors Version» (Elizabeth Eulberg) es el nombre en inglés de su serie."""
+        palabras = tildes.own_title_words('recomendaciones/autores/elizabeth-eulberg/index.html')
+        self.assertIn('version', palabras)
+        self.assertNotIn('version', tildes.own_title_words('recomendaciones/autores/no-existe/index.html'))
+
     def test_otro_sello_y_la_prosa_propia_siguen_señalándose(self):
         self.assertEqual(self.escanea('no-existe'), ['corazon'])
         self.assertEqual(self.escanea('100-acres', '<p>Tambien publica novela.</p>'), ['tambien'])
