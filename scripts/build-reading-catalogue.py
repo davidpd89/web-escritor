@@ -57,6 +57,7 @@ import idiomas_libro
 import extras_amazon
 import obras_pantalla
 import oficios_libro
+import entrevistas  # noqa: E402
 import premios_libros
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url, precio_socio  # noqa: F401
 import coherencia_sagas  # el texto de autor, sin contradecir los números reales de sus sagas
@@ -8490,7 +8491,7 @@ def oficios_con_lista(data):
 
 def oficios_enlaces(data, sin=None):
     """Botones para pasar de un oficio a otro (autores, traductores, ilustradores, voces, reparto, dirección, música)."""
-    todos = [('autores', 'Autores', AUTHORS_BASE), *oficios_con_lista(data)]
+    todos = [('autores', 'Autores', AUTHORS_BASE), *oficios_con_lista(data), ('entrevistas', 'Entrevistas', entrevistas.BASE)]
     return ('<ul class="catalogue-tags catalogue-tags--compact oficios-nav" aria-label="Quién hace los libros y sus películas">' + ''.join(
         '<li><a href="' + base + '"' + (' aria-current="page"' if k == sin else '') + '>' + esc(n) + '</a></li>' for k, n, base in todos) + '</ul>')
 
@@ -9819,7 +9820,8 @@ def hub_facet_counts(rows):
 
 def author_hub_spec():
     return {'key': 'autores', 'hub_class': 'catalogue-authors-hub', 'base': AUTHORS_BASE, 'noun_one': 'autor', 'noun_many': 'autores', 'crumb': 'Autores', 'h1': 'Autores', 'h2': 'Los autores',
-            'lead': 'Descubre a los autores de los libros recomendados: qué escriben, sus últimos y próximos libros, y dónde encontrarlos.',
+            'lead': 'Descubre a los autores de los libros recomendados: qué escriben, sus últimos y próximos libros, y dónde encontrarlos. '
+                    '¿Escribes o traduces? <a href="/recomendaciones/entrevistas/">Cuenta tu trabajo en una entrevista</a>.',
             'quiz': '¿Qué te apetece leer? Haz el test y encuentra a tu próximo autor', 'min_owners': 5, 'search_label': 'Buscar por autor, título o ISBN', 'search_placeholder': 'Nombre, libro o ISBN',
             'title': 'Autores de los libros recomendados | David Porto Díaz', 'description': '{n} autores de los libros recomendados: filtra por tipo de libro, género y edad, y descubre sus últimos y próximos lanzamientos.',
             'other_link': '<a class="text-action" href="/recomendaciones/editoriales/">Editoriales del catálogo</a>',
@@ -9832,6 +9834,41 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
     # Traductores, voces o reparto tienen índice propio: se pasa de uno a otro desde la cabecera, como en ellos.
     botones = oficios_enlaces(data, 'autores') if data and page_number == 1 else ''
     return render_hub_index({**author_hub_spec(), 'botones': botones}, rows, books, template, data, page_number)
+
+
+def render_interviews_page(data, template, items):
+    """/recomendaciones/entrevistas/ (30/12, David: mismo formato que autores y catálogo): la invitación y las tarjetas."""
+    title = 'Entrevistas a escritores, traductores e ilustradores | David Porto Díaz'
+    description = ('Entrevistas a quienes escriben, traducen, ilustran y narran libros. '
+                   '¿Quieres contar tu trabajo? Escríbeme y te mando las preguntas.')
+    canonical = SITE + entrevistas.BASE
+    crumbs = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE)]
+    nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{crumbs[-1][0]}</li>'
+    cards = []
+    for i in items:
+        ficha = entrevistas.BASE + i['slug'] + '/'
+        cover = ('<span class="catalogue-cover-box"><img class="catalogue-book-cover" src="' + esc(i['foto']) + '" alt="' + esc(i['nombre'])
+                 + '" width="800" height="1200" loading="lazy" decoding="async"></span>')
+        body = (f'<p class="eyebrow catalogue-when">{esc(i["profesion"])}</p><h3><a href="{ficha}">{esc(i["nombre"])}</a></h3>'
+                f'<p class="catalogue-author">{esc(i["libro"])}</p><p class="catalogue-card__description">«{esc(i["frase"])}»</p>')
+        cards.append(f'<li class="catalogue-card" data-groups="{esc(i["oficio"])}" data-dates="{i["fecha"]}"><a class="catalogue-card__cover" href="{ficha}">'
+                     f'{cover}</a><div>{body}</div></li>')
+    listado = (f'<h2 class="sr-only">Todas las entrevistas</h2><ul class="catalogue-grid">{"".join(cards)}</ul>' if cards else
+               '<h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p>')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub" data-family="recomendaciones">'
+            '<header class="catalogue-heading"><h1>Entrevistas</h1>' + oficios_enlaces(data, 'entrevistas') + '</header>'
+            '<h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
+            '<p class="catalogue-intro">Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
+            'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
+            '<p class="catalogue-intro"><a href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a> con el asunto «Entrevista» y cuéntame '
+            'tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p>'
+            + listado + f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
+            '<p><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></main>')
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Entrevistas', 'description': description,
+         'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}},
+        _breadcrumb_schema(crumbs)]}
+    return render_detail_page(template, main, canonical, title, description, schema, None)
 
 
 PUBLISHERS_BASE = '/recomendaciones/editoriales/'
@@ -10102,6 +10139,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     author_pages = max(1, math.ceil(len(una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
     publisher_hub_rows = una_vez('filas-sellos', (catalogue_publishers, books, data), lambda: publisher_rows(catalogue_publishers, books, data, data_anchor(books)))
     publisher_index_pages = max(1, math.ceil(len(publisher_hub_rows) / CATALOGUE_PAGE_SIZE))
+    outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, entrevistas.load(root))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))
@@ -10110,7 +10148,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), premiados=premiados,
-                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data))])
+                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data)), ('Entrevistas', entrevistas.BASE)])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
@@ -10235,7 +10273,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     registry['entries'] = registry_entries(books)
     registry['entries'] += [{'id': 'reading-author-' + a['slug'], 'url': author_url(a), 'label': a['nombre'], 'shortLabel': a['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': author_url(a).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if a['slug'] in thin_authors else {})} for a in active_authors]
     registry['entries'] += [{'id': 'reading-publisher-' + p['slug'], 'url': publisher_url(p), 'label': p['nombre'], 'shortLabel': p['nombre'], 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': publisher_url(p).lstrip('/') + 'index.html', **({'searchIndex': False, 'sitemap': False} if publisher_is_thin(p, books, anchor) else {})} for p in active_publishers]
-    registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'))]
+    registry['entries'] += [{'id': 'reading-index-' + key, 'url': '/recomendaciones/' + key + '/', 'label': label, 'shortLabel': label, 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'footerEligible': True, 'audience': ['reader'], 'jobs': ['buscar-lecturas'], 'sourceFile': 'recomendaciones/' + key + '/index.html'} for key, label in (('autores', 'Autores'), ('editoriales', 'Editoriales del catálogo'), ('entrevistas', 'Entrevistas'))]
     registry['entries'] += saga_registry_entries(sagas)
     if sagas:
         registry['entries'].append({'id': 'reading-index-sagas', 'url': SAGAS_BASE, 'label': SAGAS_NOMBRE, 'shortLabel': 'Sagas en orden', 'type': 'article', 'territory': 'recomendaciones',
