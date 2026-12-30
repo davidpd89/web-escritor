@@ -548,6 +548,48 @@ def test_publisher_crons_are_utc_and_cover_both_dst_offsets():
     assert "--wait-until-send" in text
 
 
+def test_un_corte_de_red_se_reintenta_en_el_mismo_ciclo():
+    """30/12: el canal que falla recupera su mensaje y los que había detrás; lo enviado no se repite ni se pierde."""
+    from tempfile import TemporaryDirectory
+    from reading_telegram import run
+    libros = [{"asin": f"B00000000{n}", "title": f"Libro {n}", "authors": ["Autora"], "synopsis": "Texto.",
+               "categories": ["novela"], "release_date": "2026-12-30"} for n in range(3)]
+    canales = [{"chat_id": "@a", "token_env": "T"}, {"chat_id": "@b", "token_env": "T"}]
+    trabajos = [(c, b) for b in libros for c in canales]
+    enviados, fallos, reloj, siestas = [], [1], [1000.0], []
+
+    def sender(token, chat, texto, foto=None, **extra):
+        if chat == "@b" and fallos:
+            fallos.pop()
+            return f"retry:{int(reloj[0]) + 300}", None
+        enviados.append((chat, texto))
+        return "sent", len(enviados)
+
+    def dormir(segundos):
+        siestas.append(segundos)
+        reloj[0] += segundos
+
+    with TemporaryDirectory() as tmp, patch.dict("os.environ", {"T": "x"}), \
+            patch("reading_telegram.interleave", return_value=trabajos), \
+            patch("reading_telegram.channel_jobs", return_value=[]), \
+            patch("reading_telegram.message", side_effect=lambda b, tag: b["asin"]), \
+            patch("reading_telegram.time.sleep"), patch("reading_telegram.time.time", side_effect=lambda: reloj[0]):
+        res = reading_telegram_worker.con_reintentos(
+            lambda: run({"channels": canales, "books": libros}, date(2026, 12, 30), Path(tmp) / "d.db", True,
+                        sender=sender),
+            dormir=dormir, reloj=lambda: reloj[0])
+    assert sorted(enviados) == sorted((c["chat_id"], b["asin"]) for c, b in trabajos)
+    assert len(res) == 6 and {r["status"] for r in res} == {"sent"}
+    assert siestas == [301]
+
+
+def test_un_limite_largo_no_ocupa_el_ciclo_y_sigue_avisando():
+    res = reading_telegram_worker.con_reintentos(
+        lambda: [{"chat_id": "@a", "asin": "x", "status": "retry:5000"}],
+        dormir=lambda s: (_ for _ in ()).throw(AssertionError("no debe esperar")), reloj=lambda: 1000)
+    assert res[0]["status"] == "retry:5000"
+
+
 def test_seconds_until_send():
     from datetime import datetime
     from zoneinfo import ZoneInfo

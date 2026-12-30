@@ -418,6 +418,34 @@ def kindle_cycle(root: Path, seleccion: str, live=False, github_state=False):
     return report
 
 
+REINTENTOS = 2
+ESPERA_REINTENTO_MAX = 900
+
+
+def con_reintentos(enviar, dormir=time.sleep, reloj=time.time):
+    """Repite el envío cuando algún destino quedó en `retry:` (corte de red o límite de ritmo), sin salir del ciclo.
+
+    30/12 (run 52730477282): un corte de red paró un canal a mitad y su resto del día quedaba para los arranques de
+    rescate, que GitHub puede retrasar hasta después de las 15:00 (cerrados). `run` no repite lo ya enviado."""
+    finales = {(r.get("chat_id"), r.get("asin")): r for r in enviar()}
+    for _ in range(REINTENTOS):
+        plazos = [int(r["status"].rsplit(":", 1)[1]) for r in finales.values()
+                  if r["status"].startswith(("retry:", "skipped:retry:"))]
+        if not plazos:
+            break
+        espera = max(plazos) - reloj()
+        if espera > ESPERA_REINTENTO_MAX:
+            break  # límite largo: lo recoge un arranque de rescate, no se ocupa el runner
+        dormir(max(0, espera) + 1)
+        for r in enviar():
+            clave = (r.get("chat_id"), r.get("asin"))
+            # Lo que ya acabó en esta ejecución vuelve como `skipped:…`: vale el resultado original.
+            if clave in finales and r["status"].startswith("skipped:") and "retry:" not in finales[clave]["status"]:
+                continue
+            finales[clave] = r
+    return list(finales.values())
+
+
 def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False, scheduled=False):
     root = root.resolve()
     now = datetime.now(ZoneInfo("Europe/Madrid"))
@@ -498,15 +526,17 @@ def cycle(root: Path, live=False, github_state=False, test_asin=None, wait=False
     if test_asin:
         deliveries = smoke(catalog, test_asin, db_path, live, checkpoint=checkpoint)
     else:
-        deliveries = run(
+        resolver = cover_resolver(cover_fixes) if live else None
+        enviar = lambda: run(  # noqa: E731
             catalog,
             today,
             db_path,
             live,
             checkpoint=checkpoint,
             now=now,
-            cover_resolver=cover_resolver(cover_fixes) if live else None,
+            cover_resolver=resolver,
         )
+        deliveries = con_reintentos(enviar) if live else enviar()
     # Ambiguous or rejected deliveries alert in the cycle where they happen; afterwards they are
     # 'skipped:*' (already reported, never resent) and must not keep every cycle of the day red.
     attention = any(
