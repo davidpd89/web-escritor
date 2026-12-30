@@ -66,6 +66,11 @@ try {
       if (closeWith === 'button') await page.locator('[data-explore-close]').click();
       else if (closeWith === 'Escape') await page.keyboard.press('Escape');
       else {
+        // El menú entra deslizándose: medido antes de llegar, el clic «al fondo» cae en un enlace del menú y cambia de página.
+        await page.waitForFunction(() => {
+          const d = document.querySelector('[data-explore-dialog]');
+          return d.getBoundingClientRect().left >= 0 && !d.getAnimations().length;
+        });
         const bounds = await page.locator('[data-explore-dialog]').boundingBox();
         // Click the middle of the visible backdrop: with a modal open the page
         // keeps a stable scrollbar gutter, and its last pixels belong to <html>.
@@ -74,18 +79,11 @@ try {
         else await page.locator('[data-explore-dialog]').evaluate(el => el.dispatchEvent(new MouseEvent('click', { bubbles: true })));
       }
       await page.waitForFunction(() => !document.querySelector('[data-explore-dialog]').open);
+      assert.equal(new URL(page.url()).pathname, '/', `${width}/${closeWith}: closing must not follow a link`);
       await page.waitForFunction(() => !document.documentElement.classList.contains('lrb-compact'), null, { timeout: 2000 });
       // `visibility` va con transición: en su primer instante la cabecera aún consta como oculta.
       const recovered = await page.locator('.masthead-sticky').waitFor({ state: 'visible', timeout: 2000 }).then(() => true, () => false);
-      const estado = recovered ? '' : await page.evaluate(() => {
-        const el = document.querySelector('.masthead-sticky');
-        const s = getComputedStyle(el);
-        const r = el.getBoundingClientRect();
-        return JSON.stringify({ clases: document.documentElement.className, y: scrollY, visibility: s.visibility,
-          transicion: s.transition, caja: [r.top, r.width, r.height],
-          animaciones: el.getAnimations().map((a) => [a.transitionProperty, a.playState, a.currentTime]) });
-      });
-      assert(recovered, `${width}/${closeWith}: masthead must recover ${estado}`);
+      assert(recovered, `${width}/${closeWith}: masthead must recover`);
       assert(await page.locator('[data-explore-open]').isVisible(), `${width}/${closeWith}: opener must stay reachable`);
       // Continue scrolling while focus is still on the restored opener.
       await page.evaluate(() => window.scrollTo(0, 900));
