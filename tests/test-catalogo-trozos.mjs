@@ -72,8 +72,8 @@ test('sin texto buscado textMatch no normaliza ninguna tarjeta', () => {
   let calls = 0;
   const def = /\n {2}const textMatch = [\s\S]*?\);\n/.exec(src)?.[0];
   assert.ok(def, 'no se encontró textMatch');
-  const textMatch = new Function('searchOf', 'compactOf', 'fuzzyTerm', 'queryOf', `let fuzzyQuery = null; ${def} return textMatch;`)(
-    card => { calls++; return card.text; }, card => card.text.replace(/\W/g, ''), () => false, v => v.q.split(' ').map(t => [t, t]));
+  const textMatch = new Function('hasTerm', 'fuzzyTerm', 'queryOf', `let fuzzyQuery = null; ${def} return textMatch;`)(
+    (card, term) => { calls++; return card.text.includes(term); }, () => false, v => v.q.split(' ').map(t => [t, t]));
   const card = {text: 'cien anos de soledad'};
   assert.equal(textMatch(card, {q: ''}), true);
   assert.equal(calls, 0);
