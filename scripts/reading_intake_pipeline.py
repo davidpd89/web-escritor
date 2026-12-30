@@ -29,6 +29,7 @@ from author_names import NOT_A_PERSON as _NOT_A_PERSON, author_key, may_have_car
 from reading_intake_core import affiliate_destination, author_index, canonical_authors, clean_author, clean_title, split_authors, normalize_text, publisher_slug, tidy_prose
 from reading_intake_fetch import read_json, write_if_changed
 from reading_intake_publishers import resolve_publishers
+import recursos_oficiales
 import sinopsis_google_books
 from fecha_cercana import cercania  # una sola regla de «fechas cercanas primero»
 import reading_cover_store as cover_store
@@ -274,6 +275,8 @@ def make_book(record, publisher, tag, today, cover, dimensions):
                     sinopsis_tipo='extracto_editorial')
         if record.get('sinopsis_completa'):
             book['sinopsis_completa'] = record['sinopsis_completa']
+    if record.get('recursos_oficiales'):  # la ficha de la que sale ya los enlaza: sin otra lectura
+        book['recursos_oficiales'] = recursos_oficiales.lista(record['recursos_oficiales'], today)
     return book
 
 
@@ -942,6 +945,9 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     for field in ('resenas', 'formatos_compra', 'precios_amazon_revision', 'formatos_amazon_buscados', 'formatos_pagina_buscados', 'portadas_amazon_buscadas', 'portada_sustituida', 'asin_ajenos', 'url_amazon_afiliada', 'fragmento_url', 'fragmento_texto', 'fragmento_uso_autorizado', 'fragmento_base_uso', 'audio_fragmento', 'avisos_contenido', 'lectura_personal_confirmada', 'evidencia_lectura', 'autoria_propia', 'categorias_excluidas', 'categorias_amazon', 'saga_amazon', *CAMPOS_LIBRO_FICHA):
                         if field in old_book:
                             book[field] = old_book[field]
+                    if old_book.get('recursos_oficiales') and ('recursos_oficiales' not in book or recursos_oficiales.iguales(
+                            book['recursos_oficiales'], old_book['recursos_oficiales'])):
+                        book['recursos_oficiales'] = old_book['recursos_oficiales']  # volver a comprobarlos no es un cambio
                     changed = any(book.get(k) != old_book.get(k) for k in set(book) - {'fecha_verificacion', 'portada_fecha_revision', 'fecha_actualizacion'})
                     if not changed:
                         book['fecha_actualizacion'] = old_book['fecha_actualizacion']

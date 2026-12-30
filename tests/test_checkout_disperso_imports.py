@@ -21,7 +21,10 @@ def directos(script):
     for nodo in ast.walk(ast.parse((ROOT / script).read_text(encoding='utf-8'))):
         nombres = [a.name for a in nodo.names] if isinstance(nodo, ast.Import) else \
             [nodo.module] if isinstance(nodo, ast.ImportFrom) and nodo.module and not nodo.level else []
-        salida.update(r for r in (f"scripts/{n.split('.')[0]}.py" for n in nombres) if (ROOT / r).exists())
+        for n in nombres:
+            # scripts/ci/ se importa por su nombre a secas tras añadirla a sys.path (catalogo_estado → proceso, 29/12).
+            rutas = (f"{carpeta}/{n.split('.')[0]}.py" for carpeta in ('scripts', 'scripts/ci'))
+            salida.update([r for r in rutas if (ROOT / r).exists()][:1])
     return frozenset(salida)
 
 
@@ -49,7 +52,7 @@ def cubre(rutas, fichero):
     return dentro
 
 
-TODOS = sorted(p.relative_to(ROOT).as_posix() for p in (ROOT / 'scripts').glob('*.py'))
+TODOS = sorted(p.relative_to(ROOT).as_posix() for carpeta in ('scripts', 'scripts/ci') for p in (ROOT / carpeta).glob('*.py'))
 
 
 def faltan(disperso):
@@ -62,7 +65,7 @@ def faltan(disperso):
 
 class CheckoutDisperso(unittest.TestCase):
     def test_los_imports_propios_vienen_en_el_checkout(self):
-        revisados = 0
+        revisados, rotos = 0, []
         for wf in sorted((ROOT / '.github/workflows').glob('*.yml')):
             jobs = (yaml.safe_load(wf.read_text(encoding='utf-8')) or {}).get('jobs') or {}
             for nombre, job in jobs.items():
@@ -70,8 +73,14 @@ class CheckoutDisperso(unittest.TestCase):
                     disperso = str((paso.get('with') or {}).get('sparse-checkout') or '')
                     perdidos, n = faltan(disperso)
                     revisados += n
-                    self.assertEqual(perdidos, [], f'{wf.name}:{nombre}: el checkout no trae {perdidos}')
+                    rotos += [f'{wf.name}:{nombre}: el checkout no trae {perdidos}'] if perdidos else []
+        self.assertEqual(rotos, [])
         self.assertGreater(revisados, 0)
+
+    def test_un_modulo_de_scripts_ci_tambien_cuenta(self):
+        # 29/12/2026: el segador traía catalogo_estado.py sin scripts/ci/proceso.py y moría al importar cada hora.
+        self.assertEqual(faltan('scripts/catalogo_estado.py')[0], ['scripts/ci/proceso.py'])
+        self.assertEqual(faltan('scripts/catalogo_estado.py\nscripts/ci/proceso.py')[0], [])
 
     def test_una_ruta_amplia_ajena_a_scripts_no_tapa_un_import_perdido(self):
         # cancelar_obsoletos importa gh_listas.

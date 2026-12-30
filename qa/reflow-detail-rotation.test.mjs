@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { selectFamilyRoutes, familyOf, routeBucket } from './reflow-detail-rotation.mjs';
+import { selectFamilyRoutes, familyOf, routeBucket, SIBLINGS_AS_FAMILY } from './reflow-detail-rotation.mjs';
 
 const books = Array.from({ length: 70 }, (_, i) => `/recomendaciones/libros/l${String(i).padStart(3, '0')}/`);
 const authors = Array.from({ length: 21 }, (_, i) => `/recomendaciones/autores/a${String(i).padStart(3, '0')}/`);
@@ -18,6 +18,28 @@ test('cada familia que crece con el catalogo se reconoce; las portadas de seccio
   assert.equal(familyOf('/recomendaciones/pagina/7/'), 'paginas');
   assert.equal(familyOf('/editoriales/x/'), 'editoriales-portada');
   for (const r of fixed) assert.equal(familyOf(r), null, r);
+});
+
+test('la familia sale de la forma de la ruta: tambien las secciones que aun no existen', () => {
+  for (const s of ['actores', 'traductores', 'sagas', 'en-pantalla', 'seccion-futura']) {
+    assert.equal(familyOf(`/recomendaciones/${s}/x/`), s);
+    assert.equal(familyOf(`/recomendaciones/${s}/pagina/3/`), `${s}-paginas`);
+    assert.equal(familyOf(`/recomendaciones/${s}/`), null);
+  }
+  assert.equal(familyOf('/recomendaciones/editoriales/x/pagina/2/'), 'editoriales-paginas');
+  assert.equal(familyOf('/editoriales/x/pagina/2/'), 'editoriales-paginas');
+});
+
+test('una seccion nueva con miles de paginas no alarga el run', () => {
+  const grown = [...all, ...Array.from({ length: 3000 }, (_, i) => `/recomendaciones/seccion-futura/n-${i}/`)];
+  assert.equal(selectFamilyRoutes(grown, { budget: 20, cursor: 7, heaviest: 0 }).routes.length, fixed.length + 20);
+});
+
+test('fuera de recomendaciones rota el directorio con muchas hermanas; el pequeno va entero', () => {
+  const dir = (n) => Array.from({ length: n }, (_, i) => `/atlas/c-${i}/`);
+  const audited = (n) => selectFamilyRoutes([...all, ...dir(n)], { budget: 20, cursor: 7, heaviest: 0 }).routes.length;
+  assert.equal(audited(SIBLINGS_AS_FAMILY), fixed.length + 20 + SIBLINGS_AS_FAMILY);
+  assert.equal(audited(SIBLINGS_AS_FAMILY + 1), fixed.length + 20);
 });
 
 test('sin presupuesto (0 o invalido) devuelve todas las rutas', () => {

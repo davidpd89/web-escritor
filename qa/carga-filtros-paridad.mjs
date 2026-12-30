@@ -8,6 +8,7 @@
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 const require = createRequire(pathToFileURL(process.cwd() + '/').href);
 const { chromium, devices } = require('playwright');
@@ -61,7 +62,7 @@ async function recorrido(base, perfil) {
       mercado_antes_de_load: window.__mercadoAntesDeLoad, nodos: document.getElementsByTagName('*').length,
     }));
     const tipo = page.locator('#catalogue-refine [data-facet-group="tipo"]');
-    if (perfil === 'movil') await page.locator('[data-catalogue-refine-toggle]').click();
+    if (perfil === 'movil') await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'));
     await tipo.locator('summary').click();
     await idle(page);
     pasos.panel = await snapshot(page);
@@ -103,7 +104,7 @@ async function recorrido(base, perfil) {
       const g = document.querySelector('#catalogue-refine [data-facet-group="sub"]');
       window.__primerFrame = [g.open, [...g.querySelectorAll('.catalogue-check')].filter(l => !l.hidden).length];
     }), true));
-    if (perfil === 'movil') await fresh.locator('[data-catalogue-refine-toggle]').click();
+    if (perfil === 'movil') await pulsarFlotante(fresh.locator('[data-catalogue-refine-toggle]'));
     await fresh.locator('#catalogue-refine [data-facet-group="sub"] summary').click();
     await fresh.waitForFunction(() => window.__primerFrame?.[0]);
     pasos.primer_frame_subgenero = await fresh.evaluate(() => window.__primerFrame);

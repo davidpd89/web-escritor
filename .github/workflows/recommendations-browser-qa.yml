@@ -36,7 +36,8 @@ jobs:
     permissions:
       contents: read
       actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
-    timeout-minutes: 40
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     outputs:
       dia: ${{ steps.huella.outputs.dia }}
       huella: ${{ steps.huella.outputs.huella }}
@@ -91,7 +92,8 @@ jobs:
       group: ${{ github.event_name == 'push' && format('qa-main-carril-{0}', matrix.parte) || format('qa-{0}-recommendations-{1}', github.run_id, matrix.parte) }}
       queue: max
     # 35 min se quedó corto con 16 390 libros (run 46703972821 cancelado subiendo artefactos, 01/12).
-    timeout-minutes: 65
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 100
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -202,6 +204,8 @@ jobs:
         # rápido (segundos del run 51920769544, 26/12, 26.259 libros) para que el reparto en serpiente salga parejo:
         # al añadir un paso, ponlo en su sitio por duración. «perfiles» y «botones» (850 y 795 s, el suelo del paso)
         # van por dispositivo. Los exhaustivos, solo en la vía completa (código, plantilla o auditoría nocturna).
+        # 30/12: build-reading-catalogue.py --check no va aquí. Rehacía la web entera (con 44.488 libros, más de 1200 s: se
+        # quedaba sin plazo) y «Check content indexes» ya hace esa misma comprobación en cada push a main y de noche.
         run: |
           q='QA_ORIGIN=http://127.0.0.1:4173'
           # Paridad: las consultas deterministas (cada orden, select y valor de faceta) corren siempre. En la vía de
@@ -211,7 +215,6 @@ jobs:
           perfiles="$q node qa/catalogue-user-profiles.mjs --only"
           pasos=(
             'node qa/reading-intake-browser.mjs'                                  # 644 s
-            'python scripts/build-reading-catalogue.py --check'                   # 601 s
             "$q node qa/catalogue-filter-matrix.mjs"                              # 455 s
             "$paridad$q node qa/catalogue-filter-parity.mjs"                      # 432 s
             "$perfiles=perfiles --dispositivo=escritorio"                         # 852 s las dos mitades
@@ -238,6 +241,8 @@ jobs:
             "$perfiles=estable"                                                   # 25 s
             'node qa/reading-type-selector-browser.mjs'                           # 23 s
             'python tests/test-reading-static-pagination.py'                      # 20 s
+            "$q node qa/catalogo-version-nueva.mjs"                               # 20 s
+            "$q node qa/catalogo-primer-toque-al-momento.mjs"                   # 60 s
             "$q node qa/catalogue-ratings-trust.mjs"                              # 19 s
             "$q node qa/catalogue-mobile-discovery.mjs"                           # 14 s
             'python tests/test_reading_catalogue_isbn_search_smoke.py'            # 10 s

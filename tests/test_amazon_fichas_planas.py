@@ -2,12 +2,14 @@
 (amazon_fichas_planas) cede al Edge cuando Amazon frena, sin perder ni repetir libros."""
 import shutil
 import sys
+import tempfile
 import threading
 import time
 import unittest
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
+from unittest import mock
 from urllib.error import HTTPError
 from zoneinfo import ZoneInfo
 
@@ -53,6 +55,21 @@ class PlanoTest(unittest.TestCase):
     def test_una_pagina_que_no_existe_es_404(self):
         with self.assertRaises(HTTPError):
             amazon_plano.con_bloque('<title>Página no encontrada</title>', 'https://www.amazon.es/dp/X')
+
+
+@unittest.skipUnless(shutil.which('node') and amazon_plano.carpeta_modulos(), 'sin node o cheerio')
+class PlazoTest(unittest.TestCase):
+    def test_una_ficha_que_cuelga_el_lector_no_para_la_cola(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            colgado = Path(tmp) / 'colgado.mjs'
+            colgado.write_text('setInterval(() => {}, 1000);', encoding='utf-8')
+            lector = amazon_plano.Extractor()
+            self.addCleanup(lector.borrar)
+            with mock.patch.object(amazon_plano, 'DOM', colgado), mock.patch.object(amazon_plano, 'PLAZO', 1), \
+                    self.assertRaisesRegex(OSError, 'sin respuesta en 1 s'):
+                lector.extraer(FICHA, 'https://www.amazon.es/dp/X')
+            self.assertIsNone(lector.proceso)
+            self.assertEqual(lector.extraer(FICHA, 'https://www.amazon.es/dp/8412818067')['titulo'], 'Libro de prueba')
 
 
 class LigeroTest(unittest.TestCase):

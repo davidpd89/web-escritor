@@ -17,7 +17,7 @@ spec = importlib.util.spec_from_file_location('indexnow_anterior', ROOT / 'scrip
 ia = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(ia)
 
-VIVOS = [{'name': 'github-pages'}, {'name': 'indexnow-registro-despues'}, {'name': 'presupuesto-sitio'}]
+VIVOS = [{'name': 'sitio-publicado'}, {'name': 'indexnow-registro-despues'}, {'name': 'presupuesto-sitio'}]
 
 
 def run(rid, sha='a' * 40, conclusion='success'):
@@ -35,9 +35,9 @@ class Elegir(unittest.TestCase):
         self.assertEqual(elegido['id'], 10)
 
     def test_sin_artefactos_vivos_reconstruye(self):
-        caducado = [{'name': 'github-pages', 'expired': True}, {'name': 'indexnow-registro-despues'}]
+        caducado = [{'name': 'sitio-publicado', 'expired': True}, {'name': 'indexnow-registro-despues'}]
         self.assertIsNone(ia.elegir([run(20), run(10)], 25, lambda _: caducado, lambda _: True))
-        self.assertIsNone(ia.elegir([run(20)], 25, lambda _: [{'name': 'github-pages'}], lambda _: True))
+        self.assertIsNone(ia.elegir([run(20)], 25, lambda _: [{'name': 'sitio-publicado'}], lambda _: True))
 
     def test_rojo_no_vale(self):
         self.assertIsNone(ia.elegir([run(20, conclusion='failure')], 25, lambda _: VIVOS, lambda _: True))
@@ -75,6 +75,19 @@ class Workflow(unittest.TestCase):
         texto = paso['run']
         self.assertLess(texto.index('$ANTERIOR_DIR/dist'), texto.index('git worktree add'),
                         'primero el artefacto; la reconstrucción queda de respaldo')
+
+    def test_el_sitio_viaja_comprimido_y_pages_solo_si_es_principal(self):
+        flujo = yaml.safe_load((ROOT / '.github/workflows/deploy-pages.yml').read_text(encoding='utf-8'))
+        pasos = [(job, paso) for job, datos in flujo['jobs'].items() for paso in datos.get('steps', [])]
+        subidas = [p for _, p in pasos if p.get('with', {}).get('name') == 'sitio-publicado'
+                   and p['uses'].startswith('actions/upload-artifact@')]
+        self.assertEqual(len(subidas), 1)
+        bajadas = [job for job, p in pasos if p.get('with', {}).get('name') == 'sitio-publicado'
+                   and p['uses'].startswith('actions/download-artifact@')]
+        self.assertEqual(bajadas, ['indexnow', 'deploy'])
+        for _, paso in pasos:
+            if 'pages' in str(paso.get('uses', '')):
+                self.assertIn("primario != 'true'", paso.get('if', ''), paso.get('name'))
 
 
 if __name__ == '__main__':

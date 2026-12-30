@@ -35,6 +35,7 @@ PAGE_SIZE = 48  # tarjetas por página, como el catálogo
 TITLE = "Concursos literarios abiertos: plazos, premios y bases | David Porto Díaz"
 DESCRIPTION = "Concursos literarios, premios, becas y convocatorias para escritores con el plazo abierto: filtra por género, premio y forma de envío, y consulta las bases oficiales."
 CANONICAL = "https://davidportodiaz.com/convocatorias-escritores/"
+RUTA = "/convocatorias-escritores/"
 SHARE_IMAGE = "https://davidportodiaz.com/assets/david-porto-imagen-compartir.jpg"
 SHARE_IMAGE_WIDTH = 1731
 SHARE_IMAGE_HEIGHT = 909
@@ -229,11 +230,11 @@ def frase(texto):
 
 
 def etiquetas(item):
-    """Hasta dos géneros tal como los declaran las bases; cada uno filtra por su familia."""
+    """Hasta dos géneros tal como los declaran las bases; cada uno filtra por su familia. Con la ruta delante: `#genero=…` a solas es para Pa11y un ancla sin destino."""
     chips = []
     for tag in item["genres"][:2]:
         familia = (families_for([tag], FAMILIES) or [SIN_FAMILIA[0]])[0]
-        chips.append(f'<li><a href="#genero={esc(familia)}">{esc(tag[:1].upper() + tag[1:])}</a></li>')
+        chips.append(f'<li><a href="{RUTA}#genero={esc(familia)}">{esc(tag[:1].upper() + tag[1:])}</a></li>')
     return "".join(chips)
 
 
@@ -471,7 +472,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
 
   <footer class="site-footer"></footer>
 
-  <script defer src="/assets/v1-shell.js?v=56"></script>
+  <script defer src="/assets/v1-shell.js?v=57"></script>
   <script src="/assets/radar-convocatorias.js?v=11" defer></script>
 </body>
 </html>'''

@@ -186,44 +186,44 @@ def convert(snapshot, review, existing, root):
     position = {(r['libro_id'], r['categoria_id']): i for i, r in enumerate(existing['libro_categorias'])}
     data['libro_categorias'].sort(key=lambda r: position.get((r['libro_id'], r['categoria_id']), len(position)))
     # Lo que la clasificación ya retiró no vuelve por la hoja: temporadas solo por título o colección, y sin géneros de adultos en lo infantil.
+    # Los veredictos de clasificación son la capa final también para los libros de la hoja (si no, --check
+    # nunca reproduce el catálogo). Se reordena después para conservar la posición de lo ya publicado.
+    published = {b['id']: b for b in existing['libros']}
+    por_id = {b['id']: b for b in data['libros']}
+    for book_id in reglas_finales(data, position)[1]:
+        book = por_id[book_id]
+        old = (published.get(book_id) or {}).get('fecha_actualizacion')
+        if old and old > (book.get('fecha_actualizacion') or ''):
+            book['fecha_actualizacion'] = old  # la fecha que puso la reclasificación, no la de la hoja
+    builder.validate(data, root)
+    return data, report
+
+
+def reglas_finales(data, position):
+    """Reglas de código que mandan sobre las categorías guardadas: temporadas, géneros de adultos en lo infantil y, la
+    última, los veredictos. La usan la importación y su control: una regla nueva llega a los datos en la siguiente carga
+    y hasta entonces no es un fallo (dos libros de Halloween, 24/12/2026; los temas de estante de #3434, 29/12/2026).
+    `position` conserva el orden de lo ya publicado. Devuelve (libros con temporada nueva, libros con veredicto nuevo)."""
     sys.path.insert(0, str(ROOT / 'scripts'))
     import reading_taxonomy as taxonomy
     by_book = {}
     for rel in data['libro_categorias']:
         by_book.setdefault(rel['libro_id'], set()).add(rel['categoria_id'])
-    taxonomy.sync_seasons(data, by_book)
+    temporadas = taxonomy.sync_seasons(data, by_book)
     taxonomy.repair_children_genres(data, by_book)
-    # Los veredictos de clasificación son la capa final también para los libros de la hoja (si no, --check
-    # nunca reproduce el catálogo). Se reordena después para conservar la posición de lo ya publicado.
-    published = {b['id']: b for b in existing['libros']}
-    por_id = {b['id']: b for b in data['libros']}
-    for book_id in taxonomy.apply_verdicts(data, by_book):
-        book = por_id[book_id]
-        old = (published.get(book_id) or {}).get('fecha_actualizacion')
-        if old and old > (book.get('fecha_actualizacion') or ''):
-            book['fecha_actualizacion'] = old  # la fecha que puso la reclasificación, no la de la hoja
+    veredictos = taxonomy.apply_verdicts(data, by_book)
     data['libro_categorias'].sort(key=lambda r: position.get((r['libro_id'], r['categoria_id']), len(position)))
-    builder.validate(data, root)
-    return data, report
-
-
-def temporadas_en_espera(data):
-    """Pone en `data` las temporadas que las fichas de IA ya marcan y la carga aún no ha llevado al catálogo; devuelve
-    esos libros. La publicación de fichas (21 h) sube las opiniones y la carga las aplica horas después: entre una y
-    otra este control se ponía rojo sin que nada estuviera mal (24/12/2026, dos libros de Halloween)."""
-    import reading_taxonomy as taxonomy
-    by_book = {}
-    for rel in data['libro_categorias']:
-        by_book.setdefault(rel['libro_id'], set()).add(rel['categoria_id'])
-    return taxonomy.sync_seasons(data, by_book)
+    return temporadas, veredictos
 
 
 def como_en_la_web(data):
-    """Deja `data` como lo pinta el generador: nombres de autor y sello presentados y temporadas de las fichas. Son
-    reglas de código que los datos guardados recogen en la siguiente carga; sin esto, cada mejora de nombres ponía
-    main en rojo hasta entonces (79 autores en mayúsculas, #2936, 24/12/2026). Devuelve los libros con temporada nueva."""
+    """Deja `data` como lo dejan las reglas de hoy: nombres de autor y sello presentados y categorías finales. Los datos
+    guardados las recogen en la siguiente carga; sin esto, cada mejora ponía main en rojo hasta entonces (79 autores en
+    mayúsculas, #2936, 24/12/2026). Devuelve los libros que esperan esa carga."""
     builder.presentar_nombres([b for b in data['libros'] if builder.portada_provisional.en_la_web(b)])  # como validate()
-    return temporadas_en_espera(data)
+    position = {(r['libro_id'], r['categoria_id']): i for i, r in enumerate(data['libro_categorias'])}
+    temporadas, veredictos = reglas_finales(data, position)
+    return sorted({*temporadas, *veredictos})
 
 
 def diferencia(actual, data):
@@ -266,7 +266,7 @@ def main():
     if args.check:
         actual = catalogue_store.load(target)
         if esperan := como_en_la_web(actual):
-            print(f'::notice::{len(esperan)} libros con temporada nueva de su ficha; la próxima carga la lleva al catálogo')
+            print(f'::notice::{len(esperan)} libros con categorías por actualizar; la próxima carga las lleva al catálogo')
         if actual != data:
             raise SystemExit('Importación desactualizada: ' + diferencia(actual, data))
     else:

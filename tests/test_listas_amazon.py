@@ -36,7 +36,7 @@ class ListasAmazonTest(unittest.TestCase):
         self.assertIn('sponsored', titulo.group(2))
         self.assertIn('_blank', titulo.group(2))
         self.assertIn(f'href="{m.url(b)}"', html)
-        self.assertIn('>Ver ficha</a>', html)
+        self.assertIn('>Ver ficha<span class="sr-only"> de Prueba: un subtítulo</span>', html)
         # sin precio comprobado el texto sigue diciendo el formato; nunca un precio sin formato
         self.assertNotRegex(html, r'>\s*\d+,\d\d €')
 
@@ -59,7 +59,7 @@ class ListasAmazonTest(unittest.TestCase):
             html = m.list_book(libro(), '2026-12-11', 'x', new_tab=True)
         finally:
             m.amazon_destination = original
-        for enlace in re.findall(r'<a [^>]*target="_blank"[^>]*>', html):
+        for enlace in re.findall(r'<a [^>]*target="_blank"[^>]*>.*?</a>', html, re.S):
             self.assertIn('otra pestaña', enlace)
 
     def test_without_amazon_link_the_title_opens_the_ficha(self):

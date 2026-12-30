@@ -279,9 +279,22 @@ try {
   await finder.fill(term);
   await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
   assert.ok(await searchableLabel.isVisible(), `buscar «${term}» oculta su propia opción`);
-  const matchingOptions = await genre.locator('label[data-count]:visible').allInnerTexts();
-  assert.ok(matchingOptions.length > 0 && matchingOptions.length < facetState.shown, `buscar «${term}» no acota las opciones`);
-  assert.ok(matchingOptions.every(text => normalized(text).includes(normalized(term))), `la búsqueda de faceta conserva opciones que no coinciden con «${term}»`);
+  // Un subgénero también se encuentra por el género al que pertenece (data-context, a la vista bajo su nombre).
+  // Sin el recuento: «(133)» no es parte del nombre, y buscar «3D» sacaba opciones solo por su número de libros (30/12).
+  const shownNames = () => genre.locator('label[data-count]:visible').evaluateAll(labels => labels.map(l => {
+    const own = l.cloneNode(true); own.querySelector('[data-facet-count]')?.remove();
+    return own.textContent + ' ' + (l.querySelector('[data-context]')?.dataset.context || '');
+  }));
+  const optionMatches = (text, wanted) => normalized(text).includes(normalized(wanted)) || compact(text).includes(compact(wanted));
+  const allNames = await (async () => { await finder.fill(''); await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending); const names = await shownNames(); await finder.fill(term); await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending); return names; })();
+  const matchingOptions = await shownNames();
+  assert.ok(matchingOptions.length > 0 && matchingOptions.length < allNames.length, `buscar «${term}» no acota las opciones`);
+  assert.ok(matchingOptions.every(text => optionMatches(text, term)), `la búsqueda de faceta conserva opciones que no coinciden con «${term}»`);
+  for (const digit of '123') {
+    await finder.fill(digit);
+    await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);
+    assert.ok((await shownNames()).every(text => optionMatches(text, digit)), `buscar «${digit}» saca opciones por su recuento`);
+  }
   assert.equal(await resultCount(), countBefore, 'buscar una opción de faceta aplicó un filtro sin marcarlo');
   await finder.fill('');
   await page.waitForFunction(() => !document.querySelector('[data-reading-catalogue]').dataset.facetsPending);

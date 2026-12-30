@@ -29,6 +29,7 @@ import reading_quarantine
 import biseccion_carga
 import catalogo_estado as estado
 import presupuesto_sitio as presupuesto
+import recursos_almacen
 import sinopsis_almacen
 import audiolibros_idioma
 import materializar_generados as materializar
@@ -1209,13 +1210,27 @@ def sinopsis_guardadas():
         puestas = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir())
         if puestas:
             ordenar_prosa(sin)
+        recursos = recursos_guardados(books)
+        if puestas or recursos:
             catalogue_store.save(path, books)
         print(f'Sinopsis ya recogidas colocadas en la carga: {puestas}', flush=True)
-        return puestas
+        return puestas + recursos
     except (Exception, SystemExit) as exc:  # noqa: BLE001
         print(f'::warning::Sinopsis recogidas sin colocar ({type(exc).__name__}: {exc}); la carga sigue', flush=True)
         git_estado.restaurar(ROOT, antes, *SOURCE_PATHS)
         return 0
+
+
+def recursos_guardados(books):
+    """Los enlaces oficiales ya comprobados por «Recursos oficiales» (ficha editorial, primer capítulo…), sin red. Si su
+    fichero no se lee, los libros se quedan como están."""
+    try:
+        cambiados = recursos_almacen.aplicar(books, recursos_almacen.abrir())
+    except Exception as exc:  # noqa: BLE001 - estado ilegible: no para nada
+        print(f'::warning::Recursos oficiales sin leer: {type(exc).__name__}: {exc}', flush=True)
+        return 0
+    print(f'Recursos oficiales colocados: {cambiados}', flush=True)
+    return cambiados
 
 
 def ordenar_prosa(sin):
@@ -1241,6 +1256,7 @@ def sinopsis_refresh(config, *, publish):
         stats['synopses_almacen'] = sinopsis_almacen.aplicar(books, sinopsis_almacen.abrir()) if publish else 0
     except Exception as exc:  # noqa: BLE001 - estado ilegible: siguen las fuentes de siempre
         print(f'::warning::Sinopsis recogidas sin leer: {type(exc).__name__}: {exc}', flush=True)
+    stats['recursos_oficiales'] = recursos_guardados(books) if publish else 0
     limite = publisher.publication.limite_del_job()
     inicio = time.monotonic()
     if not publish:
@@ -2157,10 +2173,13 @@ def assemble(report, *, changed, replaced=None, source=None, checkpoint=None, am
     paths = git_estado.rutas(ROOT)
     outside = [p for p in paths if not publisher.allowed_path(p)]
     if outside:
-        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros.
-        print(f'::warning title=Ficheros que no se suben::{outside}'[:900], flush=True)
-        avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
-                     'No se han subido: ' + ', '.join(f'`{p}`' for p in outside[:40]))
+        # Un fichero que nadie apuntó no entra en la PR, pero tampoco se lleva por delante los libros. El atlas y las
+        # convocatorias los rehace el propio montaje y salían en el aviso en cada carga (#3362): solo se avisa del resto.
+        perdidos = [p for p in outside if not materializar.rehecho(p)]
+        if perdidos:
+            print(f'::warning title=Ficheros que no se suben::{perdidos}'[:900], flush=True)
+            avisar_issue('Carga: escribe ficheros sin permiso para publicarse',
+                         'No se han subido: ' + ', '.join(f'`{p}`' for p in perdidos[:40]))
         paths = [p for p in paths if publisher.allowed_path(p)]
         git_estado.soltar(ROOT, outside)
     if not paths:

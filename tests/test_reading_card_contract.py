@@ -84,7 +84,7 @@ class CardContractTest(unittest.TestCase):
             tags = re.search(r'<ul class="catalogue-tags catalogue-tags--compact">(.*?)</ul>', card, re.S)
             self.assertLessEqual(tags.group(1).count('<li>') if tags else 0, m.CARD_TAGS)
             self.assertLessEqual(card.count('data-purchase-format=') + card.count('data-missing-format='), 4)  # los formatos sin precio ya no llevan «Buscar»
-            self.assertIn('>Ver ficha</a>', card)
+            self.assertRegex(card, r'>Ver ficha<span class="sr-only"> de [^<]+</span>')  # el título abre Amazon: es el único enlace a la ficha
 
     def test_published_detail_pages_respect_the_contract(self):
         # Antes lo hacía el navegador libro a libro (más de 15 min en CI); aquí cubre todas las fichas en segundos.

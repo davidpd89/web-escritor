@@ -105,11 +105,14 @@ try {
     const routeChosen=routeKeys.reduce((n,k)=>n+(state[k]?.length||0),0), cascadeChips=root.querySelectorAll('.catalogue-cascade__chip').length;
     const groupLead=state.grande?.length===1&&cascadeChips===routeChosen+1?1:0;
     const chips=root.querySelectorAll('.catalogue-chip:not([data-catalogue-empty] *)').length-groupLead;
-    // Como el motor: en la vista Kindle o Audiolibros (un solo formato con ruta propia) su formato no es un filtro que
-    // quitar y no lleva etiqueta (activeFilters). Las rutas de Amazon sí cuentan: su camino de la cascada usa .catalogue-chip.
+    // Como el motor (formatMode): en una vista con ruta propia (Kindle, Audiolibros, Películas, Música) lo que la define no
+    // es un filtro que quitar y no lleva etiqueta (activeFilters). Las rutas de Amazon sí cuentan: su camino de la cascada usa .catalogue-chip.
     const routes=(()=>{try{return JSON.parse(root.dataset.catalogueFormatRoutes||'{}');}catch{return {};}})();
-    const mode=routes['']&&state.formato?.length===1&&['ebook','audiolibro'].includes(state.formato[0])&&routes[state.formato[0]]?state.formato[0]:'';
-    const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.filter(x=>!(k==='formato'&&x===mode)).length:v?1:0),0);
+    const formatos=state.formato||[], pantallas=state.pantalla||[];
+    let mode='';
+    if(routes['']&&formatos.length){if(formatos.length===1&&routes[formatos[0]])mode='formato:'+formatos[0];}
+    else if(routes['']&&pantallas.length===1&&routes['pantalla:'+pantallas[0]]&&!/^precio_/.test(state.orden||'')&&!Object.keys(state).some(k=>/^precio_/.test(k)&&state[k]))mode='pantalla:'+pantallas[0];
+    const active=Object.entries(state).filter(([k,v])=>!(k==='precio_formato'&&!state.precio_min&&!state.precio_max)).reduce((n,[k,v])=>n+(Array.isArray(v)?v.filter(x=>k+':'+x!==mode).length:v?1:0),0);
     return {announced,expected:expected.length,edges:cards.filter(edge).length,wrong:visible.filter(c=>!ok(c)&&!edge(c)).map(c=>c.dataset.title).slice(0,3),
       // Las fichas traídas por la hidratación se rellenan al mostrarse: ninguna visible puede quedar vacía ni con «Novedad» desfasada.
       hollow:visible.filter(c=>!c.querySelector('img.catalogue-book-cover, .pcover')||!c.querySelector('.catalogue-card__ficha')).map(c=>c.dataset.title).slice(0,3),

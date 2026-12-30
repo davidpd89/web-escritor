@@ -36,8 +36,9 @@ infantil. La usan el generador de la web, los canales de Telegram y la cola de v
 **Quién decide**, de más a menos: veredicto; colección escrita en el título («(Manga Shonen)»); segunda opinión con
 motivo. Sin ninguna, manda Amazon.
 
-**Qué se corrige:** solo lo incompatible. Un cómic sin categoría de cómic, una novela en no ficción o al revés, y
-fantasía o ciencia ficción en un libro que no lo es. Los géneros vecinos se respetan.
+**Qué se corrige:** solo lo incompatible. Un cómic sin categoría de cómic, un cómic de ficción en «No ficción» o en
+«Cómo crear cómics» (los manuales de dibujo se quedan), una novela en no ficción o al revés, y fantasía o ciencia
+ficción en un libro que no lo es. Los géneros vecinos se respetan.
 
 **Qué pasa con la duda:** el libro se publica igual y pasa al principio de la cola diaria de veredictos. Entran los
 corregidos sin veredicto, los que Amazon pone a la vez en novela y no ficción, y las novelas que la segunda opinión
@@ -57,8 +58,8 @@ o vieron junto al libro no cambia: es una señal real.
 
 ## Consecuencias
 
-- Medido el 29/12 con 50.129 libros: 2.778 corregidos (2.280 por veredicto, 493 por segunda opinión, 5 por el título),
-  1.038 dudosos y ninguno sin categoría. En 202 fichas de muestra, todas conservan 6 relacionados y cambian 11.
+- Medido el 29/12 con 50.129 libros: 2.921 corregidos (2.422 por veredicto, 494 por segunda opinión, 5 por el título),
+  1.081 dudosos y ninguno sin categoría. En 202 fichas de muestra, todas conservan 6 relacionados y cambian 11.
 - Los géneros propios (`libro-categorias.json`) se recalculan en la siguiente carga o publicación de veredictos.
 - Matiza la regla del 27/12 «la categoría es la de Amazon»: sigue siendo la de Amazon salvo contradicción demostrada.
 - Límite: un error de Amazon en un libro sin veredicto, sin segunda opinión y sin contradicción interna no se detecta

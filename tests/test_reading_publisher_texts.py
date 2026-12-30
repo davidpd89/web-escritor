@@ -106,6 +106,20 @@ class BuilderTest(unittest.TestCase):
             titles = [f['titulo'] for f in builder.load_publisher_texts(Path(tmp))['sello-norte']['fuentes']]
         self.assertIn('Sello Norte: historias para el corazón', titles)
 
+    def test_el_wikidata_de_otra_entidad_no_es_fuente(self):
+        # 30/12: Trabe, Atlasley y otras tres citaban el Wikidata de otra entidad como fuente e identidad.
+        text = self.text()
+        wikidata = [{'titulo': 'Wikidata', 'url': f'https://www.wikidata.org/wiki/{q}'} for q in ('Q12', 'Q123')]
+        fuentes = text['fuentes'][:1]
+        for propia, esperadas in (('', fuentes), ('Q12', fuentes + wikidata[:1])):
+            with self.subTest(propia), tempfile.TemporaryDirectory() as tmp:
+                folder = Path(tmp) / builder.PUBLISHER_TEXTS_DIR
+                folder.mkdir(parents=True)
+                (Path(tmp) / 'data/editoriales-wikidata.json').write_text(json.dumps({'editoriales': {
+                    'sello-norte': {'url': f'https://www.wikidata.org/wiki/{propia}'}} if propia else {}}), encoding='utf-8')
+                (folder / 'sello-norte.json').write_text(json.dumps({**text, 'fuentes': fuentes + wikidata}), encoding='utf-8')
+                self.assertEqual(builder.load_publisher_texts(Path(tmp))['sello-norte']['fuentes'], esperadas)
+
     def test_incomplete_nested_entries_are_ignored_not_a_crash(self):
         # «faq»: [{}] pasaba la validación y la construcción caía con KeyError al pintar la ficha (Codex, #1721).
         rotos = {'faq-vacia': {'faq': [{}]}, 'coleccion-sin-texto': {'colecciones': [{'nombre': 'X'}]},

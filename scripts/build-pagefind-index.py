@@ -67,7 +67,11 @@ MANIFEST_NAME = "eligible-manifest.json"
 RUIDO_EXTRACTOS = ("a.skip-link", "[data-release-label]", "a.catalogue-calendar", "a .sr-only")
 # 29/12: el indexador llegaba a 14,1 GiB de 16 (56.132 páginas) y en una ficha el 34 % de las palabras eran de OTROS
 # libros («También te puede interesar»). Se indexa lo propio de cada página; lo que repite datos de otras, fuera.
-AJENO_A_LA_PAGINA = (".catalogue-related", ".catalogue-community__panel", ".catalogue-formats")
+AJENO_A_LA_PAGINA = (".catalogue-related", ".catalogue-community__panel", ".catalogue-formats",
+                     # Listados: repiten en autor, editorial, categoría y paginación los libros que ya tienen su ficha
+                     # (926 páginas de paginación con 6.600 palabras cada una), y bloques de plantilla.
+                     "ul.catalogue-grid", "ul.bk-ranking", "ol.catalogue-author-works", ".catalogue-author-start",
+                     "div.bk-preguntas")
 EXCLUDE_SELECTORS = ", ".join(
     ("header.site-header", "dialog.explore-dialog", "footer.site-footer", "ul.catalogue-author-books", *AJENO_A_LA_PAGINA,
      *RUIDO_EXTRACTOS)
@@ -215,20 +219,73 @@ def separate_blocks(text: str) -> str:
                    for i, part in enumerate(parts) if i % 3 != 2)
 
 
+# 29/12: sin los relacionados el indexador seguía en 13,4 GiB (61.102 páginas). De cada ficha lee solo un documento con
+# lo que la identifica; el resto de la página (precios, saga, preguntas, menús) no llega a Pagefind.
+FICHAS = "recomendaciones/libros/"
+_PARTES_FICHA = {nombre: re.compile(patron, re.S) for nombre, patron in (
+    ("titulo", r"<h1\b[^>]*>.*?</h1>"),
+    ("autor", r'<p class="catalogue-author"[^>]*>.*?</p>'),
+    ("saga", r'<p class="catalogue-more-author"[^>]*>.*?</p>'),
+    ("temas", r'<ul class="catalogue-tags"[^>]*>.*?</ul>'),
+    ("sinopsis", r'<div class="catalogue-synopsis"[^>]*>.*?</div>'),
+    ("tecnica", r'<section class="[^"]*\bcatalogue-edition-data"[^>]*>.*?</section>'),
+)}
+
+
+def documento_minimo(source: str) -> str:
+    """La ficha reducida a título, autor, saga, temas, sinopsis y ficha técnica; si no la reconoce, la deja entera."""
+    title = re.search(r"<title>.*?</title>", source, re.S)
+    partes = {nombre: parte.search(source) for nombre, parte in _PARTES_FICHA.items()}
+    if not title or not partes["titulo"]:
+        return source
+    cuerpo = "\n".join(m.group(0) for m in partes.values() if m)
+    return ('<!DOCTYPE html>\n<html lang="es">\n<head><meta charset="utf-8">' + title.group(0)
+            + "</head>\n<body><main>\n" + cuerpo + "\n</main></body>\n</html>\n")
+
+
+# Lo mismo con los listados generados (recomendaciones/<tipo>/<nombre>/: autor, editorial, categoría, saga, persona,
+# paginación): tras la ficha mínima el indexador seguía en 8,0 GiB (61.771 páginas) por ellos.
+def documento_listado(source: str) -> str:
+    """El listado reducido a título, encabezado y descripción; si le falta alguno, lo deja entero."""
+    title = re.search(r"<title>.*?</title>", source, re.S)
+    h1 = _PARTES_FICHA["titulo"].search(source)
+    descripcion = re.search(r'<meta name="description" content="([^"]+)"', source)
+    if not (title and h1 and descripcion):
+        return source
+    return ('<!DOCTYPE html>\n<html lang="es">\n<head><meta charset="utf-8">' + title.group(0)
+            + "</head>\n<body><main>\n" + h1.group(0) + "\n<p>" + descripcion.group(1)
+            + "</p>\n</main></body>\n</html>\n")
+
+
 def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
     if src_dir.exists():
         shutil.rmtree(src_dir)
     src_dir.mkdir(parents=True)
     by_source = load_registry_by_source(root)
+    fichas = enteras = listados = listados_enteros = 0
     for rel in pages:
         dst = src_dir / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         source = (root / rel).read_text(encoding="utf-8", errors="ignore")
+        if rel.startswith(FICHAS):
+            reducida = documento_minimo(source)
+            fichas, enteras = fichas + 1, enteras + (reducida is source)
+            source = reducida
+        elif rel.startswith("recomendaciones/") and rel.count("/") >= 3:
+            reducida = documento_listado(source)
+            listados, listados_enteros = listados + 1, listados_enteros + (reducida is source)
+            source = reducida
         dst.write_text(
             separate_blocks(inject_registry_public_url(
                 inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel))),
             encoding="utf-8", newline="\n",
         )
+    if fichas:
+        print(f"Fichas para el indice: {fichas - enteras} reducidas, {enteras} enteras.", flush=True)
+    if listados:
+        print(f"Listados para el indice: {listados - listados_enteros} reducidos, {listados_enteros} enteros.", flush=True)
+    if enteras * 20 > fichas or listados_enteros * 20 > listados:
+        print("::warning title=Buscador::cambió la estructura de las fichas o listados y se indexan enteros")
 
 
 def run_pagefind(src_dir: Path, out_dir: Path) -> None:

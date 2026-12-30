@@ -19,6 +19,7 @@ from urllib.parse import urljoin, urlsplit
 from reading_editorial_sources import SourceError, editorial_excerpt, editorial_synopsis
 from reading_intake_core import isbn13, normalize_text
 from reading_taxonomy import keyword_list
+import recursos_oficiales
 
 HOST = 'www.planetadelibros.com'
 COVER_HOSTS = ('proassetspdlcom.cdnstatics2.com',)
@@ -181,6 +182,7 @@ def planeta_edition(document: str, source: str) -> dict:
             'numero_paginas': int(count) if count.isdigit() else None,
             'materias': _subjects(topic_names),
             'edad_recomendada': next((t for t in topic_names if AGE_TOPIC.fullmatch(t)), ''),
+            'recursos_oficiales': recursos_oficiales.en_ficha(document, source, expected),
             'portada_fuente_url': image, 'fuente_bibliografica_url': source,
             'fuentes_autores': {a: author_sources[a] for a in authors if a in author_sources},
             'coleccion': fields.get('coleccion', ''),

@@ -35,7 +35,8 @@ jobs:
     concurrency:
       group: ${{ github.event_name == 'push' && 'qa-main-carril-3' || format('qa-{0}-ladder-qa', github.run_id) }}
       queue: max
-    timeout-minutes: 15
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     steps:
       - name: Checkout
         uses: actions/checkout@v7

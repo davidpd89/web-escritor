@@ -60,9 +60,17 @@ jobs:
     name: parity ${{ matrix.shard }}/${{ needs.plan.outputs.total }}
     needs: plan
     if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    permissions:
+      contents: read
+      actions: read  # ADR 0003 fase 1c: esperar la caché de «Generados en main»
     runs-on: ubuntu-24.04
+    # Matriz: no puede ir en un carril; en push espera en el environment (tests/test_esperar_cache_main.py).
+    environment:
+      name: ${{ github.event_name == 'push' && 'espera-generados' || 'ci-sin-espera' }}
+      deployment: false
     # Corte contra cuelgues, no presupuesto: cada fragmento apunta a ~6 min (scripts/reparto_fragmentos.py).
-    timeout-minutes: 20
+    # 29/12: esperar la caché o construir en frío + lo propio; mínimo en tests/test_timeout_cubre_espera_cache.py.
+    timeout-minutes: 90
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.plan.outputs.matriz) }}
@@ -91,6 +99,9 @@ jobs:
       - name: Install Playwright OS deps only (browser cached)
         if: steps.playwright-cache.outputs.cache-hit == 'true'
         run: bash scripts/ci/playwright-install-deps.sh deps chromium
+      # El chequeo lista el árbol publicado: sin la acción cada fragmento construía el sitio sin caché (29/12).
+      - name: Materializar generados
+        uses: ./.github/actions/materializar
       - name: Run section-context parity check
         env:
           SHARD_TOTAL: ${{ needs.plan.outputs.total }}

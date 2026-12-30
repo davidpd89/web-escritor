@@ -28,6 +28,7 @@ import gh_listas  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import robots_politica  # noqa: E402  (única lista de agentes de IA y buscadores)
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 import sitemap_urls  # noqa: E402  (lector único: sigue el índice de sitemaps)
 PROMPTS = ROOT / '.github' / 'empleados'
@@ -178,7 +179,8 @@ def revisar_jsonld(html):
     return [t for t in tipos if t], errores
 
 
-BOTS_IA = ('OAI-SearchBot', 'GPTBot', 'PerplexityBot', 'ClaudeBot', 'Google-Extended', 'Bingbot')
+# La lista propia se dejaba Claude-SearchBot y Claude-User, y cada ronda abría la misma issue (#1950, #2417).
+BOTS_IA = tuple(robots_politica.PERMITIDOS)
 
 
 def robots_bots(robots, base):
@@ -231,12 +233,38 @@ def cabeceras(base):
         return {k.lower(): v for k, v in r.headers.items()}
 
 
+class _MetasSeguridad(HTMLParser):
+    """CSP y política de referencia puestas en el <meta> de la página: el navegador las aplica igual."""
+
+    def __init__(self):
+        super().__init__()
+        self.valores = {}
+
+    def handle_starttag(self, tag, attrs):
+        a = {k: v or '' for k, v in attrs}
+        nombre = (a.get('http-equiv') or a.get('name') or '').lower()
+        if tag == 'meta' and nombre in ('content-security-policy', 'referrer'):
+            self.valores['referrer-policy' if nombre == 'referrer' else nombre] = a.get('content', '')
+
+
+def estado_cabeceras(h, html):
+    metas = _MetasSeguridad()
+    metas.feed(html)
+    out = []
+    for c in CABECERAS:
+        partes = [h[c][:160]] if c in h else []
+        if c in metas.valores:
+            partes.append(f'en el <meta> del HTML: {metas.valores[c][:600]}')
+        out.append(f'- {c}: {" · ".join(partes) or "FALTA"}')
+    return out
+
+
 def seguridad(base):
     base = base.rstrip('/')
     out = ['# Comprobaciones de seguridad deterministas', '', '## Cabeceras de la portada']
     try:
         h = cabeceras(base)
-        out += [f'- {c}: {h[c][:160] if c in h else "FALTA"}' for c in CABECERAS]
+        out += estado_cabeceras(h, descargar(base + '/')[1])
         # Sin esto el modelo propone reglas de Cloudflare para una portada que sirve GitHub Pages (29/11).
         out.append(f"- servida por: {h.get('server', '?')}, {'con' if 'cf-ray' in h else 'SIN'} proxy de Cloudflare delante")
     except Exception as e:  # noqa: BLE001 - informe, no fallo

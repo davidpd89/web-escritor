@@ -233,10 +233,12 @@ with tempfile.TemporaryDirectory() as tmp:
         b['titulo'] = 'Título de prueba técnica'
         second = copy.deepcopy(b)
         second.update(id='contrato-dos', slug='contrato-dos', titulo='Lectura clásica técnica', autores=['Otro autor'], fecha_publicacion='1990-01-01')
+        # Desde #3352 Kindle y audiolibro los declara el HTML (data-formats), no el mercado del navegador.
+        digital = {**b, 'formato_edicion': 'ebook'}
         old_data = copy.deepcopy(data)
         old_data['libros'].append(second)
         old_data['libro_categorias'].append({'libro_id': 'contrato-dos', 'categoria_id': 'clasicos'})
-        payload = {'hub': m.render_hub(old_data, [b, second], template), 'book': m.render_book(data, b, template), 'cover': base64.b64encode((root / b['portada_local'].lstrip('/')).read_bytes()).decode()}
+        payload = {'hub': m.render_hub(old_data, [digital, second], template), 'book': m.render_book(data, b, template), 'cover': base64.b64encode((root / b['portada_local'].lstrip('/')).read_bytes()).decode()}
         Path(sys.argv[sys.argv.index('--browser-fixture') + 1]).write_text(json.dumps(payload), encoding='utf-8')
     # Comparación de afines (own_block_html): un título que es subcadena de otro (p. ej. «Japón 2027-2028» dentro
     # de «Explora Japón 2027-2028 (Guías Explora Lonely Planet)») no anida un <a> dentro del <a> ya insertado

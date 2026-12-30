@@ -153,6 +153,22 @@ class Pedidor(unittest.TestCase):
         self.assertEqual(sa.pedidor(abrir_url=self.web(senal), dormir=lambda s: None)('https://web.es/libro/1')[1], '<html>ok</html>')
         self.assertEqual(sa.pedidor(abrir_url=self.web(''), dormir=lambda s: None)('http://web.es/x'), ('', ''), 'solo https')
 
+    def test_destino_retirado_solo_si_consta(self):
+        def abrir(req, timeout):
+            url = req.full_url
+            if url.endswith('/robots.txt'):
+                return Respuesta('', url)
+            self.assertEqual(req.get_method(), 'HEAD')
+            caso = url.rsplit('/', 1)[1]
+            if caso.isdigit():
+                raise HTTPError(url, int(caso), 'x', {}, None)
+            if caso == 'corte':
+                raise OSError('sin red')
+            return Respuesta('', 'https://web.es/' if caso == 'portada' else url)
+        retirado = sa.pedidor(abrir_url=abrir, dormir=lambda s: None).retirado
+        casos = ('404', '410', 'portada', '403', '429', '503', 'corte', 'bien')
+        self.assertEqual([c for c in casos if retirado('https://web.es/x/' + c)], ['404', '410', 'portada'])
+
     def test_una_peticion_por_segundo_por_web(self):
         esperas, reloj = [], [0.0]
         pedir = sa.pedidor(abrir_url=self.web(''), dormir=esperas.append, reloj=lambda: reloj[0])

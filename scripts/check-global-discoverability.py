@@ -20,6 +20,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import oficios_libro  # noqa: E402  (tabla de oficios con página: traductores, actores…)
 import sitemap_urls as sitemap_lector  # noqa: E402  (lector único: sigue el índice de sitemaps)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,8 +63,11 @@ EXPECTED_EXPLORE_TERRITORY_IDS = [
 REQUIRED_WORK_IDS = ("work-manecillas", "work-samuel")
 LEGAL_PUBLIC_NOINDEX = {"/privacidad", "/aviso-legal"}
 # Fichas del catálogo que el mapa del sitio no lista una a una: libros, autores y «Si te gustó X» (parecidos/<ficha>/,
-# #2810: una por libro, enlazada desde su ficha; crecen con el catálogo). No sus páginas de listado.
-CATALOGUE_ITEM = re.compile(r"/recomendaciones/(?:libros/[^/]+|autores/(?!pagina/)[^/]+|parecidos/[^/]+)/")
+# #2810: una por libro, enlazada desde su ficha; crecen con el catálogo), adaptaciones, premios y personas. No sus
+# páginas de listado: esas se exigen. Los oficios salen de su tabla, para que uno nuevo entre solo (el control llevaba
+# dos noches en rojo con 3.455 fichas el 30/12, y de paso tapaba que faltaban sus siete listados).
+FAMILIAS_CON_LISTA = ("libros", "autores", "parecidos", "en-pantalla", "premios", *oficios_libro.OFICIOS, *oficios_libro.PANTALLA)
+CATALOGUE_ITEM = re.compile(rf"/recomendaciones/(?:{'|'.join(FAMILIAS_CON_LISTA)})/(?!pagina/)[^/]+/")
 
 
 def tracked_files() -> list[str]:

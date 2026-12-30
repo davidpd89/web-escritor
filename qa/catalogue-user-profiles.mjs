@@ -10,6 +10,7 @@
 // 26/12: «perfiles» y «botones» tardaban 850 y 795 s cada una (runs 51761305140 y 51920769544), el suelo del paso;
 // --dispositivo parte cada sección en sus dos mitades (mismas comprobaciones) para repartirlas en jobs distintos, y
 // cada cabecera lleva los segundos transcurridos y cada espera del catálogo que vence se anota, para ver dónde se va.
+import { mostrarFlotantes } from './lib/flotantes.mjs';
 import { chromium } from 'playwright';
 import { catalogoListo, casillaAplicada, despertarCatalogo } from './lib/catalogo-listo.mjs';
 const ORIGIN = (process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
@@ -65,7 +66,7 @@ const panel = async (page, mobile, on) => {
   if (!mobile) return;
   const sheet = page.locator('[data-catalogue-refine]').first();
   const shown = await sheet.count() && await sheet.isVisible().catch(() => false);
-  if (on && !shown) { const t = page.locator('[data-catalogue-refine-toggle]').first(); if (await t.count()) await tap(page, t); }
+  if (on && !shown) { const t = page.locator('[data-catalogue-refine-toggle]').first(); if (await t.count()) { await mostrarFlotantes(page); await tap(page, t); } }
   if (!on && shown) { const v = page.locator('[data-catalogue-refine] button:has-text("Ver")').first(); if (await v.count() && await v.isVisible()) await tap(page, v); }
 };
 async function box(page, mobile, k, value) {

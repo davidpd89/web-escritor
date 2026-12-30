@@ -1,12 +1,15 @@
 // QA del índice de ciudades del Atlas: filtros combinados, búsqueda, restablecer, URL, teclado y sin JS.
 import assert from 'node:assert/strict';
 import { chromium } from 'playwright';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 const BASE = process.env.QA_ORIGIN || 'http://127.0.0.1:4173';
 // Marca un filtro como lo haría quien visita la página: en el móvil abre antes la hoja de filtros y luego el grupo.
 const filtrar = async (page, grupo, valor) => {
   const hoja = page.locator('[data-catalogue-refine]');
-  if (!(await hoja.isVisible())) await page.locator('[data-catalogue-refine-toggle]').click();
+  if (!(await hoja.isVisible())) {
+    await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'));
+  }
   const facet = page.locator(`[data-facet-group="${grupo}"]`);
   if (!(await facet.evaluate((el) => el.open))) await facet.locator('summary').click();
   await page.locator(`input[data-facet="${grupo}"][value="${valor}"]`).check();

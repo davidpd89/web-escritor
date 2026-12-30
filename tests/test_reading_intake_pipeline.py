@@ -15,6 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import recursos_oficiales  # noqa: E402
 import reparar_en_origen  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -299,6 +300,17 @@ class ContractTests(unittest.TestCase):
         b = make_book(self.record, {'name': 'Salamandra', 'slug': 'salamandra'}, 'davidporto-21', '2026-10-20', '/cover.webp', (600, 900))
         self.assertEqual(b['fecha_publicacion_parcial'], '2026-10')
         self.assertNotIn('fecha_publicacion', b)
+
+    def test_los_enlaces_oficiales_de_la_ficha_entran_con_el_libro_y_no_quedan_vacios(self):
+        editorial = {'name': 'Salamandra', 'slug': 'salamandra'}
+        sin = make_book({**self.record, 'recursos_oficiales': None}, editorial, 'davidporto-21', '2026-10-20', '/cover.webp', (600, 900))
+        self.assertNotIn('recursos_oficiales', sin)
+        ficha = 'https://www.penguinlibros.com/es/x/1-libro-x-9788400000000'
+        con = make_book({**self.record, 'recursos_oficiales': {'ficha_editorial': ficha, 'fragmento': ficha + '/fragmento'}},
+                        editorial, 'davidporto-21', '2026-10-20', '/cover.webp', (600, 900))
+        self.assertEqual(recursos_oficiales.errores(con['recursos_oficiales']), [])
+        self.assertEqual([(r['tipo'], r['fecha_verificacion']) for r in con['recursos_oficiales']],
+                         [('ficha_editorial', '2026-10-20'), ('fragmento', '2026-10-20')])
 
     def test_author_biography_pinned_bibliography_updates(self):
         manual = {'nombre': 'Autora de prueba', 'slug': 'autora', 'nacimiento': '1980-01-01', 'descripcion': 'Manual'}

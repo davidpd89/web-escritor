@@ -477,8 +477,30 @@ def chequear_slo_ci(c, t, hist, medir=None, sin_valor=None):
     return True, texto, {'dias': dias}
 
 
-def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
-    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
+def workflow_creado(workflow, repo):
+    """Fecha en que se añadió el workflow al repo, o None si no se sabe."""
+    return _fecha(json.loads(_gh('api', f'repos/{repo}/actions/workflows/{workflow}')).get('created_at'))
+
+
+def workflow_pausado(workflow, repo):
+    """True si el workflow está desactivado a mano (pausa deliberada). gh caído o cualquier otro estado: False.
+
+    30/12: la carga se pausó a mano el 29/12 y el pulso avisaba «último éxito hace 30 h» en cada pasada, un aviso
+    que no pide hacer nada. Desactivado por inactividad (disabled_inactivity) sí se avisa: nadie lo pidió.
+    """
+    try:
+        estado = _gh('api', f'repos/{repo}/actions/workflows/{workflow}', '-q', '.state').strip()
+    except Exception:
+        return False
+    return estado == 'disabled_manually'
+
+
+def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo, creado=None, pausa=None):
+    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto).
+
+    Un workflow recién añadido (menos de `max_horas`) aún no ha tenido ocasión de terminar bien: no se avisa
+    por él (30/12: «recursos oficiales» avisó con su primer run, de hasta 330 min, en curso).
+    """
     try:
         repo = c.get('repo', 'davidpd89/web-escritor')
         # Con `paso`, la señal es el último run que completó su ciclo: un arranque que llega tarde acaba en «closed»
@@ -487,8 +509,16 @@ def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
         return None, f'gh no responde: {e}'
     if not f:
+        try:
+            nacido = (creado or workflow_creado)(c['workflow'], repo)
+        except Exception:  # sin la fecha de alta se avisa como siempre
+            nacido = None
+        if nacido and horas(nacido, t) < c.get('max_horas', 30):
+            return True, f'workflow nuevo (hace {horas(nacido, t):.0f} h): aún sin run con éxito'
         return False, 'ningún run con éxito'
     if horas(f, t) > c.get('max_horas', 30):
+        if pausa and pausa(c['workflow'], repo):
+            return True, f'pausado a mano; último éxito hace {horas(f, t):.0f} h'
         return False, f'último éxito hace {horas(f, t):.0f} h'
     if 'desde_hora' in c:
         madrid = ZoneInfo('Europe/Madrid')
@@ -825,7 +855,7 @@ def encargar_arreglo(firma, run, cola=None):
     return True
 
 
-def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david=None, cola=None):
+def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david=None, cola=None, pausa=None):
     """Horas desde la última PR de carga fusionada en main; con más de `max_horas` actúa: (bien, texto, estado).
 
     Relanza reading-catalogue-sync.yml con motivo=manual (las de reloj no cargan de día) si no hay carga en curso ni
@@ -846,6 +876,8 @@ def chequear_carga(c, t, previo, actuar=True, gh=None, avisar=None, avisar_david
              else 'ninguna carga publicada en las últimas PR')
     if edad is not None and edad <= c.get('max_horas', 30):
         return True, desde, {k: v for k, v in previo.items() if k in ('encargos',)}
+    if pausa and pausa(wf, repo):  # pausa deliberada: ni relanzar (daría HTTP 422) ni avisar a nadie
+        return True, f'{desde}; cargas pausadas a mano ({wf} desactivado)', previo
     nuevo = dict(previo)
     try:
         abiertas = prs_carga(repo, 'open', gh)
@@ -1165,7 +1197,7 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
             elif 'local' in c:
                 resultados[n] = chequear_local(c, t, locales)
             elif 'workflow' in c:
-                resultados[n] = chequear_workflow(c, t, exito)
+                resultados[n] = chequear_workflow(c, t, exito, pausa=workflow_pausado)
             elif 'relanzar_despliegue' in c:
                 bien, texto, logs[n] = chequear_despliegue(c, t, logs.get(n, {}), actuar)
                 resultados[n] = (bien, texto)
@@ -1192,7 +1224,7 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
             elif 'frescura' in c:
                 resultados[n] = chequear_frescura(c, t)
             elif 'carga_publicada' in c:
-                bien, texto, logs[n] = chequear_carga(c, t, logs.get(n, {}), actuar)
+                bien, texto, logs[n] = chequear_carga(c, t, logs.get(n, {}), actuar, pausa=workflow_pausado)
                 resultados[n] = (bien, texto)
             elif 'hueco_novedades' in c:
                 resultados[n] = chequear_hueco(c, t)

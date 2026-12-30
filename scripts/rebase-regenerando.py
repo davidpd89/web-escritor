@@ -26,6 +26,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 # regenerar-pr.yml ejecuta este script desde la revisión de main (una rama antigua no tendría sus arreglos, #1859)
@@ -295,6 +296,18 @@ def revision_al_dia(libro: dict) -> dict:
     return libro
 
 
+def sin_precio_en_borrador(libro: dict) -> dict:
+    """Un borrador no lleva precio (contrato test_market_catalogue_offer_references). 29/12 (#3403, contratos en rojo en
+    main): la carga retiró tres libros y les quitó el precio mientras el barrido de main lo actualizaba; al unir campo a
+    campo quedaban el estado de la rama y la oferta de main. Lo mismo que hace reading_quarantine.unprice al retirar."""
+    if libro.get('estado') == 'borrador':
+        for oferta in libro.get('formatos_compra') or ():
+            if isinstance(oferta, dict):
+                oferta.pop('precio_centimos', None)
+                oferta.pop('precio_referencia_centimos', None)
+    return libro
+
+
 def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | None:
     """Un trozo del catálogo tocado por los dos lados: se une libro a libro y campo a campo.
 
@@ -330,7 +343,7 @@ def unir_libros(base: str | None, main: str | None, rama: str | None) -> str | N
                 libro[campo] = _unir_lista(vb if isinstance(vb, list) else [], vm, vr)
             if libro.get(campo) is NO_ESTA:
                 libro.pop(campo)
-        out.append(revision_al_dia(libro))
+        out.append(revision_al_dia(sin_precio_en_borrador(libro)))
     texto = catalogue_store.dumps(out)
     return texto.replace('\n', '\r\n') if '\r\n' in main else texto
 
@@ -516,6 +529,20 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
     return quedan
 
 
+def unir(*args) -> subprocess.CompletedProcess:
+    """`git rebase`/`git merge` sin unir como texto los trozos de libros ni las listas de fichas.
+
+    30/12 (#3464): main y la rama añadieron la misma tapa blanda a un libro, una sin precio y otra con él. Git unió las
+    líneas sin ver conflicto, quedaron las dos filas y la web no se construía. `unir_libros` solo actuaba en los choques.
+    Con `-merge`, todo fichero de estos que tocaron los dos lados llega a `resolver_versiones`, choquen sus líneas o no.
+    """
+    rutas = f'{catalogue_store.SHARDS}/{catalogue_store.BOOKS}/*.json', *sorted(FICHAS_EN_LISTA)
+    with tempfile.TemporaryDirectory(prefix='union-') as carpeta:
+        atributos = Path(carpeta) / 'atributos'
+        atributos.write_text(''.join(f'/{ruta} -merge\n' for ruta in rutas), encoding='utf-8', newline='')
+        return git('-c', f'core.attributesFile={atributos.as_posix()}', '-c', 'core.editor=true', *args, check=False)
+
+
 def en_conflicto() -> list[str]:
     return git_estado.nombres(ROOT, 'diff', '--name-only', '--diff-filter=U')
 
@@ -595,7 +622,7 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
     n = precargar(onto)
     if n:
         print(f'  {n} blob(s) precargados del clon parcial')
-    r = git('rebase', onto, check=False)
+    r = unir('rebase', onto)
     while r.returncode != 0:
         if not rebase_en_curso():
             sys.exit(f'El rebase falló sin conflicto:\n{r.stdout}{r.stderr}')
@@ -609,8 +636,7 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
                 sys.exit(f'El rebase se paró sin conflictos:\n{r.stdout}{r.stderr}')
             sys.exit('Conflictos que no son generados (los resuelve una persona): ' + ', '.join(reales))
         if not conflictos:   # solo había conflictos de versiones, ya resueltos
-            r = subprocess.run(['git', '-c', 'core.editor=true', 'rebase', '--continue'], cwd=ROOT, text=True,
-                               capture_output=True, encoding='utf-8')
+            r = unir('rebase', '--continue')
             continue
         # En un rebase, «ours» es la base (main): lo generado se reconstruye al final desde las fuentes resultantes.
         presentes = set(git('ls-tree', '-r', '--name-only', '-z', 'HEAD').stdout.split('\0'))
@@ -625,8 +651,7 @@ def rebasar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
         if borrados:
             git_paths(['rm', '-f', '--ignore-unmatch'], borrados)
         print(f'  {len(conflictos)} generado(s)/derivado(s) en conflicto: versión de main, se regeneran al final')
-        r = subprocess.run(['git', '-c', 'core.editor=true', 'rebase', '--continue'], cwd=ROOT, text=True,
-                           capture_output=True, encoding='utf-8')
+        r = unir('rebase', '--continue')
 
 
 def integrar(onto: str, derivados: frozenset[str] = frozenset()) -> str:
@@ -654,7 +679,7 @@ def mezclar(onto: str, derivados: frozenset[str] = frozenset()) -> None:
     n = precargar(onto)
     if n:
         print(f'  {n} blob(s) precargados del clon parcial')
-    r = git('merge', '--no-edit', onto, check=False)
+    r = unir('merge', '--no-edit', onto)
     if r.returncode == 0:
         return
     conflictos = en_conflicto()

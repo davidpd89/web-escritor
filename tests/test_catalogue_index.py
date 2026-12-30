@@ -4,6 +4,7 @@ El JS filtra sobre este índice en vez de bajar las ~260 páginas HTML (13 MB en
 mismo que con las tarjetas, cada fila debe llevar exactamente los atributos data-* de su tarjeta estática y estar en la
 página que dice su posición. Usa datos y plantilla reales con un trozo del catálogo; sin red.
 """
+import collections
 import html
 import importlib.util
 import json
@@ -37,7 +38,7 @@ const pick = name => { const m = new RegExp('\n  const ' + name + ' = [^\n]*(?:\
 // searchOf usa catalogueRules (#2824): se carga el bloque entre sus marcas, como qa/lib/reglas-catalogo.mjs.
 const rules = /\/\/ <reglas-catalogo>[\s\S]*?\/\/ <\/reglas-catalogo>/.exec(src); if (!rules) throw new Error('reglas-catalogo');
 eval(rules[0].replace('const catalogueRules', 'var catalogueRules'));
-eval(['decodeIndex', 'normalize', 'searchQuery', 'searchOf'].map(pick).join('\n').replace(/const /g, 'var '));
+eval(['decodeIndex', 'normalize', 'searchQuery', 'sourceOf', 'searchOf'].map(pick).join('\n').replace(/const /g, 'var '));
 const input = JSON.parse(require('fs').readFileSync(0, 'utf8'));
 const data = decodeIndex(input.index);
 const cards = data.rows.map(row => { const d = {}; data.cols.forEach((c, i) => { if (row[i] !== '') d[c.replace(/-([a-z])/g, (m, x) => x.toUpperCase())] = String(row[i]); }); return {dataset: d}; });
@@ -76,6 +77,7 @@ class CatalogueIndexTest(unittest.TestCase):
         cls.pages = builder.render_hub_pages(data, books, template, cls.ctx)
         cls.files = builder.catalogue_index_files(data, cls.ctx)
         cls.cards = builder.catalogue_card_files(cls.ctx, cls.pages)
+        cls.tap = builder.catalogue_first_tap_files(cls.ctx, cls.pages)
         cls.raw = cls.files[builder.CATALOGUE_INDEX_PATH]
         base, texts = json.loads(cls.raw), json.loads(cls.files[builder.CATALOGUE_TEXTS_PATH])
         cls.base, cls.texts = base, texts
@@ -84,6 +86,34 @@ class CatalogueIndexTest(unittest.TestCase):
                           columns={**base['columns'], **texts['columns']})
         cls.index = dict(cls.packed, schema_version=1, rows=builder.decode_catalogue_index(cls.packed))
         cls.data = data
+
+    def test_first_tap_files_match_what_filtering_the_index_gives(self):
+        """La primera pulsación se pinta con estos ficheros: total, orden, hijos y tarjetas de filtrar el índice a mano."""
+        routes = [[p.split(',') if p else [] for p in r.split('|')] for r in builder.amazon_routes()['routes']]
+        chips = re.findall(r'<input type="checkbox" value="([^"]+)" data-show-only data-facet-for="grande"', self.pages[0])
+        prefix = f'{builder.CATALOGUE_CARDS_DIR}/inicio-'
+        self.assertTrue(chips)
+        self.assertEqual({f'{prefix}{c}.json' for c in chips}, set(self.tap))
+        visible = [b for b in self.ctx['books'] if builder.in_default_view(b, self.ctx['anchor'], None)]
+        for chip in chips:
+            data = json.loads(self.tap[f'{prefix}{chip}.json'])
+            level = ['tipo', 'gen'].index(data['nivel'])
+            names = [value for value, *_ in builder.amazon_routes()['names'][data['nivel']]]
+            grandes = [value for value, *_ in builder.amazon_routes()['names']['grande']]
+            at, ids, kids = str(grandes.index(chip)), [], collections.Counter()
+            for b in visible:
+                own = [routes[i] for i in builder.book_routes(b)]
+                own = [r for r in own if at in r[3]]
+                if own:
+                    ids.append(b['id'])
+                    kids.update({names[int(v)] for r in own for v in r[level]})
+            self.assertEqual(data['version'], self.ctx['version'])
+            self.assertEqual(data['total'], len(ids))
+            self.assertEqual(data['hijos'], dict(kids))
+            shown = [re.search(r' data-book-id="([^"]*)"', li)[1] for li in data['tarjetas']]
+            self.assertEqual(shown, ids[:builder.CATALOGUE_PAGE_SIZE])
+            for li in data['tarjetas']:
+                self.assertTrue(any(li in page for page in self.pages), li[:200])
 
     def test_header_matches_the_pages(self):
         index, size = self.index, builder.CATALOGUE_PAGE_SIZE
@@ -163,8 +193,8 @@ class CatalogueIndexTest(unittest.TestCase):
         self.assertIn("VIEW_PATH = '/recomendaciones/indice-catalogo-vista.json'", js)
         self.assertIn("REST_PATH = '/recomendaciones/indice-catalogo-resto.json'", js)
         self.assertIn('await readIndex(beforeParse, VIEW_PATH)', js)
-        self.assertIn("if (!data) { try { data = await readIndex(beforeParse); } catch { data = null; } }", js,
-                      'sin vista (despliegue viejo, caché) se lee el índice entero')
+        self.assertRegex(js, r'readIndex\(beforeParse, VIEW_PATH\)[^\n]*\n\s*if \(!(\w+)\) \{ try \{ \1 = await readIndex\(beforeParse\);',
+                         'sin vista (despliegue viejo, caché) se lee el índice entero')
         self.assertRegex(js, r'(fetch|read)Index\([^()]*REST_PATH\)', 'el resto se pide por su ruta')
         self.assertIn('if (restCols && needsRest(v))', js, 'un filtro que necesita el resto lo espera')
 

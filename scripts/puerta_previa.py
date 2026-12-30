@@ -318,6 +318,9 @@ def umbral(hilos: int, media: float | None = None) -> int:
     return max(UMBRAL_MINIMO, int(PRESUPUESTO_S * max(1, hilos) / media))
 
 
+NORMA_WORKFLOWS = 'tests/test_workflow_policy.py'
+
+
 def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dict[str, str], int]:
     """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
     verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
@@ -326,16 +329,27 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     Entre los que nombran, primero los de un fichero que nombran pocos: con reading-amazon-audit.py (40 contratos) por
     delante en orden alfabético, los de un módulo pequeño no entraban nunca. Los que recorren la carpeta de un fichero
     tocado entran en el mismo reparto: #3216 (26/12) añadió un servidor en qa/ sin el resolutor común y su contrato, que
-    recorre qa/, se dejaba fuera siempre; main quedó en rojo tres veces. El resto de lo elegido es lo delegado."""
+    recorre qa/, se dejaba fuera siempre; main quedó en rojo tres veces. El cupo se reparte por turnos entre los motivos:
+    #3467 (29/12) tocó un workflow y el JS del catálogo, los contratos de workflows lo llenaron y main quedó en rojo
+    por test_catalogue_index. El resto de lo elegido es lo delegado."""
     propios = {c: m for c, m in elegidos.items()
                if m == 'tocado' or m.startswith(('verificador tras fusionar', MOTIVO_DE_LOTE))}
     for c in ANTES_DE_PUSH:
         if (raiz / c).is_file():
             propios.setdefault(c, 'ANTES DE CADA PUSH')
+    # Fuera del reparto: con el cupo lleno de contratos tocados, un workflow cambiado salía sin su norma (29/12).
+    if NORMA_WORKFLOWS in elegidos:
+        propios.setdefault(NORMA_WORKFLOWS, elegidos[NORMA_WORKFLOWS])
     veces = collections.Counter(elegidos.values())
     cercanos = sorted((c for c, m in elegidos.items() if c not in propios
                        and m.startswith(('recorre ', 'nombra '))),
-                      key=lambda c: (elegidos[c] != 'recorre los workflows', veces[elegidos[c]], c))
+                      key=lambda c: (veces[elegidos[c]], elegidos[c], c))
+    turno: collections.Counter = collections.Counter()
+    puesto = {}
+    for c in cercanos:
+        puesto[c] = turno[elegidos[c]]
+        turno[elegidos[c]] += 1
+    cercanos.sort(key=puesto.__getitem__)       # estable: en cada turno, antes el motivo que nombran pocos
     for c in cercanos[:max(0, limite - len(propios))]:
         propios[c] = elegidos[c]
     return dict(sorted(propios.items())), len(set(elegidos) - set(propios))
@@ -355,16 +369,35 @@ def anotar_duraciones(segundos: list[float], fichero: Path = DURACIONES) -> None
         pass                                  # solo afina el umbral; no puede tumbar la puerta
 
 
+def pruebas_rotas(salida: str) -> set[str]:
+    """Nombres de las pruebas que fallan según la salida de unittest o de pytest (vacío si no los dice)."""
+    return set(re.findall(r'^(?:ERROR|FAIL|FAILED):? (\S+(?: \([^)\n]+\))?)', salida, re.M))
+
+
+def solo_falta_lo_generado(salida: str) -> bool:
+    """Todos los fallos de la salida de unittest nombran lo generado. Un contrato con una prueba que lo pide y otra
+    rota de verdad salía entero como aviso."""
+    bloques = re.split(r'^={70}\n(?=(?:ERROR|FAIL): )', salida, flags=re.M)[1:]
+    return all(LEE_GENERADO.search(b) for b in bloques) if bloques else bool(LEE_GENERADO.search(salida))
+
+
 def ya_fallaban(fallos: list[tuple[str, str]], raiz: Path, base: str, temporal: Path) -> list[str]:
-    """De los contratos que fallan, los que fallan igual en `base`: no los rompe esta PR y no deben pararla."""
+    """De los contratos que fallan, los que fallan igual en `base`: no los rompe esta PR y no deben pararla.
+    Igual es con las mismas pruebas: un contrato ya rojo no tapa una prueba que rompe la PR."""
     destino = temporal / 'base'
     git('worktree', 'add', '--no-checkout', '--detach', str(destino), base, cwd=raiz)
     try:
         git('sparse-checkout', 'set', '--no-cone', '/*', '!/recomendaciones/', '!/pagefind/', '!/assets/no usadas/',
             cwd=destino)
         git('checkout', cwd=destino)
-        return [c for c, _ in fallos if (destino / c.split()[0]).is_file()
-                and correr_uno(c, destino, temporal / 'pytest-base')[1] not in (0, 124)]
+        heredados = []
+        for c, salida in fallos:
+            if not (destino / c.split()[0]).is_file():
+                continue
+            _, rc, _, en_base = correr_uno(c, destino, temporal / 'pytest-base')
+            if rc not in (0, 124) and pruebas_rotas(salida) <= pruebas_rotas(en_base):
+                heredados.append(c)
+        return heredados
     finally:
         git('worktree', 'remove', '--force', str(destino), cwd=raiz)
 
@@ -497,8 +530,9 @@ def main(argv: list[str] | None = None) -> int:
                     if rc == 124:
                         lentos.append(contrato)
                     elif rc and (arbol != raiz and PIDE_RECOMENDACIONES.search(salida)
-                                 or LEE_GENERADO.search(salida)):
-                        sin_recomendaciones.append(contrato)
+                                 or (solo_falta_lo_generado(salida) if a.contra_base
+                                     else LEE_GENERADO.search(salida))):
+                        sin_recomendaciones.append((contrato, salida))
                     elif rc:
                         fallos.append((contrato, salida))
             if fallos and a.contra_base:
@@ -516,7 +550,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f'\n::warning::{len(heredados)} contrato(s) ya fallan en {a.base} y no los rompe esta PR: {", ".join(heredados)}')
     if sin_recomendaciones:
         print(f'\naviso: {len(sin_recomendaciones)} contrato(s) leen lo generado, que en local puede ir por detrás '
-              f'de main; los comprobará la CI: {", ".join(sin_recomendaciones)}')
+              f'de main; los comprobará la CI: {", ".join(c for c, _ in sin_recomendaciones)}')
+        for contrato, salida in sin_recomendaciones:      # con el motivo: sin él, un fallo de la PR pasa por «lo generado»
+            print(f'\n----- {contrato} (aviso) -----\n{salida[-1500:]}')
     if lentos:
         print(f'\naviso: {len(lentos)} contrato(s) sin terminar en {PLAZO_S} s; los comprobará la CI: '
               f'{", ".join(lentos)}')

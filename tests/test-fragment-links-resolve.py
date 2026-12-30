@@ -41,6 +41,7 @@ NAME_RE = re.compile(r'<a\b[^>]*\bname="([^"]+)"')
 # Estado en el hash (`#estado=todos&desde=...`, `#genero=...`): lo lee el JS del catálogo, no es un id.
 # Se comprueba que exista la página destino, no un id con ese nombre (#1990, 09/12).
 STATE_FRAGMENT_RE = re.compile(r"^[a-z][a-z0-9_-]*=")
+SWITCH_RE = re.compile(r"<a\b[^>]*\bdata-catalogue-view=[^>]*>")
 
 
 def load_html_files() -> list[str]:
@@ -94,6 +95,7 @@ for rel in html_files:
     text = (ROOT / rel).read_text(encoding="utf-8", errors="ignore")
     page_ids = ids_for("/" + rel[:-len("index.html")] if rel.endswith("index.html") else "/" + rel[:-5]) or set()
 
+    switches = {m[1] for tag in SWITCH_RE.findall(text) if (m := HREF_RE.search(tag))}
     for raw_href in HREF_RE.findall(text):
         href = html.unescape(raw_href)
         if href.startswith(("http://", "https://", "mailto:", "tel:", "javascript:")):
@@ -101,7 +103,14 @@ for rel in html_files:
         if href.startswith("#"):
             same_page_checked += 1
             frag = href[1:]
-            if frag == "" or ("data-reading-catalogue" in text and STATE_FRAGMENT_RE.match(frag)):
+            if frag == "":
+                continue
+            if STATE_FRAGMENT_RE.match(frag):
+                # Pa11y lo cuenta como ancla sin destino, uno por enlace (convocatorias, 30/12): la ruta va delante.
+                # El conmutador de vista se libra: al cargar, el JS del catálogo le pone la ruta.
+                if raw_href in switches:
+                    continue
+                failures.append(f"{rel}: href=\"#{frag}\" es un estado, no un id: escribir la ruta delante (/pagina/#{frag})")
                 continue
             if frag not in page_ids:
                 failures.append(f"{rel}: href=\"#{frag}\" has no matching id/name on the same page")

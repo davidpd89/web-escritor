@@ -17,7 +17,20 @@ def test_salidas_devuelve_lo_guardado_y_ocupa_poco():
     salidas.update({'c/index.html': pagina})
     assert dict(salidas.items()) == {'a/index.html': pagina, 'b/index.html': 'corta', 'c/index.html': pagina}
     assert 'a/index.html' in salidas and 'z' not in salidas and len(salidas) == 3
-    assert sum(map(sys.getsizeof, salidas._comprimidos.values())) < sys.getsizeof(pagina) / 5
+    # Las páginas están en disco (comprimidas), no en memoria.
+    assert 0 < salidas._fin < len(pagina) / 5
+    assert all(isinstance(donde, tuple) for donde in salidas._donde.values())
+
+
+def test_salidas_sobrescribe_borra_e_intercala():
+    salidas = builder.Salidas()
+    salidas['a'] = 'primera'
+    salidas['b'] = 'segunda'
+    assert salidas['a'] == 'primera'
+    salidas['c'] = 'tercera'  # escribir después de leer no pisa lo anterior
+    salidas['a'] = 'primera, cambiada y más larga'
+    del salidas['b']
+    assert dict(salidas.items()) == {'a': 'primera, cambiada y más larga', 'c': 'tercera'}
 
 
 def test_render_outputs_acumula_en_salidas():

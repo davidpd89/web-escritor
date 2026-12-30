@@ -199,6 +199,19 @@ class CargaPublicada(unittest.TestCase):
         reciente = GhFalso(fusionadas=[{**PR_2591, 'mergedAt': '2026-12-23T00:00:00Z'}])
         self.assertEqual(chequear(reciente, previo)[3].david, [])
 
+    def test_carga_pausada_a_mano_ni_relanza_ni_avisa(self):
+        # 30/12: reading-catalogue-sync.yml desactivado a mano desde el 29/12; relanzar da HTTP 422.
+        gh = GhFalso()
+        avisos = Avisos()
+        with mock.patch.object(pulso, 'huella_main', lambda repo, g=None: HUELLA):
+            bien, texto, estado = pulso.chequear_carga(C, T, {'x': 1}, True, gh, avisos.a_bandeja, avisos.a_david,
+                                                        pausa=lambda *_: True)
+        self.assertTrue(bien)
+        self.assertIn('pausadas a mano', texto)
+        self.assertEqual(gh.lanzados, [])
+        self.assertEqual(avisos.bandeja + avisos.david, [])
+        self.assertEqual(estado, {'x': 1})
+
     def test_relanzar_que_falla_queda_en_mal(self):
         bien, texto, _, _ = chequear(GhFalso(falla_relanzar=True))
         self.assertFalse(bien)

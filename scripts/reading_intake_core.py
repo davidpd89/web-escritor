@@ -179,6 +179,13 @@ def _collective(name: str) -> str:
 # dos; quien entraba en una no veía los libros de la otra. Lista cerrada y comprobada libro a libro: quitar iniciales
 # por regla juntaría a James Robinson (cómic) con James A. Robinson (economía). Grafía que se muestra: variantes.
 AUTORES_UNIFICADOS = {
+    # 30/12: nombre y apellido cambiados de sitio, sin tilde o con tratamiento en la fuente.
+    'William James': ('James William',),
+    'Kintto Lucas': ('Lucas Kintto',),
+    'Mónica Ojeda': ('Mónica Ojeda Franco',),
+    'Álvar Núñez Cabeza de Vaca': ('A. Núñez Cabeza de Vaca',),
+    'George S. Clason': ('George Clason',),
+    'Manel Esteller': ('Dr. Manel Esteller Badosa', 'Manel Esteller Badosa'),
     # 27/12: dos fichas con el mismo identificador de Amazon, o la firma partida por la fuente.
     'Cyndarion': ('. Cyndarion',),
     'ThreeFeelings': ('Threefeelings Threefeelings',),
@@ -587,7 +594,8 @@ def _unify_rotations(mapping: dict, counts: dict, recorded: set, pinned: set, kn
     for group in groups.values():
         if len({_fold(n) for n in group}) < 2:
             continue
-        best = min(group, key=lambda n: (n not in pinned, n not in known, -given_first(n),
+        # Lo decidido en AUTORES_UNIFICADOS manda: «Kintto Lucas» volvía a «Lucas Kintto» en la misma pasada (30/12).
+        best = min(group, key=lambda n: (persona_unica(n) != n, n not in pinned, n not in known, -given_first(n),
                                          *_spelling_rank(n, books.get(n, 0), n in recorded, n in pinned)))
         losers = {n for n in group if _fold(n) != _fold(best)}
         mapping.update({n: best for n in counts if n != best and (n in losers or mapping.get(n) in losers)})

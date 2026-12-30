@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Internal link graph checker for the static site.
 
-Reports broken internal page links, orphan indexable pages, missing canonicals
-and canonical collisions. Uses ERROR / WARNING / INFO severities.
+Reports broken internal page links, links whose only text is generic («Ver ficha»),
+orphan indexable pages, missing canonicals and canonical collisions. Uses ERROR / WARNING / INFO severities.
 
 Does not treat assets, feeds, legal/utility pages or noindex routes as graph errors.
 See 27_REPOSITORIOS_Y_MEJORAS_IMPLEMENTABLES_2026-08-16.md §14.
@@ -14,6 +14,7 @@ import html
 import re
 import sys
 from collections import defaultdict
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -171,6 +172,62 @@ def extract_anchor_links(text: str) -> list[str]:
     return links
 
 
+# Textos que no dicen adónde lleva el enlace. Sin aria-label a propósito: Google toma el texto del enlace.
+GENERIC_ANCHOR = re.compile(
+    r"(?:ver(?: (?:la )?ficha| más| todos?| todas?| libro| detalles?)?|ficha|más(?: información| detalles)?|leer(?: más)?"
+    r"|saber más|abrir|entrar|ir|aquí|haz clic(?: aquí)?|enlace|click here|read more|more)", re.I)
+# Si el enlace no contiene ninguna de estas palabras no puede ser genérico: evita limpiar los cientos de cada página.
+GENERIC_HINT = re.compile(r"\b(?:ver|ficha|más|leer|abrir|entrar|ir|aquí|enlace|here|more)\b", re.I)
+ANCHOR = re.compile(r"<a\b([^>]*)>(.*?)</a>", re.I | re.S)
+ANCHOR_HREF = re.compile(r"""\bhref=["']([^"']+)["']""", re.I)
+IMG_ALT = re.compile(r'<img\b[^>]*\balt="([^"]*)"', re.I)
+TAG = re.compile(r"<[^>]+>")
+NOT_CONTENT = re.compile(r"<(script|template|style)\b.*?</\1>", re.S)
+
+
+H1 = re.compile(r"<h1\b[^>]*>(.*?)</h1>", re.I | re.S)
+
+
+def plain_text(inner: str) -> str:
+    text = html.unescape(TAG.sub(" ", inner) + " " + " ".join(IMG_ALT.findall(inner)))
+    return re.sub(r"[\W_]+", " ", text.replace("(otra pestaña)", " ")).strip()
+
+
+@lru_cache(maxsize=65536)
+def generic_anchor(inner: str) -> str:
+    """El texto del enlace si es genérico; si no, «». Cuentan el texto oculto a la vista y el alt de las imágenes."""
+    if not GENERIC_HINT.search(inner):
+        return ""
+    text = plain_text(inner)
+    return text if GENERIC_ANCHOR.fullmatch(text) else ""
+
+
+def names_target(name: str, target: Path | None) -> bool:
+    """True si ese texto es el nombre real del destino (su h1): el libro «Aquí» de Coetzee se enlaza como «Aquí»."""
+    h1 = H1.search(read_text(target)) if target else None
+    if h1 is None:
+        return False
+    return plain_text(h1.group(1)).casefold() == name.casefold()
+
+
+def generic_only_links(text: str) -> list[tuple[str, str]]:
+    """(href, texto) de los destinos internos que esta página solo enlaza con textos genéricos.
+
+    Basta un enlace descriptivo al mismo destino en la página: «Ver ficha» al pie de una tarjeta cuyo título ya
+    enlaza la ficha no pierde nada. En el catálogo el título abre Amazon y «Ver ficha» era el único enlace interno
+    (29/12/2026), por eso lleva el nombre del libro dentro (ficha_link en build-reading-catalogue.py)."""
+    anchors = [(attrs, generic_anchor(inner)) for attrs, inner in ANCHOR.findall(NOT_CONTENT.sub("", text))]
+    if not any(name for _, name in anchors):
+        return []
+    names: dict[str, list[str]] = defaultdict(list)
+    for attrs, name in anchors:
+        h = ANCHOR_HREF.search(attrs)
+        link = html.unescape(h.group(1).strip()).split("#", 1)[0].removeprefix(DOMAIN) if h else ""
+        if link.startswith("/") and not link.startswith("//"):
+            names[link].append(name)
+    return [(link, found[0]) for link, found in names.items() if all(found) and not is_asset_link(link)]
+
+
 def is_asset_link(link: str) -> bool:
     if link.startswith(("mailto:", "tel:", "javascript:")):
         return True
@@ -234,6 +291,19 @@ def url_to_file(root: Path, url: str) -> Path | None:
     return candidate if candidate.exists() else None
 
 
+def link_target(src: Path, link: str, root: Path) -> tuple[str | None, bool, str | None]:
+    """(URL resuelta o None si no se comprueba, ¿ruta con mayúsculas?, fichero de destino o None si está roto)."""
+    resolved = resolve_link(src, link, root)
+    if not resolved:
+        return None, False, None
+    target = url_to_file(root, resolved)
+    if target is None and resolved.endswith("/"):
+        target = url_to_file(root, resolved + "index.html")
+    if target is None and not resolved.endswith(".html"):
+        target = url_to_file(root, resolved.rstrip("/") + "/")
+    return resolved, uppercase_path(resolved), str(target.resolve()) if target else None
+
+
 def canonical_to_path(canonical: str | None, fallback: Path, root: Path) -> str:
     if canonical:
         if canonical.startswith(DOMAIN):
@@ -295,26 +365,32 @@ def main() -> int:
             "canonical": canonical,
             "og_url": extract_og_url(txt),
             "links": extract_anchor_links(txt),
+            "generic": generic_only_links(txt),
         }
 
     incoming: dict[str, list[str]] = defaultdict(list)
     findings: list[Finding] = []
+    # Millones de enlaces a unos miles de destinos: el disco se mira una vez por destino (30/12/2026: con 81.000
+    # páginas y una consulta por enlace, el control no acababa en 1.200 s).
+    targets: dict[str | tuple[Path, str], tuple[str | None, bool, str | None]] = {}
 
     for key, meta in pages.items():
         src = meta["path"]
+        for link, name in meta["generic"]:
+            if names_target(name, url_to_file(root, DOMAIN + link.split("?", 1)[0])):
+                continue
+            findings.append(Finding("ERROR", "generic-anchor", f"{short(src, root)} -> {link} solo como «{name}»"))
         for link in meta["links"]:
-            resolved = resolve_link(src, link, root)
+            # Solo un enlace relativo depende de la página que lo lleva.
+            where = link if link.startswith(("/", "http://", "https://")) else (src.parent, link)
+            if where not in targets:
+                targets[where] = link_target(src, link, root)
+            resolved, uppercase, tkey = targets[where]
             if not resolved:
                 continue
-            if uppercase_path(resolved):
+            if uppercase:
                 findings.append(Finding("ERROR", "uppercase-path", f"{short(src, root)} -> {link}"))
-            target = url_to_file(root, resolved)
-            if target is None and resolved.endswith("/"):
-                target = url_to_file(root, resolved + "index.html")
-            if target is None and not resolved.endswith(".html"):
-                target = url_to_file(root, resolved.rstrip("/") + "/")
-            if target and target.exists():
-                tkey = str(target.resolve())
+            if tkey:
                 incoming[tkey].append(key)
             else:
                 if not is_asset_link(link):

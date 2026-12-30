@@ -4,22 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las lectoras de relatos de maternidad tienen el segundo volumen puertorriqueño reunido por Lucía Orsanic. Mayra Santos Febres figura entre once autoras que cuentan lo vivido y lo silenciado en hospitales.",
+      "texto": "Volumen 2 de la antología: es para lectoras de relatos que quieren escuchar el parto contado por las madres. Lucía Orsanic reúne once autoras puertorriqueñas que rompen el silencio sobre lo vivido en las salas de hospital.",
       "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Madres, abuelas y discursos sobre nacimientos se cruzan como si todas hablaran al mismo tiempo. La continuación del volumen de 2022 pregunta qué contaron y qué callaron en las salas del hospital.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El primer La que te parió abre la antología preguntando por qué reunir relatos de parto, así que este segundo lo continúa. Las tareas, de Lucía Orsanic, piensa el cuidar como acto político, en un registro más ensayístico.",
+      "texto": "La que te parió Vol. 1 abrió el proyecto preguntando por qué hacía falta una antología así. Las tareas, de la misma editora, defiende que cuidar es un acto político. Este segundo volumen continúa aquella conversación con voces nuevas y la misma voluntad de que las madres cuenten.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -30,9 +23,12 @@
       ]
     }
   ],
-  "descartados": [],
+  "descartados": [
+    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
+    "faltan módulos: encaje_documentado"
+  ],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8986e9e9472052f0",
+  "fuente_hash": "7e4c8b61026790ea",
   "origen": "meta-web"
 }
