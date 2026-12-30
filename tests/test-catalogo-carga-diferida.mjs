@@ -112,6 +112,16 @@ test('el enlace de cada oferta o valoración se analiza una sola vez, no en cada
   assert.equal(now.validOffer(expired), false, 'la vigencia se sigue mirando en cada refresco');
 });
 
+test('cada fecha distinta del mercado se interpreta una sola vez, no por entrada ni por refresco', () => {
+  let parsed = 0;
+  const Counting = class extends Date { static parse(s) { parsed++; return Date.parse(s); } };
+  const {validRating} = new Function('Date', `${line('stamp')}\n${line('fresh')}\n${line('safeURL')}\n${optional('shapeOk')}\n${line('ratingSource')}\n${block('validRating')}\nreturn {validRating};`)(Counting);
+  const dates = {actualizado_en: now(), caduca_en: until(600)}, list = Array.from({length: 200}, () => rating(dates));
+  for (let i = 0; i < 3; i++) assert.equal(list.filter(validRating).length, 200);
+  assert.equal(parsed, 2, `${parsed} lecturas para 2 fechas distintas en 200 valoraciones y 3 refrescos`);
+  assert.equal(validRating(rating({caduca_en: until(-1)})), false, 'una caducada sigue sin valer');
+});
+
 test('el día de Madrid de los descuentos se calcula una vez por minuto, con el mismo resultado', () => {
   const m = /\n {2}let dayMinute[^\n]*\n {2}const madridDay = [^\n]*\n {2}api\.current = [^\n]*/.exec(src)?.[0] || /\n {2}api\.current = [^\n]*/.exec(src)[0];
   let formats = 0;
