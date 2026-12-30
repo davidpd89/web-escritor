@@ -3160,9 +3160,9 @@ def ficha_papel(items):
 
 def busca_en_lista(label):
     """Buscador de los índices que son una lista de enlaces (sagas, premios, oficios, categorías): filtra lo que ya está en
-    la página ([data-lista-busca] en reading-catalogue.js). Desactivado hasta que carga el JS, como los del catálogo."""
+    la página (assets/lista-busca.js, solo en estas páginas). Desactivado hasta que carga el JS, como los del catálogo."""
     return ('<div class="catalogue-search-area bk-busca"><label class="catalogue-search"><span class="sr-only">' + esc(label) + '</span><input type="search" maxlength="100" autocomplete="off" placeholder="'
-            + esc(label) + '" data-lista-busca disabled></label><p class="bk-busca__estado" role="status" data-lista-estado></p></div>')
+            + esc(label) + '" data-lista-busca disabled></label><p class="bk-busca__estado" role="status" data-lista-estado></p></div><script defer src="/assets/lista-busca.js?v=1"></script>')
 
 
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'bolsillo', 'ebook', 'audiolibro')
