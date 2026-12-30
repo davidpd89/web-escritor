@@ -217,14 +217,17 @@ def reglas_retiradas(todos, retiradas, seccion):
 
 def reglas_oficios(todos, registro=None):
     """301 de quien traduce, ilustra, narra o actúa y perdió su página: a la de su nombre completo si ahora está ahí
-    («Kirsti Baggethun» → «Kirsti Baggethun Kristensen»), y si no, a la lista de su oficio."""
+    («Kirsti Baggethun» → «Kirsti Baggethun Kristensen»), y si no, a la lista de su oficio.
+
+    Basta con que el registro la conozca y este despliegue no la publique: el registro de main la marca «deprecated»
+    después del despliegue que la retira, y mientras tanto daba 404 (30/12)."""
     if registro is None:
         registro = json.loads(REGISTRO.read_text(encoding='utf-8'))['entries']
     reglas = []
     for seccion, o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.items():
         vivas = ['/' + rel.removesuffix('index.html') for rel in todos if rel.startswith(o['base'].lstrip('/')) and rel.endswith('/index.html')]
         retiradas = [{'url': e['url'], 'sustituidaPor': [v for v in vivas if v.startswith(e['url'].rstrip('/') + '-')]}
-                     for e in registro if e.get('status') == 'deprecated' and e['url'].startswith(o['base'])]
+                     for e in registro if e['url'].startswith(o['base'])]
         reglas += reglas_retiradas(todos, retiradas, seccion)
     return reglas
 
