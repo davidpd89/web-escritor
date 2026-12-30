@@ -44,7 +44,7 @@ def main() -> int:
         1 for p in config["platforms"].values() if p.get("invite")
     ):
         failures.append("hay botones de unión sin enlace público")
-    for anchor in ("telegram", "discord"):
+    for anchor in ("whatsapp", "telegram", "discord"):
         if f'id="{anchor}"' not in page:
             failures.append(f"falta el ancla #{anchor}")
     for group in config["groups"]:

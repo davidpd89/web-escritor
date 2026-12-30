@@ -5,6 +5,8 @@ html.v1 [data-family="community"] {
   --cm-ink: #2a2e31;
   --cm-tint: #eefaff;
   --cm-gold-text: #7a5a07;
+  --cm-whatsapp: #25d366;
+  --cm-whatsapp-text: #0b6b4f;
   --cm-telegram: var(--marca-telegram);
   --cm-telegram-text: var(--color-accent);
   --cm-discord: var(--marca-discord);
@@ -44,8 +46,9 @@ html.v1 [data-family="community"] svg { width: 1.25rem; height: 1.25rem; flex: n
   min-height: 2.75rem; padding: .5rem 1.25rem; border-radius: 999px;
   font: 600 1rem var(--font-ui); text-decoration: none; color: #fff !important;
 }
-.community-switch a:first-child { background: var(--cm-telegram-text); }
-.community-switch a:last-child { background: var(--cm-discord-text); }
+.community-switch a[href="#whatsapp"] { background: var(--cm-whatsapp-text); }
+.community-switch a[href="#telegram"] { background: var(--cm-telegram-text); }
+.community-switch a[href="#discord"] { background: var(--cm-discord-text); }
 .community-switch a:hover, .community-switch a:focus-visible { filter: brightness(1.12); }
 
 .community-platform { margin: 0 0 3rem; scroll-margin-top: 5rem; }
@@ -60,6 +63,7 @@ html.v1 [data-family="community"] svg { width: 1.25rem; height: 1.25rem; flex: n
   display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; color: #fff; flex: none;
 }
 .community-platform__icon svg { width: 1.6rem !important; height: 1.6rem !important; }
+.community-platform--whatsapp .community-platform__icon { background: var(--cm-whatsapp-text); }
 .community-platform--telegram .community-platform__icon { background: var(--cm-telegram); }
 .community-platform--discord .community-platform__icon { background: var(--cm-discord); }
 .community-platform__kind { font: 700 .8rem var(--font-ui); text-transform: uppercase; letter-spacing: .06em; color: var(--cm-blue-dark); }
@@ -92,6 +96,7 @@ html.v1 [data-family="community"] svg { width: 1.25rem; height: 1.25rem; flex: n
   min-height: 2.75rem; padding: .45rem 1rem; border-radius: .6rem;
   font: 600 .95rem var(--font-ui); text-decoration: none; color: #fff !important;
 }
+.community-join--whatsapp { background: var(--cm-whatsapp-text); }
 .community-join--telegram { background: var(--cm-telegram-text); }
 .community-join--discord { background: var(--cm-discord-text); }
 .community-join span { min-width: 0; }

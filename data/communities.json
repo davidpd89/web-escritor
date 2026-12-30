@@ -15,6 +15,11 @@
       "summary": "Club de lectura · David Porto: los mismos avisos que en Telegram, separados en canales que puedes silenciar uno a uno, más un canal de charla, otro de reseñas y otro de colaboraciones.",
       "invite": "https://discord.gg/3DNkNcyQsX",
       "invite_label": "Entrar al servidor"
+    },
+    "whatsapp": {
+      "name": "WhatsApp",
+      "kind": "Canales de avisos",
+      "summary": "Canales de solo lectura en la pestaña Novedades de WhatsApp: nadie ve tu número y puedes dejar de seguirlos cuando quieras."
     }
   },
   "groups": [
@@ -626,6 +631,48 @@
       "invite": "",
       "avatar": "/assets/community-avatars/discord.webp",
       "categories": []
+    },
+    {
+      "id": "whatsapp-resumen",
+      "origen": "todos",
+      "canal": "Novedades literarias | Libros de hoy",
+      "maximo": 1,
+      "platform": "whatsapp",
+      "section": "al-dia",
+      "name": "Novedades literarias",
+      "description": "Un solo mensaje al día: la lista de los libros que salen hoy y un enlace de Amazon con todos ellos. Ideal si quieres pocos avisos.",
+      "cadence": "Todos los días 12:00",
+      "status": "active",
+      "invite": "https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28",
+      "avatar": "/assets/community-avatars/resumen.webp"
+    },
+    {
+      "id": "whatsapp-ebooks",
+      "origen": "kindle",
+      "canal": "Ebooks y libros gratis | Ofertas diarias",
+      "maximo": 3,
+      "platform": "whatsapp",
+      "section": "formatos",
+      "name": "Ebooks y libros gratis",
+      "description": "Ebooks gratis en Kindle y ofertas del día, con el precio comprobado justo antes de publicar.",
+      "cadence": "Todos los días 18:15",
+      "status": "active",
+      "invite": "https://whatsapp.com/channel/0029VbAFapF7j6g3g0Y1If0s",
+      "avatar": "/assets/community-avatars/kindle.webp"
+    },
+    {
+      "id": "whatsapp-audiolibros",
+      "origen": "audiolibros",
+      "canal": "Audiolibros en español | Novedades",
+      "maximo": 1,
+      "platform": "whatsapp",
+      "section": "formatos",
+      "name": "Audiolibros en español",
+      "description": "Novedades que ya puedes escuchar, con la prueba gratis de Audible.",
+      "cadence": "Todos los días 12:00",
+      "status": "active",
+      "invite": "https://whatsapp.com/channel/0029VbEslul0AgW7BPapES2D",
+      "avatar": "/assets/community-avatars/audiolibros.webp"
     }
   ],
   "anuncios": [
