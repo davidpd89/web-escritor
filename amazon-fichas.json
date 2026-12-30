@@ -20989,7 +20989,8 @@
 "categorias": [
 "Infantil > Desarrollo y cuestiones personales y sociales > Amistad, situaciones sociales y vida escolar > Colegio",
 "Infantil > Desarrollo y cuestiones personales y sociales > Amistad, situaciones sociales y vida escolar > Habilidades sociales",
-"Infantil > Literatura y ficción > Desarrollo y cuestiones personales y sociales > Valores"
+"Infantil > Literatura y ficción > Desarrollo y cuestiones personales y sociales > Valores",
+"Infantil > Literatura y ficción > Comunidad y vecinos"
 ],
 "extra": {
 "sinopsis_breve": "En la clase de Zahra todo va deprisa: papeles que vuelan, lápices que raspan, respuestas gritadas antes de que nadie termine de leer. Zahra…",
@@ -21089,6 +21090,24 @@
 },
 "contextFreeName": "Valores",
 "displayName": "Valores"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Literatura y ficción",
+"displayName": "Literatura y ficción"
+},
+"contextFreeName": "Comunidad y vecinos",
+"displayName": "Comunidad y vecinos"
 }
 ]
 },
@@ -26211,8 +26230,10 @@
 "categorias": [
 "Infantil > Ciencia, naturaleza y cómo funciona > Naturaleza > Agua",
 "Infantil > Ciencia, naturaleza y cómo funciona > Naturaleza > Océanos y mares",
+"Infantil > Animales y mascotas > Ficción",
 "Infantil > Animales y mascotas > Vida marina",
-"Infantil > Ciencia, naturaleza y cómo funciona > Ciencias de la tierra"
+"Infantil > Ciencia, naturaleza y cómo funciona > Ciencias de la tierra",
+"Infantil > Educación y consulta > Estudios científicos"
 ],
 "extra": {
 "sinopsis_breve": "En Secretos de la Bahía, Luna y Léon exploran su mundo costero junto con Pipo, un pequeño remolcador, y el Abuelo Farol, el…",
@@ -26311,6 +26332,24 @@
 "contextFreeName": "Animales y mascotas",
 "displayName": "Animales y mascotas"
 },
+"contextFreeName": "Ficción",
+"displayName": "Ficción"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Animales y mascotas",
+"displayName": "Animales y mascotas"
+},
 "contextFreeName": "Vida marina",
 "displayName": "Vida marina"
 },
@@ -26331,6 +26370,24 @@
 },
 "contextFreeName": "Ciencias de la tierra",
 "displayName": "Ciencias de la tierra"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Educación y consulta",
+"displayName": "Educación y consulta"
+},
+"contextFreeName": "Estudios científicos",
+"displayName": "Estudios científicos"
 }
 ]
 },
@@ -29628,6 +29685,7 @@
 "9786073950985": {
 "categorias": [
 "Fantasía y ciencia ficción > Fantasía > Paranormal y urbana > Paranormal",
+"Fantasía y ciencia ficción > Fantasía > Acción y aventura",
 "Fantasía y ciencia ficción > Fantasía > Antologías",
 "Fantasía y ciencia ficción > Fantasía > Dragones y criaturas míticas",
 "Fantasía y ciencia ficción > Fantasía > Militar",
@@ -29688,6 +29746,24 @@
 },
 "contextFreeName": "Paranormal",
 "displayName": "Paranormal"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Fantasía y ciencia ficción",
+"displayName": "Fantasía y ciencia ficción"
+},
+"contextFreeName": "Fantasía",
+"displayName": "Fantasía"
+},
+"contextFreeName": "Acción y aventura",
+"displayName": "Acción y aventura"
 },
 {
 "ancestor": {
@@ -162168,11 +162244,13 @@
 "9788410860933": {
 "categorias": [
 "Fantasía y ciencia ficción > Fantasía > Paranormal y urbana > Paranormal",
+"Fantasía y ciencia ficción > Fantasía > Acción y aventura",
 "Fantasía y ciencia ficción > Fantasía > Antologías",
+"Fantasía y ciencia ficción > Fantasía > Dragones y criaturas míticas",
+"Fantasía y ciencia ficción > Fantasía > Militar",
 "Fantasía y ciencia ficción > Fantasía > Romántico",
 "Juvenil > Novelas románticas > Fantasía",
-"Literatura y ficción > Mitos, leyendas y sagas > Cuentos de hadas",
-"Romántica > Fantasía"
+"Literatura y ficción > Mitos, leyendas y sagas > Cuentos de hadas"
 ],
 "extra": {
 "sinopsis_breve": "En el Reino de la Luna Inexistente, las hadas viven aterrorizadas por el Rey Búho, que se nutre de la magia de los demás…",
@@ -162247,8 +162325,62 @@
 "contextFreeName": "Fantasía",
 "displayName": "Fantasía"
 },
+"contextFreeName": "Acción y aventura",
+"displayName": "Acción y aventura"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Fantasía y ciencia ficción",
+"displayName": "Fantasía y ciencia ficción"
+},
+"contextFreeName": "Fantasía",
+"displayName": "Fantasía"
+},
 "contextFreeName": "Antologías",
 "displayName": "Antologías"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Fantasía y ciencia ficción",
+"displayName": "Fantasía y ciencia ficción"
+},
+"contextFreeName": "Fantasía",
+"displayName": "Fantasía"
+},
+"contextFreeName": "Dragones y criaturas míticas",
+"displayName": "Dragones y criaturas míticas"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Fantasía y ciencia ficción",
+"displayName": "Fantasía y ciencia ficción"
+},
+"contextFreeName": "Fantasía",
+"displayName": "Fantasía"
+},
+"contextFreeName": "Militar",
+"displayName": "Militar"
 },
 {
 "ancestor": {
@@ -162303,20 +162435,6 @@
 },
 "contextFreeName": "Cuentos de hadas",
 "displayName": "Cuentos de hadas"
-},
-{
-"ancestor": {
-"ancestor": {
-"ancestor": {
-"displayName": "Libros"
-},
-"displayName": "Categorías"
-},
-"contextFreeName": "Romántica",
-"displayName": "Romántica"
-},
-"contextFreeName": "Fantasía",
-"displayName": "Fantasía"
 }
 ]
 },
@@ -216810,6 +216928,7 @@
 },
 "9788411584432": {
 "categorias": [
+"Infantil > Animales y mascotas > Ficción",
 "Infantil > Literatura y ficción > Animales",
 "Infantil > Humor"
 ],
@@ -216848,6 +216967,24 @@
 "asin": "8411584437",
 "browseNodeInfo": {
 "browseNodes": [
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Animales y mascotas",
+"displayName": "Animales y mascotas"
+},
+"contextFreeName": "Ficción",
+"displayName": "Ficción"
+},
 {
 "ancestor": {
 "ancestor": {
@@ -266037,6 +266174,7 @@
 },
 "9788412663808": {
 "categorias": [
+"Infantil > Animales y mascotas > Ficción",
 "Infantil > Humor"
 ],
 "extra": {
@@ -266066,6 +266204,24 @@
 "asin": "8412663802",
 "browseNodeInfo": {
 "browseNodes": [
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Animales y mascotas",
+"displayName": "Animales y mascotas"
+},
+"contextFreeName": "Ficción",
+"displayName": "Ficción"
+},
 {
 "ancestor": {
 "ancestor": {
@@ -436441,7 +436597,9 @@
 "categorias": [
 "Arte y fotografía > Música > Géneros musicales > Rock",
 "Arte y fotografía > Películas > Biografías > Actores y artistas",
-"Infantil > Actividades, manualidades y juegos > Juegos > Preguntas y respuestas"
+"Infantil > Actividades, manualidades y juegos > Juegos > Preguntas y respuestas",
+"Infantil > Biografías > Músicos",
+"Juvenil > Biografías > Músicos"
 ],
 "extra": {
 "sinopsis_breve": "La presente edición, completamente revisada y actualizada de la biografía más vendida de BTS, cubre su viaje desde su debut hasta Map of the…",
@@ -436575,6 +436733,42 @@
 },
 "contextFreeName": "Preguntas y respuestas",
 "displayName": "Preguntas y respuestas"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Infantil",
+"displayName": "Infantil"
+},
+"contextFreeName": "Biografías",
+"displayName": "Biografías"
+},
+"contextFreeName": "Músicos",
+"displayName": "Músicos"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
+"contextFreeName": "Juvenil",
+"displayName": "Juvenil"
+},
+"contextFreeName": "Biografías",
+"displayName": "Biografías"
+},
+"contextFreeName": "Músicos",
+"displayName": "Músicos"
 },
 {
 "ancestor": {
@@ -958668,12 +958862,12 @@
 "categorias": [
 "Literatura y ficción > Historia, teoría literaria y crítica > Géneros y estilos > Drama",
 "Literatura y ficción > Poesía > Temas y estilos > Poemas de amor",
+"Cómics, manga y novelas gráficas > Cómics y novelas gráficas > Adaptaciones",
 "Erótica > Literatura y ficción > Poesía",
 "Infantil > Literatura y ficción > Clásicos",
 "Juvenil > Novelas románticas > Históricas",
 "Juvenil > Novelas y ficción literaria > Clásicos",
-"Literatura y ficción > Teatro > Antigua y clásica",
-"Literatura y ficción > Teatro > Shakespeare"
+"Literatura y ficción > Teatro > Antigua y clásica"
 ],
 "extra": {
 "sinopsis_breve": "La clásica obra sobre los amantes más famosos de la historia literaria, en una preciosa edición en tapa dura.",
@@ -958767,6 +958961,24 @@
 },
 "displayName": "Categorías"
 },
+"contextFreeName": "Cómics, manga y novelas gráficas",
+"displayName": "Cómics, manga y novelas gráficas"
+},
+"contextFreeName": "Cómics y novelas gráficas",
+"displayName": "Cómics y novelas gráficas"
+},
+"contextFreeName": "Adaptaciones",
+"displayName": "Adaptaciones"
+},
+{
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"ancestor": {
+"displayName": "Libros"
+},
+"displayName": "Categorías"
+},
 "contextFreeName": "Erótica",
 "displayName": "Erótica"
 },
@@ -958847,24 +959059,6 @@
 },
 "contextFreeName": "Antigua y clásica",
 "displayName": "Antigua y clásica"
-},
-{
-"ancestor": {
-"ancestor": {
-"ancestor": {
-"ancestor": {
-"displayName": "Libros"
-},
-"displayName": "Categorías"
-},
-"contextFreeName": "Literatura y ficción",
-"displayName": "Literatura y ficción"
-},
-"contextFreeName": "Teatro",
-"displayName": "Teatro"
-},
-"contextFreeName": "Shakespeare",
-"displayName": "Shakespeare"
 },
 {
 "ancestor": {
