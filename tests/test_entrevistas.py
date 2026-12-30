@@ -66,6 +66,10 @@ class Entrevistas(unittest.TestCase):
         for bloque in ('La chispa', 'Mi trozo favorito', 'La conversación', 'En una línea', 'Para quién es', 'De cosecha propia', 'Su estantería'):
             self.assertIn(bloque, html)
 
+    def test_cita_sin_explicacion_no_se_pierde(self):
+        html = entrevistas.cuerpo({**FICHA, 'trozo': {'cita': 'Solo la cita'}}, 'https://x/', {'whatsapp': 'a', 'telegram': 'b', 'discord': 'c'})
+        self.assertIn('Solo la cita', html)
+
     def test_amazon_sin_etiqueta_se_rechaza(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(entrevistas.InterviewError):
