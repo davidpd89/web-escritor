@@ -160,7 +160,16 @@ jobs:
       # fail the hygiene gate on this very PR (2026-11-04, Madrid microrrelatos).
       - name: Prune lychee exceptions the radar no longer publishes
         if: steps.html.outputs.changed == 'true'
-        run: python tests/test-lychee-ignore-hygiene.py --prune-unused
+        shell: bash
+        # Para saber qué enlaces siguen publicados construye toda la web, y eso retoca generados versionados que no son
+        # del radar (atlas-literario, 30/12, run 52713981289). De este paso solo se conserva .lycheeignore.
+        run: |
+          set -euo pipefail
+          git diff --name-only | sort > "$RUNNER_TEMP/radar-antes.txt"
+          python tests/test-lychee-ignore-hygiene.py --prune-unused
+          git diff --name-only | sort | comm -13 "$RUNNER_TEMP/radar-antes.txt" - | while IFS= read -r path; do
+            if [ "$path" != .lycheeignore ]; then git checkout -- "$path"; fi
+          done
 
       - name: Validate regenerated artifacts
         if: steps.clock.outputs.refresh == 'true'
