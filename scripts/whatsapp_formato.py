@@ -1,7 +1,7 @@
 """Mensajes del publicador (HTML de Telegram) al formato de un canal de WhatsApp.
 
 WhatsApp no tiene enlaces con texto ni hashtags que se puedan pulsar: la URL va a la vista, debajo de su rótulo, y las
-etiquetas sobran; el aviso de afiliado es «Publi», al final. Los enlaces de Amazon llevan el ID de WhatsApp.
+etiquetas sobran; el aviso de afiliado es «#publi», seguido de una línea. Los enlaces de Amazon llevan el ID de WhatsApp.
 """
 from __future__ import annotations
 
@@ -93,7 +93,15 @@ def a_whatsapp(html: str, tag: str = TAG) -> str:
     texto = unescape(re.sub(r'</?[a-z][^>]*>', '', texto))
     texto = '\n'.join(linea.rstrip() for linea in texto.split('\n'))
     texto = titulo_primero(re.sub(r'\n{3,}', '\n\n', texto).strip())
-    return f'{texto}\n\nPubli' if publi else texto
+    return con_publi(texto) if publi else texto
+
+
+def con_publi(texto: str) -> str:
+    """«#publi» seguido, sin línea propia (David, 30/12/2026): tras el precio o el narrador; si no, tras el título."""
+    lineas = texto.split('\n')
+    i = next((n for n, linea in enumerate(lineas) if re.search(r'en Kindle|🎙️ Narra', linea)), 0)
+    lineas[i] += ' #publi'
+    return '\n'.join(lineas)
 
 
 def titulo_primero(texto: str) -> str:

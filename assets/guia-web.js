@@ -185,7 +185,7 @@
       id: 'comunidad',
       ruta: /^\/comunidad\/?$/,
       pasos: [
-        ['section.community-hero', 'La comunidad lectora', 'Novedades de libros y lecturas compartidas en Telegram o Discord, gratis.'],
+        ['section.community-hero', 'La comunidad lectora', 'Novedades de libros y lecturas compartidas en WhatsApp, Telegram o Discord, gratis.'],
         ['#telegram', 'Telegram', 'Solo avisos, sin conversación: nadie ve tu número. Con la carpeta te unes a todos.'],
         ['#discord', 'Discord', 'Avisos que silencias canal a canal, foros para pedir recomendaciones y club de lectura.'],
         ['section.community-how', 'Tú eliges los avisos', 'Resumen diario, próximos lanzamientos o aviso libro a libro por género; sales cuando quieras.'],

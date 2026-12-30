@@ -38,7 +38,7 @@
     { sel: '.portal-tile[data-camino="author"]', titulo: 'David Porto Díaz', texto: 'Mis novelas, fragmentos para leer gratis y dónde puedes encontrarme firmando.' },
     { sel: '.portal-tile[data-camino="writer"]', titulo: 'Soy escritor', texto: 'Herramientas gratis para revisar tu manuscrito, concursos abiertos, editoriales y lectores beta.' },
     { arriba: true, sel: '.masthead-nav--caminos', titulo: 'El menú de arriba', texto: 'Los mismos tres caminos. Pasa el ratón o toca cada uno para ver todo lo que contiene.' },
-    { arriba: true, sel: '.explore-trigger', titulo: 'Menú completo', texto: 'Desde cualquier página: los tres caminos, redes, contacto y nuestros grupos de Telegram y Discord.' },
+    { arriba: true, sel: '.explore-trigger', titulo: 'Menú completo', texto: 'Desde cualquier página: los tres caminos, redes, contacto y nuestros canales de WhatsApp, Telegram y Discord.' },
     { arriba: true, sel: '.header-search', titulo: 'Asistente', texto: 'Escribe lo que buscas (un libro, una herramienta, un concurso) y te llevo a la página.' },
     { arriba: true, sel: '.header-home', titulo: 'Volver al inicio', texto: 'Estés donde estés, la casita te trae de vuelta a esta portada.' },
   ];

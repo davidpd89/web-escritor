@@ -25,6 +25,7 @@
 .reading-channel-actions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;}
 .reading-channel-action{display:flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem .75rem;border:1px solid #17141230;border-radius:999px;font:600 .85rem/1.3 var(--font-ui);text-decoration:none;color:var(--color-text);}
 .reading-channel-action--telegram{background:var(--color-accent);color:#fff;border-color:var(--color-accent);}
+.reading-channel-action--whatsapp,html.v1 .reading-channels-popup .reading-channel-action--whatsapp{grid-column:1/-1;background:var(--marca-whatsapp,#177a41);color:#fff;border-color:transparent;}
 .reading-channel-action:hover{border-color:var(--color-text);}
 .reading-channel-action--telegram:hover{background:var(--color-accent-hover);color:#fff;}
 html.v1 .reading-channels-popup .reading-channel-action--telegram{color:#fff;}
