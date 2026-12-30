@@ -18827,6 +18827,7 @@
   }
  },
  "etiquetas_tipos": {
+  "Q1021645": "edificio de oficinas",
   "Q103229495": "men's association football team",
   "Q1049757": "estadio multiusos",
   "Q105742469": "legislative capital",
@@ -18848,6 +18849,7 @@
   "Q11303": "rascacielos",
   "Q11315": "centro comercial",
   "Q1137109": "distribuidora de videojuegos",
+  "Q11396960": "empresa productora",
   "Q11422631": "biblioteca de depósito de las Naciones Unidas",
   "Q115427560": "University of Excellence",
   "Q1154710": "estadio de fútbol",
@@ -18938,6 +18940,7 @@
   "Q2085381": "editorial",
   "Q20856087": "distrito del RNLH",
   "Q2093358": "regulador del idioma",
+  "Q209465": "campus",
   "Q21000333": "calle comercial",
   "Q210272": "patrimonio cultural",
   "Q21032622": "space grant institution",
@@ -18955,6 +18958,7 @@
   "Q23413": "castillo",
   "Q23442": "isla",
   "Q2352616": "catálogo",
+  "Q2385804": "institución educativa",
   "Q239582": "orquesta sinfónica",
   "Q24354": "teatro",
   "Q24398318": "edificio religioso",
@@ -18998,10 +19002,12 @@
   "Q38723": "escuela superior",
   "Q3914": "escuela",
   "Q3918": "universidad",
+  "Q39364723": "edificio de hospital",
   "Q39614": "cementerio",
   "Q408804": "distrito de la ciudad de Nueva York",
   "Q41176": "edificio",
   "Q4298922": "desarrollo de uso mixto",
+  "Q4312270": "railway station above ground",
   "Q43229": "organización",
   "Q4421": "bosque",
   "Q45400320": "editor de acceso abierto",
@@ -19027,6 +19033,8 @@
   "Q54114": "bulevar",
   "Q5420001": "asociación caritativa exenta",
   "Q554394": "ría",
+  "Q55485": "estación en fondo de saco",
+  "Q55488": "estación de ferrocarril",
   "Q557206": "universidad católica",
   "Q55876909": "iglesia parroquial católica",
   "Q56061": "entidad territorial administrativa",
@@ -19054,6 +19062,7 @@
   "Q7138926": "edificio parlamentario",
   "Q732717": "fuerza del orden",
   "Q7328910": "colección de arte",
+  "Q742421": "compañía de teatro",
   "Q748198": "barrio LGBT",
   "Q75135432": "barrio administrativo de Barcelona",
   "Q751876": "château",
@@ -62006,6 +62015,22 @@
     "label": "Comerica Park"
    }
   },
+  "Q124739": {
+   "Q1433064": {
+    "alias": [
+     "Aeropuerto de Tijuana",
+     "Aeropuerto Internacional General Abelardo L Rodriguez",
+     "Aeropuerto Internacional General Abelardo L. Rodriguez",
+     "MMTJ",
+     "Tijuana-Abelardo L. Rodríguez"
+    ],
+    "coord": [
+     32.54083,
+     -116.97
+    ],
+    "label": "Aeropuerto Internacional General Abelardo L. Rodríguez"
+   }
+  },
   "Q126148": {},
   "Q1285177": {},
   "Q12892": {
@@ -62552,6 +62577,7 @@
     "label": "KV62"
    }
   },
+  "Q13148": {},
   "Q131491": {},
   "Q131818": {},
   "Q132790": {},
@@ -65650,6 +65676,7 @@
     "label": "Colonia Iulia Urbs Triumphalis Tarraco"
    }
   },
+  "Q15092": {},
   "Q15093": {
    "Q1431113": {
     "alias": [
@@ -65958,6 +65985,7 @@
    }
   },
   "Q15679": {},
+  "Q15681": {},
   "Q15682": {},
   "Q15684": {
    "Q1499912": {
@@ -66576,6 +66604,55 @@
    }
   },
   "Q171632": {},
+  "Q1718": {
+   "Q151747": {
+    "alias": [
+     "Fortuna Dusseldorf"
+    ],
+    "coord": null,
+    "label": "Fortuna Düsseldorf"
+   },
+   "Q317032": {
+    "alias": [
+     "Universidad de Dusseldorf",
+     "Universidad de Dusseldorf Heinrich Heine",
+     "Universidad de Düsseldorf Heinrich Heine"
+    ],
+    "coord": [
+     51.1903,
+     6.79417
+    ],
+    "label": "Universidad de Düsseldorf"
+   },
+   "Q662355": {
+    "alias": [
+     "Academia de Arte de Dusseldorf",
+     "Academia de Arte de Düsseldorf",
+     "Academia de Bellas Artes de Dusseldorf",
+     "Academia de Dusseldorf",
+     "Academia de Düsseldorf",
+     "Academia de Pintura de Dusseldorf",
+     "Academia de Pintura de Düsseldorf",
+     "Kunstakademie de Dusseldorf",
+     "Kunstakademie de Düsseldorf",
+     "Kunstakademie Dusseldorf",
+     "Kunstakademie Düsseldorf"
+    ],
+    "coord": [
+     51.23054,
+     6.77365
+    ],
+    "label": "Academia de Bellas Artes de Düsseldorf"
+   },
+   "Q701645": {
+    "alias": [],
+    "coord": [
+     51.29694,
+     7.07694
+    ],
+    "label": "Düssel"
+   }
+  },
   "Q172": {
    "Q1020159": {
     "alias": [
@@ -69626,6 +69703,7 @@
     "label": "Universidad Brown"
    }
   },
+  "Q185157": {},
   "Q18575": {
    "Q503419": {
     "alias": [],
@@ -75091,6 +75169,44 @@
     "label": "Metro de Santiago"
    }
   },
+  "Q2966": {
+   "Q151510": {
+    "alias": [],
+    "coord": [
+     49.41028,
+     8.70639
+    ],
+    "label": "Universidad de Heidelberg"
+   },
+   "Q1673": {
+    "alias": [
+     "rio Neckar"
+    ],
+    "coord": [
+     49.51194,
+     8.43722
+    ],
+    "label": "río Neckar"
+   },
+   "Q27115": {
+    "alias": [
+     "Observatorio Heidelberg-Königstuhl"
+    ],
+    "coord": [
+     49.3986,
+     8.72083
+    ],
+    "label": "Observatorio de Heidelberg-Königstuhl"
+   },
+   "Q327265": {
+    "alias": [],
+    "coord": [
+     49.41056,
+     8.71583
+    ],
+    "label": "Castillo de Heidelberg"
+   }
+  },
   "Q3051309": {},
   "Q30974": {
    "Q104314": {
@@ -76108,6 +76224,16 @@
     "label": "Universidad del Witwatersrand"
    }
   },
+  "Q34664": {
+   "Q1207208": {
+    "alias": [],
+    "coord": [
+     34.39273,
+     132.45237
+    ],
+    "label": "Parque Memorial de la Paz de Hiroshima"
+   }
+  },
   "Q34820": {
    "Q1345375": {
     "alias": [
@@ -76655,6 +76781,7 @@
     "label": "Pompeya"
    }
   },
+  "Q37100": {},
   "Q3711": {
    "Q1123407": {
     "alias": [
@@ -77295,6 +77422,7 @@
     "label": "Universidad de Marburgo"
    }
   },
+  "Q38888": {},
   "Q39121": {},
   "Q39984": {
    "Q126101704": {
@@ -79476,6 +79604,40 @@
      -71.3082
     ],
     "label": "Salón Internacional de la Fama del tenis"
+   }
+  },
+  "Q546": {
+   "Q165069": {
+    "alias": [
+     "Castillo de Miramare",
+     "Miramare"
+    ],
+    "coord": [
+     45.70245,
+     13.71232
+    ],
+    "label": "Castillo de Miramar"
+   },
+   "Q1751060": {
+    "alias": [],
+    "coord": [
+     45.6585,
+     13.79318
+    ],
+    "label": "Universidad de Trieste"
+   },
+   "Q209757": {
+    "alias": [],
+    "coord": [
+     45.66667,
+     13.58333
+    ],
+    "label": "Golfo de Trieste"
+   },
+   "Q392805": {
+    "alias": [],
+    "coord": null,
+    "label": "Iniciativa de Centro Europa"
    }
   },
   "Q5690": {},
@@ -87785,6 +87947,7 @@
     "label": "Monterrey"
    }
   },
+  "Q693913": {},
   "Q71": {
    "Q1069175": {
     "alias": [
@@ -88177,6 +88340,34 @@
      1.43406
     ],
     "label": "Stade de Toulouse"
+   }
+  },
+  "Q79848": {
+   "Q567339": {
+    "alias": [],
+    "coord": [
+     50.90583,
+     -1.39111
+    ],
+    "label": "St Mary's Stadium"
+   }
+  },
+  "Q80985": {
+   "Q29660": {
+    "alias": [],
+    "coord": [
+     34.06221,
+     -4.98273
+    ],
+    "label": "Medersa Bou Inania"
+   },
+   "Q378014": {
+    "alias": [],
+    "coord": [
+     34.06444,
+     -4.97333
+    ],
+    "label": "Universidad de Qarawiyyin"
    }
   },
   "Q8356": {
@@ -93057,6 +93248,44 @@
    }
   },
   "Q9005": {},
+  "Q9022": {
+   "Q1346716": {
+    "alias": [
+     "Coloso de la Calzada Independencia"
+    ],
+    "coord": [
+     20.705,
+     -103.32814
+    ],
+    "label": "Estadio Jalisco"
+   },
+   "Q164028": {
+    "alias": [
+     "Benemerita Universidad de Guadalajara",
+     "Benemérita Universidad de Guadalajara",
+     "U de G",
+     "UDG"
+    ],
+    "coord": [
+     20.675,
+     -103.359
+    ],
+    "label": "Universidad de Guadalajara"
+   },
+   "Q28416": {
+    "alias": [
+     "Casa de la misericordia",
+     "Hospicio Cabanas",
+     "Instituto Cultural Cabanas",
+     "Instituto Cultural Cabañas"
+    ],
+    "coord": [
+     20.6769,
+     -103.33733
+    ],
+    "label": "Hospicio Cabañas"
+   }
+  },
   "Q914": {
    "Q1059186": {
     "alias": [
@@ -93120,6 +93349,7 @@
     "label": "Mamáyev Kurgán"
    }
   },
+  "Q957767": {},
   "Q9580": {
    "Q744420": {
     "alias": [
@@ -93714,11 +93944,13 @@
   "Q12303": {},
   "Q12411": {},
   "Q12439": {},
+  "Q124739": {},
   "Q126148": {},
   "Q1285177": {},
   "Q12892": {},
   "Q1297": {},
   "Q130514": {},
+  "Q13148": {},
   "Q131491": {},
   "Q131818": {},
   "Q132790": {},
@@ -94814,6 +95046,7 @@
    }
   },
   "Q15088": {},
+  "Q15092": {},
   "Q15093": {},
   "Q15098": {},
   "Q1524": {},
@@ -94822,6 +95055,7 @@
   "Q1555": {},
   "Q1563": {},
   "Q15679": {},
+  "Q15681": {},
   "Q15682": {},
   "Q15684": {},
   "Q15688": {},
@@ -94841,6 +95075,48 @@
   "Q170478": {},
   "Q1715": {},
   "Q171632": {},
+  "Q1718": {
+   "Q10160": {
+    "alias": [],
+    "coord": [
+     51.26154,
+     6.73308
+    ],
+    "label": "Festival de la Canción de Eurovisión 2011"
+   },
+   "Q155351": {
+    "alias": [
+     "Düsseldorf Arena",
+     "Esprit arena",
+     "ESPRIT-arena",
+     "LTU arena",
+     "Merkur arena",
+     "Merkur Spielarena",
+     "Multifunktionsarena Düsseldorf"
+    ],
+    "coord": [
+     51.26154,
+     6.73308
+    ],
+    "label": "Merkur Spiel-Arena"
+   },
+   "Q58226": {
+    "alias": [],
+    "coord": [
+     51.28093,
+     6.75731
+    ],
+    "label": "Aeropuerto Internacional de Düsseldorf"
+   },
+   "Q699555": {
+    "alias": [],
+    "coord": [
+     51.26028,
+     6.73417
+    ],
+    "label": "Rheinstadion"
+   }
+  },
   "Q172": {},
   "Q1721": {},
   "Q1726": {},
@@ -94906,6 +95182,7 @@
   "Q18125": {},
   "Q181359": {},
   "Q18383": {},
+  "Q185157": {},
   "Q18575": {},
   "Q1861": {
    "Q1045876": {
@@ -95218,6 +95495,7 @@
   "Q2841": {},
   "Q2868": {},
   "Q2887": {},
+  "Q2966": {},
   "Q3051309": {},
   "Q30974": {},
   "Q3130": {},
@@ -95342,6 +95620,37 @@
   "Q34404": {},
   "Q34600": {},
   "Q34647": {},
+  "Q34664": {
+   "Q231140": {
+    "alias": [
+     "Cupula de Gembaku",
+     "Cúpula de Gembaku",
+     "Cupula de la Bomba Atomica",
+     "Cupula de la Bomba Atómica",
+     "Cúpula de la Bomba Atomica",
+     "Cúpula de la Bomba Atómica",
+     "Cupula Genbaku",
+     "Cúpula Genbaku",
+     "Gembaku",
+     "Memorial de la Paz de Hiroshima"
+    ],
+    "coord": [
+     34.39556,
+     132.45361
+    ],
+    "label": "Monumento de la Paz de Hiroshima"
+   },
+   "Q41977": {
+    "alias": [
+     "Castillo Hiroshima"
+    ],
+    "coord": [
+     34.40275,
+     132.45903
+    ],
+    "label": "Castillo de Hiroshima"
+   }
+  },
   "Q34820": {},
   "Q34932": {},
   "Q350": {},
@@ -95419,6 +95728,7 @@
   },
   "Q36312": {},
   "Q36471": {},
+  "Q37100": {},
   "Q3711": {},
   "Q37320": {},
   "Q3766": {},
@@ -95444,6 +95754,7 @@
    }
   },
   "Q3869": {},
+  "Q38888": {},
   "Q39121": {},
   "Q39984": {},
   "Q406": {
@@ -95491,6 +95802,7 @@
   "Q523240": {},
   "Q52535": {},
   "Q54264": {},
+  "Q546": {},
   "Q5690": {},
   "Q5818": {},
   "Q5823": {},
@@ -96629,11 +96941,14 @@
   },
   "Q657461": {},
   "Q6905368": {},
+  "Q693913": {},
   "Q71": {},
   "Q72": {},
   "Q727": {},
   "Q7342": {},
   "Q7880": {},
+  "Q79848": {},
+  "Q80985": {},
   "Q8356": {},
   "Q84": {
    "Q83609": {
@@ -97711,6 +98026,7 @@
    }
   },
   "Q9005": {},
+  "Q9022": {},
   "Q914": {
    "Q4366184": {
     "alias": [],
@@ -97721,6 +98037,7 @@
     "label": "Volgogrado Arena"
    }
   },
+  "Q957767": {},
   "Q9580": {},
   "Q961975": {},
   "Q9899": {}
@@ -215677,6 +215994,7 @@
   "Barrio Latino": false,
   "Bayerische Staatsbibliothek": false,
   "Biblioteca Nacional": false,
+  "Biblioteca Nacional de Madrid": false,
   "Bois de Boulogne": false,
   "Bosque de Chapultepec": false,
   "Boston Globe": false,
@@ -215700,6 +216018,7 @@
   "F.C. Barcelona": false,
   "Fiestas de San Fermín": false,
   "Gran Vía de Madrid": false,
+  "Hospital de Sant Pau": false,
   "Hotel Ritz": false,
   "Jardín de Luxemburgo": false,
   "Jerez de la Frontera": false,
@@ -215714,6 +216033,7 @@
   "Movistar Arena": false,
   "Museo Arqueológico Nacional de Madrid": false,
   "Museo Guggenheim de Bilbao": false,
+  "Museo Metropolitano de Nueva York": false,
   "Museo Nacional del Prado": false,
   "Museo Reina Sofía": false,
   "Museo Ruso": false,
@@ -215733,6 +216053,7 @@
   "San Juan de Letrán": false,
   "Sant Andreu": false,
   "Sant Gervasi": false,
+  "Sant Marti": false,
   "Santiago Bernabéu": true,
   "Sants Montjuic": false,
   "Segundo Templo": false,
@@ -215933,6 +216254,7 @@
   "Q1478843": true,
   "Q151030": false,
   "Q1511813": false,
+  "Q151510": false,
   "Q1517884": true,
   "Q1520847": false,
   "Q152087": false,
@@ -215944,11 +216266,13 @@
   "Q159848": true,
   "Q159930": false,
   "Q160112": false,
+  "Q160236": false,
   "Q160409": true,
   "Q161806": false,
   "Q164027": true,
   "Q1650230": false,
   "Q165366": true,
+  "Q165715": false,
   "Q165980": false,
   "Q16743915": false,
   "Q168756": false,
@@ -216008,6 +216332,7 @@
   "Q271928": true,
   "Q274486": false,
   "Q290356": false,
+  "Q29247": false,
   "Q2943": true,
   "Q2946": true,
   "Q308963": false,
@@ -216043,10 +216368,12 @@
   "Q500681": false,
   "Q503109": true,
   "Q503473": false,
+  "Q507282": true,
   "Q510324": false,
   "Q511533": false,
   "Q51252": true,
   "Q523194": false,
+  "Q534914": true,
   "Q539019": true,
   "Q5465": false,
   "Q5471": true,
@@ -216064,6 +216391,7 @@
   "Q728428": false,
   "Q739700": false,
   "Q743570": false,
+  "Q750066": false,
   "Q750403": true,
   "Q753075": false,
   "Q753437": true,
@@ -216071,6 +216399,7 @@
   "Q768224": false,
   "Q788091": false,
   "Q789966": false,
+  "Q801193": true,
   "Q810684": true,
   "Q81162": false,
   "Q820887": false,
@@ -216091,6 +216420,7 @@
   "Q868616": false,
   "Q894583": true,
   "Q896267": false,
+  "Q9188": true,
   "Q926068": false,
   "Q928541": true,
   "Q947907": true,
