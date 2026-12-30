@@ -265,6 +265,8 @@ def audiolibros(libros, hoy, genero, asin_de, rutas=None):
             continue
         if any('erotica' in r for r in (rutas or {}).get(b.get('id')) or ()):
             continue  # canal público y sin filtro de edad
+        if any(r[0] == 'comic-y-manga' for r in ((rutas or {}).get(b.get('id')) or ())[:1]):
+            continue  # un cómic no se narra: el audio es de la obra original (Adam Smith salió como cómic, 29/12)
         for o in b.get('formatos_compra') or []:
             asin = asin_de(o.get('url') or '')
             if (o.get('formato') != 'audiolibro' or not asin or asin in vistos
