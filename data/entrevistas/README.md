@@ -1,21 +1,12 @@
-# Entrevistas
+# Entrevistas («La otra solapa»)
 
-Un fichero `<slug>.json` por persona. **No añadir ninguno hasta que exista la página individual** (formato por decidir): la tarjeta enlaza a ella.
+Un fichero `<slug>.json` por persona; `ejemplo.json` enseña todos los campos. El recorrido y las preguntas: `docs/entrevistas-proceso.md`.
 
-```json
-{
-  "slug": "nombre-apellido",
-  "nombre": "Nombre Apellido",
-  "oficio": "Escritura",
-  "profesion": "Escritora",
-  "libro": "Título del libro o trabajo",
-  "frase": "Frase propia que la define, de 15 palabras como máximo.",
-  "foto": "/assets/entrevistas/nombre-apellido.webp",
-  "fecha": "2027-01-15",
-  "aprobada": true
-}
-```
+Obligatorios: `slug` (igual que el fichero), `nombre`, `oficio` (Escritura, Traducción, Ilustración o Narración), `profesion`, `libro`, `frase` (15 palabras como máximo), `foto`, `fecha` (AAAA-MM-DD).
 
-- `oficio`: Escritura, Traducción, Ilustración o Narración.
-- `aprobada`: solo con su permiso por escrito para publicar respuestas e imágenes.
-- Las respuestas se copian tal cual las escribió; no se reescriben con IA.
+- `aprobada`: `true` solo con su permiso por escrito para publicar respuestas e imágenes. Sin él no se pinta.
+- `ejemplo`: `true` la deja `noindex`, fuera del listado.
+- Imágenes (`foto`, `libro_portada`, `compartir`, `imagen` de una pregunta) bajo `/assets/entrevistas/`.
+- Enlaces de Amazon (`libro_enlace`, `estanteria[].enlace`): con `tag=davidporto-21`.
+- Bloques, todos opcionales: `sobre_el_libro`, `entradilla`, `chispa`, `trozo` (`cita`, `texto`), `preguntas` (`p`, `r`, `imagen`, `alt`, `pie`), `rapidas`, `lectores`, `se_parece`, `empezar`, `propias` (5 como máximo), `estanteria` (`titulo`, `autor`, `motivo`, `enlace`).
+- En los textos largos, una línea en blanco (`\n\n`) separa párrafos. Las respuestas no se reescriben con IA.
