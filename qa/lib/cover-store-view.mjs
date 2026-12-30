@@ -48,7 +48,25 @@ function rewriteRefs(text, store) {
   return out + text.slice(from);
 }
 
+// Espejo de scripts/precarga_letras.py: el despliegue precarga las letras en toda página que enlaza v1-fonts.css.
+// tests/test_precarga_letras_paridad_js.py compara las dos implementaciones.
+const FONTS = ['is-normal-400-latin', 'mr-normal-400-700-latin'];
+export function withFontPreload(html) {
+  const head = html.split('</head>', 1)[0].replace(/<!--[\s\S]*?-->|<(script|style|noscript)\b[\s\S]*?<\/\1>/gi, m => ' '.repeat(m.length));
+  const at = head.search(/<link\b[^>]*\bhref="[^"]*\/v1-fonts\.css/i);
+  if (at === -1) return html;
+  const present = (head.match(/<link\b(?=[^>]*\brel="?preload)(?=[^>]*\bas="?font)[^>]*>/gi) || []).join(' ');
+  const missing = FONTS.filter(font => !present.includes(`/${font}.woff2`))
+    .map(font => `<link rel="preload" href="/assets/fonts/${font}.woff2" as="font" type="font/woff2" crossorigin>`).join('');
+  return html.slice(0, at) + missing + html.slice(at);
+}
+
 export function expectedPublished(text, { html = false, store = loadCoverStore() } = {}) {
+  const covers = expectedCovers(text, html, store);
+  return html ? withFontPreload(covers) : covers;
+}
+
+function expectedCovers(text, html, store) {
   if (!store.stored.size) return text;
   let out = rewriteRefs(text, store);
   if (html) {

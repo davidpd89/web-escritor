@@ -293,6 +293,11 @@ def is_no_image_placeholder(image):
     return mean > 235 and bin(bits ^ NO_IMAGE_FINGERPRINT).count('1') <= 24
 
 
+# Un lienzo liso no es una cubierta: el hueco de Amazon 01GPsymQfEL (dos azules y una lupa) se quedaba en 464 bytes y
+# sustituyó a la tipográfica de un libro. Mismo umbral que qa/production-metadata-artifacts-audit.mjs.
+COVER_MIN_BYTES = 1025
+
+
 def cover_bytes(raw, amazon=False):
     """Valida y reduce una cubierta. Las de webs editoriales deben ser verticales (un cuadrado suele ser un logo).
     Las de Amazon son siempre la cubierta del producto, y los cartonés infantiles y los álbumes apaisados son
@@ -314,6 +319,8 @@ def cover_bytes(raw, amazon=False):
         image.thumbnail((800, 1300))
         out = io.BytesIO()
         image.save(out, 'WEBP', quality=82, method=6)
+        if out.tell() < COVER_MIN_BYTES:
+            raise SourceError('Cubierta ausente: imagen lisa')
         dimensions = image.size
         small = image.copy()
         small.thumbnail((320, 600))

@@ -91,6 +91,13 @@ class DateOrderTests(unittest.TestCase):
         self.assertNotIn('https://b/l-9788400000001', documents)
 
 
+def dibujo(size):
+    """PNG con trama, como una cubierta de verdad: un lienzo liso se rechaza por vacío."""
+    out = io.BytesIO()
+    Image.effect_noise(size, 40).convert('RGB').save(out, 'PNG')
+    return out.getvalue()
+
+
 class SourceTests(unittest.TestCase):
     def test_redirects_consume_physical_budget_and_cannot_leave_source(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -144,9 +151,7 @@ class SourceTests(unittest.TestCase):
                 allowed_url(bad, ['www.penguinlibros.com'])
 
     def test_covers_are_real_optimized_images(self):
-        out = io.BytesIO()
-        Image.new('RGB', (600, 900), '#123456').save(out, 'PNG')
-        cover, small, dimensions = cover_bytes(out.getvalue())
+        cover, small, dimensions = cover_bytes(dibujo((600, 900)))
         self.assertEqual(dimensions, (600, 900))
         self.assertEqual(Image.open(io.BytesIO(small)).width, 320)
         self.assertEqual(Image.open(io.BytesIO(cover)).format, 'WEBP')
@@ -154,16 +159,22 @@ class SourceTests(unittest.TestCase):
             cover_bytes(b'<html>no cover</html>')
 
     def test_amazon_square_and_landscape_covers_are_accepted(self):
-        def png(size):
-            out = io.BytesIO(); Image.new('RGB', size, '#654321').save(out, 'PNG'); return out.getvalue()
         for size in ((497, 500), (800, 613), (500, 234),  # cartoné infantil, álbum apaisado, imagen de 500 px
                      (256, 360), (370, 1050)):  # vertical pequeña y libro alargado (26/12)
-            self.assertEqual(cover_bytes(png(size), amazon=True)[2], size)
+            self.assertEqual(cover_bytes(dibujo(size), amazon=True)[2], size)
             with self.assertRaises(SourceError):  # en webs editoriales, un cuadrado suele ser un logo
-                cover_bytes(png(size))
+                cover_bytes(dibujo(size))
         for size in ((60, 49), (300, 300), (1000, 300), (160, 240), (1000, 443)):  # marcador, miniaturas, banner, desplegado
             with self.assertRaises(SourceError):
-                cover_bytes(png(size), amazon=True)
+                cover_bytes(dibujo(size), amazon=True)
+
+    def test_un_lienzo_liso_no_es_una_cubierta(self):
+        # El hueco 01GPsymQfEL de Amazon (dos azules y una lupa, 464 bytes) sustituyó a una portada el 26/12.
+        image = Image.new('RGB', (250, 375), '#2b5c8a')
+        ImageDraw.Draw(image).rectangle((0, 0, 250, 60), fill='#1f4468')
+        out = io.BytesIO(); image.save(out, 'PNG')
+        with self.assertRaisesRegex(SourceError, 'lisa'):
+            cover_bytes(out.getvalue(), amazon=True)
 
     def test_amazon_no_image_placeholder_is_rejected(self):
         # Amazon sirve «Imagen no disponible» como un JPG vertical normal; se publicó así el 06/11.
