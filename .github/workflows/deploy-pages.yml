@@ -553,6 +553,15 @@ jobs:
           # deployment action returns. Retry the complete deterministic smoke
           # a bounded number of times. The per-SHA marker path means an older
           # but otherwise healthy release cannot satisfy this check.
+          # 30/12 (run 52812632832): Cloudflare tardó más de 39 s en servir la versión nueva y un despliegue bueno
+          # salió en rojo. Antes de comprobar se espera a su marca, hasta 5 min.
+          codigo=000
+          for espera in {1..60}; do
+            codigo="$(curl -s -o /dev/null -m 10 -w '%{http_code}' "${SITE_BASE_URL}/_release/${EXPECTED_RELEASE_SHA}.json" || true)"
+            [ "$codigo" = 200 ] && break
+            sleep 5
+          done
+          echo "Marca de la versión: HTTP ${codigo} en el intento ${espera}"
           for attempt in 1 2 3; do
             echo "Production verification attempt ${attempt}/3 for ${EXPECTED_RELEASE_SHA}"
             if node tests/test-staging-smoke.mjs; then
