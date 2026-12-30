@@ -482,14 +482,16 @@ def own_title_words(rel: str) -> set[str]:
 
     words: set[str] = set()
 
-    def walk(node, key=""):
+    # 30/12: el nombre de una saga también es un título de obra en su idioma: «The Taylors Version» (Elizabeth Eulberg)
+    # dejó «Check content indexes» en rojo por «version» (run 52796291660). Va en `obras[].saga` y en `sagas[].nombre`.
+    def walk(node, key="", parent=""):
         if isinstance(node, dict):
             for k, v in node.items():
-                walk(v, k)
+                walk(v, k, key)
         elif isinstance(node, list):
             for v in node:
-                walk(v, key)
-        elif isinstance(node, str) and key.startswith("titulo"):
+                walk(v, key, parent)
+        elif isinstance(node, str) and (key.startswith("titulo") or key == "saga" or (parent == "sagas" and key == "nombre")):
             words.update(w.lower() for w in re.findall(r"\w+", node))
 
     walk(json.loads(path.read_text(encoding="utf-8")))

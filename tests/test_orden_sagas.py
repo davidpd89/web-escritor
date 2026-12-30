@@ -32,6 +32,15 @@ class NombreYNumero(unittest.TestCase):
         self.assertEqual(self.saga(libro('La asistenta'), libro('El secreto (La asistenta 2)'), libro('La jefa (La asistenta 3)')),
                          [('La asistenta', [(1, 'La asistenta'), (2, 'El secreto (La asistenta 2)'), (3, 'La jefa (La asistenta 3)')])])
 
+    def test_serie_de_del_texto_del_autor_conserva_las_tildes(self):
+        """30/12 (run 52796291660): «Serie de divulgación histórica» (Jesús Barranco Reyes) salía «Divulgacion historica»:
+        la clave quita «Serie de» y ningún nombre escrito casaba, así que se enseñaba la clave sin tildes."""
+        texto = {'sagas': [{'nombre': 'Serie de divulgación histórica', 'libros': ['Grandes liadas', 'Gestas y singularidades']}]}
+        [(nombre, _)] = self.saga(libro('Grandes liadas'), libro('Gestas y singularidades', fecha='2025-01-01'), **{'autora-uno': texto})
+        self.assertEqual(nombre, 'Divulgación histórica')
+        self.assertEqual(orden_sagas.nombres_del_texto('Saga Harry Potter'), ['Harry Potter', 'Harry Potter'])
+        self.assertEqual(orden_sagas.nombres_del_texto('La asistenta'), ['La asistenta'])
+
     def test_el_primero_de_la_lista_del_autor_es_el_1_y_la_novela_corta_no_lleva_numero(self):
         texto = {'sagas': [{'nombre': 'La asistenta', 'libros': ['La asistenta', 'El secreto', 'La boda', 'La jefa']}]}
         [(nombre, entregas)] = self.saga(libro('La asistenta'), libro('El secreto (La asistenta 2)'), libro('La boda'),

@@ -89,6 +89,17 @@ def _mismo_largo(texto):
     return ''.join((unicodedata.normalize('NFD', c)[0].lower() or c)[:1] for c in texto)
 
 
+def nombres_del_texto(texto):
+    """Cómo puede enseñarse el nombre que da el texto del autor, con sus tildes: tal cual (nombre_visible) y sin el
+    rótulo que quita nombre_serie («Serie de divulgación histórica» → «Divulgación histórica»). Sin el segundo, la
+    clave no casaba con ningún nombre escrito y la saga salía con la clave sin tildes, «Divulgacion historica»
+    (30/12, check-copy-tildes en rojo, run 52796291660)."""
+    plano = _mismo_largo(texto.strip(BORDE))
+    corte = GENERICO.match(plano)
+    sin_rotulo = texto.strip(BORDE)[corte.end():] if corte else ''
+    return [n for n in (nombre_visible(texto), nombre_visible(sin_rotulo) if sin_rotulo else '') if n]
+
+
 def textos_de(libro):
     """Dónde se lee cómo se escribe la serie de este libro: su título, su sinopsis y quien lo firma."""
     return libro['titulo'], libro.get('sinopsis_completa') or libro.get('descripcion_breve'), *libro['autores']
@@ -488,7 +499,8 @@ def con_nombre(libros, autores, textos, b=None):
             grupos.setdefault((autor, dicho[0]), {}).setdefault(dicho[1], []).append(libro)
             votos = nombres.setdefault((autor, dicho[0]), {})
             amazon, titulo = (libro.get('saga_amazon') or {}).get('nombre') or '', _dice(libro['titulo'])
-            for nombre, peso in ((nombre_visible(del_texto), 100), (nombre_saga(amazon, textos_de(libro)), 10),
+            del_autor = next((n for n in nombres_del_texto(del_texto) if nombre_serie(n) == dicho[0]), '')
+            for nombre, peso in ((del_autor, 100), (nombre_saga(amazon, textos_de(libro)), 10),
                                  (nombre_visible(titulo[2]) if titulo else '', 1)):
                 if nombre and nombre_serie(nombre) == dicho[0]:
                     votos[nombre] = votos.get(nombre, 0) + peso
