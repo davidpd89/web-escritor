@@ -105,6 +105,42 @@ def trasladar_textos(authors, root=ROOT):
     return movidos
 
 
+def trasladar_respaldo(authors, root=ROOT):
+    """La comprobación del Wikidata de una ficha pasa a la que hereda ese identificador. Devuelve {ficha: origen}.
+
+    `heredar_datos` lleva el identificador, pero la comprobación se guarda aparte y por dirección: seguía apuntada a la
+    retirada y la heredera enlazaba un Wikidata sin respaldo (30/12: 9 fichas, sameAs en rojo). Solo desde una ficha
+    retirada en su favor o desde otra grafía decidida de la misma persona: «Kishimoto» llevaba el de otro autor."""
+    ruta, registro = root / 'data/reading-authors-wikidata.json', root / RETIREMENTS.relative_to(ROOT)
+    if not ruta.exists():
+        return {}
+    informe = read(ruta)
+    slug = lambda url: url.strip('/').split('/')[-1]  # noqa: E731
+    origenes = collections.defaultdict(list)
+    for baja in read(registro)['retiradas'] if registro.exists() else ():
+        for heredera in baja['sustituidaPor']:
+            origenes[slug(heredera)].append(slug(baja['url']))
+    personas = collections.defaultdict(list)
+    for a in authors['autores']:
+        personas[persona_unica(a['nombre'])].append(a['slug'])
+    pasados = {}
+    for a in authors['autores']:
+        qid, fila = a.get('wikidata'), informe.get(a['slug']) or {}
+        if not qid or fila.get('qid') or qid in fila.get('descartados', ()):
+            continue
+        origen = next((s for s in origenes[a['slug']] + personas[persona_unica(a['nombre'])]
+                       if (informe.get(s) or {}).get('qid') == qid), None)
+        if origen:
+            # Solo lo que respalda la identidad; las marcas de búsquedas (foto, premios…) son de cada ficha.
+            informe[a['slug']] = {**{k: v for k, v in fila.items() if k == 'descartados'},
+                                  **{k: v for k, v in informe[origen].items()
+                                     if k in ('qid', 'motivo', 'fecha', 'ids', 'descripcion')}}
+            pasados[a['slug']] = origen
+    if pasados:
+        ruta.write_text(json.dumps(informe, ensure_ascii=False, indent=2, sort_keys=True) + '\n', encoding='utf-8', newline='')
+    return pasados
+
+
 def record_retirements(retired, changed, authors, today):
     slugs = {a['nombre']: a['slug'] for a in authors['autores']}
     vivas = {AUTHOR_URL.format(slug) for slug in slugs.values()}
@@ -443,8 +479,11 @@ def normalizar():
 def main():
     codigo = normalizar()
     if '--check' not in sys.argv[1:] and codigo == 0:  # lo último: con las fichas y las bajas ya guardadas
-        for vieja, nueva in trasladar_textos(read(ROOT / 'data/reading-authors.json')).items():
+        fichas = read(ROOT / 'data/reading-authors.json')
+        for vieja, nueva in trasladar_textos(fichas).items():
             print(f'Texto propio de {vieja}: pasa a {nueva}')
+        for nueva, vieja in trasladar_respaldo(fichas).items():
+            print(f'Wikidata de {nueva}: comprobado en {vieja}')
     return codigo
 
 

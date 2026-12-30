@@ -106,7 +106,8 @@ test('el enlace de cada oferta o valoración se analiza una sola vez, no en cada
   const Counting = class extends URL { constructor(...a) { super(...a); parsed++; } };
   const now = validators(Counting), list = [offer(), offer({formato: 'audiolibro'})], ratings = [rating()];
   for (let i = 0; i < 5; i++) { list.forEach(now.validOffer); ratings.forEach(now.validRating); }
-  assert.equal(parsed, 3, `${parsed} análisis de URL para 3 entradas en 5 refrescos`);
+  // 30/12: el enlace de Amazon de siempre en una valoración se reconoce sin análisis; solo los demás lo necesitan.
+  assert.equal(parsed, 2, `${parsed} análisis de URL para 3 entradas en 5 refrescos`);
   const expired = offer(); expired.caduca_en = until(-1);
   assert.equal(now.validOffer(expired), false, 'la vigencia se sigue mirando en cada refresco');
 });

@@ -36,6 +36,7 @@ jobs:
           sparse-checkout: |
             scripts/noche.py
             scripts/catalogo_estado.py
+            scripts/ci/proceso.py
             scripts/despachar_carga.sh
             scripts/app_token.mjs
           sparse-checkout-cone-mode: false
@@ -54,8 +55,8 @@ jobs:
         run: |
           set -euo pipefail
           if python scripts/noche.py huerfana --run-muerto "$MUERTA" --intento-muerto "$INTENTO"; then
+            echo "Carga muerta $MUERTA: cerrada en el libro; toca reintento." >> "$GITHUB_STEP_SUMMARY"
             bash scripts/despachar_carga.sh reintento
-            echo "Carga muerta $MUERTA: reintento despachado." >> "$GITHUB_STEP_SUMMARY"
           fi
 
   reconciliar:
@@ -77,6 +78,7 @@ jobs:
           sparse-checkout: |
             scripts/noche.py
             scripts/catalogo_estado.py
+            scripts/ci/proceso.py
             scripts/despachar_carga.sh
             scripts/app_token.mjs
           sparse-checkout-cone-mode: false
@@ -100,8 +102,8 @@ jobs:
               continue
             fi
             if python scripts/noche.py huerfana --run-muerto "$run" --intento-muerto "$intento"; then
+              echo "Carga $run/$intento terminada sin evento: toca reintento." >> "$GITHUB_STEP_SUMMARY"
               bash scripts/despachar_carga.sh reintento
-              echo "Carga $run/$intento terminada sin evento: reintento despachado." >> "$GITHUB_STEP_SUMMARY"
             fi
           done
       - name: Dispatch the backup when tonight's clocks were dropped
@@ -125,5 +127,5 @@ jobs:
             echo "Respaldo: cargas sin terminar (${activas}); no se pide otra." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
+          echo "Respaldo: ninguna carga esta noche ni en marcha; se pide (decide ci_intake_backup.py)." >> "$GITHUB_STEP_SUMMARY"
           bash scripts/despachar_carga.sh respaldo
-          echo "Respaldo: ninguna carga esta noche ni en marcha; despachado (decide ci_intake_backup.py)." >> "$GITHUB_STEP_SUMMARY"

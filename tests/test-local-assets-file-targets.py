@@ -62,6 +62,19 @@ with tempfile.TemporaryDirectory(prefix="qa-asset-files-") as temp:
         if not (got := html_audit(root, html)):
             failures.append(f"BAD HTML {name}: accepted")
 
+    # El veredicto se comparte entre páginas (30/12): cada página rota sigue saliendo, con su línea, y las rutas
+    # relativas dependen de la carpeta.
+    known: dict[str, bool] = {}
+    (root / "sub").mkdir()
+    (root / "sub" / "local.png").write_bytes(b"fixture")
+    markup = '<!doctype html>\n<img src="/assets/absent.png" alt="">\n<img src="local.png" alt="">'
+    for folder, expected in ((root, [2, 3]), (root / "sub", [2])):
+        page = folder / "shared.html"
+        page.write_text(markup, encoding="utf-8")
+        got = checker.audit_file(page, root, known)
+        if [int(e.split(":")[1]) for e in got] != expected:
+            failures.append(f"SHARED VERDICT {folder.name}: {got}")
+
     js_cases = (
         ("valid static import", "import {ready} from './app.js';", False),
         ("directory static import", "import {ready} from './modules/';", True),

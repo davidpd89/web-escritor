@@ -204,6 +204,8 @@ jobs:
         # rápido (segundos del run 51920769544, 26/12, 26.259 libros) para que el reparto en serpiente salga parejo:
         # al añadir un paso, ponlo en su sitio por duración. «perfiles» y «botones» (850 y 795 s, el suelo del paso)
         # van por dispositivo. Los exhaustivos, solo en la vía completa (código, plantilla o auditoría nocturna).
+        # 30/12: build-reading-catalogue.py --check no va aquí. Rehacía la web entera (con 44.488 libros, más de 1200 s: se
+        # quedaba sin plazo) y «Check content indexes» ya hace esa misma comprobación en cada push a main y de noche.
         run: |
           q='QA_ORIGIN=http://127.0.0.1:4173'
           # Paridad: las consultas deterministas (cada orden, select y valor de faceta) corren siempre. En la vía de
@@ -213,7 +215,6 @@ jobs:
           perfiles="$q node qa/catalogue-user-profiles.mjs --only"
           pasos=(
             'node qa/reading-intake-browser.mjs'                                  # 644 s
-            'python scripts/build-reading-catalogue.py --check'                   # 601 s
             "$q node qa/catalogue-filter-matrix.mjs"                              # 455 s
             "$paridad$q node qa/catalogue-filter-parity.mjs"                      # 432 s
             "$perfiles=perfiles --dispositivo=escritorio"                         # 852 s las dos mitades

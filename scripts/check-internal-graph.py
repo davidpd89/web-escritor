@@ -291,6 +291,19 @@ def url_to_file(root: Path, url: str) -> Path | None:
     return candidate if candidate.exists() else None
 
 
+def link_target(src: Path, link: str, root: Path) -> tuple[str | None, bool, str | None]:
+    """(URL resuelta o None si no se comprueba, ¿ruta con mayúsculas?, fichero de destino o None si está roto)."""
+    resolved = resolve_link(src, link, root)
+    if not resolved:
+        return None, False, None
+    target = url_to_file(root, resolved)
+    if target is None and resolved.endswith("/"):
+        target = url_to_file(root, resolved + "index.html")
+    if target is None and not resolved.endswith(".html"):
+        target = url_to_file(root, resolved.rstrip("/") + "/")
+    return resolved, uppercase_path(resolved), str(target.resolve()) if target else None
+
+
 def canonical_to_path(canonical: str | None, fallback: Path, root: Path) -> str:
     if canonical:
         if canonical.startswith(DOMAIN):
@@ -357,6 +370,9 @@ def main() -> int:
 
     incoming: dict[str, list[str]] = defaultdict(list)
     findings: list[Finding] = []
+    # Millones de enlaces a unos miles de destinos: el disco se mira una vez por destino (30/12/2026: con 81.000
+    # páginas y una consulta por enlace, el control no acababa en 1.200 s).
+    targets: dict[str | tuple[Path, str], tuple[str | None, bool, str | None]] = {}
 
     for key, meta in pages.items():
         src = meta["path"]
@@ -365,18 +381,16 @@ def main() -> int:
                 continue
             findings.append(Finding("ERROR", "generic-anchor", f"{short(src, root)} -> {link} solo como «{name}»"))
         for link in meta["links"]:
-            resolved = resolve_link(src, link, root)
+            # Solo un enlace relativo depende de la página que lo lleva.
+            where = link if link.startswith(("/", "http://", "https://")) else (src.parent, link)
+            if where not in targets:
+                targets[where] = link_target(src, link, root)
+            resolved, uppercase, tkey = targets[where]
             if not resolved:
                 continue
-            if uppercase_path(resolved):
+            if uppercase:
                 findings.append(Finding("ERROR", "uppercase-path", f"{short(src, root)} -> {link}"))
-            target = url_to_file(root, resolved)
-            if target is None and resolved.endswith("/"):
-                target = url_to_file(root, resolved + "index.html")
-            if target is None and not resolved.endswith(".html"):
-                target = url_to_file(root, resolved.rstrip("/") + "/")
-            if target and target.exists():
-                tkey = str(target.resolve())
+            if tkey:
                 incoming[tkey].append(key)
             else:
                 if not is_asset_link(link):
