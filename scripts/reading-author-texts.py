@@ -36,6 +36,7 @@ from reading_titles import display_title  # noqa: E402
 import coherencia_sagas  # noqa: E402  (el número en la saga no es el puesto en nuestra lista)
 import demanda_google  # noqa: E402
 import texto_fuentes  # noqa: E402  (fuentes que no lo son y frases de lo que no se encontró)
+import textos_ya_publicados  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '.local/reading-author-texts/out'
@@ -834,7 +835,7 @@ def copy_valid(tree, out=OUT):
     by_slug = {a['slug']: a for a in authors if eligible(a, books)}
     target = tree / PUBLISHED
     copied = 0
-    for path in sorted(out.glob('*.json')):
+    for path in textos_ya_publicados.por_revisar(out, target, out.parent / 'ya-publicados.json'):
         a = by_slug.get(path.stem)
         record = read_json(path)
         text = publishable(payload(a, data, books, authors), record) if a else None

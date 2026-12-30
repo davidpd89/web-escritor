@@ -56,12 +56,15 @@ def reparar_texto_libro(registro, cambios):
     return nuevo
 
 
-def limpiar_arbol(raiz=ROOT, aplicar=False):
-    """(resumen, hallazgos) de los textos de `raiz`; con aplicar guarda los cambios y borra lo irrecuperable."""
+def limpiar_arbol(raiz=ROOT, aplicar=False, rutas=None):
+    """(resumen, hallazgos) de los textos de `raiz`; con aplicar guarda los cambios y borra lo irrecuperable.
+    `rutas` (relativas a `raiz`) limita la limpieza a esos ficheros: al publicar, los que cambian."""
     raiz = Path(raiz)
     cuenta, hallazgos = Counter(), []
     for carpeta in CARPETAS:
-        for ruta in sorted((raiz / 'data' / carpeta).glob('*.json')):
+        ficheros = (raiz / 'data' / carpeta).glob('*.json') if rutas is None else [
+            raiz / r for r in rutas if r.startswith(f'data/{carpeta}/') and r.endswith('.json') and (raiz / r).is_file()]
+        for ruta in sorted(ficheros):
             registro = json.loads(ruta.read_text(encoding='utf-8'))
             cambios = []
             nuevo = reparar_texto_libro(registro, cambios) if carpeta == 'reading-texts' else reparar(registro, '', cambios)
