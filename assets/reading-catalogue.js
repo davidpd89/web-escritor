@@ -1902,14 +1902,17 @@ const readingOffers = (() => {
     if (restCols && needsRest(v)) {
       // La dirección (y el paso del historial) se guarda ya, como sin esperar: «Atrás» durante la espera vuelve a donde volvía.
       if (save) saveUrl(v, pushNext);
-      sayWaiting(wait);
-      restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', true); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
+      // Con la lista del primer toque ya puesta no hay nada que esperar: ni «Buscando…» ni atenuarla otra vez.
+      const done = tapLive && tapKey(v) === tapBase && v.grande.join() === tapShown;
+      if (!done) sayWaiting(wait);
+      restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', !done); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
       addRest().then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
         if (wait !== textWait || syncing) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
         countLine().textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
       return;
     }
+    tapLive = false;
     if (restWait) { restWait = false; setBusy('resto', false); queueMicrotask(() => markReady()); }
     syncShowOnly(); previewCascade(v);
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;

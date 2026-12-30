@@ -2,7 +2,8 @@
 // momento y ya salgan los subgéneros»). Antes tardaba 3-6 s: había que bajar y leer los datos de los 44.000 libros.
 // Con el índice BLOQUEADO se comprueba que, solo con tarjetas/inicio-<tipo>.json:
 //   pintado    cada botón de arriba deja lista, recuento, subgéneros y dirección iguales a los del filtro completo, y al
-//              soltar el índice no cambia nada (ni una tarjeta se vuelve a crear, ni un recuento distinto a la vista).
+//              soltar el índice no cambia nada (ni una tarjeta se vuelve a crear, ni un recuento distinto a la vista,
+//              ni la lista atenuada otra vez, aunque el resto del índice tarde: en móvil lento eran 4 s, 30/12).
 //   seguidas   diez pulsaciones rápidas: queda la última.
 //   quitar     poner y quitar el filtro vuelve a la lista de partida; «Atrás», también.
 //   pagina     la página 2 pedida antes del índice es la página 2 de Novela.
@@ -47,7 +48,11 @@ async function open(browser, { hold = true, broken = false } = {}) {
   run.release = release;
   page.on('pageerror', e => run.errors.push(e.message));
   page.on('request', r => { if (r.isNavigationRequest() && r.frame() === page.mainFrame()) run.documents++; });
-  if (hold) await page.route(/\/recomendaciones\/indice-[a-z-]+\.json/, async route => { await free; await route.continue().catch(() => {}); });
+  if (hold) await page.route(/\/recomendaciones\/indice-[a-z-]+\.json/, async route => {
+    await free;
+    if (/indice-resto/.test(route.request().url())) await new Promise(done => setTimeout(done, 2000)); // más que los 400 ms de «Buscando…»
+    await route.continue().catch(() => {});
+  });
   if (broken) await page.route(/\/tarjetas\/inicio-/, route => route.fulfill({ status: 404, body: '' }));
   const ready = broken || !hold ? null : page.waitForResponse(r => /\/tarjetas\/inicio-novela\.json/.test(r.url()), { timeout: 30000 });
   await page.goto(HUB, { waitUntil: 'load', timeout: 60000 });
@@ -85,12 +90,12 @@ try {
         if (slug !== slugs.at(-1)) { await drop(page); await painted(page, ''); }
       }
       await page.evaluate(() => {
-        const r = document.querySelector('[data-reading-catalogue]'), look = () => { const t = r.querySelector('[data-catalogue-count]').textContent.trim(); if (window.__seen.at(-1) !== t) window.__seen.push(t); requestAnimationFrame(look); };
+        const r = document.querySelector('[data-reading-catalogue]'), look = () => { const t = r.querySelector('[data-catalogue-count]').textContent.trim() + (r.classList.contains('catalogue-is-loading') ? ' (atenuada)' : ''); if (window.__seen.at(-1) !== t) window.__seen.push(t); requestAnimationFrame(look); };
         window.__seen = []; window.__cards = [...r.querySelectorAll('.catalogue-grid > li')]; look();
       });
       run.release(); await settled(page);
       assert.deepEqual(await state(page), wanted[slugs.at(-1)], 'al llegar el índice cambia lo pintado');
-      assert.deepEqual(await page.evaluate(() => window.__seen), [wanted[slugs.at(-1)].recuento], 'el recuento va y vuelve');
+      assert.deepEqual(await page.evaluate(() => window.__seen), [wanted[slugs.at(-1)].recuento], 'el recuento va y vuelve o la lista se atenúa otra vez');
       assert.ok(await page.evaluate(() => window.__cards.every(li => li.isConnected)), 'al llegar el índice se vuelven a crear las tarjetas');
       await run.close('pintado');
     })(),
