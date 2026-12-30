@@ -79,7 +79,7 @@ class RealGitConflictsTest(_RepoGit):
         llamadas = []
         def git(*args, check=True):
             llamadas.append(args)
-            return parada if args[0] == 'rebase' and args[1] != '--abort' else subprocess.CompletedProcess([], 0, '', '')
+            return parada if 'rebase' in args and '--abort' not in args else subprocess.CompletedProcess([], 0, '', '')
         with patch.object(rr, 'git', git), patch.object(rr, 'rebase_en_curso', lambda: True),                 patch.object(rr, 'en_conflicto', lambda: []):
             with self.assertRaises(SystemExit) as fin:
                 rr.rebasar('main')
@@ -315,6 +315,53 @@ class CachePorClaveTest(_RepoGit):
                          [f('a', '1'), f('c', '1'), f('x', '3'), f('y', '3')])
         self.assertIsNone(rr.unir_relaciones(b, self.js({'a': 1}), r))
         self.assertIsNone(rr.unir_relaciones(None, m, r))
+
+
+class UnionSinChoqueDeLineasTest(_RepoGit):
+    """30/12 (#3464): git une las líneas sin ver conflicto y el libro queda con dos tapas blandas; la web no se construía."""
+    TROZO = 'data/reading-catalogue/libros/07.json'
+
+    @staticmethod
+    def oferta(formato, dia, **mas):
+        return {'formato': formato, 'url': 'u-' + formato, 'fuente_url': 'f', 'fecha_verificacion': dia, **mas}
+
+    def preparar(self):
+        medio = [self.oferta('kindle', '2026-12-01'), self.oferta('audiolibro', '2026-12-01')]
+        main = self.oferta('tapa-blanda', '2026-12-28')
+        rama = self.oferta('tapa-blanda', '2026-12-29', precio_centimos=1700)
+        def libro(*formatos):
+            return json.dumps([{'id': 'a', 'formatos_compra': list(formatos)}], indent=1) + '\n'
+        self.write(self.TROZO, libro(*medio))
+        self.write('data/reading-authors.json', json.dumps({'autores': [{'slug': 'x', 'n': 1}]}, indent=1) + '\n')
+        self.commit('datos')
+        self.git('switch', '-qc', 'feature')
+        self.write(self.TROZO, libro(*medio, rama)); self.commit('la rama la pone al final')
+        self.git('switch', '-q', 'main')
+        self.write(self.TROZO, libro(main, *medio)); self.commit('main la pone al principio')
+        self.git('switch', '-q', 'feature')
+        return rama
+
+    def comprobar(self, rama):
+        formatos = json.loads((self.root / self.TROZO).read_text(encoding='utf-8'))[0]['formatos_compra']
+        self.assertEqual(sorted(f['formato'] for f in formatos), ['audiolibro', 'kindle', 'tapa-blanda'])
+        self.assertIn(rama, formatos)
+        self.assertEqual(self.git('status', '--porcelain'), '')
+
+    def test_git_solo_las_duplica(self):
+        self.preparar()
+        self.git('rebase', '-q', 'main')  # sin conflicto: por eso hace falta `unir`
+        formatos = json.loads((self.root / self.TROZO).read_text(encoding='utf-8'))[0]['formatos_compra']
+        self.assertEqual([f['formato'] for f in formatos].count('tapa-blanda'), 2)
+
+    def test_al_rebasar_queda_una_por_formato(self):
+        rama = self.preparar()
+        rr.rebasar('main')
+        self.comprobar(rama)
+
+    def test_al_mezclar_queda_una_por_formato(self):
+        rama = self.preparar()
+        rr.mezclar('main')
+        self.comprobar(rama)
 
 
 class UnirLibrosTest(unittest.TestCase):
