@@ -4,20 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 4 a 8 años, niños curiosos por su barriga y familias que leen en voz alta encontrarán un cuento con cajitas de consejos. Nazareth Castellanos lo plantea también para terapeutas que trabajan con infancia.",
+      "texto": "Cuento de 4 a 8 años para leer en familia y acercar la relación entre comida y ánimo. Alicia recorre su interior con el señor Zanco Panza y la señora Cajal. Nazareth Castellanos y Luna Lag traducen la digestión en escenas breves.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y dos páginas ilustradas encajan en una lectura compartida rápida antes de dormir o en consulta. Beascoa ofrece tapa dura y Kindle, con recuadros de apoyo que refuerzan el tramo de 4 a 8 años. Su brevedad favorece repasar conceptos sin cansar.",
+      "evidencias": [
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 32 páginas ilustradas por Luna Lag, el viaje de Alicia al centro de su barriga se lee en una sentada entre los 4 y los 8 años. Aparecen el señor Zanco Panza y la señora Cajal para explicar alimentos y emociones.",
+      "modulo": "lecturas_afines",
+      "texto": "El puente donde habitan las mariposas parte de la misma autora y del vínculo cuerpo-mente, pero abandona la ficción infantil por la divulgación. El espejo del cerebro lleva esa relación hacia la meditación y el ensayo para adultos.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "otros_papeles",
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788466381871",
+        "isbn-9788418657634",
+        "isbn-9788466393317"
       ]
     }
   ],
@@ -25,5 +41,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "b50d327e44d3fe6f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

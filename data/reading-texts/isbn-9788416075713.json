@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788416075713",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, le gustará al lector de historias de amistad con un toque de magia. Natalia, Pedro, Lucía e Iván coinciden a finales de verano en una cabaña en medio de un bosque.",
+      "texto": "Desde los 9 años, interesa a lectores de historias sobre amistad que incorporan progresivamente elementos mágicos. Natalia, Pedro, Lucía e Iván coinciden en una cabaña del bosque al terminar el verano. Sus diferencias personales y los vínculos que establecen sostienen una narración sobre identidad y sinceridad.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "El encuentro de cuatro jóvenes en un bosque da forma a una novela de 112 páginas recomendada desde los 9 años. Su extensión permite desarrollar las relaciones entre Natalia, Pedro, Lucía e Iván antes de que la magia cobre mayor importancia. El relato combina conflictos emocionales con un desenlace inesperado.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Doce años, siete meses y once días también abandona a su protagonista en una cabaña perdida en el bosque. Taurus. Salvar la Tierra defiende sinceridad y amistad cuidando el planeta, sin la magia creciente de este grupo.",
+      "texto": "Entre todas las estrellas comparte con Peter Pan la presencia de lo fantástico en una historia centrada en personajes jóvenes. J. M. Barrie sitúa el comienzo de su relato cerca de los jardines de Kensington, mientras Cristina Alfonso Ibáñez reúne a cuatro chicos en una cabaña forestal. Aquí la magia aparece gradualmente y transforma una experiencia de amistad.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418483172",
-        "isbn-9788408161530"
+        "isbn-9788484837091"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0b4fc729e87325ee",
-  "origen": "meta-web"
+  "fuente_hash": "68e558209150a7a3",
+  "origen": "copilot-web"
 }

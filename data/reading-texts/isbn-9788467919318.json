@@ -1,32 +1,40 @@
 {
   "id": "isbn-9788467919318",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 18 años, este compendio de 184 páginas sirve a los aficionados de The Witcher que consultan mapas, criaturas y armas. Marcin Batylda reúne las referencias de los videojuegos con apoyo de los aliados de Geralt.",
+      "texto": "Desde los 18 años, el compendio oficial conviene a los lectores seguidores del brujo en novelas y videojuegos. Marcin Batylda recopila lugares, criaturas letales y armas de caza de The Witcher.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los compañeros de Geralt cuentan la historia y los secretos de un mundo de monstruos. La información sobre los lugares, las criaturas que los habitan y las armas para cazarlas se ordena como referencia para sus seguidores.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Lo que más me gusta son los monstruos comparte la atracción por lo fantástico y lo inquietante en formato ilustrado. Cambia frente a Black lagoon 13 al ofrecer un atlas de mundo en lugar de una serie de acción contemporánea.",
+      "texto": "El libro de la motocicleta recorre marcas y modelos legendarios en una historia visual definitiva. Vintage Rolex reúne una colección de relojes, lejos de monstruos y de brujos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467971668",
-        "isbn-9788417125639"
+        "isbn-9780241804384",
+        "isbn-9788419043887"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5bed5212d7cc6dbc",
-  "origen": "gemini-web"
+  "fuente_hash": "8a4832511aa6d611",
+  "origen": "meta-web"
 }

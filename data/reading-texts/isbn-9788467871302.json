@@ -1,41 +1,58 @@
 {
   "id": "isbn-9788467871302",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, Gustavo Adolfo Bécquer interesa a quien empieza con la poesía española moderna. Con las Rimas comienza la poesía contemporánea en la literatura española, y esta edición las reúne junto a las leyendas.",
+      "texto": "Desde los 14 años, resulta adecuada para estudiantes que se acercan a la poesía española y a los clásicos literarios. La combinación de textos, aclaraciones de vocabulario y ejercicios permite abordar la obra de Bécquer con apoyo didáctico.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
+        "autores",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Juan Carlos Fernández Serrato prepara la edición con notas explicativas y de vocabulario. Incluye introducción, apéndice y actividades, con ilustraciones de Helena Pérez, en un volumen de 232 páginas pensado para el aula y la lectura guiada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada comienza a los 14 años. La principal consideración para lectores adolescentes es la exigencia lingüística de los textos clásicos, para cuya comprensión el volumen incorpora explicaciones, aclaraciones léxicas y actividades de lectura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La propuesta combina la lectura literaria con el estudio de los textos mediante materiales complementarios. Las composiciones poéticas ocupan un lugar destacado por su importancia en la evolución de la lírica española, junto con las leyendas reunidas en el volumen.",
       "evidencias": [
         "sinopsis_editorial",
-        "otros_papeles",
-        "numero_paginas"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Juan Carlos Fernández Serrato firma la preparación de este volumen, que incorpora materiales para contextualizar y trabajar los textos. Incluye una introducción, aclaraciones léxicas, anotaciones explicativas, un apéndice y ejercicios, además de ilustraciones de Helena Pérez.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rimas reúne solo algunos de los versos más populares de la poesía española de Bécquer. Leyendas se queda con la fantasía de Gustavo Adolfo Bécquer, mientras aquí ambos conjuntos se estudian con introducción y actividades.",
+      "texto": "Rimas permite concentrar la lectura en la producción poética de Bécquer, mientras que Leyendas reúne su otra vertiente literaria. Rimas y leyendas combina ambas facetas y añade recursos explicativos destinados a facilitar el trabajo con los textos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415089193",
-        "isbn-9788467065220"
+        "isbn-9788467065220",
+        "isbn-9788466705684"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "73f079749076e89e",
-  "origen": "meta-web"
+  "fuente_hash": "0937aa9eb548a969",
+  "origen": "chatgpt-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido a los profesionales y aficionados que siguen la seguridad informática y el hacking en su edición 2022. María Ángeles Caballero Velasco y Diego Cilleros Serrano van de los conceptos básicos a los avanzados. Sus 744 páginas cubren las técnicas de ataque recientes.",
+      "texto": "Los estudiantes y profesionales de informática encontrarán un manual que explica las técnicas de ciberseguridad desde sus fundamentos hasta procedimientos avanzados. El libro desarrolla las amenazas digitales, las pruebas de penetración y el análisis forense. También examina los riesgos de los sistemas industriales, los dispositivos IoT y los servicios en la nube.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Su edición revisada, actualizada y ampliada recoge las novedades del mundo de la seguridad informática. La ciberguerra, el ciberespionaje, la nube y la identidad digital entran en su temario renovado. Los sistemas industriales y el IoT cierran sus riesgos.",
+      "texto": "La edición 2022 revisa y amplía El libro del Hacker con técnicas recientes de ataque y defensa informática. Sus 744 páginas incorporan contenidos sobre servicios Cloud, blockchain, microservicios, ciberespionaje y sistemas industriales. También incluye un capítulo dedicado a los perfiles psicológicos y las motivaciones de los ciberdelincuentes.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las técnicas de intrusión, el hacking web, el exploiting y el análisis forense ordenan su parte práctica. Un capítulo psicológico y sociológico indaga en la mente del cibercriminal y sus perfiles. Los hackers éticos y los ciberdelincuentes se contrastan allí.",
+      "texto": "Las amenazas digitales se estudian mediante sus técnicas de intrusión, explotación de vulnerabilidades y procedimientos de investigación. El libro aborda pentesting, criptografía, identidad digital y análisis forense, además de riesgos en IoT y entornos industriales. También examina las tácticas de influencia y los perfiles de quienes realizan ciberataques.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Homo tramposo enseña a protegerse de las estafas digitales a quien cree que sabría ver venir el engaño. El libro del Hacker se dirige a quien estudia las técnicas de ataque y de defensa en profundidad.",
+      "texto": "Homo tramposo comparte el interés por la seguridad digital, pero se concentra en las estafas y los mecanismos psicológicos del engaño. El arte de la invisibilidad aborda la protección de la privacidad frente a la vigilancia. El libro del Hacker desarrolla una perspectiva técnica más amplia sobre ataques, defensas y análisis de sistemas informáticos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441553194"
+        "isbn-9788441553194",
+        "isbn-9788441540613"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c889d7c1b6842437",
-  "origen": "meta-web"
+  "fuente_hash": "599e57fcf4f02c3e",
+  "origen": "copilot-web"
 }

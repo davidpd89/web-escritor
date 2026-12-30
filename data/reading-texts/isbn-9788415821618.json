@@ -1,31 +1,41 @@
 {
   "id": "isbn-9788415821618",
-  "familia": "infantil",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 6 años, el seguidor de One Piece encuentra aquí el detrás de la tripulación y de su creador. Incluye directorio de personajes, animales raros, el lugar de trabajo de Oda y cómo se crea la serie.",
+      "texto": "Seguidores de One Piece desde los 6 años hallan aquí apuntes de taller, fauna insólita y un directorio de reparto. Es el segundo volumen de consulta dentro de Manga Artbooks.",
       "evidencias": [
         "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Combina material de archivo y páginas a color en 196 páginas de tapa blanda con sobrecubierta metalizada. El enfoque asoma al escritorio de Eiichiro Oda sin exigir una relectura cronológica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "One Piece Guía nº 01 Red es la primera guía de personajes y esta Blue añade el taller de Oda y los animales raros. One Piece Guía nº 03 Yellow sigue la línea de cuaderno de bitácora, con otro tramo de la serie.",
+      "texto": "Con One Piece Guía nº 03 Yellow comparte el tono de cuaderno de campo, pero prioriza la anatomía del estudio y las criaturas. Frente a One Piece Guía nº 04 Green, ofrece una puerta más temprana a los entresijos de la serie.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788415866985",
-        "isbn-9788415480709"
+        "isbn-9788416051328"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c00256ae4576389",
-  "origen": "meta-web"
+  "fuente_hash": "a98d374c3f445aa6",
+  "origen": "gemini-web"
 }

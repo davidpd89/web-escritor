@@ -4,40 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, para un lector que entre en Emily Dickinson por un libro pequeño e íntimo. Son 112 páginas de poemas simples y complicados a la vez, transparentes y enigmáticos.",
+      "texto": "A partir de 14 años, esta antología de 112 páginas conviene a quienes buscan poemas breves, densos y de observación interior sin recorrer su obra completa. Emily Dickinson ofrece un acceso recogido.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada parte de los 14 años y los poemas acompañan y ayudan a vivir a quien los lee. Enseñan a observar mejor y obligan a ser más compasivo, sin contenido que exija edad adulta.",
+      "texto": "Desde los 14 años, alterna piezas luminosas con versos sombríos, enigmáticos y de marcada introspección nacidos en el recogimiento de Emily Dickinson. No hay trama explícita, sino estados de ánimo que exigen pausa en 112 páginas de tapa blanda o Kindle.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Dickinson escribió desde el encierro voluntario en la habitación de su casa en Amherst. La selección breve se lee como compañía diaria, no como obra completa de una producción muy extensa.",
+      "texto": "Nacidas en el retiro doméstico de Amherst, estas piezas breves sostienen una lectura fragmentaria que acompaña la mirada y afina la compasión. El contraste entre sencillez formal y hondura ordena cada página.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La cuarta edición de Nórdica Libros apuesta por el formato pequeño, con la visión poética de las ilustraciones de Kike de la Rubia. Juan Marqués firma la presentación de los poemas.",
+      "texto": "Esta cuarta edición de Nórdica Libros apuesta por un formato reducido en tapa blanda, con presentación de Juan Marqués y las ilustraciones de Kike de la Rubia. También cuenta con edición Kindle.",
       "evidencias": [
-        "titulo",
+        "edicion",
         "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poemas presenta la obra de Dickinson en su radical originalidad, sin el recorte íntimo e ilustrado de este volumen. Morí por la belleza también selecciona, pero en el formato portátil y sin ilustraciones señaladas.",
+      "texto": "Frente a Poemas, recorta la amplitud del corpus para ofrecer un objeto íntimo y acompañado de plástica. Con Morí por la belleza comparte la vocación selectiva, aunque aquí pesa el diálogo visual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -51,6 +58,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "72dd8d8f2c875a68",
-  "origen": "meta-web"
+  "fuente_hash": "4a5f97ca747ef4d5",
+  "origen": "gemini-web"
 }

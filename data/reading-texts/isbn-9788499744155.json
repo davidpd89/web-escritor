@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 8 años, para quien se va a dormir cada día con una respuesta nueva a una pregunta curiosa sobre el mundo. El formato gigante reúne 365 preguntas para activar las neuronas durante todo el año.",
+      "texto": "A partir de los 8 años, puede satisfacer a niños que plantean preguntas sobre asuntos muy diferentes. Sus 365 curiosidades abarcan desde el funcionamiento del cuerpo hasta la historia política, los fenómenos científicos y las particularidades de nuestro planeta.",
       "evidencias": [
         "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El tamaño XXL y la distribución temática de sus 112 páginas favorecen una consulta por intereses concretos desde los 8 años. La propuesta de descubrir una respuesta diaria permite repartir la lectura durante el año sin necesidad de seguir todos los capítulos consecutivamente.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 112 páginas en tapa dura y formato XXL encajan a partir de los 8 años para leer una pregunta por noche. Los capítulos temáticos van de la Tierra y el espacio a la flora, la fauna y la ciencia.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Los superpreguntones. Atlas XXL introduce la geografía recorriendo todos los continentes con mapas por región. Este XXL de 365 preguntas reparte la curiosidad entre espacio, cuerpo humano, historia, países y ciencia.",
+      "texto": "Los superpreguntones. Atlas XXL conserva el formato de gran tamaño y concentra el aprendizaje en los continentes y sus particularidades geográficas. Los Superpreguntones XXL. 365 preguntas para activar las neuronas ofrece mayor diversidad temática, incluyendo ciencia, historia y cuestiones sobre el organismo humano.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788499744179"
@@ -36,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7e22be6f3511cc67",
-  "origen": "meta-web"
+  "fuente_hash": "7c65d1493b807f4b",
+  "origen": "chatgpt-web"
 }

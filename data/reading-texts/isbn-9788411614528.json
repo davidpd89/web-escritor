@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411614528",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Naruto a partir de los 9 años que llegan al volumen 10 de su edición Jump Remix. Su regreso a Konoha tras entrenar con Jiraiya restaura el grupo 7 justo antes del rescate de Gaara.",
+      "texto": "A partir de 9 años, el tomo 10 de Naruto Jump Remix sigue a quien ya conoce la marcha de Sasuke. Naruto vuelve a Konoha tras entrenar con Jiraiya y se reencuentra con Sakura y Kakashi.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -12,30 +12,36 @@
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La edad indicada es a partir de los 9 años, con las 632 páginas de su edición recopilatoria en la tapa blanda. Es el tomo más grueso de su tramo y pide su lectura por partes, entre el examen de los cascabeles y la trampa de Deidara.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de los 9 años, con combates y una captura como centro de la acción. Deidara tiende una trampa a Gaara, el Kazekage, y Akatsuki pasa a atacar abiertamente.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El examen de los cascabeles restaura al grupo 7 justo antes de una misión urgente de rescate. La Villa de la Arena pide ayuda y el relato se desplaza hacia Gaara prisionero de Deidara.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra Naruto Jump Remix nº 11/24 (Manga Shonen) continúa con la incorporación de Sai a su grupo, mientras que la obra del volumen 10 rescata a Gaara de la trampa de Deidara. La obra Naruto Jump Remix nº 06/24: 6 (Manga Shonen) culmina la destrucción de la Hoja en su etapa anterior.",
+      "texto": "Naruto Jump Remix nº 04/24 pertenece a una etapa anterior de esta misma edición recopilatoria. Este décimo volumen salta dos años, con Naruto de regreso y Akatsuki ya en movimiento contra la Villa de la Arena.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411614320",
-        "isbn-9788411614535"
+        "isbn-9788410471030"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e94505069b5b3494",
+  "fuente_hash": "ae36664df3617fc7",
   "origen": "meta-web"
 }

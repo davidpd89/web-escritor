@@ -1,28 +1,47 @@
 {
   "id": "isbn-9788491746423",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 9 años que esperan el regreso de Vegeta a la Tierra. Vuelve renacido, con nuevos poderes, y desballesta el poder de Moro con su técnica de separación forzosa de espíritu.",
+      "texto": "A partir de 9 años, interesa a lectores de Dragon Ball Super que siguen la lucha contra Moro. Vegeta regresa a la Tierra con nuevos poderes y usa la separación forzosa de espíritu para debilitarlo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación empieza a los 9 años y el centro es un combate continuado contra Moro. Seven-Three guarda una sorpresa como copia de seguridad, así que la tensión viene de la pelea y de ese as oculto.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Vegeta vuelve renacido y su técnica va desarmando el poder de Moro paso a paso. Cuando el combate parece inclinarse, Seven-Three resulta ser mucho más que una copia de seguridad y reabre el peligro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Dragon Ball Super sigue después con las aventuras sin fin de Goku frente a Moro. Este volumen pone el foco en Vegeta y en su técnica para separar el espíritu y debilitar a Moro.",
+      "texto": "Dragon Ball Super nº 17 plantea nuevos retos para Goku y Vegeta en una entrega posterior de la misma serie. Dragon Ball Serie Roja nº 285 sigue a Goku y compañía en otra línea de tomos, con otro punto de entrada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788491746454",
+        "isbn-9788491745846"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "50eb4afc218519c0",
+  "fuente_hash": "f730010a2e028eb6",
   "origen": "meta-web"
 }

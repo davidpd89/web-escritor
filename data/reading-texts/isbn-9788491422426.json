@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes a partir de 14 años y grupos de lectura interesados en cuestionar los clichés de la ficción sobre las mujeres. David Salmerón plantea en 80 páginas un texto breve de Algar Editorial.",
+      "texto": "A partir de 14 años, interesa a quien se pregunta por los papeles femeninos que repiten el cine y los libros. David Salmerón traslada esa figura de la damisela que espera ayuda a situaciones de la vida real y a sus efectos cotidianos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años resulta abordable en su extensión, aunque invita a revisar violencias o tutelas normalizadas en relatos cotidianos. No depende de un golpe de terror, sino de incomodidad moral.",
+      "texto": "La edad recomendada parte de los 14 años, una franja en la que el contraste entre ficción y realidad se puede discutir con distancia. El asunto delicado es el trato hacia las mujeres y los modelos que lo condicionan, planteado como pregunta abierta.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El conflicto no nace de un rescate concreto, sino de una costumbre cultural: esperar que ellas ocupen el lugar de quien necesita salvación. Esa premisa convierte la lectura en una revisión de escenas conocidas del cine y la literatura frente a casos reales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El diario de Ana Frank comparte el formato escénico juvenil, pero cambia el testimonio histórico por una interrogación sobre los modelos de género. Respecto a Fuenteovejuna, prescinde del verso clásico para centrarse en un dilema contemporáneo.",
+      "texto": "Frente a El diario de Ana Frank, también teatro juvenil, aquí no hay una protagonista histórica ni un diario adaptado, sino una idea repetida en muchas historias. Con Fuenteovejuna comparte el formato teatral para jóvenes, aunque aquella adapta un clásico en verso y esta examina un estereotipo actual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,12 +39,9 @@
       ]
     }
   ],
-  "descartados": [
-    "encaje_documentado: empieza con una fórmula gastada («Propone una lectura»): abre con el dato propio de este libro",
-    "faltan módulos: encaje_documentado"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "086b8e797d0bd844",
-  "origen": "gemini-web"
+  "fuente_hash": "774c1fab9fb72323",
+  "origen": "meta-web"
 }

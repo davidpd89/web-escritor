@@ -1,31 +1,47 @@
 {
   "id": "isbn-9788411402170",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Boruto a partir de los 9 años que llegan al volumen 20 de su secuela de Naruto. La llegada de Ada a la Villa de la Hoja reúne a Sarada y a Sumire en su conversación de chicas.",
+      "texto": "A partir de 9 años, quien completa Boruto llega al volumen 20 de 20 de Masashi Kishimoto. Ada conversa con Sarada y Sumire mientras Kawaki siente a Momoshiki oculto en Boruto.",
+      "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de los 9 años para el cierre de la secuela de Naruto. Kawaki toma una difícil decisión y un cataclismo se produce sobre la Villa y sobre Boruto.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Ada ya vive en la Villa de la Hoja y llama a Sarada y Sumire para una conversación de chicas. En paralelo, la presencia de Momoshiki en Boruto empuja a Kawaki a actuar.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "La obra Boruto nº 13/20: Naruto Next Generations (Manga Shonen) pertenece a una etapa anterior de su secuela, mientras que la obra del volumen 20 la cierra con su cataclismo. La obra Boruto nº 09/20: Naruto Next Generations: 9 (Manga Shonen) sigue su shonen en un tomo intermedio.",
+      "texto": "Naruto nº 20/72 trae a Tsunade de vuelta como quinta Hokage en la serie original. Boruto nº 20/20 cierra en cambio la secuela, con Ada instalada en la Villa y Momoshiki dentro de Boruto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491747635",
-        "isbn-9788413410531"
+        "isbn-9788415866206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "124b303b7f48b7e6",
+  "fuente_hash": "585fa48c49d6e7a7",
   "origen": "meta-web"
 }

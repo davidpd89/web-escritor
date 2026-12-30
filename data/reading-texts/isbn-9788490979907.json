@@ -4,23 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien en 2020 buscaba respuestas sobre la COVID-19 tiene aquí un recorrido divulgativo de 128 páginas. Sonia de Miguel Fernández y Juan Carlos Ruiz de la Roja explican cómo actúa y se propaga el virus.",
+      "texto": "Quien busque entender cómo actúa el SARS-CoV-2 sin tecnicismos áridos tiene aquí un repaso claro. Sonia de Miguel Fernández y Juan Carlos Ruiz de la Roja ordenan dudas sobre contagio, pruebas diagnósticas y vacunas a partir de la experiencia de 2020.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los coronavirus ya protagonizaron dos brotes al saltar de un animal a un ser humano, antes del SARS-CoV-2. El enfoque repasa pruebas diagnósticas, vacunas, alimentos que protegen y pandemias del pasado y del futuro.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Sitúa la COVID-19 dentro de la historia de los coronavirus y las epidemias, comparando su impacto con otros brotes previos. El enfoque combina biología, salud pública y apuntes prácticos sobre alimentación y prevención.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Conocer la Meteorología explica el tiempo y el clima en un diccionario ilustrado para todo tipo de lectores. Coronavirus aplica esa misma divulgación accesible a una realidad microscópica que desestabilizó la vida diaria.",
+      "texto": "Con Bello comparte la vocación divulgativa de acercar procesos complejos a lectores no especializados, aunque abandona la estética y la evolución cósmica por la virología. Frente a Conocer la Meteorología, prescinde del formato de diccionario para seguir el hilo de una crisis sanitaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a40d316de2028e4c",
-  "origen": "meta-web"
+  "fuente_hash": "76f1c8ed8b329301",
+  "origen": "gemini-web"
 }

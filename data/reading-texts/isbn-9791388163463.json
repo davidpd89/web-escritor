@@ -4,25 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cierre de la trilogía Los secretos de la cortesana para lectores que ya conocen el recorrido de Julia en Madrid. Estefanía Ruiz reúne 336 páginas en tapa blanda por Suma de Letras. Pesa 505 g.",
+      "texto": "Los secretos de los Monteros cierra la trilogía Los secretos de la cortesana y está pensado para lectores adultos de la serie. Julia regresa a Madrid para afrontar asuntos pendientes mientras las Nereidas se enfrentan a nuevas amenazas. La resolución reúne intrigas de poder, traiciones y relaciones sentimentales.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "medidas_y_peso"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La vuelta de Julia a Madrid reabre cuentas de poder, traiciones y deseo en una corte de alta tensión. El conflicto obliga a Las Nereidas a afrontar su choque más arriesgado en 336 páginas. Publica Suma de Letras en tapa blanda.",
+      "texto": "El regreso de Julia a la corte madrileña reactiva conflictos relacionados con su pasado. Las Nereidas deben afrontar una amenaza que afecta a su posición y a sus decisiones. La novela combina el componente sensual de la trilogía con intrigas cortesanas y una resolución de los conflictos acumulados.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los secretos de las nereidas es la entrega anterior y desarrolla los acontecimientos que preceden al regreso de Julia a Madrid. Los secretos de los Monteros continúa esa historia hasta su conclusión. Ecos del pasado también pertenece a una saga extensa, aunque transcurre en el universo histórico de Outlander.",
+      "evidencias": [
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788491299431",
+        "isbn-9788466377706"
       ]
     }
   ],
@@ -30,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "693064013ab956f6",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

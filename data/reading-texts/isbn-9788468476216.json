@@ -1,30 +1,49 @@
 {
   "id": "isbn-9788468476216",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo tomo de Mark Evans interesa a los niños que quieren ver al Raimon en partidos de verdad. El portero, nieto de uno de los más fuertes de Japón, intenta tirar de unos compañeros poco dados a entrenarse.",
+      "texto": "La segunda entrega de Inazuma Eleven interesa desde los 3 años a niños que siguen las competiciones del Raimon. Mark Evans es un portero con talento, pero sus compañeros muestran poco interés por entrenar. Los primeros partidos exigentes y las técnicas especiales ponen a prueba la capacidad del equipo para competir.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Inazuma Eleven nº 02/10 se sigue como un manga deportivo de lectura continuada. Las viñetas muestran los primeros encuentros importantes del Raimon y las dificultades de Mark Evans para implicar a sus compañeros. El volumen desarrolla conflictos iniciados en la serie y prepara la evolución competitiva del equipo.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los primeros partidos competitivos del Raimon ocupan 192 páginas y están recomendados a partir de los 3 años. El manga combina encuentros de fútbol, técnicas extraordinarias y problemas de motivación colectiva. La extensión del volumen aconseja dividir la lectura en sesiones para los niños de menor edad.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inazuma Eleven nº 03/10: 3 (Manga Kodomo) lleva al Raimon a pelear por participar en el Fútbol Frontier. Este segundo tomo se queda en el arranque de los partidos de verdad, antes de esa fase clasificatoria.",
+      "texto": "Inazuma Eleven nº 02/10 continúa la presentación de Mark Evans desarrollada en Inazuma Eleven nº 01/10. El primer tomo introduce al portero y sus antecedentes familiares vinculados al fútbol. El segundo desplaza la atención hacia los partidos del Raimon y la dificultad de convertir a sus integrantes en un equipo comprometido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788468476223"
+        "isbn-9788468475783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fe3a3c044bd97ad6",
-  "origen": "meta-web"
+  "fuente_hash": "1dd0f96b3266439b",
+  "origen": "copilot-web"
 }

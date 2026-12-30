@@ -1,31 +1,50 @@
 {
   "id": "isbn-9788468471648",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Emprender la Gran Ruta Marina conviene a lectores desde los 9 años que entran en Baroque Works. Luffy y sus amigos creen estar en el buen camino hasta toparse con esa sociedad secreta de criminales.",
+      "texto": "Aficionados a One Piece desde los 9 años encuentran el choque inicial de Luffy y Zoro contra Baroque Works. El tomo marca el avance de la tripulación por La Gran Ruta Marina.",
       "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años plantea enfrentamientos directos y humor de acción sin crudeza excesiva. Sus 192 páginas en tapa blanda o Kindle cuentan con traducción de Daruma Serveis Lingüistics S.L.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "edad_recomendada"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Usa la aparición de una red criminal secreta como prueba de fuego para la confianza de la banda. La premisa funciona como bisagra de escala dentro del viaje.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 015 ya viaja hacia Alabasta con los planes de Baroque Works conocidos. Este tomo 13 presenta a esa sociedad secreta al emprender la Gran Ruta Marina, con Zoro desenvainando.",
+      "texto": "Con One Piece nº 07 (3 en 1) comparte la sombra de Baroque Works, pero aquí el encuentro ocurre en un tramo más temprano y en tomo sencillo. Frente a One Piece nº 094, muestra una escala de conflicto más contenida.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471662"
+        "isbn-9788411611831",
+        "isbn-9788491534457"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0be4ab454e596e8a",
-  "origen": "meta-web"
+  "fuente_hash": "e31165cb9a4cca84",
+  "origen": "gemini-web"
 }

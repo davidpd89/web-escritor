@@ -1,33 +1,47 @@
 {
   "id": "isbn-9788491731412",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apertura de Dragon Ball Color Piccolo para quien prefiere un villano implacable desde la primera página. La irrupción de Piccolo Daimao arrasando una ciudad entera eleva la gravedad del relato de Akira Toriyama.",
+      "texto": "A partir de 9 años, gustará a lectores de Dragon Ball que quieran el arco de Piccolo en color. Este segundo volumen de Dragon Ball Color Piccolo pone al rey de los demonios frente a la Tierra.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Se recomienda a partir de los 9 años, aunque Piccolo Daimao destruye una ciudad entera con un simple gesto. La amenaza de convertirse en gobernante absoluto marca un tono más oscuro que el humor de otros arcos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Piccolo Daimao llega dispuesto a que los humanos le rindan pleitesía y lo demuestra arrasando una ciudad. El conflicto es el de un demonio que ataca sin piedad y quiere dominar el planeta entero.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Dragon Ball Super, el foco aquí no está en nuevas alianzas cósmicas sino en el sometimiento inmediato de la Tierra ante un único tirano. Conserva el peso de los combates de Akira Toriyama y el tono de amenaza extrema.",
+      "texto": "Dragon Ball Serie Roja nº 266 continúa el shonen de Akira Toriyama mucho más adelante en la numeración. Dragon Ball Color Piccolo nº 02/04 se concentra en un solo arco, el del demonio Piccolo, en solo cuatro volúmenes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491746454",
-        "isbn-9788491746461"
+        "isbn-9788413416588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "073ce2be474c5215",
-  "origen": "gemini-web"
+  "fuente_hash": "a2bdb145a3bd4175",
+  "origen": "meta-web"
 }

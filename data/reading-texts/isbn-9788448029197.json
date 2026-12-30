@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de memorias que siguen a Michael J. Fox más allá de su cine. El actor relata en primera persona su Párkinson y la operación de un tumor benigno en la médula espinal. Su humor atraviesa los capítulos más duros.",
+      "texto": "Conviene a lectores que buscan testimonios directos sobre convivencia con la enfermedad y humor seco. Michael J. Fox repasa su paso por el Párkinson y la extirpación de un tumor benigno en la médula espinal.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La pérdida temporal de su optimismo y su recuperación ordenan estas memorias de salud. La edad, la familia y la vida con una discapacidad reciben su reflexión final. El coraje y la esperanza cierran su mirada resiliente.",
-      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Articula capítulos breves en torno a la vejez, la familia y los altibajos del ánimo tras perder su optimismo de forma temporal. La traducción de Fernando Gari Puig conserva un tono coloquial sin dramatismo impostado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Confesión recorre la personalidad y la música de Rob Halford desde el Black Country obrero. No hay mejor momento que el futuro se concentra en la salud de Fox, entre el Párkinson y su optimismo recuperado.",
+      "texto": "Con 10 lecciones en mi vida comparte la mirada retrospectiva sobre el oficio y la vida, aunque aquí el eje es la salud física. Frente a Confesión, el relato prescinde de la crónica de gira para centrarse en la consulta y el hogar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791370092962",
         "isbn-9788417645151"
       ]
     }
@@ -32,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7fd09497d546bd12",
-  "origen": "meta-web"
+  "fuente_hash": "7c15f2f69fb0a0d7",
+  "origen": "gemini-web"
 }

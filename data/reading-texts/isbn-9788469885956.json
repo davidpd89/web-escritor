@@ -1,32 +1,45 @@
 {
   "id": "isbn-9788469885956",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 13 años, para lectores juveniles sensibles a relatos de identidad y memoria. La novela de Rafael Salmerón cruza la soledad de Sakura con el testimonio de un anciano de Hiroshima.",
+      "texto": "A partir de 13 años, interesa a lectores juveniles de historias de amistad y superación con memoria histórica. Sakura sufre burlas por una deformidad en la mano en la Hiroshima actual y quiere ser dibujante de manga.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada parte de los 13 años y una línea se sitúa en Hiroshima en 1945, momentos antes de la bomba atómica. Las burlas en clase y la incomunicación familiar de Sakura pueden resultar cercanas y dolorosas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Ichiro y Masuji juegan en las calles de Hiroshima en 1945 mientras Sakura, en la ciudad actual, apenas ve a su padre. El pequeño Tetsuo y un anciano superviviente del bombardeo cruzan su vida y guardan un gran secreto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Los buscadores 2. La espada de las serpientes, que apuesta por la aventura fantástica en serie, aquí manda el drama íntimo. Con La edad de oro comparte el público joven, pero cambia la miscelánea decimonónica por un duelo de memoria.",
+      "texto": "La cometa de Noah se sitúa en septiembre de 1939, cuando los nazis invaden Polonia, en otra historia juvenil de guerra. La rama seca del cerezo une 1945 con la Hiroshima de Sakura y sus burlas en el instituto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414363874",
-        "isbn-9788411264198"
+        "isbn-9788419102089"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "de47f229ef867986",
-  "origen": "gemini-web"
+  "fuente_hash": "8aeb05ff4bcbe70c",
+  "origen": "meta-web"
 }

@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788408155867",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee a John le Carré tiene sus primeras memorias y los episodios de espionaje sobre los que siempre calló. Su servicio en la Inteligencia Británica durante la Guerra Fría abre la segunda mitad del siglo XX.",
+      "texto": "Volar en círculos interesa a lectores que quieren conocer las experiencias reales de John le Carré detrás de sus novelas de espionaje. El escritor recuerda su trabajo para la Inteligencia Británica, sus viajes y sus encuentros con figuras políticas y culturales. Las memorias relacionan su trayectoria personal con acontecimientos internacionales de la segunda mitad del siglo XX.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La Guerra Fría, el espionaje y los conflictos internacionales aparecen a través de experiencias vividas por John le Carré. Sus recuerdos incluyen encuentros con Yasir Arafat, Andréi Sájarov y antiguos responsables del KGB, además de viajes a Beirut y Ruanda. El autor combina observaciones políticas con episodios personales y reflexiones sobre la creación literaria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El jardinero fiel es novela suya cuya protagonista se inspiró en una cooperante que aquí se describe en persona. El hombre más buscado vuelve al terrorismo y las libertades en ficción, sin memorias de su padre.",
+      "texto": "El hombre más buscado también examina el espionaje, el terrorismo y los conflictos entre seguridad y libertades. Volar en círculos permite conocer experiencias reales de John le Carré relacionadas con esos asuntos, desde su trabajo en inteligencia hasta sus viajes por zonas de conflicto. La diferencia está entre la construcción de una intriga ficticia y el testimonio autobiográfico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788401341922",
-        "isbn-9788422687917"
+        "isbn-9788401341922"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "acef23563bdd97b5",
-  "origen": "meta-web"
+  "fuente_hash": "7a12aa38577ccdd7",
+  "origen": "copilot-web"
 }

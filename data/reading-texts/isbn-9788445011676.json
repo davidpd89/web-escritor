@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, Warhammer Indomitus interesa a lectores de ciencia ficción militar con batallas y decisiones extremas. Los Ultramarines de la Venganza de Ithraca descubren una tecnología necrón capaz de absorber almas. Su misión plantea elegir entre destruir una fortaleza enemiga o advertir a Roboute Guilliman de una amenaza mayor.",
+      "texto": "Puerta de entrada a la nueva edición del juego para quienes buscan campañas de asalto y dilemas de mando. Gav Thorpe sigue a los Ultramarines de la Venganza de Ithraca, traducido por Patricia Nunes Martínez.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "traduccion"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 14 años, la novela presenta una guerra prolongada, esclavitud masiva y una tecnología capaz de absorber almas. Los Ultramarines afrontan combates y decisiones que pueden condenar a poblaciones enteras. El tono militar y las amenazas de destrucción sitúan la violencia y el sacrificio entre sus contenidos principales.",
+      "texto": "A partir de los 14 años, encaja con lectores cómodos ante esclavitud masiva, combates de desgaste y sacrificios sectoriales. La oscuridad del entorno se apoya en la retórica de cruzada imperial.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,19 +21,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La Flota de Cruzada Quintus llega a un planeta devastado donde los necrones utilizan una tecnología que consume las almas de sus habitantes. Los Ultramarines deben decidir si atacan una posición enemiga o se retiran para comunicar el peligro del Reino Silente. El conflicto enfrenta el deber inmediato de rescatar vidas con una amenaza estratégica mayor.",
+      "texto": "Atrapados en un mundo arrasado por maquinaria necrón, los marines de la Flota de Cruzada Quintus deben elegir entre cargar o huir para alertar a Guilliman. El conflicto opone el deber local a la supervivencia del sector.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Hora del Lobo comparte con Warhammer Indomitus el escenario de la Cruzada Indomitus y la lucha por preservar los mundos humanos, pero introduce una amenaza orka que pone en peligro las conquistas anteriores. Warhammer Krieg también desarrolla conflictos militares dentro del mismo universo, aunque se centra en los Korps de la muerte.",
+      "texto": "Con Warhammer Amanecer de fuego nº 03 La Hora del Lobo comparte la escala de cruzada de Thorpe, pero aquí el peso recae en una operación de contención necrón. Frente a Warhammer Krieg, cambia la guerra de trincheras por una disyuntiva de flota.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788445015131",
         "isbn-9788445017050"
       ]
     }
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2a4536e9ecbc91b6",
-  "origen": "copilot-web"
+  "fuente_hash": "b5544950dc55f232",
+  "origen": "gemini-web"
 }

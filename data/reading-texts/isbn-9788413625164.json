@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788413625164",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Versión en prosa para lectores actuales que prefieren la Ilíada sin verso. Óscar Martínez García firma la primera traducción al castellano del siglo XXI, presentada como límpida y rigurosa.",
+      "texto": "La cólera de Aquiles contra Agamenón interesa a lectores que quieren entrar en la Ilíada en prosa castellana actual. Óscar Martínez García firma la primera versión al castellano del siglo XXI, en 768 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion"
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un corto periodo de la guerra de Troya concentra la expedición para recuperar a Helena y el choque entre Aquiles y Agamenón. El aliento épico se sostiene en personajes cuyas pasiones siguen reconociéndose en lectores de cualquier época.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Ilíada & Odisea reúne los dos poemas fundacionales en edición limitada con cantos decorados. Este volumen se concentra solo en Troya y en la disputa entre Aquiles y Agamenón, en prosa nueva.",
+      "texto": "Estuche Ilíada & Odisea reúne los dos textos fundacionales en una edición limitada con cantos decorados. Esta Ilíada se centra en un solo poema y en la versión en prosa de Óscar Martínez García para el lector actual.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788491050452"
+        "isbn-9788408322610"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd8c124bd87209a8",
+  "fuente_hash": "5628e35cd15930b3",
   "origen": "meta-web"
 }

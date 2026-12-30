@@ -1,19 +1,28 @@
 {
   "id": "isbn-9788418072390",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de sus tests sobre instalaciones de gas, estas 350 páginas orientan a los técnicos que preparan sus acreditaciones o inspecciones. Javier Gejo García y Sergio Gallego García reúnen su práctica normativa en un solo tomo.",
+      "texto": "El cuaderno de tests sobre instalaciones de gas está pensado para los técnicos y operarios que preparan sus inspecciones o certificaciones. Javier Gejo García y Sergio Gallego García centran el repaso en los reglamentos, las ITC-ICGs y las normas UNE. La Editorial Letras de Autor publica sus 350 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Ejercicios tipo test y soluciones comentadas acompañan un acceso de descarga a un audiolibro para repaso digital. Sirve para comprobar el cumplimiento normativo en mantenimiento industrial. Su volumen en tapa blanda ordena el primer bloque de gas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La normativa en el mantenimiento industrial: Instalaciones de gas. Volumen II comparte el temario base de gas, pero sienta el primer escalón de pruebas. Frente a La Normativa en el Mantenimiento Industrial: Sector Aeroespacial, sustituye la aeronáutica por el gas.",
+      "texto": "La normativa en el mantenimiento industrial: Instalaciones de gas. Volumen II prolonga el entrenamiento de tests sobre el mismo reglamento, mientras La Normativa en el Mantenimiento Industrial: Sector Aeroespacial cambia el campo técnico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "81fde626435940af",
+  "fuente_hash": "358e37fde78d2c8f",
   "origen": "gemini-web"
 }

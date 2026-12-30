@@ -3,17 +3,26 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 64 páginas en tapa dura aguantan bien el manoseo diario de quien empieza a reconocer formas y sonidos. La brevedad de cada pieza facilita detenerse en un cuento corto sin saturar la atención.",
+      "modulo": "para_quien",
+      "texto": "De 2 a 4 años, las letras se convierten en personajes de diez cuentos pensados para escuchar y compartir. Carmen Gil y Ester Llorens i Artiola utilizan situaciones imaginarias y juegos verbales para despertar la curiosidad por el alfabeto. Las historias relacionan las formas de las letras con objetos y personajes reconocibles.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los 2 a 4 años son la franja recomendada para estos diez relatos sobre las letras. Sus 64 páginas permiten repartir la lectura en sesiones breves, con historias como la de la letra e y la montaña de la bruja. El formato de cuentos favorece el contacto temprano con los sonidos y las formas del lenguaje.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conecta con Las cosas del aire por el gusto por las imágenes sensoriales y el humor suave de Carmen Gil. Se separa de Érase tres veces porque aquí el eje es inventar peripecias con las letras y no adaptar cuentos tradicionales.",
+      "texto": "Érase tres veces también utiliza cuentos para acercar a los niños a la lectura, pero presenta relatos tradicionales en distintos tipos de letra. De la A a la Z convierte el propio alfabeto en protagonista de las historias. Las cosas del aire comparte el juego imaginativo con palabras y objetos cotidianos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -23,12 +32,9 @@
       ]
     }
   ],
-  "descartados": [
-    "para_quien: no dice a qué lector se lo recomiendas: nómbralo en la primera frase y no cuentes la trama",
-    "faltan módulos: para_quien"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f433f3d631f21e11",
-  "origen": "gemini-web"
+  "fuente_hash": "f8182a08b21494ab",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para los niños desde los 7 años que reciben una guía de salud contada por Mortadelo, Filemón y la T.I.A. El ejercicio, el culto al cuerpo, la alimentación sana y las dietas, antes desconocidos para ellos, se vuelven sus peores pesadillas.",
+      "texto": "Desde los 7 años, puede interesar a lectores que quieran acercarse a cuestiones de salud mediante el humor de Mortadelo y Filemón. Los personajes de la T.I.A. abordan el ejercicio, las dietas y el cuidado del cuerpo desde su habitual incompetencia. El resultado es una parodia de las guías para ponerse en forma, no un tratado médico.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,29 +12,31 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 144 páginas en tapa dura amplían el álbum habitual para su edad desde los 7 años. La guía repasa temas de salud sin una misión única que seguir.",
+      "texto": "La guía está recomendada a partir de 7 años y se publica en tapa dura, con 144 páginas. Pertenece a la serie de guías de Mortadelo y Filemón, diferenciada de sus álbumes de aventuras. Su contenido gira alrededor de los hábitos saludables, presentados mediante las reacciones cómicas de los miembros de la T.I.A.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mortadelo y Filemón. El siglo XX, ¡qué progreso! los manda por error a principios del siglo XX con Ofelia y Bacterio. Su Guía para estar en forma los deja en la T.I.A. hablando de las dietas, del ejercicio y de la alimentación sana.",
+      "texto": "El gran libro de Mortadelo y Filemón también se centra en estos personajes, pero se presenta como un volumen conmemorativo de su sexagésimo aniversario. Mortadelo y Filemón. Drones matones pertenece a Magos del Humor y responde al formato de aventura, mientras esta guía utiliza la salud como asunto central de su parodia.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788402427380"
+        "isbn-9788402423580",
+        "isbn-9788402430991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ab8920cf78ec76d4",
-  "origen": "meta-web"
+  "fuente_hash": "8593e1f126770e27",
+  "origen": "copilot-web"
 }

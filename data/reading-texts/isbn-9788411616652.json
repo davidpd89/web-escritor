@@ -1,24 +1,33 @@
 {
   "id": "isbn-9788411616652",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuarto tomo de 13 sirve a los lectores que acompañan a los Devil Bats en su entrenamiento en Estados Unidos. A Sena le toca correr dando patadas a una piedra para mejorar su punto débil.",
+      "texto": "A partir de 9 años, los Devil Bats interesan a quien sigue manga deportivo de fútbol americano. En este cuarto volumen continúan su entrenamiento en Estados Unidos y Sena corre pateando una piedra.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 576 páginas y recomendación desde los 9 años, es un tomo recopilatorio grueso de Eyeshield 21. La exigencia física del entrenamiento marca el ritmo, sin cambiar de deporte ni de equipo.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eyeshield 21 nº 01/13 presenta a Sena y su velocidad al empezar la secundaria. Eyeshield 21 nº 03/13 pone en riesgo el partido contra los Aliens; aquí el esfuerzo es entrenar en Estados Unidos.",
+      "texto": "Eyeshield 21 nº 03/13 precede a este tramo del entrenamiento de los Devil Bats. El cuarto volumen mantiene el fútbol americano, pero desplaza el esfuerzo a Estados Unidos y al punto débil de Sena.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411611374",
         "isbn-9788411613293"
       ]
     }
@@ -26,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7dbcc84f4d11d411",
+  "fuente_hash": "64b52217871bded7",
   "origen": "meta-web"
 }

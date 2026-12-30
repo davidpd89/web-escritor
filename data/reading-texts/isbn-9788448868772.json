@@ -4,34 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De los 4 a los 8 años, para quien ya conoce a Estofado, a Lobo y a Tortilla de la saga de La ovejita que vino a cenar. Durante su paseo escuchan a lo lejos una canción preciosa y siguen su melodía hasta un claro repleto de árboles con forma de animales, sin saber quién es su talentoso cantante.",
+      "texto": "De 4 a 8 años, resulta apropiado para pequeños lectores que ya conocen a Estofado, Lobo y Tortilla. En traducción de Vanesa Pérez-Sauquillo, el paseo se desvía tras oír un canto entre árboles con forma de animales.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "El paseo de Estofado, Lobo y Tortilla hasta el claro de los árboles animales se cuenta en 32 páginas en tapa dura, para las niñas y los niños de 4 a 8 años. Joëlle Dreidemy ilustra esta nueva historia del universo de La ovejita que vino a cenar, en la traducción de Vanesa Pérez-Sauquillo.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "otros_papeles",
-        "saga_amazon",
         "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "De 4 a 8 años, ofrece 32 páginas ilustradas por Joëlle Dreidemy con traducción de Vanesa Pérez-Sauquillo, en tapa dura y en Kindle. Forma parte de La ovejita que vino a cenar y sigue el paseo de Estofado, Lobo y Tortilla hasta un claro con árboles animales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "otros_papeles",
+        "traduccion",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El cangrejo que vino a cenar llevaba a Estofado, Lobo y Tortilla a una cabaña junto al mar. La elefanta que vino a cenar se queda en el bosque, siguiendo una melodía hasta un cantante sorprendente.",
+      "texto": "Mantiene el reparto y el juego de apariencias de El armadillo que vino a cenar, aunque aquí el hallazgo parte de una melodía en el claro. A diferencia de El cangrejo que vino a cenar, no sitúa la peripecia en una cabaña costera.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788448865962",
         "isbn-9788448873028"
       ]
     }
@@ -39,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8918c47d3ee874fc",
-  "origen": "meta-web"
+  "fuente_hash": "942cbd6c80d23174",
+  "origen": "gemini-web"
 }

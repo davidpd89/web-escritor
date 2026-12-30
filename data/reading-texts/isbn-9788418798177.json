@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los niños de 9 a 12 años que empiezan una serie larga de misterios y aventuras. Es el primer episodio de Ulysses Moore, de un total de dieciséis. Los gemelos Jason y Julia llegan a Villa Argo.",
+      "texto": "Entre los 9 y los 12 años, encaja con lectores que disfrutan descifrando pistas y explorando lugares misteriosos. Es el comienzo de Ulysses Moore y presenta una investigación protagonizada por dos hermanos que encuentran un mensaje cifrado en su nueva casa.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -13,28 +13,31 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La franja de 9 a 12 años encaja con sus 224 páginas en tapa blanda para jóvenes lectores. El mayordomo Néstor les prohíbe usar una de las puertas de la casa junto al acantilado. Un paquete con mensaje en clave espera descifrado.",
+      "texto": "Sus 224 páginas corresponden al primer volumen de una colección de dieciséis entregas, recomendada entre los 9 y los 12 años. La investigación de los secretos de Villa Argo ofrece un punto de partida para quienes desean comenzar una serie extensa de aventuras.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
+        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Tienda de los Mapas Olvidados prosigue con Jason, Julia y Rick ya en el antiguo Egipto. La Puerta del Tiempo se queda en Villa Argo y en el descubrimiento de su secreto.",
+      "texto": "La Casa de los Espejos continúa las aventuras de los gemelos y sus compañeros en la tercera entrega de Ulysses Moore. La Puerta del Tiempo permite conocer el origen de sus investigaciones, por lo que corresponde leerla antes de avanzar hacia los descubrimientos posteriores.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418798184"
+        "isbn-9788484417934"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3b5c7b71b3034c35",
-  "origen": "meta-web"
+  "fuente_hash": "e9e997cbb4473678",
+  "origen": "chatgpt-web"
 }

@@ -1,88 +1,128 @@
 {
-  "biografia": "Nacido en Ámsterdam en 1632 en el seno de una familia judía sefardí procedente de la península ibérica, Benedictus de Spinoza recibió educación religiosa y rabínica antes de acercarse a la filosofía moderna y al pensamiento de Descartes. En 1656 fue objeto de un cherem o excomunión por parte de la comunidad judía de Ámsterdam, ruptura asociada a posturas que cuestionaban la inmortalidad individual del alma y una concepción personal y trascendente de Dios.\n\nTras abandonar la ciudad, vivió en localidades de las Provincias Unidas como Rijnsburg, Voorburg y La Haya, manteniéndose con discreción mediante el pulido de lentes para instrumentos ópticos. La exposición prolongada al polvo de vidrio se asocia tradicionalmente al deterioro pulmonar que aceleró su muerte en 1677, a los cuarenta y cuatro años.\n\nEn vida publicó de forma anónima el Tratado teológico-político en 1670, obra que suscitó prohibiciones y réplicas por su lectura histórico-crítica de las Escrituras. Sus amigos reunieron y publicaron póstumamente en 1677 la Ética, el Tratado político, el Tratado de la reforma del entendimiento y su correspondencia, textos que influyeron en el pensamiento moderno y contemporáneo.",
-  "faq": [
-    {
-      "pregunta": "¿Cuál es la nacionalidad de Benedictus de Spinoza?",
-      "respuesta": "Fue un filósofo neerlandés nacido en Ámsterdam en 1632, hijo de comerciantes judíos sefardíes."
-    },
-    {
-      "pregunta": "¿Cuál es el libro más famoso de Spinoza?",
-      "respuesta": "Su obra más célebre es la Ética, publicada póstumamente en 1677 y redactada según un orden geométrico."
-    },
-    {
-      "pregunta": "¿Por qué se le conoce también como Baruch Spinoza?",
-      "respuesta": "Baruch era su nombre de pila en la comunidad judía de Ámsterdam, mientras que Benedictus es su equivalente latino, empleado en ediciones y estudios filosóficos."
-    },
-    {
-      "pregunta": "¿Tiene sagas o un orden obligatorio de lectura?",
-      "respuesta": "No tiene sagas; sus escritos funcionan como tratados independientes, aunque la Ética sintetiza las bases metafísicas de su obra."
-    }
-  ],
-  "fecha_revision": "2026-12-29",
-  "fuentes": [
-    {
-      "titulo": "Baruch Spinoza - Wikipedia en español",
-      "url": "https://es.wikipedia.org/wiki/Baruch_Spinoza"
-    },
-    {
-      "titulo": "Spinoza - Wikipedia en inglés",
-      "url": "https://en.wikipedia.org/wiki/Baruch_Spinoza"
-    }
-  ],
+  "slug": "baruch-spinoza",
   "identificado": true,
-  "intro": "Benedictus de Spinoza, conocido como Baruch Spinoza, fue un filósofo neerlandés de origen sefardí, una de las figuras centrales del racionalismo del siglo XVII. Escribió tratados de metafísica, ética, teología y teoría política, y se le conoce por su panteísmo, por la excomunión que sufrió en su comunidad y por la Ética, en la que articuló su sistema mediante un método geométrico de definiciones, axiomas y teoremas.",
+  "intro": "Baruch Spinoza (1632-1677) fue un filósofo neerlandés de ascendencia sefardí y uno de los representantes del racionalismo del siglo XVII. Su pensamiento aborda la naturaleza de Dios, la libertad humana, las emociones y la relación entre la mente y el cuerpo. Su obra más conocida, Ética, desarrolla un sistema filosófico mediante definiciones, axiomas y proposiciones, siguiendo un método inspirado en la geometría.",
+  "biografia": "Baruch Spinoza nació el 24 de noviembre de 1632 en Ámsterdam, en una familia judía de procedencia portuguesa. Recibió una educación vinculada a la tradición religiosa hebrea y amplió su formación mediante el estudio del latín y la filosofía cartesiana. En 1656 fue expulsado de la comunidad judía de Ámsterdam. Ejerció el comercio durante su juventud y posteriormente se dedicó al tallado y pulido de lentes para instrumentos ópticos.\n\nEn Rijnsburg y Voorburg desarrolló los fundamentos de su sistema filosófico. Publicó Principios de filosofía de Descartes en 1663 y, siete años después, el Tratado teológico-político, cuya aparición anónima suscitó controversias religiosas y políticas. Defendió la libertad de pensamiento y cuestionó la interpretación sobrenatural de los textos bíblicos. Su concepción de la realidad identifica a Dios con la naturaleza y explica los acontecimientos mediante relaciones necesarias de causalidad.\n\nSe estableció finalmente en La Haya, donde murió el 21 de febrero de 1677. Sus allegados publicaron ese mismo año varios manuscritos inéditos, entre ellos la Ética y el inconcluso Tratado político. Su pensamiento ocupa un lugar central en la historia del racionalismo moderno y en los debates filosóficos sobre el determinismo, la religión y la autonomía humana.",
+  "por_donde_empezar": [
+    {
+      "titulo": "Ética: demostrada según el orden geométrico",
+      "motivo": "Reúne los fundamentos de su pensamiento sobre Dios, la naturaleza, las pasiones y la libertad. Conviene leerla despacio y respetar el orden de sus cinco partes, pues cada una se apoya en conceptos desarrollados anteriormente."
+    },
+    {
+      "titulo": "Tratado de la reforma del entendimiento. Principios de filosofía de Descartes. Pensamientos metafísicos",
+      "motivo": "Permite conocer su método de razonamiento y su relación con la filosofía cartesiana antes de abordar la Ética. El volumen reúne tres escritos de su primera etapa filosófica."
+    },
+    {
+      "titulo": "Tratado teológico-político",
+      "motivo": "Una entrada a su pensamiento desde la filosofía política, la interpretación de las Escrituras y la defensa de la libertad de pensamiento."
+    }
+  ],
   "obras": [
     {
+      "titulo": "Pensamientos metafísicos",
       "anio": 1663,
+      "titulo_original": "Cogitata metaphysica"
+    },
+    {
       "titulo": "Principios de filosofía de Descartes",
+      "anio": 1663,
       "titulo_original": "Renati Des Cartes Principiorum Philosophiae"
     },
     {
-      "anio": 1670,
       "titulo": "Tratado teológico-político",
-      "titulo_original": "Tractatus Theologico-Politicus"
+      "anio": 1670,
+      "titulo_original": "Tractatus theologico-politicus"
     },
     {
+      "titulo": "Compendio de gramática de la lengua hebrea",
       "anio": 1677,
-      "titulo": "Ética",
-      "titulo_original": "Ethica, ordine geometrico demonstrata"
+      "titulo_original": "Compendium grammatices linguae Hebraeae"
     },
     {
+      "titulo": "Correspondencia",
       "anio": 1677,
+      "titulo_original": "Epistulae"
+    },
+    {
+      "titulo": "Ética: demostrada según el orden geométrico",
+      "anio": 1677,
+      "titulo_original": "Ethica ordine geometrico demonstrata"
+    },
+    {
       "titulo": "Tratado de la reforma del entendimiento",
-      "titulo_original": "Tractatus de Intellectus Emendatione"
-    },
-    {
       "anio": 1677,
+      "titulo_original": "Tractatus de intellectus emendatione"
+    },
+    {
       "titulo": "Tratado político",
-      "titulo_original": "Tractatus Politicus"
-    }
-  ],
-  "origen": "gemini-web",
-  "parecidos": [
-    {
-      "motivo": "Comparten el marco del siglo XVII, el diálogo crítico con el cartesianismo y el debate teológico-filosófico.",
-      "nombre": "Antoine Arnauld"
+      "anio": 1677,
+      "titulo_original": "Tractatus politicus"
     },
     {
-      "motivo": "Coinciden en la construcción de sistemas amplios sobre sustancia, causalidad, alma y ética.",
-      "nombre": "Aristotle"
-    },
-    {
-      "motivo": "Se acercan por la ambición sistemática de la metafísica y la reflexión rigurosa sobre el ser y la verdad.",
-      "nombre": "Alain Badiou"
-    }
-  ],
-  "por_donde_empezar": [
-    {
-      "motivo": "Es su obra más conocida y la culminación de su sistema filosófico, donde expone su visión de Dios, la naturaleza, la mente y los afectos. Aunque su estructura geométrica exige lectura pausada, permite entender el núcleo de su pensamiento desde el principio.",
-      "titulo": "Ética"
-    },
-    {
-      "motivo": "Resulta más accesible en su prosa que la Ética y ofrece una puerta directa a su crítica bíblica, la defensa de la libertad de expresión y la separación entre religión y Estado.",
-      "titulo": "Tratado teológico-político"
+      "titulo": "Tratado breve sobre Dios, el hombre y su felicidad",
+      "anio": 1862,
+      "titulo_original": "Korte Verhandeling van God, den Mensch en deszelfs Welstand"
     }
   ],
   "sagas": [],
-  "slug": "baruch-spinoza"
+  "parecidos": [
+    {
+      "nombre": "Alain De Botton",
+      "motivo": "Comparte el interés por aplicar la reflexión filosófica a las emociones, la felicidad y las dificultades de la existencia humana."
+    },
+    {
+      "nombre": "Agustín Serrano de Haro",
+      "motivo": "Aborda cuestiones relacionadas con la experiencia corporal, la conciencia y la dimensión afectiva de la existencia desde una tradición filosófica diferente."
+    }
+  ],
+  "faq": [
+    {
+      "pregunta": "¿Cuál es el libro más conocido de Baruch Spinoza?",
+      "respuesta": "Ética: demostrada según el orden geométrico, publicada póstumamente en 1677. Expone su concepción de la realidad, el conocimiento, las emociones y la libertad humana en cinco partes."
+    },
+    {
+      "pregunta": "¿En qué orden conviene leer los libros de Spinoza?",
+      "respuesta": "Un recorrido posible comienza con el Tratado de la reforma del entendimiento, continúa con la Ética y termina con el Tratado teológico-político y el Tratado político. Sus obras no forman una serie de lectura obligatoria."
+    },
+    {
+      "pregunta": "¿Qué significa Dios para Spinoza?",
+      "respuesta": "Dios es la sustancia única e infinita de la que forma parte cuanto existe. Spinoza rechaza la concepción de una divinidad personal situada fuera de la naturaleza que interviene voluntariamente en los acontecimientos."
+    },
+    {
+      "pregunta": "¿Por qué fue excomulgado Spinoza?",
+      "respuesta": "La comunidad judía de Ámsterdam decretó su expulsión en 1656. Aunque las razones concretas no quedaron detalladas en el decreto, sus posiciones filosóficas posteriores cuestionan doctrinas religiosas como la inmortalidad personal del alma."
+    },
+    {
+      "pregunta": "¿Ética y Ética demostrada según el orden geométrico son el mismo libro?",
+      "respuesta": "Sí. Ambos títulos corresponden a la obra latina Ethica ordine geometrico demonstrata, publicada en 1677. Las diferencias entre ediciones españolas pueden encontrarse en la traducción, las notas y los estudios introductorios."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Stanford Encyclopedia of Philosophy - Baruch Spinoza",
+      "url": "https://plato.stanford.edu/entries/spinoza/"
+    },
+    {
+      "titulo": "Cambridge University Press - Spinoza's life and works",
+      "url": "https://www.cambridge.org/core/books/abs/cambridge-companion-to-spinoza/spinozas-life-and-works/D11CCCBEBEED9E42338D3DB98A2B7662"
+    },
+    {
+      "titulo": "Alianza Editorial - Ética",
+      "url": "https://www.alianzaeditorial.es/libro/filosofia/etica-spinoza-9791370092870/"
+    },
+    {
+      "titulo": "Alianza Editorial - Tratado de la reforma del entendimiento. Principios de filosofía de Descartes. Pensamientos metafísicos",
+      "url": "https://www.alianzaeditorial.es/libro/filosofia/tratado-de-la-reforma-del-entendimiento-principios-de-filosofia-de-descartes-pensamientos-metafisicos-spinoza-9788420683560/"
+    },
+    {
+      "titulo": "Alianza Editorial - Tratado teológico-político",
+      "url": "https://www.alianzaeditorial.es/libro/filosofia/tratado-teologico-politico-spinoza-9788420693279/"
+    },
+    {
+      "titulo": "Alianza Editorial - Tratado político",
+      "url": "https://www.alianzaeditorial.es/libro/filosofia/tratado-politico-spinoza-9788420676128/"
+    }
+  ],
+  "fecha_revision": "2026-12-30",
+  "origen": "chatgpt-web-instant"
 }

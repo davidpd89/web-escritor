@@ -1,37 +1,31 @@
 {
   "id": "isbn-9788430530120",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 4 años, Blancanieves se recomienda a pequeños lectores que comienzan a relacionar imágenes y palabras. El cuento utiliza una letra adaptada y pictogramas para facilitar la participación durante la narración. Las ilustraciones acompañan una versión pensada para las primeras experiencias de lectura.",
+      "texto": "A partir de los 4 años, Blancanieves permite participar en la lectura antes de dominar completamente las palabras escritas. Los pictogramas incorporados al cuento ayudan a reconocer elementos de la narración y a intervenir activamente mientras se sigue la historia.",
       "evidencias": [
+        "titulo",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 4 años, Blancanieves permite acercarse al cuento tradicional mediante una lectura acompañada de imágenes. Sus 32 páginas combinan letras preparadas para principiantes con pictogramas que facilitan la participación infantil. La historia se presenta como una primera experiencia de lectura compartida, con apoyo visual para reconocer palabras.",
+      "modulo": "edad_y_formato",
+      "texto": "La tipografía adaptada a quienes empiezan a leer facilita el reconocimiento de las palabras del cuento. Las ilustraciones y la extensión de 32 páginas permiten alternar la lectura acompañada con pequeños intentos de lectura autónoma durante el aprendizaje inicial.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Blancanieves se presenta como un cuento tradicional adaptado para quienes todavía están aprendiendo a leer. Los pictogramas permiten intervenir en la narración al reconocer imágenes que acompañan las palabras. La propuesta combina el seguimiento de una historia conocida con la práctica inicial de la lectura.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patito Feo y Los tres cerditos comparten con Blancanieves el formato de cuento clásico adaptado mediante ilustraciones y pictogramas. Los tres permiten participar en la lectura antes de dominarla por completo. La diferencia principal está en la historia tradicional que presenta cada volumen, mientras los recursos de iniciación son semejantes.",
+      "texto": "Patito Feo y Los tres cerditos utilizan el mismo sistema de apoyo visual para facilitar la participación de los pequeños lectores. Los tres cuentos permiten practicar el reconocimiento de palabras e imágenes mediante historias tradicionales diferentes, sin cambiar el método de aprendizaje.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788430530144"
@@ -41,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "09fb8f400c74149a",
-  "origen": "copilot-web"
+  "fuente_hash": "807aaca3ca89f155",
+  "origen": "chatgpt-web"
 }

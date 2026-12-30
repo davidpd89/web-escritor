@@ -1,30 +1,50 @@
 {
   "id": "isbn-9788468471990",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thriller Bark y sus sombras robadas convienen a lectores de la serie desde los 9 años. La banda debe recuperarlas antes del amanecer frente a un ejército de zombis, los cuatro siniestros y Oz.",
+      "texto": "Lectores de One Piece desde los 9 años tienen aquí un asalto nocturno en Thriller Bark contra Moria. La banda debe recuperar sus sombras antes del amanecer frente a Oz.",
       "evidencias": [
         "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años introduce una estética de terror ligero —con zombis y monstruos gigantes— resuelta en clave de aventura. El tomo reúne 192 páginas en tapa blanda o Kindle con la traducción de Daruma Serveis Lingüistics S.L.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye la urgencia de un reloj solar mientras el cuerpo de un gigante opera con la sombra de Luffy. El conflicto privilegia la coordinación del grupo sobre la exploración.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 047 roba la sombra a Brook y lanza zombis contra Nami, Chopper y Usuff. Aquí la amenaza crece con un ejército de zombis, los cuatro siniestros y Oz, el monstruo gigante que alberga la sombra de Luffy, mientras el plazo para recuperarlas vence al amanecer.",
+      "texto": "Frente a One Piece nº 07 (3 en 1), cambia la intriga política de reinos por un asedio gótico en una sola isla. Con One Piece nº 10 (3 en 1) comparte el ritmo de batalla coral, pero se presenta en tomo individual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471983"
+        "isbn-9788411611831",
+        "isbn-9788411613460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f82466562328a40",
-  "origen": "meta-web"
+  "fuente_hash": "d5a3425abe8e4694",
+  "origen": "gemini-web"
 }

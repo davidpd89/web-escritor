@@ -3,29 +3,36 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Spinoza presenta sus ideas filosóficas mediante una secuencia de conceptos y demostraciones. La organización en axiomas, postulados, proposiciones y escolios permite seguir la construcción de su sistema. El contenido examina la realidad, la divinidad y el lugar del ser humano en la naturaleza.",
+      "modulo": "para_quien",
+      "texto": "Clásico exigente para los lectores dispuestos a seguir una arquitectura deductiva: Baruch Spinoza articula su sistema sobre Dios, el universo y el hombre desde 1677. Conviene a quien acepta definiciones, axiomas y escolios como vía de argumentación.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El tratado encadena proposiciones y demostraciones con rigor matemático para sostener una ética sin fisuras. Su enfoque prioriza la coherencia interna de todo el edificio conceptual sobre el ensayo fragmentario.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ética y Ética: demostrada según el orden geométrico presentan el mismo tratado de Spinoza, por lo que su contenido filosófico coincide. Ambas permiten estudiar la relación entre Dios, naturaleza y condición humana mediante demostraciones organizadas geométricamente; la diferencia corresponde a la edición elegida.",
+      "texto": "Con Tratado de la reforma del entendimiento comparte el taller conceptual del autor, pero este volumen ofrece el sistema completo y maduro. Frente a La Biblia de los filósofos, prescinde del comentario exegético coral para imponer una sola voz demostrativa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370092870"
+        "isbn-9788420683560",
+        "isbn-9789689777120"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9ed497c3969d802e",
-  "origen": "copilot-web"
+  "fuente_hash": "dcd6ff6808fc8a7e",
+  "origen": "gemini-web"
 }

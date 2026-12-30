@@ -1,37 +1,44 @@
 {
   "id": "isbn-9788498295290",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nueve montañeros muertos en febrero de 1959 en los Urales atraen a quien sigue misterios con documentos. Donnie Eichar reconstruye la huida de la tienda sin calzado ni ropa adecuada.",
+      "texto": "El caso del paso Diatlov interesa a lectores de investigaciones históricas sobre sucesos sin una explicación sencilla. Donnie Eichar reconstruye la muerte de nueve montañeros en los Urales en 1959 mediante testimonios, diarios, fotografías y documentos oficiales, además de su propia investigación.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Rosa Fernández-Arroyo traduce una investigación con diarios y fotografías de los protagonistas reproducidos aquí. Se suman registros oficiales raramente consultados y docenas de entrevistas realizadas por el autor.",
+      "texto": "Los documentos de los excursionistas forman parte del contenido de Dead Mountain: incluye diarios y fotografías, varios de ellos traducidos y reproducidos. La versión española cuenta con traducción de Rosa Fernández-Arroyo y conserva el enfoque documental que permite seguir la investigación junto a los testimonios originales.",
       "evidencias": [
-        "traduccion",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La muerte de nueve jóvenes en febrero de 1959 se examina a partir de indicios como los cortes en la tienda, las lesiones y las mediciones de radiación. Donnie Eichar relaciona esos datos con entrevistas y archivos para reconstruir el contexto soviético y formular una interpretación de los hechos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Montañismo y trekking enseña material y vestimenta para salir a la montaña. Dead Mountain usa ese saber al revés, para preguntar por lesiones inexplicables y radiación en las prendas.",
+      "texto": "Consolas de Videojuegos 2.0 comparte el interés por reconstruir un pasado mediante materiales visuales, aunque se ocupa de la evolución tecnológica de las consolas. Dead Mountain utiliza fotografías, diarios y testimonios para investigar una tragedia del montañismo, con una estructura centrada en el esclarecimiento de los hechos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498297294"
+        "isbn-9788418425103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "875d85f3e92a7889",
-  "origen": "meta-web"
+  "fuente_hash": "75a5e65298ce7d23",
+  "origen": "copilot-web"
 }

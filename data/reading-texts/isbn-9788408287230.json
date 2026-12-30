@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dirigido desde 16 años a lectores de romance LGTBI+ con aire de drama coreano y enredo laboral. Jokin se muda a Seúl para reencontrarse y choca entre su ex Ji-ho, hermano de su única amiga, y su compañero Kwang.",
+      "texto": "La combinación de romance entre hombres y drama coreano interesa a lectores juveniles de historias sentimentales contemporáneas. La novela adapta libremente Persuasión, de Jane Austen, trasladando sus cuestiones amorosas a una experiencia de búsqueda personal en Seúl.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La lectura se recomienda a partir de los 16 años y trata experiencias sentimentales de cierta complejidad. El reencuentro con una expareja, la soledad en un país nuevo y la incertidumbre afectiva pueden conectar con lectores sensibles a las rupturas amorosas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Indicada a partir de 16 años, gira en torno a la huida tras una ruptura, los celos y la tensión en la oficina. Esencia la edita en 336 páginas en tapa blanda.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La relectura libre de Persuasión traslada el dilema afectivo a una ciudad extranjera y a un triángulo cercano. El conflicto combina búsqueda personal, compañeros con aire de idol y comedia de evitación.",
+      "texto": "Jokin debe gestionar sentimientos contrapuestos hacia Ji-ho y Kwang mientras intenta reconstruir su identidad. Las relaciones de amistad y trabajo impiden separar fácilmente su vida cotidiana de las decisiones sentimentales que tiene pendientes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Compañeros de piso, traslada el roce con una figura llamativa a una oficina en Seúl y a un romance boys love. Con La esposa temporal comparte el ritmo de enredo afectivo, pero prioriza la identidad del protagonista.",
+      "texto": "Compañeros de piso también sitúa la atracción romántica dentro de relaciones cotidianas difíciles de separar. Allí, la convivencia y la popularidad en internet introducen el conflicto de una comedia adulta; Siempre nos quedará Seúl recurre al entorno laboral y al regreso de una expareja.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408309505",
         "isbn-9788419650566"
       ]
     }
@@ -44,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2d4518f4c8cc7f95",
-  "origen": "gemini-web"
+  "fuente_hash": "ce1b398e2fc287b7",
+  "origen": "chatgpt-web"
 }

@@ -1,32 +1,36 @@
 {
   "id": "isbn-9788410352339",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El disturbio eterno interesa a lectores de periodismo gráfico sobre violencia política y conflictos entre comunidades. Joe Sacco investiga los enfrentamientos de Muzaffarnagar, ocurridos en Uttar Pradesh en 2013. Su reportaje reúne testimonios de víctimas, autoridades y dirigentes para examinar cómo se construyen relatos contradictorios sobre unos mismos hechos.",
+      "texto": "El reportaje gráfico sobre los disturbios de Uttar Pradesh interesa a lectores de periodismo internacional y cómic documental. Sacco contrasta testimonios de víctimas, dirigentes y representantes institucionales para examinar las raíces políticas de los enfrentamientos entre comunidades religiosas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investigación de los acontecimientos de Muzaffarnagar se construye mediante versiones contrapuestas de la violencia y sus consecuencias. El recorrido del periodista por la región permite abordar las dificultades para establecer responsabilidades, así como la relación entre discursos políticos, desplazamiento y convivencia comunitaria.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El disturbio eterno comparte con La guerra de Gaza el uso del periodismo gráfico para examinar conflictos políticos y sus consecuencias humanas. Aquí Joe Sacco investiga la violencia entre comunidades religiosas de Uttar Pradesh; La guerra de Gaza se centra en el conflicto árabe-israelí. Un tributo a la tierra también combina investigación y testimonios, pero aborda a los pueblos indígenas de Norteamérica y la explotación de recursos.",
+      "texto": "Requiem for Gaza comparte el recurso al testimonio de personas desplazadas para documentar las consecuencias de la violencia colectiva. El disturbio eterno incorpora también las perspectivas de dirigentes y autoridades, con el propósito de investigar las causas políticas de los enfrentamientos en la India.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410352766",
-        "isbn-9788419940889"
+        "isbn-9791388137082"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "150b9c87d616ceaa",
-  "origen": "copilot-web"
+  "fuente_hash": "933c0c425ea077db",
+  "origen": "chatgpt-web"
 }

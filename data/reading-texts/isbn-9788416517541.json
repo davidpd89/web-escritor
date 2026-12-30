@@ -4,37 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abre una serie de fantasía de 320 páginas para aficionados al espionaje entre realidades: Genevieve Cogman envía a la agente Irene y a Kai a un Londres alternativo tras el robo de un volumen peligroso.",
+      "texto": "El inicio de esta serie atraerá a lectores de fantasía que disfrutan de las bibliotecas misteriosas y las misiones de espionaje. La búsqueda de un volumen robado permite descubrir una versión alternativa de Londres donde conviven facciones rivales y fenómenos sobrenaturales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Combina persecución de facciones con magia inestable y sospechas sobre la lealtad de Kai. El robo del libro convierte una misión archivística en una disputa por la estabilidad de lo real.",
+      "texto": "La recuperación de una obra peligrosa constituye el centro de una misión que enfrenta a dos agentes con organizaciones rivales. El carácter inestable de la magia y los secretos del ayudante de Irene añaden incertidumbre a una investigación de la que depende la realidad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Los frágiles hilos del poder el tránsito entre versiones de ciudad, pero aquí adopta la mecánica de agencia secreta y catálogo. Frente a Babel: O la Necesidad de la Violencia, privilegia el thriller de facciones sobre el tratado filológico.",
+      "texto": "Babel vincula su planteamiento literario con la traducción, Oxford y una ambientación que comienza en 1828. La biblioteca invisible también convierte el ámbito de los libros en materia narrativa, pero lo desarrolla mediante operaciones de espionaje entre realidades diferentes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788419030665"
+        "isbn-9788419266286"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2c6b0d1a6ed1ab4f",
-  "origen": "gemini-web"
+  "fuente_hash": "3c5d8dd7c99abf67",
+  "origen": "chatgpt-web"
 }

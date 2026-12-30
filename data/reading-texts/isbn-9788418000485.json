@@ -1,20 +1,25 @@
 {
   "id": "isbn-9788418000485",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lectores interesados en lecturas clínicas sobre repeticiones familiares les cuadra este texto fundacional de Anne Ancelin Schutzenberger. Sus 236 páginas en Editorial Sirio abordan el síndrome del aniversario, las lealtades invisibles y la elaboración de un árbol genealógico.",
+      "texto": "Psicogenealogía introduce el análisis de los vínculos familiares entre generaciones mediante un árbol genealógico ampliado. Interesa a lectores que quieren explorar cómo los secretos, las pérdidas y las lealtades familiares influyen en su historia personal. Anne Ancelin Schutzenberger explica conceptos como el síndrome del aniversario y la memoria corporal.",
       "evidencias": [
-        "autores",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El árbol genealógico de la psicogenealogía incorpora relaciones, acontecimientos y conflictos familiares, además de nombres y fechas. El libro explica cómo examinar las lealtades invisibles, las pérdidas y los aniversarios significativos. Su propuesta sirve para interpretar la propia historia familiar desde este enfoque, sin que esas asociaciones demuestren por sí solas una causa psicológica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Constelar la vida comparte la lectura sistémica de los lazos de sangre, pero parte de una matriz psicoanalítica propia. Frente a El diagnóstico psicoanalítico, acota la clínica a la transmisión entre generaciones.",
+      "texto": "Constelar la vida y Psicogenealogía examinan las relaciones familiares desde enfoques que buscan reconocer vínculos poco visibles. Constelar la vida se ocupa de las constelaciones familiares, mientras Psicogenealogía propone elaborar un árbol que incluya secretos, pérdidas y acontecimientos de generaciones anteriores. Ambas plantean una revisión de la historia familiar, pero emplean procedimientos distintos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e1ab9a3abe9e9334",
-  "origen": "gemini-web"
+  "fuente_hash": "87fcdef1d2532bd0",
+  "origen": "copilot-web"
 }

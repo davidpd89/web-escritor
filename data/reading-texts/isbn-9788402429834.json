@@ -1,56 +1,48 @@
 {
   "id": "isbn-9788402429834",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 7 años, la historieta inédita atraerá a los coleccionistas de Mortadelo y Filemón. Nunca llegó a publicarse y abre la colección Ibáñez Mítico. Los agentes luchan contra redes de narcotráfico con ayuda de Ofelia.",
+      "texto": "A partir de 7 años, Mortadelo y Filemón vuelven en una historieta inédita contra redes de narcotráfico. El Súper y Ofelia acompañan a los agentes de la T.I.A. en una misión de 64 páginas.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La historieta Hachís... ¡salud! se presenta de forma íntegra como la apertura de la colección Ibáñez Mítico, con un prólogo de Jordi Canyissà. La colección agrupa las obras más señaladas de Ibáñez y recupera los originales, los guiones escaneados y el contenido extra sobre su contexto.",
+      "evidencias": [
         "sinopsis_editorial",
         "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada parte de los 7 años, aunque el encargo es desarticular traficantes. Las vías rocambolescas incluyen falsos cochecitos de bebés e instrumentos musicales. El tema de la droga se trata como misión de la T.I.A.",
+      "modulo": "edad_y_formato",
+      "texto": "Con recomendación desde los 7 años, el álbum concentra en 64 páginas falsos cochecitos de bebés e instrumentos usados por traficantes. Es una historieta completa, no una selección de chistes sueltos de Mortadelo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El Súper conoce rutas de suministro insólitas y encarga seguirlas a sus mejores agentes. Ofelia ayuda a desarticular la banda de malhechores. Son 64 páginas en tapa dura de Bruguera.",
-      "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Un prólogo de Jordi Canyissà, comisario de la colección, presenta la obra íntegra. Ibáñez Mítico recuperará originales, guiones escaneados y contenido extra. Ver el trabajo del maestro con nueva mirada es su propósito.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ibáñez Mítico 2 - El preboste de seguridad continúa la recuperación con otra historieta con historia. Mortadelo y Filemón. Misión por España es un número regular de Magos del Humor. Aquí el valor está en lo inédito y en el prólogo.",
+      "texto": "Mortadelo y Filemón. Misión por España pertenece a Magos del Humor y plantea otra misión de los agentes. Hachís... ¡salud! destaca por ser inédita y venir con prólogo y materiales de contexto de Ibáñez Mítico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788402424501",
-        "isbn-9788402431936"
+        "isbn-9788402424501"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c8be37904f49e66",
+  "fuente_hash": "9f5a3650a817a85c",
   "origen": "meta-web"
 }

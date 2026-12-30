@@ -1,39 +1,47 @@
 {
   "id": "isbn-9788417199616",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 3 años, primer volumen de Scherzando para docentes y familias que inician el piano mediante el juego. Joan Alfaras combina lectura, imitación y piezas originales en 108 páginas con audios y un juego de cartas para dinámicas de clase.",
+      "texto": "Scherzando inicia a niños desde los 3 años en el piano mediante música, juegos e improvisación. Es el primer volumen de un método de dos libros y combina piezas originales de Joan Alfaras con ejercicios de lectura, imitación y trabajo colectivo para introducir los fundamentos del instrumento.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición en castellano de Editorial de Música Boileau con ilustraciones, audios y un juego de cartas para dinámicas grupales. Ordena digitaciones, matices y posiciones desde un enfoque lúdico.",
+      "texto": "Scherzando presenta en castellano el primer volumen del método de Joan Alfaras. Incluye ilustraciones, audios y un juego de cartas para organizar actividades musicales, además de piezas compuestas por el autor que introducen gradualmente las notas, las digitaciones y los matices.",
       "evidencias": [
-        "edicion",
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "El aprendizaje comienza con piezas musicales y avanza mediante lectura, imitación e improvisación. Las cartas permiten variar las dinámicas de clase y practicar la interpretación desde distintas perspectivas, mientras los ejercicios introducen posiciones, digitaciones, notas y cambios de intensidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Trata la alfabetización pianística como práctica de prueba, escucha y creatividad colectiva. Prioriza la motivación temprana antes que la rigidez de un repertorio puramente académico.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 3 años, las actividades de Scherzando permiten un primer contacto con el piano acompañado por un docente. Sus 108 páginas reúnen piezas, ilustraciones y propuestas de juego; al ser el volumen inicial de una serie de dos, establece las bases técnicas antes de continuar el método.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Stradivari - Violín 3, comparte la pedagogía motivadora de Joan Alfaras y el trabajo con repertorio propio. Cambia el instrumento y el umbral: este arranque pianístico desde 3 años apuesta por cartas, mientras el otro consolida grado elemental de cuerda.",
+      "texto": "Stradivari Violín comparte con Scherzando el planteamiento de enseñanza instrumental de Joan Alfaras mediante piezas y progresión técnica. La diferencia principal es el instrumento: Scherzando introduce el piano con improvisación, imitación y cartas de juego, mientras Stradivari desarrolla la formación violinística.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -44,6 +52,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b5a67dd3e6a0a9ae",
-  "origen": "gemini-web"
+  "fuente_hash": "143066c34b816559",
+  "origen": "copilot-web"
 }
