@@ -232,7 +232,8 @@ class CatalogueIndexTest(unittest.TestCase):
                 queries.append(q)
                 expected.append(r[col['book-id']])
         out = subprocess.run(['node', '-e', JS_SEARCH, str(ROOT / 'assets/reading-catalogue.js')], input=json.dumps({'index': self.packed, 'queries': queries}),
-                             capture_output=True, text=True, encoding='utf-8', check=True, timeout=120)
+                             capture_output=True, text=True, encoding='utf-8', check=False, timeout=120)
+        self.assertEqual(out.returncode, 0, out.stderr[-1500:])
         result = json.loads(out.stdout)
         self.assertEqual(result['rows'], rows, 'el JS decodifica el formato 2 igual que Python')
         for q, book, hits in zip(queries, expected, result['hits']):
