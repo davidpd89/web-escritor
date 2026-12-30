@@ -63,6 +63,7 @@ jobs:
             scripts/ci_intake_backup.py
             scripts/noche.py
             scripts/catalogo_estado.py
+            scripts/ci/proceso.py
           sparse-checkout-cone-mode: false
       - id: madrid
         env:

@@ -122,7 +122,7 @@ def decidir(gh, entorno, obligatorios, anotar=anotar, despachar=despachar, impri
             imprimir('Main volvió a verde y no hay PR de datos propia con obligatorios en rojo.')
             return 'sin_pr'
         despachar()
-        imprimir(f'Reintento despachado: main volvió a verde ({main[:12]}) y la última carga había parado por main rojo.')
+        imprimir(f'Reintento pedido: main volvió a verde ({main[:12]}) y la última carga había parado por main rojo.')
         return 'despachado_sin_pr'
     numero, cabeza, malos = roja
     if activas:
@@ -131,7 +131,7 @@ def decidir(gh, entorno, obligatorios, anotar=anotar, despachar=despachar, impri
     if anotar(cabeza, main) != 0:
         return 'libro'
     despachar()
-    imprimir(f'Reintento despachado: main volvió a verde ({main[:12]}) y #{numero} sigue roja ({", ".join(malos)}).')
+    imprimir(f'Reintento pedido: main volvió a verde ({main[:12]}) y #{numero} sigue roja ({", ".join(malos)}).')
     return 'despachado'
 
 
