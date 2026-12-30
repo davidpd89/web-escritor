@@ -42,6 +42,22 @@ class CopiaInstaladaTest(unittest.TestCase):
             self.assertIn(f'scripts/{pieza}', texto)
         self.assertIn('http.lowSpeedTime', texto)
 
+    @unittest.skipUnless(os.name == 'nt', 'el lanzador es un .cmd de Windows')
+    def test_un_fetch_colgado_se_corta_y_el_lanzador_sigue(self):
+        # 30/12: git esperó ocho horas sin gastar CPU; http.lowSpeedTime solo vigila una descarga ya empezada.
+        with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+            git = Path(tmp) / 'git.cmd'
+            git.write_text('@ping -n 12 127.0.0.1 >nul\n', encoding='utf-8')
+            texto = ld.LANZADOR.format(repo=tmp, python=sys.executable, git=git, rutas='x')
+            linea = next(x for x in texto.splitlines() if 'timeout=300' in x)
+            lanzador = Path(tmp) / 'prueba.cmd'
+            lanzador.write_text(f"@echo off\n{linea.replace('timeout=300', 'timeout=1')}\necho sigue\n", encoding='utf-8')
+            t0 = time.monotonic()
+            r = subprocess.run(['cmd.exe', '/c', str(lanzador)], capture_output=True, text=True, timeout=60)
+            self.assertIn('sigue', r.stdout)
+            self.assertIn('TimeoutExpired', r.stderr)
+            self.assertLess(time.monotonic() - t0, 10)
+
 
 class CandidatosTest(unittest.TestCase):
     def setUp(self):
