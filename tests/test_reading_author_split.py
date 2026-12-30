@@ -561,6 +561,23 @@ class AuthorSplitTest(unittest.TestCase):
         module.rename_in_descriptions(catalogue, [("a", ["Lim Lina"], ["Lina Lim"]), ("b", ["A/B"], ["A", "B"])])
         self.assertEqual([b["descripcion_breve"] for b in catalogue["libros"]], ["Unholy Blood 01, de Lina Lim.", "X, de A/B."])
 
+    def test_quien_adapta_y_el_seudonimo_declarado_no_forman_parte_del_nombre(self):
+        self.assertEqual(split_authors(['J. F. Cooper', 'adapt. María Forero']), ['J. F. Cooper', 'María Forero'])
+        self.assertEqual(split_authors(['Leonie (Pseudónimo) Swann']), ['Leonie Swann'])
+        self.assertEqual(split_authors(['Oscar (adapt. María Forero) Wilde']), ['Oscar Wilde'])
+
+    def test_la_descripcion_cita_a_los_autores_del_libro(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_firma", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        fin = ". Edición de Uno en castellano, en tapa blanda. Consta de 9 páginas."
+        libros = [{"id": "a", "titulo": "Mr. Hyde", "autores": ["Varios autores"], "descripcion_breve": "Mr. Hyde, de Vvaa Vvaa" + fin},
+                  {"id": "b", "titulo": "B", "autores": ["H. P. Lovecraft"], "descripcion_breve": "B, de H. P. Lovecraft" + fin},
+                  {"id": "c", "titulo": "C", "autores": [], "descripcion_breve": "C, de Nadie" + fin}]
+        self.assertEqual(module.firma_de_la_descripcion({"libros": libros}), ["a"])
+        self.assertEqual([b["descripcion_breve"][:-len(fin)] for b in libros], ["Mr. Hyde, de Varios autores", "B, de H. P. Lovecraft", "C, de Nadie"])
+
     def test_la_descripcion_pierde_la_firma_que_sobraba(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("normalize_authors_sobra", ROOT / "scripts/normalize-reading-authors.py")

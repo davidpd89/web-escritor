@@ -139,7 +139,7 @@ _LIFE_YEARS = re.compile(r"\s*\(?\b\d{3,4}\s*-\s*\d{3,4}\b\)?\s*")
 _HANDLE = re.compile(r"\s*\(?@[\w.]+\)?")
 # Rol editorial pegado al nombre: «(Ed.) José Rico Pavés», «Ana Gil (coord.)», «trad. Luis Paz». No es parte del nombre.
 _ROLE = re.compile(r"\s*[\(\[]\s*(?:eds?|ed\.?\s*lit|coords?|dirs?|comps?|trads?|ilustr?|il|pr[oó]l|sel|ed\.\s*a\s*cargo\s*de)\.?\s*[\)\]]\s*"
-                   r"|^\s*(?:eds?|coords?|dirs?|comps?|trads?|ilustr?)\.\s+"
+                   r"|^\s*(?:eds?|coords?|dirs?|comps?|trads?|ilustr?|adapt)\.\s+"
                    r"|,?\s+\(?(?:editor|editora|coordinador|coordinadora|traductor|traductora|ilustrador|ilustradora)\)?\s*$"
                    # 22/12: «Adaptación de Sara Torrico», «Ilustraciones de…», «Prólogo de…»: el crédito escrito con palabras
                    # creaba una ficha de autor «adaptacion-de-sara-torrico» (QA Copilot H-2, 3 fichas).
@@ -151,7 +151,7 @@ _PAREN = re.compile(r"^(?P<name>[^()]+?)\s*\((?P<alias>[^()]+)\)$")
 # publicadas): quien adapta («Oscar (adapt. María Forero) Wilde»), el papel, la nacionalidad, el grado, la colección o la
 # orden religiosa («Andrés Serrano (S.I.)», «Cornelius À Lapide ((S I ))»). Un seudónimo («Héctor García (Kirai)») se queda.
 _PAREN_AJENO = re.compile(
-    r"\s*\(\(?\s*(?:adap(?:t|taci[oó]n)?\b[^()]*|compiladora?|red\.|ed\.\s*asoc\.|seud[oó]nimo|y\s+otros|and\s+others"
+    r"\s*\(\(?\s*(?:adap(?:t|taci[oó]n)?\b[^()]*|compiladora?|red\.|ed\.\s*asoc\.|p?seud[oó]nimo|y\s+otros|and\s+others"
     r"|atribuid[oa]\s+a|argentin[oa]|italian[oa]|espa[nñ]ol[a]?|mexican[oa]|infantil|juvenil|rtl|abad|ph\.?\s?d\.?|m\.\s?d\."
     r"|s\.?\s*[ij]\.?|o\.?\s*s\.?\s*b\.?|o\.?\s*f\.?\s*m\.?|o\.?\s*p\.?|o\.?\s*c\.?\s*d\.?|cc\s+rr\s+mm)\s*\)\)?\s*", re.I)
 _Y_OTROS = re.compile(r"\s+(?:&|and|y)\s+(?:others|otros\w?)\s*$", re.I)
