@@ -262,7 +262,8 @@ def pending(data, books, authors, state=None, out=OUT, today=None, buscados=None
         # minutos con los 26.000 autores que ya tienen página (25/12).
         h = source_hash({k: v for k, v in a.items() if v})
         saved = read_json(out / (a['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h and not rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('biografia')):
+        if saved and saved.get('fuente_hash') == h and not rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('biografia')) \
+                and not habla_de_la_web(saved):
             revised = saved.get('fecha_revision', '')[:10]
             if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
                 continue
@@ -297,7 +298,24 @@ SOBRE_LA_WEB = re.compile(
     r'\ben el cat[aá]logo (?:español|bibliográfico|de referencia|disponible|de la web)|'
     r'\bcat[aá]logo (?:facilitado|verificado|consultado|disponible en la web)|\ben (?:esta|su) ficha\b|\bde esta ficha\b|'
     r'\bseg[uú]n las? fichas?\b|\bfichas? (?:consultadas?|bibliográficas?|de autor|editoriales?)\b|\ben las fichas\b|'
-    r'\ben (?:la|esta) web (?:constan|figuran|se)|\brecogid[oa]s? en (?:la|esta) web\b|\bcatalogad[oa]s? en (?:la|esta) web\b', re.I)
+    r'\ben (?:la|esta) web (?:constan|figuran|se)|\brecogid[oa]s? en (?:la|esta) web\b|\bcatalogad[oa]s? en (?:la|esta) web\b|'
+    # 30/12: otros 360 lo decían de otra forma («Es la obra vinculada al catálogo de la web», «su título presente en la web»).
+    # «La web de la editorial» o «la web oficial» sí son contenido.
+    r'\bcat[aá]log(?:o|aci[oó]n) (?:\w+ ){0,2}(?:de|en) (?:la|esta|nuestra) web\b|\bcat[aá]logo (?:agrupa|mezcla) bajo\b|\ben el cat[aá]logo coinciden\b|'
+    r'\b(?:en|de|por) (?:esta|nuestra) web\b|\bnuestro cat[aá]logo\b|'
+    r'\b(?:presentes?|disponibles?|vinculad[oa]s?|incorporad[oa]s?|incluid[oa]s?|registrad[oa]s?|figuran?|constan?|aparecen?|tienen?|t[ií]tulos?|obras?|libros?|ediciones|referencia|recientes?|selección)'
+    r'(?: en| de)? la web\b(?! (?:de|del|oficial|personal|propia|www|literaria|profesional)\b)', re.I)
+
+
+def textos_visibles(t):
+    # Todo lo que se lee en la ficha de un autor o de un sello.
+    yield from (t.get(k) or '' for k in ('intro', 'biografia', 'historia'))
+    yield from (x.get('motivo') or '' for k in ('por_donde_empezar', 'parecidos') for x in t.get(k) or [])
+    yield from (x.get(k) or '' for x in t.get('faq') or [] for k in ('pregunta', 'respuesta'))
+
+
+def habla_de_la_web(t):
+    return any(SOBRE_LA_WEB.search(x) for x in textos_visibles(t))
 
 
 def habla_de_fuentes(text):
@@ -446,7 +464,7 @@ def validate(p, t, year=None):
         if not isinstance(x, dict):
             continue
         q, r = clean_text(x.get('pregunta')), sin_numero_de_coleccion(clean_text(x.get('respuesta')))
-        if q.endswith('?') and r and not SHOP_QUESTION.search(q) and not _text_errors('', r, 4, 90):
+        if q.endswith('?') and r and not SHOP_QUESTION.search(q) and not SOBRE_LA_WEB.search(q) and not _text_errors('', r, 4, 90):
             faq.append({'pregunta': q if q.startswith('¿') else '¿' + q, 'respuesta': r})
     out['faq'] = faq[:5]
     if len(out['faq']) < 2:

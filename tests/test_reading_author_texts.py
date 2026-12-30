@@ -125,8 +125,23 @@ class ValidateTest(unittest.TestCase):
             self.assertNotIn(frase, text['intro'] if not errors else '', errors)  # se quita o se pide corregir, nunca se publica
             text, errors = rat.validate(PAYLOAD, answer(intro=frase + ' ' + INTRO), year=2026)
             self.assertTrue(any(e.startswith('intro: habla de la web') for e in errors) or not rat.SOBRE_LA_WEB.search(text['intro']), (frase, errors))
+        for frase in ('Es la obra vinculada al catálogo de la web y reúne sus cuentos.', 'Es su título presente en la web, de 2026.',
+                      '¿Qué libro suyo figura en la web?', 'Es el volumen de la serie disponible en esta web.',
+                      'El catálogo agrupa bajo el mismo nombre a dos escritores.', 'Forma parte del catálogo previsto en la web.'):
+            self.assertTrue(rat.SOBRE_LA_WEB.search(frase), frase)
+        for frase in ('Está disponible en la web de la editorial.', 'Publicó sus historietas en la web antes de pasar al papel.',
+                      'Figura en la web oficial del premio.', 'Su cómic nació en la web.'):
+            self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
         for frase in ('Su catálogo incluye cuentos ilustrados.', 'Amplió su catálogo con una colección infantil.', 'Publica en el catálogo de Grijalbo.'):
             self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
+
+    def test_ninguna_parte_visible_habla_de_la_web(self):
+        malo = {'pregunta': '¿Qué libro suyo figura en la web?', 'respuesta': 'La niebla, publicada en 2019 por la editorial Destino en Barcelona.'}
+        text, _ = rat.validate(PAYLOAD, answer(faq=[malo, *answer()['faq']]), year=2026)
+        self.assertNotIn(malo['pregunta'], [x['pregunta'] for x in text['faq']])
+        self.assertFalse(rat.habla_de_la_web(text))
+        for guardado in ({'faq': [malo]}, {'por_donde_empezar': [{'titulo': 'La niebla', 'motivo': 'Es la obra disponible en la web.'}]}):
+            self.assertTrue(rat.habla_de_la_web(guardado), guardado)
 
     def test_promotion_links_and_short_bio_are_errors(self):
         _, errors = rat.validate(PAYLOAD, answer(intro='Ana Pérez es una autora imprescindible. ' + INTRO, biografia='Corta en https://x.es'), year=2026)

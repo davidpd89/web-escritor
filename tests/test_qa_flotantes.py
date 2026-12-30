@@ -17,7 +17,7 @@ def pulsaciones_a_pelo(texto: str) -> list[str]:
     malas = []
     variables: set[str] = set()
     for linea in texto.splitlines():
-        for nombre, valor in re.findall(r"(?:const|let)\s+(\w+)\s*=\s*([^;]*)", linea):
+        for nombre, valor in re.findall(r"(?:const|let)\s+(\w+)\s*=\s*(?=([^;]*))", linea):  # sin consumir: hay funciones enteras en una línea
             (variables.add if BOTON in valor and "locator(" in valor else variables.discard)(nombre)
         por_variable = any(
             re.search(r"(?<![\w.])%s\.(?:tap|click)\(" % v, linea)
@@ -44,6 +44,7 @@ class QaFlotantes(unittest.TestCase):
             "await page.locator('[%s]').first().tap({timeout: 5});" % BOTON,
             "const t = page.locator('[%s]').first(); if (x) await tap(page, t);" % BOTON,
             "const toggle = page.locator('[%s]');\nif (y) await toggle.click();" % BOTON,
+            "const abrir=async page=>{const toggle=page.locator('[%s]');if(await toggle.isVisible())await toggle.click();" % BOTON,
         ):
             self.assertTrue(pulsaciones_a_pelo(mala), mala)
         for buena in (
