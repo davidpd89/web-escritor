@@ -4,22 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Zaragoza en 2008, durante su Exposición Internacional, marca el escenario de esta novela de Javier Lahoz Lostao. Sus 208 páginas forman el número 24 de LA HISTORIA DE ARAGÓN EN NOVELA, dentro de la narrativa contemporánea.",
+      "texto": "Para lectores aragoneses que recuerdan la Exposición Internacional de Zaragoza de 2008. Javier Lahoz Lostao sitúa a Javier, Sara y su hija adolescente Carol el domingo 6 de julio de 2008, dispuestos a pasar allí el día completo.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una jornada familiar en la Exposición Internacional de Zaragoza sostiene esta entrega de la colección sobre la historia de Aragón en novela. El punto de partida es mínimo y está fechado con precisión, un domingo de julio con una adolescente, y desde ahí se despliega el día.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "CAESAR AVGVSTA: La fundación de la Zaragoza romana, siglo I a.C.: 22 (LA HISTORIA DE ARAGÓN EN NOVELA), de Isabel Abenia Marcellán, comparte colección y ciudad, pero retrocede al siglo I a.C. Aquí el marco es la Exposición Internacional de Zaragoza de 2008.",
+      "texto": "CAESAR AVGVSTA, de la misma colección aragonesa, retrocede a la fundación de la Zaragoza romana en el siglo I a.C. Esta novela se queda en la Zaragoza de 2008 y en una familia que visita la Exposición Internacional.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399132458"
@@ -28,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ebc47028e16aa0d7",
+  "encargo": 2,
+  "fuente_hash": "005447c3ec9e48ef",
   "origen": "meta-web"
 }
