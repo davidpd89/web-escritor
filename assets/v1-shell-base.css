@@ -169,6 +169,8 @@ html.v1 .explore-unete__btn{display:flex;align-items:center;justify-content:cent
 html.v1 .explore-unete__btn svg{width:20px;height:20px;fill:currentColor;flex:none}
 html.v1 .explore-unete__btn--telegram{background:var(--color-accent)}
 html.v1 .explore-unete__btn--discord{background:var(--marca-discord)}
+html.v1 .explore-unete__btn--whatsapp{grid-column:1/-1;background:var(--marca-whatsapp,#177a41)}
+html.v1 .explore-unete__btn--whatsapp svg{fill:none}
 html.v1 .explore-unete__btn:hover,html.v1 .explore-unete__btn:focus-visible{filter:brightness(.9);color:#fff}
 /* Reflow (WCAG 1.4.10, 320 px + texto 200 %): las etiquetas de utilidades parten la palabra antes que salirse del panel. */
 html.v1 .explore-utilities--iconos a.explore-util{min-width:0}
