@@ -30,6 +30,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from git_estado import en_commit, quitar_del_indice
+from reading_intake_core import clave_obra as obra
 from reading_intake_fetch import write_if_changed
 from reading_ratings_refresh import write_changed
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -568,17 +569,6 @@ def repair_normalizar(books, root, today):
     # a reparar() y isbn-9781329655430 volvía a cuarentena cada noche. Solo se consulta si el título sigue ilegible.
     recuperadores = RECUPERADORES if RECUPERADORES is not None else (reparar_en_origen.recuperador_ttl(),)
     return sum(reparar_en_origen.reparar(books, previos=LAST.get('previos'), recuperadores=recuperadores).values())
-
-
-def obra(book):
-    """Clave de obra del contrato (build.validate, «obra duplicada»): título y autores sin mayúsculas.
-
-    Con la grafía de AUTORES_UNIFICADOS: «Drácula» de «Bram Stocker» no podía pasar a «Bram Stoker» porque esa obra ya
-    existía, y seguía publicada aparte con la firma mala (29/12, 7 parejas)."""
-    from reading_intake_core import persona_unica
-    autores = [persona_unica(a) if isinstance(a, str) else a for a in book.get('autores') or []] if isinstance(book.get('autores'), list) else []
-    return ((book.get('titulo') or '').strip().casefold(),
-            tuple(sorted(a.strip().casefold() for a in autores if isinstance(a, str))))
 
 
 def _mejor_edicion(book):

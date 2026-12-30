@@ -1095,3 +1095,13 @@ def display_publisher(value: str) -> str:
     name = _sin_punto_final(clean_title(value))
     name = _con_mayusculas(name) if _en_minusculas(name) else name
     return _SELLO_UNIFICADO.get(normalize_text(name), name)
+
+
+def clave_obra(book):
+    """Clave de obra del contrato (build.validate, «obra duplicada»): título y autores sin mayúsculas.
+
+    Con la grafía de AUTORES_UNIFICADOS: «Drácula» de «Bram Stocker» no podía pasar a «Bram Stoker» porque esa obra ya
+    existía, y seguía publicada aparte con la firma mala (29/12, 7 parejas)."""
+    autores = [persona_unica(a) if isinstance(a, str) else a for a in book.get('autores') or []] if isinstance(book.get('autores'), list) else []
+    return ((book.get('titulo') or '').strip().casefold(),
+            tuple(sorted(a.strip().casefold() for a in autores if isinstance(a, str))))

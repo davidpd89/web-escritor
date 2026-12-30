@@ -165,6 +165,19 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertNotIn(base + 'viva/', reglas)
         self.assertEqual(rw.reglas_sellos([], retiradas), [])
 
+    def test_la_edicion_retirada_va_a_la_que_queda(self):
+        """Al reunir dos ediciones de una obra, la retirada pasaba a 404 (121 fichas el 30/12)."""
+        base = 'recomendaciones/libros/'
+
+        def libro(slug, estado='publicado', titulo='Drácula', autor='Bram Stoker'):
+            return {'slug': slug, 'estado': estado, 'titulo': titulo, 'autores': [autor]}
+        libros = [libro('dracula-1'), libro('dracula-2', 'borrador', 'DRÁCULA', 'Bram Stocker'),
+                  libro('cuaderno-3', 'borrador', 'Cuaderno'), libro('dracula-4', 'borrador')]
+        todos = [base + 'dracula-1/index.html', base + 'dracula-4/index.html']  # la 4 aún existe en este despliegue
+        reglas = tabla(rw.reglas_ediciones(todos, libros))
+        self.assertEqual(reglas, {f'/{base}dracula-2/': f'/{base}dracula-1/', f'/{base}dracula-2': f'/{base}dracula-1/'})
+        self.assertEqual(rw.reglas_ediciones([], libros), [])
+
     def test_quien_traduce_va_a_la_pagina_de_su_nombre_completo(self):
         """La página del nombre corto se junta con la del completo y daría 404; sin heredera, va a la lista (30/12)."""
         base = 'recomendaciones/traductores/'
