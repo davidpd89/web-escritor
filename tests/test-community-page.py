@@ -14,8 +14,8 @@ import sitemap_urls  # noqa: E402  (lector único: sigue el índice sitemap.xml 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def load_builder():
-    spec = importlib.util.spec_from_file_location("community_page", ROOT / "scripts" / "build-community-page.py")
+def load_builder(nombre="build-community-page"):
+    spec = importlib.util.spec_from_file_location(nombre.replace("-", "_"), ROOT / "scripts" / f"{nombre}.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -37,6 +37,8 @@ def main() -> int:
     page = (ROOT / "comunidad" / "index.html").read_text(encoding="utf-8")
     if page != builder.render(config):
         failures.append("comunidad/index.html desactualizado")
+    # Lo comprobaba solo main, con la web ya publicada (30/12: h2 -> h4 en WhatsApp).
+    failures += load_builder("check-heading-structure").audit(ROOT / "comunidad" / "index.html", ROOT)
     invites = [g for g in config["groups"] if g.get("invite")]
     # Un botón por grupo con enlace, otro de Discord por grupo activo con discord_invite y uno por plataforma.
     discord_extra = sum(1 for g in invites if g.get("discord_invite") and g.get("status", "active") == "active")
