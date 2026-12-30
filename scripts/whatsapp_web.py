@@ -89,7 +89,7 @@ class Canales:
             if otra != pagina:
                 otra.close()
         if not abiertas:
-            pagina.goto('https://web.whatsapp.com/')
+            pagina.goto('https://web.whatsapp.com/', wait_until='commit', timeout=120_000)  # en una tarea tarda: basta con que empiece
         pagina.bring_to_front()
         canales = pagina.locator('button[aria-label="Canales"]')
         usar_aqui = pagina.get_by_role('button', name=re.compile('^(Usar aquí|Use here)$', re.I))
