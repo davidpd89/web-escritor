@@ -1439,7 +1439,15 @@ const readingOffers = (() => {
     const chips = [...grandRow.querySelectorAll('label.catalogue-show-only__item')];
     chips.forEach(c => { c.hidden = false; });
     const rows = () => new Set([...chips.filter(c => !c.hidden), all].filter(Boolean).map(el => Math.round(el.offsetTop))).size;
-    for (let i = chips.length - 1; i > 0 && rows() > 2; i--) chips[i].hidden = true;
+    if (rows() <= 2) return;
+    // Por mitades: cada medida obliga a recalcular la página, y quitarlas de una en una eran 23 recálculos (0,7 s en un móvil medio).
+    let fits = 1, over = chips.length;
+    while (over - fits > 1) {
+      const mid = (fits + over) >> 1;
+      chips.forEach((c, i) => { c.hidden = i >= mid; });
+      if (rows() <= 2) fits = mid; else over = mid;
+    }
+    chips.forEach((c, i) => { c.hidden = i >= fits; });
   }
   let fitQueued = false;
   const queueFit = () => { if (fitQueued) return; fitQueued = true; requestAnimationFrame(() => { fitQueued = fitted = false; fitGrandRow(); }); };
