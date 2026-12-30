@@ -163,6 +163,22 @@ class GitRedConPlazo(unittest.TestCase):
         with self.assertRaises(subprocess.CalledProcessError):
             proceso.red(lento, timeout=1, check=True)
 
+    def test_red_repite_solo_si_se_pide_y_hasta_que_sale(self):
+        codigos = [128, proceso.VENCIDO, 0]
+
+        def falso(cmd, timeout=None, **kw):
+            rc = codigos.pop(0)
+            if rc == proceso.VENCIDO:
+                raise subprocess.TimeoutExpired(cmd, timeout)
+            return subprocess.CompletedProcess(cmd, rc)
+        with mock.patch.object(proceso, 'run', falso), mock.patch.object(proceso, 'PAUSA_RED', 0):
+            self.assertEqual(proceso.red(['git', 'fetch'], intentos=3, check=True).returncode, 0)
+            codigos[:] = [128, 0]
+            self.assertEqual(proceso.red(['git', 'push']).returncode, 128)   # sin pedirlo, una sola vez
+            codigos[:] = [128, 128, 0]
+            with self.assertRaises(subprocess.CalledProcessError):
+                proceso.red(['git', 'fetch'], intentos=2, check=True)
+
     def test_red_devuelve_la_salida(self):
         hecho = proceso.red([sys.executable, '-c', 'print("ok")'], capture_output=True, text=True, check=True)
         self.assertEqual(hecho.stdout.strip(), 'ok')

@@ -87,15 +87,26 @@ def run(cmd, timeout: float | None = None, check: bool = False, capture_output: 
 PLAZO_RED = 600  # un fetch/ls-remote/push sano tarda segundos; 10 min ya es un cuelgue
 
 
-def red(cmd, timeout: float = PLAZO_RED, check: bool = False, **kw) -> subprocess.CompletedProcess:
+PAUSA_RED = 20    # entre intentos: lo que tarda en soltarse un cierre del repo compartido
+
+
+def red(cmd, timeout: float = PLAZO_RED, check: bool = False, intentos: int = 1,
+        **kw) -> subprocess.CompletedProcess:
     """Orden git que habla con GitHub (fetch, ls-remote, push, clone): siempre con plazo y, al vencer, cae el árbol.
 
     Al vencer no lanza: devuelve returncode VENCIDO, que el llamador trata como cualquier fallo de red (check=False)
-    o que se convierte en CalledProcessError (check=True). tests/test_git_red_con_plazo.py exige pasar por aquí."""
-    try:
-        done = run(cmd, timeout=timeout, **kw)
-    except subprocess.TimeoutExpired as exc:
-        done = subprocess.CompletedProcess(cmd, VENCIDO, exc.output, exc.stderr)
+    o que se convierte en CalledProcessError (check=True). tests/test_git_red_con_plazo.py exige pasar por aquí.
+
+    `intentos` > 1 repite la orden tras un fallo: solo para las que se pueden repetir sin efecto (fetch, ls-remote)."""
+    for intento in range(1, intentos + 1):
+        try:
+            done = run(cmd, timeout=timeout, **kw)
+        except subprocess.TimeoutExpired as exc:
+            done = subprocess.CompletedProcess(cmd, VENCIDO, exc.output, exc.stderr)
+        if done.returncode == 0 or intento == intentos:
+            break
+        print(f'{orden_git(cmd)}: código {done.returncode} en el intento {intento} de {intentos}; se repite', flush=True)
+        threading.Event().wait(PAUSA_RED)
     if check:
         done.check_returncode()
     return done
