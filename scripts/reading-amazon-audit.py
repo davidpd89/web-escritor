@@ -939,6 +939,8 @@ def apply_ficha_completa(book, record, ficha, asins):
         puestos.append('duracion_audiolibro')
     for campo in ('traductores', 'ilustradores', 'otros_papeles'):
         valor = ficha.get(campo)
+        if campo != 'otros_papeles' and isinstance(valor, list):
+            valor = [n for n in valor if not reading_normalizar.es_el_sello(n, book)]  # el sello no es una persona
         if not (isinstance(valor, list) and valor):
             continue
         con_fuente = campo in PERSONAS_CON_FUENTE and fuente

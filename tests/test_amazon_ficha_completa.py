@@ -164,6 +164,16 @@ class ApplyFichaCompleta(unittest.TestCase):
         self.assertEqual(personas_jsonld(b), {'translator': [{'@type': 'Person', 'name': 'Carlos Abreu Fetter'}],
                                               'illustrator': [{'@type': 'Person', 'name': 'Ana Ilustra'}]})
 
+    def test_el_sello_firmado_como_traductor_no_entra(self):
+        # 30/12: «Trama Literaria (Traductor)» en la firma de sus clásicos daba una ficha de traductor a la editorial.
+        b = self.libro(editorial='Trama Literaria')
+        audit.apply_ficha_completa(b, registro({}), {'traductores': ['Trama Literaria']}, {})
+        self.assertNotIn('traductores', b)
+        self.assertNotIn('traductores_fuente', b)
+        c = self.libro(editorial='DK')
+        audit.apply_ficha_completa(c, registro({}), {'traductores': ['DK', 'Ana Pérez']}, {})
+        self.assertEqual(c['traductores'], ['Ana Pérez'])
+
     def test_sin_papel_no_se_deduce(self):
         datos = dict(EXTRACTO, firma=[{'nombre': 'Uno Autor', 'rol': '(Autor)'}, {'nombre': 'Dos Sin Papel'},
                                       {'nombre': 'Tres Prologo', 'rol': '(Prólogo)'}])
