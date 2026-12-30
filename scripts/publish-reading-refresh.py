@@ -33,7 +33,8 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          # Cifras de la web (nº de libros, autores…): build-human-site-stats.py las deriva del catálogo y las inyecta
          # en autor.html; cualquier PR que cambie el catálogo cambia estas cifras al regenerarse (#1980).
          'recomendaciones/menu.json',  # desplegables de la barra (menu_libros)
-         'autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json'}
+         'autor.html', 'data/site-human-stats.generated.html', 'data/site-human-stats.generated.json',
+         'data/atlas-routes-manifest.json'}
 
 
 def allowed_path(path):
@@ -54,6 +55,8 @@ def allowed_path(path):
         r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml|'  # hijos del índice sitemap.xml (sitemap_urls.CHILD_NAME)
         r'data/reading-publisher-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'data/reading-screen-texts/(?:de-)?q[0-9]+\.json|'
+        # El Atlas enlaza libros: regenerar-pr.yml rehace sus páginas y la tanda de textos caía aquí (#3509, 30/12).
+        r'atlas-literario/(?:[a-z0-9-]+/)?index\.html|'
         r'data/atlas/(?:libros-lugares|ciudades|ciudades-libros|ciudades-wikidata)\.json|'
         r'pagefind/[A-Za-z0-9_./-]+)', path)) and '..' not in path.split('/')
 

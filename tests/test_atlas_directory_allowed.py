@@ -26,6 +26,20 @@ class AllowedPath(unittest.TestCase):
                 self.assertFalse(mod.allowed_path(path))
 
 
+class TandaDeTextos(unittest.TestCase):
+    def test_la_tanda_regenerada_admite_las_paginas_del_atlas(self):
+        # 30/12 (#3509): regenerar-pr.yml rehízo 65 páginas del Atlas y su manifiesto, y el publicador las rechazó.
+        spec = importlib.util.spec_from_file_location('publish_reading_refresh', ROOT / 'scripts/publish-reading-refresh.py')
+        pub = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(pub)
+        for path in ('atlas-literario/index.html', 'atlas-literario/alicante/index.html', 'data/atlas-routes-manifest.json'):
+            with self.subTest(path):
+                self.assertTrue(pub.allowed_path(path))
+        for path in ('atlas-literario/../index.html', 'atlas-literario/dublin/app.js', 'data/atlas/catalogue.json'):
+            with self.subTest(path):
+                self.assertFalse(pub.allowed_path(path))
+
+
 class PublicaSinEsperar(unittest.TestCase):
     def test_abre_la_pr_con_auto_merge_y_no_espera_a_su_ci(self):
         """Del 08/12 al 25/12 todas las sincronizaciones acabaron en rojo esperando a la CI de su propia PR."""
