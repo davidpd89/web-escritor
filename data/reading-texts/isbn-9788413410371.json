@@ -1,34 +1,31 @@
 {
   "id": "isbn-9788413410371",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de manga desde los 9 años siguen a Trunks y la patrulla del Temps en este segundo volumen. El Senyor Mechikabra reúne las siete Boles de Drac obscures para revivir el Món demoníac obscur.",
+      "texto": "A partir de 9 años, los seguidores del manga de acción que ya conozcan el arco inicial encontrarán aquí el cierre de la primera misión. Yoichi Takahashi lleva a Trunks y al Kaiōshin del Temps contra el plan de Mechikabra.",
       "evidencias": [
         "edad_recomendada",
+        "genero_amazon",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El inicio indicado en los 9 años encaja con esta misión del Món demoníac obscur en 128 páginas. La amenaza de revivir ese mundo y la lucha de la patrulla del Temps, liderada por la Kaiōshin del Temps, aportan la tensión.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 128 páginas en tapa blanda y traducción de Daruma Serveis Lingüistics S.L., resulta manejable para lectores desde los 9 años. Su condición de segundo tomo exige haber leído el arranque para situar los bandos.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La Kaiōshin del Temps lidera a Trunks y los suyos contra el plan del Senyor Mechikabra. Aquí concluye la primera parte de la misión del Món demoníac obscur, adaptada del juego Dragon Ball Héroes.",
-      "evidencias": [
+        "formatos_disponibles",
+        "traduccion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bola de Drac Heroes n. 01 presenta el viaje en el tiempo de Trunks y su unión a la Patrulla del Temps. Este segundo volumen cierra la primera parte de la misión demoníaca.",
+      "texto": "Bola de Drac Heroes n. 01 comparte la franquicia y el equipo de patrulla temporal, pero abre el tablero en vez de rematar el arco. Capitán Tsubasa abandona la fantasía oscura para centrarse en el deporte escolar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -41,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "22eb8436909a7b02",
-  "origen": "meta-web"
+  "fuente_hash": "b30f7e935c056c52",
+  "origen": "gemini-web"
 }

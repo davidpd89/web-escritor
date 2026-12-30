@@ -4,45 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La comunidad distingue esta entrega de Mistoku firmada por S.a. Ediciones Saldaña. El sello Iki, de Ediciones Saldaña, S.a., la cataloga en ocio y aficiones. Son 96 páginas en castellano.",
+      "texto": "Los pequeños aficionados a resolver misterios mediante la deducción tienen aquí un cuaderno de dificultad progresiva. La organización de los desafíos permite familiarizarse con el razonamiento lógico antes de afrontar ejercicios que requieren mayor elaboración.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Saldaña, S.a. Sello: Iki registra tapa blanda como única vía. Mistoku - la comunidad suma 96 páginas en castellano. Su ISBN es 9791387746308, fechado el 2026-11-23.",
+      "modulo": "contenido_y_uso",
+      "texto": "Cada uno de los 40 misterios está construido para admitir una sola solución. La tipografía de gran tamaño facilita la lectura de los ejercicios y permite dedicar a cada problema el tiempo necesario para alcanzar una respuesta.",
       "evidencias": [
-        "editorial",
-        "formatos_disponibles",
-        "titulo",
-        "numero_paginas",
-        "idioma",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mistoku, de S.a. Ediciones Saldaña, comparte nombre y firma, pero no añade la comunidad al título. 12 canastas: 1 (Autor), de Carlos Álvarez, se aparta con canastas y numeración frente a Mistoku - la comunidad.",
+      "texto": "Mistoku comparte la organización progresiva de los desafíos y la práctica de la deducción. Aquel cuaderno identifica expresamente sus ejercicios con la lógica visual, mientras que Mistoku - la comunidad presenta sus misterios desde el razonamiento lógico en sentido general.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387746292",
-        "isbn-9791387719883"
+        "isbn-9791387746292"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be70739e4f8c8f39",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "22698309ce2b12f7",
+  "origen": "chatgpt-web"
 }

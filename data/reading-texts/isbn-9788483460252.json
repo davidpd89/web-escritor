@@ -1,32 +1,43 @@
 {
   "id": "isbn-9788483460252",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 224 páginas de prosa seca y alegórica, interesa a lectores acostumbrados a fábulas morales sin consuelo. Cormac McCarthy sitúa el recorrido en una cordillera de los Apalaches cercana al cambio de siglo.",
+      "texto": "Fábula seca de 224 páginas en bolsillo, apunta a lectores habituados a la violencia simbólica y los caminos yermos. Cormac McCarthy separa a dos hermanos en los Apalaches de finales del XIX.",
       "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial",
-        "autores"
+        "formatos_disponibles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sigue por separado la marcha de la madre y su hermano en los Apalaches —entre los siglos XIX y XX— mientras tres desconocidos hostiles cierran el cerco. El conflicto combina culpa familiar, engaño tras el abandono del bebé y errancia hacia un desenlace sombrío y apocalíptico.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Meridiano de sangre comparte la dureza moral y el paisaje hostil de Cormac McCarthy, pero cambia la búsqueda íntima por una errancia colectiva; No es país para viejos lleva su tensión hacia el thriller contemporáneo.",
+      "texto": "El guardián del vergel comparte el paisaje rural de Cormac McCarthy con un tono menos alegórico, frente a la fábula seca y el acoso de estas 224 páginas en bolsillo. Suttree ahonda en la marginalidad y la deriva existencial, desplazando el eje desde la persecución familiar hacia el retrato urbano.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ],
       "enlaces": [
-        "isbn-9788497939003",
-        "isbn-9788499896779"
+        "isbn-9788497939133",
+        "isbn-9786287897212"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "469dc4853d9f0852",
+  "fuente_hash": "f9f29e4b4ba320d1",
   "origen": "gemini-web"
 }

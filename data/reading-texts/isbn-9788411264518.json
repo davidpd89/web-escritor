@@ -1,31 +1,33 @@
 {
   "id": "isbn-9788411264518",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que continúan el diario de Pepe García Fajardo en la segunda novela de la cuarta serie. Casado por interés, descubre la inteligencia y el escepticismo religioso de su mujer.",
+      "texto": "La continuación del diario de Pepe García Fajardo en la cuarta serie reúne a los lectores de la sátira política decimonónica. Benito Pérez Galdós mezcla la alcoba y las camarillas ministeriales en 348 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los medios próximos al Gobierno y a la Corte muestran sus esperpénticas camarillas a través del diario de García Fajardo. El general Ramón María Narváez, el Espadón de Loja, afronta desde el poder las turbulencias europeas de mediados del siglo XIX. Las conspiraciones lo hacen abandonar el gobierno el 19 y 20 de octubre de 1849, en el gobierno relámpago.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza un matrimonio escéptico y una infidelidad con la crisis de octubre de 1849 frente a Ramón María Narváez. El interés reside en el contraste entre la vida privada del marqués y el gobierno relámpago.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Episodios nacionales IV: Los duendes de la camarilla es la tercera de la cuarta serie y sigue a Lucila y Tolomín. Narváez, la segunda, entra con Fajardo, ya marqués y casado por interés, en la Corte y sus conspiraciones. Cambia el amor perseguido por el matrimonio, la amante antigua y el poder moderado.",
+      "texto": "Exige haber leído Las tormentas del 48 para no perder el hilo del narrador, y prepara el terreno de Los duendes de la camarilla. Frente a Un faccioso más y algunos frailes menos, acentúa el retrato psicológico del poder.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411263962",
-        "isbn-9788411263818",
+        "isbn-9788411264457",
         "isbn-9788411263894"
       ]
     }
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e578cce0617d9bb0",
-  "origen": "meta-web"
+  "fuente_hash": "56dadb004dfad5ad",
+  "origen": "gemini-web"
 }

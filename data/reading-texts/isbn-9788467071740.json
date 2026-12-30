@@ -1,23 +1,30 @@
 {
   "id": "isbn-9788467071740",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los siguientes interesa a lectores de narrativa familiar centrada en la dependencia y el final de la vida. Carmen debe asumir los cuidados íntimos de su padre y afrontar una inversión de responsabilidades que le resulta difícil aceptar. La novela examina cómo cambia la relación entre generaciones cuando los mayores pierden su autonomía.",
+      "texto": "Carmen cuidando a su padre interesa a quien vive la decadencia de sus mayores en familia. Pedro Simón vuelve a las relaciones familiares tras Los ingratos y Los incomprendidos, ahora desde la hija que sobrevive.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura se centra en cómo una familia afronta que el padre ya no puede valerse solo. El gesto íntimo de limpiarle el culo abre el conflicto: Carmen se repite que es como con su hijo y comprueba que no lo es.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los incomprendidos también examina las dificultades de comunicación dentro de una familia. Allí, una excursión a los Pirineos desencadena una crisis entre padres e hijos; en Los siguientes, el conflicto nace del envejecimiento y la dependencia de los mayores. Ambas novelas tratan las responsabilidades familiares desde etapas vitales diferentes.",
+      "texto": "Los incomprendidos también entra en el corazón de una familia de Pedro Simón, con una expedición más amplia. Aquí el centro se estrecha en Carmen y en la muerte de los mayores, mientras Lo inesperado plantea aprender a quedarse.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467082159",
         "isbn-9788467064377"
       ]
     }
@@ -25,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "216803587a65c3df",
-  "origen": "copilot-web"
+  "fuente_hash": "20ae7c6e58b01f6f",
+  "origen": "meta-web"
 }

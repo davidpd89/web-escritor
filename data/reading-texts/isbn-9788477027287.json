@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788477027287",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vida de un trampero en las Montañas Rocosas interesa a lectores de aventuras del Oeste y supervivencia en la naturaleza. Samson J. Minard recorre territorios salvajes donde la caza y la construcción de refugios forman parte de su existencia. Su carácter se define por el valor, la resistencia y la defensa de su libertad.",
+      "texto": "Samson J. Minard en las Montañas Rocosas interesa a quien lee la novela del Oeste de tramperos solitarios. Vardis Fisher lo hace recorrer su hogar cazando, construyendo sus refugios y viviendo su libertad. La traducción de Gonzalo Quesada Gómez trae las 400 páginas en tapa dura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Matar o escapar del que mata ordena un mundo de lobos, pumas, grizzlies y gatos monteses. El valor, el temple y la compasión por los débiles resumen la filosofía de Sam. Otros tramperos como Jim Bridger comparten ese deambular solitario e incesante.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El Trampero retrata la vida de Samson J. Minard entre animales peligrosos, aislamiento y encuentros con otros habitantes de la frontera. Vardis Fisher presenta la libertad individual como principio que organiza sus decisiones. La novela relaciona la supervivencia material con valores personales como el coraje y la compasión hacia los indefensos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Trampero comparte con Aforismos el interés por expresar una visión de la vida mediante valores y principios personales. Khalil Gibran utiliza formulaciones breves de carácter filosófico. Vardis Fisher desarrolla esas cuestiones mediante la experiencia narrativa de Samson J. Minard, cuya libertad depende de sobrevivir en las Montañas Rocosas.",
+      "texto": "Centauros del desierto es la novela en que se basó la película de John Ford con John Wayne. El Trampero llegó al cine con Las aventuras de Jeremiah Johnson, de Sydney Pollack y Robert Redford. Una se mueve en el desierto; la otra, entre las Montañas Rocosas de Sam.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791388381522"
+        "isbn-9788477027447"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "be5cb5e2e61ee905",
-  "origen": "copilot-web"
+  "fuente_hash": "5211d95b902fe3be",
+  "origen": "meta-web"
 }

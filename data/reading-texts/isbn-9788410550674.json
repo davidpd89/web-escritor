@@ -1,47 +1,48 @@
 {
   "id": "isbn-9788410550674",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 10 a 14 años resulta el público más natural para esta lectura en cómic del drama de José Zorrilla. El volumen reúne 48 páginas en tapa dura dentro de Ediciones SM y condensa la apuesta de Don Juan Tenorio con don Luis Mejía. Encaja con quien busca un acercamiento rápido a los fantasmas y misterios del clásico sin el peso del texto íntegro.",
+      "texto": "De 10 a 14 años, Don Juan Tenorio acerca el teatro de José Zorrilla a lectores que disfrutan de los cómics. La apuesta entre don Juan y don Luis Mejía permite tratar el engaño y la responsabilidad en las relaciones amorosas. Los fantasmas y los misterios añaden un componente sobrenatural a esta versión gráfica del clásico.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "Funciona como primer contacto visual antes de abordar el verso íntegro en clase o en casa. La viñeta agiliza el duelo con don Luis Mejía y los pasajes espectrales sin exigir lectura densa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 10 y los 14 años, esta versión gráfica de Don Juan Tenorio presenta una historia de seducción y rivalidad amorosa. La apuesta con don Luis Mejía implica comportamientos moralmente cuestionables, mientras los fantasmas introducen elementos inquietantes. El tratamiento en cómic y sus 48 páginas facilitan una primera aproximación al conflicto del clásico.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La rivalidad entre don Juan Tenorio y don Luis Mejía convierte la seducción en una apuesta con consecuencias sentimentales. El conflicto plantea los límites morales del engaño amoroso y las decisiones tomadas para imponerse al rival. La historia incorpora fantasmas y misterios, combinando las relaciones imposibles con elementos sobrenaturales en formato cómic.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "De 10 a 14 años encaja con su extensión de 48 páginas y su encuadernación en cartoné, pensada para resistir el manoseo juvenil. La brevedad resume el mito a cambio de sacrificar matices del original.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Don Juan Tenorio: 453, que conserva el texto dramático completo con su carga religiosa, esta versión reduce el pleito a una síntesis ilustrada. Con La leyenda de don Juan Tenorio comparte el arquetipo del seductor, pero cambia la escena teatral por la secuencia gráfica.",
+      "texto": "Don Juan Tenorio, en sus versiones teatrales, desarrolla también la apuesta entre don Juan y don Luis Mejía. La versión en cómic presenta ese conflicto mediante viñetas y conserva los amores imposibles y los fantasmas. Las ediciones teatrales permiten acercarse al texto dramático de José Zorrilla, mientras esta ofrece una narración visual para lectores de 10 a 14 años.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "genero_amazon"
       ],
       "enlaces": [
+        "isbn-9791388581069",
+        "isbn-9788417782276",
         "isbn-9788496428225",
-        "isbn-9788498974454",
         "isbn-9788446018223"
       ]
     }
@@ -49,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b74da79f2021ca9a",
-  "origen": "gemini-web"
+  "fuente_hash": "6a273df6b224923f",
+  "origen": "copilot-web"
 }

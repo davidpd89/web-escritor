@@ -1,32 +1,39 @@
 {
   "id": "isbn-9788477653004",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta investigación biográfica en primera persona es adecuada para quienes siguen las crónicas familiares nacidas de los archivos domésticos. Dory Sontheimer reconstruye doce años de búsquedas tras hallar las siete cajas de su madre.",
+      "texto": "Quienes sigan investigaciones íntimas sobre el exilio tras el nazismo hallarán en Dory Sontheimer 340 páginas documentales. Doce años de rastreo entre cartas, pasaportes y viajes reconstruyen la historia oculta de sus padres.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
-        "edad_recomendada",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina la asimilación forzosa y el peso del secreto en la Barcelona franquista a partir de siete cajas halladas en casa. Su enfoque combina rigor de archivo con cercanía doméstica.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Cosas que nunca hablé con mi madre el peso de los silencios heredados, aunque aquí el rastreo cruza países y pasaportes. Frente a Ex, el eje no es la ruptura afectiva sino la identidad oculta.",
+      "texto": "Agustín penón y Federico García Lorca comparte el impulso detectivesco sobre biografías silenciadas, mientras que Franco confidencial aborda el poder y las intrigas del régimen desde otro ángulo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411194020"
+        "isbn-9788418567933",
+        "isbn-9788423368051"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7b609f791fa61ffe",
+  "fuente_hash": "0630f68a95f08a95",
   "origen": "gemini-web"
 }

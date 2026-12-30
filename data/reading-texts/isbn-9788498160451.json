@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "En 22 páginas de burla escénica, resulta sabroso para los lectores atraídos por la caricatura de escritores engreídos. Agustín Moreto y Cabaña centra esta pieza breve en un poeta vanidoso que no logra sostener su fama.",
+      "texto": "El poeta vanidoso interesa a quien lee los entremeses satíricos de Agustín Moreto y Cabaña en 22 páginas. Obsesionado con su propio talento, es incapaz de demostrarlo y solo busca impresionar a los demás. Su pedantería literaria y su lenguaje barroco lo vuelven caricaturesco.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Expone los vicios cotidianos y el abuso del ornamento verbal mediante diálogos que ridiculizan la pose culterana. El escenario funciona como espejo moral antes que como intriga compleja.",
+      "texto": "La burla del intelectual pretencioso convierte la comedia en enseñanza popular sobre los engaños. El abuso del lenguaje barroco y el ornamento verbal quedan ridiculizados en 22 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El desdén con el desdén traslada el ingenio de Agustín Moreto y Cabaña a una comedia de enredo amoroso de mayor aliento. Aquí domina el chiste metaliterario en formato mínimo.",
+      "texto": "El desdén con el desdén es una comedia de enredo del Siglo de Oro de Agustín Moreto y Cabaña. Entremés famoso del poeta se concentra en un solo blanco: el poeta pedante y ridículo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9791370844561",
         "isbn-9791370843656",
         "isbn-9788496428331"
       ]
@@ -34,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3b66848cc95f8c28",
-  "origen": "gemini-web"
+  "fuente_hash": "74d73f84954b7245",
+  "origen": "meta-web"
 }

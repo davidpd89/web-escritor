@@ -4,25 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las lectoras y los lectores juveniles de la historia breve conocen a Napoleón Bonaparte en la biografía esquemática de Alejandro Dumas. Su publicación inicial en Le Plutarque Français, en París en 1836, ocupó los ocho volúmenes de la colección.",
+      "texto": "Los lectores juveniles que busquen un perfil sintético de Napoleón Bonaparte encontrarán en Alexandre Dumas un recorrido directo. El texto, de 188 páginas, nació al calor del entusiasmo francés previo al traslado de sus restos en 1840.",
+      "evidencias": [
+        "genero_amazon",
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria imperial y la recepción pública de su figura vertebran esta semblanza esquemática. Su enfoque prioriza la claridad divulgativa sobre el aparato erudito, con el pulso de época propio de Dumas.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Anticiparse al regreso de las cenizas del Emperador a Francia en 1840 captó el entusiasmo napoleónico. Breve, sencilla y en el momento justo, la obra completa salió en París ese mismo año.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Luis Xiv y su Siglo sitúa su historia en la corte francesa del siglo XVII durante el reinado del rey Sol. El conde de Montecristo despliega la compleja trama de su folletín, frente a la biografía breve y sencilla de Napoleón.",
+      "texto": "Luis XIV y su Siglo comparte el gusto por la corte francesa y la prosa de Alexandre Dumas, pero amplía el fresco hacia un reinado completo. Frente a El conde de Montecristo, prescinde del enredo folletinesco para quedarse en el perfil biográfico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781021311061",
@@ -34,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e0afa95148fe6977",
-  "origen": "meta-web"
+  "fuente_hash": "825edb810076debf",
+  "origen": "gemini-web"
 }

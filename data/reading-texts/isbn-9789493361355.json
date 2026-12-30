@@ -1,19 +1,19 @@
 {
   "id": "isbn-9789493361355",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a aficionados a los sudokus que buscan un bloc de pasatiempos numéricos para resolver a su ritmo. Es la entrega 09 de la línea Desafío de Megastar, centrada en el juego y no en una lectura narrativa.",
+      "texto": "Los sudokus de nivel desafío interesan a aficionados que buscan resolver pasatiempos numéricos de forma habitual. Este bloc de Megastar reúne ejercicios centrados en los números, dentro de una colección que también incluye crucigramas. Sus 192 páginas permiten dedicar distintas sesiones a la resolución de problemas sin seguir una lectura narrativa.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "editorial"
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El enfoque es puramente lúdico: completar sudokus como pasatiempo de números, dentro de una colección de blocs Desafío. Megastar lo presenta junto a otros títulos para amantes de las palabras y los números, sin contenido teórico.",
+      "modulo": "encaje_documentado",
+      "texto": "El formato de bloc convierte los sudokus en una actividad de resolución individual, organizada alrededor de retos numéricos. La denominación Desafío identifica la colección de Megastar, aunque no establece una escala precisa de dificultad. La propuesta consiste en trabajar sobre los ejercicios del propio libro, sin explicaciones teóricas ni una historia que seguir.",
       "evidencias": [
         "sinopsis_editorial",
         "titulo"
@@ -21,20 +21,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Diccionario Collins gem francés-español sirve para consultar vocabulario y llevarlo encima, no para resolver pasatiempos. España 2027. La Guida Michelin selecciona restaurantes, mientras este bloc se usa escribiendo números en sus 192 páginas.",
+      "texto": "Bloc de Sudokus 12 comparte con este volumen la misma clase de pasatiempo y el sello Desafío de Megastar. Bloc de Crucigramas 12 pertenece también a esa colección, pero sustituye los ejercicios numéricos por juegos de palabras. La distinción práctica está en la actividad: resolver cuadrículas de números o trabajar con vocabulario y definiciones.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425343148",
-        "isbn-9782067276055"
+        "isbn-9789493361850",
+        "isbn-9789493482067"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "83fb69e0af046732",
-  "origen": "meta-web"
+  "fuente_hash": "212f78703221da5c",
+  "origen": "copilot-web"
 }

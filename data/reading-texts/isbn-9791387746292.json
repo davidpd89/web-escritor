@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mistoku, de S.a. Ediciones Saldaña, se sitúa en ocio y tiempo libre con 96 páginas. Es una propuesta breve de entretenimiento, distinta de un manual extenso o de una novela larga.",
+      "texto": "Los niños que disfrutan de los enigmas visuales pueden practicar aquí la observación y la deducción. Los misterios se organizan por niveles de complejidad, lo que permite adquirir soltura con los problemas iniciales antes de pasar a los más exigentes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones Saldaña, S.a. Sello: Iki lo publica en tapa blanda con 96 páginas. No figuran Kindle ni audiolibro entre sus formatos disponibles.",
+      "modulo": "contenido_y_uso",
+      "texto": "El cuaderno contiene 40 problemas visuales, cada uno diseñado con una respuesta válida. El tamaño amplio de las letras facilita la consulta de los planteamientos y favorece que el niño pueda trabajar sin necesidad de mantener un ritmo determinado.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mistoku - la comunidad comparte el nombre Mistoku y la autoría de S.a. Ediciones Saldaña. Este volumen se titula solo Mistoku y suma 96 páginas, sin la referencia a la comunidad en el título.",
+      "texto": "Mistoku - la comunidad ofrece una estructura semejante de misterios ordenados por dificultad. Ambos cuadernos permiten ejercitar la deducción, aunque Mistoku identifica específicamente la lógica visual como la base de sus actividades infantiles.",
       "evidencias": [
+        "afines_catalogo",
         "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387746308"
@@ -37,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "a82c7713cf6df42b",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "026cbee1bdb77c23",
+  "origen": "chatgpt-web"
 }

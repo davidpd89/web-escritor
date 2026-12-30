@@ -1,53 +1,50 @@
 {
   "id": "isbn-9788420608938",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores interesados en los dilemas morales de Shylock y Antonio, más allá del enredo nupcial de Bassanio y Porcia, hallarán aquí un clásico de 160 páginas. Lo publica Alianza Editorial.",
+      "texto": "El aval fracasado y Shylock interesan a quien lee a William Shakespeare entre amor y deuda. Bassanio y Porcia forman la relación amorosa frente a la reclamación sanguinaria del usurero.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Tres parejas acaban unidas en el último acto, pero Shylock y Antonio quedan arruinados y derrotados. El antisemitismo propio de la época tiñe ese contraste entre comedia y pérdida.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora la traducción de Luis Astrana Marin y el prólogo de Vicente Molina Foix dentro de la Biblioteca Shakespeare de Alianza Editorial. Sus 160 páginas se ofrecen en tapa dura, tapa blanda y Kindle.",
+      "texto": "Luis Astrana Marin traduce y Vicente Molina Foix prologa esta edición de Alianza Editorial. Son 160 páginas en tapa dura dentro de la Biblioteca Shakespeare, también en tapa blanda. El prólogo señala a Shylock y a Antonio como los auténticos protagonistas.",
       "evidencias": [
         "traduccion",
         "otros_papeles",
-        "edicion",
         "editorial",
         "numero_paginas",
+        "edicion",
+        "titulo",
         "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cruza el aval incumplido y la reclamación de Shylock con el cortejo de Bassanio y Porcia, enmarcados en el antisemitismo de su época. El prólogo desplaza el centro hacia la amargura de Antonio y el usurero frente al final feliz de las parejas.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte colección y tono con Mucho ruido y pocas nueces, pero oscurece el humor con la reclamación legal y la fractura identitaria. Se aparta de Romeo y Julieta, centrada en el duelo de linajes.",
+      "texto": "La tempestad, la última obra en solitario de William Shakespeare, funde el ámbito de lo real con lo mágico. El mercader de Venecia se queda en el aval fracasado, en Shylock y en las tres parejas de amantes. Bassanio y Porcia aportan el lado amable frente a la reclamación del usurero.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420608945",
-        "isbn-9788420651408"
+        "isbn-9788491044123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e68ec37248c3cf66",
-  "origen": "gemini-web"
+  "fuente_hash": "4755271d9001a3a4",
+  "origen": "meta-web"
 }

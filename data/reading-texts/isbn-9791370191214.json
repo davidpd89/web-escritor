@@ -4,33 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la poesía de Federico García Lorca encontrarán en Romancero gitano: 1 (Universales) un volumen centrado en el romancero. La publicación de Ed. Perelló reúne esta lectura poética en 62 páginas.",
+      "texto": "Dieciocho romances de 1928, bajo la luna de Andalucía, forman el libro más conocido de Federico García Lorca. Interesa a quien busca poesía de símbolos y presagios, y ocupa el número 14 de Centenario de la generación del 27.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Olivares, fraguas y caminos solitarios acogen a gitanos perseguidos y mujeres de amores imposibles. La lectura es lírica y narrativa a la vez: cada romance renueva la tradición popular con deseo, pasión y muerte.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romancero gitano (Contemporánea) ofrece otra edición del mismo poemario de Federico García Lorca. Poema del Cante Jondo; Romancero gitano (Centenario Generación del 27) amplía la lectura al reunir el romancero con otra composición poética del autor.",
+      "texto": "La selección de Lorca esencial reúne una parte más amplia de la producción de Federico García Lorca, con su mezcla de la tradición y la vanguardia. El Romancero gitano se limita a sus dieciocho romances andaluces, y en este volumen las ilustraciones de Alberto G Ayerbe acompañan su universo de la luna, los olivares y las fraguas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788467036152",
-        "isbn-9788446035350",
-        "isbn-9788437601144"
+        "isbn-9791388435157",
+        "isbn-9788441436664"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "789cbdd8d4dfd561",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "0a5cc1037b96407f",
+  "origen": "meta-web"
 }

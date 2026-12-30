@@ -1,49 +1,49 @@
 {
   "id": "isbn-9788420691848",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela picaresca en prosa y verso conviene a los lectores de clásicos latinos con humor y habla popular. Petronio, árbitro del gusto en la corte de Nerón, sigue a tres jóvenes por tabernas y burdeles.",
+      "texto": "Quienes disfruten del humor descarado y la picaresca fragmentaria encontrarán en Petronio un clásico de 344 páginas. Las andanzas de tres jóvenes por Campania y la Magna Grecia alternan prosa, verso y relatos intercalados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "José Carlos Miralles firma la introducción y la traducción de esta edición en tapa dura de Alianza Editorial. Sus 344 páginas recogen los fragmentos extensos que han llegado hasta nosotros.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "traduccion",
-        "edicion",
-        "editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La matrona de Éfeso, el licántropo y la cena de Trimalción se mezclan con las aventuras principales. El realismo y la percepción del carácter sostienen la sátira menipea de fondo.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina escenas de taberna, la matrona de Éfeso y la cena de Trimalción con oído para el habla popular. Su fuerza reside en el retrato corrosivo de costumbres más que en un argumento cerrado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial presenta este volumen en tapa dura con introducción y traducción de José Carlos Miralles Maldonado. Llegó en octubre de 2014 dentro de su catálogo de clásicos grecolatinos.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "traduccion",
+        "fecha_publicacion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El satiricon en la edición de Edaf presenta al mismo Petronio de la época de Nerón y de Roma. Frente a esa otra versión, aquí mandan la introducción y la traducción de Miralles.",
+      "texto": "Babbitt comparte el pulso satírico sobre tipos sociales, pero cambia las tabernas mediterráneas por la respetabilidad burguesa moderna. Disfuncional conserva la comedia incómoda del entorno familiar en clave gráfica.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441406803"
+        "isbn-9788418040924"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c857bb506edc3d7f",
-  "origen": "meta-web"
+  "fuente_hash": "76d4bebdd6ba6caf",
+  "origen": "gemini-web"
 }

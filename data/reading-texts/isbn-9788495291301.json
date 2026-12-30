@@ -1,49 +1,55 @@
 {
   "id": "isbn-9788495291301",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Veinticinco años de dramaturgia de Juan Mayorga, pensados para lectores habituados al texto escénico denso y de raíz política. El volumen reúne veinte piezas en 776 páginas para lectura de largo aliento.",
+      "texto": "Quienes lean teatro político y poético de largo recorrido tienen en Juan Mayorga veinte piezas reunidas en 776 páginas. El volumen recorre veinticinco años de escritura, de El chico de la última fila a Reikiavik.",
       "evidencias": [
         "autores",
-        "sinopsis_editorial",
         "numero_paginas",
-        "edad_recomendada"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicado desde los 16 años, afronta dominación, conflictos armados y violencia moral sin concesiones. Su densidad discursiva exige lectores habituados al drama de ideas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Cruza episodios históricos, parábolas sociales y figuras reales como Bulgákov o Santa Teresa. El conflicto nace del choque entre el lenguaje escénico y las zonas opacas de la conciencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora tres piezas inéditas, Angelus Novus, Los yugoslavos y Reikiavik, además de rescatar títulos de su arranque como Siete hombres buenos. Suma la introducción de Claire Spooner y el cierre autobiográfico Mi padre lee en voz alta.",
+      "texto": "Esta antología en tapa blanda reúne veinte piezas de Juan Mayorga con prólogo de Claire Spooner y cierre autobiográfico del autor. Rescata títulos como Siete hombres buenos y suma tres obras inéditas.",
       "evidencias": [
         "edicion",
-        "sinopsis_editorial",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Alterna figuras históricas, conflictos sociales y fábulas poéticas bajo una mirada crítica sobre el poder y la memoria. Sus diálogos funcionan como examen moral antes que como entretenimiento ligero.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Bajarse al moro, anclada en el costumbrismo de los ochenta, aquí predomina la parábola histórica y ética. Con 1936 comparte el diálogo con el pasado, pero amplía el espectro a toda una trayectoria.",
+      "texto": "Palabra de perro estrecha la mirada hacia una reescritura cervantina en el mismo sello, mientras que 1936 acota el trabajo coral a un verano bélico concreto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469891285"
+        "isbn-9788418782961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "235f5077df291ae3",
+  "fuente_hash": "37c6c94222e26d31",
   "origen": "gemini-web"
 }

@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles de narrativa contemporánea que aceptan una lectura de 300 páginas. Quien busque un libro infantil breve o una novela de género fantástico encontrará otra propuesta en Care Santos.",
+      "texto": "A partir de 14 años, conviene a seguidores de Care Santos y de la serie Mentida que buscan un giro dramático sobre el miedo. Es la tercera entrega del ciclo en esta edición de Edebé.",
       "evidencias": [
-        "categorias",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "autores",
+        "saga_amazon",
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Por: 39 (Periscopi) se vende en tapa blanda de Edebé, en castellano y con 300 páginas, suficiente para varias sesiones sin resultar un tomo de sobremesa. La flexibilidad ayuda a sostenerlo con una mano y a llevarlo en la mochila junto a cuadernos. Para conservarlo bien durante la lectura escolar o el préstamo, conviene proteger las esquinas y no doblar la cubierta hacia atrás.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde 14 años, gira en torno al quiebre repentino, el miedo y el temor a vivir. El peso emocional de ese giro puede resultar denso para quien busque aventura ligera dentro de la franja juvenil de 12 años en adelante. Su disponibilidad en tapa blanda, Kindle y audiolibro permite modular la escucha o la pausa.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con LOS MEDINA (Periscopio): 103, también de Care Santos, por autoría y público juvenil. Por: 39 (Periscopi) se distingue por su título breve y su extensión de 300 páginas.",
+      "texto": "Éric comparte la voz de Care Santos y su órbita juvenil, pero se detiene en la obsesión por el futuro en vez del miedo inmediato de esta tercera entrega de Mentida. El Círculo Escarlata desplaza el conflicto hacia el misterio sobrenatural.",
       "evidencias": [
         "afines_catalogo",
         "autores",
-        "titulo",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468363424"
+        "isbn-9788468348964"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7a798bc3e6b866a9",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ce8ad2069f7bc716",
+  "origen": "gemini-web"
 }

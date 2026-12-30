@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vertiente romántica de los clásicos de Jane Austen interesa a lectores adultos que buscan narrativa de ambientación histórica. Rinoceronte Editora recupera Emma: 3 (Nueva) en castellano, dentro de su catálogo de clásicos literarios.",
+      "texto": "Los intentos de Emma Woodhouse por organizar matrimonios interesan a lectores de comedia social clásica. La protagonista dispone de independencia económica, pero sus intervenciones en las relaciones ajenas desencadenan malentendidos y consecuencias que no había previsto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Emma utiliza el deseo de intervenir en la vida sentimental de otras personas como motor del conflicto. La relación con Harriet Smith permite observar cómo las buenas intenciones pueden convertirse en intromisiones. El humor surge de los errores de juicio y de sus efectos sociales.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emma (Pocket) ofrece otra presentación de la misma novela de Jane Austen, mientras que Emma: 3 (Nueva) corresponde a la publicación de Rinoceronte Editora. Las obras maestras de Jane Austen (Cofanetto) amplía la lectura a una recopilación de su producción narrativa.",
+      "texto": "La abadía de Northanger comparte el humor de Jane Austen, pero desarrolla una historia distinta. Orgullo y prejuicio también examina las relaciones sentimentales y las convenciones sociales. Emma centra la atención en una protagonista que intenta decidir el futuro amoroso de sus amistades.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387752606",
-        "isbn-9791388015564"
+        "isbn-9788408293910",
+        "isbn-9788467045642"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "454efec314523d83",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "fd5bc86be4e7b7a2",
+  "origen": "copilot-web"
 }

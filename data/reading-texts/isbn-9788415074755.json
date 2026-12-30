@@ -4,14 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a los lectores de novela militar sobre los comienzos de la Guerra Civil en Madrid. Un seminarista es fusilado por milicianos en julio de 1936 y sus hermanos no olvidan el crimen.",
+      "texto": "Los lectores de ficción bélica extensa que toleren un arranque seco tienen en Manuel Jimenez Delgado una novela de 700 páginas. Parte del fusilamiento de un seminarista en el Madrid de julio de 1936 y del recuerdo de sus hermanos.",
       "evidencias": [
+        "genero_amazon",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El fusilamiento queda sin castigo para los culpables, pero no para la memoria de los hermanos. Esa deuda familiar sostiene una novela extensa sobre un crimen inicial de la guerra.",
+      "texto": "El agravio sin castigo en los primeros compases de la contienda marca el tono de todo el volumen. Propone un seguimiento largo y grave más que una sucesión ágil de escaramuzas.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
@@ -19,12 +22,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Guerra de las Dos Rosas. Trinidad abarca un reino, dos familias y treinta años de guerra. Y las Cartas Dejaron de Llegar se concentra en Madrid, en julio de 1936 y en un seminarista fusilado.",
+      "texto": "La Guerra de las dos rosas III comparte el peso de las represalias dinásticas y la extensión ambiciosa, pero traslada el conflicto a la Inglaterra medieval. La Guerra de las Dos Rosas. Trinidad amplía el arco familiar a tres décadas de disputa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788416634613",
         "isbn-9791388273049"
       ]
     }
@@ -32,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "eaed05b185f3bf0e",
-  "origen": "meta-web"
+  "fuente_hash": "471dee8a86aedb83",
+  "origen": "gemini-web"
 }

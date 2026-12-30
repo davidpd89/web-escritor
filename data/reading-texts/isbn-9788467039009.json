@@ -1,53 +1,46 @@
 {
   "id": "isbn-9788467039009",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes buscan una mirada dramática sobre el liderazgo y la traición política tienen aquí la figura de Julio César en 160 páginas de Austral Editorial. Cuenta con traducción de Ángel-Luis Pujante.",
+      "texto": "Los mecanismos del poder interesan a quien lee tragedia política de William Shakespeare. Contrasta virtudes y defectos de los protagonistas siguiendo a Plutarco en las Vidas paralelas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "traduccion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ambivalencia de los personajes complica una obra en apariencia muy sencilla sobre el emperador romano. Las ironías del destino y el valor de la anécdota sostienen esa indagación en el poder y en la naturaleza humana. Plutarco, en las Vidas paralelas, marca la pauta de virtudes y defectos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Presenta edición y traducción de Ángel-Luis Pujante en la línea Clásica de Austral Editorial, con 160 páginas en tapa blanda y Kindle. Favorece la limpieza del texto dramático para estudio y lectura continuada.",
+      "texto": "Ángel-Luis Pujante traduce y edita el texto para Austral Editorial en tapa blanda. Son 160 páginas de la colección Clásica.",
       "evidencias": [
-        "edicion",
+        "titulo",
         "traduccion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Toma de Plutarco el contraste entre virtudes y debilidades para retratar la figura disputada de Julio César. El relativismo y la ambivalencia de los personajes evitan el juicio simple sobre el poder.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "edicion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte sello y traducción con Macbeth, pero sustituye el pacto sobrenatural por la conspiración republicana. Difiere de El mercader de Venecia / Como gustéis, volcada en la comedia romántica.",
+      "texto": "Macbeth cuenta la historia de un crimen y de un castigo entre la brujería y los elementos sobrenaturales. Julio César se detiene en el poder romano, en Plutarco y en la ambivalencia de sus protagonistas. Una acelera la acción; la otra contrasta las virtudes y los defectos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467037647",
-        "isbn-9788420608938"
+        "isbn-9788491056577"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32cfc4cbe65b6227",
-  "origen": "gemini-web"
+  "fuente_hash": "cf16cd55817a1d1c",
+  "origen": "meta-web"
 }
