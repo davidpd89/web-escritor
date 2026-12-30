@@ -198,6 +198,8 @@ AUTORES_UNIFICADOS = {
     'Jiddu Krishnamurti': ('Krishnamurti',),
     'Francisco Delicado': ('F. Delicado',),
     'Diego de Landa': ('Diego Landa',),
+    'Pedro Calderón de la Barca': ('Calderón de la Barca',),
+    'Juan E. Piccoli': ('Juan E: Piccoli',),
     'Bonalletra Alcompàs': ('Bonalletra',),
     # 30/12: nombre y apellido cambiados de sitio, sin tilde o con tratamiento en la fuente.
     'William James': ('James William',),
