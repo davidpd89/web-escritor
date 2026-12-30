@@ -26,14 +26,15 @@ from site_shell import inject_shell_auto  # noqa: E402
 DATA = "data/communities.json"
 PAGE = "comunidad/index.html"
 URL = "https://davidportodiaz.com/comunidad/"
-TITLE = "Comunidad lectora en Telegram y Discord | David Porto Díaz"
+TITLE = "Canales de libros en WhatsApp, Telegram y Discord | David Porto Díaz"
 META_DESCRIPTION = (
-    "Únete gratis a Telegram o Discord: resumen diario de novedades editoriales a las 11:30, "
+    "Únete gratis en WhatsApp, Telegram o Discord: resumen diario de novedades editoriales a las 11:30, "
     "libros Kindle gratis, audiolibros y un canal por género."
 )
 INVITE_HOSTS = {
     "telegram": {"t.me", "telegram.me"},
     "discord": {"discord.gg", "discord.com"},
+    "whatsapp": {"whatsapp.com"},
 }
 SECTIONS = {
     "al-dia": ("Para estar al día", "Avisos automáticos a partir del catálogo de libros recomendados."),
@@ -42,14 +43,15 @@ SECTIONS = {
 }
 STATUS_LABEL = {"active": "Activo", "planned": "Próximamente"}
 ICONS = {
+    "whatsapp": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c-.4 3 3 6.6 6.3 6.5l.7-1.6-2.2-1-1 1c-1.2-.4-2.3-1.6-2.8-2.7l1-1-1-2.2-1 1z" fill="currentColor" stroke="none"/></svg>',
     "telegram": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM9.6 14.4l-.4 4.1-1.4-4.6 10.4-6.6-8.6 7.1z"/></svg>',
     "discord": '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.7 16.7 0 0 0 5.1 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.9l.4-.3a11.9 11.9 0 0 0 10.8 0l.4.3c-.5.4-1.1.7-1.7.9l1.1 1.8a16.6 16.6 0 0 0 5.1-2.6c.4-4.3-.7-8-3-11.4zM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>',
 }
 FAQ = [
     ("¿Cuesta algo unirse?",
-     "No. Los canales y el servidor son gratuitos y no piden registro en esta web. Solo necesitas una cuenta de Telegram o de Discord."),
+     "No. Los canales y el servidor son gratuitos y no piden registro en esta web. Solo necesitas una cuenta de WhatsApp, Telegram o Discord."),
     ("¿Verán los demás mi número de teléfono?",
-     "En los canales de Telegram, no: solo publica el canal y las personas suscritas no ven quién más está dentro."),
+     "En los canales de WhatsApp y de Telegram, no: solo publica el canal y quienes lo siguen no ven quién más está dentro."),
     ("¿Cuántos mensajes voy a recibir?",
      "Depende del canal. Resumen del día envía un solo mensaje diario; Próximos lanzamientos, uno cada lunes; Novedades del día y los canales por género publican un mensaje por libro. Kindle publica unos pocos libros cada tarde y Audiolibros, hasta cinco al día. Las novedades salen a las 11:30 (hora de Madrid) y, si un día no hay libros nuevos, no se publica nada. Puedes silenciar cualquier canal sin salir de él."),
     ("¿Qué canal me conviene?",
@@ -173,6 +175,17 @@ def render_telegram(config: dict) -> str:
     )
 
 
+def render_whatsapp(config: dict) -> str:
+    platform = config["platforms"]["whatsapp"]
+    cards = "".join(render_group(g, platform["name"]) for g in config["groups"] if g["platform"] == "whatsapp")
+    return (
+        '<section class="community-platform community-platform--whatsapp" id="whatsapp" aria-labelledby="whatsapp-title">'
+        '<h2 id="whatsapp-title">Canales de WhatsApp</h2>'
+        + render_platform_intro("whatsapp", platform)
+        + f'<div class="community-block"><ul class="community-grid">{cards}</ul></div></section>'
+    )
+
+
 def render_discord(config: dict) -> str:
     platform = config["platforms"]["discord"]
     groups = [g for g in config["groups"] if g["platform"] == "discord"]
@@ -207,7 +220,7 @@ def json_ld(config: dict) -> str:
                 "@type": "CollectionPage",
                 "@id": f"{URL}#page",
                 "url": URL,
-                "name": "Comunidad lectora en Telegram y Discord",
+                "name": "Canales de libros en WhatsApp, Telegram y Discord",
                 "description": META_DESCRIPTION,
                 "inLanguage": "es",
                 "isPartOf": {"@id": "https://davidportodiaz.com/#website"},
@@ -273,7 +286,7 @@ def render(config: dict) -> str:
   <main id="contenido" class="v1-main" tabindex="-1" data-family="community">
     <nav class="community-crumbs" aria-label="Migas de pan"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <a href="/redes-sociales/">Redes sociales</a> <span aria-hidden="true">/</span> <span aria-current="page">Comunidad</span></nav>
     <section class="community-hero" aria-labelledby="community-title">
-      <p class="community-eyebrow">Telegram · Discord</p>
+      <p class="community-eyebrow">WhatsApp · Telegram · Discord</p>
       <h1 id="community-title">Únete a la comunidad lectora</h1>
       <p class="community-lead">Los libros que salen hoy a la venta en España, cada día a las 11:30: en un solo mensaje, libro a libro o solo de tus géneros favoritos. Elige tu plataforma y quédate solo con lo que te interesa.</p>
       <ul class="community-rhythm">
@@ -282,14 +295,15 @@ def render(config: dict) -> str:
         <li><strong>Kindle y audiolibros</strong> Ebooks gratis y en oferta cada tarde, y novedades para escuchar.</li>
         <li><strong>Libro a libro</strong> Novedades del día y canales por género: portada, autor, editorial y sinopsis.</li>
       </ul>
-      <p class="community-switch"><a href="#telegram">{ICONS["telegram"]}<span>Telegram</span></a><a href="#discord">{ICONS["discord"]}<span>Discord</span></a></p>
+      <p class="community-switch"><a href="#whatsapp">{ICONS["whatsapp"]}<span>WhatsApp</span></a><a href="#telegram">{ICONS["telegram"]}<span>Telegram</span></a><a href="#discord">{ICONS["discord"]}<span>Discord</span></a></p>
     </section>
+    {render_whatsapp(config)}
     {render_telegram(config)}
     {render_discord(config)}
     <section class="community-how" aria-labelledby="community-how-title">
       <h2 id="community-how-title">Cómo funciona</h2>
       <ul>
-        <li><strong>Gratis y sin registro aquí.</strong> Te unes desde la propia app de Telegram o Discord.</li>
+        <li><strong>Gratis y sin registro aquí.</strong> Te unes desde la propia app de WhatsApp, Telegram o Discord.</li>
         <li><strong>Avisos automáticos.</strong> Salen del <a href="/recomendaciones/">catálogo de libros recomendados</a>, el mismo que ves en la web.</li>
         <li><strong>Tú decides el ritmo.</strong> Únete solo a los géneros que te interesan y silencia o abandona cualquier canal cuando quieras.</li>
       </ul>
