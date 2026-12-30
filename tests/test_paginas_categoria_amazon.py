@@ -121,7 +121,7 @@ class PaginasCategoriaAmazonTest(unittest.TestCase):
             self.assertNotIn('FAQPage', types, c['key'])
             item_list = next(n for n in nodes if n.get('@type') == 'ItemList')
             main = html.split('<main', 1)[1].split('</main>', 1)[0]
-            listed = ''.join(re.findall(r'<ul class="catalogue-author-books">(.*?)</ul>', main, re.S))
+            listed = ''.join(re.findall(r'<ul id="category-[a-z]+-list"[^>]*>(.*?)</ul>', main, re.S))
             in_html = list(dict.fromkeys(re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)))
             in_schema = [i['url'].removeprefix(builder.SITE) for i in item_list['itemListElement']]
             self.assertEqual(in_html, in_schema, c['key'])

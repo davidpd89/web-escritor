@@ -222,7 +222,7 @@ class PaginasParecidosTest(unittest.TestCase):
         data = self.data([anchor, *fiables, *otros])
         picks = builder.parecidos_de(data, anchor)
         html = builder.render_parecidos(anchor, picks, data, self.template)
-        listed = html.split('<ol class="catalogue-author-books">', 1)[1].split('</ol>', 1)[0]
+        listed = html.split('<ul class="catalogue-related__rejilla">', 1)[1].split('</ul>', 1)[0]
         in_html = list(dict.fromkeys(re.findall(r'<a [^>]*href="(/recomendaciones/libros/[^"#]+/)"', listed)))
         graphs = [json.loads(m) for m in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)]
         item_list = next(n for g in graphs for n in g.get('@graph', [g]) if n.get('@type') == 'ItemList')

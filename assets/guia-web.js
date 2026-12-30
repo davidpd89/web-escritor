@@ -146,7 +146,7 @@
       id: 'novedades-semana',
       ruta: /^\/recomendaciones\/novedades-de-la-semana\/?$/,
       pasos: [
-        ['header.catalogue-author-hero', 'Novedades de la semana', 'Todo lo que sale esta semana, de lunes a domingo.'],
+        ['header.bk-continuacion', 'Novedades de la semana', 'Todo lo que sale esta semana, de lunes a domingo.'],
         ['section[aria-labelledby="week-genres"]', 'Géneros de la semana', 'Toca un género para ver solo sus novedades.'],
         ['section[aria-labelledby^="week-20"]', 'Día a día', 'Qué sale cada día, para no perderte el que esperas.'],
         ['section[aria-labelledby="week-ahead"]', 'Lo que viene', 'Lo anunciado para las próximas semanas, por si quieres reservar.'],

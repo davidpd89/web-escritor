@@ -249,7 +249,7 @@ for (const mobile of [false, true]) {
       ok(!page.errors.length, 'sin errores JS', page.errors.join(' | '));
       await browser.close();
       ({ browser, page } = await open(mobile, `/recomendaciones/categorias/novela/${tipo}/`));
-      const link = page.locator('.genre-actions a[href^="/recomendaciones/#"]').first();
+      const link = page.locator('.bk-ver-todo a[href^="/recomendaciones/#"]').first();
       const total = Number(((await link.textContent()) || '').replace(/\D/g, ''));
       await tap(page, link); await page.waitForURL(u => u.pathname === '/recomendaciones/');
       await ready(page); const b = await snap(page);
