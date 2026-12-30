@@ -199,6 +199,34 @@ class VozSinAudiolibro(unittest.TestCase):
         self.assertEqual(n.normalizar_voz(libro), 0)
 
 
+class SelloComoPersona(unittest.TestCase):
+    """30/12: Amazon firma tres clásicos de Trama Literaria con «Trama Literaria (Traductor)»; salía una ficha de
+    traductor con su @id y la editorial quedaba con dos (scripts/check-canonical-entity-ids.py, rojo en main)."""
+
+    FUENTE = {'origen': 'amazon_ficha_firma', 'url': 'https://www.amazon.es/dp/8418145528', 'fecha': '2026-12-28'}
+
+    def test_el_sello_sale_de_traductores_con_su_fuente(self):
+        b = libro(editorial='Trama Literaria', traductores=['Trama Literaria'], traductores_fuente=dict(self.FUENTE))
+        self.assertEqual(n.normalizar([b]), 1)
+        self.assertNotIn('traductores', b)
+        self.assertNotIn('traductores_fuente', b)
+        self.assertEqual(n.normalizar([b]), 0, 'idempotente')
+
+    def test_queda_la_persona_y_vale_sin_tildes_ni_razon_social(self):
+        b = libro(editorial='Ediciones Ñandú, S.L.', traductores=['ediciones nandu', 'Ana Pérez'],
+                  traductores_fuente=dict(self.FUENTE), ilustradores=['Ediciones Ñandú'])
+        self.assertEqual(n.normalizar_persona_que_es_el_sello(b), 2)
+        self.assertEqual((b['traductores'], b['traductores_fuente']), (['Ana Pérez'], self.FUENTE))
+        self.assertNotIn('ilustradores', b)
+
+    def test_quien_se_publica_a_si_mismo_y_los_otros_papeles_no_se_tocan(self):
+        b = libro(autores=['Kevin Manly'], editorial='Kevin Manly', ilustradores=['Kevin Manly'],
+                  otros_papeles=[{'nombre': 'Editorial Nazarí', 'papel': 'Redactor'}])
+        antes = copy.deepcopy(b)
+        self.assertEqual(n.normalizar_persona_que_es_el_sello(b), 0)
+        self.assertEqual(b, antes)
+
+
 class FirmasPegadas(unittest.TestCase):
     """27/12: lo que Amazon pega a la firma («Auto Laura Cosci») creaba una ficha de autor aparte."""
 
