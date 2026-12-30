@@ -304,6 +304,16 @@ def test_la_puerta_no_construye_la_web_en_actions(tmp_path, monkeypatch):
     assert pp.LEE_GENERADO.search(str(aviso.value))
 
 
+def test_el_recuento_final_sigue_a_sus_subpruebas() -> None:
+    raya = '=' * 70 + '\n'
+    sub = raya + "FAIL: test_a (m.C.test_a) (page='recomendaciones/libros/x/index.html')\nfalta ficha\n"
+    eco = raya + 'FAIL: test_a (m.C.test_a)\nAssertionError: 0 not greater than 0 : No se revisó ninguna autoría\n'
+    assert puerta_previa.solo_falta_lo_generado(sub + eco)
+    assert not puerta_previa.solo_falta_lo_generado(eco)
+    for malo in ('FAIL: test_a (m.C.test_a) (page=2)\nautor distinto\n', 'FAIL: test_b (m.C.test_b)\nrota\n'):
+        assert not puerta_previa.solo_falta_lo_generado(sub + eco + raya + malo), malo
+
+
 if __name__ == '__main__':
     import tempfile
     for prueba in (test_workflow_nuevo_alcanza_registro_y_transversales, test_tocado_y_modulo_por_import,
