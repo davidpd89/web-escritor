@@ -3,8 +3,11 @@
 Run 49832628725: el job ocupó un runner 3 h 09 min esperando la CI de su propia PR y dejó PR viejas sin fusionar
 (#2397, #2408). Contrato: sin esperas, sin jobs nuevos, concurrencia que cancela, PR de días anteriores sustituidas."""
 import importlib.util
+import os
 import re
+import shutil
 import subprocess
+import tempfile
 import unittest
 from pathlib import Path
 from unittest import mock
@@ -106,6 +109,32 @@ class WorkflowTest(unittest.TestCase):
         fuente = (ROOT / 'scripts/radar_abrir_pr.py').read_text(encoding='utf-8')
         self.assertIn("'--auto', '--squash'", fuente)
         self.assertIsNone(re.search(r'--admin|time\.sleep\(\s*\d{3,}', fuente))
+
+
+class LimpiezaDeExcepcionesTest(unittest.TestCase):
+    """30/12 (run 52713981289): limpiar .lycheeignore construye toda la web y retocaba el atlas; la guarda lo tumbaba."""
+
+    def test_solo_conserva_lychee_y_lo_que_ya_habia_cambiado_el_radar(self):
+        pasos = yaml.safe_load(WORKFLOW.read_text(encoding='utf-8'))['jobs']['refresh']['steps']
+        paso = next(p['run'] for p in pasos if '--prune-unused' in p.get('run', ''))
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp) / 'repo'
+            (repo / 'tests').mkdir(parents=True)
+            ficheros = ['.lycheeignore', 'radar.html', 'atlas.html']
+            for nombre in ficheros:
+                (repo / nombre).write_text('antes\n', encoding='utf-8')
+            (repo / 'tests/test-lychee-ignore-hygiene.py').write_text(
+                "from pathlib import Path\n"
+                "for n in ('.lycheeignore', 'atlas.html'):\n"
+                "    Path(n).write_text('construido\\n', encoding='utf-8')\n", encoding='utf-8')
+            git = ['git', '-c', 'user.name=t', '-c', 'user.email=t@example.invalid', '-c', 'core.autocrlf=false']
+            for orden in (['init', '-q'], ['add', '.'], ['commit', '-qm', 'base']):
+                subprocess.run(git + orden, cwd=repo, check=True)
+            (repo / 'radar.html').write_text('plazos de hoy\n', encoding='utf-8')
+            subprocess.run([shutil.which('bash'), '-c', paso], cwd=repo, check=True,
+                           env={**os.environ, 'RUNNER_TEMP': Path(tmp).as_posix()})
+            leido = {n: (repo / n).read_text(encoding='utf-8').strip() for n in ficheros}
+        self.assertEqual(leido, {'.lycheeignore': 'construido', 'radar.html': 'plazos de hoy', 'atlas.html': 'antes'})
 
 
 if __name__ == '__main__':
