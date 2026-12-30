@@ -107,7 +107,8 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
 # enlaces de autor cambió en main (carga #1915) y en la rama de textos, y regenerar-pr abortaba con «Conflictos
 # que no son generados». Cada lado añade o renueva URL distintas: se unen por clave y, si los dos tocan la misma,
 # gana la `fecha` más reciente (la comprobación más nueva).
-CACHES_POR_CLAVE = frozenset({'data/reading-author-links.json'})
+# 30/12 (#3508): lo mismo con las fichas de Wikidata de los autores, {slug: {fecha, qid…}}.
+CACHES_POR_CLAVE = frozenset({'data/reading-author-links.json', 'data/reading-authors-wikidata.json'})
 
 
 def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | None:
