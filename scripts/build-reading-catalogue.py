@@ -1639,7 +1639,7 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes'], nombres.get(t['slug']))
+        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])), nombres.get(t['slug']))
         if not t['fuentes']:
             print(f'::warning::{path.name}: texto de autor ignorado (ninguna fuente habla de él)', flush=True)
             continue
@@ -1745,7 +1745,9 @@ def load_publisher_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t['fuentes'] = texto_fuentes.fuentes_utiles(t['fuentes'], t['slug'].replace('-', ' '))
+        # Como en los autores: el Wikidata que no es el comprobado de la editorial no es fuente ni identidad (30/12).
+        qid = wikidata_url(t['slug'], root).rsplit('/', 1)[-1]
+        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qid), t['slug'].replace('-', ' '))
         if not t['fuentes']:
             print(f'::warning::{path.name}: texto de editorial ignorado (ninguna fuente habla de ella)', flush=True)
             continue
