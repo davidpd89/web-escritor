@@ -101,7 +101,8 @@ def clean_main_tree(root, tree):
     def git(*args, cwd=root):
         subprocess.run(['git', *args], cwd=cwd, check=True)  # skipcq: BAN-B607 - git del PATH del runner
     # Con plazo: el 24/12 un fetch se quedó parado y la publicación de los textos esperó 77 min sin decir nada.
-    proceso.red(['git', 'fetch', '-q', 'origin', 'main'], cwd=root, check=True)
+    # Y con reintento: el 30/12 dos fallos sueltos (128 y plazo vencido) perdieron dos publicaciones; a mano, 3 s.
+    proceso.red(['git', 'fetch', '-q', 'origin', 'main'], timeout=300, intentos=3, cwd=root, check=True)
     if not is_worktree_root(tree):
         set_aside_lost_tree(tree)
         # -f: un worktree borrado a mano sigue registrado y git se niega a recrearlo en la misma ruta.
