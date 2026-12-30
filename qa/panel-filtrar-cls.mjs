@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium, devices } from 'playwright';
 import { rutaInforme, rutaSalidaSegura } from './lib/salida-qa.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const arg = process.argv[2] || 'publicada';
@@ -74,7 +75,7 @@ async function medir(perfil) {
     });
     await page.goto(BASE + LISTADO, { waitUntil: 'load', timeout: 90000 });
     await page.waitForFunction(() => { const r = document.querySelector('[data-reading-catalogue]'); return r && !r.dataset.facetsPending && !r.dataset.cataloguePainting; }, null, { timeout: 30000 }).catch(() => null);
-    await page.locator('[data-catalogue-refine-toggle]').first().tap().catch(() => page.locator('[data-catalogue-refine-toggle]').first().click());
+    await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]').first(), { gesto: 'tap' }).catch(() => pulsarFlotante(page.locator('[data-catalogue-refine-toggle]').first()));
     await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 8000 });
     await page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => null);
     await pausa(1500);

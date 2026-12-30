@@ -1724,7 +1724,9 @@ const readingOffers = (() => {
       // Sin nada elegido por encima, cada subgénero dice de qué género es y también se encuentra buscando ese género.
       const loose = (k === 'gen' || k === 'sub') && !ROUTE_KEYS.some(x => x !== k && !(k === 'gen' && x === 'sub') && pick(v[x]).length);
       if (group.hasAttribute('data-facet-context') !== loose) group.toggleAttribute('data-facet-context', loose);
-      const textIn = label => loose ? label.textContent + ' ' + (label.querySelector('[data-context]')?.dataset.context || '') : label.textContent;
+      // Solo el nombre: con el recuento dentro, buscar «3» sacaba toda opción con un 3 en su número de libros (30/12).
+      const nameOf = label => [...label.children].filter(el => !el.matches('input, [data-facet-count]')).map(el => el.textContent).join(' ');
+      const textIn = label => loose ? nameOf(label) + ' ' + (label.querySelector('[data-context]')?.dataset.context || '') : nameOf(label);
       const query = finder ? normalize(finder.value) : '', queryFlat = finder ? compact(finder.value) : '';
       const totals = totalsBy.get(k), counts = countsBy.get(k);
       for (const box of own) {
@@ -1825,8 +1827,8 @@ const readingOffers = (() => {
     if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
       const push = pushNext;
-      sayWaiting(wait);
-      warmSearch().then(ok => { if (ok === false || wait !== textWait) return; pushNext = push; apply(save); pushNext = false; });
+      sayWaiting(wait); root.dataset.facetsPending = 'true';
+      warmSearch().then(ok => { if (wait !== textWait) return; if (ok === false) { if (!syncing) delete root.dataset.facetsPending; return; } pushNext = push; apply(save); pushNext = false; });
       return;
     }
     // Un filtro o un orden que necesita el resto del índice espera a él con el mismo aviso que al cargar el índice: sin
@@ -2422,7 +2424,18 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) { warmWait = true; warmSearch().then(ok => { warmWait = false; if (ok !== false && typedPending) run(); }); } return; }
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) {
+            warmWait = true; root.dataset.facetsPending = 'true';
+            warmSearch().then(async ok => {
+              // Los textos eran de otra versión: se espera a que la página se ponga al día y se busca entonces. Sin esto la
+              // lista se filtraba, pero la búsqueda no llegaba a la dirección y al recargar se perdía (30/12).
+              if (ok === false && syncing) { await syncing; ok = true; }
+              warmWait = false;
+              if (ok !== false && typedPending) run(); else delete root.dataset.facetsPending;
+            });
+          }
+          return;
+        }
         typedPending = false;
         linkDates(document.activeElement !== f); currentPage = 1; const url = location.href, going = typed(f) && editing === f; pushNext = !going; apply(); pushNext = false;
         // Si no ha dejado paso (un espacio suelto), el siguiente cambio aún tiene que dejarlo.

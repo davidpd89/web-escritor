@@ -45,5 +45,5 @@ def test_valores_sin_libros_cubre_casillas_solo_mostrar_paginas_precio_y_fechas(
 
 def test_los_limites_de_precio_y_fecha_salen_de_la_vista_activa():
     assert 'dateV === v ||' not in MOTOR and 'priceV === v ||' not in MOTOR
-    assert "(dateV === v ? inBase() : baseMatch(card, dateV))" in MOTOR
-    assert "(priceV === v ? inBase() : baseMatch(card, priceV))" in MOTOR
+    # Que los límites salgan solo de la vista activa lo comprueba tests/test-motor-filtros.mjs ejecutando el motor
+    # (lowDate, highDate, lowPrice y highPrice contra la cuenta libro a libro, con cada estado y con o sin filtro).

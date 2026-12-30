@@ -461,6 +461,11 @@ class NumeroDeColeccionTest(unittest.TestCase):
         for texto in ('A las 10: 30 (hora de Madrid).', 'Juan 3: 16 (versículo).', 'Publicó 1984 (1949) y Tomo 2 (2001).'):
             self.assertEqual(rat.sin_numero_de_coleccion(texto), texto)
 
+    def test_el_titulo_de_una_fuente_tampoco_lleva_el_numero_de_coleccion(self):
+        fuentes = [{'titulo': 'Ana Pérez: El río: 1 (Inspectora Sanz) - Iberlibro', 'url': 'https://www.iberlibro.com/ana-perez-rio'}, *answer()['fuentes']]
+        limpio, _ = rat.validate(PAYLOAD, answer(fuentes=fuentes))
+        self.assertIn('Ana Pérez: El río (Inspectora Sanz) - Iberlibro', [f['titulo'] for f in limpio['fuentes']])
+
     def test_ningun_texto_publicado_lleva_el_numero_de_coleccion(self):
         malos = {}
         for f in sorted((ROOT / 'data/reading-author-texts').glob('*.json')):

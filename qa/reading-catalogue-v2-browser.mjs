@@ -5,6 +5,7 @@ import {execFileSync} from 'node:child_process';
 import {readCatalogue, enLaWeb} from './lib/reading-catalogue.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 import {visibleFacet, TYPE_FACETS, setFacet, cardFacetValues} from './lib/catalogue-panel.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const base=process.env.RECOMMENDATIONS_BASE_URL||'http://127.0.0.1:4173';
@@ -24,7 +25,7 @@ async function catalogueContext(options={}) {
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 const openFilters = async page => {
   const toggle = page.locator('[data-catalogue-refine-toggle]');
-  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click();
+  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await pulsarFlotante(toggle);
   await page.locator('[data-catalogue-refine] details').evaluateAll(details=>details.forEach(d=>{d.open=true;}));
 };
 try {

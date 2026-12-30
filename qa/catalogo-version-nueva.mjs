@@ -1,9 +1,11 @@
 // Una publicación con el catálogo abierto no recarga la página ni pierde el filtro (David, 29/12: «pulsas en Novela, se
 // queda recargando, parece que carga pero vuelve atrás»). La web se publica varias veces al día: la página abierta, o el
-// HTML a medio propagar, se encuentra datos de otra versión. Tres recorridos, cada uno en su pestaña:
+// HTML a medio propagar, se encuentra datos de otra versión. Cuatro recorridos, cada uno en su pestaña:
 //   html-viejo  HTML de la versión anterior con los datos ya nuevos; se pulsa «Novela» con la página cargada.
 //   al-abrir    lo mismo, pulsando nada más pintarse.
 //   publicada   se publica otra versión con el catálogo ya filtrado; se busca y se vuelve a filtrar.
+//   sin-textos  lo mismo, buscando antes de que hayan llegado los textos: son ellos los que descubren la versión nueva y
+//               la búsqueda se quedaba sin llegar a la dirección (30/12; en Actions caducaba según lo rápido que fuera).
 // En todos: un solo documento cargado, el filtro en la dirección, el recuento de los datos y ni un paso por «sin filtrar».
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogo-version-nueva.mjs   (QA_CHANNEL=msedge en local)
 import assert from 'node:assert/strict';
@@ -12,7 +14,7 @@ import { pathToFileURL } from 'node:url';
 
 const { chromium } = createRequire(pathToFileURL(process.cwd() + '/').href)('playwright');
 const HUB = (process.env.QA_ORIGIN || 'https://davidportodiaz.com') + '/recomendaciones/';
-const OLD = '0'.repeat(16), NEW = 'f'.repeat(16);
+const OLD = '0'.repeat(16), NEW = 'f'.repeat(16), PUBLISHED = new Set(['publicada', 'sin-textos']);
 
 const settled = page => page.waitForFunction(() => {
   const r = document.querySelector('[data-reading-catalogue]');
@@ -32,12 +34,13 @@ async function open(browser, mode) {
   if (mode) await page.route(u => u.pathname.startsWith('/recomendaciones/') && /(\/|\.json)$/.test(u.pathname), async route => {
     const request = route.request(), isDocument = request.resourceType() === 'document', isHtml = new URL(request.url()).pathname.endsWith('/');
     if (isDocument) run.documents++;
+    if (mode === 'sin-textos' && !run.published && request.url().includes('/indice-textos.json')) return route.abort().catch(() => {});
     const first = isDocument && run.documents === 1;
     try {
       const response = await route.fetch();
       let body = await response.text();
       if (isHtml) real = body.match(/data-catalogue-version="([0-9a-f]+)"/)?.[1] || real;
-      if (mode === 'publicada') { if (run.published) body = body.replaceAll(real, NEW); }
+      if (PUBLISHED.has(mode)) { if (run.published) body = body.replaceAll(real, NEW); }
       else if (first) body = body.replace(/(data-catalogue-version=")[0-9a-f]+/, '$1' + OLD);
       await route.fulfill({ response, body });
     } catch { await route.abort().catch(() => {}); } // pestaña cerrada con la petición a medias
@@ -74,7 +77,7 @@ try {
     assert.deepEqual(run.errors, [], `${mode}: errores de JavaScript`);
     return now;
   };
-  await Promise.all(['html-viejo', 'al-abrir', 'publicada'].map(async mode => {
+  await Promise.all((process.env.QA_MODOS?.split(',') || ['html-viejo', 'al-abrir', 'publicada', 'sin-textos']).map(async mode => {
     const run = await open(browser, mode), { page } = run;
     if (mode !== 'al-abrir') await page.waitForTimeout(500);
     await seenSince(page);
@@ -82,15 +85,15 @@ try {
     await check(mode, run);
     const seen = await seenSince(page), at = seen.indexOf(wanted.recuento);
     assert.ok(at >= 0 && seen.slice(at).every(text => text === wanted.recuento), `${mode}: el recuento va y vuelve: ${seen.join(' → ')}`);
-    if (mode === 'publicada') {
+    if (PUBLISHED.has(mode)) {
       run.published = true;
       const search = page.locator('[data-filter="q"]').first();
       await search.fill('quijote');
-      await page.waitForFunction(version => document.querySelector('[data-reading-catalogue]').dataset.catalogueVersion === version, NEW, { timeout: 30000 });
-      await page.waitForFunction(() => /q=quijote/.test(location.hash), null, { timeout: 30000 });
+      await page.waitForFunction(version => document.querySelector('[data-reading-catalogue]').dataset.catalogueVersion === version, NEW, { timeout: 60000 });
+      await page.waitForFunction(() => /q=quijote/.test(location.hash), null, { timeout: 60000 });
       await settled(page);
       const found = await state(page);
-      assert.match(found.recuento, /^\d/, 'la búsqueda termina con un recuento');
+      assert.match(found.recuento, /^\d/, `${mode}: la búsqueda termina con un recuento`);
       assert.notEqual(found.recuento, wanted.recuento);
       await search.fill('');
       await page.waitForFunction(() => location.hash === '#grande=novela', null, { timeout: 30000 });
