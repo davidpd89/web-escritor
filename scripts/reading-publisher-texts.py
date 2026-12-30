@@ -48,6 +48,7 @@ def load_module(name, rel):
 au = load_module('reading_author_texts_for_publishers', 'scripts/reading-author-texts.py')
 rt, catalogue = au.rt, au.catalogue
 read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, au.clean_text
+textos_ya_publicados = au.textos_ya_publicados
 
 
 # ---------------------------------------------------------------- qué sellos y con qué datos
@@ -387,7 +388,7 @@ def copy_valid(tree, out=OUT):
     by_slug = {p['slug']: p for p in publishers if publisher_books(p, books)}
     target = tree / PUBLISHED
     copied = 0
-    for path in sorted(out.glob('*.json')):
+    for path in textos_ya_publicados.por_revisar(out, target, out.parent / 'ya-publicados.json'):
         p = by_slug.get(path.stem)
         record = read_json(path)
         text = publishable(payload(p, data, books), record) if p else None

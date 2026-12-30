@@ -38,6 +38,7 @@ import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import chatgpt_pausa
 import portada_provisional
+import textos_ya_publicados
 from author_names import work_key
 from meta_control import atomic_json, merge_json, worker_state
 
@@ -2548,7 +2549,10 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     target = tree / 'data/reading-texts'
     target.mkdir(exist_ok=True)
     copiados = []
-    for path in texts:
+    # Solo los nuevos o cambiados: revalidar los 49.000 tardaba horas.
+    revisar = textos_ya_publicados.por_revisar(out, target, out.parent / 'ya-publicados.json')
+    print(f'Textos por revisar: {len(revisar)} de {len(texts)}', flush=True)
+    for path in revisar:
         record = read_json(path)
         if path.stem in books:
             # Se publica solo lo que pasa el validador vigente, aunque se guardara con uno más permisivo.
@@ -2579,7 +2583,8 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     if any(places_out.glob('*.json')):
         load_module('reading_places', 'scripts/reading-places.py').copy_valid(tree, places_out)
     # Restos de ChatGPT (marcas entity, citas, campos internos) de todo lo copiado: así no vuelven en cada tanda.
-    limpieza, _ = load_module('limpiar_textos_marcado', 'scripts/limpiar_textos_marcado.py').limpiar_arbol(tree, aplicar=True)
+    limpieza, _ = load_module('limpiar_textos_marcado', 'scripts/limpiar_textos_marcado.py').limpiar_arbol(
+        tree, aplicar=True, rutas=git_estado.rutas(tree, 'data'))
     if limpieza:
         print(f'Limpieza de marcas antes de publicar: {limpieza}', flush=True)
     # Webs y fuentes nuevas de autores Y sellos: se comprueban tras copiar ambas y antes de construir (sin comprobar
