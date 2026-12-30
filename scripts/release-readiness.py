@@ -108,10 +108,26 @@ def run(cmd: str) -> tuple[int, str]:
     return proc.returncode, out.strip()
 
 
+def memoria_libre() -> str:
+    """Memoria disponible de la máquina («9.3 GB»); vacío fuera de Linux."""
+    try:
+        for linea in Path("/proc/meminfo").read_text(encoding="ascii").splitlines():
+            if linea.startswith("MemAvailable:"):
+                return f"{int(linea.split()[1]) / 2 ** 20:.1f} GB"
+    except OSError:
+        pass
+    return ""
+
+
 def timed_run(cmd: str) -> tuple[int, str, float]:
+    # Se anuncia al empezar y al acabar: del 28 al 30/12 la máquina se apagó a mitad de este paso una y otra vez y el
+    # registro no decía qué comprobación estaba corriendo ni cuánta memoria quedaba.
     start = time.monotonic()
+    print(f"release-readiness: empieza `{cmd}` (libre {memoria_libre() or '?'})", flush=True)
     code, out = run(cmd)
-    return code, out, time.monotonic() - start
+    secs = time.monotonic() - start
+    print(f"release-readiness: acaba `{cmd}` en {secs:.0f} s, salida {code} (libre {memoria_libre() or '?'})", flush=True)
+    return code, out, secs
 
 
 def git_output(args: list[str]) -> str:
