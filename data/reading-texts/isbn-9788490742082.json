@@ -1,51 +1,52 @@
 {
   "id": "isbn-9788490742082",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición breve de 84 páginas, dirigida a lectores que buscan el núcleo táctico de Sun Tzu con atención al engaño y la composición. Encaja con quien lee estrategia desde la mecánica del relato. Publica Editorial Verbum.",
+      "texto": "El arte de la guerra interesa a lectores de estrategia que quieran comprender el papel de la inteligencia y el engaño en los conflictos. Sun Tzu presenta principios militares vinculados al pensamiento taoísta y al conocimiento del adversario. El texto también permite reflexionar sobre cómo se construyen las confrontaciones dentro de una narración literaria.",
       "evidencias": [
-        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El recetario de confrontación vincula el cálculo sobre el adversario con el dominio del engaño en la ficción. La premisa trata el conocimiento como palanca decisiva.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Volumen en tapa blanda dentro de Editorial Verbum que destaca el eco histórico de la obra y su recepción europea desde el siglo XVIII. Mantiene un formato de lectura rápida.",
+      "texto": "Esta versión de El arte de la guerra, publicada por Editorial Verbum, presenta el tratado de Sun Tzu en un volumen de 84 páginas. Su planteamiento relaciona las estrategias militares con los mecanismos del engaño en la ficción literaria. La lectura permite recorrer los principios clásicos del enfrentamiento y considerar su aplicación a la construcción de relatos.",
       "evidencias": [
+        "sinopsis_editorial",
         "edicion",
-        "editorial",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La inteligencia estratégica y el conocimiento del enemigo constituyen los fundamentos del pensamiento militar de Sun Tzu. El tratado examina el engaño como herramienta para obtener ventaja en una confrontación y relaciona estos principios con la tradición taoísta. Su enfoque permite trasladar la reflexión sobre el conflicto desde el campo de batalla hasta la ficción.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En su lista afín figura El arte de la guerra, con la que comparte el repertorio de máximas, aunque aquí se subraya el puente hacia la técnica narrativa. Frente a otras versiones del tratado, prioriza la concisión de 84 páginas.",
+      "texto": "El arte de la guerra, en su versión de Thomas Cleary, comparte los principios estratégicos de Sun Tzu y ofrece otra interpretación del clásico chino. La edición de Verbum destaca además la relación entre engaño militar y construcción de ficciones. El arte de la guerra: estrategia, liderazgo y pensamiento táctico sitúa el tratado en el ámbito de las decisiones estratégicas y el liderazgo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788418933288",
         "isbn-9788419467911",
         "isbn-9791388115042",
-        "isbn-9788418933783"
+        "isbn-9788413628882",
+        "isbn-9788419237804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7666fb467ba08214",
-  "origen": "gemini-web"
+  "fuente_hash": "4ce5a6e70e698363",
+  "origen": "copilot-web"
 }

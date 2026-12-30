@@ -1,39 +1,38 @@
 {
   "id": "isbn-9788415707615",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a los lectores de semblanzas literarias que busquen en 288 páginas el homenaje de Stefan Zweig a Romain Rolland. Alfredo Cahn traduce este perfil marcado por la gratitud.",
+      "texto": "El retrato que Stefan Zweig hace de Romain Rolland lo presenta como la experiencia moral que marcó a su época. Interesa a quien lee las biografías heroicas y los ensayos de admiración, porque el autor escribe desde su gratitud y en la traducción de Alfredo Cahn se mantiene ese tono de profesión de fe.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion",
-        "numero_paginas",
-        "genero_amazon"
+        "traduccion"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Construye una figura ejemplar frente al desconcierto de su tiempo, más cercana al retrato de admiración que a la intriga. El interés reside en el vínculo ético entre el biógrafo y su referente.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La gratitud guía el enfoque: Zweig presenta a Rolland como una existencia pura en una época perdida. No busca neutralidad, sino dar testimonio de lo que ese hombre significó para él y para muchos contemporáneos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Balzac: La novela de una vida comparte el fervor biográfico de Zweig, pero adopta un tono más devocional y menos novelesco. Frente a Mendel, el de los libros, sustituye la ficción de un librero por la figura pública del escritor.",
+      "texto": "Balzac también acerca a Stefan Zweig a otro escritor, Honoré de Balzac, siguiendo su infancia, sus amores y su vida intensa. Romain Rolland - El hombre y su obra se declara profesión de fe y se centra en el valor moral del retratado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418933547"
+        "isbn-9788466379045",
+        "isbn-9788449335433"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c23c9064e7590d0c",
-  "origen": "gemini-web"
+  "fuente_hash": "5f2d5e472dc9fd1f",
+  "origen": "meta-web"
 }

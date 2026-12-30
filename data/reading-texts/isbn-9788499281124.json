@@ -1,31 +1,37 @@
 {
   "id": "isbn-9788499281124",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La identificación de rastros animales interesa a naturalistas y aficionados a observar fauna en el campo. Pascal Durantel presenta fichas de 80 mamíferos y aves con dibujos y fotografías de sus señales. Las descripciones relacionan huellas, excrementos y refugios con la biología de cada especie.",
+      "texto": "A partir de 16 años, resulta adecuada para lectores interesados en identificar animales mediante sus rastros y señales. La guía reúne información sobre 80 especies de mamíferos y aves, con fichas ilustradas que describen sus huellas, características biológicas y comportamientos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La identificación de fauna constituye el eje de esta guía de campo. Su enfoque combina la observación de huellas y otros indicios de presencia animal con información sobre las especies, sus características biológicas y sus comportamientos. Incluye dibujos y fotografías para facilitar el reconocimiento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Huellas y Rastros comparte con Injertos y Técnicas de Reproduccion el enfoque práctico de reconocer elementos naturales para actuar sobre ellos con conocimiento. El segundo explica procedimientos de reproducción vegetal y sus condiciones. Pascal Durantel se concentra en identificar animales mediante huellas, madrigueras y otros indicios observables.",
+      "texto": "Clave para identificar anfibios comparte el propósito de reconocer animales mediante información organizada para su identificación. Esta guía amplía el campo de observación a 80 especies de mamíferos y aves y presta especial atención a las huellas y señales que dejan en su entorno.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430595716"
+        "isbn-9788410192416"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ae52b2415c3b465e",
-  "origen": "copilot-web"
+  "fuente_hash": "0702a181e6bc6042",
+  "origen": "chatgpt-web"
 }

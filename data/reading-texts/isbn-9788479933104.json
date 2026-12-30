@@ -1,39 +1,40 @@
 {
   "id": "isbn-9788479933104",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ayuda a los lectores que necesitan lectura fácil para acercarse a las Novelas ejemplares de Cervantes. Ana Crespo Bordes adapta cuatro títulos y Judit Canela Grau los ilustra en 129 páginas.",
+      "texto": "Los lectores que busquen una edición de lectura fácil de 129 páginas tienen aquí cuatro piezas de Miguel de Cervantes. El volumen reúne Rinconete y Cortadillo, El celoso extremeño, La ilustre fregona y El casamiento engañoso.",
       "evidencias": [
         "sinopsis_editorial",
-        "otros_papeles",
-        "numero_paginas"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Rinconete y Cortadillo, El celoso extremeño, La ilustre fregona y El casamiento engañoso forman la selección. El enfoque es adaptar el texto, no reunir todas las novelas ejemplares ni anotarlas para estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Presenta episodios breves de engaño, celos y vida marginal con apoyo ilustrado de Judit Canela Grau. El trabajo de Ana Crespo Bordes prioriza la comprensión fluida frente a la densidad sintáctica original.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El casamiento engañoso por separado ofrece solo ese relato, frente a los cuatro adaptados aquí. Los trabajos de Persiles y Sigismunda es otra obra cervantina, sin lectura fácil anunciada.",
+      "texto": "Heroínas de Cervantes recorta el repertorio hacia figuras femeninas concretas, mientras que La fuerza de la sangre; El celoso extremeño mantiene el cotejo textual sin el formato de lectura fácil de este volumen.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788475062303",
-        "isbn-9788498163643"
+        "isbn-9788410333888",
+        "isbn-9788437621494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "853ee7e615dbc300",
-  "origen": "meta-web"
+  "fuente_hash": "b1cfe7828607e82c",
+  "origen": "gemini-web"
 }

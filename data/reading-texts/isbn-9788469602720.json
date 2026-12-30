@@ -1,30 +1,27 @@
 {
   "id": "isbn-9788469602720",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los seguidores de Astérix curiosos por Albert Uderzo sin René Goscinny tienen aquí su primera aventura en solitario. Astérix, Obélix y Panorámix median en una aldea gala partida por una zanja.",
+      "texto": "Los lectores habituales de Astérix que quieran ver el primer álbum en solitario de Albert Uderzo tienen aquí 48 páginas. La traducción de Víctor Mora lleva el enredo a una aldea partida por un foso.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Una gran zanja divide a los habitantes de una aldea gala y convierte el conflicto en asunto de vecinos enfrentados a ambos lados. Astérix, Obélix y Panorámix deben mediar, mientras Albert Uderzo recrea la historia de Romeo y Julieta dentro de ese pueblo dividido.",
-      "evidencias": [
+        "saga_amazon",
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix en la India manda a Astérix, Obélix y Asurancetúrix a un viaje largo y peligroso por la misión del bardo. La gran zanja se queda en una aldea gala dividida, donde Panorámix también debe mediar y el conflicto es de vecinos, no de distancia.",
+      "texto": "Astérix y los normandos conserva la sátira de choque cultural con René Goscinny, mientras que Astérix en la India saca la acción de la aldea hacia un viaje exterior.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469602560",
         "isbn-9788469602751"
       ]
     }
@@ -32,6 +29,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "655de4bf04fd33ef",
-  "origen": "meta-web"
+  "fuente_hash": "31113fa347be6006",
+  "origen": "gemini-web"
 }

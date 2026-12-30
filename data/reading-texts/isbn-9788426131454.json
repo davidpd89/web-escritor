@@ -4,36 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Clásico de 199 páginas para quienes buscan la fábula original de Collodi sobre pruebas y conciencia moral. Recoge el tránsito del muñeco de madera de Florencia en tapa dura, tapa blanda o Kindle.",
+      "texto": "Pinocho, el muñeco de madera, atraviesa las pruebas en las que debe decidir entre el bien y el mal hasta convertirse en un niño de carne y hueso. Interesa a quien lee el clásico de Carlo Collodi en las 199 páginas de esta edición, con su historia publicada primero por episodios en Florencia en 1881.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Presentada en tapa dura por Editorial Juventud, conserva la estructura episódica nacida en 1881 en el Giornale per i Bambini de Florencia. Reúne en 199 páginas el recorrido del muñeco de madera sin recortar su arco narrativo.",
-      "evidencias": [
-        "edicion",
-        "sinopsis_editorial",
-        "formatos_disponibles",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Editorial Juventud presenta en tapa dura el texto que apareció por episodios en Giornale per i Bambini de Florencia en 1881. En 1883 llegó como libro y después se tradujo a más de doscientas lenguas, trayectoria que esta edición recoge.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Las aventuras de Pinocho en el núcleo de Gepetto y la marioneta, pero evita el recorte lúdico de las versiones de iniciación. Con El gran libro de Mortadelo y Filemón cambia el registro hacia el gag gráfico.",
+      "texto": "Pinocho reúne a titiriteros perversos y animales taimados en una edición ilustrada de MinaLima. Las aventuras de Pinocho de Mi Primera Biblioteca adapta en cambio textos e ilustraciones para pequeños lectores, frente a las 199 páginas de Juventud.",
       "evidencias": [
         "afines_catalogo",
+        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414016923",
-        "isbn-9788402423580",
         "isbn-9788413618821",
+        "isbn-9788498416220",
         "isbn-9798874345143"
       ]
     }
@@ -41,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6ff40c0dc4af977f",
-  "origen": "gemini-web"
+  "fuente_hash": "204b51a4bca46a08",
+  "origen": "meta-web"
 }

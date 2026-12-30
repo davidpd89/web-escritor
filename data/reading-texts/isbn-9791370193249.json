@@ -4,31 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sentido y sensibilidad: 1 (Clásicos Libres) pertenece a la narrativa romántica histórica de Jane Austen y tiene como público principal al lector adulto de clásicos. Ed. Perelló publica el texto en castellano dentro de su colección Clásicos Libres.",
+      "texto": "Las hermanas Dashwood interesan a lectores de clásicos románticos donde el amor está condicionado por la posición social. Elinor afronta sus relaciones desde la cautela, mientras Marianne actúa según sus emociones. Esa diferencia permite observar cómo las normas de la Inglaterra de 1811 afectan a dos maneras de entender la felicidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La pérdida del padre deja a Elinor y Marianne Dashwood en una situación económica vulnerable, dentro de una sociedad que limita sus decisiones. Los vínculos sentimentales ponen de manifiesto esas restricciones, pero también sus distintas formas de afrontar las decepciones. El conflicto combina la vida familiar con las consecuencias sociales del matrimonio y el amor.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sentido y sensibilidad (Biblioteca Jane Austen) contiene la misma novela en otra colección editorial. El Estuche Jane Austen: Sentido y sensibilidad · Orgullo y prejuicio · Emma (Biblioteca Jane Austen) reúne esa lectura con otras dos novelas de la autora, mientras que Clásicos Libres presenta el título por separado.",
+      "texto": "Sentido y sensibilidad (VINTAGE) ofrece la misma historia de Elinor y Marianne en una presentación destinada al coleccionismo. El Estuche Jane Austen que reúne Orgullo y prejuicio y Sentido y sensibilidad permite leer ambas novelas juntas. El volumen de Ed. Perelló se centra únicamente en la historia de las Dashwood, con traducción de Francisco Delgado.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "traduccion",
+        "editorial",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387788377",
+        "isbn-9788491058304",
         "isbn-9788408305200",
-        "isbn-9788491057345",
-        "isbn-9788408304852"
+        "isbn-9788491057345"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9632247681d7dacc",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "996005f72fa7b0e5",
+  "origen": "copilot-web"
 }

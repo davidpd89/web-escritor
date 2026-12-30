@@ -4,50 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 6 a 10 años, La vuelta al mundo en 80 días acerca las aventuras de viajes a lectores infantiles. Phileas Fogg representa al viajero que afronta un recorrido internacional sujeto a un plazo. La novela de Julio Verne combina desplazamientos, contratiempos y situaciones humorísticas relacionadas con los grandes viajes.",
+      "texto": "De 6 a 10 años, Phileas Fogg interesa a quien empieza con los viajes de Julio Verne. Forma parte de Julio Verne para niños y encadena situaciones divertidas durante la vuelta al mundo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El recorrido de Phileas Fogg refleja una época en la que los viajes turísticos de larga distancia empezaban a resultar posibles. Julio Verne tomó como referencia la publicidad de una agencia de viajes. La historia transforma esa posibilidad de desplazamiento en una aventura organizada alrededor de un límite temporal.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "lecturas_afines",
-      "texto": "La vuelta al mundo en ochenta días comparte el viaje de Phileas Fogg y los obstáculos que debe superar durante su recorrido. Miguel Strogoff también presenta un desplazamiento peligroso, pero su protagonista tiene una misión como correo del zar. La vuelta al mundo en 80 días organiza la aventura alrededor de un plazo y está recomendada de 6 a 10 años.",
-      "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial",
-        "edad_recomendada",
-        "titulo"
-      ],
-      "enlaces": [
-        "isbn-9788428551779",
-        "isbn-9788466716550",
-        "isbn-9788467747713"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "De 6 a 10 años, la historia de Phileas Fogg presenta un viaje lleno de contratiempos y situaciones inesperadas. El relato incluye desafíos propios de una aventura que pueden generar tensión, aunque también incorpora episodios humorísticos. La edad recomendada permite situar esta edición entre las lecturas infantiles de viajes y exploración.",
+      "texto": "La edad recomendada va de 6 a 10 años, con una extensión de 208 páginas en esta edición. El contenido señalado es de aventuras y viajes alrededor del mundo, sin escenas delicadas descritas.",
       "evidencias": [
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Verne se inspiró en un anuncio de agencia que ofrecía recorrer el mundo como viaje turístico. Esa posibilidad real en 1873 permitía identificarse con Phileas Fogg y seguir su proyección viajera.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Los hijos del capitán Grant busca al capitán Grant por la Patagonia, Australia y Nueva Zelanda. Aquí el motor no es una búsqueda, sino completar la vuelta al mundo con Phileas Fogg y su criado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788467763393"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8e610ddff9b16438",
-  "origen": "copilot-web"
+  "fuente_hash": "2e9f25978179e685",
+  "origen": "meta-web"
 }

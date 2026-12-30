@@ -1,30 +1,27 @@
 {
   "id": "isbn-9788469602751",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Astérix que prefieren los viajes largos fuera de la aldea gala. Astérix y Obélix acompañan a Asurancetúrix hasta la India por una misión importante del bardo.",
+      "texto": "Quienes prefieran las salidas lejanas de Astérix encontrarán en Albert Uderzo un álbum de 48 páginas centrado en Asurancetúrix. La traducción de Víctor Mora traslada el humor de la serie a un encargo en la India.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Asurancetúrix, el bardo de los irreductibles galos, se convierte en motivo del desplazamiento porque tiene una importante misión que llevar a cabo en la India. Astérix y Obélix emprenden con él un viaje largo y peligroso, lejos de la aldea y de sus campamentos romanos.",
-      "evidencias": [
+        "autores",
+        "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La gran zanja mantiene el conflicto dentro de una aldea gala dividida, con Astérix, Obélix y Panorámix mediando entre vecinos. Astérix en la India aleja a los irreductibles de casa y pone a Asurancetúrix en el centro, como bardo con una misión que cumplir allí.",
+      "texto": "La odisea de Astérix comparte la estructura de desplazamiento con espías y contratiempos, pero cambia el destino asiático por la ruta hacia Tiro. La gran zanja mantiene el foco en el conflicto interno del poblado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788469602737",
         "isbn-9788469602720"
       ]
     }
@@ -32,6 +29,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1fdf52d04566ee90",
-  "origen": "meta-web"
+  "fuente_hash": "dbe8447e383f428c",
+  "origen": "gemini-web"
 }

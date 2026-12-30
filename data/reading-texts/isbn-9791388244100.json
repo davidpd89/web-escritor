@@ -1,32 +1,36 @@
 {
   "id": "isbn-9791388244100",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Orienta a los lectores interesados en la trayectoria de Noel Ignatiev y en sus debates sobre la clase obrera y el abolicionismo. El volumen reúne en 382 páginas seis décadas de ensayos traducidos por Tomás Ferreira.",
+      "texto": "La crítica de Noel Ignatiev a la identidad racial blanca interesa a lectores de marxismo y pensamiento antirracista. Los ensayos conectan su experiencia como trabajador siderúrgico con los debates sobre organización obrera, liberación negra y conciencia de clase.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ignatiev examina cómo la identificación racial blanca ha condicionado las alianzas entre trabajadores. Recurre a experiencias de organización en Gary, Indiana, al abolicionismo del siglo XIX y al pensamiento de C. L. R. James para estudiar las posibilidades de una política común contra el racismo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Dentro del genocidio, mantiene la vocación de intervenir en los debates urgentes sobre la opresión y la justicia política. Cambia el método: aquí aparecen los ensayos históricos y las polémicas obreras; allí, los informes documentales.",
+      "texto": "Derecha e izquierda, de Norberto Bobbio, también examina cómo las ideas políticas condicionan la acción colectiva, aunque se centra en la distinción entre corrientes ideológicas. Noel Ignatiev aborda una fractura más concreta: cómo la identidad racial blanca dificulta la solidaridad obrera y la lucha antirracista.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388244148"
+        "isbn-9788430616855"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0ca265c4d72b9814",
-  "origen": "gemini-web"
+  "fuente_hash": "754121a8e961bc08",
+  "origen": "copilot-web"
 }
