@@ -39,7 +39,7 @@ class Obras:
     def __init__(self, libros, edition_key, colecciones=frozenset(), grupo=None):
         self.clave, self.explicitos, self.titulos, self.catalogo = edition_key, {}, {}, set()
         self.nombres, numeros, sub = {}, {}, orden_sagas.subseries(libros)
-        self.confirmadas, self.grupos = set(), {}
+        self.confirmadas, self.grupos, dichos = set(), {}, []
         for libro in libros:
             titulo = libro['titulo']
             if orden_sagas.es_pack(titulo):
@@ -57,10 +57,15 @@ class Obras:
                 if amazon and dicho == amazon:
                     self.confirmadas.add(amazon[0])
                     self.nombres.setdefault(amazon[0], orden_sagas.nombre_saga(libro['saga_amazon']['nombre'], orden_sagas.textos_de(libro)))
+            dichos.append((titulo, dicho))
             if dicho:
                 self.explicitos.setdefault((obra, dicho[0]), dicho[1])
                 self.titulos.setdefault(dicho, titulo)
                 numeros.setdefault(dicho[0], set()).add(dicho[1])
+        for titulo, _ in dichos:  # el título, cuando Amazon habla de otra serie: «The Defender (Dioses del juego, 2)»
+            if (escrito := orden_sagas.del_titulo(titulo)) and escrito[0] not in colecciones and not escrito[0].startswith('biblioteca '):
+                self.explicitos.setdefault((edition_key(titulo), escrito[0]), escrito[1])
+        orden_sagas.suma_sin_subtitulo(dichos, self.explicitos, self.catalogo, edition_key)
         # Un número en un solo título no hace una serie: «Fahrenheit 451».
         self.confirmadas |= {k for k, n in numeros.items() if len(n) > 1}
 

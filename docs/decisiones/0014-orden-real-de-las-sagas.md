@@ -34,13 +34,39 @@ La 4. `scripts/coherencia_sagas.py` es el único sitio que contrasta el texto de
 |---|---|
 | Obra | `edition_key(título)`: las ediciones, formatos e ISBN de una obra comparten clave |
 | Saga | Nombre normalizado de la serie; las colecciones de editorial no cuentan |
-| Número real | El título si nombra la serie con número; si no, Amazon; si no, lo que se deduce entre números conocidos; si no, nada |
+| Número real | El título si nombra la serie con número; si no, Amazon; si no, lo que se deduce con las reglas de abajo; si no, nada |
 | Puesto en el catálogo | Solo sirve para ordenar. No se publica como número |
 | Cobertura | La página dice qué números faltan «en esta lista»; no se afirma que una saga esté completa |
 
 Se aplica en dos momentos: al redactar o revisar el texto de un autor (`validate`, `weak_parts`) y al construir la web
 (`author_own`). Los textos guardados no se reescriben: se corrigen al publicarse, y cuando entra el libro 1 la ficha lo
 enlaza sin volver a gastar IA. Lo ya verificado se reutiliza porque ni `VERSION` ni la identidad del autor cambian.
+
+### Hasta dónde se deduce un número
+
+Comparado con lo declarado el 29/12/2026 (número deducido contra número real):
+
+| Dónde está el libro sin número | Aciertos | Fallos | Se publica |
+|---|---|---|---|
+| Entre dos números declarados que cuadran | 3.742 | 2 | Sí |
+| A varios puestos del último declarado | 97 | 35 | Solo si el título lleva ese número o es una trilogía con sus tres libros |
+| Lista de una obra sin ningún número declarado | 5.865 | 259 | Sí, salvo que la lista sea solo lo que tenemos y nada diga que empieza por el primero |
+
+Las listas suelen acabar en precuelas, novelas cortas y derivados: «Holly», spin-off, salía como el 4 de «Belladonna».
+
+El número declarado se busca también por el título sin subtítulo: la lista del autor suele llevar el corto y Amazon el
+largo. No se hace si el corto es el nombre de la serie o si dos libros con números distintos lo comparten.
+
+El título también cuenta cuando Amazon nombra otra serie («The Defender (Dioses del juego, 2)») y cuando dice el tomo y el
+total («Rin-ne nº 10/40», 945 fichas). Sin el «nº» no se lee: «22/11/63» no es un tomo.
+
+### Ficha y página de saga dicen lo mismo
+
+La página de la saga añade las entregas que la ficha ya numera por la lista del autor (`completa_huecos`): antes decía
+que faltaba el 4 de Bevilacqua mientras la ficha de ese libro decía que era el 4. Dos obras para un mismo número: hueco.
+
+Callar un número no borra la página: el libro ocupa su sitio en la lista del autor como «Número sin confirmar». Esas
+páginas no dicen qué números faltan ni que la saga esté completa.
 
 ### Obras sin ficha
 
@@ -60,6 +86,8 @@ Arregla todas las sagas a la vez, no cambia ninguna URL ni el formato de los dat
 ## Consecuencias
 
 - Algunas fichas dejan de decir un número: cuando no consta, se calla.
+- Series largas sin número en el título («Episodios nacionales») pierden el número hasta que Amazon lo declare.
+- Una lista de autor sin ningún número declarado puede fallar en torno al 4 %: no hay con qué contrastarla.
 - Si Amazon numera mal una entrega y el título no lo contradice, el error se hereda.
 - Una serie numerada aparte por edición («Harry Potter, edición ilustrada») enlaza al libro 1 de la obra en otra edición.
 

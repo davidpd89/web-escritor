@@ -464,7 +464,8 @@ class NumeroDeColeccionTest(unittest.TestCase):
     def test_ningun_texto_publicado_lleva_el_numero_de_coleccion(self):
         malos = {}
         for f in sorted((ROOT / 'data/reading-author-texts').glob('*.json')):
-            crudo = f.read_text(encoding='utf-8')
+            # El título de una página citada como fuente es de esa web, no nuestro.
+            crudo = json.dumps({k: v for k, v in json.loads(f.read_text(encoding='utf-8')).items() if k != 'fuentes'}, ensure_ascii=False)
             if rat.NUMERO_DE_COLECCION.search(crudo):
                 malos[f.name] = rat.NUMERO_DE_COLECCION.search(crudo).group(0)
         self.assertEqual(malos, {})
