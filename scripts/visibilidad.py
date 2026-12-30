@@ -60,6 +60,11 @@ RETRASO = {'gsc': 3, 'cloudflare': 1, 'goatcounter': 1, 'bing': 2, 'copilot': 2}
 TOPE_PAGINAS = 15
 COBERTURA_MINIMA = 0.9               # con menos, una caída por tipo puede ser de filas que Google no devolvió
 
+# Umbrales de las señales. visibilidad_encargos.py mide con ellos si lo que se hizo funcionó.
+VOLUMEN_BOT, MAX_ERRORES, MAX_404 = 50, 0.02, 0.10
+MINIMO_CAIDA = 0.7                   # frente a la peor de las 4 semanas anteriores
+MUESTRA_INDEXACION, MINIMO_INDEXADAS = 5, 0.5
+
 ASISTENTES = {
     'ChatGPT': ('chatgpt.com', 'chat.openai.com'), 'Gemini': ('gemini.google.com',),
     'Perplexity': ('perplexity.ai',), 'Copilot': ('copilot.microsoft.com', 'copilot.com'),
@@ -535,22 +540,36 @@ def _media(valores):
     return sum(hay) / len(hay) if len(hay) == len(valores) and hay else None
 
 
-def avisos(historico):
-    """Señales con regla fija y volumen mínimo. Dicen dónde mirar; no afirman la causa."""
+def _errores(datos, bot):
+    """(mal, 404, total) de un bot en una semana de Cloudflare.
+
+    Con muestreo 1 de cada 100, una sola petición real figura como 100: se exigen al menos 5 observadas."""
+    b = _get(datos, 'bots', bot)
+    if b is None:
+        return 0, 0, 0
+    mal = b.get('bloqueadas', 0) + b.get('error_servidor', 0)
+    return (0 if mal < 5 * (datos.get('muestreo') or 1) else mal, b.get('no_encontradas', 0),
+            sum(v for k, v in b.items() if k != 'proposito'))
+
+
+def senales(historico):
+    """Señales con regla fija y volumen mínimo: {regla, objeto, valor, objetivo, semana, texto}.
+
+    Dicen dónde mirar; no afirman la causa. `regla` None es solo informativa: no pide actuar."""
     out = []
+
+    def senal(regla, objeto, valor, objetivo, texto):
+        out.append({'regla': regla, 'objeto': objeto, 'valor': valor, 'objetivo': objetivo, 'semana': s, 'texto': texto})
     s = _ultima(historico, 'cloudflare')
-    for nombre, b in sorted((_get(historico['semanas'], s, 'cloudflare', 'bots') or {}).items()) if s else ():
-        mal = b.get('bloqueadas', 0) + b.get('error_servidor', 0)
-        total = sum(v for k, v in b.items() if k != 'proposito')
-        # Con muestreo 1 de cada 100, una sola petición real figura como 100: se exigen al menos 5 observadas.
-        if mal < 5 * (historico['semanas'][s]['cloudflare'].get('muestreo') or 1):
-            mal = 0
-        if total >= 50 and mal / total > 0.02:
-            out.append(f'**{nombre}** recibió {_n(mal)} respuestas 401/403/429/5xx de {_n(total)} '
+    for nombre in sorted(_get(historico['semanas'], s, 'cloudflare', 'bots') or {}) if s else ():
+        mal, perdidas, total = _errores(historico['semanas'][s]['cloudflare'], nombre)
+        if total >= VOLUMEN_BOT and mal / total > MAX_ERRORES:
+            senal('bot-errores', nombre, mal / total, MAX_ERRORES,
+                  f'**{nombre}** recibió {_n(mal)} respuestas 401/403/429/5xx de {_n(total)} '
                        f'({_pct(mal / total)}): revisar el cortafuegos de Cloudflare y los errores del servidor.')
-        perdidas = b.get('no_encontradas', 0)
-        if total >= 50 and perdidas / total > 0.10:
-            out.append(f'**{nombre}** pidió {_n(perdidas)} URL inexistentes de {_n(total)} '
+        if total >= VOLUMEN_BOT and perdidas / total > MAX_404:
+            senal('bot-404', nombre, perdidas / total, MAX_404,
+                  f'**{nombre}** pidió {_n(perdidas)} URL inexistentes de {_n(total)} '
                        f'({_pct(perdidas / total)}): revisar enlaces rotos y redirecciones.')
     s = _ultima(historico, 'gsc')
     if s:
@@ -560,7 +579,8 @@ def avisos(historico):
                 continue
             cobertura = d['cobertura']['impresiones']
             if cobertura is not None and cobertura < COBERTURA_MINIMA:
-                out.append(f'El reparto por tipo en {donde} solo explica el {_pct(cobertura)} de las impresiones: esta '
+                senal(None, bloque, cobertura, COBERTURA_MINIMA,
+                      f'El reparto por tipo en {donde} solo explica el {_pct(cobertura)} de las impresiones: esta '
                            'semana no se comparan los tipos.')
                 continue
             anterior = (dt.date.fromisoformat(s) - dt.timedelta(days=7)).isoformat()
@@ -570,18 +590,56 @@ def avisos(historico):
                 previas = _anteriores(historico, s, 'gsc', bloque, 'tipos', tipo, 'impresiones')
                 if None in previas or min(previas) < 200:
                     continue
+                caida = ('caida-google', f'{bloque}:{tipo}', ahora or 0, MINIMO_CAIDA * min(previas))
                 if ahora is None:  # sin filas no es cero: con cobertura parcial pueden ser las que Google no devolvió
-                    out.append(f'**{NOMBRES.get(tipo, tipo)}**: sin filas en {donde}; la peor de las 4 semanas '
+                    senal(*caida, f'**{NOMBRES.get(tipo, tipo)}**: sin filas en {donde}; la peor de las 4 semanas '
                                f'anteriores tuvo {_n(min(previas))} impresiones. Google puede no devolver todas: '
                                'confirmar en Search Console si ha desaparecido.')
-                elif ahora < 0.7 * min(previas):
-                    out.append(f'**{NOMBRES.get(tipo, tipo)}**: {_n(ahora)} impresiones en {donde}, más de '
+                elif ahora < MINIMO_CAIDA * min(previas):
+                    senal(*caida, f'**{NOMBRES.get(tipo, tipo)}**: {_n(ahora)} impresiones en {donde}, más de '
                                f'un 30 % por debajo de la peor de las 4 semanas anteriores ({_n(min(previas))}).')
     for tipo, f in sorted((_get(historico['semanas'], s, 'sitio', 'indexacion') or {}).items()) if s else ():
-        if f['miradas'] >= 5 and f['indexadas'] / f['miradas'] < 0.5:
-            out.append(f'**{NOMBRES.get(tipo, tipo)}**: {f["indexadas"]} de {f["miradas"]} páginas miradas están '
+        if f['miradas'] >= MUESTRA_INDEXACION and f['indexadas'] / f['miradas'] < MINIMO_INDEXADAS:
+            senal('indexacion', tipo, f['indexadas'] / f['miradas'], MINIMO_INDEXADAS,
+                  f'**{NOMBRES.get(tipo, tipo)}**: {f["indexadas"]} de {f["miradas"]} páginas miradas están '
                        'indexadas. La muestra es pequeña: confirmar en Search Console antes de actuar.')
     return out
+
+
+def avisos(historico):
+    return [x['texto'] for x in senales(historico)]
+
+
+FUENTE_DE = {'bot-errores': 'cloudflare', 'bot-404': 'cloudflare', 'caida-google': 'gsc', 'indexacion': 'sitio'}
+
+
+def medir(historico, regla, objeto, semana):
+    """(numerador, denominador) de lo que vigila una regla en una semana, o None si esa semana no se puede medir.
+
+    Permite juntar varias semanas: la proporción del total, no la media de proporciones."""
+    d = _get(historico['semanas'], semana, FUENTE_DE[regla])
+    if d is None:
+        return None
+    if FUENTE_DE[regla] == 'cloudflare':
+        mal, perdidas, total = _errores(d, objeto)
+        return ((mal if regla == 'bot-errores' else perdidas), total) if total else None
+    if regla == 'indexacion':
+        f = _get(d, 'indexacion', objeto)
+        return (f['indexadas'], f['miradas']) if f and f['miradas'] else None
+    bloque, tipo = objeto.split(':', 1)
+    cobertura = _get(d, bloque, 'cobertura', 'impresiones')
+    if not _get(d, bloque) or (cobertura is not None and cobertura < COBERTURA_MINIMA):
+        return None
+    return _get(d, bloque, 'tipos', tipo, 'impresiones') or 0, 1
+
+
+def atraso(historico, hoy, fuente):
+    """Semanas cerradas sin medir desde la última de esa fuente; None si nunca se midió."""
+    ultima = _ultima(historico, fuente)
+    if ultima is None:
+        return None
+    esperada = semanas_cerradas(hoy, 1, RETRASO[fuente])[0][0]
+    return max(0, (esperada - dt.date.fromisoformat(ultima)).days // 7)
 
 
 def _tabla(cabecera, filas):
@@ -731,10 +789,10 @@ def _informe_bing(h):
 
 
 def informe(h, hoy):
-    senales = avisos(h)
+    hay = avisos(h)
     out = ['# Visibilidad en buscadores e IA', '', f'Medido el {hoy:%d/%m/%Y}. Semanas de sábado a viernes.', '',
            '## Qué mirar esta semana', '']
-    out += [f'- {a}' for a in senales] or ['- Ninguna señal supera los umbrales fijados en las fuentes disponibles.']
+    out += [f'- {a}' for a in hay] or ['- Ninguna señal supera los umbrales fijados en las fuentes disponibles.']
     for fuente, dias in RETRASO.items():
         esperada = semanas_cerradas(hoy, 1, dias)[0][0].isoformat()
         ultima = _ultima(h, fuente)
