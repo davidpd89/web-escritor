@@ -1137,6 +1137,18 @@ class SemillasFechas(unittest.TestCase):
         self.assertEqual(ca.seed_order(queue, list(queue), '2026-11-07'),
                          ['today', 'tomorrow', 'yesterday', 'far', 'new', 'old'])
 
+    def test_an_old_dated_book_is_backlog_and_waits_for_best_sellers_and_authors(self):
+        day = '2026-12-29'
+        limit = (ca.date.fromisoformat(day) - ca.timedelta(days=ca.FRESH_BACK)).isoformat()
+        queue = {'de-1990': {'primera': day, 'fecha': '1990-05-01'}, 'de-2024': {'primera': day, 'fecha': '2024-05-01'},
+                 'sin-fecha': {'primera': day},
+                 'autor': {'primera': day, 'escalon': ca.ESCALON_AUTOR_CON_FICHA},
+                 'vendido': {'primera': '2026-12-01', 'escalon': ca.ESCALON_MAS_VENDIDOS},
+                 'vendido-viejo': {'primera': '2026-12-01', 'fecha': '2001-01-01', 'escalon': ca.ESCALON_MAS_VENDIDOS},
+                 'en-seis-meses': {'primera': day, 'fecha': '2027-06-01'}, 'ventana': {'primera': day, 'fecha': limit}}
+        self.assertEqual(ca.seed_order(queue, list(queue), day),
+                         ['ventana', 'en-seis-meses', 'vendido-viejo', 'vendido', 'autor', 'de-2024', 'de-1990', 'sin-fecha'])
+
     def test_with_a_full_backlog_only_dated_seeds_are_asked(self):
         dated, undated = isbn('978841114001'), isbn('978841114002')
         with tempfile.TemporaryDirectory() as tmp:
