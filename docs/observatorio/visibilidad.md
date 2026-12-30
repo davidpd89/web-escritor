@@ -47,6 +47,31 @@ lo dice en «Qué mirar esta semana».
 
 Rellenar semanas antiguas de Search Console: `gh workflow run gsc-sitemaps.yml -f enviar=false -f semanas=30`.
 
+## De la señal al arreglo
+
+Nadie tiene que acordarse de leer el informe. `scripts/visibilidad_encargos.py` abre una issue por problema (etiqueta
+`visibilidad-encargo`) y la sigue hasta cerrarla:
+
+1. **Lunes, en `gsc-sitemaps.yml`** (`sincronizar`): abre las nuevas, pone al día las abiertas, cierra las que se han
+   arreglado solas y mide el efecto de lo ya hecho. Añade al informe la lista de encargos.
+2. **Cada 12 horas, en `WEB_Visibilidad`** (`encolar`): deja a la cola de trabajadores un solo encargo, el más grave.
+3. **El trabajador** investiga, arregla y deja constancia con `registrar`: una PR, una acción sin PR, «sin causa que
+   arreglar» con su evidencia, o una propuesta para David si es un cambio de diseño visible.
+4. **Semanas después** se compara con el valor anterior, solo con semanas completas posteriores a la fusión. Si no llega
+   al objetivo se reabre con lo intentado; a la tercera acción sin éxito se cierra como agotada.
+
+Lo que aprende: cada encargo lleva lo ya probado con ese problema y su resultado; lo que no tenía causa se calla 8
+semanas (16 y hasta 26 si se repite), salvo que empeore un 25 %; y cada 6 cierres se encarga revisar los umbrales.
+
+| Para | Qué hacer |
+|---|---|
+| Aprobar o rechazar una propuesta de diseño | Quitar la etiqueta `diseño-david` (sigue) o cerrar la issue (no se hace) |
+| Que deje de insistir con algo | Cerrar su issue a mano: cuenta como «sin causa» |
+| Que vuelva a intentarlo | Reabrir la issue |
+
+Si tres encargos seguidos mueren sin registrar nada, el caso queda «atascado» y avisa a la bandeja. `config/pulso.json`
+vigila que la tarea y el workflow sigan corriendo.
+
 ## Las citas de Copilot
 
 Bing no documenta una API para AI Performance. `scripts/bing_web.py` abre el Edge del puerto 9221, descarga los CSV

@@ -126,15 +126,29 @@ jobs:
           if [ -f medido/visibilidad-gsc.json ]; then python3 scripts/visibilidad.py fundir medido/visibilidad-gsc.json; else echo "::warning::sin datos de Search Console esta semana"; fi
 
       - name: Informe
+        id: informe
         run: |
           informe=visibilidad.md
+          acceso=ok
           python3 scripts/visibilidad.py informe --salida "$informe"
           { echo; echo '## Acceso de los rastreadores'; echo; echo 'robots.txt servido y respuesta HTTP con el user-agent de cada bot (no son los bots reales):'; echo; echo '```'; } >> "$informe"
-          python3 scripts/robots_politica.py --produccion >> "$informe" 2>&1 || { echo 'FALLO: hay rastreadores sin acceso' >> "$informe"; echo "::warning::robots_politica.py --produccion encontró fallos"; }
+          python3 scripts/robots_politica.py --produccion >> "$informe" 2>&1 || { acceso=fallo; echo 'FALLO: hay rastreadores sin acceso' >> "$informe"; echo "::warning::robots_politica.py --produccion encontró fallos"; }
           echo '```' >> "$informe"
           cat "$informe" >> "$GITHUB_STEP_SUMMARY"
+          echo "acceso=$acceso" >> "$GITHUB_OUTPUT"
+
+      # Cada señal pasa a ser una issue que un trabajador recoge y cuyo efecto se mide: el informe no depende de que
+      # alguien lo lea. Si falla, el job queda en rojo (lo avisa el pulso) pero el informe se publica igual.
+      - name: Repartir los encargos
+        env:
+          ACCESO: ${{ steps.informe.outputs.acceso }}
+        run: |
+          gh label create visibilidad-encargo --color 5319E7 --description 'Problema de visibilidad con seguimiento automático' 2>/dev/null || true
+          gh label create diseño-david --color D93F0B --description 'Espera una decisión de diseño de David' 2>/dev/null || true
+          python3 scripts/visibilidad_encargos.py sincronizar --acceso "$ACCESO" --informe visibilidad.md
 
       - name: Publicar en la issue de visibilidad
+        if: ${{ !cancelled() && steps.informe.outcome == 'success' }}
         run: |
           num=$(gh api --paginate "repos/$GH_REPO/issues?labels=visibilidad&state=open" -q '.[].number' | head -1)
           if [ -z "$num" ]; then

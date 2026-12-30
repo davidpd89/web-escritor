@@ -3,6 +3,7 @@
 # Va en este equipo porque sus credenciales viven en .env.local y en la sesion de wrangler, no en GitHub. Cada pasada
 # rellena solo las semanas que falten, asi que un equipo apagado unos dias no pierde datos (Cloudflare guarda 31 dias).
 # Los scripts se rehacen desde origin/main en cada pasada, como en install-covers-store-task.ps1.
+# Al final deja a la cola de trabajadores (~/ia/cola) como mucho un encargo de visibilidad_encargos.py.
 # Quitarla: Unregister-ScheduledTask WEB_Visibilidad
 $ErrorActionPreference = 'Stop'
 $taskName = 'WEB_Visibilidad'
@@ -32,6 +33,8 @@ $lineas = @(
     "`"$python`" `"%B%scripts\visibilidad.py`" recoger --fuentes goatcounter,cloudflare,bing",
     'set "R=%errorlevel%"',
     "`"$python`" `"%B%scripts\bing_web.py`"",
+    'if errorlevel 1 set "R=1"',
+    "`"$python`" `"%B%scripts\visibilidad_encargos.py`" encolar",
     'if errorlevel 1 set "R=1"',
     'exit /b %R%'
 )

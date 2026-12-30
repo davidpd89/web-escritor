@@ -281,6 +281,38 @@ class Informe(unittest.TestCase):
         self.assertEqual(v._cambio(9, None), '—')
 
 
+class Medidas(unittest.TestCase):
+    """Lo que usa visibilidad_encargos.py para decidir si un arreglo funcionó."""
+
+    def _semana(self, **fuentes):
+        h = v._vacio()
+        h['semanas']['2026-12-19'] = fuentes
+        return h
+
+    def test_errores_404_e_indexacion_dan_numerador_y_total(self):
+        h = self._semana(
+            cloudflare={'muestreo': 1, 'bots': {'GPTBot': {'servidas': 80, 'bloqueadas': 8, 'error_servidor': 2,
+                                                          'no_encontradas': 10, 'proposito': 'IA'}}},
+            sitio={'indexacion': {'saga': {'miradas': 6, 'indexadas': 2}}})
+        self.assertEqual(v.medir(h, 'bot-errores', 'GPTBot', '2026-12-19'), (10, 100))
+        self.assertEqual(v.medir(h, 'bot-404', 'GPTBot', '2026-12-19'), (10, 100))
+        self.assertEqual(v.medir(h, 'indexacion', 'saga', '2026-12-19'), (2, 6))
+        self.assertIsNone(v.medir(h, 'bot-errores', 'Otro', '2026-12-19'))
+        self.assertIsNone(v.medir(h, 'caida-google', 'web:libro', '2026-12-19'))
+
+    def test_con_cobertura_parcial_una_caida_no_se_mide(self):
+        for cobertura, esperado in ((1.0, (30, 1)), (0.5, None)):
+            h = self._semana(gsc={'web': {'cobertura': {'impresiones': cobertura},
+                                          'tipos': {'libro': {'impresiones': 30}}}})
+            self.assertEqual(v.medir(h, 'caida-google', 'web:libro', '2026-12-19'), esperado)
+
+    def test_atraso_cuenta_semanas_cerradas(self):
+        h = self._semana(cloudflare={'bots': {}, 'muestreo': 1})
+        self.assertEqual(v.atraso(h, dt.date(2026, 12, 28), 'cloudflare'), 0)
+        self.assertEqual(v.atraso(h, dt.date(2027, 1, 11), 'cloudflare'), 2)
+        self.assertIsNone(v.atraso(h, dt.date(2026, 12, 28), 'bing'))
+
+
 class Automatizacion(unittest.TestCase):
     def test_la_tarea_local_rehace_scripts_y_apunta_al_git_comun(self):
         ps1 = (ROOT / 'scripts/install-visibilidad-task.ps1').read_text(encoding='utf-8')
