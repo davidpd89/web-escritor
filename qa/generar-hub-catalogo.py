@@ -28,6 +28,8 @@ if hasattr(b, 'catalogue_index_files'):
     outs.update(b.catalogue_index_files(data, ctx))
 if hasattr(b, 'catalogue_card_files'):
     outs.update(b.catalogue_card_files(ctx, hubs))
+if hasattr(b, 'catalogue_first_tap_files'):
+    outs.update(b.catalogue_first_tap_files(ctx, hubs))
 for rel, text in outs.items():
     f = out / rel
     f.parent.mkdir(parents=True, exist_ok=True)

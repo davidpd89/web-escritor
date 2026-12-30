@@ -1,0 +1,13 @@
+{
+  "id": "primera-pulsacion-espera-al-indice",
+  "clase": "rendimiento",
+  "invariante": "Lo primero que se pulsa en el catálogo no espera a descargar ni a leer el índice de todos los libros: cada botón de la fila de arriba se pinta con tarjetas/inicio-<tipo>.json (lista, recuento y subgéneros), que sale del mismo índice, y al llegar este no cambia nada de lo que ya se ve. La página tampoco se recarga sola porque haya salido otra versión.",
+  "control": [
+    "scripts/build-reading-catalogue.py",
+    "assets/reading-catalogue.js",
+    "tests/test_catalogue_index.py",
+    "qa/catalogo-primer-toque-al-momento.mjs",
+    "qa/catalogo-version-nueva.mjs"
+  ],
+  "estado": "automatica"
+}

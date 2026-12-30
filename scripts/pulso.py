@@ -477,8 +477,17 @@ def chequear_slo_ci(c, t, hist, medir=None, sin_valor=None):
     return True, texto, {'dias': dias}
 
 
-def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
-    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto)."""
+def workflow_creado(workflow, repo):
+    """Fecha en que se añadió el workflow al repo, o None si no se sabe."""
+    return _fecha(json.loads(_gh('api', f'repos/{repo}/actions/workflows/{workflow}')).get('created_at'))
+
+
+def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo, creado=None):
+    """Comprueba que un workflow tenga éxito reciente (y hoy, si hay desde_hora): (bien, texto).
+
+    Un workflow recién añadido (menos de `max_horas`) aún no ha tenido ocasión de terminar bien: no se avisa
+    por él (30/12: «recursos oficiales» avisó con su primer run, de hasta 330 min, en curso).
+    """
     try:
         repo = c.get('repo', 'davidpd89/web-escritor')
         # Con `paso`, la señal es el último run que completó su ciclo: un arranque que llega tarde acaba en «closed»
@@ -487,6 +496,12 @@ def chequear_workflow(c, t, exito=ultimo_exito, ciclo=ultimo_ciclo):
     except RuntimeError as e:  # gh caído no es el workflow parado: no se avisa por esto
         return None, f'gh no responde: {e}'
     if not f:
+        try:
+            nacido = (creado or workflow_creado)(c['workflow'], repo)
+        except Exception:  # sin la fecha de alta se avisa como siempre
+            nacido = None
+        if nacido and horas(nacido, t) < c.get('max_horas', 30):
+            return True, f'workflow nuevo (hace {horas(nacido, t):.0f} h): aún sin run con éxito'
         return False, 'ningún run con éxito'
     if horas(f, t) > c.get('max_horas', 30):
         return False, f'último éxito hace {horas(f, t):.0f} h'
