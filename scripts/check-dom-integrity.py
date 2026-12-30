@@ -18,6 +18,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import paginas_en_paralelo  # noqa: E402
 import io
 import re
 import sys
@@ -170,13 +171,13 @@ def tracked_html(root: Path) -> list[Path]:
 
 
 def check_dom_integrity_sitewide() -> list[str]:
-    all_issues: list[str] = []
+    paginas: list[Path] = []
     for path in tracked_html(ROOT):
         rel_parts = path.relative_to(ROOT).parts
         if any(part in SKIP_PARTS or part.startswith(".preview-dist-") for part in rel_parts):
             continue
-        all_issues.extend(check_html_file(path))
-    return all_issues
+        paginas.append(path)
+    return [issue for issues in paginas_en_paralelo.revisar(check_html_file, paginas) for issue in issues]
 
 
 if __name__ == "__main__":

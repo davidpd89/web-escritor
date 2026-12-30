@@ -219,16 +219,27 @@ def checks_to_run(skip_covered: bool) -> tuple[list[tuple[str, str]], list[tuple
     return run_list, skipped
 
 
-# Segundos medidos en la puerta (run 48536341914, 4 a la vez en 4 CPU). Solo sirven para repartir en partes
-# equilibradas; una comprobación sin peso cuenta PESO_DEFECTO.
+# Segundos medidos en la puerta (run 52765730525, 30/12, 4 a la vez en 4 CPU). Solo sirven para repartir en partes
+# equilibradas; una comprobación sin peso cuenta PESO_DEFECTO. Las de DOM e interacción usan todos los núcleos; las de
+# hechos editoriales y tarjetas sociales están estimadas con la mejora de ese día (antes, 1.983 y 1.313 s).
 PESOS = {
-    "CI parity: editorial facts": 554,
-    "CI parity: public document/form contract": 354,
-    "CI parity: public time semantics": 317,
-    "CI parity: jsonld absolute URLs": 303,
-    "CI parity: interaction a11y anti-patterns": 253,
+    "CI parity: interaction a11y anti-patterns": 1454,
+    "DOM: integrity & ARIA resolution": 1134,
+    "Smoke: SEO & discoverability sitewide": 656,
+    "CI parity: heading structure": 587,
+    "CI parity: public document/form contract": 580,
+    "CI parity: public time semantics": 530,
+    "CI parity: copy tildes": 457,
+    "CI parity: jsonld absolute URLs": 444,
+    "CI parity: editorial facts": 400,
+    "CI parity: global discoverability": 267,
+    "CI parity: social cards strict": 200,
+    "CI parity: content indexes": 175,
+    "CI parity: internal graph": 125,
+    "SEO: meta quality & collision prevention": 87,
+    "CI parity: AVIF/WebP format ladder": 75,
 }
-PESO_DEFECTO = 60
+PESO_DEFECTO = 10
 # La parte 1 corre en «Comprobaciones del artefacto», que ya tiene ~5 min de otros pasos (contratos Node, versiones).
 CARGA_PARTE_1 = 300
 

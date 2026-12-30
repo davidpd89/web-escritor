@@ -51,6 +51,26 @@ class Recorrido(unittest.TestCase):
         self.assertEqual(len(vivas), 20)
         self.assertLessEqual(maximo, 2)
 
+    def test_los_atajos_no_dejan_pasar_nada(self):
+        """30/12: cada expresión se prueba solo si está su palabra, o cerca del título. Una de cada, en una página larga."""
+        relleno = "<p>texto de relleno sin nada que ver</p>" * 200
+        for frase, modo in (
+            ("SAMUEL ENTRE MUNDOS tiene 412 páginas", "launch"),
+            ("a partir de 12 años, Samuel entre mundos", "launch"),
+            ("Samuel entre mundos (Libros Indie, 2026)", "launch"),
+            ("Las manecillas del recuerdo, PRÓXIMAMENTE", "launch"),
+            ("Avísame cuando salga Las manecillas del recuerdo", "launch"),
+            ('"status": "Announced"', "launch"),
+            ("[[TITULO]]", "prelaunch"),
+            ("CHANGEME", "prelaunch"),
+            ("YOUR_KEY", "launch"),
+            ("https://EXAMPLE.com/x", "launch"),
+        ):
+            with self.subTest(frase=frase):
+                marco = "<footer>Samuel entre mundos</footer>"
+                self.assertEqual(len(ef.errores_de_superficie("x.html", relleno + frase + relleno + marco, modo)), 1)
+        self.assertEqual(ef.errores_de_superficie("x.html", relleno + "<footer>Samuel entre mundos</footer>", "launch"), [])
+
 
 if __name__ == "__main__":
     unittest.main()
