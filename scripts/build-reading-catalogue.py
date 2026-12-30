@@ -75,7 +75,7 @@ COMMUNITIES = ROOT / "data" / "communities.json"
 
 def whatsapp_invite(config) -> str:
     """El canal diario de WhatsApp, el mismo que /comunidad/."""
-    return next(g['invite'] for g in config['groups'] if g['id'] == 'whatsapp-resumen')
+    return next((g.get('invite') or '' for g in config.get('groups') or [] if g.get('id') == 'whatsapp-resumen'), '')
 
 
 @functools.lru_cache(maxsize=1)
@@ -222,6 +222,9 @@ def genre_channel_cta(group, source="book", config=None):
     # El canal del mismo género en Discord si tiene invitación propia; si no, el servidor entero.
     propio = str(group.get("discord_invite") or "")
     discord = propio or str(((config.get("platforms") or {}).get("discord") or {}).get("invite") or "")
+    whatsapp = whatsapp_invite(config)
+    whatsapp_link = (f'<a class="text-action" href="{html.escape(whatsapp, quote=True)}" rel="noopener">También en WhatsApp</a>'
+                     if whatsapp.startswith("https://whatsapp.com/channel/") else "")
     title_id = html.escape("genre-channel-" + str(group["id"]), quote=True)
     discord_text = "Mismo canal en Discord" if propio.startswith("https://discord.gg/") else "Comunidad en Discord"
     discord_link = (f'<a class="text-action" href="{html.escape(discord, quote=True)}" rel="noopener">{discord_text}</a>'
@@ -233,7 +236,7 @@ def genre_channel_cta(group, source="book", config=None):
         f'<p>{html.escape(_channel_cadence(group))}</p>'
         '<p class="catalogue-community__actions">'
         f'<a class="catalogue-community__join catalogue-community__join--telegram" href="{html.escape(invite, quote=True)}" rel="noopener">Unirme en Telegram</a>'
-        f'<a class="text-action" href="{html.escape(whatsapp_invite(config), quote=True)}" rel="noopener">También en WhatsApp</a>'
+        f'{whatsapp_link}'
         f'{discord_link}'
         '<a class="text-action" href="/comunidad/">Ver todos los canales</a></p>'
         '</aside>'
