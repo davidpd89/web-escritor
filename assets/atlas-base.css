@@ -22,6 +22,8 @@ html.v1 .dp-telegram-fab { position:fixed; right:max(1rem,env(safe-area-inset-ri
 html.v1 .dp-telegram-fab svg { width:1.45rem;height:1.45rem;fill:currentColor;flex:none;transform:translateX(-1px) }
 html.v1 .dp-telegram-fab__label { position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap }
 html.v1 .dp-telegram-fab:hover, html.v1 .dp-telegram-fab:focus-visible { color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px color-mix(in srgb,var(--color-accent) 45%,transparent),0 2px 6px rgba(23,20,18,.2) }
+html.v1 .dp-telegram-fab.dp-whatsapp-fab{margin-right:3.6rem;background:var(--marca-whatsapp,#177a41)}
+html.v1 .dp-telegram-fab.dp-whatsapp-fab svg{fill:none;transform:none}
 html.v1 .dp-telegram-fab:focus-visible { outline:3px solid var(--focus-color,#4D372C);outline-offset:3px }
 html.v1 body:has(.assistant-widget__launcher) .dp-telegram-fab { bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 124px) }
 @media (max-width:900px) {

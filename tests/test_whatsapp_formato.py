@@ -12,13 +12,13 @@ def test_enlace_a_la_vista_con_el_id_de_whatsapp():
 
 def test_negrita_entidades_y_etiquetas():
     html = '📚 #Novedades #publicidad\n\n<b>Uno &amp; dos</b>\n✍️ Autora'
-    assert a_whatsapp(html) == '📚 *Uno & dos*\n✍️ Autora\n\nPubli'
+    assert a_whatsapp(html) == '📚 *Uno & dos* #publi\n✍️ Autora'
 
 
 def test_un_ebook_gratis_empieza_por_gratis_y_el_titulo():
     html = '📱 #KindleGratis #publicidad\n\n<b>Uno</b>\n✍️ Autora\n🎁 <b>GRATIS</b> en Kindle'
     assert a_whatsapp(html).startswith('🎁 GRATIS · *Uno*\n')
-    assert a_whatsapp(html).endswith('\n\nPubli')
+    assert '*GRATIS* en Kindle #publi' in a_whatsapp(html)
 
 
 def test_enlace_en_negrita_no_rompe_la_url():
@@ -54,9 +54,9 @@ def test_sin_aclaraciones_ni_etiquetas():
             '<a href="https://www.amazon.es/kindle-dbs/hz/signup">Activa aquí la prueba gratis de 2 meses</a>\n'
             '👉 <a href="https://www.amazon.es/dp/B000000000">Compra este libro rebajado</a> (no necesitas suscripción)')
     texto = a_whatsapp(html)
-    assert texto.startswith('📱 *El caso #1*\n💶 *1,04 €* en Kindle · antes 10,20 €\n⭐ 4,0\n')
+    assert texto.startswith('📱 *El caso #1*\n💶 *1,04 €* en Kindle · antes 10,20 € #publi\n⭐ 4,0\n')
     assert '🎁 Prueba Kindle+ gratis de 2 meses:\nhttps://' in texto
-    assert '👉 Compra este libro rebajado:\nhttps://www.amazon.es/dp/B000000000?tag=davidportowa-21\n\nPubli' in texto
+    assert '👉 Compra este libro rebajado:\nhttps://www.amazon.es/dp/B000000000?tag=davidportowa-21' in texto
     assert '(' not in texto and '#publicidad' not in texto
 
 

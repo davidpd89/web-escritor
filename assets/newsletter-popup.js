@@ -47,7 +47,7 @@
   function popupCopy() {
     if (channels) return {
       eyebrow: 'Al día en libros', title: 'Tu próxima lectura, más cerca',
-      body: 'Recibe cada día en Telegram o Discord los nuevos libros que incorporamos al catálogo y descubre lecturas para todos los gustos.'
+      body: 'Recibe cada día en WhatsApp, Telegram o Discord los nuevos libros que incorporamos al catálogo y descubre lecturas para todos los gustos.'
     };
     if (path.startsWith("/universo/noveris/") || path.startsWith("/clubes-de-lectura/")) {
       return {
@@ -139,7 +139,7 @@
         + '<p id="nl-popup-body">' + copy.body + '</p><div class="reading-channel-actions"></div>'
         + '<p class="reading-channel-note">Puedes dejar de seguirnos cuando quieras.</p><button id="nl-popup-skip" type="button">Ahora no</button></div>';
       for (const [platform, href] of Object.entries(channels)) {
-        const link = document.createElement('a'), label = 'Seguir en ' + (platform === 'telegram' ? 'Telegram' : 'Discord');
+        const link = document.createElement('a'), label = 'Seguir en ' + ({ whatsapp: 'WhatsApp', telegram: 'Telegram' }[platform] || 'Discord');
         link.className = 'reading-channel-action reading-channel-action--' + platform;
         link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer';
         link.textContent = label; link.setAttribute('aria-label', label + ' (otra pestaña)');

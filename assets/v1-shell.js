@@ -856,6 +856,21 @@
   // Enlace al canal diario «todos» de data/communities.json (1 mensaje al día), el mismo del catálogo;
   // tests/test_telegram_fab.py comprueba que coinciden.
   const TELEGRAM_FAB_URL = 'https://t.me/todos_libros_dp';
+  // El de WhatsApp va a su izquierda y hereda sus reglas (cuándo se esconde y dónde se coloca).
+  const WHATSAPP_FAB_URL = 'https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28';
+  function addWhatsappFab() {
+    if (!/^\/recomendaciones(\/|$)/.test(location.pathname) || document.querySelector('.dp-whatsapp-fab')) return;
+    const link = document.createElement('a');
+    link.className = 'dp-telegram-fab dp-whatsapp-fab';
+    link.href = WHATSAPP_FAB_URL;
+    link.rel = 'noopener';
+    link.setAttribute('aria-label', 'Novedades de libros en WhatsApp: 1 mensaje al día');
+    link.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c-.4 3 3 6.6 6.3 6.5l.7-1.6-2.2-1-1 1c-1.2-.4-2.3-1.6-2.8-2.7l1-1-1-2.2-1 1z" fill="currentColor" stroke="none"/></svg>'
+      + '<span class="dp-telegram-fab__label" aria-hidden="true">Novedades en WhatsApp</span>';
+    link.addEventListener('click', () => emit('whatsapp_fab_click', { path: location.pathname }));
+    document.body.append(link);
+  }
+
   function addTelegramFab() {
     if (!/^\/recomendaciones(\/|$)/.test(location.pathname) || document.querySelector('.dp-telegram-fab')) return;
     const link = document.createElement('a');
@@ -871,6 +886,7 @@
 
   function initLrbHeaderV2() {
     addTelegramFab();
+    addWhatsappFab();
     enhanceUtilityHeader();
     enhanceHomeMasthead();
     loadScript(EDITORIAL_INTERIOR_SRC, 'editorialInteriorV4');

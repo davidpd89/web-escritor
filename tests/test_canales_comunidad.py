@@ -275,6 +275,14 @@ class Formatos(unittest.TestCase):
         comunidades['groups'][0]['invite'] = ''
         self.assertEqual(cc.anuncios(comunidades, HOY), [], 'sin enlace no se anuncia un canal')
 
+    def test_un_aviso_puede_publicarse_en_otros_canales_que_los_que_anuncia(self):
+        comunidades = {'groups': [{'id': 'wa', 'name': 'Canal', 'description': 'd', 'invite': 'https://whatsapp.com/channel/x'}],
+                       'anuncios': [{'id': 'w', 'desde': '2026-12-26', 'hasta': '2027-01-10', 'titulo': 'T',
+                                     'grupos': ['wa'], 'destinos': ['todos']}]}
+        aviso, = cc.anuncios(comunidades, HOY)
+        self.assertEqual(aviso['ids'], {'todos'})
+        self.assertIn('https://whatsapp.com/channel/x', aviso['text'])
+
 
 class TituloProvisional(unittest.TestCase):
     def test_solo_el_titulo_de_trabajo_se_queda_sin_anunciar(self):

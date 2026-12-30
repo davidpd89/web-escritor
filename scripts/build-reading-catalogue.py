@@ -73,12 +73,18 @@ SITE = "https://davidportodiaz.com"
 COMMUNITIES = ROOT / "data" / "communities.json"
 
 
+def whatsapp_invite(config) -> str:
+    """El canal diario de WhatsApp, el mismo que /comunidad/."""
+    return next((g.get('invite') or '' for g in config.get('groups') or [] if g.get('id') == 'whatsapp-resumen'), '')
+
+
 @functools.lru_cache(maxsize=1)
 def catalogue_channels():
     """Canales oficiales compartidos con /comunidad/, sin duplicar invitaciones."""
     config = json.loads(COMMUNITIES.read_text(encoding='utf-8'))
     digest = next(g for g in config['groups'] if g['id'] == 'todos')
-    return {'telegram': digest.get('invite') or config['platforms']['telegram']['invite'],
+    return {'whatsapp': whatsapp_invite(config),
+            'telegram': digest.get('invite') or config['platforms']['telegram']['invite'],
             'discord': config['platforms']['discord']['invite']}
 
 
@@ -91,12 +97,17 @@ def share_button(b):
             f'aria-label="Compartir {esc(display_title(b["titulo"]))}" title="Compartir">{SHARE_ICON}</button>')
 
 
+ICONO_WHATSAPP = ('<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">'
+                  '<path fill="none" stroke="currentColor" stroke-width="2" d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c-.4 3 3 6.6 6.3 6.5l.7-1.6-2.2-1-1 1c-1.2-.4-2.3-1.6-2.8-2.7l1-1-1-2.2-1 1z" fill="currentColor" stroke="none"/></svg>')
+
+
 def catalogue_channel_links(icons=False):
+    nombres = {'whatsapp': 'WhatsApp', 'telegram': 'Telegram', 'discord': 'Discord'}
     paths = {
         'telegram': 'M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM9.6 14.4l-.4 4.1-1.4-4.6 10.4-6.6-8.6 7.1z',
         'discord': 'M19.3 5.3A16.6 16.6 0 0 0 15.2 4l-.5 1a15.4 15.4 0 0 0-5.4 0L8.8 4a16.6 16.6 0 0 0-4.1 1.3C2.1 9.2 1.4 13 1.7 16.7a16.7 16.7 0 0 0 5.1 2.6l1.1-1.8-1.7-.9.4-.3a11.9 11.9 0 0 0 10.8 0l.4.3-1.7.9 1.1 1.8a16.6 16.6 0 0 0 5.1-2.6c.4-4.3-.7-8-3-11.4zM8.7 14.4c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z'}
-    return ' '.join(f'<a href="{esc(url)}" class="catalogue-channel catalogue-channel--{key}" title="Seguir en {key.title()}" aria-label="Seguir en {key.title()}">'
-                    + (f'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="{paths[key]}"/></svg>' if icons else key.title())
+    return ' '.join(f'<a href="{esc(url)}" class="catalogue-channel catalogue-channel--{key}" title="Seguir en {nombres[key]}" aria-label="Seguir en {nombres[key]}">'
+                    + ((ICONO_WHATSAPP if key == 'whatsapp' else f'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="{paths[key]}"/></svg>') if icons else nombres[key])
                     + '</a>' for key, url in catalogue_channels().items())
 
 
@@ -110,9 +121,9 @@ def community_cta() -> str:
     telegram = digest.get("invite") or config["platforms"]["telegram"]["invite"]
     discord = config["platforms"]["discord"]["invite"]
     return (
-        '<details class="catalogue-community"><summary class="catalogue-upcoming-link">Recíbelos en Telegram o Discord</summary>'
+        '<details class="catalogue-community"><summary class="catalogue-upcoming-link">Recíbelos en WhatsApp, Telegram o Discord</summary>'
         '<div class="catalogue-community__panel" id="comunidad" role="region" aria-labelledby="catalogue-community-title">'
-        '<h3 id="catalogue-community-title">Únete a la comunidad de Telegram o Discord</h3>'
+        '<h3 id="catalogue-community-title">Únete a la comunidad de WhatsApp, Telegram o Discord</h3>'
         '<p>Cada día a las 11:30 avisamos de los libros que salen a la venta en España. Tú eliges cuántos mensajes recibes:</p>'
         '<ul class="catalogue-community__options">'
         f'<li><strong>1 mensaje al día.</strong> {html.escape(digest["name"])}: todos los libros de hoy y un enlace para verlos juntos en Amazon.</li>'
@@ -121,6 +132,7 @@ def community_cta() -> str:
         f'<li><strong>Kindle.</strong> <a href="{html.escape(groups["kindle"]["invite"])}" rel="noopener">Libros gratis y ofertas</a>, con el precio comprobado cada tarde.</li>'
         f'<li><strong>Audiolibros.</strong> <a href="{html.escape(groups["audiolibros"]["invite"])}" rel="noopener">Novedades para escuchar</a> y la prueba gratis de Audible.</li>'
         '</ul><p class="catalogue-community__actions">'
+        f'<a class="catalogue-community__join catalogue-community__join--whatsapp" href="{html.escape(whatsapp_invite(config))}" rel="noopener">WhatsApp · 1 mensaje al día</a>'
         f'<a class="catalogue-community__join catalogue-community__join--telegram" href="{html.escape(telegram)}" rel="noopener">Telegram · 1 mensaje al día</a>'
         f'<a class="catalogue-community__join catalogue-community__join--discord" href="{html.escape(discord)}" rel="noopener">Entrar en Discord</a>'
         '<a class="text-action" href="/comunidad/">Ver todos los canales y elegir</a></p>'
@@ -210,6 +222,9 @@ def genre_channel_cta(group, source="book", config=None):
     # El canal del mismo género en Discord si tiene invitación propia; si no, el servidor entero.
     propio = str(group.get("discord_invite") or "")
     discord = propio or str(((config.get("platforms") or {}).get("discord") or {}).get("invite") or "")
+    whatsapp = whatsapp_invite(config)
+    whatsapp_link = (f'<a class="text-action" href="{html.escape(whatsapp, quote=True)}" rel="noopener">También en WhatsApp</a>'
+                     if whatsapp.startswith("https://whatsapp.com/channel/") else "")
     title_id = html.escape("genre-channel-" + str(group["id"]), quote=True)
     discord_text = "Mismo canal en Discord" if propio.startswith("https://discord.gg/") else "Comunidad en Discord"
     discord_link = (f'<a class="text-action" href="{html.escape(discord, quote=True)}" rel="noopener">{discord_text}</a>'
@@ -221,6 +236,7 @@ def genre_channel_cta(group, source="book", config=None):
         f'<p>{html.escape(_channel_cadence(group))}</p>'
         '<p class="catalogue-community__actions">'
         f'<a class="catalogue-community__join catalogue-community__join--telegram" href="{html.escape(invite, quote=True)}" rel="noopener">Unirme en Telegram</a>'
+        f'{whatsapp_link}'
         f'{discord_link}'
         '<a class="text-action" href="/comunidad/">Ver todos los canales</a></p>'
         '</aside>'
