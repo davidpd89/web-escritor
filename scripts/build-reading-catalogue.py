@@ -9856,7 +9856,7 @@ def render_interviews_page(data, template, items):
     listado = (f'<h2 class="sr-only">Todas las entrevistas</h2><ul class="catalogue-grid">{"".join(cards)}</ul>' if cards else
                '<h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p>')
     main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub" data-family="recomendaciones">'
-            '<header class="catalogue-heading"><h1>Entrevistas</h1>' + oficios_enlaces(data, 'entrevistas') + '</header>'
+            '<header class="catalogue-heading"><p class="eyebrow">' + entrevistas.SECCION + '</p><h1>Entrevistas</h1>' + oficios_enlaces(data, 'entrevistas') + '</header>'
             '<h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
             '<p class="catalogue-intro">Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
             'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
@@ -9869,6 +9869,32 @@ def render_interviews_page(data, template, items):
          'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}},
         _breadcrumb_schema(crumbs)]}
     return render_detail_page(template, main, canonical, title, description, schema, None)
+
+
+def render_interview_page(template, item):
+    """Una entrevista. Las de ejemplo van con noindex: así no entran en el sitemap ni se toman por reales."""
+    canonical = SITE + entrevistas.BASE + item['slug'] + '/'
+    canales = {**catalogue_channels(), 'whatsapp': 'https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28'}
+    title = f'{item["nombre"]}: entrevista en {entrevistas.SECCION} | David Porto Díaz'
+    description = f'Entrevista a {item["nombre"]} sobre «{item["libro"]}»: cómo nació, su parte favorita, para quién es y qué libros recomienda.'
+    crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), (item['nombre'], entrevistas.BASE + item['slug'] + '/')]
+    persona = {'@type': 'Person', 'name': item['nombre'], 'jobTitle': item['profesion']}
+    schema = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Article', '@id': canonical, 'url': canonical, 'headline': title[:110], 'description': description, 'inLanguage': 'es',
+         'datePublished': item['fecha'], 'image': SITE + (item.get('compartir') or item['foto']),
+         'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}, 'about': persona},
+        _breadcrumb_schema(crumbs)]}
+    page = render_detail_page(template, entrevistas.cuerpo(item, canonical, canales), canonical, title, description, schema, None)
+    page = page.replace('</head>', entrevistas.CSS + '\n</head>', 1)
+    if item.get('compartir'):
+        for key, value in (('og:image', SITE + item['compartir']), ('twitter:image', SITE + item['compartir']),
+                           ('og:image:width', '1200'), ('og:image:height', '630')):
+            page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
+    if item.get('ejemplo'):
+        page, puesto = re.subn(r'(<meta name="robots" content=")[^"]*', r'\1noindex,follow', page, count=1)
+        if not puesto:
+            page = page.replace('</head>', '<meta name="robots" content="noindex,follow">\n</head>', 1)
+    return page
 
 
 PUBLISHERS_BASE = '/recomendaciones/editoriales/'
@@ -10139,7 +10165,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     author_pages = max(1, math.ceil(len(una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))) / CATALOGUE_PAGE_SIZE))
     publisher_hub_rows = una_vez('filas-sellos', (catalogue_publishers, books, data), lambda: publisher_rows(catalogue_publishers, books, data, data_anchor(books)))
     publisher_index_pages = max(1, math.ceil(len(publisher_hub_rows) / CATALOGUE_PAGE_SIZE))
-    outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, entrevistas.load(root))
+    charlas = entrevistas.load(root)
+    outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, [e for e in charlas if not e.get('ejemplo')])
+    for e in charlas:
+        outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e)
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))

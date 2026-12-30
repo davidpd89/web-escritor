@@ -352,6 +352,47 @@ def normalizar_personas(book):
     return cambios
 
 
+PERSONAS_CON_SU_FUENTE = ('traductores', 'ilustradores', 'narradores')
+
+
+def _clave_nombre(texto):
+    sin_tildes = ''.join(c for c in unicodedata.normalize('NFKD', texto) if not unicodedata.combining(c))
+    return ' '.join(sin_tildes.casefold().split())
+
+
+def es_el_sello(nombre, book):
+    """¿Este «nombre» es la editorial del libro? Amazon firma a veces la edición con el sello como traductor: «Trama
+    Literaria (Traductor)» en tres clásicos de Trama Literaria (30/12/2026). Salía una ficha de traductor con el @id de
+    la editorial duplicado y «Check content indexes» quedó en rojo en main. Quien se publica a sí mismo («Kevin Manly»,
+    sello y autor) sí es una persona: si el nombre es de un autor del libro, no es el sello."""
+    editorial = book.get('editorial')
+    if not (isinstance(nombre, str) and isinstance(editorial, str) and nombre.strip()):
+        return False
+    clave = _clave_nombre(nombre)
+    autores = {_clave_nombre(a) for a in book.get('autores') or () if isinstance(a, str)}
+    return clave not in autores and clave in {_clave_nombre(editorial), _clave_nombre(sello_limpio(editorial))}
+
+
+def normalizar_persona_que_es_el_sello(book):
+    """Quita la editorial de quien traduce, ilustra o narra: esos nombres son personas (ficha propia y Person en el
+    JSON-LD). Sin nadie más, el campo y su fuente se van: mejor no nombrar a nadie que dar el sello por persona.
+    `otros_papeles` («Redactor: …») solo se lee en la ficha y ahí hay editores reales que se publican: no se toca.
+    Idempotente."""
+    cambios = 0
+    for key in PERSONAS_CON_SU_FUENTE:
+        nombres = book.get(key)
+        if not isinstance(nombres, list) or not any(es_el_sello(n, book) for n in nombres):
+            continue
+        quedan = [n for n in nombres if not es_el_sello(n, book)]
+        if quedan:
+            book[key] = quedan
+        else:
+            book.pop(key)
+            book.pop(key + '_fuente', None)
+        cambios += 1
+    return cambios
+
+
 def normalizar_voz(book):
     """Sin audiolibro enlazado, la ficha no dice quién lo narra ni cuánto dura. 29/12/2026: «La compañera», en español,
     ya no ofrecía la grabación inglesa y seguía diciendo «Lo narra Alyson Krawchuk y dura 8 h 12 min» (19 fichas)."""
@@ -361,7 +402,8 @@ def normalizar_voz(book):
 
 
 FUNCIONES = (normalizar_autores, normalizar_personas, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
-             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha, normalizar_voz)
+             normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha, normalizar_voz,
+             normalizar_persona_que_es_el_sello)
 
 
 SUSTITUCION = '�'

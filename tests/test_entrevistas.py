@@ -55,6 +55,22 @@ class Entrevistas(unittest.TestCase):
         self.assertIn('Ana &lt;Prueba&gt;', html)
         self.assertIn('/recomendaciones/entrevistas/ana-prueba/', html)
 
+    def test_el_ejemplo_no_se_indexa_ni_se_lista(self):
+        item = next(e for e in entrevistas.load(ROOT) if e['slug'] == 'ejemplo')
+        self.assertTrue(item['ejemplo'])
+        template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        html = builder.render_interview_page(template, item)
+        self.assertIn('noindex', html)
+        self.assertIn('/assets/entrevista.css', html)
+        self.assertIn('ejemplo-compartir.jpg', html)
+        for bloque in ('La chispa', 'Mi trozo favorito', 'La conversación', 'En una línea', 'Para quién es', 'De cosecha propia', 'Su estantería'):
+            self.assertIn(bloque, html)
+
+    def test_amazon_sin_etiqueta_se_rechaza(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(entrevistas.InterviewError):
+                entrevistas.load(self.raiz(tmp, libro_enlace='https://www.amazon.es/dp/8408163356'))
+
 
 if __name__ == '__main__':
     unittest.main()
