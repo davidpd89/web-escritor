@@ -791,6 +791,44 @@ def pending_key(data):
     return digest.hexdigest()[:24]
 
 
+def codigo_pendientes():
+    return hashlib.sha256(b'|'.join(CODIGO_AL_ARRANCAR)).hexdigest()[:16]
+
+
+# 30/12: la clave es la de todo el catálogo, así que un solo libro cambiado obligaba a validar otra vez los 48.000 textos
+# vigentes: 90 minutos de CPU por pasada, varias al día. Lo comprobado vale para el catálogo siguiente si el código, el
+# fichero y la huella del libro son los mismos. Los afines sí pueden haber cambiado: por eso caduca, y por turnos.
+HEREDADO_DIAS = 7
+
+
+def caduca_heredado(book_id, visto, hoy):
+    """Entre 7 y 13 días según el libro: con un plazo único volverían a caducar todos el mismo día."""
+    turno = int(hashlib.sha256(book_id.encode()).hexdigest()[:8], 16) % HEREDADO_DIAS
+    try:
+        return (hoy - datetime.strptime(visto, '%Y-%m-%d').date()).days >= HEREDADO_DIAS + turno
+    except (TypeError, ValueError):
+        return True
+
+
+def guardados_heredados(out, key):
+    """Textos ya validados por este mismo código con otro catálogo. Los que tenían algo que corregir se miran de nuevo."""
+    hoy, codigo, heredados = datetime.now(ZoneInfo('Europe/Madrid')).date(), codigo_pendientes(), {}
+    propia = pending_path(out, PENDING_CACHE, key)
+    for f in propia.parent.glob(Path(PENDING_CACHE.format('*')).name):
+        try:
+            cache = read_json(f) if f != propia else None
+        except (OSError, ValueError):
+            continue
+        if not isinstance(cache, dict) or cache.get('codigo') != codigo:
+            continue
+        for book_id, x in cache.get('guardados', {}).items():
+            if x.get('stale') or caduca_heredado(book_id, x.get('visto'), hoy):
+                continue
+            if book_id not in heredados or heredados[book_id]['stamp'] < x['stamp']:
+                heredados[book_id] = x
+    return heredados
+
+
 def pending_path(out, pattern, key):
     return Path(out) / pattern.format(key)
 
@@ -812,7 +850,7 @@ def load_pending_cache(out, key):
 def write_pending_cache(out, key, books, saved, complete):
     """Escritura atómica (otro carril puede estar leyéndola) y poda de las claves viejas."""
     path = pending_path(out, PENDING_CACHE, key)
-    write_json(path, {'clave': key, 'completa': complete, 'libros': books, 'guardados': saved})
+    write_json(path, {'clave': key, 'codigo': codigo_pendientes(), 'completa': complete, 'libros': books, 'guardados': saved})
     viejas = sorted(path.parent.glob(Path(PENDING_CACHE.format('*')).name), key=lambda f: f.stat().st_mtime, reverse=True)
     for f in [*viejas[PENDING_KEEP:], path.parent / 'pendientes.json']:  # pendientes.json: formato de antes del 18/12
         try:
@@ -925,6 +963,8 @@ def pending(data, out=OUT, state=None, only=None):
     lock = None
     if not complete and only is None:
         books_cache, saved_cache, lock = claim_pending_cache(out, key)
+        if lock is not None:
+            saved_cache = {**guardados_heredados(out, key), **saved_cache}
     try:
         return _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete or only is None)
     finally:
@@ -1013,7 +1053,7 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
                 # Un texto vigente vuelve a la cola mientras le falten bloques que se descartaron o que el validador ya no acepta.
                 summary = saved_summary(path, lambda b=b: payload(data, b), h)
                 if summary is not None:
-                    saved_cache[b['id']] = {**summary, 'stamp': stamp}
+                    saved_cache[b['id']] = {**summary, 'stamp': stamp, 'visto': hoy.isoformat()}
                     dirty = True
         stale = summary['stale'] if summary else []
         al_dia = vigente(summary, h)
