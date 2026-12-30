@@ -192,6 +192,16 @@ class Locales(unittest.TestCase):
     def test_sin_fichero_avisa(self):
         self.assertFalse(pulso.chequear_local({'local': 'otro'}, T, self.dir)[0])
 
+    def test_publicacion_textos_de_10_h_no_es_colgada(self):
+        # Lotes 28/12, 29/12 y 30/12: la tanda de la mañana tarda ~10 h (7 h en local, luego CI y fusión) y con el
+        # máximo por defecto de 6 h el pulso la daba por colgada cada día a las 14:40. Una de 13 h sí avisa.
+        config = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        c = {**next(x for x in config['comprobaciones'] if x.get('local') == 'publicacion-textos'), 'local': 'pub'}
+        (self.dir / 'pub.json').write_text(json.dumps({'status': 'in_progress', 'createdAt': hace(10)}), encoding='utf-8')
+        self.assertTrue(pulso.chequear_local(c, T, self.dir)[0])
+        (self.dir / 'pub.json').write_text(json.dumps({'status': 'in_progress', 'createdAt': hace(13)}), encoding='utf-8')
+        self.assertFalse(pulso.chequear_local(c, T, self.dir)[0])
+
 class RachaMain(unittest.TestCase):
     """Tres rojos seguidos de un mismo workflow en main (push o schedule) avisan; un éxito corta la racha."""
 
