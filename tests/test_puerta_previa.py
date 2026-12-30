@@ -209,6 +209,32 @@ def test_contra_base_para_por_lo_que_rompe_la_pr(tmp_path: Path, monkeypatch) ->
     assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
 
 
+def _salida_unittest(*fallos: str) -> str:
+    return ''.join(f"print('=' * 70)\nprint({f!r})\n" for f in fallos) + 'raise SystemExit(1)\n'
+
+
+def test_contra_base_un_contrato_ya_rojo_no_tapa_otra_prueba(tmp_path: Path, monkeypatch) -> None:
+    """Un contrato que ya fallaba en main daba por heredado cualquier fallo nuevo suyo."""
+    _con_contrato(tmp_path, monkeypatch, _salida_unittest('ERROR: test_a (m.T)'),
+                  _salida_unittest('ERROR: test_a (m.T)', 'FAIL: test_b (m.T)'))
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
+
+
+def test_contra_base_lo_generado_no_tapa_otra_prueba(tmp_path: Path, monkeypatch) -> None:
+    generado = 'ERROR: test_a (m.T)\nfalta recomendaciones/index.html'
+    _con_contrato(tmp_path, monkeypatch, _salida_unittest(generado),
+                  _salida_unittest(generado, 'FAIL: test_b (m.T)'))
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
+
+
+def test_recortar_reparte_el_cupo_entre_motivos(tmp_path: Path) -> None:
+    """29/12, #3467: los contratos de workflows llenaron el cupo y el del JS tocado no se corrió."""
+    elegidos = {f'tests/test_a{i:02}.py': 'recorre los workflows' for i in range(50)}
+    elegidos |= {f'tests/test_z{i:02}.py': 'nombra assets/a.js' for i in range(60)}
+    propios, _ = puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 20)
+    assert sum(m == 'nombra assets/a.js' for m in propios.values()) == 10, propios
+
+
 def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatch, capsys) -> None:
     """El mensaje y el recorte: con más contratos que el umbral solo se listan los propios; --completa lo fuerza."""
     raiz = _repo(tmp_path, {'tests/test_git_rutas_nul.py': ''})

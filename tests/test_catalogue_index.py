@@ -38,7 +38,7 @@ const pick = name => { const m = new RegExp('\n  const ' + name + ' = [^\n]*(?:\
 // searchOf usa catalogueRules (#2824): se carga el bloque entre sus marcas, como qa/lib/reglas-catalogo.mjs.
 const rules = /\/\/ <reglas-catalogo>[\s\S]*?\/\/ <\/reglas-catalogo>/.exec(src); if (!rules) throw new Error('reglas-catalogo');
 eval(rules[0].replace('const catalogueRules', 'var catalogueRules'));
-eval(['decodeIndex', 'normalize', 'searchQuery', 'searchOf'].map(pick).join('\n').replace(/const /g, 'var '));
+eval(['decodeIndex', 'normalize', 'searchQuery', 'sourceOf', 'searchOf'].map(pick).join('\n').replace(/const /g, 'var '));
 const input = JSON.parse(require('fs').readFileSync(0, 'utf8'));
 const data = decodeIndex(input.index);
 const cards = data.rows.map(row => { const d = {}; data.cols.forEach((c, i) => { if (row[i] !== '') d[c.replace(/-([a-z])/g, (m, x) => x.toUpperCase())] = String(row[i]); }); return {dataset: d}; });

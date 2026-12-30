@@ -472,7 +472,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
 
   <footer class="site-footer"></footer>
 
-  <script defer src="/assets/v1-shell.js?v=56"></script>
+  <script defer src="/assets/v1-shell.js?v=57"></script>
   <script src="/assets/radar-convocatorias.js?v=11" defer></script>
 </body>
 </html>'''
