@@ -357,6 +357,59 @@ def manecillas_offer_present(rel: str, text: str) -> bool:
     return False
 
 
+def errores_de_superficie(rel: str, text: str, mode: str) -> list[str]:
+    """Todo lo que se comprueba de una página, de una vez.
+
+    30/12: antes se guardaba el texto de todas las páginas para recorrerlas cuatro veces. Con 65.000 páginas eran
+    8 GB y la máquina de «Evidencia de publicación (2/3)» se apagaba. Aquí se lee una, se revisa y se suelta."""
+    errors: list[str] = []
+    lower = text.lower()
+    for pattern, reason in FORBIDDEN_GLOBAL:
+        if pattern.search(text):
+            errors.append(f"{rel}: {reason}")
+
+    # La misma distinción usada en el canon debe sobrevivir a HTML: se
+    # normalizan etiquetas para detectar variantes visuales como
+    # <span>I°</span><span>Premio Letras Como Espada</span>.
+    if "letras como espada" in lower:
+        plain = re.sub(r"<[^>]+>", " ", text)
+        plain = re.sub(r"\s+", " ", plain)
+        for pattern, reason in FORBIDDEN_AWARD_WORDING:
+            if pattern.search(plain):
+                errors.append(f"{rel}: {reason}")
+
+    if SAMUEL.get("title", "").lower() in lower:
+        for pattern, reason in FORBIDDEN_SAMUEL_CANON:
+            if pattern.search(text):
+                errors.append(f"{rel}: {reason}")
+        errors.extend(samuel_semantic_errors(rel, text))
+
+    if BOOK.get("title", "").lower() in lower:
+        errors.extend(manecillas_semantic_errors(rel, text))
+
+    # No anunciar disponibilidad ni Offer si todavía no existe compra verificada.
+    if mode == "prelaunch" and BOOK.get("purchaseUrl") is None:
+        if premature_availability(_strip_asset_status_badges(text)):
+            errors.append(f"{rel}: estado de compra/disponibilidad prematuro para Manecillas")
+        if manecillas_offer_present(rel, text):
+            errors.append(f"{rel}: Offer de Manecillas antes de existir purchaseUrl canónica")
+
+    if mode == "launch":
+        for pattern in LAUNCH_STALE:
+            if pattern.search(text):
+                errors.append(f"{rel}: estado prepublicación de Manecillas sobrevivió al lanzamiento")
+        # La publicación no depende de que una tienda haya creado ya su ficha.
+        # Si purchaseUrl o format siguen sin verificar, deben omitirse; nunca inventarse.
+        if not BOOK.get("purchaseUrl") and manecillas_offer_present(rel, text):
+            errors.append(f"{rel}: Offer de Manecillas sin purchaseUrl canónica")
+
+    # Ningún placeholder estructurado debe llegar a superficies públicas, en ningún modo.
+    for pattern, reason in PLACEHOLDERS:
+        if pattern.search(text):
+            errors.append(f"{rel}: {reason} sin resolver")
+    return errors
+
+
 def main() -> int:
     args = parse_args()
     today = resolve_today(args.date)
@@ -378,34 +431,9 @@ def main() -> int:
     # página secundaria solo porque no esté en CRITICAL_SURFACES. La fuente
     # editorial-facts.json se excluye porque documenta deliberadamente incidencias
     # y valores null que no deben interpretarse como contenido público.
-    public_surfaces = [
-        (rel, text) for rel, text in public_text_files()
-        if rel != "editorial-facts.json"
-    ]
-
-    for rel, text in public_surfaces:
-        for pattern, reason in FORBIDDEN_GLOBAL:
-            if pattern.search(text):
-                errors.append(f"{rel}: {reason}")
-
-        # La misma distinción usada en el canon debe sobrevivir a HTML: se
-        # normalizan etiquetas para detectar variantes visuales como
-        # <span>I°</span><span>Premio Letras Como Espada</span>.
-        if "letras como espada" in text.lower():
-            plain = re.sub(r"<[^>]+>", " ", text)
-            plain = re.sub(r"\s+", " ", plain)
-            for pattern, reason in FORBIDDEN_AWARD_WORDING:
-                if pattern.search(plain):
-                    errors.append(f"{rel}: {reason}")
-
-        if SAMUEL.get("title", "").lower() in text.lower():
-            for pattern, reason in FORBIDDEN_SAMUEL_CANON:
-                if pattern.search(text):
-                    errors.append(f"{rel}: {reason}")
-            errors.extend(samuel_semantic_errors(rel, text))
-
-        if BOOK.get("title", "").lower() in text.lower():
-            errors.extend(manecillas_semantic_errors(rel, text))
+    for rel, text in public_text_files():
+        if rel != "editorial-facts.json":
+            errors.extend(errores_de_superficie(rel, text, mode))
 
     # Hechos positivos mínimos de la ficha de Manecillas en ambos estados.
     manecillas_rel = "las-manecillas-del-recuerdo/index.html"
@@ -421,28 +449,7 @@ def main() -> int:
             if needle not in manecillas_text:
                 errors.append(f"{manecillas_rel}: falta {label} canónico ({needle})")
 
-    if mode == "prelaunch":
-        # No anunciar disponibilidad ni Offer si todavía no existe compra verificada.
-        if BOOK.get("purchaseUrl") is None:
-            for rel, text in public_surfaces:
-                availability_text = _strip_asset_status_badges(text)
-                if premature_availability(availability_text):
-                    errors.append(f"{rel}: estado de compra/disponibilidad prematuro para Manecillas")
-                if manecillas_offer_present(rel, text):
-                    errors.append(f"{rel}: Offer de Manecillas antes de existir purchaseUrl canónica")
-
     if mode == "launch":
-        for rel, text in public_surfaces:
-            for pattern in LAUNCH_STALE:
-                if pattern.search(text):
-                    errors.append(f"{rel}: estado prepublicación de Manecillas sobrevivió al lanzamiento")
-
-        # La publicación no depende de que una tienda haya creado ya su ficha.
-        # Si purchaseUrl o format siguen sin verificar, deben omitirse; nunca inventarse.
-        if not BOOK.get("purchaseUrl"):
-            for rel, text in public_surfaces:
-                if manecillas_offer_present(rel, text):
-                    errors.append(f"{rel}: Offer de Manecillas sin purchaseUrl canónica")
         if not BOOK.get("format"):
             warnings.append("editorial-facts.json: format sigue null; se permite publicar si se omite de las superficies públicas")
         if not BOOK.get("purchaseUrl"):
@@ -467,12 +474,6 @@ def main() -> int:
                 f"ai/index.html: sello de revisión factual ({stamp_match.group(1)}) desincronizado de "
                 f"editorial-facts.json.lastReviewed ({FACTS.get('lastReviewed')})"
             )
-
-    # Ningún placeholder estructurado debe llegar a superficies públicas, en ningún modo.
-    for rel, text in public_surfaces:
-        for pattern, reason in PLACEHOLDERS:
-            if pattern.search(text):
-                errors.append(f"{rel}: {reason} sin resolver")
 
     # Estado de hechos declarados debe corresponder al modo esperado.
     expected = BOOK["statusBeforePublication"] if mode == "prelaunch" else BOOK["statusFromPublicationDate"]
