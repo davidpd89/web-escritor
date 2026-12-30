@@ -104,7 +104,8 @@ try{
 
           const brokenHashes=[...document.querySelectorAll('a[href^="#"]')]
             .map(a=>a.getAttribute('href'))
-            .filter(h=>h&&h!=='#'&&h.length>1)
+            // «#genero=relato» no apunta a un sitio de la página: es un filtro (convocatorias, catálogo).
+            .filter(h=>h&&h!=='#'&&h.length>1&&!/^#[a-z_]+=/.test(h))
             .filter(h=>{
               try{return !document.getElementById(decodeURIComponent(h.slice(1)))}catch{return true}
             });
