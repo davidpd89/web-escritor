@@ -78,7 +78,7 @@ try{
         const brokenFragments=[];
         for(const a of document.querySelectorAll('a[href^="#"]')){
           const href=a.getAttribute('href');
-          if(!href||href==='#') continue;
+          if(!href||href==='#'||/^#[a-z_]+=/.test(href)) continue; // «#genero=relato» es un filtro, no un ancla.
           let id='';
           try{id=decodeURIComponent(href.slice(1))}catch{id=href.slice(1)}
           if(id&&!document.getElementById(id)&&!document.querySelector(`[name="${CSS.escape(id)}"]`)) brokenFragments.push(href);
