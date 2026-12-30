@@ -35,6 +35,14 @@ def _abierto() -> bool:
         return False
 
 
+def matar_edge():
+    """Cierra solo el Edge de este perfil (nunca los demás, que están en uso)."""
+    orden = ("Get-CimInstance Win32_Process -Filter \"Name='msedge.exe'\" | Where-Object { $_.CommandLine -like "
+             f"'*{PERFIL.name}*' }} | ForEach-Object {{ Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }}")
+    subprocess.run(['powershell', '-NoProfile', '-Command', orden], capture_output=True, timeout=60)
+    time.sleep(3)
+
+
 def marca(texto: str) -> str:
     """Trozo reconocible del mensaje: su primera línea en negrita, sin emojis (WhatsApp Web los pinta como imagen)."""
     negrita = next((linea for linea in texto.split('\n') if '*' in linea), texto.split('\n')[0])
@@ -50,13 +58,7 @@ class Canales:
     def pausa(self, minimo=0.8, maximo=2.2):
         self.pagina.wait_for_timeout(random.uniform(minimo, maximo) * 1000)
 
-    def abrir(self):
-        if self.pagina:
-            return
-        from playwright.sync_api import sync_playwright
-        # Una sola sesión a la vez: dos pestañas o dos procesos hacen que WhatsApp pida «Usar aquí».
-        self.cerrojo = open(Path(tempfile.gettempdir()) / 'web-escritor-whatsapp.lock', 'w')
-        msvcrt.locking(self.cerrojo.fileno(), msvcrt.LK_NBLCK, 1)  # ocupado: OSError y se reintenta luego
+    def _conectar(self):
         if not _abierto():
             subprocess.Popen([str(EDGE), f'--remote-debugging-port={PUERTO}', f'--user-data-dir={PERFIL}', '--no-first-run',
                               '--disable-extensions'])  # sin URL: la sesión restaurada ya trae su pestaña
@@ -64,8 +66,22 @@ class Canales:
                 if _abierto():
                     break
                 time.sleep(1)
+        return self.pw.chromium.connect_over_cdp(f'http://127.0.0.1:{PUERTO}', timeout=45_000)
+
+    def abrir(self):
+        if self.pagina:
+            return
+        from playwright.sync_api import sync_playwright
+        # Una sola sesión a la vez: dos pestañas o dos procesos hacen que WhatsApp pida «Usar aquí».
+        self.cerrojo = open(Path(tempfile.gettempdir()) / 'web-escritor-whatsapp.lock', 'w')
+        msvcrt.locking(self.cerrojo.fileno(), msvcrt.LK_NBLCK, 1)  # ocupado: OSError y se reintenta luego
         self.pw = sync_playwright().start()
-        self.navegador = self.pw.chromium.connect_over_cdp(f'http://127.0.0.1:{PUERTO}')
+        try:
+            self.navegador = self._conectar()
+        except Exception as exc:  # un Edge colgado admite la conexión y no responde: se cierra el nuestro y se reabre
+            print(f'Edge de WhatsApp sin respuesta ({type(exc).__name__}): se reinicia')
+            matar_edge()
+            self.navegador = self._conectar()
         contexto = self.navegador.contexts[0]
         abiertas = [p for p in contexto.pages if 'web.whatsapp.com' in p.url]
         pagina = abiertas[0] if abiertas else contexto.new_page()

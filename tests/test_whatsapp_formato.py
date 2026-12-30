@@ -67,3 +67,12 @@ def test_el_audiolibro_lleva_rotulos_cortos():
     texto = a_whatsapp(html)
     assert texto.startswith('🎧 *Uno*')
     assert '🎁 Prueba Audible gratis:\n' in texto and '🎧 Escúchalo en Audible:\n' in texto
+
+
+def test_el_resumen_abre_con_lo_que_se_lee_y_deja_lo_profesional_al_final():
+    libros = [f'• <a href="https://www.amazon.es/dp/B00000000{i}"><b>L{i}</b></a> — A' for i in range(3)]
+    html = '\n'.join(['📚 #publicidad', '<b>Hoy</b>', '⚖️ <b>Derecho</b> · 1', libros[0],
+                      '🎨 <b>Arte y fotografía</b> · 1', libros[1], '🏰 <b>Novela histórica</b> · 1', libros[2]])
+    texto = a_whatsapp(resumen_corto(html, maximo=2))
+    assert texto.index('L2') < texto.index('L1')
+    assert 'L0' not in texto and 'Y 1 más en la web' in texto

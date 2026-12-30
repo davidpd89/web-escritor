@@ -24,6 +24,16 @@ def con_tag(url: str, tag: str = TAG) -> str:
     return urlunsplit(partes._replace(query=urlencode(query + [('tag', tag)], safe='|:')))
 
 
+# Con solo 8 huecos, primero lo que sigue un lector; lo profesional, al final (30/12/2026: abría con memorandos).
+LECTURA = re.compile(r'novela|rom[aá]ntic|negra|polic|thriller|suspense|fantas|ficci[oó]n|juvenil|infantil|terror|c[oó]mic', re.I)
+PROFESIONAL = re.compile(r'derecho|medicin|inform[aá]tic|texto|empresa|econom|ingenier|oposic|t[eé]cnic', re.I)
+
+
+def _prioridad(grupo) -> int:
+    nombre = re.sub(r'<[^>]+>', '', grupo[0])
+    return 2 if PROFESIONAL.search(nombre) else 0 if LECTURA.search(nombre) else 1
+
+
 def resumen_corto(html: str, maximo: int = 8) -> str:
     """El resumen del día con URLs a la vista no puede llevar 40: como mucho `maximo` libros, uno por género y por
     rondas, y el enlace a la web con todos. Un mensaje que no es un resumen queda igual."""
@@ -39,6 +49,7 @@ def resumen_corto(html: str, maximo: int = 8) -> str:
     total = sum(len(libros) for _g, libros in grupos)
     if not total:
         return html
+    grupos.sort(key=_prioridad)  # estable: dentro de cada bloque, el orden original
     elegidos = [0] * len(grupos)
     while sum(elegidos) < min(maximo, total):
         for i, (_g, libros) in enumerate(grupos):
