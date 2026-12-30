@@ -43,6 +43,7 @@ PLAN = ROOT / 'config' / 'workers-reparto.json'
 RETIRADOS = ROOT / 'config' / 'generos-retirados.json'
 AUTORES_RETIRADOS = ROOT / 'data' / 'reading-author-retirements.json'
 REGISTRO = ROOT / 'data' / 'content-registry.json'  # las fichas que dejaron de publicarse siguen como «deprecated»
+CATALOGO = ROOT / 'data' / 'reading-catalogue.json'
 SELLOS = ROOT / 'data' / 'reading-publishers.json'  # su lista `retiradas`: fichas de sello unidas a otra
 API = 'https://api.cloudflare.com/client/v4'
 WRANGLER = 'wrangler@4.169.0'
@@ -213,6 +214,28 @@ def reglas_retiradas(todos, retiradas, seccion):
             destino = indice
         reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
     return reglas
+
+
+def reglas_ediciones(todos, libros=None):
+    """301 de la edición retirada al reunir dos fichas de la misma obra (reading_quarantine.repair_reunir_ediciones) a la
+    que queda. Quedaba en 404: 121 fichas el 30/12, con sus enlaces y lo que tuvieran ganado en buscadores.
+
+    Sale del propio catálogo: la retirada sigue ahí como borrador. Un borrador sin otra edición publicada (otra lengua,
+    cuadernos) no tiene a dónde ir y sigue en 404, que es lo correcto."""
+    from reading_intake_core import clave_obra
+    if libros is None:
+        import reading_catalogue_store
+        libros = reading_catalogue_store.load(CATALOGO)['libros']
+    todos, base = set(todos), '/recomendaciones/libros/'
+    vivas = {clave_obra(b): f"{base}{b['slug']}/" for b in libros
+             if b.get('estado') == 'publicado' and b.get('slug') and f"{base}{b['slug']}/index.html".lstrip('/') in todos}
+    reglas = []
+    for b in libros:
+        origen, destino = f"{base}{b.get('slug')}", vivas.get(clave_obra(b))
+        # Una página que aún exista en este despliegue no se redirige: las reglas van antes que los assets.
+        if b.get('slug') and b.get('estado') == 'borrador' and destino and f'{origen}/index.html'.lstrip('/') not in todos:
+            reglas += [f'{origen}/ {destino} 301', f'{origen} {destino} 301']
+    return sorted(reglas)
 
 
 def reglas_oficios(todos, registro=None):
@@ -460,7 +483,8 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     if out.exists():
         shutil.rmtree(out)
     todos = {r for rs in asignacion.values() for r in rs}
-    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos) + reglas_oficios(todos), plan)
+    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos) + reglas_oficios(todos)
+                                  + reglas_ediciones(todos), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
