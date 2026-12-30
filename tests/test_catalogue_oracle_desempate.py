@@ -15,9 +15,11 @@ ORACULO = (ROOT / 'qa/catalogue-filter-reference.mjs').read_text(encoding='utf-8
 
 
 # Con texto buscado y orden por defecto, ambos ordenan antes por relevancia (#2556); el resto del desempate se compara igual.
-RELEVANCIA = r'\(score \? score\.get\(b\) - score\.get\(a\) : 0\) \|\| '
-MOTOR_RE = r'\.sort\(\(a, b\) => (?:' + RELEVANCIA + r')?compare\(a, b\)(.*?)\), visible'
-ORACULO_RE = r'found\.sort\(\(a, b\) => (?:' + RELEVANCIA + r')?compare\(a, b\)(.*?)\);'
+# El motor lo hace en dos pasos (orden guardado y, encima, la relevancia con una ordenación estable); el oráculo, en uno.
+MOTOR_RELEVANCIA = r'if \(score\) found\.sort\(\(a, b\) => score\.get\(b\) - score\.get\(a\)\);'
+ORACULO_RELEVANCIA = r'\(score \? score\.get\(b\) - score\.get\(a\) : 0\) \|\| '
+MOTOR_RE = r'found = inOrder\(hits, v, \(a, b\) => compare\(a, b\)(.*?)\), visible'
+ORACULO_RE = r'found\.sort\(\(a, b\) => (?:' + ORACULO_RELEVANCIA + r')?compare\(a, b\)(.*?)\);'
 
 
 def desempates(fuente, patron):
@@ -28,7 +30,8 @@ def desempates(fuente, patron):
 
 class DesempateIgual(unittest.TestCase):
     def test_ambos_ordenan_por_relevancia_o_ninguno(self):
-        con_relevancia = [bool(re.search(r'sort\(\(a, b\) => ' + RELEVANCIA, fuente)) for fuente in (MOTOR, ORACULO)]
+        con_relevancia = [bool(re.search(MOTOR_RELEVANCIA, MOTOR)),
+                          bool(re.search(r'sort\(\(a, b\) => ' + ORACULO_RELEVANCIA, ORACULO))]
         self.assertEqual(con_relevancia[0], con_relevancia[1], 'solo uno de los dos ordena por relevancia')
 
     def test_ambos_ordenan_por_empate_con_portada_y_despues_orden_original(self):

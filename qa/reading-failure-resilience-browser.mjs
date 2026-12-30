@@ -4,6 +4,7 @@ import {chromium} from 'playwright';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
 import {readCatalogue, cataloguePageSize, enLaWeb} from './lib/reading-catalogue.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const origin=(process.env.QA_BASE_URL||'http://127.0.0.1:4175').replace(/\/$/,'');
@@ -20,7 +21,7 @@ const browser=await chromium.launch({headless:true,...(process.env.QA_CHROMIUM_E
 const results=[];
 const visible=page=>page.locator('[data-catalogue-book]:visible').evaluateAll(es=>es.map(e=>e.dataset.bookId));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
-const openFilters=async page=>{const toggle=page.locator('[data-catalogue-refine-toggle]');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='false')await toggle.click();
+const openFilters=async page=>{const toggle=page.locator('[data-catalogue-refine-toggle]');if(await toggle.isVisible()&&await toggle.getAttribute('aria-expanded')==='false')await pulsarFlotante(toggle);
   // Desde #2953 el precio va dentro del grupo «Formato y precio».
   // Desde #2134 precio, páginas y fechas van en secciones plegables del panel lateral (también en escritorio).
   await page.locator('details[data-panel-section], details[data-facet-group="formato"]').evaluateAll(sections=>sections.forEach(d=>{d.open=true;}));};

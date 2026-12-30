@@ -156,6 +156,13 @@ def test_recortar_llena_el_umbral_con_workflows_y_lo_que_nombra_lo_tocado(tmp_pa
     assert 'tests/test_lejos.py' not in puerta_previa.recortar(elegidos, raiz, 100)[0]
 
 
+def test_recortar_no_delega_la_norma_de_los_workflows(tmp_path: Path) -> None:
+    """29/12: con el cupo lleno de contratos tocados, el de los workflows se quedaba fuera."""
+    elegidos = {f'tests/test_p{i}.py': 'tocado' for i in range(5)}
+    elegidos['tests/test_workflow_policy.py'] = 'recorre los workflows'
+    assert 'tests/test_workflow_policy.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 3)[0]
+
+
 def test_recortar_prefiere_los_contratos_de_lo_que_nombran_pocos(tmp_path: Path) -> None:
     """26/12: en #3198 el contrato de un módulo pequeño quedaba detrás de los 40 del lector de Amazon."""
     elegidos = {f'tests/test_a{i}.py': 'nombra scripts/grande.py' for i in range(9)}
@@ -187,6 +194,14 @@ def test_contra_base_no_para_por_lo_que_ya_fallaba(tmp_path: Path, monkeypatch, 
     assert puerta_previa.main(['--base', 'base', '-j', '1']) == 1
     assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 0
     assert 'ya fallan en base' in capsys.readouterr().out
+
+
+def test_el_aviso_de_lo_generado_dice_el_motivo(tmp_path: Path, monkeypatch, capsys) -> None:
+    """29/12, #3454: test_catalogue_index salió como aviso sin una línea de por qué."""
+    falla = "print('falta recomendaciones/x.json: esperado 7')\nraise SystemExit(1)\n"
+    _con_contrato(tmp_path, monkeypatch, 'pass\n', falla)
+    assert puerta_previa.main(['--base', 'base', '-j', '1']) == 0
+    assert 'esperado 7' in capsys.readouterr().out
 
 
 def test_contra_base_para_por_lo_que_rompe_la_pr(tmp_path: Path, monkeypatch) -> None:

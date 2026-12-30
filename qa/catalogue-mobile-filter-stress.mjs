@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import * as pw from 'playwright';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 const PAGE_SIZE = cataloguePageSize();
 const {devices} = pw;
 const engine = pw[process.env.QA_ENGINE || 'chromium'];
@@ -49,7 +50,7 @@ try {
     await page.goto(BASE + '/recomendaciones/', {waitUntil: 'load'});
     // El catálogo completo se hidrata con la primera interacción: el primer toque real es «Filtrar» (como el de David).
     const t0 = Date.now();
-    await page.locator('[data-catalogue-refine-toggle]').tap({timeout: 10000});
+    await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap', timeout: 10000 });
     await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000}).catch(() => fail(-1, 'el primer toque en Filtrar no abrió el panel en 5 s'));
     await page.locator('[data-catalogue-apply]').tap({timeout: 5000}).catch(e => fail(-1, 'no se pudo cerrar el panel tras el primer toque: ' + String(e.message).split(/\r?\n/).slice(0, 9).join(' | ')));
     await settle(page);
@@ -63,9 +64,9 @@ try {
         const toggle = page.locator('[data-catalogue-refine-toggle]');
         if (kind === 'open') {
           if (before.open) { await withTimeout(page.locator('[data-catalogue-apply]').tap({timeout: 5000}), 6000, 'cerrar panel'); label = 'cerrar'; }
-          else { await withTimeout(toggle.tap({timeout: 5000}), 6000, 'abrir panel'); await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000}); label = 'abrir'; }
+          else { await withTimeout(pulsarFlotante(toggle, { gesto: 'tap', timeout: 5000 }), 6000, 'abrir panel'); await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000}); label = 'abrir'; }
         } else if (kind === 'facet') {
-          if (!before.open) { await withTimeout(toggle.tap({timeout: 5000}), 6000, 'abrir panel'); await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000}); }
+          if (!before.open) { await withTimeout(pulsarFlotante(toggle, { gesto: 'tap', timeout: 5000 }), 6000, 'abrir panel'); await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000}); }
           const boxes = await page.$$('[data-catalogue-refine] input[data-facet]');
           const live = [];
           for (const b of boxes) if (await b.evaluate(x => !x.closest('label')?.hidden && !x.disabled && x.closest('label')?.offsetParent !== null)) live.push(b);
@@ -96,7 +97,7 @@ try {
         if (page.url() === 'about:blank') break;
         if (kind === 'reload') {
           // sin hash el catálogo completo espera a la primera interacción: el toque en Filtrar la dispara, como en la vida real
-          await page.locator('[data-catalogue-refine-toggle]').tap({timeout: 10000});
+          await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap', timeout: 10000 });
           await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000});
           await page.locator('[data-catalogue-apply]').tap({timeout: 5000});
           loads = loadsBefore + 1;
@@ -118,7 +119,7 @@ try {
         if (!after.open) {
           const t = page.locator('[data-catalogue-refine-toggle]');
           if (await t.isVisible()) {
-            await withTimeout(t.tap({timeout: 5000}), 6000, 'sondeo abrir');
+            await withTimeout(pulsarFlotante(t, { gesto: 'tap', timeout: 5000 }), 6000, 'sondeo abrir');
             await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000});
             await withTimeout(page.locator('[data-catalogue-apply]').tap({timeout: 5000}), 6000, 'sondeo cerrar');
             await page.waitForFunction(() => !document.querySelector('[data-catalogue-refine]')?.open, null, {timeout: 5000});
@@ -144,7 +145,7 @@ try {
     await page.route(/\/recomendaciones\/pagina\/\d+\/$/, async r => { const res = await r.fetch(); r.fulfill({response: res, body: (await res.text()).replace(/data-catalogue-version="[^"]*"/, 'data-catalogue-version="deadbeef"')}); });
     await page.addInitScript(() => { try { sessionStorage.removeItem('catalogue-reload'); } catch {} });
     await page.goto(BASE + '/recomendaciones/', {waitUntil: 'load'});
-    await page.locator('[data-catalogue-refine-toggle]').tap({timeout: 10000});
+    await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap', timeout: 10000 });
     await page.waitForTimeout(20000);
     const stillOpen = await page.evaluate(() => Boolean(document.querySelector('[data-catalogue-refine]')?.open));
     if (loads !== 1 || !stillOpen) failures.push(`versión desfasada: recarga con el panel Filtrar abierto (loads=${loads}, panel abierto=${stillOpen})`);

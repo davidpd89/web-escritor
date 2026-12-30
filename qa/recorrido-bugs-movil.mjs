@@ -10,6 +10,7 @@ import os from 'node:os';
 import { chromium, devices } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
 import { precioInvalido } from './lib/numero-es.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
 const baseNombre = process.argv[2] || 'publicada';
@@ -373,7 +374,7 @@ async function recorrer(nombreDisp) {
     // ---- casillas de filtro (pista samuel94) ----
     await page.goto(BASE + LISTADO, { waitUntil: 'load' });
     await esperar();
-    await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
+    await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap' }).catch(() => null);
     await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
     // Abrir el panel empieza a cargar el índice; mientras llega, «Tipo de libro» está oculto (hidden) y sus casillas no
     // se pueden tocar. Las primeras casillas caían en esa espera y daban «no se marca» falsos (23/12).
@@ -453,7 +454,7 @@ async function desplegar(loc) {
 async function abrirPanel(page, esperar) {
   await page.goto(BASE + LISTADO, { waitUntil: 'load' });
   await esperar();
-  await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
+  await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap' }).catch(() => null);
   await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
   await page.waitForFunction(() => document.querySelector('[data-catalogue-ready="true"]') && !document.querySelector('.catalogue-is-loading'), null, { timeout: 60000 }).catch(() => null);
   await page.waitForFunction(() => /\d/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, { timeout: 15000 }).catch(() => null);
@@ -471,7 +472,7 @@ async function aplicarSinRecarga(page, bug, paso, esperar, estado, nombreDisp) {
     const botones = [['aplicar-filtros', 'form.catalogue-filters button[type=submit]'], ['ver-resultados', '[data-catalogue-apply]']];
     for (const [nombre, css] of botones) {
       if (!(await page.evaluate(() => document.querySelector('[data-catalogue-refine]')?.open))) {
-        await page.locator('[data-catalogue-refine-toggle]').tap().catch(() => null);
+        await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap' }).catch(() => null);
         await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
       }
       // Un filtro real puesto antes de Aplicar: la primera extensión con libros.

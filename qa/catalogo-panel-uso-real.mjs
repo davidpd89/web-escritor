@@ -8,6 +8,7 @@
 import { chromium } from 'playwright';
 import { readFileSync } from 'node:fs';
 import { catalogoListo } from './lib/catalogo-listo.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 const args = process.argv.slice(2), opcion = (n, d) => { const i = args.indexOf('--' + n); return i < 0 ? d : Number(args[i + 1]); };
 const ORIGIN = (args.find(a => /^https?:/.test(a)) || process.env.QA_ORIGIN || 'http://127.0.0.1:4173').replace(/\/$/, '');
@@ -28,7 +29,7 @@ const quieto = async () => { await page.waitForTimeout(60); await catalogoListo(
 await quieto();
 const num = t => Number((String(t || '').match(/[0-9][0-9.]*/) || ['0'])[0].replace(/[.]/g, '')); // el primero: «0 libros. Hay 2 opciones…»
 const pulsar = loc => movil ? loc.tap({ timeout: 4000 }) : loc.click({ timeout: 4000 });
-const abrirPanel = async () => { if (movil && !(await page.locator('dialog.catalogue-refine[open]').count())) { await page.locator('[data-catalogue-refine-toggle]').click(); await page.waitForTimeout(300); } };
+const abrirPanel = async () => { if (movil && !(await page.locator('dialog.catalogue-refine[open]').count())) { await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]')); await page.waitForTimeout(300); } };
 
 const estado = () => page.evaluate(() => {
   const head = document.querySelector('.catalogue-results-head').getBoundingClientRect(), cards = [...document.querySelectorAll('.catalogue-grid .catalogue-card')].filter(c => c.offsetParent);

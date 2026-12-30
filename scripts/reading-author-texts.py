@@ -474,7 +474,7 @@ def validate(p, t, year=None):
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
         if re.fullmatch(r'https://[^\s<>"]+', u) and not BAD_SOURCE.search(u) and u not in urls and texto_fuentes.fuente_util(u, p['nombre']):
             urls.add(u)
-            sources.append({'titulo': clean_text(x.get('titulo')) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
+            sources.append({'titulo': sin_numero_de_coleccion(clean_text(x.get('titulo'))) or re.sub(r'^https://(www\.)?', '', u).split('/')[0], 'url': u})
     out['fuentes'] = sources[:6]
     # Con su biografía de Amazon, de la editorial o Wikidata delante, una página más que hable del autor basta.
     if len(out['fuentes']) < (1 if p.get('datos_conocidos') else 2):

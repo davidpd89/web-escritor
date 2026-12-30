@@ -7,6 +7,7 @@ import {checkCatalogueDateInput} from './lib/catalogue-date-input.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
 import {librosDelIndice} from './lib/catalogo-indice.mjs';
 import { catalogoListo } from './lib/catalogo-listo.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const BASE = process.env.RECOMMENDATIONS_BASE_URL || 'http://127.0.0.1:4173';
@@ -22,7 +23,7 @@ const fixture = JSON.parse(await fs.readFile(fixturePath, 'utf8'));
 // En móvil (≤900 px) los filtros se pliegan tras «Filtros» (#1004): abrirlos como haría el lector.
 // En móvil el panel es un diálogo modal que deja el buscador inerte: el lector lo cierra con «Aplicar» antes de escribir.
 const closeFilters = async page => { const apply = page.locator('[data-catalogue-apply]:visible'); if (await apply.count()) await apply.first().click(); };
-const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click(); };
+const openFilters = async page => { const toggle = page.locator('[data-catalogue-refine-toggle]'); if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await pulsarFlotante(toggle); };
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 // El aviso flotante de la guía (fijo abajo a la izquierda) aparece con retraso y, en runners lentos, intercepta clics
 // como «Restablecer» (18/12, #2513 y #2518). Aquí se prueba el catálogo, no la guía (eso es qa/guia-web-browser.mjs):

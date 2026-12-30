@@ -21,7 +21,7 @@ https?://([^/]+\.)?tandfonline\.com/.*
 https?://([^/]+\.)?planetadelibros\.com/.*
 # Fichas y avances de editoriales: su vigencia la repasa cada noche reading-recursos.yml (scripts/recursos_almacen.py).
 https?://proassetspdlcom\.cdnstatics2\.com/usuaris/libros_contenido/.*
-https?://www\.penguinlibros\.com/.*[0-9]+-libro-.*
+^https?://www\.penguinlibros\.com/.*[0-9]+-libro-.*$
 https?://www\.milkywayediciones\.com/products/.*
 https?://preview\.milkywayediciones\.com/book/.*
 https?://([^/]+\.)?diversidadliteraria\.com/.*

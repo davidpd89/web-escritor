@@ -5,9 +5,10 @@
 // - El buscador (data-filter="q") vive fuera del formulario de filtros: no lleva el prefijo [data-catalogue-filters].
 
 // Abre el panel como lo haría el lector: en móvil pulsa «Filtrar»; en escritorio no hace falta.
+import { pulsarFlotante } from './flotantes.mjs';
 export async function openFilters(page) {
   const toggle = page.locator('[data-catalogue-refine-toggle]');
-  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click();
+  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await pulsarFlotante(toggle);
 }
 
 // Cierra el diálogo móvil con «Ver resultados» (en escritorio ese botón no se ve y no se toca).
