@@ -34,6 +34,12 @@ class SobreElAutorTests(unittest.TestCase):
         self.assertFalse(tildes.unaccented_prose('Escribió tratados de legislación y, según su orden, también una compilación.'))
         self.assertFalse(tildes.unaccented_prose('Reeditó «Introduccion a la navegacion» en Sevilla.'))
 
+    def test_ingles_tras_the_no_es_falta(self):
+        """30/12, run 52796291660: la saga «The Taylors Version»."""
+        self.assertEqual(tildes.flagged_words('La saga The Taylors Version sigue.'), [])
+        self.assertEqual(tildes.restore_accents('The Taylors Version'), 'The Taylors Version')
+        self.assertEqual(tildes.flagged_words('Es una version nueva.'), ['version'])
+
     def test_texto_largo_sin_una_sola_tilde(self):
         frase = 'Alex Segura es un escritor de comics nacido en Miami que publica novela negra. '
         self.assertTrue(tildes.unaccented_prose(frase * 9))

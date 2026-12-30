@@ -279,6 +279,8 @@ def technical_occurrence(text: str, m: re.Match) -> bool:
         return True
     if re.search(r"\w['’]s\s+$", text[:m.start()]):
         return True  # inglés tras un posesivo: «Juliette's version» (lote 42444782344, título de HarperCollins)
+    if re.search(r"\bThe\s+(?:[A-Z][\w'’]*\s+)*$", text[:m.start()]):
+        return True  # inglés tras «The»: la saga «The Taylors Version» (30/12, run 52796291660)
     return False
 
 
