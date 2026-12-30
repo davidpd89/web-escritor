@@ -32,18 +32,15 @@ const OBLIGATORIOS = {
     escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Próximamente, Kindle y audiolibros', 'Resultados', 'Otras formas de explorar'],
     movil: ['Busca lo que quieras', 'Filtros', 'Resultados', 'Otras formas de explorar'],
   },
-  autores: {exacto: true, escritorio: ['Los autores', 'Busca un autor', 'Con libros o por salir', 'Ordena la lista', 'Resultados']},
+  autores: {exacto: true, escritorio: ['Los autores', 'Busca un autor', 'Incluir próximamente', 'Ordena la lista', 'Resultados']},
   autor: {exacto: false, escritorio: ['El autor', 'Todos sus libros']},
   ficha: {exacto: false, escritorio: ['La ficha del libro']},
-  generos: {exacto: true, escritorio: ['Libros por género', 'Elige un género', '¿Prefieres filtrar?']},
-  // Desde el 21/12 la página de género es el catálogo con el género marcado (#2601): su guía empieza por el buscador.
-  genero: {exacto: false, escritorio: ['Busca en este género', 'Resultados']},
   // Desde #2242 (editoriales con el diseño de la tarjeta de libro) el buscador de sellos también está a la vista en móvil.
   sellos: {exacto: true, escritorio: ['Las editoriales', 'Encuentra un sello', 'Elige uno']},
   sello: {exacto: false, escritorio: ['Esta editorial', 'Sus libros']},
-  atlas: {exacto: true, escritorio: ['El atlas literario', 'Busca un lugar', 'Los lugares']},
-  // «Cerradas» solo sale si hay convocatorias cerradas a la vista.
-  convocatorias: {exacto: false, escritorio: ['Concursos y convocatorias', 'Filtra', 'Abiertas']},
+  atlas: {exacto: true, escritorio: ['El atlas literario', 'Busca una ciudad', 'Las ciudades']},
+  // «Los que ya cerraron» solo sale si hay convocatorias cerradas a la vista; en móvil los filtros van plegados.
+  convocatorias: {exacto: false, escritorio: ['Concursos literarios', 'Filtra', 'Los concursos'], movil: ['Concursos literarios', 'Los concursos']},
   editoriales: {exacto: true, escritorio: ['Guía de editoriales', 'Filtra', 'Las editoriales']},
   // Los días y los géneros de la semana dependen de lo que salga esa semana.
   'novedades-semana': {exacto: false, escritorio: ['Novedades de la semana', 'Día a día', 'Lo que viene']},

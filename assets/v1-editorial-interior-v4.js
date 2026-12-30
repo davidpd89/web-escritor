@@ -222,17 +222,22 @@
         if (focus) open.button.focus();
         open = null;
       };
+      const place = (item) => {
+        const bar = nav.getBoundingClientRect();
+        const left = item.link.getBoundingClientRect().left - bar.left;
+        item.panel.style.left = `${Math.max(0, Math.min(left, bar.width - item.panel.offsetWidth))}px`;
+      };
       const show = (item) => {
         clearTimeout(timer);
         if (open === item) return;
         close();
         item.panel.hidden = false;
         item.button.setAttribute('aria-expanded', 'true');
-        const bar = nav.getBoundingClientRect();
-        const left = item.link.getBoundingClientRect().left - bar.left;
-        item.panel.style.left = `${Math.max(0, Math.min(left, bar.width - item.panel.offsetWidth))}px`;
+        place(item);
         open = item;
       };
+      // Al girar la pantalla con el panel abierto, la posición vieja lo sacaría por la derecha y ensancharía la página.
+      new ResizeObserver(() => { if (open) place(open); }).observe(nav);
       Object.entries(menus).forEach(([href, groups], index) => {
         const link = links.querySelector(`a[href="${href}"]`);
         if (!link || !groups.length) return;

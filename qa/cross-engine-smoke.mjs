@@ -163,6 +163,10 @@ async function checkRoute(page, engineName, routePath) {
     }
   }
 
+  // Con el menú de la barra de sección abierto (teclado: el ratón lo cerraría al apartarse): al girar la pantalla se
+  // quedaba en su posición de escritorio y ensanchaba la página 346 px (30/12/2026).
+  const sectionMenu = page.locator('.section-context__toggle').last();
+  if ((await sectionMenu.count()) > 0) await sectionMenu.press('Enter');
   await page.setViewportSize({ width: 375, height: 812 });
   await page.waitForTimeout(100);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

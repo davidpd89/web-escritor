@@ -359,7 +359,7 @@ def contradice_amazon(author: dict) -> bool:
     return bool(anio and enlazado.isdigit() and abs(anio - int(enlazado)) > MARGEN_NACIMIENTO and enlazado not in text)
 
 
-def soltar_identidad(author: dict, report: dict, today: dt.date) -> None:
+def soltar_identidad(author: dict, report: dict, today: dt.date, motivo: str = 'homónimo') -> None:
     """Quita de la ficha lo que vino de un Q-id ajeno y lo deja descartado: ninguna pasada posterior lo vuelve a elegir."""
     entry = report.get(author['slug']) or {}
     descartados = sorted({*entry.get('descartados', ()), author['wikidata']})
@@ -370,7 +370,7 @@ def soltar_identidad(author: dict, report: dict, today: dt.date) -> None:
     if (urllib.parse.urlparse(author.get('biografia_fuente_url') or '').hostname or '').endswith('wikipedia.org'):
         for key in ('biografia_breve', 'biografia_fecha_revision', 'biografia_fuente_nombre', 'biografia_fuente_url'):
             author.pop(key, None)
-    report[author['slug']] = {'qid': None, 'motivo': 'homónimo', 'fecha': today.isoformat(), 'descartados': descartados}
+    report[author['slug']] = {'qid': None, 'motivo': motivo, 'fecha': today.isoformat(), 'descartados': descartados}
 
 
 def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) -> int:
@@ -915,6 +915,16 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     def casar(author: dict, previo: dict, found: dict, descartados: list, *, lote: bool) -> dict | None:
         """choose() entre los candidatos y los datos que trae la entidad (sin red). Devuelve la entidad casada."""
         qid, why = choose(author['nombre'], found)
+        conocido = verificado(previo)
+        if conocido and 'missing' in found.get(conocido, {}):  # borrado en Wikidata (30/12: Gianni Palitta)
+            if author.get('wikidata') == conocido:
+                soltar_identidad(author, report, today, 'borrado en Wikidata')
+            descartados = sorted({*descartados, conocido})
+        elif conocido:
+            # Lo verificado no se pierde porque hoy la elección dude: otro homónimo dado de alta («ambiguo») o un oficio
+            # cambiado borraban el respaldo del informe y la ficha seguía enlazando el QID (30/12: Andreas Fels, Marco
+            # Itri y SAGAR; sameAs en rojo). A un homónimo lo sueltan las pruebas de soltar_homonimos().
+            qid, why = conocido, previo['motivo']
         entry = {'qid': qid, 'motivo': why, 'fecha': today.isoformat(), **({'descartados': descartados} if descartados else {})}
         # El lote solo ve nombres exactos: si no halla ningún humano con ese nombre, falta la búsqueda de uno en uno
         # (tildes, mayúsculas o una etiqueta en otro idioma; 3 de 200 casados el 26/12). Con homónimos a la vista

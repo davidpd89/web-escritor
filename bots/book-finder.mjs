@@ -110,7 +110,12 @@ export function buscar(indice, frase, { limite = 3, hoy = new Date() } = {}) {
     }
     if (libro.fecha) {
       const dias = (hoy - new Date(libro.fecha)) / DIA_MS;
-      if (q.nuevo) { if (dias > 365 || dias < -400) continue; puntos += 5; razones.push('novedad'); }
+      if (q.nuevo) {
+        if (dias > 365 || dias < -400) continue;
+        // Lo que aún no ha salido va detrás de las novedades y dice su fecha: no se puede leer hoy (#1947).
+        if (dias < 0) razones.push(`en preventa, sale el ${libro.fecha.split('-').reverse().join('/')}`);
+        else { puntos += 5; razones.push('novedad'); }
+      }
       else if (dias >= 0 && dias < 180) puntos += 1;
     }
     if (puntos <= 0 && (q.categorias.length || q.libres.length)) continue;

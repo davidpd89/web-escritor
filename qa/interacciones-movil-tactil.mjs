@@ -1,4 +1,5 @@
 import { chromium } from 'playwright';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 // Interacciones tactiles en movil (360x740 y 414x896, has_touch): menu «Explorar», filtros del catalogo, orden y
 // boton de compra de una ficha. Por viewport y pagina comprueba que se abren con un toque (tap), que el panel cabe
@@ -59,7 +60,7 @@ try {
     await page.waitForTimeout(2500);
     const total0 = await page.locator('[data-catalogue-count]').first().innerText().catch(() => '');
     const filtrar = page.locator('[data-catalogue-refine-toggle]').first();
-    await filtrar.tap(); await page.waitForTimeout(500);
+    await pulsarFlotante(filtrar, { gesto: 'tap' }); await page.waitForTimeout(500);
     if (await filtrar.getAttribute('aria-expanded') !== 'true') nota(vp, '/recomendaciones/', 'Filtrar no se abre con un toque');
     const panel = await page.locator('[data-catalogue-refine]').evaluate((e) => { const r = e.getBoundingClientRect(); return { visible: r.height > 0, right: r.right, vw: innerWidth, de: document.documentElement.scrollWidth - document.documentElement.clientWidth, sw: e.scrollWidth, cw: e.clientWidth }; });
     if (!panel.visible) nota(vp, '/recomendaciones/', 'panel de filtros sin altura tras abrir');

@@ -14,6 +14,7 @@ try {
   // QA_LOCAL_JS=assets/reading-catalogue.js: sirve ese JS en lugar del publicado (probar un arreglo con datos reales).
   if(process.env.QA_LOCAL_JS){const body=readFileSync(process.env.QA_LOCAL_JS,'utf8');await context.route(/\/assets\/reading-catalogue\.js(\?|$)/,r=>r.fulfill({contentType:'application/javascript; charset=utf-8',body}));}
 
+  const pintado=page=>page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');return !!root&&!('cataloguePainting' in root.dataset);},null,{timeout:60000});
   // Antes del primer toque (QA 24/12): /kindle/ y /audiolibros/ no tenían paginador hasta tocar un control (48 libros
   // y nada más), y la página 1 decía «de 544» con 504 páginas en la vista. Sin forzar la hidratación: tal cual llega.
   for(const path of [route,route+'kindle/',route+'audiolibros/']){
@@ -27,8 +28,12 @@ try {
     assert.equal(s.nav,`Página 1 de ${pages}`,`${path}: antes de tocar nada, el paginador dice «${s.nav}» y la vista tiene ${s.total} libros (${pages} páginas)`);
     await page.locator('.catalogue-pagination:visible a').filter({hasText:'Siguiente'}).first().click();
     await page.waitForFunction(p=>[...document.querySelectorAll('.catalogue-pagination')].some(n=>!n.hidden&&n.textContent.includes(`Página 2 de ${p}`)),pages,{timeout:60000});
+    // El paginador ya dice «Página 2» mientras la lista anterior sigue atenuada a la espera de las tarjetas nuevas.
+    await pintado(page);
     const s2=await info();
-    assert.ok(s2.ids.length&&!s2.ids.some(id=>s.ids.includes(id)),`${path}: «Siguiente» antes de hidratar no pasa a otros libros`);
+    assert.ok(s2.ids.length,`${path}: «Siguiente» antes de hidratar deja la página 2 sin libros a la vista`);
+    const repetidos=s2.ids.filter(id=>s.ids.includes(id));
+    assert.deepEqual(repetidos,[],`${path}: «Siguiente» antes de hidratar repite ${repetidos.length} de ${s2.ids.length} libros de la página 1 (¿la página servida es de otro día?)`);
     await page.close();
   }
 
@@ -54,7 +59,6 @@ try {
   // Páginas fuera de rango: la URL debe quedar igual que la vista (página limitada), sin historial nuevo.
   // Las tarjetas que faltan se piden por red y el paginador se pinta al llegar: leer antes veía la URL ya en la página
   // 13 y el paginador todavía vacío (PR #3223, 26/12).
-  const pintado=page=>page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');return !!root&&!('cataloguePainting' in root.dataset);},null,{timeout:60000});
   const state=async page=>{await pintado(page);return page.evaluate(()=>({pagina:new URLSearchParams(location.hash.slice(1)).get('pagina'),hash:location.hash,count:document.querySelector('[data-catalogue-count]')?.textContent||'',nav:document.querySelector('[data-catalogue-pagination]')?.textContent||'',length:history.length}));};
   const pageCount=async page=>{const m=(await state(page)).nav.match(/[Pp]ágina (\d+) de (\d+)/);return m?Number(m[2]):1;};
   const open=async hash=>{const page=await context.newPage();await page.goto(BASE+route+hash,{waitUntil:'domcontentloaded'});await page.waitForFunction(() => { const root = document.querySelector('[data-reading-catalogue]'); if (root?.dataset.catalogueReady) return true; window.dispatchEvent(new HashChangeEvent('hashchange')); return false; }, null, { polling: 250 });return page;};

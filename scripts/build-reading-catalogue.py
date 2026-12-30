@@ -1639,7 +1639,7 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])) or t['fuentes'], nombres.get(t['slug']))
+        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])), nombres.get(t['slug']))
         if not t['fuentes']:
             print(f'::warning::{path.name}: texto de autor ignorado (ninguna fuente habla de él)', flush=True)
             continue
@@ -1745,7 +1745,9 @@ def load_publisher_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
-        t['fuentes'] = texto_fuentes.fuentes_utiles(t['fuentes'], t['slug'].replace('-', ' '))
+        # Como en los autores: el Wikidata que no es el comprobado de la editorial no es fuente ni identidad (30/12).
+        qid = wikidata_url(t['slug'], root).rsplit('/', 1)[-1]
+        t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qid), t['slug'].replace('-', ' '))
         if not t['fuentes']:
             print(f'::warning::{path.name}: texto de editorial ignorado (ninguna fuente habla de ella)', flush=True)
             continue
@@ -4523,6 +4525,54 @@ CATALOGUE_CARDS_SIZE = 12
 _CARD_START = '<li class="catalogue-card" data-catalogue-book'
 
 
+def _static_cards(hubs):
+    """{id: (atributos del <li>, contenido)} de todas las tarjetas, tal como están en las páginas."""
+    cards = {}
+    for page in hubs:
+        start = page.index('<ul class="catalogue-grid">')
+        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
+        for piece in page[start:end].split(_CARD_START)[1:]:
+            attrs, inner = piece.split('>', 1)
+            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = (attrs, inner[:inner.rindex('</li>')])
+    return cards
+
+
+def catalogue_first_tap_files(ctx, hubs):
+    """El resultado de pulsar un botón de la fila de arriba, ya hecho: total, recuento de sus hijos y primera página.
+
+    La primera pulsación esperaba a bajar y leer el índice de los 44.000 libros (3-6 s, 29/12). Con esto el JS pinta el
+    filtro sin el índice, que se lee después. Tiene que dar lo mismo que apply() con solo ese tipo de libro marcado:
+    vista por defecto, orden del catálogo y, por hijo, los libros con alguna ruta que pase por los dos."""
+    data = amazon_routes()
+    if not data:
+        return {}
+    values, mine, tipos = data['values'], {}, {}
+    for route in values:
+        for g in route['grande']:
+            tipos.setdefault(g, set()).update(route['tipo'])
+    for b in ctx['books']:
+        if not in_default_view(b, ctx['anchor'], ctx['group_of'][b['id']]):
+            continue
+        routes = [values[i] for i in book_routes(b)]
+        for g in {g for route in routes for g in route['grande']}:
+            mine.setdefault(g, []).append((b, [route for route in routes if g in route['grande']]))
+    cards, files = _static_cards(hubs), {}
+    for _name, group in top_row_groups(data['names']['grande']):
+        slug = next((t for t in group if t in mine), None)  # el que marca el botón (route_chips)
+        if slug is None:
+            continue
+        # Un tipo de libro con un solo género no enseña ese paso (skipTipo en el JS): sus hijos son los subgéneros.
+        level, kids = 'tipo' if len(tipos[slug]) > 1 else 'gen', {}
+        for _book, routes in mine[slug]:
+            for value in {v for route in routes for v in route[level]}:
+                kids[value] = kids.get(value, 0) + 1
+        shown = [cards[b['id']] for b, _routes in mine[slug][:CATALOGUE_PAGE_SIZE]]
+        files[f'{CATALOGUE_CARDS_DIR}/inicio-{slug}.json'] = json.dumps(
+            {'version': ctx['version'], 'total': len(mine[slug]), 'nivel': level, 'hijos': dict(sorted(kids.items())),
+             'tarjetas': [f'{_CARD_START}{attrs}>{inner}</li>' for attrs, inner in shown]}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return files
+
+
 def catalogue_card_files(ctx, hubs):
     """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
 
@@ -4530,13 +4580,7 @@ def catalogue_card_files(ctx, hubs):
     8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
     lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
     routes = (amazon_routes() or {}).get('routes') or []
-    cards = {}
-    for page in hubs:
-        start = page.index('<ul class="catalogue-grid">')
-        end = page.rindex('</ul>', start, page.index('data-catalogue-static-pagination', start)) if 'data-catalogue-static-pagination' in page[start:] else page.index('</section>', start)
-        for piece in page[start:end].split(_CARD_START)[1:]:
-            attrs, inner = piece.split('>', 1)
-            cards[html.unescape(re.search(r' data-book-id="([^"]*)"', attrs)[1])] = inner[:inner.rindex('</li>')]
+    cards = {i: inner for i, (_attrs, inner) in _static_cards(hubs).items()}
     groups, files, total = {}, {}, 0
     for b in ctx['books']:
         own = book_routes(b)
@@ -8365,10 +8409,15 @@ def persona_jsonld(p, data, autores, trabajo):
             **({} if empresa else {'jobTitle': trabajo})}
 
 
+def oficios_con_lista(data):
+    """[(oficio, rótulo, página)] de los que tienen a alguien: los de los libros y los de sus películas y series."""
+    return [*((k, o['muchos'], o['base']) for k, o in oficios_libro.OFICIOS.items() if oficios(data)[k]),
+            *((k, o['muchos'], o['base']) for k, o in oficios_libro.PANTALLA.items() if gente_pantalla(data)[k])]
+
+
 def oficios_enlaces(data, sin=None):
     """Botones para pasar de un oficio a otro (autores, traductores, ilustradores, voces, reparto, dirección, música)."""
-    todos = [('autores', 'Autores', AUTHORS_BASE), *((k, o['muchos'], o['base']) for k, o in oficios_libro.OFICIOS.items() if oficios(data)[k]),
-             *((k, o['muchos'], o['base']) for k, o in oficios_libro.PANTALLA.items() if gente_pantalla(data)[k])]
+    todos = [('autores', 'Autores', AUTHORS_BASE), *oficios_con_lista(data)]
     return ('<ul class="catalogue-tags catalogue-tags--compact oficios-nav" aria-label="Quién hace los libros y sus películas">' + ''.join(
         '<li><a href="' + base + '"' + (' aria-current="page"' if k == sin else '') + '>' + esc(n) + '</a></li>' for k, n, base in todos) + '</ul>')
 
@@ -9785,14 +9834,15 @@ def merge_registry(previous, generated):
     return merged + retired_entries(previous, merged)
 
 
-def render_map(original, books, authors=(), publishers=(), author_pages=1, publisher_index_pages=1, sagas=(), categories=(), author_continuations=(), launches=(), premiados=()):  # skipcq: PY-R1000
+def render_map(original, books, authors=(), publishers=(), author_pages=1, publisher_index_pages=1, sagas=(), categories=(), author_continuations=(), launches=(), premiados=(), listas=()):  # skipcq: PY-R1000
     """Bloque del catálogo en el mapa del sitio: listados paginados, editoriales, sagas y categorías.
 
     Ni libro a libro ni autor a autor: con 19 217 fichas el mapa pesaba 4 MB y pa11y lo agotaba en la carga del
     07/12. Cada ficha y cada autor se alcanzan por las páginas del catálogo y de autores, que el mapa enlaza todas;
     así el mapa crece con el número de páginas (1/CATALOGUE_PAGE_SIZE), no con el de libros.
     `authors` queda en la firma por compatibilidad con los llamadores; `author_continuations` son (autor, páginas) de
-    las fichas de autor con más de una página, que se enlazan como las continuaciones de sello."""
+    las fichas de autor con más de una página, que se enlazan como las continuaciones de sello. `listas`: (rótulo,
+    página) de los índices de personas y de adaptaciones; sus fichas se alcanzan por ellos."""
     del authors
     start, end = '<!-- reading-catalogue-map:start -->', '<!-- reading-catalogue-map:end -->'
     original = re.sub(re.escape(start) + r'[\s\S]*?' + re.escape(end) + r'\n?', '', original)
@@ -9814,6 +9864,7 @@ def render_map(original, books, authors=(), publishers=(), author_pages=1, publi
     view_links += ''.join(f'<li><a href="{ACCENT_BASE}{ACCENT_PAGES[k][0]}/">{ACCENT_PAGES[k][1]}</a></li>' for k in accent_slugs(books))
     if premiados:
         view_links += f'<li><a href="{premios_libros.BASE}">Premios literarios</a></li>'
+    view_links += ''.join(f'<li><a href="{base}">{esc(rotulo)}</a></li>' for rotulo, base in listas)
     if launches:
         view_links += f'<li><a href="{LAUNCHES_BASE}">Próximos lanzamientos de libros</a></li>'
     view_links += ''.join(f'<li><a href="{LAUNCHES_BASE}{x}/">Próximos lanzamientos de {esc(LAUNCH_GENRES[x]["nombre"])}</a></li>' for x in launches)
@@ -9947,7 +9998,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs)})
+    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs), **catalogue_first_tap_files(hub_ctx, hubs)})
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')
@@ -9985,7 +10036,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), premiados=premiados)
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), premiados=premiados,
+                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data))])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')

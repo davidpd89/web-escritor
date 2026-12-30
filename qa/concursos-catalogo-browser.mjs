@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { assertRadarLiveClock } from './radar-live-clock-contract.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 
 // Concursos literarios como quien los busca: la página usa el motor del catálogo (assets/reading-catalogue.js) y aquí se
 // comprueba con sus propios datos publicados, sin convocatorias fijas, que caducan. El reloj se fija en el día generado.
@@ -100,7 +101,7 @@ try {
     await sinDesborde(page, `${width}px`);
     await page.screenshot({ path: path.join(OUT, `concursos-${width}.png`) });
     if (width === 390) {
-      await page.locator('[data-catalogue-refine-toggle]').click();
+      await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'));
       await page.locator('[data-catalogue-apply]').waitFor({ state: 'visible' });
       await sinDesborde(page, 'panel del móvil');
       await page.screenshot({ path: path.join(OUT, 'concursos-390-panel.png') });

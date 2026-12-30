@@ -14,7 +14,7 @@
 // pre-rendered <nav> and letting v1-editorial-interior-v4.js build it from
 // scratch, same as any page without one) and diffs it against the committed
 // markup link-by-link. The page list is discovered from git-tracked HTML,
-// not hardcoded, so a page the builder newly covers is checked automatically.
+// not hardcoded, so a page the builder newly covers enters the sample automatically.
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import http from 'node:http';
@@ -22,6 +22,7 @@ import path from 'node:path';
 import { chromium } from 'playwright';
 import { listarPublicado } from './arbol-publicado.mjs';
 import { publicFile } from './lib/public-path.mjs';
+import { elegirRutas, turnoDelDia } from './lib/route-sample.mjs';
 
 const ROOT = process.cwd();
 
@@ -34,17 +35,21 @@ function discoverPages() {
   }).sort();
 }
 
-// Fragmentacion en CI (misma convencion que sitewide-reflow): la pagina i pertenece al fragmento i % SHARD_TOTAL.
-// Las fichas del catalogo crecen cada noche; un solo job llego a 6161 paginas y agotaba sus 15 min.
-const SHARD_TOTAL = Math.max(1, Number(process.env.SHARD_TOTAL || 1));
-const SHARD_INDEX = Number(process.env.SHARD_INDEX || 0);
-if (!Number.isInteger(SHARD_INDEX) || SHARD_INDEX < 0 || SHARD_INDEX >= SHARD_TOTAL) {
-  throw new Error(`SHARD_INDEX ${process.env.SHARD_INDEX} fuera de 0..${SHARD_TOTAL - 1}`);
+function urlPathFor(rel) {
+  const withoutIndex = rel.replace(/(^|\/)index\.html$/, '$1');
+  return '/' + (withoutIndex === '' ? '' : withoutIndex);
 }
+
+// buildContextNav() solo mira la ruta, y las fichas de una misma plantilla dan la misma navegación: se comprueban las
+// páginas sueltas siempre y una muestra rotatoria de cada familia. Con las 81.000 páginas del sitio el job se cortaba
+// siempre (del 20 al 29/12 no terminó ninguna ejecución). PARITY_FULL=1 las recorre todas.
 const ALL_PAGES = discoverPages();
 assert.ok(ALL_PAGES.length > 0, 'no pre-rendered .section-context pages found to check');
-const PAGES = ALL_PAGES.filter((_, i) => i % SHARD_TOTAL === SHARD_INDEX);
-console.log(`[shard] ${SHARD_INDEX + 1}/${SHARD_TOTAL}: ${PAGES.length} de ${ALL_PAGES.length} paginas`);
+const REL_BY_URL = new Map(ALL_PAGES.map((rel) => [urlPathFor(rel), rel]));
+const PAGES = process.env.PARITY_FULL === '1'
+  ? ALL_PAGES
+  : elegirRutas([...REL_BY_URL.keys()], turnoDelDia()).map((url) => REL_BY_URL.get(url));
+console.log(`[muestra] ${PAGES.length} de ${ALL_PAGES.length} paginas`);
 
 const MIME = new Map([
   ['.html', 'text/html; charset=utf-8'], ['.css', 'text/css; charset=utf-8'],
@@ -97,16 +102,11 @@ const server = http.createServer((req, res) => {
 await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
 const ORIGIN = `http://127.0.0.1:${server.address().port}`;
 
-function urlPathFor(rel) {
-  const withoutIndex = rel.replace(/(^|\/)index\.html$/, '$1');
-  return '/' + (withoutIndex === '' ? '' : withoutIndex);
-}
-
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 
 // One page at a time took ~0.7 s per page, so the check grew linearly with
 // the book catalogue and crossed the job timeout once it reached ~1300 pages.
-// A bounded pool keeps full coverage; each page still gets its own browser
+// A bounded pool keeps it fast; each page still gets its own browser
 // context, and strippedByPath is keyed by url so workers never collide.
 const CONCURRENCY = Math.max(1, Number(process.env.QA_PARITY_CONCURRENCY) || 6);
 

@@ -29,13 +29,16 @@ CHEQUEOS_MIN = 15        # trabajo propio de un QA normal: 1-7 min medidos en ma
 PROPIO_MIN = {
     ("editorial-facts-check.yml", "editorial-facts"): 25,             # 13 + Manecillas
     ("atlas-directory-sync.yml", "sync"): 35,                         # 20-25
+    ("content-index-check.yml", "grupo"): 30,                         # hasta 24 (catálogo)
     ("contratos-catalogo.yml", "contratos"): 45,                      # 29-39
+    ("eventos-browser-qa.yml", "browser-qa"): 25,                     # 4, y 24 una vez
     ("findability-browser-qa.yml", "findability-qa"): 30,             # hasta 26
-    ("pa11y-baseline.yml", "pa11y-shard"): 20,                        # 12-14
+    ("main-contratos.yml", "contratos"): 70,                          # hasta 65
+    ("pa11y-baseline.yml", "pa11y-shard"): 30,                        # 12-14, y 28 en la vía completa
     ("reading-intake-qa.yml", "offline-tests"): 20,                   # 12-17
     ("recommendations-browser-qa.yml", "recommendations"): 25,        # 10-22
     ("sitewide-console-errors-qa.yml", "sitewide-console-errors"): 25,  # 15-23
-    ("sitewide-reflow-qa.yml", "reflow-shard"): 70,                   # 27-35 y 70 en el barrido completo
+    ("sitewide-reflow-qa.yml", "reflow-shard"): 80,                   # 27-35 y 73 en el barrido completo
 }
 # La acción no espera en estos flujos: uno es el productor y el otro construye para los demás.
 SIN_ESPERA = {"Generados en main", "Required merge gate"}

@@ -7,17 +7,26 @@
 // sobre el orden por hash: la duracion queda fija y lo que crece con el catalogo es el ciclo de cobertura
 // (total / presupuesto runs de main). Las N mas pesadas de cada familia (peor caso de la plantilla) entran siempre.
 // El resto de paginas se recorre siempre entero.
-export const FAMILY_ROUTE = /^\/(?:recomendaciones\/(libros|autores|editoriales)\/[^/]+|recomendaciones\/(pagina)\/\d+|(editoriales)\/[^/]+)\/$/;
-// Compatibilidad: nombre anterior.
-export const DETAIL_ROUTE = FAMILY_ROUTE;
+//
+// La familia sale de la FORMA de la ruta, no de una lista de secciones: con la lista, cada seccion nacida despues
+// (actores, traductores, sagas...) se recorria entera en todos los runs; el 30/12 eran 5.300 paginas de mas y los
+// cuatro shards agotaban los 70 min.
 const SPACE = 2 ** 32;
+// Un directorio con mas hijas que esto sale de una plantilla aunque no este en /recomendaciones/.
+export const SIBLINGS_AS_FAMILY = 60;
+
+const parts = (route) => route.split('/').filter(Boolean);
 
 export function familyOf(route) {
-  const m = FAMILY_ROUTE.exec(route);
-  if (!m) return null;
-  if (m[1]) return m[1];
-  if (m[2]) return 'paginas';
-  return 'editoriales-portada';
+  const p = parts(route);
+  if (p.length < 2) return null;
+  if (p.at(-2) === 'pagina' && /^\d+$/.test(p.at(-1))) {
+    const section = p[0] === 'recomendaciones' ? p[1] : p[0];
+    return section === 'pagina' ? 'paginas' : `${section}-paginas`;
+  }
+  if (p[0] === 'recomendaciones' && p.length > 2) return p[1];
+  if (p[0] === 'editoriales') return 'editoriales-portada';
+  return null;
 }
 
 // FNV-1a de 32 bits: estable entre runs, shards y versiones de Node.
@@ -40,8 +49,12 @@ export function routeBucket(route, k) {
 export function selectFamilyRoutes(routes, { budget, cursor = 0, heaviest = 5, sizeOf = () => 0 }) {
   const keep = [];
   const families = new Map();
+  const parent = (route) => parts(route).slice(0, -1).join('/');
+  const siblings = new Map();
+  for (const route of routes) siblings.set(parent(route), (siblings.get(parent(route)) || 0) + 1);
   for (const route of routes) {
-    const fam = familyOf(route);
+    const dir = parent(route);
+    const fam = familyOf(route) || (dir && siblings.get(dir) > SIBLINGS_AS_FAMILY ? dir : null);
     if (!fam) keep.push(route);
     else (families.get(fam) || families.set(fam, []).get(fam)).push(route);
   }

@@ -29,7 +29,7 @@ def correr(paginas, sitemap=None):
             (raiz / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
         r = subprocess.run([sys.executable, str(ROOT / 'scripts' / 'check-internal-graph.py'), '--root', str(raiz)],
                            capture_output=True, text=True, encoding='utf-8')
-        return r.returncode, r.stdout
+        return r.returncode, r.stdout.replace('\\', '/')
 
 
 def sitio(**cambios):
@@ -70,6 +70,24 @@ class SinMayusculasEnLaRuta(unittest.TestCase):
         pag = pag.replace('</body>', '<a href="https://example.com/Ruta/Mayus">e</a></body>')
         codigo, salida = correr(sitio(**{'index.html': pag}))
         self.assertNotIn('uppercase-path', salida, salida)
+
+
+class CadaPaginaSuHallazgo(unittest.TestCase):
+    """El control resuelve cada destino una sola vez (30/12, por velocidad): no por eso puede callar repeticiones."""
+
+    def test_el_mismo_enlace_roto_se_informa_en_cada_pagina(self):
+        paginas = {f'{n}/index.html': pagina(f'{DOMAIN}/{n}/', href='/no-existe/') for n in 'bc'}
+        codigo, salida = correr(sitio(**paginas))
+        self.assertEqual(codigo, 2)
+        for n in 'bc':
+            self.assertIn(f'{n}/index.html -> /no-existe/', salida)
+
+    def test_un_enlace_relativo_se_resuelve_desde_cada_carpeta(self):
+        hoja = pagina(DOMAIN + '/b/hoja/', href='/')
+        _, salida = correr(sitio(**{'b/index.html': pagina(DOMAIN + '/b/', href='hoja/'), 'b/hoja/index.html': hoja,
+                                    'c/index.html': pagina(DOMAIN + '/c/', href='hoja/')}))
+        self.assertIn('c/index.html -> hoja/', salida)
+        self.assertNotIn('b/index.html -> hoja/', salida)
 
 
 if __name__ == '__main__':

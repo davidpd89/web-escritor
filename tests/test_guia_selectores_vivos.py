@@ -246,6 +246,32 @@ class MiniSelectoresTest(unittest.TestCase):
             existe(a, 'a > b')
 
 
+def titulos_obligatorios():
+    """{zona: títulos} que exige qa/guia-web-browser.mjs (OBLIGATORIOS), de escritorio y de móvil."""
+    js = (RAIZ / 'qa' / 'guia-web-browser.mjs').read_text(encoding='utf-8')
+    js = js[js.index('const OBLIGATORIOS = {'):]
+    js = re.sub(r'^\s*//.*$', '', js[:js.index('\n};')], flags=re.M)
+    zonas = {}
+    for bloque in re.split(r"\n  (?='?[\w-]+'?: \{)", js)[1:]:
+        zona = bloque[:bloque.index(':')].strip("'")
+        listas = re.findall(r"(?:escritorio|movil): \[([^\]]*)\]", bloque)
+        zonas[zona] = [t for lista in listas for t in re.findall(r"'([^']+)'", lista)]
+    return zonas
+
+
+class TitulosDeLaQA(unittest.TestCase):
+    """29/12: se cambiaron títulos en guia-web.js (autores, atlas, convocatorias) y la QA de navegador siguió pidiendo
+    los viejos: main en rojo durante días sin que ninguna PR lo dijera."""
+
+    def test_cada_titulo_que_pide_la_qa_existe_en_la_guia(self):
+        guia = {ident: {t for _, t in pasos} for ident, _, pasos in zonas_de_la_guia()}
+        pedidos = titulos_obligatorios()
+        self.assertGreaterEqual(len(pedidos), 15)
+        self.assertTrue(all(pedidos.values()), pedidos)
+        viejos = [(z, t) for z, titulos in pedidos.items() for t in titulos if t not in guia.get(z, set())]
+        self.assertEqual(viejos, [], 'qa/guia-web-browser.mjs pide títulos que assets/guia-web.js ya no tiene')
+
+
 class GuiaSelectoresVivos(unittest.TestCase):
     @classmethod
     def setUpClass(cls):

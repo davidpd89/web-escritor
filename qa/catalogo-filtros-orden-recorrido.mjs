@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import { chromium } from 'playwright';
 import { rutaInforme } from './lib/salida-qa.mjs';
 import {cataloguePageSize} from './lib/reading-catalogue.mjs';
+import { pulsarFlotante } from './lib/flotantes.mjs';
 const PAGE_SIZE = cataloguePageSize();
 
 const BASES = { publicada: 'https://davidportodiaz.com', local: 'http://127.0.0.1:4173' };
@@ -317,7 +318,7 @@ async function movil(browser) {
   const base = await snapshot(page);
   const desbordaX = () => page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
   if (await desbordaX()) await fail(page, `${nombre}/base`, 'la página desborda en horizontal');
-  await page.locator('[data-catalogue-refine-toggle]').tap({ timeout: 8000 });
+  await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap', timeout: 8000 });
   await page.waitForTimeout(400);
   await abrirPaneles(page);
   const gen = facetBox(page, 'genero', 'historia'), fmt = facetBox(page, 'formato', 'ebook');

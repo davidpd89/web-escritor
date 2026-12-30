@@ -156,6 +156,13 @@ def test_recortar_llena_el_umbral_con_workflows_y_lo_que_nombra_lo_tocado(tmp_pa
     assert 'tests/test_lejos.py' not in puerta_previa.recortar(elegidos, raiz, 100)[0]
 
 
+def test_recortar_no_delega_la_norma_de_los_workflows(tmp_path: Path) -> None:
+    """29/12: con el cupo lleno de contratos tocados, el de los workflows se quedaba fuera."""
+    elegidos = {f'tests/test_p{i}.py': 'tocado' for i in range(5)}
+    elegidos['tests/test_workflow_policy.py'] = 'recorre los workflows'
+    assert 'tests/test_workflow_policy.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 3)[0]
+
+
 def test_recortar_prefiere_los_contratos_de_lo_que_nombran_pocos(tmp_path: Path) -> None:
     """26/12: en #3198 el contrato de un módulo pequeño quedaba detrás de los 40 del lector de Amazon."""
     elegidos = {f'tests/test_a{i}.py': 'nombra scripts/grande.py' for i in range(9)}
@@ -189,9 +196,43 @@ def test_contra_base_no_para_por_lo_que_ya_fallaba(tmp_path: Path, monkeypatch, 
     assert 'ya fallan en base' in capsys.readouterr().out
 
 
+def test_el_aviso_de_lo_generado_dice_el_motivo(tmp_path: Path, monkeypatch, capsys) -> None:
+    """29/12, #3454: test_catalogue_index salió como aviso sin una línea de por qué."""
+    falla = "print('falta recomendaciones/x.json: esperado 7')\nraise SystemExit(1)\n"
+    _con_contrato(tmp_path, monkeypatch, 'pass\n', falla)
+    assert puerta_previa.main(['--base', 'base', '-j', '1']) == 0
+    assert 'esperado 7' in capsys.readouterr().out
+
+
 def test_contra_base_para_por_lo_que_rompe_la_pr(tmp_path: Path, monkeypatch) -> None:
     _con_contrato(tmp_path, monkeypatch, 'pass\n', 'raise SystemExit(1)\n')
     assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
+
+
+def _salida_unittest(*fallos: str) -> str:
+    return ''.join(f"print('=' * 70)\nprint({f!r})\n" for f in fallos) + 'raise SystemExit(1)\n'
+
+
+def test_contra_base_un_contrato_ya_rojo_no_tapa_otra_prueba(tmp_path: Path, monkeypatch) -> None:
+    """Un contrato que ya fallaba en main daba por heredado cualquier fallo nuevo suyo."""
+    _con_contrato(tmp_path, monkeypatch, _salida_unittest('ERROR: test_a (m.T)'),
+                  _salida_unittest('ERROR: test_a (m.T)', 'FAIL: test_b (m.T)'))
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
+
+
+def test_contra_base_lo_generado_no_tapa_otra_prueba(tmp_path: Path, monkeypatch) -> None:
+    generado = 'ERROR: test_a (m.T)\nfalta recomendaciones/index.html'
+    _con_contrato(tmp_path, monkeypatch, _salida_unittest(generado),
+                  _salida_unittest(generado, 'FAIL: test_b (m.T)'))
+    assert puerta_previa.main(['--base', 'base', '-j', '1', '--contra-base']) == 1
+
+
+def test_recortar_reparte_el_cupo_entre_motivos(tmp_path: Path) -> None:
+    """29/12, #3467: los contratos de workflows llenaron el cupo y el del JS tocado no se corrió."""
+    elegidos = {f'tests/test_a{i:02}.py': 'recorre los workflows' for i in range(50)}
+    elegidos |= {f'tests/test_z{i:02}.py': 'nombra assets/a.js' for i in range(60)}
+    propios, _ = puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 20)
+    assert sum(m == 'nombra assets/a.js' for m in propios.values()) == 10, propios
 
 
 def test_main_delega_en_actions_por_encima_del_umbral(tmp_path: Path, monkeypatch, capsys) -> None:

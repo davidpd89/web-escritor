@@ -23,6 +23,7 @@ html.v1 .bk .bk-insignias .catalogue-novelty{background:var(--catalogue-blue);}
 html.v1 .bk .bk-insignias .catalogue-novelty[data-estado="proximo"]{background:var(--bk-verde);}
 html.v1 .bk .bk-firma{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem 1rem;margin-top:.4rem;}
 html.v1 .bk .bk-firma p{margin:0;}
+html.v1 .bk .bk-firma>*{min-width:0;max-width:100%;overflow-wrap:anywhere;} /* 320 px con texto al 200 %: la firma parte la palabra antes que ensanchar la página. */
 html.v1 .bk .bk-firma .catalogue-author{color:var(--catalogue-blue);font-size:1rem;}
 html.v1 .bk .catalogue-more-author{margin-top:.25rem;font:600 .92rem/1.5 var(--font-ui);}
 html.v1 .bk .catalogue-tags{gap:.4rem;margin:.65rem 0 0;}
