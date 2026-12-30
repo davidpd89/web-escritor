@@ -27,6 +27,24 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(original=original):
                 self.assertEqual(display_title(original), esperado)
 
+    def test_no_deja_un_parentesis_a_medias(self):
+        # 30/12: fichas publicadas con el grupo sin cerrar, o con un cierre suelto, en el <h1>.
+        casos = {
+            'Hijo (Amor de familia (SIN COLECCION)': 'Hijo',
+            'Pack El gato que amaba los libros (contiene: El gato que amaba los libros | El gato que cuidaba las bibliotecas '
+            '(Best Seller | Ficción)': 'Pack El gato que amaba los libros',
+            'El capitán Alatriste: (edición pack con: El capitán Alatriste | El sol de Breda |: 26200 (Best Seller | Ficción)':
+                'El capitán Alatriste',
+            'Stradivari Violín vol. 3 Castellano - B.3604)': 'Stradivari Violín vol. 3 Castellano - B.3604',
+            'Dominga habla sola - Mejor hablar sola que callar acompañada: :) (Divulgación)':
+                'Dominga habla sola - Mejor hablar sola que callar acompañada: :)',
+            'El Evangelio de Don Pedro Albizu Cam[pos': 'El Evangelio de Don Pedro Albizu Cam[pos',
+            'El nombre del viento (Crónica del asesino de reyes 1)': 'El nombre del viento (Crónica del asesino de reyes 1)',
+        }
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+
     def test_el_numero_de_la_entrega_se_conserva_aunque_detras_venga_el_anuncio(self):
         casos = {
             'Los Gatos Guerreros | El augurio de las estrellas 6 - La última esperanza | A partir de 9 años':

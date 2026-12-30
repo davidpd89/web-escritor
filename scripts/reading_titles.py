@@ -156,6 +156,29 @@ def sin_escaparate(titulo):
     return corta if sum(c.isalpha() for c in corta) >= 2 else titulo
 
 
+# Un cierre de grupo sin apertura al final («Castellano - B.3604)»); el de una carita («acompañada: :)») es texto.
+CIERRE_FINAL = re.compile(r'(?<![:;])[)\]]$')
+
+
+def sin_grupo_suelto(titulo):
+    """El título sin el paréntesis o corchete que la fuente dejó a medias: «Hijo (Amor de familia» → «Hijo». Solo corta
+    donde empieza un grupo (tras un espacio): en «Albizu Cam[pos» el corchete parte una palabra y se deja."""
+    abiertos = []
+    for i, c in enumerate(titulo):
+        if c in '([':
+            abiertos.append(i)
+        elif c in ')]':
+            if abiertos:
+                abiertos.pop()
+            elif i == len(titulo) - 1 and CIERRE_FINAL.search(titulo):
+                return titulo[:-1].rstrip()
+    for i in abiertos:
+        resto = titulo[:i].rstrip(' -–—:.,;')
+        if titulo[i - 1:i].isspace() and sum(c.isalpha() for c in resto) >= 2:
+            return resto
+    return titulo
+
+
 @functools.lru_cache(maxsize=1 << 17)  # el generador lo pide 1,5 millones de veces para 28.000 títulos
 def display_title(title):
     """Título para mostrar sin las etiquetas que Amazon añade al final entre paréntesis: colección, sello o campaña
@@ -184,7 +207,7 @@ def display_title(title):
         out = out[:rep.end(1)]
     if (suelto := NUMERO_DE_COLECCION_SUELTO.search(out)) and sum(c.isalpha() for c in out[:suelto.start()]) >= 2:
         out = out[:suelto.start()]
-    return out
+    return sin_grupo_suelto(out)
 
 class ProperWords(dict):
     """Forma escrita de cada nombre propio conocido; `names` son los que solo salen en nombres de autor."""

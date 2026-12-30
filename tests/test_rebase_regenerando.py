@@ -255,6 +255,12 @@ class CachePorClaveTest(_RepoGit):
         self.assertEqual(rr.integrar('main'), 'merge')
         self.assertEqual(json.loads((self.root / self.CACHE).read_text()), self.esperado())
 
+    def test_wikidata_de_autores_se_une_igual(self):
+        self.CACHE = 'data/reading-authors-wikidata.json'  # 30/12 (#3508)
+        self.preparar()
+        rr.rebasar('main')
+        self.assertEqual(json.loads((self.root / self.CACHE).read_text()), self.esperado())
+
     def test_borrados_de_un_lado_y_lados_que_no_son_objetos(self):
         b = self.js({'x': 1, 'y': 2}); m = self.js({'x': 1, 'y': 2, 'z': 3}); r = self.js({'y': 2})
         self.assertEqual(json.loads(rr.unir_cache(b, m, r)), {'y': 2, 'z': 3})
