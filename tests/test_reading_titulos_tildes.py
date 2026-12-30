@@ -69,7 +69,17 @@ class TituloSinTilde(unittest.TestCase):
     def test_titulo_confirmado_completa_las_palabras_inequivocas(self):
         self.assertEqual(_corrige('Guia de jubilacion', 'Una guía.', veces=60), 'Guía de jubilación')
         self.assertEqual(_corrige('Guia de jubilacion', 'Una guía.', veces=30), 'Guía de jubilacion')
-        self.assertEqual(_corrige('La jubilacion', 'Un libro.', veces=60), 'La jubilacion')
+
+    def test_el_titulo_que_demuestra_ser_espanol_no_necesita_su_sinopsis(self):
+        fondo = 'La educación, la filosofía, la teoría y el paraíso de los héroes'
+        for titulo, bien in (('Educacion en el paraiso', 'Educación en el paraíso'),
+                             ('Los heroes (SIN EDUCACION)', 'Los héroes (SIN EDUCACIÓN)'),
+                             ('Filosofia y teoria', 'Filosofía y teoría')):
+            self.assertEqual(_corrige(titulo, 'Un libro.', fondo=fondo, veces=60), bien)
+        # Catalán, italiano o un nombre inglés: sin prueba de que sea español, no se toca.
+        for titulo in ('La filosofia', 'Teoria del paradiso', 'Dragon Ball Heroes', 'Heroes of the Educacion'):
+            self.assertEqual(_corrige(titulo, 'Un libro.', fondo=fondo, veces=60), titulo)
+        self.assertEqual(_corrige('Los heroes', 'Dragon Ball Heroes.', fondo=fondo, veces=200), 'Los heroes')
 
     def test_completar_no_toca_el_nombre_extranjero_de_una_bilingue(self):
         self.assertEqual(_corrige('Asterix gladiator. Astérix gladiador (Edicion)', 'Una edición de Astérix.', veces=60),
@@ -91,8 +101,8 @@ class TituloSinTilde(unittest.TestCase):
         self.assertEqual(_corrige('Vision e historia', 'Una visión.'), 'Visión e historia')
 
     def test_los_acentos_sueltos_del_titulo_no_confirman_una_tilde(self):
-        titulo = unicodedata.normalize('NFD', 'The Vision Guidé: jubilacion')
-        self.assertEqual(_corrige(titulo, 'Una visión.', fondo='La jubilación y una visión.', veces=60), titulo)
+        titulo = unicodedata.normalize('NFD', 'The Vision Guidé: psicologia')
+        self.assertEqual(_corrige(titulo, 'Una visión.', fondo='La psicología y una visión.', veces=60), titulo)
 
     def test_la_descripcion_que_abre_con_el_titulo_cambia_con_el(self):
         libros = [{'id': f'x{i}', 'titulo': f'Libro {i}', 'sinopsis_completa': f'{FONDO} {i}'} for i in range(9)]

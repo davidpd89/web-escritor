@@ -10,6 +10,8 @@ la prueba está en los datos. Una palabra del título recibe la tilde solo si se
 - su tramo del título no está en otro idioma («Parenting with a Global Vision», «A Força Aerea Portuguesa»).
 Un título con una tilde confirmada así es español mal acentuado: en él se completan también las palabras que el catálogo
 escribe con tilde casi siempre (INEQUIVOCA), aunque su sinopsis no las use («Psicologia y psicoanalisis»).
+Sin esa confirmación, las INEQUIVOCAS se corrigen solo donde el propio título demuestra que es español (30/12/2026):
+su tramo lleva «los», «las», «y» o una palabra en «-ción». «La filosofia» sola es catalán o italiano correcto.
 Solo el acento agudo: la eñe y la diéresis distinguen palabras. Se conserva la mayúscula o minúscula de cada letra.
 """
 from __future__ import annotations
@@ -30,6 +32,9 @@ EXTRANJERAS = frozenset('the of and for with from your my an at on by to in du e
                         'em um uma ao'.split())
 # Lo que delata que el nombre de una colección está en español (en él no hay sinopsis que lo confirme).
 ESPANOLAS = frozenset('el la los las del que un una y mis sus tus para por'.split())
+
+# Delatan español seguro: en catalán, italiano o portugués, «filosofia» o «poesia» van sin tilde y están bien.
+SOLO_ESPANOLAS = frozenset('los las y'.split())
 
 
 @functools.lru_cache(maxsize=200_000)
@@ -77,12 +82,29 @@ def _corrige(titulo, seguras):
     return TRAMO.sub(tramo, unicodedata.normalize('NFC', titulo))
 
 
+def _llanas(titulo):
+    return {p for p in _palabras(titulo) if len(p) >= MIN_LETRAS and sin_agudo(p) == p}
+
+
+def _espanol(tramo):
+    palabras = _palabras(tramo)
+    return not _extranjero(tramo) and (palabras & SOLO_ESPANOLAS or any(sin_agudo(p).endswith('cion') for p in palabras))
+
+
+def _demostradas(titulo):
+    """Palabras sin tilde de un título que él mismo demuestra que está en español."""
+    if not isinstance(titulo, str):
+        return set()
+    return {p for m in TRAMO.finditer(unicodedata.normalize('NFC', titulo)) if _espanol(m[0]) for p in _llanas(m[0])}
+
+
 def titulos_sin_tilde(libros):
     """{posición en `libros`: título corregido}: el detector de la regla de lote `titulo_sin_tilde`."""
     pendientes = {i: c for i, libro in enumerate(libros) if (c := _candidatas(libro))}
-    if not pendientes:
+    demostradas = {i: d for i, libro in enumerate(libros) if (d := _demostradas(libro.get('titulo')))}
+    if not pendientes and not demostradas:
         return {}
-    llanas = {p for i in pendientes for p in _palabras(libros[i]['titulo']) if len(p) >= MIN_LETRAS and sin_agudo(p) == p}
+    llanas = {p for i in pendientes for p in _llanas(libros[i]['titulo'])}.union(*demostradas.values())
     fichas, formas = Counter(), {}
     for libro in libros:
         for palabra in _palabras(libro.get('sinopsis_completa')):
@@ -109,6 +131,12 @@ def titulos_sin_tilde(libros):
             llanas_propias = _palabras(libros[i].get('sinopsis_completa'))
             completas = {a: b for a, b in inequivocas.items() if b not in puestas and a not in llanas_propias}
             cambios[i] = _corrige(titulo, completas | confirmadas)
+    for i, palabras in demostradas.items():
+        titulo = cambios.get(i, libros[i]['titulo'])
+        vetadas = _palabras(libros[i].get('sinopsis_completa'))
+        propias = {a: b for a in palabras - vetadas if (b := inequivocas.get(a)) and b not in _palabras(titulo)}
+        if propias and (nuevo := _corrige(titulo, propias)) != unicodedata.normalize('NFC', titulo):
+            cambios[i] = nuevo
     return cambios
 
 
