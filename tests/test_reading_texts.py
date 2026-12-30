@@ -11,6 +11,7 @@ import json
 import shutil
 import tempfile
 import unittest
+from datetime import date, timedelta
 from unittest import mock
 from pathlib import Path
 import sys
@@ -906,6 +907,46 @@ class ReadingTextsTest(unittest.TestCase):
                 calls.clear()
                 texts.pending(other, out, {}, only=ids)
                 self.assertTrue(calls)
+
+    def test_a_new_catalogue_inherits_the_texts_already_validated(self):
+        """30/12: cambiar un libro obligaba a validar otra vez los 48.000 textos vigentes (90 min de CPU por pasada)."""
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(texts, 'published', lambda data: [self.book]):
+            out, completos = Path(tmp), []
+            self.assertEqual(texts.save_results([self.payload], [self.good], {}, out), (1, 0))
+            real = texts.saved_summary
+
+            def contado(path, p, h):
+                return real(path, lambda: completos.append(h) or p(), h)
+
+            def otro(n):
+                data = copy.copy(self.data)
+                data['schema_version'] = f'otra-{n}'
+                return data
+            with mock.patch.object(texts, 'saved_summary', contado):
+                self.assertEqual(texts.pending(self.data, out, {}), [])
+                self.assertEqual(len(completos), 1)
+                self.assertEqual(texts.pending(otro(1), out, {}), [])
+                self.assertEqual(len(completos), 1)          # otro catálogo: ni afines ni validador
+                os.utime(out / (self.book['id'] + '.json'), ns=(10**18, 10**18))
+                texts.pending(otro(2), out, {})
+                self.assertEqual(len(completos), 2)          # el fichero cambió: se mira
+                with mock.patch.object(texts, 'CODIGO_AL_ARRANCAR', [b'otro']):
+                    texts.pending(otro(3), out, {})
+                self.assertEqual(len(completos), 3)          # el validador cambió: se mira
+                with mock.patch.object(texts, 'caduca_heredado', lambda *_: True):
+                    texts.pending(otro(4), out, {})
+                self.assertEqual(len(completos), 4)          # caducó: los afines pueden ser otros
+
+    def test_inherited_texts_expire_in_turns_and_never_the_ones_to_fix(self):
+        hoy = date(2026, 12, 30)
+        dias = {next(d for d in range(20) if texts.caduca_heredado(f'l{i}', (hoy - timedelta(days=d)).isoformat(), hoy))
+                for i in range(200)}
+        self.assertEqual(dias, set(range(7, 14)))
+        self.assertTrue(texts.caduca_heredado('l1', None, hoy))
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(texts, 'caduca_heredado', lambda *_: False):
+            x = {'stale': [], 'stamp': [1, 1], 'visto': hoy.isoformat()}
+            texts.write_pending_cache(Path(tmp), 'a', {}, {'bien': x, 'mal': {**x, 'stale': ['error']}}, False)
+            self.assertEqual(set(texts.guardados_heredados(Path(tmp), 'b')), {'bien'})
 
     def test_pending_waits_for_the_lane_that_is_computing_instead_of_repeating_it(self):
         """18/12: tres carriles recalculaban a la vez los mismos payloads tras cada despliegue (~11 min de CPU cada uno)."""
