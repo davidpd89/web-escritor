@@ -8,11 +8,12 @@ from __future__ import annotations
 
 import importlib.util
 import re
-import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'scripts'))
+import arbol_publicado  # noqa: E402
 
 
 def _modulo():
@@ -39,9 +40,8 @@ def _contextos_js() -> list[tuple[str, str, list[tuple[str, str]]]]:
 def paginas_versionadas_desfasadas() -> dict[str, str]:
     """Páginas guardadas en git cuya barra no es la que generaría hoy el script: {ruta: texto correcto}."""
     mod = _modulo()
-    rutas = subprocess.run(['git', 'ls-files', '-z', '*.html'], cwd=ROOT, capture_output=True, check=True).stdout
     desfasadas = {}
-    for rel in filter(None, rutas.decode('utf-8').split('\0')):
+    for rel in arbol_publicado.versionados(ROOT, '*.html'):   # páginas guardadas en git, sin lo generado
         if rel.startswith('lab/') or not (ROOT / rel).is_file():
             continue
         texto = (ROOT / rel).read_text(encoding='utf-8')
