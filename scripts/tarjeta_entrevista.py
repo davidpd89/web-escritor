@@ -12,8 +12,10 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-INK, PAPER, COPPER = '#171412', '#F4EFE7', '#A8664A'
-FUENTES = {'serif': ('georgia.ttf', 'DejaVuSerif.ttf'), 'cursiva': ('georgiai.ttf', 'DejaVuSerif-Italic.ttf'),
+AZUL, CIELO, BLANCO = '#1d4f96', '#E3F1F6', '#FFFFFF'
+SECCION = 'La voz del libro'
+FUENTES = {'serif': (str(ROOT / 'assets/fonts/is-normal-400-latin.woff2'), 'georgia.ttf'),
+           'cursiva': (str(ROOT / 'assets/fonts/is-italic-400-latin.woff2'), 'georgiai.ttf'),
            'sans': ('segoeui.ttf', 'DejaVuSans.ttf')}
 
 
@@ -38,22 +40,25 @@ def lineas(dibujo: ImageDraw.ImageDraw, texto: str, letra: ImageFont.FreeTypeFon
 
 
 def tarjeta(item: dict, foto: Image.Image) -> Image.Image:
-    lienzo = Image.new('RGB', (1200, 630), PAPER)
-    lienzo.paste(ImageOps.fit(foto.convert('RGB'), (460, 630)), (740, 0))
+    lienzo = Image.new('RGB', (1200, 630), AZUL)
+    lienzo.paste(ImageOps.fit(foto.convert('RGB'), (480, 630), centering=(.5, .35)), (720, 0))
     d = ImageDraw.Draw(lienzo)
-    d.rectangle((724, 0, 740, 630), fill=COPPER)                      # la solapa
-    d.text((60, 52), 'LA OTRA SOLAPA', font=fuente('sans', 34), fill=COPPER)
-    y = 130
-    for cuerpo in (58, 50, 42):                                       # la frase manda; se encoge si no cabe
-        letra = fuente('cursiva', cuerpo)
-        partes = lineas(d, f'«{item["frase"]}»', letra, 620)
-        if len(partes) <= 4:
-            break
-    for parte in partes[:5]:
-        d.text((60, y), parte, font=letra, fill=INK)
-        y += int(cuerpo * 1.3)
-    d.text((60, 470), item['nombre'], font=fuente('serif', 46), fill=INK)
-    d.text((60, 530), item['profesion'] + ' · davidportodiaz.com', font=fuente('sans', 26), fill=INK)
+    d.rectangle((700, 0, 720, 630), fill=CIELO)
+    seccion = fuente('serif', 92)
+    d.text((60, 46), SECCION, font=seccion, fill=BLANCO)
+    d.line((60, 180, 640, 180), fill=CIELO, width=2)
+    d.ellipse((634, 174, 646, 186), fill=CIELO)
+    d.text((60, 210), ' '.join('ENTREVISTA'), font=fuente('sans', 24), fill=CIELO)
+    cuerpo = 108
+    while cuerpo > 52 and d.textlength(item['nombre'], font=fuente('serif', cuerpo)) > 600:
+        cuerpo -= 4
+    d.text((60, 256), item['nombre'], font=fuente('serif', cuerpo), fill=BLANCO)
+    letra = fuente('cursiva', 40)
+    y = 410
+    for parte in lineas(d, f'«{item["frase"]}»', letra, 590)[:3]:
+        d.text((60, y), parte, font=letra, fill=CIELO)
+        y += 48
+    d.text((60, 570), 'davidportodiaz.com', font=fuente('sans', 24), fill=BLANCO)
     return lienzo
 
 

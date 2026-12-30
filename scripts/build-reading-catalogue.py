@@ -9203,7 +9203,8 @@ def menu_libros(data, books, launches, en_pantalla):
                                    grupo('Categorías', [['Todas las categorías', CATEGORIES_BASE], *([[SAGAS_NOMBRE, SAGAS_BASE]] if amazon_sagas(data) else []), *([t['nombre'], t['link']] for t in tipos)]),
                                    grupo('Kindle, audio y pantalla', formatos)],
              AUTHORS_BASE: [grupo('De los libros', [['Autores', AUTHORS_BASE], *([nombre(k)['muchos'], nombre(k)['base']] for k in oficios_libro.OFICIOS if gente[k]),
-                                                  *([['Premios literarios', premios_libros.BASE]] if premios(data)['paginas'] else [])]),
+                                                  *([['Premios literarios', premios_libros.BASE]] if premios(data)['paginas'] else []),
+                                                  ['Entrevistas', entrevistas.BASE]]),
                             grupo('De sus películas y series', [[nombre(k)['muchos'], nombre(k)['base']] for k in oficios_libro.PANTALLA if gente[k]])]}
     return json.dumps({k: [g for g in v if g['enlaces']] for k, v in menus.items()}, ensure_ascii=False, separators=(',', ':')) + '\n'
 
@@ -9854,21 +9855,21 @@ def render_interviews_page(data, template, items):
         cards.append(f'<li class="catalogue-card" data-groups="{esc(i["oficio"])}" data-dates="{i["fecha"]}"><a class="catalogue-card__cover" href="{ficha}">'
                      f'{cover}</a><div>{body}</div></li>')
     listado = (f'<h2 class="sr-only">Todas las entrevistas</h2><ul class="catalogue-grid">{"".join(cards)}</ul>' if cards else
-               '<h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub" data-family="recomendaciones">'
-            '<header class="catalogue-heading"><p class="eyebrow">' + entrevistas.SECCION + '</p><h1>Entrevistas</h1>' + oficios_enlaces(data, 'entrevistas') + '</header>'
-            '<h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
-            '<p class="catalogue-intro">Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
-            'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
-            '<p class="catalogue-intro"><a href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a> con el asunto «Entrevista» y cuéntame '
-            'tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p>'
+               '<div class="solapa-primeras"><h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p></div>')
+    main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub solapa" data-family="recomendaciones">'
+            + entrevistas.cabecera_seccion('h1') + '<div class="solapa-tabs">' + oficios_enlaces(data, 'entrevistas') + '</div>'
+            '<div class="solapa-invita"><div><h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
+            '<p>Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
+            'para que más personas puedan encontrarte y conocer tu trabajo.</p></div>'
+            '<div class="solapa-invita__accion"><a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a>'
+            '<p>Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p></div></div>'
             + listado + f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
             '<p><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></main>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Entrevistas', 'description': description,
          'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}},
         _breadcrumb_schema(crumbs)]}
-    return render_detail_page(template, main, canonical, title, description, schema, None)
+    return render_detail_page(template, main, canonical, title, description, schema, None).replace('</head>', entrevistas.CSS + '\n</head>', 1)
 
 
 def render_interview_page(template, item):

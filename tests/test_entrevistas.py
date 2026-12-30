@@ -48,6 +48,8 @@ class Entrevistas(unittest.TestCase):
         self.assertIn('data-email-reveal data-email-subject="Entrevista"', html)
         self.assertNotIn('davidportodiaz@gmail.com', html.split('<main')[1].split('</main>')[0])
         self.assertIn('aria-current="page">Entrevistas</a>', html)
+        self.assertEqual(html.count('<h1'), 1)
+        self.assertIn(entrevistas.SECCION, html)
         self.assertNotIn('{{', html.split('<main')[1].split('</main>')[0])
 
     def test_tarjeta_escapada(self):
@@ -74,6 +76,15 @@ class Entrevistas(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(entrevistas.InterviewError):
                 entrevistas.load(self.raiz(tmp, libro_enlace='https://www.amazon.es/dp/8408163356'))
+
+    def test_entrevistas_en_el_desplegable_de_autores(self):
+        with mock.patch.object(builder, 'oficios', return_value={}), mock.patch.object(builder, 'gente_pantalla', return_value={}), \
+                mock.patch.object(builder, 'premios', return_value={'paginas': []}), mock.patch.object(builder, 'amazon_categories', return_value=[]), \
+                mock.patch.object(builder, 'amazon_sagas', return_value=[]), mock.patch.object(builder, 'format_page_books', return_value=[]), \
+                mock.patch.object(builder, 'accent_slugs', return_value=[]), \
+                mock.patch.object(builder.oficios_libro, 'OFICIOS', {}), mock.patch.object(builder.oficios_libro, 'PANTALLA', {}):
+            menu = json.loads(builder.menu_libros({}, [], [], False))
+        self.assertIn(['Entrevistas', entrevistas.BASE], menu[builder.AUTHORS_BASE][0]['enlaces'])
 
 
 if __name__ == '__main__':

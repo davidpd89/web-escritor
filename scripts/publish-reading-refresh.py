@@ -40,7 +40,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
 def allowed_path(path):
     return path in EXACT or bool(re.fullmatch(
         r'(?:data/reading-catalogue/(?:meta|libro-categorias|libros/[0-9]{2})\.json|'
-        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos|en-pantalla|traductores|ilustradores|narradores|actores|directores|musicos|premios|proximos-lanzamientos|audiolibros)/(?:[a-z0-9-]+/)?index\.html|'
+        r'recomendaciones/(?:libros|autores|editoriales|sagas|parecidos|en-pantalla|traductores|ilustradores|narradores|actores|directores|musicos|premios|proximos-lanzamientos|audiolibros|entrevistas)/(?:[a-z0-9-]+/)?index\.html|'
         r'recomendaciones/(?:autores/|editoriales/|(?:autores|editoriales)/[a-z0-9-]+/)?pagina/[0-9]+/index\.html|'
         r'recomendaciones/categorias/(?:[a-z0-9-]+/){0,2}index\.html|'
         r'recomendaciones/llms/[a-z0-9-]+\.txt|'

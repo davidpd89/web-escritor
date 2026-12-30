@@ -1,4 +1,4 @@
-# Entrevistas («La otra solapa»)
+# Entrevistas («La voz del libro»)
 
 Un fichero `<slug>.json` por persona; `ejemplo.json` enseña todos los campos. El recorrido y las preguntas: `docs/entrevistas-proceso.md`.
 
