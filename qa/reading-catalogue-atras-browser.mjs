@@ -63,7 +63,7 @@ try {
       assert.deepEqual(await estado(page), estados[i], `«Adelante» repone ${pasos[i - 1][0]}`);
     }
     // Empezar con un espacio no gasta el paso: lo que se escribe después se deshace igual.
-    await page.goto(BASE + '/recomendaciones/#gen=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
+    await page.goto(BASE + '/recomendaciones/#genero=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
     const antesEspacio = await estado(page);
     await page.locator('[data-filter="q"]').click(); await page.keyboard.type(' '); await reposo(page);
     await page.keyboard.type('casa', {delay: 60}); await reposo(page);
@@ -71,10 +71,12 @@ try {
     await page.goBack(); await reposo(page);
     assert.deepEqual(await estado(page), antesEspacio, '«Atrás» deshace lo escrito tras un espacio');
     // «Atrás» con letras aún sin filtrar (ráfaga de tecleo): se queda en la página a la que vuelve y no crea otro paso.
-    await page.goto(BASE + '/recomendaciones/#gen=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
+    await page.goto(BASE + '/recomendaciones/#genero=terror', {waitUntil: 'load'}); await page.reload(); await listo(page);
     const antesRafaga = await estado(page);
     await page.evaluate(() => { const s = document.querySelector('[data-filter="orden"]'); s.value = [...s.options].find(o => !o.selected && !o.disabled && !/^precio_/.test(o.value)).value; s.dispatchEvent(new Event('input', {bubbles: true})); });
     await reposo(page);
+    const ordenada = await estado(page);
+    assert.ok(antesRafaga.marcadas.includes('genero=terror') && ordenada.url !== antesRafaga.url, 'la prueba parte de un filtro que existe');
     await page.evaluate(() => {
       const q = document.querySelector('[data-filter="q"]');
       for (const letras of ['c', 'ca', 'cas']) { q.value = letras; q.dispatchEvent(new Event('input', {bubbles: true})); }
@@ -82,7 +84,7 @@ try {
     });
     await page.waitForTimeout(500); await reposo(page);
     const trasRafaga = await estado(page);
-    assert.ok([antesRafaga.url, antesRafaga.url + '&orden=' + trasRafaga.campos.find(c => c.startsWith('orden=')).slice(6)].includes(trasRafaga.url), `«Atrás» durante el tecleo no vuelve a filtrar solo: ${trasRafaga.url}`);
+    assert.ok([antesRafaga.url, ordenada.url].includes(trasRafaga.url), `«Atrás» durante el tecleo no vuelve a filtrar solo: ${trasRafaga.url}`);
     assert.ok(trasRafaga.campos.includes('q='), '«Atrás» durante el tecleo descarta lo que no se había filtrado');
     // Una fecha con el foco puesto también se deshace.
     const antesFecha = await estado(page);
