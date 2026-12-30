@@ -90,6 +90,10 @@ class PageFichaCompleta(unittest.TestCase):
         self.assertIn('bio_tarjeta', autor)
         self.assertIn('bio_editorial', autor)
 
+    def test_las_siglas_de_la_orden_no_son_parte_del_nombre(self):
+        f = market.ficha_personas({'firma': [{'nombre': 'Ana Autora', 'rol': '(Autor)'}, {'nombre': 'Luis de Granada ((O P ))', 'rol': '(Colaborador)'}]})
+        self.assertEqual(f['otros_papeles'], [{'nombre': 'Luis de Granada', 'papel': 'Colaborador'}])
+
     def test_bio_editorial_no_se_reparte_entre_dos_autores(self):
         datos = dict(EXTRACTO, firma=[{'nombre': 'Uno Autor', 'rol': '(Autor)', 'id': 'B000000001'},
                                       {'nombre': 'Dos Autora', 'rol': '(Autor)', 'id': 'B000000002'}], autores_tarjeta=[])

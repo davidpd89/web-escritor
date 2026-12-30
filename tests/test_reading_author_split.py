@@ -17,6 +17,33 @@ from reading_intake_core import AUTORES_UNIFICADOS, HOMONIMOS, author_index, can
 class AuthorVariantsTest(unittest.TestCase):
     """Una persona, una firma: la clase de fallo es «la misma persona con dos grafías», no un nombre concreto."""
 
+    def test_firmas_rotas_de_la_fuente(self) -> None:
+        casos = {
+            'Oscar (adapt. María Forero) Wilde': ['Oscar Wilde'],
+            'Jane Austen (Adaptación de Ariadna Hernández)': ['Jane Austen'],
+            'Andres Serrano (S.I.)': ['Andrés Serrano'],
+            'Charles-Louis Richard ((O P ))': ['Charles-Louis Richard'],
+            'Juan Donoso Cortés (Marqués de Valdega': ['Juan Donoso Cortés'],
+            'Abbé)': [],
+            '68': [],
+            'Epicuro y otros': ['Epicuro'],
+            'Karina & Marina Karina & Marina': ['Karina & Marina'],
+            'Collodi, Carlo (Seud. de Lorenzini': ['Carlo Collodi'],
+            '(INBAL), Instituto Nacional de Bellas Artes y Literatura':
+                ['Instituto Nacional de Bellas Artes y Literatura (INBAL)'],
+            'Rod Reis Vita Ayala Tini Howard Jan Duursema Francesco Mobili':
+                ['Rod Reis', 'Vita Ayala', 'Tini Howard', 'Jan Duursema', 'Francesco Mobili'],
+        }
+        for firma, esperado in casos.items():
+            with self.subTest(firma=firma):
+                self.assertEqual(split_authors([firma]), esperado)
+                self.assertEqual(split_authors(esperado), esperado)
+
+    def test_los_seudonimos_y_las_cifras_con_nombre_se_quedan(self) -> None:
+        for firma in ('Héctor García (Kirai)', '72 Kilos', 'Taizan 5', 'Yi Yi', 'Imprenta Real (Madrid)'):
+            with self.subTest(firma=firma):
+                self.assertEqual(split_authors([firma]), [firma])
+
     def test_surname_first_becomes_given_name_first(self):
         for raw, expected in (("Adlard, Charlie", "Charlie Adlard"), ("Byers, Richard Lee", "Richard Lee Byers"),
                               ("Salvatore, R. A.", "R. A. Salvatore"), ("García-García , David", "David García-García"),
@@ -102,7 +129,7 @@ class AuthorVariantsTest(unittest.TestCase):
     def test_conjuncion_e_ante_i(self):
         """26/12: cuatro libros firmados «Sonia Calaza Lopez E Ixusko Ordeñana Gez» tenían una sola autora inventada."""
         self.assertEqual(split_authors(["Sonia Calaza López e Ixusko Ordeñana Gez"]),
-                         ["Sonia Calaza López", "Ixusko Ordeñana Gez"])
+                         ["Sonia Calaza López", "Ixusko Ordeñana Gezuraga"])
         self.assertEqual(len(split_authors(["Sonia Calaza Lopez E Ixusko Ordeñana Gez"])), 2)
         for uno in ("Anne E Hill", "Elizabeth E James", "Débora Bós e Silva", "Catarina Sarmento e Castro",
                     "Guillermo E Cervantes Delgado"):
@@ -533,6 +560,23 @@ class AuthorSplitTest(unittest.TestCase):
                                 {"id": "b", "autores": ["A", "B"], "descripcion_breve": "X, de A/B."}]}
         module.rename_in_descriptions(catalogue, [("a", ["Lim Lina"], ["Lina Lim"]), ("b", ["A/B"], ["A", "B"])])
         self.assertEqual([b["descripcion_breve"] for b in catalogue["libros"]], ["Unholy Blood 01, de Lina Lim.", "X, de A/B."])
+
+    def test_quien_adapta_y_el_seudonimo_declarado_no_forman_parte_del_nombre(self):
+        self.assertEqual(split_authors(['J. F. Cooper', 'adapt. María Forero']), ['J. F. Cooper', 'María Forero'])
+        self.assertEqual(split_authors(['Leonie (Pseudónimo) Swann']), ['Leonie Swann'])
+        self.assertEqual(split_authors(['Oscar (adapt. María Forero) Wilde']), ['Oscar Wilde'])
+
+    def test_la_descripcion_cita_a_los_autores_del_libro(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("normalize_authors_firma", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        fin = ". Edición de Uno en castellano, en tapa blanda. Consta de 9 páginas."
+        libros = [{"id": "a", "titulo": "Mr. Hyde", "autores": ["Varios autores"], "descripcion_breve": "Mr. Hyde, de Vvaa Vvaa" + fin},
+                  {"id": "b", "titulo": "B", "autores": ["H. P. Lovecraft"], "descripcion_breve": "B, de H. P. Lovecraft" + fin},
+                  {"id": "c", "titulo": "C", "autores": [], "descripcion_breve": "C, de Nadie" + fin}]
+        self.assertEqual(module.firma_de_la_descripcion({"libros": libros}), ["a"])
+        self.assertEqual([b["descripcion_breve"][:-len(fin)] for b in libros], ["Mr. Hyde, de Varios autores", "B, de H. P. Lovecraft", "C, de Nadie"])
 
     def test_la_descripcion_pierde_la_firma_que_sobraba(self):
         import importlib.util

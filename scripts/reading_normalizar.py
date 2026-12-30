@@ -401,6 +401,32 @@ def normalizar_voz(book):
     return sum(book.pop(campo, None) is not None for campo in ('narradores', 'duracion_audiolibro_min'))
 
 
+ASIN_EN_URL = re.compile(r'/dp/([A-Z0-9]{10})')
+
+
+def compartir_voz(libros):
+    """La grabación es la misma en todas las ediciones que la enlazan: su voz y su duración valen para todas. 30/12/2026:
+    520 audiolibros enlazados desde varias ediciones solo decían quién los narra en alguna. Se rellena lo que falta si
+    las demás están de acuerdo; con dos versiones distintas no se elige ninguna. Idempotente."""
+    grabaciones = {}
+    for b in libros:
+        codigos = {c for o in b.get('formatos_compra') or [] if isinstance(o, dict) and o.get('formato') == 'audiolibro'
+                   for c in ASIN_EN_URL.findall(str(o.get('url') or ''))}
+        if len(codigos) == 1:
+            grabaciones.setdefault(codigos.pop(), []).append(b)
+    cambios = 0
+    for ediciones in grabaciones.values():
+        for campo in ('narradores', 'duracion_audiolibro_min'):
+            dichos = [b[campo] for b in ediciones if b.get(campo)]
+            if not dichos or any(d != dichos[0] for d in dichos):
+                continue
+            for b in ediciones:
+                if not b.get(campo):
+                    b[campo] = list(dichos[0]) if isinstance(dichos[0], list) else dichos[0]
+                    cambios += 1
+    return cambios
+
+
 FUNCIONES = (normalizar_autores, normalizar_personas, normalizar_titulo, normalizar_isbn, normalizar_fechas, normalizar_urls,
              normalizar_sinopsis, normalizar_paginas, normalizar_editorial, normalizar_textos_de_ficha, normalizar_voz,
              normalizar_persona_que_es_el_sello)
@@ -516,4 +542,5 @@ def reparar_sustitucion(libros):
 
 def normalizar(libros):
     """Normaliza cada libro; devuelve el número de campos reescritos."""
-    return sum(f(b) for b in libros if isinstance(b, dict) for f in FUNCIONES) + reparar_sustitucion(libros)
+    libros = [b for b in libros if isinstance(b, dict)]
+    return sum(f(b) for b in libros for f in FUNCIONES) + reparar_sustitucion(libros) + compartir_voz(libros)
