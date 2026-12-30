@@ -198,6 +198,19 @@ class VozSinAudiolibro(unittest.TestCase):
         libro = {**voz, 'formatos_compra': [{'formato': 'audiolibro', 'url': 'https://www.amazon.es/dp/B0GXC55332'}]}
         self.assertEqual(n.normalizar_voz(libro), 0)
 
+    def test_la_misma_grabacion_dice_su_voz_en_todas_las_ediciones(self):
+        def edicion(asin, **voz):
+            return {**voz, 'formatos_compra': [{'formato': 'audiolibro', 'url': f'https://www.amazon.es/dp/{asin}?tag=x'}]}
+        con, sin = edicion('B0GXC55332', narradores=['Alicia Valadés'], duracion_audiolibro_min=541), edicion('B0GXC55332')
+        una, otra, muda = (edicion('B0HJDYCYRQ', narradores=['Genes Alonso']), edicion('B0HJDYCYRQ', narradores=['Lluis Roda']),
+                           edicion('B0HJDYCYRQ'))
+        libros = [con, sin, una, otra, muda]
+        self.assertEqual(n.compartir_voz(libros), 2)
+        self.assertEqual((sin['narradores'], sin['duracion_audiolibro_min']), (['Alicia Valadés'], 541))
+        self.assertIsNot(sin['narradores'], con['narradores'])
+        self.assertNotIn('narradores', muda)  # dos versiones: no se elige
+        self.assertEqual(n.compartir_voz(libros), 0)
+
 
 class SelloComoPersona(unittest.TestCase):
     """30/12: Amazon firma tres clásicos de Trama Literaria con «Trama Literaria (Traductor)»; salía una ficha de
