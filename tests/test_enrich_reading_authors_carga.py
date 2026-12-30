@@ -294,6 +294,34 @@ class Pasada(unittest.TestCase):
             enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
         self.assertEqual(self.leer('reading-authors-wikidata.json')['nueva']['qid'], 'Q7')
 
+    def revalidar(self, found):
+        """Vuelve a mirar a «nueva», casada con Q7 en la ficha y en el informe; devuelve (ficha, fila del informe)."""
+        autores, informe = self.leer('reading-authors.json'), self.leer('reading-authors-wikidata.json')
+        next(a for a in autores['autores'] if a['slug'] == 'nueva')['wikidata'] = 'Q7'
+        informe['nueva'] = {'qid': 'Q7', 'motivo': 'escritor', 'ids': []}
+        (self.root / 'data/reading-authors.json').write_text(json.dumps(autores), encoding='utf-8')
+        (self.root / 'data/reading-authors-wikidata.json').write_text(json.dumps(informe), encoding='utf-8')
+        with patch.object(enrich, 'search', return_value=[]), patch.object(enrich, 'entities', return_value=found):
+            enrich.run(self.root, only={'nueva'}, photos=False, today=HOY, log=lambda m: None)
+        ficha = next(a for a in self.leer('reading-authors.json')['autores'] if a['slug'] == 'nueva')
+        return ficha, self.leer('reading-authors-wikidata.json')['nueva']
+
+    def test_lo_verificado_no_se_pierde_porque_la_eleccion_dude(self):
+        """30/12: Andreas Fels, Marco Itri y SAGAR perdieron el respaldo del informe con el QID aún en la ficha."""
+        sin_oficio = human('Q7', 'Eva Nueva')
+        del sin_oficio['claims']['P106']
+        for caso, found in {'ambiguo': {'Q7': human('Q7', 'Eva Nueva'), 'Q8': human('Q8', 'Eva Nueva')},
+                            'sin oficio': {'Q7': sin_oficio}}.items():
+            with self.subTest(caso):
+                ficha, fila = self.revalidar(found)
+                self.assertEqual((ficha['wikidata'], fila['qid'], fila['motivo']), ('Q7', 'Q7', 'escritor'))
+
+    def test_un_qid_borrado_en_wikidata_se_suelta_de_la_ficha_y_del_informe(self):
+        """30/12: Q116917169 (Gianni Palitta) ya no existe y la ficha seguía enlazándolo."""
+        ficha, fila = self.revalidar({'Q7': {'id': 'Q7', 'missing': ''}})
+        self.assertNotIn('wikidata', ficha)
+        self.assertEqual((fila['qid'], fila['descartados']), (None, ['Q7']))
+
     def test_nothing_pending_writes_nothing(self):
         antes = (self.root / 'data/reading-authors.json').read_bytes()
         with patch.object(enrich, 'search') as search:

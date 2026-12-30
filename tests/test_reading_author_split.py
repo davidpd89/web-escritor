@@ -72,10 +72,13 @@ class AuthorVariantsTest(unittest.TestCase):
     def test_la_ficha_con_wikidata_decide_el_orden(self):
         """Carga 52389319657 (29/12): «William James» pasaba a «James William» porque «James» abre más firmas."""
         others = [[f"James Apellido{chr(65 + i)}"] for i in range(9)]
-        sigs = others + [["William James"], ["James William"]]
-        fichas = ["William James", "James William"]
-        self.assertEqual(unify_spellings(sigs, records=fichas), {"William James": "James William"})
-        self.assertEqual(unify_spellings(sigs, records=fichas, known=["William James"]),
+        sigs = others + [["Walter James"], ["James Walter"]]
+        fichas = ["Walter James", "James Walter"]
+        self.assertEqual(unify_spellings(sigs, records=fichas), {"Walter James": "James Walter"})
+        self.assertEqual(unify_spellings(sigs, records=fichas, known=["Walter James"]),
+                         {"James Walter": "Walter James"})
+        # Lo decidido en AUTORES_UNIFICADOS manda sobre la frecuencia (30/12: «Kintto Lucas» volvía a «Lucas Kintto»).
+        self.assertEqual(unify_spellings(others + [["William James"], ["James William"]], known=["James William"]),
                          {"James William": "William James"})
         # Una ficha escrita a mano manda; un cambio de orden que no es rotación, nombres repetidos y entidades no se tocan.
         self.assertEqual(unify_spellings(others + [["Banfi Cristina"], ["Cristina Banfi"]], pinned=["Banfi Cristina"]),
@@ -432,6 +435,35 @@ class AuthorSplitTest(unittest.TestCase):
             self.assertEqual(module.read(textos / "nueva-2.json")["intro"], "nueva-2")
             self.assertFalse((textos / "sola.json").exists())
             self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {})
+
+    def test_la_comprobacion_de_wikidata_pasa_a_quien_hereda_el_identificador(self):
+        """30/12: 9 fichas enlazaban un Wikidata comprobado solo en la ficha retirada (sameAs en rojo)."""
+        import importlib.util
+        import tempfile
+        spec = importlib.util.spec_from_file_location("normalize_authors_respaldo", ROOT / "scripts/normalize-reading-authors.py")
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        url = module.AUTHOR_URL.format
+        with tempfile.TemporaryDirectory() as tmp:
+            informe = Path(tmp) / "data/reading-authors-wikidata.json"
+            informe.parent.mkdir(parents=True)
+            module.write(Path(tmp) / "data/reading-author-retirements.json", {"retiradas": [
+                {"url": url(v), "sustituidaPor": [url(h)]} for v, h in (("vieja", "nueva"), ("ajena", "soltada"))]})
+            fila = {"motivo": "escritor", "fecha": "2026-12-01", "ids": ["viaf"]}
+            module.write(informe, {"vieja": {"qid": "Q1", **fila, "fotos": 3}, "h-g-wells": {"qid": "Q2", **fila},
+                                   "ajena": {"qid": "Q3", **fila}, "soltada": {"qid": None, "descartados": ["Q3"]},
+                                   "masashi-kishimoto": {"qid": "Q4", **fila}})
+            autores = {"autores": [{"nombre": n, "slug": s, "wikidata": q} for n, s, q in (
+                ("Nueva", "nueva", "Q1"), ("H. G. Wells", "h-g-wells", "Q2"),
+                ("Herbert George Wells", "herbert-george-wells", "Q2"), ("Soltada", "soltada", "Q3"),
+                ("Masashi Kishimoto", "masashi-kishimoto", "Q4"), ("Kishimoto", "kishimoto", "Q4"))]}
+            self.assertEqual(module.trasladar_respaldo(autores, Path(tmp)),
+                             {"nueva": "vieja", "herbert-george-wells": "h-g-wells"})
+            final = module.read(informe)
+            self.assertEqual(final["nueva"], {"qid": "Q1", **fila}, "las marcas de búsqueda no se copian")
+            self.assertEqual(final["soltada"]["qid"], None)
+            self.assertNotIn("kishimoto", final, "el mismo identificador en otro nombre no se da por bueno")
+            self.assertEqual(module.trasladar_respaldo(autores, Path(tmp)), {}, "la segunda vez no hay nada que pasar")
 
     def test_una_ficha_que_vuelve_deja_de_ser_baja(self):
         import importlib.util
