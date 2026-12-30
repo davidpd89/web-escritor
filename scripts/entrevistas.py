@@ -108,7 +108,7 @@ def cuerpo(item, url, canales):
              f'{_parrafos(item.get("sobre_el_libro", ""))}{comprar}</div></div>')
     trozo = item.get('trozo') or {}
     cita = f'<blockquote>{escape(trozo["cita"])}</blockquote>' if trozo.get('cita') else ''
-    favorito = cita + _parrafos(trozo['texto']) if trozo.get('texto') else ''
+    favorito = cita + _parrafos(trozo.get('texto', ''))
     rapidas = ''.join(f'<div><dt>{escape(q["p"])}</dt><dd>{escape(q["r"])}</dd></div>' for q in item.get('rapidas', []))
     lectores = ''.join(f'<div><h3>{t}</h3>{_parrafos(item[k])}</div>' for k, t in (('lectores', 'Se lo daría a…'), ('se_parece', 'Si te gustó…'),
                        ('empezar', 'Por dónde empezar')) if item.get(k))
