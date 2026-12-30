@@ -70,6 +70,17 @@ assert.equal(titulos("qwerty zzz").length, 0);
 const autores = titulos("thriller").map(b => b.autores[0]);
 assert.equal(new Set(autores).size, autores.length, `autores repetidos: ${autores}`);
 
+// Novedades: lo publicado va delante; lo que aún no ha salido no se llama novedad y dice su fecha (#1947).
+const base = indice.libros.find(b => b.categorias.includes("fantasia"));
+const conFechas = { ...indice, libros: [
+  { ...base, id: "futuro", titulo: "Aún no", autores: ["Autora Una"], fecha: "2027-01-10" },
+  { ...base, id: "salido", titulo: "Ya está", autores: ["Autora Dos"], fecha: "2026-12-01" },
+] };
+const nov = buscar(conFechas, "novedades de fantasía", { hoy: new Date("2026-12-30"), limite: 5 }).resultados;
+assert.deepEqual(nov.map(r => r.libro.titulo), ["Ya está", "Aún no"]);
+assert.ok(nov[0].razones.includes("novedad"));
+assert.ok(!nov[1].razones.includes("novedad") && nov[1].razones.includes("en preventa, sale el 10/01/2027"));
+
 // Respuesta formateada.
 const txt = formatear(buscar(indice, "neil gaiman", { hoy }), "neil gaiman");
 assert.match(txt, /\*\*1\. Coraline\*\*/);
