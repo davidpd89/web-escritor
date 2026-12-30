@@ -1955,7 +1955,8 @@ def ficha_personas(data):
     papeles=[re.sub(r'[(),]','',c['rol']).strip() if isinstance(c.get('rol'),str) else '' for c in firma]
     patron=PAPEL_AUTOR if any(not p or PAPEL_AUTOR.match(p) for p in papeles) else PAPEL_SI_NO_HAY_AUTOR
     for c,papel in zip(firma,papeles):
-        nombre=c['nombre'].strip()
+        # Las siglas de la orden entre dobles paréntesis («Luis de Granada ((O P ))») no son parte del nombre.
+        nombre=c['nombre'].split('((')[0].strip() or c['nombre'].strip()
         if not papel or patron.match(papel):
             autores.append({'nombre':nombre,**({'id':c['id']} if isinstance(c.get('id'),str) and re.fullmatch(r'[A-Z0-9]{10}',c['id']) else {})})
             if re.search(r'\bilustra',papel,re.I) and nombre not in ilustradores:

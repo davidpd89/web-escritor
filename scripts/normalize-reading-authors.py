@@ -390,6 +390,23 @@ def rename_in_descriptions(catalogue, changed):
         book['descripcion_breve'] = text
 
 
+FIN_FIRMA = re.compile(r'\. (?=Edición de |Consta de |La editorial |Publicación editorial)')
+
+
+def firma_de_la_descripcion(catalogue):
+    """La descripción breve («Título, de Firma. Edición de…») dice los mismos autores que el libro. Se generaba con la
+    firma de la tienda y se quedaba con ella («de Vvaa Vvaa», «de Laura Fernandez»): 704 libros el 30/12/2026."""
+    cambiados = []
+    for book in catalogue['libros']:
+        text, inicio = book.get('descripcion_breve') or '', f"{book.get('titulo')}, de "
+        fin = FIN_FIRMA.search(text, len(inicio)) if text.startswith(inicio) and book.get('autores') else None
+        firma = ', '.join(book.get('autores') or [])
+        if fin and text[len(inicio):fin.start()] != firma:
+            book['descripcion_breve'] = inicio + firma + text[fin.start():]
+            cambiados.append(book['id'])
+    return cambiados
+
+
 def corregir_grafia_de_fichas(catalogue, authors):
     """Renombra la ficha mal escrita («Lope De Vega») y la firma de sus libros, sin cambiar su dirección. La firma del
     libro sigue siempre a la ficha (`canonical_authors`), así que corregir solo el libro no servía: 24 obras de Lope
@@ -458,9 +475,14 @@ def normalizar():
             write_if_changed(auth_path, authors)
             return 0
     if not changed and not renombradas:
+        if descritos := firma_de_la_descripcion(catalogue):
+            catalogue_store.save(cat_path, catalogue)
+            print(f'Descripciones con la firma del libro: {len(descritos)}')
+            return 0
         print('Nada que normalizar')
         return 0
     rename_in_descriptions(catalogue, changed)
+    firma_de_la_descripcion(catalogue)
     used = {name for book in catalogue['libros'] for name in book['autores']}
     # Solo se retiran las fichas que este cambio deja sin libros; una huérfana por otra causa (libros en cuarentena)
     # no se toca: su ficha vuelve a servir cuando el libro se libera.

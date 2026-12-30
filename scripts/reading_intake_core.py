@@ -139,7 +139,7 @@ _LIFE_YEARS = re.compile(r"\s*\(?\b\d{3,4}\s*-\s*\d{3,4}\b\)?\s*")
 _HANDLE = re.compile(r"\s*\(?@[\w.]+\)?")
 # Rol editorial pegado al nombre: «(Ed.) José Rico Pavés», «Ana Gil (coord.)», «trad. Luis Paz». No es parte del nombre.
 _ROLE = re.compile(r"\s*[\(\[]\s*(?:eds?|ed\.?\s*lit|coords?|dirs?|comps?|trads?|ilustr?|il|pr[oó]l|sel|ed\.\s*a\s*cargo\s*de)\.?\s*[\)\]]\s*"
-                   r"|^\s*(?:eds?|coords?|dirs?|comps?|trads?|ilustr?)\.\s+"
+                   r"|^\s*(?:eds?|coords?|dirs?|comps?|trads?|ilustr?|adapt)\.\s+"
                    r"|,?\s+\(?(?:editor|editora|coordinador|coordinadora|traductor|traductora|ilustrador|ilustradora)\)?\s*$"
                    # 22/12: «Adaptación de Sara Torrico», «Ilustraciones de…», «Prólogo de…»: el crédito escrito con palabras
                    # creaba una ficha de autor «adaptacion-de-sara-torrico» (QA Copilot H-2, 3 fichas).
@@ -147,12 +147,30 @@ _ROLE = re.compile(r"\s*[\(\[]\s*(?:eds?|ed\.?\s*lit|coords?|dirs?|comps?|trads?
                    r"|pr[oó]logo|ep[ií]logo|selecci[oó]n|edici[oó]n|introducci[oó]n|notas|coordinaci[oó]n|direcci[oó]n"
                    r"|compilaci[oó]n|textos?|gui[oó]n|dibujos?)\s+(?:de|por|a\s+cargo\s+de)\s+", re.I)
 _PAREN = re.compile(r"^(?P<name>[^()]+?)\s*\((?P<alias>[^()]+)\)$")
+# Lo que la fuente mete entre paréntesis y no es un seudónimo, esté al final o en medio del nombre (30/12, 40 firmas
+# publicadas): quien adapta («Oscar (adapt. María Forero) Wilde»), el papel, la nacionalidad, el grado, la colección o la
+# orden religiosa («Andrés Serrano (S.I.)», «Cornelius À Lapide ((S I ))»). Un seudónimo («Héctor García (Kirai)») se queda.
+_PAREN_AJENO = re.compile(
+    r"\s*\(\(?\s*(?:adap(?:t|taci[oó]n)?\b[^()]*|compiladora?|red\.|ed\.\s*asoc\.|p?seud[oó]nimo|y\s+otros|and\s+others"
+    r"|atribuid[oa]\s+a|argentin[oa]|italian[oa]|espa[nñ]ol[a]?|mexican[oa]|infantil|juvenil|rtl|abad|ph\.?\s?d\.?|m\.\s?d\."
+    r"|s\.?\s*[ij]\.?|o\.?\s*s\.?\s*b\.?|o\.?\s*f\.?\s*m\.?|o\.?\s*p\.?|o\.?\s*c\.?\s*d\.?|cc\s+rr\s+mm)\s*\)\)?\s*", re.I)
+_Y_OTROS = re.compile(r"\s+(?:&|and|y)\s+(?:others|otros\w?)\s*$", re.I)
+
+
+def _sin_parentesis_roto(name: str) -> str:
+    """El campo de la fuente se corta a media firma: «Juan Donoso Cortés (Marqués de Valdega» → «Juan Donoso Cortés»; el
+    trozo que solo cierra («Abbé)») no es nadie."""
+    while name.count(")") > name.count("("):
+        name = name.split(")", 1)[1].strip()
+    if name.count("(") > name.count(")"):
+        name = name[:name.rindex("(")].strip()
+    return name
 
 
 def _drop_role(name: str) -> str:
     """Quita el rol y el paréntesis que repite el nombre («Patri Psicóloga (Patri Psicóloga)»). Un seudónimo
     distinto entre paréntesis («Laura Álvarez (La pediatra Laura)») se conserva."""
-    name = _ROLE.sub(" ", name).strip()
+    name = _Y_OTROS.sub("", _PAREN_AJENO.sub(" ", _ROLE.sub(" ", name))).strip()
     match = _PAREN.match(name)
     if match and _fold(match["name"]) == _fold(match["alias"]):
         return match["name"].strip()
@@ -187,7 +205,7 @@ AUTORES_UNIFICADOS = {
     'Neal Shusterman': ('Shusterman',),
     'Baltasar Gracián': ('Baltasar Gracian y. Morales',),
     'Javier Bizarro': ('Francisco Javier Bizarro Benítez',),
-    'Carlo Collodi': ('Collodi',),
+    'Carlo Collodi': ('Collodi', 'Collodi, Carlo (Seud. de Lorenzini'),
     'Lena Valenti': ('Valenti',),
     'Raquel Rossis Alfonso': ('Rossis Alfo',),
     'Ibn Hazm de Córdoba': ('Abu Muhammad Alí Ibn Hazm',),
@@ -201,6 +219,44 @@ AUTORES_UNIFICADOS = {
     'Pedro Calderón de la Barca': ('Calderón de la Barca',),
     'Juan E. Piccoli': ('Juan E: Piccoli',),
     'Bonalletra Alcompàs': ('Bonalletra',),
+    # 30/12: firmas rotas que ninguna regla puede recomponer, comprobadas con el libro.
+    'Ixusko Ordeñana Gezuraga': ('Ixusko Ordeñana Gez', 'Ixusco Ordeñana Gezuraga'),
+    'Alexandre Dumas': ('Alexander Dumas',),
+    'Alexandre Dumas (hijo)': ('Alexandre (figlio) Dumas',),
+    'Leopoldo Alas «Clarín»': ('Leopoldo (Clarin) Alas',),
+    'Eric Cuaresma (Kalathras)': ('Eric (Kalathras) Cuaresma',),
+    'José Milla': ('Salomé (José Milla) Jil',),
+    'Fray Luis de Granada': ('Luis (De Granada)',),
+    'San Juan de Ávila': ('Saint John (of Avila)',),
+    'Sor María de Jesús de Ágreda': ('Sor) María de Jesús (de Agreda', 'Maria de Jesús Agreda'),
+    'Madame de Staël': ('Madame De) Staël (Anne-Louise-Germaine',),
+    'Guillaume-Thomas Raynal': ('Raynal (guillaume-Thomas-François, Abbé)', 'Raynal (Guillaume-Thomas-Franço Abbé)',
+                                'Raynal (guillaume-Thomas-François'),
+    'Louis-Antoine de Caraccioli': ('Louis Antoine De Caraccioli 1719',),
+    'Antoine-Henri Jomini': ('Antoine Henri Jomini (Barón de)',),
+    'Manuel A. Alonso': ('Manuel a (Manuel Antonio) 1 Alonso',),
+    'Alonso Vázquez': ('Alonso Vazquez (Capitan)',),
+    'Andrés Serrano': ('Andres Serrano (S.I.)',),
+    'José Blanch': ('Jose&#769. Blanch',),
+    'David Miguel Herrera': ('1 David Miguel Herrera',),
+    'Iryna Zubkova': ('Iryna Zubkova. ir_zu',),
+    'Michael T. Flynn': ('LTG. (Ret) Michael T. Flynn',),
+    'George Pérez': ('George Perez',),
+    'Boone Cutler': ('SGT (Ret) Boone Cutler',),
+    'Papa León XIV': ('Robert F. Prevost (Papa León XIV)',),
+    'Papa Francisco': ('Santo Padre Francisco',),
+    'Papa Clemente XIV': ('Clemente XIV (Papa)',),
+    'Bernardo de Claraval': ('Bernardo (Santo)',),
+    'San Buenaventura': ('Buenaventura (Santo)',),
+    'San Francisco Javier': ('Francisco Javier (Santo)',),
+    'San Ignacio de Loyola': ('Santo Ignacio de Loyola', 'Ignacio de Loyola'),
+    'Santo Tomás de Aquino': ('Tomás de Aquino (Santo)', 'Tomás de Aquino'),
+    'Erasmo de Róterdam': ('Desiderius Erasmus (Erasmo de Róterdam)', 'Erasmo de Rotterdam', 'Desiderius Erasmus'),
+    'Reina-Valera 1960': ('RVR 1960- Reina Valera 1960', 'Reina Valera Revisada 1960'),
+    'Santillana': ('Santillana 2023',),
+    'Don Juan Manuel': ('Don Juan Manuel Edebé (obra colectiva)',),
+    'Varios autores': ('Autores 15 miradas a la migración',),
+    'Instituto Nacional de Bellas Artes y Literatura (INBAL)': ('(INBAL), Instituto Nacional de Bellas Artes y Literatura',),
     # 30/12: nombre y apellido cambiados de sitio, sin tilde o con tratamiento en la fuente.
     'William James': ('James William',),
     'Kintto Lucas': ('Lucas Kintto',),
@@ -380,6 +436,22 @@ def persona_unica(name: str) -> str:
     return _AUTOR_UNIFICADO.get(_fold(name), name)
 
 
+# Varias personas que la fuente vuelca en una sola firma sin nada que las separe. Los créditos son los de cada cómic.
+FIRMAS_PEGADAS = {_fold(firma): personas for firma, personas in {
+    'Al Feldstein Johnny Craig Jack Kamen Jack Davis Graham Ingels':
+        ('Al Feldstein', 'Johnny Craig', 'Jack Kamen', 'Jack Davis', 'Graham Ingels'),
+    'Chris Claremont Chaykin Bill Kunkel Dave Wenzel Jeff Aclin Ally Ralph Macchio':
+        ('Chris Claremont', 'Howard Chaykin', 'Bill Kunkel', 'Dave Wenzel', 'Jeff Aclin', 'Ralph Macchio'),
+    'Rod Reis Vita Ayala Tini Howard Jan Duursema Francesco Mobili':
+        ('Rod Reis', 'Vita Ayala', 'Tini Howard', 'Jan Duursema', 'Francesco Mobili'),
+    'Roger Stern Keith Giffen George Perez Kerry Gammill Jerry Ordway Curt Swan Dan Jurgens':
+        ('Roger Stern', 'Keith Giffen', 'George Pérez', 'Kerry Gammill', 'Jerry Ordway', 'Curt Swan', 'Dan Jurgens'),
+    'Cedenilla Carrasco, Miguel ÁngelYCedenilla Carrasco, Fernando':
+        ('Miguel Ángel Cedenilla Carrasco', 'Fernando Cedenilla Carrasco'),
+    'The witcher 2: Hijas del zorro': ('Paul Tobin', 'Joe Querio'),
+}.items()}
+
+
 def _drop_concatenated(name: str) -> str:
     """«Hyūga Natsu Hyuganatsu» → «Hyūga Natsu»: la fuente repite el nombre pegado al final."""
     words = name.split(" ")
@@ -413,12 +485,13 @@ def _surname_first(name: str) -> str:
 
 def _drop_repeated(name: str) -> str:
     """«Vvaa Vvaa», «Anonimo Anonimo»: la fuente escribe dos veces seguidas una firma colectiva. Se queda una.
-    Solo colectivas: «Asato Asato» o «Yi Yi» son seudónimos reales que se escriben repetidos."""
+    «Asato Asato» o «Yi Yi» son seudónimos reales que se escriben repetidos y no se tocan."""
     words = name.split(" ")
     half = len(words) // 2
     if len(words) % 2 == 0 and half and _fold(" ".join(words[:half])) == _fold(" ".join(words[half:])):
         once = " ".join(words[:half])
-        if _collective(once) != once:
+        # Tres palabras o más escritas dos veces enteras («Karina & Marina Karina & Marina») ya no son un seudónimo.
+        if _collective(once) != once or half >= 3:
             return once
     return name
 
@@ -472,6 +545,9 @@ HOMONIMOS = {
     # 30/12: el jurista de Almodóvar del Río. En el de la toxina la firma sobra: es solo de Manuel Antonio Rubio Sánchez.
     'isbn-9788411315661': {'Antonio Manuel': 'Antonio Manuel Rodríguez Ramos'},
     'isbn-9788491494171': {'Antonio Manuel': None},
+    # 30/12: la fuente partió a una persona por la «y» de su apellido, Plácido Jove y Hevia, vizconde de Campo Grande.
+    'isbn-9781021274403': {'Plácido de Jove': 'Plácido Jove y Hevia', 'Hevia': None},
+    'isbn-9789464992793': {'VA': 'Varios autores'},
 }
 
 
@@ -486,13 +562,21 @@ def split_authors(names) -> list[str]:
     varios autores en una cadena («A / B», «A y B», «A, B»), añaden usuarios de redes
     («Úrsula Perona @ursulaperonapsicologa») o repiten el nombre pegado. Idempotente."""
     out: list[str] = []
+    enteras = []
     for raw in names or []:
-        for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", str(raw))))):
-            for pair in _split_pair(clean_title(_drop_role(piece)), r"\s+(?:y|&|and|[eE](?=\s+[HhIiÍí]))\s+"):
+        enteras += FIRMAS_PEGADAS.get(_fold(str(raw)), (persona_unica(str(raw)),))
+    for raw in enteras:
+        if raw in AUTORES_UNIFICADOS:  # Ya es el nombre definitivo: «Bellas Artes y Literatura» no son dos autores.
+            if _fold(raw) not in {_fold(n) for n in out}:
+                out.append(raw)
+            continue
+        for piece in _AUTHOR_SEPARATOR.split(_drop_role(_LIFE_YEARS.sub(" ", _HANDLE.sub("", raw)))):
+            for pair in _split_pair(clean_title(_sin_parentesis_roto(_drop_role(piece))), r"\s+(?:y|&|and|[eE](?=\s+[HhIiÍí]))\s+"):
                 for part in _split_pair(pair, r"\s*,\s+"):
                     name = persona_unica(_collective(
                         _drop_repeated(_surname_first(_drop_concatenated(clean_author(part.strip(" ,;/")))))))
-                    if name and _fold(name) not in {_fold(n) for n in out}:
+                    # Una firma de solo cifras («68») es un resto del número de páginas o de tomo, no una persona.
+                    if name and not name.isdecimal() and _fold(name) not in {_fold(n) for n in out}:
                         out.append(name)
     return out
 
