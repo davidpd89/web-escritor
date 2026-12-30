@@ -188,6 +188,13 @@ class Formatos(unittest.TestCase):
         rutas['x'] = [('novela-y-literatura', 'romantica-y-erotica', '')]
         self.assertEqual(len(cc.audiolibros([libro], HOY, lambda b: '', asin_from_url, rutas)), 1)
 
+    def test_un_comic_no_sale_como_audiolibro(self):
+        libro = {**self.audio(1), 'id': 'x'}
+        rutas = {'x': [('comic-y-manga', '', 'no-ficcion')]}
+        self.assertEqual(cc.audiolibros([libro], HOY, lambda b: '', asin_from_url, rutas), [])
+        rutas['x'].insert(0, ('estudio-y-trabajo', 'economia-y-empresa', ''))
+        self.assertEqual(len(cc.audiolibros([libro], HOY, lambda b: '', asin_from_url, rutas)), 1)
+
     def test_texto_del_audiolibro(self):
         texto = cc.texto_audiolibro(self.seleccion([self.audio(1)])[0], tg.euros, tg.shorten)
         self.assertIn('#publicidad', texto)

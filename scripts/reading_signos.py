@@ -28,9 +28,11 @@ ESPACIO_COMO_A = (
 )
 
 # Dos frases pegadas. Con tres minúsculas delante y dos detrás quedan fuera siglas, iniciales y versiones («S.A.»,
-# «J.R.R.», «v2.Beta»); direcciones web y nombres de dominio («Booking.Com») se saltan enteros.
+# «J.R.R.», «v2.Beta»); direcciones web y nombres de dominio («Booking.Com») se saltan enteros. Tras el fin de frase basta
+# una palabra corta entera («Madrid.De noche», «los otros.A lo largo»): 1.202 en el catálogo el 30/12.
 PALABRA = re.compile(r'\S+')
-PEGADAS = re.compile(f'(?:(?<=[{_MINUSCULA}]{{3}})|(?<=[{_MINUSCULA}][»”]))([.!?…:;,])(?=[¡¿«“]?[{_MAYUSCULA}][{_MINUSCULA}]{{2}})')
+PEGADAS = re.compile(f'(?:(?<=[{_MINUSCULA}]{{3}})|(?<=[{_MINUSCULA}][»”]))([.!?…:;,])(?=[¡¿«“]?[{_MAYUSCULA}][{_MINUSCULA}]{{2}})'
+                     f'|(?<=[{_MINUSCULA}]{{3}})([.!?…])(?=[¡¿«“]?[{_MAYUSCULA}][{_MINUSCULA}]?(?!\\S))')
 DIRECCION = re.compile(r'https?:|www\.|[@/#_]|\.(?:com|org|net|es|cat|info|exe)\b', re.I)
 
 
@@ -69,7 +71,7 @@ def tildes_sueltas(texto):
 
 def _separar(m):
     palabra = m.group()
-    return palabra if DIRECCION.search(palabra) else PEGADAS.sub(r'\1 ', palabra)
+    return palabra if DIRECCION.search(palabra) else PEGADAS.sub(r'\g<0> ', palabra)
 
 
 def frases_pegadas(texto):

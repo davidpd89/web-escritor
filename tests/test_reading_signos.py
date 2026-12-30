@@ -12,6 +12,7 @@ ROTOS = {
     'Tyler O\x92Neil': 'Tyler O’Neil',
     'oscuras cavernas\x8a un mundo': 'oscuras cavernas… un mundo',
     'los minerales.Los metales': 'los minerales. Los metales',
+    'éxito de Madrid.De noche, lo que otros no ven.A lo largo': 'éxito de Madrid. De noche, lo que otros no ven. A lo largo',
     'su vida?¿Quieres descubrirlo': 'su vida? ¿Quieres descubrirlo',
     'vuelva a empezar».Todo sigue': 'vuelva a empezar». Todo sigue',
     'enáTambién esto pasaráádesatará': 'en También esto pasará desatará',

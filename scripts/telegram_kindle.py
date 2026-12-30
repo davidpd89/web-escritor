@@ -37,6 +37,7 @@ from miles_es import miles  # noqa: E402
 from pruebas_amazon import KINDLE_UNLIMITED_TRIAL  # noqa: E402
 from portada_provisional import en_la_web  # noqa: E402
 from reading_amazon_market import asin_from_url, digital_title_matches, edge_extract, euros_cents, fetch_amazon_page  # noqa: E402
+from reading_signos import reparar_signos  # noqa: E402
 from reading_telegram import MONTHS  # noqa: E402
 
 REPO = 'davidpd89/web-escritor'
@@ -81,7 +82,7 @@ def ficha(asin, leer=amazon_plano.fetch):
         return 'no es un Kindle'
     if (x.get('detalles') or {}).get('Idioma') != 'Español':
         return 'no está en español'
-    sinopsis = re.sub(r'\s+', ' ', x.get('descripcion') or '').strip()
+    sinopsis = reparar_signos(re.sub(r'\s+', ' ', x.get('descripcion') or '').strip())
     if ADULTOS.search(' '.join([*x['migas'], x['titulo'], sinopsis])):
         return 'solo para adultos'
     nota = re.match(r'(\d)[,.](\d)', x.get('valoracion') or '')
