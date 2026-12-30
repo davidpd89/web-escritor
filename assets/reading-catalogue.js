@@ -933,7 +933,8 @@ const readingOffers = (() => {
   // El mismo tamaño que pinta el servidor: con 24 fijo, al hidratar la página se recortaba (48 a 24) mientras se bajaba.
   const pageSize = Number(root.dataset.cataloguePageSize) || Math.max(24, cards.length);
   let offersIndex = new Map(), ratingsIndex = new Map(), ranksIndex = new Map();
-  const stamp = s => typeof s === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(s) ? Date.parse(s) : NaN;
+  // Cada fecha distinta se lee una vez (30/12): 38.000 entradas comparten unas 60, y se releían todas en cada refresco.
+  const stamp = (seen => s => { let n = seen.get(s); if (n === undefined) seen.set(s, n = typeof s === 'string' && /T.*(?:Z|[+-]\d\d:\d\d)$/.test(s) ? Date.parse(s) : NaN); return n; })(new Map());
   const fresh = (e, hours) => { const start = stamp(e.actualizado_en), end = stamp(e.caduca_en), now = Date.now(); return Number.isFinite(start) && Number.isFinite(end) && start <= now && end > now && end > start && end - start <= hours * 3600000 && now - start <= hours * 3600000; };
   const safeURL = (raw, hosts, path) => { try { const u = new URL(raw); return u.protocol === 'https:' && !u.username && !u.password && !u.port && hosts.includes(u.hostname) && path.test(u.pathname) ? u : null; } catch { return null; } };
   // Lo fijo de una oferta o una valoración (enlace, moneda, formato, números) se mira una vez por objeto
