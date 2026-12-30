@@ -1,30 +1,31 @@
 {
   "id": "isbn-9788437606637",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La tensión entre responsabilidad individual y fatalidad atraerá a lectores de tragedias con interés por la psicología moral. La dimensión humana de los personajes culpables invita a examinar sus contradicciones y el sufrimiento que acompaña a sus propias acciones.",
+      "texto": "La relación entre la culpa y la libertad de decidir interesa especialmente a los lectores de tragedias psicológicas. William Shakespeare presenta personajes capaces de provocar el mal y sufrir por sus propias acciones, con lady Macbeth como figura de especial complejidad moral.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las antiguas crónicas y el posible interés de Jacobo I por la genealogía de los Estuardo y la brujería forman parte del contexto de composición. Sobre ese trasfondo, la obra desarrolla una reflexión acerca de la voluntad humana y su responsabilidad ante el mal cometido.",
+      "modulo": "encaje_documentado",
+      "texto": "Las antiguas crónicas proporcionan parte del material histórico utilizado para construir esta tragedia, cuya composición se sitúa en 1606. Los fenómenos de brujería y las cuestiones genealógicas relacionadas con la familia Estuardo aportan contexto a su dimensión política y sobrenatural.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Otelo examina igualmente las consecuencias destructivas de las pasiones, aunque concede especial importancia a los celos, el orgullo y la venganza. Macbeth orienta su conflicto hacia la relación entre la culpabilidad, las decisiones personales y la posibilidad de un destino inevitable.",
+      "texto": "Hamlet comparte la exploración de la incertidumbre que rodea las decisiones humanas, con especial protagonismo de la duda. Otelo examina también las consecuencias destructivas de las pasiones, aunque concentra su conflicto en los celos, el orgullo y la incomprensión amorosa.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467055221",
         "isbn-9788467058772"
       ]
     }
@@ -32,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b0b875b4cb66bf06",
+  "fuente_hash": "034ee710b831a230",
   "origen": "chatgpt-web"
 }

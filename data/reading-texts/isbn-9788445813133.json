@@ -4,17 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La anatomía de la cabeza y el cuello ocupa este primer tomo del tratado de Rouvière y Delmas para estudiantes de medicina. La exposición combina descripciones estructurales, relaciones topográficas y funciones corporales. Las imágenes radiológicas y de resonancia magnética ayudan a relacionar la teoría con la anatomía clínica.",
+      "texto": "Sirve a estudiantes que necesitan la cabeza y el cuello descritos con detalle en el Tomo 1 de Rouvière. La exposición combina lo descriptivo, lo topográfico y lo funcional en 712 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las estructuras de la cabeza y el cuello se estudian desde tres perspectivas: su descripción, su localización y su función. La revisión de Vincent Delmas incorpora terminología anatómica actualizada y conserva denominaciones tradicionales para facilitar la comprensión del lenguaje clínico. El apoyo visual incluye fotografías e imágenes médicas.",
+      "texto": "La cabeza y el cuello se explican con iconografía fotográfica, radiográfica y de resonancia magnética nuclear. Cada término nuevo lleva entre paréntesis el epónimo tradicional que usan los clínicos.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elsevier Netter. Flashcards de anatomía trabaja la memorización y la autoevaluación con tarjetas, frente a la descripción extensa de este tomo. Guía de Supervivencia en Urgencias de Pediatría es práctica y clínica, no un tratado de estructuras corporales.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788413823874",
+        "isbn-9788491105299"
       ]
     }
   ],
@@ -22,5 +34,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "afd68bebdce79d02",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

@@ -1,34 +1,41 @@
 {
   "id": "isbn-9788424926403",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Tragedia de 128 páginas para quienes buscan teatro clásico centrado en el choque entre obediencia civil, conciencia moral y autoridad. Sófocles enfrenta la prohibición de Creonte sobre Polinices con el enterramiento simbólico de Antígona, en una edición de Gredos apta para lectura filosófica y docente.",
+      "texto": "Tragedia breve de 128 páginas, dirigida a lectores interesados en el choque entre la obediencia al Estado y el deber familiar. Sófocles concentra el pulso dramático en un solo acto de desobediencia.",
       "evidencias": [
-        "numero_paginas",
-        "editorial",
         "autores",
         "sinopsis_editorial",
+        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Arranca con el edicto de Creonte que niega sepultura a Polinices y la decisión de Antígona de cubrir su cuerpo con tierra. El conflicto enfrenta la autoridad política de Tebas con un rito innegociable.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Edipo Rey comparte la dramaturgia de Sófocles y el trasfondo de Tebas, pero aquí el conflicto es frontal y político en el presente. Se aparta de Bella ciao por su forma de tragedia antigua centrada en un rito funerario.",
+      "texto": "Frente a Edipo Rey, ofrece una confrontación frontal entre dos voluntades públicas más que una pesquisa de identidad. Con Tragedias completas comparte el universo tebano, pero aísla la pieza para lectura directa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788424926397",
-        "isbn-9788410435292"
+        "isbn-9788437605074",
+        "isbn-9788424926397"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f6ddebab46f20e9",
+  "fuente_hash": "b545ed38824b2a27",
   "origen": "gemini-web"
 }

@@ -4,42 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuento de 40 páginas, indicado desde los 4 años para leer en voz alta en fechas señaladas con guiños a personajes clásicos. Allan Ahlberg y Janet Ahlberg firman en Destino Infantil & Juvenil, traducidos por Xavier Roca-Ferrer.",
+      "texto": "Desde los 4 años, los niños familiarizados con los personajes de los cuentos tradicionales disfrutarán de esta aventura navideña. El reparto de felicitaciones e invitaciones permite acercarse a las costumbres de la festividad mediante un oficio reconocible.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Álbum en tapa dura de 40 páginas, cómodo desde los 4 años por su extensión breve y su giro lúdico. Funciona como lectura estacional sin exigir atención sostenida.",
+      "texto": "El recorrido del cartero entre distintos destinatarios favorece una lectura compartida en la que los pequeños pueden anticipar nuevos encuentros. Sus 40 páginas y la encuadernación en tapa dura resultan adecuadas para las sesiones de lectura acompañada propias de la etapa preescolar.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retoma al repartidor de El cartero simpático con el mismo juego intertextual, pero concentra el trajín en la campaña navideña. Frente a ¡Qué risa de huesos!, rebaja el humor macabro a favor de la postal festiva.",
+      "texto": "El cartero simpático presenta el mismo oficio dentro de un universo habitado por figuras de los cuentos tradicionales. El cartero simpático en Navidad añade las particularidades del reparto durante las fiestas, con felicitaciones, regalos y desplazamientos bajo la nieve.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408231158",
-        "isbn-9788484643852"
+        "isbn-9788408231158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b6e66a5ce83fddc9",
-  "origen": "gemini-web"
+  "fuente_hash": "4d994cb94ab81590",
+  "origen": "chatgpt-web"
 }

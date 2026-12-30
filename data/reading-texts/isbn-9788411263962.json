@@ -1,40 +1,49 @@
 {
   "id": "isbn-9788411263962",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que abren la cuarta serie de los Episodios con un nuevo protagonista y sus memorias. José García Fajardo, hombre de provincias educado en Roma, asciende en el Madrid del Partido Moderado en 1848. Es simpático y de buen vivir, pero de dudosa reputación moral, aficionado al juego y a la diversión.",
+      "texto": "La primera novela de la cuarta serie conviene a los lectores galdosianos que entran en los Episodios por 1848. Benito Pérez Galdós presenta a José García Fajardo, provinciano educado en Roma que asciende en Madrid.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sus memorias muestran el impacto de las convulsiones europeas y de las ideas socialistas en la España de Isabel II. El juego y la diversión lo dejan en una situación económica insostenible que resuelve casándose.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Linkgua la ofrece en tapa dura como volumen 203 de su Narrativa, con 308 páginas. Es la primera novela de la cuarta serie y presenta las memorias de García Fajardo.",
+      "texto": "Linkgua Ediciones lo publica en tapa dura, con 308 páginas, dentro de su colección Narrativa. El número 203 lo sitúa junto a los demás volúmenes de la cuarta serie galdosiana.",
       "evidencias": [
         "edicion",
+        "editorial",
         "numero_paginas",
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Episodios nacionales IV: Narváez continúa la cuarta serie como su segunda novela. Las tormentas del 48 presenta antes a José García Fajardo, con su afición al juego, sus deudas y su matrimonio enriquecedor.",
+      "texto": "Episodios nacionales IV: Los duendes de la camarilla es la tercera novela de la misma cuarta serie. Episodios nacionales I: Gerona se va al segundo sitio de la ciudad en la primera serie.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411264518",
-        "isbn-9788411263818",
-        "isbn-9788411263894"
+        "isbn-9788411263894",
+        "isbn-9788411263412"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "21cc054c8ae2167c",
+  "fuente_hash": "85a29cb737c763ad",
   "origen": "meta-web"
 }

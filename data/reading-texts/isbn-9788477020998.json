@@ -4,32 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela de aventuras de 315 páginas para lectores que disfrutan de expediciones de armas y camaradería histórica. Arthur Conan Doyle sigue a tres compañeros bajo el mando de Sir Nigel Loring en tapa dura.",
+      "texto": "La compañía blanca interesa a lectores de aventuras históricas sobre caballería, amistad y campañas militares. Alleyne Edricson abandona la abadía de Beaulieu y se une a Juan de Hordle y Samkin Aylward. Los tres ingresan en una compañía dirigida por Sir Nigel Loring para combatir en tierras españolas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La salida de Alleyne Edricson del monasterio inicia una aventura que lo enfrenta por primera vez al mundo exterior. Juan de Hordle aporta fuerza y picardía, mientras Samkin Aylward cuenta con experiencia como arquero. Su incorporación a las tropas de Sir Nigel Loring permite desarrollar una historia de compañerismo y conflictos armados.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con El mundo perdido el gusto por la expedición de grupo bajo la firma de Arthur Conan Doyle, pero cambia la selva remota por la campaña militar medieval. Frente a Las aventuras de Sherlock Holmes, sustituye la deducción urbana por la marcha de compañía.",
+      "texto": "El mundo perdido y La compañía blanca pertenecen a la narrativa de aventuras de Arthur Conan Doyle, aunque sus escenarios son distintos. La compañía blanca sigue a tres compañeros que se incorporan a una expedición militar bajo el mando de Sir Nigel Loring. Su conflicto se desarrolla alrededor de la caballería, las armas y las relaciones entre los protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788497946179",
-        "isbn-9788467722215",
-        "isbn-9788439734024"
+        "isbn-9788497946179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e1b4da29b000eb5",
-  "origen": "gemini-web"
+  "fuente_hash": "3a3597b8898cd789",
+  "origen": "copilot-web"
 }

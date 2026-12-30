@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 4 años, Patito Feo se recomienda a niños que empiezan a leer y disfrutan participando en cuentos ilustrados. La historia tradicional se presenta con letras preparadas para los primeros lectores y pictogramas que acompañan la narración. Las imágenes permiten intervenir en el cuento mientras se practica el reconocimiento de palabras.",
+      "texto": "Desde los 4 años, primeros lectores participan en El patito feo con letra adaptada y pictogramas simpáticos. Las bellas ilustraciones ayudan a los más jóvenes a seguir la historia y disfrutarla.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, sus 32 páginas en tapa dura o tapa blanda presentan el cuento con pictogramas. Esa extensión breve encaja con participar en la historia del patito sin leer aún textos largos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los tres cerditos comparte con Patito Feo el uso de letras accesibles, ilustraciones y pictogramas para introducir a los niños en los cuentos tradicionales. Animales también trabaja el aprendizaje temprano, pero utiliza formas tridimensionales en lugar de una narración. La diferencia está entre seguir una historia y reconocer elementos mediante sus formas.",
+      "texto": "Susaeta - Los tres cerditos usa la misma letra adaptada e ilustraciones con pictogramas para otro cuento preferido. Cuentos para soñar invita a soñar sin esperar a dormir, sin pictogramas anunciados.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467750300"
+        "isbn-9791370345808"
       ]
     }
   ],
-  "descartados": [
-    "edad_y_formato: formato: «tapa dura ofrece» deduce del título o del formato, o atribuye opiniones o lecturas sin fuente: di solo lo que documentan las evidencias, o deja el módulo vacío",
-    "faltan módulos: edad_y_formato"
-  ],
+  "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bff44904b13478a7",
-  "origen": "copilot-web"
+  "fuente_hash": "b904d138bc355b8c",
+  "origen": "meta-web"
 }

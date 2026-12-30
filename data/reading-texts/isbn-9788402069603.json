@@ -4,31 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de poesía latinoamericana que buscan a Pablo Neruda en un volumen breve. La edición de Bruguera de 1980 reúne 154 páginas en tapa blanda. Su cubierta lleva el diseño de Neslé Soulé.",
+      "texto": "Otro Neruda distinto de Veinte Poemas de Amor interesa a quien ya conoce su canción desesperada. Esta Residencia en la tierra de Bruguera, de 1980, suma 154 páginas en tapa dura o blanda.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El ejemplar descrito muestra algunas marcas de uso y el papel ligeramente tostado por los años. Es una lectura de poesía en antología, según su clasificación, y no una novela al uso. Su extensión contenida permite leerlo en pocas sesiones.",
+      "texto": "Su ejemplar documentado trae la cubierta diseñada por Neslé Soulé, marcas de uso y papel ligeramente tostado. Frente a los veinte poemas de amor de su catálogo afín, este volumen cambia de título y de etapa lectora.",
       "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Veinte Poemas de Amor y una Cancion Desesperada concentra a Neruda en sus poemas de amor más conocidos. Residencia en la tierra ofrece otro Neruda, en la edición de Bruguera de 1980 con su papel tostado.",
+      "texto": "Veinte Poemas de Amor y una Cancion Desesperada concentra su lectura en los poemas de amor de Neruda. Residencia en la tierra ofrece otro volumen suyo, en la edición de Bruguera de 1980.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "editorial"
+        "editorial",
+        "fecha_publicacion"
       ],
       "enlaces": [
         "isbn-9788441404717",
@@ -39,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "333bf502c0c1f887",
+  "fuente_hash": "1dcddca5050b86ae",
   "origen": "meta-web"
 }

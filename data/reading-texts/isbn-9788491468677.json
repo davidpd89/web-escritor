@@ -4,41 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El tercer tomo de Psycho Pass se recomienda desde los 14 años a lectores de misterio criminal ambientado en un futuro tecnológico. Akane y Kôgami investigan un asesinato relacionado con otro caso traumático. La retirada de Kôgami de la investigación oficial introduce un conflicto entre las órdenes recibidas y la búsqueda personal de respuestas.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El asesinato de una alumna de la academia Ôsô está recomendado para lectores desde los 14 años por su tratamiento criminal. La víctima aparece convertida en una muñeca, una imagen que puede resultar perturbadora. El caso también remite a la muerte anterior de un compañero de Kôgami.",
+      "texto": "Quien lea manga seinen desde los 14 años sigue a Akane y Kôgami en un thriller futurista. El cadáver convertido en muñeca resulta ser una alumna de la academia Ôsô.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El inicio indicado en los 14 años se acompaña de 240 páginas con un cadáver transformado en muñeca. El parecido con el caso del espécimen, donde Kôgami perdió a un camarada, lo aparta de la investigación oficial.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La identificación del cadáver de una estudiante establece una conexión con un crimen anterior. Ese parecido provoca que Kôgami sea apartado de las pesquisas oficiales por su implicación personal. La investigación continúa mediante las actuaciones de Akane y Kôgami, que intentan esclarecer el caso fuera de las restricciones iniciales.",
+      "texto": "Relegado del caso, Kôgami continúa investigando por su cuenta junto a Akane. Ambos se acercan lentamente a la verdad sobre la alumna de la academia Ôsô y su vínculo con el espécimen.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psycho Pass nº 05 continúa el thriller futurista mediante una persecución de Makishima y una amenaza relacionada con el sistema Sibyl. El tercer tomo se concentra en un asesinato y en sus consecuencias para Kôgami. Ambos combinan investigación policial, conflictos personales y peligros asociados al entorno tecnológico.",
+      "texto": "Psycho Pass nº 05/06 reparte a los detectives tras Makishima entre una torre y un sótano. Psycho Pass nº 03/06 se concentra antes en identificar a la alumna convertida en muñeca.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788491735403"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f5ceafbadb8fa7bf",
-  "origen": "copilot-web"
+  "fuente_hash": "bc6905ef150ca48a",
+  "origen": "meta-web"
 }

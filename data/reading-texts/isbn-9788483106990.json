@@ -1,25 +1,31 @@
 {
   "id": "isbn-9788483106990",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El guion de Recuerdos interesa a lectores que estudian la creación cinematográfica y las crisis de los artistas. Woody Allen examina las expectativas que pesan sobre un director conocido por sus comedias cuando intenta realizar una obra seria. La historia incorpora productores, periodistas, críticos y espectadores al conflicto creativo.",
+      "texto": "La crisis creativa de un cineasta famoso interesa a lectores de guiones cinematográficos y estudios sobre Woody Allen. Recuerdos examina las presiones que recibe un director cuando intenta cambiar el tipo de películas que realiza. El humor se dirige también contra productores, críticos, periodistas y espectadores.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Recuerdos examina las dificultades de un cineasta conocido por sus comedias cuando decide realizar una película seria. Woody Allen convierte las expectativas del público, las opiniones de los críticos y las presiones de la industria cinematográfica en situaciones de su propio guion. La influencia de Ocho y medio, de Federico Fellini, refuerza su reflexión sobre el proceso creativo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Interiores también examina conflictos existenciales mediante el cine, pero toma como referencia visual a Ingmar Bergman. Recuerdos se acerca a Federico Fellini y concentra su reflexión en las dificultades de crear bajo la presión de la fama. Annie Hall comparte el interés por las contradicciones personales, aunque las desarrolla principalmente mediante relaciones sentimentales.",
+      "texto": "Interiores también muestra la influencia de Ingmar Bergman sobre Woody Allen, mientras Recuerdos toma como referencia Ocho y medio de Federico Fellini. Ambas obras permiten observar cómo el director dialoga con otros cineastas. Recuerdos añade una reflexión sobre la fama, las expectativas del público y las dificultades de cambiar de registro artístico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788483108369",
-        "isbn-9788483106204",
         "isbn-9788472235977"
       ]
     }
@@ -27,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7c3e389b55fec02d",
+  "fuente_hash": "dfe8f827755e725f",
   "origen": "copilot-web"
 }

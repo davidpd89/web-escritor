@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El clásico de Mary Shelley interesa a lectores jóvenes y adultos que disfrutan del terror con implicaciones morales. Las ilustraciones de MinaLima y los siete elementos interactivos añaden una dimensión visual y manipulativa a la experiencia de lectura.",
+      "texto": "A partir de 12 años, es una entrada exigente al terror gótico de Mary Shelley con diseño de MinaLima. La traducción de Gabriela Damián Miravete acompaña el choque entre Victor Frankenstein y su criatura.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
+        "traduccion",
         "otros_papeles"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación a partir de los 12 años debe considerarse junto con el contenido macabro de la novela. La creación de un ser mediante restos humanos, su rechazo y el desarrollo de una venganza pueden resultar perturbadores para lectores especialmente sensibles.",
+      "texto": "Conviene tener en cuenta el rechazo, la venganza y el origen anatómico del ser cosido con restos de morgue y mataderos. El aparato visual suaviza la puerta de entrada, pero el dilema moral sigue siendo duro.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,22 +22,22 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El abandono de la criatura por Victor Frankenstein convierte un experimento científico en un conflicto de responsabilidad moral. La necesidad de afecto del ser creado permite examinar las consecuencias de la crueldad y la relación entre la ambición humana y la posibilidad del perdón.",
+      "texto": "Más que un susto rápido, plantea la culpa de quien crea y abandona, con siete piezas interactivas y 412 páginas. El peso del volumen pide lectura pausada para atender a las ilustraciones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frankenstein, en su versión de novela gráfica, comparte la premisa de un científico que consigue crear vida. La edición ilustrada por MinaLima presenta ese mismo conflicto mediante una narración de 412 páginas que incorpora ilustraciones originales y siete elementos interactivos.",
+      "texto": "Frente a Frankenstein (Novela gráfica), esta edición conserva la novela completa y añade elementos interactivos de taller. Con Cuentos góticos comparte el imaginario sombrío de Shelley, pero sostiene un único arco de persecución.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "otros_papeles",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466785365",
+        "isbn-9788477020721",
         "isbn-9788410043985",
         "isbn-9788418260179",
         "isbn-9788483088203"
@@ -45,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b34ebb99079cc5d6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "71242f189d6e4230",
+  "origen": "gemini-web"
 }

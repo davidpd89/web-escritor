@@ -1,13 +1,26 @@
 {
   "id": "isbn-9788427237407",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 4 a 8 años, para primeros lectores que ganan soltura con letra mayúscula y rima. Julio Verne y Shia Green condensan la apuesta de Fogg en 48 páginas con vocabulario sencillo, ilustraciones a todo color y actividades finales dentro de Aprende a leer con Julio Verne.",
+      "texto": "De 4 a 8 años, acerca La vuelta al mundo en 80 días a quienes empiezan a leer. Fogg emprende su apuesta acompañado de dos buenos amigos y algún enemigo en una lectura con letra mayúscula, vocabulario sencillo y frases rimadas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "como_se_utiliza",
+      "texto": "Funciona como apoyo de lectura guiada gracias a las mayúsculas, el vocabulario sencillo y las frases rimadas. Al final reúne actividades y escenas a todo color para que el niño gane confianza con el texto.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 48 páginas en tapa blanda se ajustan a la franja de 4 a 8 años sin cansar. La serie Aprende a leer con Julio Verne facilita el salto inicial antes de pasar a versiones más largas.",
+      "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "saga_amazon",
@@ -15,38 +28,22 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Entre 4 y 8 años, con peligros suavizados por el tono de cuento y el humor. Los enemigos del trayecto funcionan como obstáculos de aventura sin crudeza dramática.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El reto de completar la vuelta en ochenta días sirve de andamio para practicar vocabulario sencillo. Combina viñetas a todo color con estrofas breves que sostienen la lectura guiada.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se diferencia de Viaje al centro de la tierra por cambiar el enigma subterráneo por una carrera cronometrada y por su registro escolar. Frente a La Vuelta al Mundo en 80 Dias, prescinde del aula literaria para centrarse en la alfabetización inicial.",
+      "texto": "A diferencia de La vuelta al mundo en 80 días, orientada a lectores desde 7 años, esta entrega apuesta por la mayúscula y la rima inicial. Frente a Mi biblioteca Julio Verne, reúne un solo viaje breve en vez de un estuche con dos novelas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410983021",
-        "isbn-9788431662950",
-        "isbn-9788467722161"
+        "isbn-9788427256972",
+        "isbn-9788427299887",
+        "isbn-9788491424307"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b241f62613bacbed",
+  "fuente_hash": "04fe1efaf0a52349",
   "origen": "gemini-web"
 }

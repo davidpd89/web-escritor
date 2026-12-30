@@ -1,31 +1,38 @@
 {
   "id": "isbn-9788466331883",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiosos de Julio Cortázar escuchan su curso universitario de Berkeley en el otoño de 1980. Durante dos meses habló de su experiencia de escritor y de la génesis de sus obras, sin conferencias magistrales.",
+      "texto": "La transcripción de un curso universitario impartido por Cortázar interesa a escritores, estudiantes de literatura y lectores de su obra. Las conversaciones permiten conocer sus reflexiones sobre la construcción del cuento, los recursos expresivos y el origen de libros como Rayuela.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El análisis literario parte de la experiencia directa del escritor y de ejemplos procedentes de sus lecturas. Las intervenciones recorren las posibilidades de lo fantástico, la dimensión musical del lenguaje, el humor, la imaginación y las relaciones entre creación artística y realidad social.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Rayuela aparece aquí analizada por su propio autor, con su sentido y su proceso de escritura. El perseguidor se lee como obra cerrada, mientras estas clases transcriben trece horas de grabaciones.",
+      "texto": "La vuelta al día en ochenta mundos comparte la exploración de la creación literaria mediante materiales diversos, digresiones e invenciones. Clases de literatura adopta una estructura diferente: conserva el desarrollo oral de las conversaciones universitarias y las explicaciones del escritor sobre sus propios textos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791399205565",
-        "isbn-9788420437484"
+        "isbn-9788432321917"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d46e4894f215bc72",
-  "origen": "meta-web"
+  "fuente_hash": "683213cf4dfdd86c",
+  "origen": "chatgpt-web"
 }

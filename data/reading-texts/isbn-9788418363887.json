@@ -1,31 +1,28 @@
 {
   "id": "isbn-9788418363887",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El panorama de la novela negra interesa a lectores que quieren conocer sus autores, debates y distintas tradiciones. Pierre Lemaitre combina referencias literarias con películas y series para construir una visión personal del género criminal. El tono mezcla erudición, ironía y comentarios sobre sus polémicas internas.",
+      "texto": "La mirada de Pierre Lemaitre interesa a lectores que quieren conocer la novela negra más allá de sus argumentos. Su diccionario recorre libros, autores, rivalidades y debates del género desde una perspectiva personal, con humor y referencias tanto literarias como audiovisuales.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El diccionario de Lemaitre examina la ficción criminal como una tradición literaria con jerarquías, rivalidades y discusiones propias. Sus comentarios incorporan novelas, cine y televisión para mostrar distintas formas de representar la violencia y los conflictos sociales. La lectura funciona como un recorrido crítico y subjetivo por el género negro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La novela criminal aparece como una tradición literaria con sus propias jerarquías, disputas y cambios históricos. Pierre Lemaitre combina la reflexión sobre el género con sus preferencias personales e incorpora películas y series para examinar cómo estas historias representan los problemas de la sociedad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La gran serpiente permite pasar de la reflexión de Diccionario apasionado de la novela negra a una historia criminal del propio Lemaitre, caracterizada por el humor y la inmoralidad. Alex también pertenece a su narrativa policiaca, pero desarrolla un caso del comandante Camille Verhoeven, mientras el diccionario examina el género desde fuera de la ficción.",
+      "texto": "La gran serpiente permite pasar de las reflexiones de Pierre Lemaitre sobre el género a una de sus propias novelas criminales, marcada por el humor y la inmoralidad. Alex ofrece otra vertiente: la investigación policial dentro de la serie del comandante Camille Verhoeven, con una trama que se desarrolla por entregas.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418681240"
@@ -35,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1c1b21fbb8d371fc",
+  "fuente_hash": "d505078312fe9075",
   "origen": "copilot-web"
 }

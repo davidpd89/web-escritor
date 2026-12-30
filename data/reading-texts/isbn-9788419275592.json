@@ -1,31 +1,40 @@
 {
   "id": "isbn-9788419275592",
-  "familia": "infantil",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jugadores de Hogwarts Legacy a partir de 14 años encontrarán la guía oficial del videojuego. Kate Lewis y Paul Davies reúnen personajes, localizaciones, secretos y consejos para completar las misiones.",
+      "texto": "Jugadores a partir de 14 años que recorran el mundo abierto de Hogwarts Legacy y busquen mapas, misiones y consulta rápida. Kate Lewis y Paul Davies reúnen datos del quinto curso ambientado en el siglo XIX.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Localizaciones, personajes y un glosario del universo mágico se ordenan como apoyo práctico junto a un registro final de logros. La traducción de Alícia Astorza Ligero conserva el tono de manual de consulta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter. Manualidades mágicas propone a sus lectores proyectos creativos para canalizar la magia hasta su hogar. La guía oficial de Hogwarts Legacy, en cambio, ayuda a sus jugadores a completar sus misiones como estudiantes de quinto curso.",
+      "texto": "El mundo de the witcher profundiza en el trasfondo narrativo y los compañeros de juego, mientras aquí manda la resolución de misiones. Frente a Genshin Impact. Guía para jugadores, este volumen cuenta con respaldo oficial de la franquicia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467944471"
+        "isbn-9788408286066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6c889d9c1a4bb77b",
-  "origen": "meta-web"
+  "fuente_hash": "75b645e4e6c42c32",
+  "origen": "gemini-web"
 }

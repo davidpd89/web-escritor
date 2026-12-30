@@ -4,18 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 13 años, relato breve de 96 páginas con ilustraciones de Helena Pérez García para lectores juveniles que entran en la ficción histórica. José Luis Martín Nogales enmarca la aventura como un cuento oral.",
+      "texto": "Desde los 13 años, quienes disfrutan de relatos históricos protagonizados por niños encontrarán una historia de supervivencia. El viaje de Lucía durante la Segunda Guerra Mundial permite acercarse a las consecuencias humanas del conflicto mediante una narración de 96 páginas.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "otros_papeles",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 13 años, incorpora persecución, engaños y amenazas vinculadas a la Segunda Guerra Mundial. Mantiene un tono accesible gracias al marco de relato materno y al asombro de la protagonista.",
+      "texto": "La persecución de una niña durante la Segunda Guerra Mundial introduce situaciones de tensión en una lectura recomendada desde los 13 años. La soledad de Lucía, las amenazas que encuentra durante su viaje y el miedo a ser reconocida pueden inquietar a lectores sensibles.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -23,17 +22,18 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sigue el trayecto solitario de Lucía bajo el acoso de quienes la han reconocido mientras aguarda una señal en el crepúsculo. El conflicto combina la desconfianza hacia desconocidos con la búsqueda de refugio.",
+      "texto": "Una conversación entre una madre y su hija enmarca la historia del viaje de Lucía. La narración incorpora elementos de fantasía y asombro al peligro histórico, mientras la aparición de una estrella al anochecer funciona como señal de esperanza y protección.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La ladrona de libros comparte el telón de fondo bélico europeo y la mirada sobre una niña enfrentada a la intemperie. Cambia el aliento y la extensión: aquí prima una fábula concentrada en un trayecto, frente a un fresco novelístico de largo recorrido.",
+      "texto": "La ladrona de libros comparte la perspectiva infantil sobre los acontecimientos de la Segunda Guerra Mundial. Aquella novela acompaña a una niña alemana desde su adopción, mientras Verás caer una estrella concentra el peligro y la incertidumbre en un viaje solitario.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788499088075"
@@ -43,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32211c914e34296d",
-  "origen": "gemini-web"
+  "fuente_hash": "8e21b434c0383c1c",
+  "origen": "chatgpt-web"
 }

@@ -4,17 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sátira periodística de Evelyn Waugh interesa a lectores de humor sobre medios de comunicación y poder. Un error de apellidos lleva a Lord Copper a enviar al corresponsal equivocado a una guerra civil africana. La novela utiliza ese malentendido para examinar la confusión informativa y las prácticas de la prensa.",
+      "texto": "Funciona para lectores de sátira periodística afilada: Evelyn Waugh arma un enredo de apellidos que manda a un reportero improbable a cubrir una guerra civil. La traducción de Enrique Murillo conserva el ritmo seco de su humor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Lord Copper confía en su capacidad para seleccionar periodistas, pero una confusión administrativa desencadena una misión absurda. El enviado debe cubrir un conflicto africano para el que resulta especialmente inadecuado. La narración convierte los errores de la prensa y la fabricación de información en situaciones cómicas.",
+      "texto": "Propone una comedia de equivocaciones sobre redacciones y despachos internacionales, centrada en el orgullo de Lord Copper por su olfato. El conflicto nace de la confusión informativa en una república africana más que del rigor bélico.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Con Los seres queridos comparte el humor corrosivo del autor en el catálogo de Anagrama, pero cambia el duelo funerario por la corresponsalía de guerra. Frente a El libro de los motes, articula la burla mediante una trama de enredos y despachos.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788433928559",
+        "isbn-9788467080292"
       ]
     }
   ],
@@ -22,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "2dd39c69d29558b0",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

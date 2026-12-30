@@ -1,18 +1,28 @@
 {
   "id": "isbn-9788480208833",
-  "familia": "infantil",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para alumnos de violín que hayan completado los niveles iniciales de Stradivari, este tercer libro amplía las posibilidades técnicas en primera y tercera posición. El repertorio combina música de diferentes estilos con ejercicios de arco, armónicos, dobles cuerdas y acordes, de modo que el progreso técnico se aplica a piezas completas.",
+      "texto": "Resulta útil para los alumnos y los profesores de violín en el grado elemental que trabajan la primera y la tercera posición. Joan Alfaras reúne en este volumen 21 piezas originales junto con las escalas, los arpegios y los estudios del método.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen de 40 páginas reúne 21 composiciones de nivel elemental, dos estudios y el Concertino nº 3 en re menor. Incluye un CD con acompañamientos para las piezas y permite utilizar un libro de piano complementario. La secuencia de ejercicios incorpora nuevas digitaciones y cambios de posición.",
+      "texto": "Este tercer volumen de Editorial de Música Boileau organiza los digitados según los métodos anglosajones y se presenta en tapa blanda de 40 páginas. Incluye un CD de acompañamiento y remite al libro de piano de la colección.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Alterna dobles cuerdas, armónicos, cambios de posición y golpes de arco con piezas en estilos como jazz, tango, música celta o country. Reúne 21 piezas originales de nivel elemental, escalas, arpegios y dos estudios, con el Concertino nº 3 en Re menor como cierre técnico. El CD de acompañamiento y el libro de piano facilitan el estudio en casa y en audiciones.",
       "evidencias": [
         "numero_paginas",
         "sinopsis_editorial"
@@ -20,21 +30,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Stradivari Violín vol. 3 Castellano presenta el mismo nivel del método con 44 páginas, frente a las 40 de este volumen. Stradivari violín, Vol. 2 Castellano prepara las digitaciones que después se combinan en el tercer libro. La diferencia de nivel está en el trabajo más avanzado de posiciones, acordes y recursos de arco.",
+      "texto": "Stradivari violín, Vol. 2 prepara el salto previo en la digitación de Joan Alfaras, mientras aquí se suma la tercera posición. Scherzando Vol. 1 traslada el método creativo al teclado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417199302",
-        "isbn-9788417199135"
+        "isbn-9788417199616"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dbea8e8f88ba7925",
-  "origen": "copilot-web"
+  "fuente_hash": "5f2b93115f342b12",
+  "origen": "gemini-web"
 }

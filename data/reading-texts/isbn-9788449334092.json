@@ -1,31 +1,35 @@
 {
   "id": "isbn-9788449334092",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desarrollar formas alternativas de razonamiento es la propuesta para lectores interesados en creatividad y resolución de problemas. El manual resulta pertinente cuando los procedimientos intelectuales habituales dejan de ofrecer respuestas satisfactorias ante cuestiones complejas de carácter social.",
+      "texto": "Un manual de creatividad de Edward de Bono, orientado a los lectores que quieren romper esquemas rígidos en el trabajo o en el debate. Cuenta con 320 páginas en tapa blanda y traducción de Traductores varios.",
       "evidencias": [
+        "autores",
         "sinopsis_editorial",
-        "titulo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Seis sombreros para pensar ofrece una guía metodológica destinada a mejorar el ejercicio del pensamiento. El pensamiento lateral aborda una cuestión complementaria: por qué los procedimientos de razonamiento establecidos funcionan en algunos ámbitos y resultan insuficientes cuando se trasladan a otros.",
+      "texto": "Seis sombreros para pensar prolonga la metodología de Edward de Bono hacia la toma de decisiones en grupo, con un formato de dinámicas acotadas. El poder de los hábitos examina rutinas desde la ciencia conductual.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788449335372"
+        "isbn-9788449335372",
+        "isbn-9788479538163"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bd55b43506e080e8",
-  "origen": "chatgpt-web"
+  "fuente_hash": "9cf123a7a125c5fc",
+  "origen": "gemini-web"
 }

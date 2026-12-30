@@ -4,16 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores desde los 7 años que llegan al tercer Harry Potter tienen la edición ilustrada por Xavier Bonet. El autobús noctámbulo abre un curso con Sirius Black fugado de Azkaban y dementores patrullando.",
+      "texto": "Desde los 7 años, Harry Potter y el prisionero de Azkaban continúa la saga en su tercer volumen ilustrado por Xavier Bonet. Interesa a lectores que siguen las aventuras de Harry en Hogwarts y disfrutan de misterios más inquietantes. La fuga de Sirius Black y la presencia de dementores convierten el nuevo curso en una etapa especialmente amenazadora.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet ilustra por primera vez la saga como artista nacional, con cubiertas nuevas y guardas impresas. Cada capítulo abre con una ilustración y varias escenas ocupan ilustraciones dobles en formato grande.",
+      "texto": "Las ilustraciones de Xavier Bonet distinguen esta versión de Harry Potter y el prisionero de Azkaban. Incluye dibujos al comienzo de los capítulos y composiciones que ocupan dos páginas, además de cubiertas y guardas impresas. El formato ampliado permite dar mayor presencia visual a escenas de Hogwarts y sus personajes.",
       "evidencias": [
         "sinopsis_editorial",
         "otros_papeles"
@@ -21,30 +22,31 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "384 páginas en tapa dura y formato grande hacen vistosa esta edición para lectores desde los 7 años. La traducción de Adolfo Muñoz García acompaña el augurio de muerte en la taza de té.",
+      "texto": "Harry Potter y el prisionero de Azkaban está recomendado desde los 7 años y reúne 384 páginas en tapa dura. La extensión corresponde a una novela completa, acompañada de ilustraciones interiores. La amenaza de Sirius Black, los dementores y los augurios de muerte introducen escenas que pueden inquietar a lectores especialmente sensibles.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
-        "traduccion",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la cámara secreta es el segundo volumen ilustrado por Xavier Bonet, justo antes de Azkaban. Harry Potter y el cáliz de fuego continúa como cuarto volumen de la misma edición para jóvenes.",
+      "texto": "Harry Potter y la cámara secreta precede a Harry Potter y el prisionero de Azkaban dentro de las ediciones ilustradas por Xavier Bonet. Ambas mantienen la historia de Hogwarts y una presentación visual renovada. El tercer volumen introduce a Sirius Black, la prisión de Azkaban y los dementores, que intensifican el componente de misterio y peligro.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419275813",
-        "isbn-9788419275837"
+        "isbn-9788498386332"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ab3cd79b59c43deb",
-  "origen": "meta-web"
+  "fuente_hash": "c5ba391928b95f47",
+  "origen": "copilot-web"
 }

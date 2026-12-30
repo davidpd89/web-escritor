@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788487583766",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil para aficionados a las tablas que buscan el cruce entre texto dramático y puesta en escena. Reúne la pieza de Tirso de Molina llevada al Teatro Pavón de Madrid por la Compañía Nacional de Teatro Clásico.",
+      "texto": "El trabajo escénico sobre los textos de Tirso de Molina constituye el principal interés para estudiantes de teatro. El volumen reúne la versión firmada por Yolanda Pallín y el material correspondiente a la puesta en escena dirigida por Carlos Aladro.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen mira la obra desde su traducción al escenario contemporáneo, con versión de Yolanda Pallín y dirección de Carlos Aladro. No se limita a la lectura solitaria del clásico, sino que conserva la huella del montaje.",
-      "evidencias": [
         "sinopsis_editorial",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se acerca a La celosa de sí misma por su anclaje en el repertorio escénico recuperado en el Pavón. A diferencia de El pretendiente al revés, prioriza la memoria de una función concreta frente al retrato panorámico de comedia áurea.",
+      "modulo": "encaje_documentado",
+      "texto": "El montaje dirigido por Carlos Aladro constituye una parte esencial del contenido del volumen. La publicación vincula el texto dramático con la producción que la Compañía Nacional de Teatro Clásico presentó en el Teatro Pavón de Madrid.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La celosa de sí misma comparte el planteamiento documental de vincular una pieza teatral con su representación en el mismo escenario. Ambas publicaciones permiten estudiar producciones distintas de la Compañía Nacional de Teatro Clásico; El condenado por desconfiado recoge la versión de Yolanda Pallín.",
+      "evidencias": [
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788487583728",
-        "isbn-9788411263320"
+        "isbn-9788487583728"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3a75137761a6eb44",
-  "origen": "gemini-web"
+  "fuente_hash": "11f681fdbe4155a0",
+  "origen": "chatgpt-web"
 }

@@ -1,10 +1,10 @@
 {
   "id": "isbn-9788411614351",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Naruto a partir de los 9 años que llegan al volumen 7 de su edición Jump Remix. La llegada de Tsunade como quinta Hokage se ocupa de las heridas de sus ninjas y de la recuperación de Lee y de Sasuke.",
+      "texto": "A partir de los 9 años, el tomo 7 de Naruto Jump Remix conviene a quien sigue la serie en su orden. Tsunade llega a la Villa oculta de la Hoja como la quinta Hokage y se encarga de sanar las heridas de Sasuke.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -12,30 +12,36 @@
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La edad indicada es a partir de los 9 años, con las 552 páginas de su tomo recopilatorio en la tapa blanda. Su extensión permite seguir la sanación de sus heridos antes del desafío de Sasuke a Naruto.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación empieza a los 9 años y el conflicto incluye heridas graves y un desafío directo entre compañeros. Lee queda en una situación incierta mientras Sasuke, apenas recuperado, reta a Naruto.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La investidura de Tsunade ordena la vuelta a la Villa oculta de la Hoja tras los daños sufridos por Sasuke. La tensión se desplaza pronto del cuidado de sus heridas y de la incertidumbre sobre Lee al enfrentamiento entre Sasuke y Naruto.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra Naruto nº 20/72 (Manga Shonen) recoge en su tomo suelto la vuelta de Tsunade como quinta Hokage, mientras que la obra del volumen 7 la reúne en su edición recopilatoria. La obra Naruto Jump Remix nº 02/24: 2 (Manga Shonen) cierra la saga del País de la Niebla en su etapa anterior.",
+      "texto": "Naruto nº 20/72 recoge también la llegada de Tsunade como quinta Hokage en la edición clásica. Este Jump Remix nº 07/24 presenta ese tramo en volúmenes recopilatorios más gruesos, de 552 páginas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788415866206",
-        "isbn-9788411612098"
+        "isbn-9788415866206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e10e9146a8345c0",
+  "fuente_hash": "65273caa3bae6e42",
   "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 7 años, resulta adecuado para niños que disfrutan resolviendo acertijos y participando en misiones de rescate. El encierro de Arta y sus amigos convierte cada prueba superada en un paso necesario para completar la aventura.",
+      "texto": "A partir de 7 años, sirve para chavales que prefieren resolver pistas a leer una trama lineal. Arta, Max y Rayo plantean un rescate por las cuatro Máximo House a base de puzles.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,22 +12,22 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La misión por las cuatro Máximo House requiere desplazarse entre distintas páginas para interpretar las pistas. Las 160 páginas en tapa dura ofrecen un formato de juego participativo en el que avanzar depende de resolver las pruebas planteadas.",
+      "texto": "Sus 160 páginas en tapa dura o Kindle piden ir y venir entre pruebas, algo más cómodo en papel. La mecánica de escape mantiene la atención sin exigir un texto denso.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Arta Game - Enigmas máximos comparte el componente de desafío intelectual y resolución de pruebas. Aquel volumen organiza sus actividades mediante una dificultad creciente, mientras que Escape Book Máximo vincula los acertijos a una misión de huida por distintos escenarios.",
+      "texto": "Frente a Busca y encuentra, que apuesta por la observación visual estática, aquí el reto encadena pistas para salir de un encierro. Con Enigmas máximos comparte el formato de pruebas, pero concentra la misión en el rescate.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387972165",
         "isbn-9788410395886"
       ]
     }
@@ -35,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8577399ee1b71659",
-  "origen": "chatgpt-web"
+  "fuente_hash": "5a156c984039549b",
+  "origen": "gemini-web"
 }

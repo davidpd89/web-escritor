@@ -1,24 +1,29 @@
 {
   "id": "isbn-9788408078678",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición breve de 264 páginas en bolsillo, adecuada para quienes desean una introducción concisa al diagnóstico climático de James Lovelock. Resume la advertencia sobre la reacción del planeta sin extenderse en desarrollos posteriores.",
+      "texto": "Quien busca comprender las consecuencias de la explotación ambiental encontrará una reflexión sobre el futuro del planeta. James Lovelock parte de la inevitabilidad del cambio climático para defender que todavía existe margen de actuación ante sus efectos.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El calentamiento global aparece como consecuencia de una relación histórica desequilibrada entre la humanidad y su entorno. Lovelock desarrolla su argumentación en forma de alegato ambiental, relacionando el aprovechamiento continuado de los recursos terrestres con la respuesta del propio planeta.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte tesis de partida con La venganza de la Tierra: La teoría de Gaia y el futuro de la humanidad, pero queda como compendio más sintético de la advertencia. Frente a Novaceno, mira el umbral de daño presente antes que la era posterior.",
+      "texto": "Novaceno comparte la preocupación por las condiciones que determinarán el futuro de la vida terrestre. La venganza de la Tierra examina las consecuencias de la explotación ambiental, mientras que Novaceno desplaza la reflexión hacia una posible era de hiperinteligencia.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788408230885",
@@ -29,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dee8fc92d31c5376",
-  "origen": "gemini-web"
+  "fuente_hash": "b23302f6cf088006",
+  "origen": "chatgpt-web"
 }

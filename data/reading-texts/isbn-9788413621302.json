@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es un compendio de piezas cortas para los lectores de Jane Austen que ya conocen sus novelas largas y quieren medir su sátira en formatos menores. La traducción de Miguel Ángel Pérez Pérez acompaña estas historias de menor extensión.",
+      "texto": "Quienes ya conocen las novelas mayores de Jane Austen hallan aquí el taller menor y más mordaz. Alianza Editorial reúne en 368 páginas Lady Susan, Los Watson, Amor y amistad y Sanditon.",
       "evidencias": [
         "sinopsis_editorial",
         "autores",
-        "traduccion"
+        "editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne desde la manipulación calculada de Lady Susan hasta la burla galante de Amor y amistad, junto a Los Watson y Sanditon. El interés nace de observar cómo la autora prueba tonos distintos.",
+      "texto": "Alterna la manipulación epistolar de su protagonista con la parodia sentimental y el fragmento inconcluso de su última etapa. Exige leer por piezas breves más que seguir un solo arco.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición en tapa dura de Alianza Editorial reúne en un solo tomo esos textos breves con la traducción de Miguel Ángel Pérez Pérez. Complementa el catálogo largo de la autora sin repetir sus seis novelas principales.",
+      "texto": "Miguel Ángel Pérez Pérez traduce este tomo de bolsillo en tapa dura de Alianza Editorial que agrupa textos secundarios de Jane Austen. Reúne Lady Susan, Los Watson, Amor y amistad y Sanditon en 368 páginas con el mismo rigor de su biblioteca de autor. Sirve como complemento documental a sus seis novelas principales, también disponible en Kindle.",
       "evidencias": [
+        "traduccion",
         "edicion",
         "editorial",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Jane Austen, centrado en las seis novelas mayores, este libro ofrece los ensayos narrativos y los esbozos inconclusos. Las obras maestras de Jane Austen apunta a un muestrario más canónico.",
+      "texto": "Frente a Obra completa, prescinde de las seis novelas canónicas para concentrarse en relatos, parodias y esbozos. Respecto a Las obras maestras de Jane Austen, cambia el escaparate de títulos emblemáticos por su cara menos habitual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491055884",
         "isbn-9791388015564"
       ]
     }
@@ -44,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bb1791bd399085e8",
+  "fuente_hash": "3ff640440a6aeef2",
   "origen": "gemini-web"
 }

@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La presentación bilingüe interesa a estudiantes de literatura inglesa y lectores de tragedias sobre la ambición política. El conflicto entre las predicciones sobrenaturales y las decisiones de los protagonistas aporta una dimensión psicológica al ascenso hacia el poder.",
+      "texto": "Quienes busquen cotejar el inglés original con una versión rítmica tienen aquí la caída de Macbeth tras el vaticinio de las hermanas fatídicas. Ocupa 208 páginas en Penguin Clásicos.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Agustín García Calvo es responsable de la versión rítmica española y del epílogo. La introducción corresponde a Carol Chillington Rutter, especialista en literatura inglesa, y el volumen presenta la traducción junto al texto original en una publicación de 208 páginas.",
+      "texto": "La edición combina el texto original con la versión y el epílogo de Agustín García Calvo, además de la introducción de Carol Chillington Rutter. Está disponible en su formato de bolsillo y en Kindle.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "La expectativa de alcanzar una posición superior desencadena un proceso de degradación moral alimentado por la codicia. La tragedia examina la influencia de las profecías sobre la conducta y el papel que desempeña la complicidad matrimonial en la consolidación de una obsesión.",
+      "texto": "Tras el vaticinio de las hermanas fatídicas y el título de barón de Cáudor, la codicia y las dudas arrastran al protagonista y a su esposa hacia una espiral sangrienta. En 208 páginas de Penguin Clásicos, el enfoque privilegia el vértigo moral y la fuerza rítmica del verso.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romeo y Julieta ofrece otra tragedia en presentación bilingüe, mientras que Tragedias incorpora Macbeth dentro de una recopilación más extensa. Esta publicación individual se distingue por la versión rítmica y los textos complementarios dedicados específicamente a la obra.",
+      "texto": "Mantiene el cotejo bilingüe con Romeo y Julieta, aunque sustituye el amor juvenil contrariado por la usurpación y la culpa política. Se aparta de Comedias, orientada al equívoco y al artificio festivo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491051701",
-        "isbn-9788491051350",
+        "isbn-9788491051343",
         "isbn-9788466751735"
       ]
     }
@@ -44,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a60a8d7f3187ef58",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d759966fd39acc2a",
+  "origen": "gemini-web"
 }

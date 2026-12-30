@@ -4,22 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien quiere reunir a Shakespeare en un solo volumen tiene Hamlet, Romeo y Julieta, Macbeth y Otelo juntos. Sus 968 páginas recorren el amor, la traición, la ambición y el poder.",
+      "texto": "Quienes desean una biblioteca básica de William Shakespeare reúnen en un tomo Hamlet, Romeo y Julieta, Macbeth y Otelo. El volumen abarca el repertorio trágico y dramático más citado del autor.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El Renacimiento y el teatro isabelino enmarcan unas tramas complejas de personajes con ambiciones, celos y traiciones. La condición humana se examina con riqueza lingüística en drama, poesía y tragedias como Hamlet, Macbeth y Otelo.",
+      "texto": "Las tragedias y dramas reunidos plantean luchas de poder, celos y destinos cruzados bajo la tradición isabelina y el teatro europeo. Con 968 páginas en tapa dura, tapa blanda o Kindle, exige una lectura pausada por la densidad verbal y el encadenamiento de piezas como Hamlet, Macbeth u Otelo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tragedias reúne Tito Andrónico, Julio César, El rey Lear y Coriolano en edición de Andreu Jaume, solo tragedias. Ricardo II se concentra en un drama sobre la ambición por el poder, una sola obra.",
+      "texto": "Con Tragedias coincide en el peso del drama isabelino, pero aquí se presenta como antología compacta sin desglose crítico por tomo. Frente a Ricardo II, abre el foco más allá de una única crónica regia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cf68013ccd112200",
-  "origen": "meta-web"
+  "fuente_hash": "cd9a7166bfe0251a",
+  "origen": "gemini-web"
 }

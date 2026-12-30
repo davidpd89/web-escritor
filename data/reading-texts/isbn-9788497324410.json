@@ -1,30 +1,36 @@
 {
   "id": "isbn-9788497324410",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El aprendizaje del mecanizado se dirige al alumnado del ciclo de grado medio de Soldadura y Calderería. La distribución entre fundamentos teóricos y ejercicios de taller permite trabajar las competencias profesionales del módulo según los recursos disponibles en cada centro educativo.",
+      "texto": "El alumnado del Ciclo Formativo de grado medio de Técnico en Soldadura y Calderería estudia aquí el módulo de Mecanizado. El Real Decreto 1692/2007 marca los contenidos que desarrolla el libro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "La teoría básica precede a numerosas prácticas adaptables a la maquinaria y a los materiales de cada centro. Ejercicios variados y preguntas de test ayudan al estudio y a la labor del profesor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Motores térmicos y sus sistemas auxiliares comparte la organización de contenidos alrededor de un módulo técnico de formación profesional. Su materia corresponde al grado superior y al estudio de los motores, mientras Mecanizado desarrolla competencias de fabricación mecánica para un ciclo de grado medio.",
+      "texto": "Electricidad y Automatismos Eléctricos cubre su módulo en el Ciclo de Mantenimiento Electromecánico. Mecanizado se ocupa del título de Soldadura y Calderería y combina teoría con prácticas de taller.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788428335546"
+        "isbn-9788497324540"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e9254de4f64d161e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0eba498d4be40a8a",
+  "origen": "meta-web"
 }

@@ -1,33 +1,50 @@
 {
   "id": "isbn-9788411611831",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "One Piece nº 07, en formato 3 en 1, se recomienda desde los 10 años a lectores que siguen las intrigas de Baroque Works. Luffy y sus compañeros intentan impedir el enfrentamiento entre rebeldes y soldados reales. Su llegada a Rainbase termina en una trampa que los deja prisioneros.",
+      "texto": "Seguidores de One Piece desde los 10 años encuentran aquí un bloque triple de aventuras en Rainbase. Luffy y su tripulación intentan frenar el choque provocado por Baroque Works.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 10 años ofrece combates de cómic, emboscadas y tensión política sin apartarse del tono shōnen. Sus 600 páginas en tapa blanda o Kindle, traducidas por Ayako Koike, exigen continuidad de lectura.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "titulo",
-        "saga_amazon"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Condensa la urgencia de impedir una guerra civil mientras el grupo queda atrapado frente a Mr. 0. La premisa funciona como tramo de alta densidad para quien ya conoce el reparto.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 019: La rebelión también aborda las consecuencias de las maniobras de Cocodrilo sobre el conflicto regional. One Piece nº 07, en formato 3 en 1, presenta el intento de Luffy de llegar hasta Mr. 0 y la trampa de Rainbase. Ambos relacionan las acciones de Baroque Works con una revuelta política.",
+      "texto": "Con One Piece nº 06 (3 en 1) comparte el formato recopilatorio y el arco de infiltración, pero empuja el desenlace hacia el encierro en Rainbase. Frente a One Piece nº 048: La aventura de Oz, cambia el horror zombi por la intriga de facciones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468471709"
+        "isbn-9788468471990",
+        "isbn-9788411611206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aad99186fb34c038",
-  "origen": "copilot-web"
+  "fuente_hash": "258c307aedde6c29",
+  "origen": "gemini-web"
 }

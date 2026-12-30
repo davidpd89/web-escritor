@@ -3,19 +3,27 @@
   "familia": "infantil",
   "bloques": [
     {
-      "modulo": "edad_y_formato",
-      "texto": "¡Que vienen los piratas! está recomendado de 4 a 6 años y tiene 32 páginas en tapa dura. Las ilustraciones de Matt Hunt acompañan una narración basada en la repetición de falsas alarmas. Su extensión y estructura permiten compartir la lectura y anticipar qué ocurrirá cuando Tom anuncie otro barco.",
+      "modulo": "para_quien",
+      "texto": "De 4 a 6 años, se dirige a pequeños lectores aficionados a los piratas y las situaciones de suspense. Las advertencias equivocadas de Tom introducen un conflicto reconocible sobre la confianza y mantienen abierta la posibilidad de que aparezca un peligro verdadero.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El álbum consta de treinta y dos páginas en tapa dura, con ilustraciones de Matt Hunt y una edad recomendada de 4 a 6 años. La sucesión de falsas alarmas ofrece una estructura que permite anticipar acontecimientos y formular preguntas durante la lectura acompañada.",
+      "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
         "otros_papeles",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dos ardillas y una piña también utiliza el humor y un conflicto sencillo entre personajes animales, aunque gira alrededor de la competencia por un objeto. ¡Que vienen los piratas! construye su comicidad mediante las advertencias equivocadas de Tom. El giro final recupera la enseñanza sobre la confianza del cuento Pedro y el lobo.",
+      "texto": "Dos ardillas y una piña comparte el planteamiento de un conflicto infantil nacido de las acciones de sus protagonistas. Las ardillas compiten por conseguir un mismo objeto, mientras que Tom debe afrontar las consecuencias de sus advertencias equivocadas sobre la llegada de los piratas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b28e23f1f293a53d",
-  "origen": "copilot-web"
+  "fuente_hash": "5712acb1fb7cc5b7",
+  "origen": "chatgpt-web"
 }

@@ -1,31 +1,46 @@
 {
   "id": "isbn-9788491747178",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores infantiles del manga de animales que llegan al tercer volumen de Crazy Zoo. Shishido, el león revoltoso, ya se ha integrado en el grupo del zoo.",
+      "texto": "Desde los 9 años, Crazy Zoo continúa una miniserie de cinco mangas con una nueva alteración de la vida del zoológico. Interesa a niños que disfrutan de historias de animales con conflictos y humor. Shishido, el león que acaba de integrarse en el grupo, debe afrontar la llegada de un visitante del acuario de Ushimi y la posible desaparición de Igarashi.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Crazy Zoo está recomendado a partir de los 9 años y presenta conflictos entre personajes animales dentro de un zoológico. La posible desaparición forzada de Igarashi introduce una amenaza que puede inquietar a los lectores más sensibles. El comportamiento revoltoso de Shishido y la llegada de un visitante misterioso mantienen un tono de aventura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La incorporación de Shishido al grupo del zoológico parece resolver sus problemas de convivencia, pero la llegada de un desconocido altera la situación. El visitante procede del acuario de Ushimi y coincide con una nueva posible desaparición de Igarashi. La historia desarrolla el conflicto mediante la incertidumbre sobre las intenciones del recién llegado.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crazy Zoo nº 04/05 continúa con Shiina cerca de romper la maldición y Hana de vuelta a clase. My Hero Academia nº 21 trae a los nômu a la ciudad, frente al visitante del acuario de Ushimi en este zoo.",
+      "texto": "My Hero Academia nº 05 y Crazy Zoo comparten el formato de manga shōnen y los conflictos entre grupos de personajes. My Hero Academia nº 05 desarrolla enfrentamientos dentro de un torneo, mientras Crazy Zoo sitúa su tensión en un zoológico alterado por la llegada de un visitante misterioso. La posible desaparición de Igarashi añade un componente de intriga.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491747185",
-        "isbn-9788413410999"
+        "isbn-9788491460961"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cd5947115f5e39f3",
-  "origen": "meta-web"
+  "fuente_hash": "a28a228f0bfc9b1c",
+  "origen": "copilot-web"
 }

@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, este thriller juvenil interesa a lectores de investigaciones realistas y tensión psicológica. Julia desaparece después de salir con sus amigos, pese a encontrarse a pocos metros de casa. La policía teme un secuestro y sus compañeros deciden buscarla mientras el miedo se extiende por la localidad.",
+      "texto": "A partir de 14 años, interesa a quien lee thriller juvenil de desaparición en pueblo pequeño. Julia, de 17 años, no vuelve tras una noche con amigos y tiene el móvil apagado a trescientos metros de casa. Israel, Esther, Juanca, Nano y Vega no dejan de buscarla.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años pesan el temor a un secuestro, a otro asesinato y a la España mediática ante la tragedia. El sargento Roberto Peláez se teme lo peor desde el principio. La espiral del miedo crece alrededor de los amigos de Julia.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,29 +20,20 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación comienza a los 14 años. El argumento incluye la desaparición de una adolescente de 17 años, sospechas de secuestro y asesinato y una creciente angustia entre familiares y amigos. La amenaza de violencia y la exposición mediática del caso pueden resultar perturbadoras para lectores sensibles a estos temas.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "La novela parte de una desaparición inexplicable ocurrida durante un trayecto de apenas trescientos metros. El sargento Roberto Peláez investiga el caso mientras los amigos de Julia emprenden su propia búsqueda. La tensión aumenta por el temor a un crimen y por la reacción de una comunidad sometida a la incertidumbre.",
+      "texto": "Su lectura enfrenta a personajes de carne y hueso con el horror de una adolescente desaparecida sin rastro. El pueblo de veraneantes pasa de la normalidad a la locura en una noche. Los amigos conocen mejor que nadie ese mundo y sostienen la búsqueda.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El asesinato del profesor de música también presenta un secuestro que exige actuar, pero sitúa el conflicto en un entorno escolar y lo relaciona con una apuesta. Campos de fresas aborda las consecuencias graves de una decisión adolescente. La desaparición de Julia concentra el suspense en una búsqueda colectiva y en el temor a un crimen.",
+      "texto": "Campos de fresas sigue a Luciana pagando las consecuencias de una decisión equivocada. La desaparición de Julia sigue a sus amigos y al sargento Peláez buscando a una chica de 17 años. Una mira el error propio; la otra, el miedo colectivo ante quien se la llevó.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466794916",
         "isbn-9788467593945"
       ]
     }
@@ -42,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e126b1a9aadac1e6",
-  "origen": "copilot-web"
+  "fuente_hash": "4adf9f8a8eaca564",
+  "origen": "meta-web"
 }

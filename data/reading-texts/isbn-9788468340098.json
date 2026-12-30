@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 15 años, estudiantes de literatura medieval tienen un clásico en edición preparada para clase. Rafael M. Mérida Jiménez firma la edición, la introducción y las notas de El Conde Lucanor.",
+      "texto": "Desde los 15 años, El Conde Lucanor permite estudiar la narrativa didáctica medieval mediante una edición anotada. Resulta útil para estudiantes de literatura española que necesiten comprender el lenguaje y las enseñanzas de sus relatos. Rafael M. Mérida Jiménez aporta la introducción y las notas de apoyo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad señalada es a partir de 15 años, acorde con un texto antiguo y medieval de 400 páginas. El aparato de introducción y notas ayuda a salvar la distancia de lengua y de época.",
+      "texto": "Los 15 años son la edad recomendada para esta edición de El Conde Lucanor. Su extensión de 400 páginas y el aparato de introducción y notas favorecen una lectura de estudio. Los relatos pertenecen a la tradición literaria medieval y presentan enseñanzas morales que requieren interpretar las convenciones de su época.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La colección Clásicos Edebé plantea una lectura guiada de El Conde Lucanor para el aula. La introducción de Rafael M. Mérida Jiménez sitúa la obra en su época y sus notas acompañan el avance por las páginas del volumen.",
-      "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial",
         "titulo"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La vida es sueño comparte el formato de clásico con edición, introducción y notas para lectores jóvenes. Pepita Jiménez también lleva estudio de una profesora de Literatura Española, pero pertenece a otra época.",
+      "modulo": "encaje_documentado",
+      "texto": "El Conde Lucanor reúne narraciones de carácter didáctico propias de la literatura medieval. La edición preparada por Rafael M. Mérida Jiménez incorpora explicaciones que ayudan a situar los textos en su tradición literaria. La lectura combina el seguimiento de cada relato con la interpretación de sus enseñanzas.",
       "evidencias": [
+        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La vida es sueño también pertenece a la literatura clásica española y cuenta con una edición acompañada de introducción y notas, aunque se trata de una obra teatral. El Conde Lucanor reúne relatos didácticos medievales. Pepita Jiménez comparte el interés por los clásicos anotados, pero presenta una narración novelística de otra época.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788468340081",
-        "isbn-9788468340104"
+        "isbn-9788468340104",
+        "isbn-9788467591354"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5908020249d616b7",
-  "origen": "meta-web"
+  "fuente_hash": "7b85885817fce181",
+  "origen": "copilot-web"
 }

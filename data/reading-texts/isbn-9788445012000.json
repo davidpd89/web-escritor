@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788445012000",
-  "familia": "narrativa",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a Dungeons & Dragons que disfrutan cocinando pueden trasladar a su mesa la gastronomía del juego. Las 80 recetas están concebidas para prepararse con ingredientes accesibles y reproducen las preferencias culinarias de distintas culturas fantásticas.",
+      "texto": "A partir de 14 años, gustará a jugadores de Dungeons & Dragons que cocinan para su grupo. Las ochenta recetas convierten elfos, enanos y orcos en menús realizables, con ingredientes corrientes y platos pensados para compartir entre partidas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne tentempiés, principales de carne, pescado o verduras, postres y cócteles, del Pan de pastor de Bitopía a las Setas drow asadas. Sirve tanto para una cena temática como para aprender, comiendo, cómo imagina cada cultura de ficción su mesa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Regreso a la Grecia de los mitos también convierte un universo poblado por criaturas extraordinarias en una experiencia participativa. Allí la actividad consiste en resolver enigmas durante una aventura mitológica; Festín de Héroes propone explorar las culturas imaginarias mediante la cocina.",
+      "texto": "Festín de Héroes: Sabores del multiverso continúa la misma idea de cocinar dentro de ese universo de juego. Los mejores arroces y Platos de cuchara, en cambio, son recetarios generales sin ambientación fantástica. Aquí el atractivo está en el guiño a la partida, no solo en el guiso.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781836069522"
+        "isbn-9788445019047",
+        "isbn-9791370310530",
+        "isbn-9791370310554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a96a268c3d03362a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7942eb4a258e4f13",
+  "origen": "meta-web"
 }

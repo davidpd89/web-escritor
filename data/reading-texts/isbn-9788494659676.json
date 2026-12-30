@@ -1,30 +1,38 @@
 {
   "id": "isbn-9788494659676",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las máximas de Epicteto ofrecen una introducción al estoicismo para quienes desean afrontar las contrariedades cotidianas desde la filosofía. El lenguaje simplificado y las notas aclaratorias facilitan la comprensión de sus enseñanzas sobre los juicios personales y las circunstancias que escapan a nuestro control.",
+      "texto": "Quienes buscan normas prácticas para no preocuparse por lo que no depende de ellos encontrarán aquí a Epicteto en 62 páginas. Su discípulo Arriano copió estas máximas como manual para la vida cotidiana.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El principio es que no nos dañan las cosas que nos ocurren, sino nuestra interpretación de las mismas. El editor simplifica el lenguaje clásico y añade notas para el lector contemporáneo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "No tomes decisiones con el reloj de otro comparte la aplicación cotidiana de la ética estoica e incorpora ejercicios de escritura reflexiva. Manual para ser Feliz permite acudir directamente a las enseñanzas de Epicteto mediante máximas sobre los juicios personales y la aceptación de circunstancias externas.",
+      "texto": "Cómo ser sabio y feliz según Séneca extrae frases de sus Cartas a Lucilio del siglo I. Este Enquiridión recoge las normas que Epicteto dictó y Arriano copió, en máximas de fácil comprensión.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387809430"
+        "isbn-9791399285000"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c52adfa88de88983",
-  "origen": "chatgpt-web"
+  "fuente_hash": "23a739152bf8f2cd",
+  "origen": "meta-web"
 }

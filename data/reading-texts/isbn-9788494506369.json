@@ -4,16 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, quien lee novela gráfica romántica sigue el secreto del príncipe Sebastian. Jen Wang lo une a Francés, la costurera que cose para él en exclusiva y que debe ocultar su oficio.",
+      "texto": "A partir de 12 años, quienes busquen novela gráfica romántica sobre secretos compartidos hallan en Jen Wang un relato de 288 páginas en tapa blanda y Kindle. Julia Osuna Aguilar firma la traducción de esta historia sobre el príncipe Sebastian y su modista Francés.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
         "sinopsis_editorial",
-        "autores"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad señalada parte de los 12 años para una historia de identidad, amor y familia. Vestirse de mujer y ocultar el oficio de Francés son los secretos que pueden inquietar en palacio.",
+      "texto": "A partir de 12 años encaja con un cuento de corte amable centrado en el ocultamiento identitario y el afecto entre el príncipe Sebastian y Francés. No contiene violencia gráfica, aunque sí tensión por el escrutinio familiar.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,17 +25,17 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los padres de Sebastian buscan novia mientras él sale de noche ocultando quién es. Francés debe esconder su trabajo en palacio, y esa colaboración diaria hace crecer los sentimientos de ambos.",
+      "texto": "La búsqueda de pareja real choca con la doble vida nocturna de Sebastian y el anonimato profesional de su modista. El conflicto gira en torno a proteger el vínculo sin arriesgar la posición de ambos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La canción del fiordo también convierte a un amor adolescente en príncipe heredero a la corona. Ivanhoe se aleja hacia la novela romántica escocesa de Walter Scott, sin costurera ni secreto en palacio. Aquí Sebastian ya es príncipe y el conflicto es su doble secreto con Francés, que cose para él en exclusiva.",
+      "texto": "Frente a Ivanhoe, abandona la épica caballeresca decimonónica por una comedia romántica ilustrada sobre identidad secreta. Con La canción del fiordo comparte el motivo cortesano, pero aquí el centro es la complicidad en la novela gráfica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419252425"
@@ -41,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4086cb3d07b9f02b",
-  "origen": "meta-web"
+  "fuente_hash": "d3dd7f9b555a3bd1",
+  "origen": "gemini-web"
 }

@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El quinto de seis libros de El augurio de las estrellas espera a lectores que siguen a Espinela como espía. El Clan Estelar dividido desune a los cuatro clanes mientras el Clan Oscuro gana fuerza.",
+      "texto": "El guerrero olvidado interesa a quienes siguen los conflictos entre clanes de Los Gatos Guerreros. Ocupa el quinto lugar de las seis entregas de El augurio de las estrellas y desarrolla las consecuencias de las divisiones acumuladas dentro de esta saga.",
       "evidencias": [
+        "titulo",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 16 años marcan la recomendación para pesadillas de Ala de Tórtola y un papel de espía cada vez más arriesgado. Un forastero siembra discordia en el Clan del Trueno y los compañeros se vuelven unos contra otros.",
+      "texto": "A partir de los 16 años, la historia combina conflictos de lealtad con elementos sobrenaturales inquietantes. Las pesadillas de Ala de Tórtola, la presencia de espíritus hostiles y el peligro asociado al espionaje aportan intensidad emocional a la aventura.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,20 +21,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Elegir en quién confiar antes de que sea tarde ordena la tensión entre clanes. La desunión provocada desde el Clan Estelar y el forastero en el Clan del Trueno aprietan a Espinela y Ala de Tórtola.",
+      "texto": "La aparición de un desconocido en el Clan del Trueno transforma la amenaza exterior en un problema de confianza interna. La creciente influencia del Clan Oscuro obliga a los personajes a reconsiderar sus alianzas cuando la unidad resulta más necesaria.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Voces en la oscuridad anuncia la paz sobre el ala de una tórtola tras el arrendajo y el león. Señales de la luna, el cuarto, advierte del final de las estrellas; aquí la división ya entra en el Clan del Trueno.",
+      "texto": "Señales de la luna es la entrega inmediatamente anterior y anticipa una amenaza relacionada con las estrellas. El guerrero olvidado desarrolla esa crisis mediante la ruptura de la confianza entre compañeros y las dificultades para mantener unidos a los clanes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788418797156",
         "isbn-9788418797392"
       ]
     }
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "da4d1212aca6b97f",
-  "origen": "meta-web"
+  "fuente_hash": "ef6f7ccb336fd71f",
+  "origen": "chatgpt-web"
 }

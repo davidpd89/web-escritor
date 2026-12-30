@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer Murdle JUNIOR reúne 40 misterios para lectores desde 9 años. Julia, Olivia, Lucas y el gato Félix Felínez forman el equipo aspirante a detective. Hay pistas, códigos secretos y culpables por deducir con lápiz.",
+      "texto": "Desde los 9 años, Murdle JUNIOR inicia una serie de tres libros de enigmas para jóvenes aficionados a la deducción. Sus 40 misterios se resuelven mediante pistas, códigos y razonamiento lógico. Julia, Olivia, Lucas y el gato Félix Felínez acompañan al lector hasta el caso de la Academia de Detectives.",
       "evidencias": [
-        "saga_amazon",
         "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Los 9 años encajan con 240 páginas de enigmas, rompecabezas y acertijos breves. Cuatro enigmas mayores conducen al Desastre en la Academia de Detectives. La extensión da para muchas sesiones sin exigir leerlo seguido.",
+      "texto": "A partir de los 9 años, las 240 páginas de Murdle JUNIOR reúnen 40 casos que pueden resolverse con lápiz y atención a las pistas. Los acertijos incluyen códigos y rompecabezas, además de cuatro enigmas relacionados con una investigación mayor. El formato permite avanzar por sesiones sin necesidad de completar todo el libro seguido.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -22,10 +22,11 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Murdle JUNIOR - Pack con 2 libros junta este volumen con el siguiente y suma 80 misterios. Murdle: El caso de las siete calaveras pasa al Detective Lógico adulto en el Museo de la Mística, sin Julia, Olivia, Lucas ni Félix Felínez.",
+      "texto": "Murdle JUNIOR comparte con Murdle: Muchos más crímenes por resolver el uso de acertijos para ejercitar la lógica detectivesca. El segundo reúne 100 problemas relacionados con asesinatos, mientras que Murdle JUNIOR adapta la dificultad a partir de los 9 años. Sus 40 misterios incorporan un grupo de jóvenes investigadores y un caso final.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9791388277986"
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3a31d24deebd67aa",
-  "origen": "meta-web"
+  "fuente_hash": "f0ca32011b10d259",
+  "origen": "copilot-web"
 }

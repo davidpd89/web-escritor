@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual para analistas que necesitan trabajar con Python y programadores que desean especializarse en tratamiento de datos. Wes McKinney enseña a limpiar, combinar, transformar y visualizar conjuntos de datos mediante pandas, NumPy y Jupyter. La tercera edición utiliza Python 3.10 y pandas 1.4.0, por lo que sus ejemplos corresponden a esas versiones.",
+      "texto": "Manipular y limpiar conjuntos de datos con pandas marca a quien programa en Python y entra en ciencia de datos. Wes McKinney, creador de pandas, actualiza el manual para Python 3.10 y pandas 1.4.0.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,14 +12,14 @@
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El aprendizaje se apoya en problemas prácticos de análisis de datos. El libro explica la exploración mediante Jupyter e IPython, las operaciones con NumPy, la agrupación de registros con pandas y la representación gráfica con matplotlib. También aborda las series temporales y la reorganización de tablas, con archivos de ejercicios disponibles en GitHub.",
+      "texto": "Jupyter Notebook, IPython, NumPy y matplotlib organizan los casos prácticos del libro. También trabaja la función GroupBy y las series temporales regulares e irregulares con datos reales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Curso intensivo de Python, tanto en su segunda como en su tercera edición, introduce el lenguaje mediante ejercicios y proyectos de programación. Python para análisis de datos presupone un objetivo más concreto: utilizar bibliotecas especializadas para procesar información. Es una continuación adecuada para quien ya sabe qué es Python y necesita aplicarlo a conjuntos de datos reales.",
+      "texto": "Curso intensivo de Python enseña el lenguaje desde proyectos, antes de especializarse en datos. Python para análisis de datos parte de esa base y se centra en pandas, NumPy y Jupyter.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -33,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "79f4f0173dcb45a6",
-  "origen": "copilot-web"
+  "fuente_hash": "86f2f6a28853c576",
+  "origen": "meta-web"
 }

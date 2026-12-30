@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788491119616",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores interesados en la estrategia pragmática sin misticismo encontrarán aquí un tratado clásico de ciento veintiocho páginas. Miyamoto Musashi expone sus principios con traducción de José Manuel Pomares Olivares.",
+      "texto": "Conviene a lectores atraídos por la estrategia sin adornos místicos. Musashi Miyamoto reúne principios de combate y decisión desde la tradición guerrera japonesa, en traducción de José Manuel Pomares Olivares.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "autores",
         "traduccion"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "El tratado rechaza la superstición y critica la comercialización superficial de las artes marciales. Su enfoque práctico busca devolver la atención a los fundamentos de los verdaderos ronin.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Budo: Las enseñanzas del fundador del Aikido el horizonte de las artes marciales, pero aquí el enfoque es más seco y táctico frente a la síntesis espiritual del aikido. Con GASSHO cambia el objeto: allí pesa el artículo breve y aquí el tratado de estrategia.",
+      "texto": "A diferencia de Karate-Do Kyohan, centrado en la codificación de un estilo moderno, este texto mira al duelo y la táctica. Frente a Tao te ching, ofrece máximas más ligadas al cálculo situacional que a la contemplación.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788493540012",
-        "isbn-9788420307381"
+        "isbn-9788493784515",
+        "isbn-9788494709272"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1a5837d1d1e82138",
+  "fuente_hash": "093c56468bb21ab0",
   "origen": "gemini-web"
 }

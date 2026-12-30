@@ -4,14 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Violet entra en una galería de arte y despierta encerrada en una mansión con once desconocidos. Quien lee thriller juvenil de encierro encuentra una regla única: matar sin que te pillen. Enamorarse dentro del juego puede costar la vida.",
+      "texto": "Desde los 16 años, encaja con quien busca un thriller cerrado de supervivencia con tensión romántica. Tras visitar una galería de arte, Violet queda atrapada en una mansión junto a once desconocidos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 16 años marcan una historia de crimen perfecto, sangre y confianza suicida entre doce jugadores. La salida exige matar o morir, premisa dura para lectores sensibles a la violencia. El romance añade condena emocional al encierro.",
+      "texto": "A partir de 16 años por la violencia explícita que exige la regla de matar sin que te pillen. El encierro paranoico y la traición afectiva pueden resultar duros para lectores más jóvenes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -19,17 +21,17 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Doce participantes comparten casa y una sola forma de ganar, mientras Violet duda entre desconfiar y sentir. El corazón se vuelve más difícil de controlar que el destino dentro del juego. La mansión convierte cada alianza en riesgo mortal.",
+      "texto": "Plantea un juego mortal de eliminación donde cada vínculo debilita la cautela necesaria para seguir con vida. El conflicto enfrenta el instinto de conservación de Violet con el riesgo de enamorarse en medio del encierro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kate & Ethan es un romance tierno entre amigos que se enamoran, sin la mansión ni la regla de matar o morir que encierra a Violet. Zoe & Axel, la tercera parte de la serie Amores platónicos, apuesta por una relación que avanza despacio frente al encierro sangriento de los doce participantes.",
+      "texto": "Cambia el registro dulce y pausado de Kate & Ethan por un encierro letal donde la desconfianza manda sobre el cortejo. Respecto a Zoe & Axel, abandona el romance progresivo para someter los afectos a una prueba de sangre.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408286134",
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "84cb0359e7a34b2e",
-  "origen": "meta-web"
+  "fuente_hash": "7ff4fa25bc3bc23b",
+  "origen": "gemini-web"
 }

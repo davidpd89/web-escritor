@@ -1,32 +1,38 @@
 {
   "id": "isbn-9788499535838",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conveniente para lectores de hemeroteca literaria y estudios caribeños dispuestos a afrontar un tomo extenso. Linkgua Ediciones reúne en 752 páginas cuadros del siglo XIX con prólogo de Salvador Bueno.",
+      "texto": "El costumbrismo cubano del siglo XIX interesa a estudiosos de literatura hispanoamericana y crítica social. Salvador Bueno reúne textos de una veintena de autores publicados en prensa y otras recopilaciones. Las piezas examinan la educación, las modas, el juego y la esclavitud mediante registros que van de la sátira al moralismo.",
       "evidencias": [
         "sinopsis_editorial",
-        "editorial",
-        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Costumbristas cubanos del siglo XIX muestra cómo los cuadros de costumbres participaron en la formación de una literatura nacional. Los textos combinan observación social, humor y juicios morales sobre prácticas cotidianas. La selección también permite seguir posiciones diferentes ante asuntos como la educación, las relaciones personales y la esclavitud.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos, esta antología amplía el foco a una veintena de firmas insulares del siglo XIX en lugar de una trayectoria individual. Ildefonso Falcones despliega épica histórica en formato de saga.",
+      "texto": "Costumbristas cubanos del siglo XIX comparte con Artículos el uso del periodismo literario para examinar hábitos y contradicciones sociales. Mariano José de Larra retrata las costumbres de su época mediante observaciones críticas. La recopilación de Salvador Bueno reúne textos de autores cubanos que combinan sátira, juicios morales y posiciones diferentes ante la esclavitud.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788466381963"
+        "isbn-9788466715546"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9128e6aaaa980b58",
-  "origen": "gemini-web"
+  "fuente_hash": "8128e2b296dc2e69",
+  "origen": "copilot-web"
 }

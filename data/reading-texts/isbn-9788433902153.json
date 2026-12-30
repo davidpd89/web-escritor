@@ -4,31 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a seguidores del relato policiaco clásico que prefieren tramas corales de atmósfera asfixiante. Georges Simenon reúne 168 páginas en tapa blanda, traducidas por Núria Petit.",
+      "texto": "La investigación de crímenes dentro de una comunidad pequeña encaja con lectores de novela policial interesados en las motivaciones sociales. Una visita personal de Maigret a Fontenay-le-Comte termina convirtiéndose en una pesquisa condicionada por viejas rivalidades locales.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sorprende al comisario durante una visita a un antiguo compañero en Fontenay-le-Comte tras una serie de muertes violentas vinculadas a familias notables. La investigación avanza entre lealtades antiguas y un clima de recelo generalizado.",
+      "texto": "La llegada del comisario coincide con otro asesinato en una población donde ya se han producido varios crímenes violentos. Las sospechas sobre dos miembros de la aristocracia local obligan a examinar las divisiones de la comunidad y el peso de sus relaciones históricas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Maigret y la vieja dama, traslada el enigma de un hogar normando a un entramado de notables locales. A diferencia de Maigret y el ladrón perezoso, el vínculo del investigador nace aquí de un conocido de juventud.",
+      "texto": "Maigret y el ladrón perezoso también plantea una investigación de asesinato en la que las relaciones personales tienen relevancia, pues la víctima es conocida por el comisario. Maigret tiene miedo desplaza esa dimensión hacia los resentimientos colectivos y las sospechas sobre familias aristocráticas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788433921345",
         "isbn-9788466388429"
       ]
     }
@@ -36,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c6dd4e24fcf39969",
-  "origen": "gemini-web"
+  "fuente_hash": "e2d7ff8607845b07",
+  "origen": "chatgpt-web"
 }

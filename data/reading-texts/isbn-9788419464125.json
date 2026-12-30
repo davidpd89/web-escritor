@@ -4,49 +4,52 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 5 años, para familias que buscan un álbum sobre el afecto de los abuelos y las puertas de los sueños. José Carlos Román reúne tres generaciones alrededor de los mimos, la ayuda diaria y los pequeños gestos que sostienen la memoria familiar.",
+      "texto": "A partir de los 5 años, resulta apropiado para los hogares que buscan un cuento breve para leer en voz alta y conversar sobre el afecto familiar. José Carlos Román escribe el texto y Elena Ferrándiz firma las ilustraciones.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Las acuarelas de Elena Ferrándiz articulan el recorrido por las puertas de los sueños en tapa dura. Este montaje visual destaca el diálogo entre nietos, padres y abuelos más que una trama de acción.",
-      "evidencias": [
-        "otros_papeles",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Desde 5 años en tapa dura y 32 páginas, un formato breve pensado para la lectura compartida con ilustraciones de Elena Ferrándiz. Facilita repasar recuerdos en voz alta y detenerse en los gestos de gratitud sin cansar a los más pequeños.",
-      "evidencias": [
-        "edad_recomendada",
-        "formatos_disponibles",
-        "numero_paginas",
         "otros_papeles"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Esta presentación de Cuento de Luz en tapa dura reúne tres generaciones en 32 páginas pensadas para la lectura compartida. Combina el texto de Román con el trazo de Ferrándiz sin desvirtuar el formato de álbum.",
+      "evidencias": [
+        "editorial",
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 5 años, su extensión de 32 páginas encaja con la atención de los más pequeños y con el regalo familiar. Dispone de ediciones en tapa dura y Kindle.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Piel de cocodrilo la voz narrativa de José Carlos Román, pero abandona el relato etiológico por la memoria intergeneracional. Frente a Quiero ser papá Noel, cambia el juego de roles por un homenaje afectivo a los mayores.",
+      "texto": "Con Quiero ser papá Noel comparte la ternura y el pulso breve de Román, aunque aquí el eje es la memoria compartida con los abuelos. Frente a Superhéroes en el cole: ¡Nos vamos a primaria!, cambia el rito escolar por el homenaje doméstico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9791387884307",
-        "isbn-9791387501846"
+        "isbn-9791387501846",
+        "isbn-9791387501648"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f287533d102e2081",
+  "fuente_hash": "4dee32a32d3b6173",
   "origen": "gemini-web"
 }
