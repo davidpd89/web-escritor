@@ -54,7 +54,8 @@ LANZADOR = '''@echo off
 rem Lo escribe scripts/limpieza_disco.py --instalar. No editar aqui.
 set "D=%~dp0"
 set GIT_TERMINAL_PROMPT=0
-"{git}" -C "{repo}" -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=60 fetch -q origin main
+rem 30/12: un fetch se quedo ocho horas esperando y no hubo limpieza en todo el dia. A los 5 min se corta y se sigue.
+"{python}" -c "import subprocess as s;s.run([r'{git}','-C',r'{repo}','-c','http.lowSpeedLimit=1000','-c','http.lowSpeedTime=60','fetch','-q','origin','main'],timeout=300,creationflags=s.CREATE_NO_WINDOW)"
 "{git}" -C "{repo}" archive --format=tar -o "%D%copia.tar" origin/main {rutas} && "%SystemRoot%/System32/tar.exe" -xf "%D%copia.tar" --strip-components=1 -C "%D%."
 if exist "%D%copia.tar" del /q "%D%copia.tar"
 "{python}" "%D%limpieza_disco.py" --borrar --log "%D%limpieza.log"
