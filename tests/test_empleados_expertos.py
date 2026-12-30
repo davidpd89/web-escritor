@@ -69,6 +69,23 @@ class MuestraTests(unittest.TestCase):
         self.assertEqual(mixto['GPTBot'], 'BLOQUEADO')
         self.assertEqual(mixto['ClaudeBot'], 'permitido')
 
+    def test_robots_cubre_busqueda_y_visitas_de_cada_ia(self):
+        # #1950, #2061, #2360, #2417: un bloqueo de Claude-SearchBot o Claude-User no se veía en el informe.
+        bots = dict(emp.robots_bots('User-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: *\nAllow: /\n', 'https://x.es'))
+        self.assertEqual(bots['Claude-SearchBot'], 'BLOQUEADO')
+        self.assertEqual(bots['Claude-User'], 'permitido')
+        self.assertEqual(set(bots), set(emp.robots_politica.PERMITIDOS))
+
+    def test_la_politica_del_html_no_se_da_por_ausente(self):
+        # #1949, #2295, #2597: la CSP va en el <meta> y el informe decía FALTA.
+        html = ('<meta name="referrer" content="strict-origin"><meta http-equiv="Content-Security-Policy" '
+                'content="default-src \'self\'">')
+        filas = '\n'.join(emp.estado_cabeceras({'x-frame-options': 'SAMEORIGIN'}, html))
+        self.assertIn("content-security-policy: en el <meta> del HTML: default-src 'self'", filas)
+        self.assertIn('referrer-policy: en el <meta> del HTML: strict-origin', filas)
+        self.assertIn('x-frame-options: SAMEORIGIN', filas)
+        self.assertIn('permissions-policy: FALTA', filas)
+
 
 class ResumenTests(unittest.TestCase):
     def test_siteone_ordena_por_gravedad_y_omite_ok(self):

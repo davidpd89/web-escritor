@@ -112,6 +112,9 @@ class Repartir(unittest.TestCase):
             general = cabeceras.split('\n/*\n')[1]
             self.assertIn('noindex', general)
             self.assertIn('Strict-Transport-Security', general)
+            for cabecera in ('X-Content-Type-Options', 'X-Frame-Options', 'Referrer-Policy', 'Permissions-Policy',
+                             "Content-Security-Policy: frame-ancestors 'self'"):
+                self.assertIn(cabecera, general)
             resumen = json.loads((out / 'reparto.json').read_text(encoding='utf-8'))
             self.assertEqual(resumen['rutas'], {'h.example.com/recomendaciones/libros/a*': 'frag-01'})
 
