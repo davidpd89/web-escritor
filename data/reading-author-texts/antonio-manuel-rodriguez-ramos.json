@@ -1,55 +1,5 @@
 {
-  "slug": "antonio-manuel",
-  "identificado": true,
-  "intro": "Antonio Manuel, nombre por el que firma el jurista, profesor y escritor español Antonio Manuel Rodríguez Ramos, combina la narrativa, el ensayo histórico y cultural, la poesía y la docencia universitaria. Doctor en Derecho y profesor de Derecho Civil en la Universidad de Córdoba, es conocido por obras como La huella morisca, Flamenco. Arqueología de lo jondo, El soldado asimétrico y La luz que fuimos.",
   "biografia": "Nacido en Almodóvar del Río (Córdoba) en 1968, Antonio Manuel Rodríguez Ramos se doctoró en Derecho y ejerce como profesor de Derecho Civil en la Universidad de Córdoba. Ha compaginado la actividad académica con la creación literaria, la música y la participación en entidades culturales y sociales, entre ellas la Fundación Blas Infante, la Cátedra Blas Infante de Andújar y la Federación Ateneos de Andalucía, de la que fue fundador y presidente.\n\nEn narrativa se dio a conocer con novelas como Nenia, distinguida con el Premio Nacional Amador de los Ríos, y El desmayado vuelo de las cigüeñas, vinculada a una beca de creación de la Diputación de Córdoba. Más adelante publicó El soldado asimétrico (2017) y La luz que fuimos. Rebelión en Córdoba (2022), además de abordar la poesía con Daño (2020).\n\nSu ensayo se centra con frecuencia en la memoria histórica, el patrimonio y la identidad andaluza, con títulos como La huella morisca (2010), Flamenco. Arqueología de lo jondo (2018) y El expolio de las inmatriculaciones de la Iglesia (2026). También ha desarrollado actividad musical y audiovisual, con un Premio Carmen en 2023 a la mejor canción original por Nana a medias.",
-  "por_donde_empezar": [
-    {
-      "titulo": "La luz que fuimos; Rebelión en Córdoba",
-      "motivo": "Es una de sus obras recientes de mayor visibilidad en el catálogo actual y permite acercarse a su prosa centrada en la historia de Córdoba y Al-Ándalus."
-    },
-    {
-      "titulo": "La huella morisca",
-      "motivo": "Funciona como puerta de entrada a su vertiente ensayística más comentada sobre la herencia andalusí y morisca en la cultura española."
-    }
-  ],
-  "obras": [
-    {
-      "titulo": "La huella morisca. El Al Ándalus que llevamos dentro",
-      "anio": 2010
-    },
-    {
-      "titulo": "El soldado asimétrico",
-      "anio": 2017
-    },
-    {
-      "titulo": "Flamenco. Arqueología de lo jondo",
-      "anio": 2018
-    },
-    {
-      "titulo": "Daño",
-      "anio": 2020
-    },
-    {
-      "titulo": "La luz que fuimos. Rebelión en Córdoba",
-      "anio": 2022
-    },
-    {
-      "titulo": "El expolio de las inmatriculaciones de la Iglesia. La mezquita de Córdoba y otros casos de libro",
-      "anio": 2026
-    }
-  ],
-  "sagas": [],
-  "parecidos": [
-    {
-      "nombre": "Anabel Carrillo Garrido",
-      "motivo": "Coincide en la publicación de obras de no ficción en español vinculadas al ámbito jurídico y a manuales técnicos dirigidos a un público profesional."
-    },
-    {
-      "nombre": "Camilo Chacón Sartori",
-      "motivo": "Comparte la presencia en el catálogo actual en español con títulos de narrativa contemporánea y textos de reflexión cultural."
-    }
-  ],
   "faq": [
     {
       "pregunta": "¿Cuál es la nacionalidad de Antonio Manuel?",
@@ -68,6 +18,7 @@
       "respuesta": "Su trayectoria conocida se articula principalmente en novelas y ensayos independientes más que en una saga numerada."
     }
   ],
+  "fecha_revision": "2026-12-30",
   "fuentes": [
     {
       "titulo": "Antonio Manuel - Wikipedia",
@@ -86,6 +37,55 @@
       "url": "https://editorialberenice.com/libro/el-soldado-asimetrico"
     }
   ],
-  "fecha_revision": "2026-12-30",
-  "origen": "gemini-web"
+  "identificado": true,
+  "intro": "Antonio Manuel, nombre por el que firma el jurista, profesor y escritor español Antonio Manuel Rodríguez Ramos, combina la narrativa, el ensayo histórico y cultural, la poesía y la docencia universitaria. Doctor en Derecho y profesor de Derecho Civil en la Universidad de Córdoba, es conocido por obras como La huella morisca, Flamenco. Arqueología de lo jondo, El soldado asimétrico y La luz que fuimos.",
+  "obras": [
+    {
+      "anio": 2010,
+      "titulo": "La huella morisca. El Al Ándalus que llevamos dentro"
+    },
+    {
+      "anio": 2017,
+      "titulo": "El soldado asimétrico"
+    },
+    {
+      "anio": 2018,
+      "titulo": "Flamenco. Arqueología de lo jondo"
+    },
+    {
+      "anio": 2020,
+      "titulo": "Daño"
+    },
+    {
+      "anio": 2022,
+      "titulo": "La luz que fuimos. Rebelión en Córdoba"
+    },
+    {
+      "anio": 2026,
+      "titulo": "El expolio de las inmatriculaciones de la Iglesia. La mezquita de Córdoba y otros casos de libro"
+    }
+  ],
+  "origen": "gemini-web",
+  "parecidos": [
+    {
+      "motivo": "Coincide en la publicación de obras de no ficción en español vinculadas al ámbito jurídico y a manuales técnicos dirigidos a un público profesional.",
+      "nombre": "Anabel Carrillo Garrido"
+    },
+    {
+      "motivo": "Comparte la presencia en el catálogo actual en español con títulos de narrativa contemporánea y textos de reflexión cultural.",
+      "nombre": "Camilo Chacón Sartori"
+    }
+  ],
+  "por_donde_empezar": [
+    {
+      "motivo": "Es una de sus obras recientes de mayor visibilidad en el catálogo actual y permite acercarse a su prosa centrada en la historia de Córdoba y Al-Ándalus.",
+      "titulo": "La luz que fuimos; Rebelión en Córdoba"
+    },
+    {
+      "motivo": "Funciona como puerta de entrada a su vertiente ensayística más comentada sobre la herencia andalusí y morisca en la cultura española.",
+      "titulo": "La huella morisca"
+    }
+  ],
+  "sagas": [],
+  "slug": "antonio-manuel-rodriguez-ramos"
 }

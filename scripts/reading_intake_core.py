@@ -193,6 +193,11 @@ AUTORES_UNIFICADOS = {
     'Ibn Hazm de Córdoba': ('Abu Muhammad Alí Ibn Hazm',),
     'Antón Gómez-Escolar': ('Gómez Escolar',),
     'Ernesto Ariganello': ('Ariganello',),
+    'Mary Shelley': ('Mary Wollstonecraft Shelley',),
+    'L. Frank Baum': ('Lyman Frank Baum',),
+    'Jiddu Krishnamurti': ('Krishnamurti',),
+    'Francisco Delicado': ('F. Delicado',),
+    'Diego de Landa': ('Diego Landa',),
     'Bonalletra Alcompàs': ('Bonalletra',),
     # 30/12: nombre y apellido cambiados de sitio, sin tilde o con tratamiento en la fuente.
     'William James': ('James William',),

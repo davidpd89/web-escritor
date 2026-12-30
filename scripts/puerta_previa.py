@@ -378,7 +378,14 @@ def solo_falta_lo_generado(salida: str) -> bool:
     """Todos los fallos de la salida de unittest nombran lo generado. Un contrato con una prueba que lo pide y otra
     rota de verdad salía entero como aviso."""
     bloques = re.split(r'^={70}\n(?=(?:ERROR|FAIL): )', salida, flags=re.M)[1:]
-    return all(LEE_GENERADO.search(b) for b in bloques) if bloques else bool(LEE_GENERADO.search(salida))
+    if not bloques:
+        return bool(LEE_GENERADO.search(salida))
+    # El recuento final de una prueba con subTest («No se revisó ninguna autoría») no nombra la ruta, pero es el eco de
+    # sus subpruebas: se perdona si alguna pide lo generado y ninguna falla por otra cosa (30/12, rojo falso en #3528).
+    piden, resto = [], []
+    for bloque in bloques:
+        (piden if LEE_GENERADO.search(bloque) else resto).append(bloque.split('\n', 1)[0].strip())
+    return all(any(p.startswith(f'{r} (') for p in piden) for r in resto)
 
 
 def ya_fallaban(fallos: list[tuple[str, str]], raiz: Path, base: str, temporal: Path) -> list[str]:
