@@ -105,6 +105,8 @@ async function runCase(width,mode){
         await page.locator('[data-filter="precio_max"]').fill('0.01');
         assert.deepEqual(await visible(page),[],'Price filtering excludes editions above the limit');
         await page.locator('[data-filter="precio_max"]').fill('');
+        // La dirección se actualiza un instante después; recargar antes restauraba el 0,01 y no salía ningún libro (30/12).
+        await page.waitForFunction(()=>!location.hash.includes('precio_max'));
       }
       // Reload with the generated hash: the failure must not break shared links.
       await page.reload({waitUntil:'networkidle'});

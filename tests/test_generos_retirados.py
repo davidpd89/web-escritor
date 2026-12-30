@@ -170,7 +170,8 @@ class AutoresRetiradosTest(unittest.TestCase):
         base = 'recomendaciones/traductores/'
         todos = [base + 'index.html', base + 'kirsti-baggethun-kristensen/index.html', base + 'ana-ruiz/index.html']
         registro = [{'url': f'/{base}{s}/', 'status': e} for s, e in
-                    (('kirsti-baggethun', 'deprecated'), ('alberto-ciria', 'deprecated'), ('ana-ruiz', 'deprecated'), ('otra-viva', 'live'))]
+                    # «alberto-ciria» sigue viva en el registro: main no la marca hasta después del despliegue que la retira.
+                    (('kirsti-baggethun', 'deprecated'), ('alberto-ciria', 'live'), ('ana-ruiz', 'live'))]
         reglas = tabla(rw.reglas_oficios(todos, registro))
         self.assertEqual(reglas[f'/{base}kirsti-baggethun/'], f'/{base}kirsti-baggethun-kristensen/')
         self.assertEqual(reglas[f'/{base}alberto-ciria/'], f'/{base}')
