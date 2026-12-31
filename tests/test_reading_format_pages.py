@@ -8,6 +8,7 @@ import re
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -53,6 +54,31 @@ class CeldasTest(unittest.TestCase):
         # Una edición que aún no ha salido no se queda la casilla: escondería el Kindle que ya se vende.
         futura = {**libro('9788432299999', 'Futura', 'B0AAAAAAAA'), 'fecha_publicacion': '', 'anio_publicacion': 2099, 'formato_edicion': 'ebook'}
         self.assertIn('9788432299999', builder.digitales_repetidos([*libros, futura]))
+
+    def test_dos_ediciones_de_la_misma_obra_se_distinguen_y_se_enlazan(self):
+        """31/12, David: «¿tenemos libros duplicados?». El Principito salía dos veces con la misma portada y nada decía cuál era cuál."""
+        def libro(i, titulo, formato, paginas=96, autores=('Autora',), sinopsis='Un farero guarda durante años el secreto de la isla'):
+            return {'id': i, 'slug': i, 'titulo': titulo, 'autores': list(autores), 'isbn13': i, 'editorial': 'Sello', 'edicion': formato + ' · Sello',
+                    'numero_paginas': paginas, 'fecha_publicacion': '2008-01-18', 'portada_local': '/x.jpg', 'portada_ancho': 300, 'portada_alto': 450, 'pagina_publicada': True,
+                    'sinopsis_completa': sinopsis}
+        libros = [libro('1', 'El faro (T)', 'Tapa dura'), libro('2', 'El faro (edición original con las acuarelas del autor)', 'Tapa blanda'),
+                  libro('3', 'El faro', 'Tapa dura', 300), libro('4', 'El faro', 'Tapa dura', autores=('Otra',)), libro('5', 'La costa', 'Tapa dura'),
+                  libro('6', 'Tina: Planes geniales', 'Tapa dura', sinopsis='Tina prepara varios planes geniales para el verano'),
+                  libro('7', 'Tina: Mega aventura', 'Tapa dura', sinopsis='Tina prepara otra excursión nocturna hasta la montaña'),
+                  libro('8', 'Kiba núm. 5', 'Tapa dura'), libro('9', 'Kiba núm. 6', 'Tapa dura'),
+                  libro('10', 'Brujas: La blanca - Edición limitada: La blanca', 'Tapa dura', sinopsis='Una bruja huye de la ciudad con su cazador'),
+                  libro('11', 'Brujas: Los hijos - Edición limitada: Los hijos', 'Tapa dura', sinopsis='Ambos buscan aliados para una guerra contra Morgane')]
+        with mock.patch.object(builder.portada_provisional, 'en_la_web', return_value=True):
+            otras = builder.otras_ediciones(libros)
+        self.assertEqual({i: [e['id'] for e in v] for i, v in otras.items()}, {'1': ['2'], '2': ['1']})  # ni la adaptación, ni otro autor, ni otro tomo
+        self.addCleanup(builder.OTRAS_EDICIONES.clear)
+        builder.OTRAS_EDICIONES.update(otras)
+        self.assertIn('Tapa dura', builder.byline(libros[0]))
+        self.assertNotIn('Tapa dura', builder.byline(libros[4]))
+        fila = builder.editions_carousel(libros[0])
+        self.assertIn('Tapa blanda · Sello · 2008', fila)
+        self.assertIn(builder.url(libros[1]), fila)
+        self.assertEqual(builder.editions_carousel(libros[4]), '')
 
     def test_el_ahorro_frente_al_papel_solo_usa_precios_vigentes(self):
         def oferta(formato, precio, dia):
