@@ -52,8 +52,8 @@ class WeekPageTest(unittest.TestCase):
 
     def test_each_day_shows_at_most_the_limit_and_links_the_rest(self):
         html = self.render(builder.data_anchor(self.books))
-        for section in re.findall(r'<section aria-labelledby="week-\d{4}-\d\d-\d\d">.*?</section>', html, re.S):
-            self.assertLessEqual(section.count('<li>'), builder.WEEK_DAY_LIMIT)
+        for section in re.findall(r'<section [^>]*aria-labelledby="week-\d{4}-\d\d-\d\d">.*?</section>', html, re.S):
+            self.assertLessEqual(section.count('<li'), builder.WEEK_DAY_LIMIT)
             total = int(re.search(r' · (\d+) libros?</h2>', section)[1])
             if total > builder.WEEK_DAY_LIMIT:
                 self.assertIn('#estado=todos&amp;desde=', section)
@@ -82,7 +82,7 @@ class WeekPageTest(unittest.TestCase):
     def test_genres_of_the_week_are_amazon_ones(self):
         """Géneros de Amazon, con enlace a su página o al catálogo filtrado; nunca a las páginas de género retiradas."""
         html = self.render(builder.data_anchor(self.books))
-        block = re.search(r'<section aria-labelledby="week-genres">(.*?)</section>', html, re.S)
+        block = re.search(r'<section [^>]*aria-labelledby="week-genres">(.*?)</section>', html, re.S)
         if not block:
             self.skipTest('sin libros con día de salida esta semana en los datos')
         links = re.findall(r'<a href="([^"]+)">', block[1])

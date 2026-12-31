@@ -247,7 +247,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=2">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=2">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=3">'
 
 
 def with_community_css(page):
@@ -3151,6 +3151,26 @@ def ficha_plegada(ident, heading, body, cls=''):
             '<div class="bk-plegada__cuerpo">' + body + '</div></details>')
 
 
+def ficha_portada(migas, heading, body, intro=''):
+    """<main> de un listado de Recomendaciones (sagas, premios, categorías, novedades…): la misma ruta, el mismo titular y
+    los mismos bloques. `migas`: [(rótulo, dirección)] con la página abierta al final; `heading` e `intro`, ya en HTML."""
+    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in migas[:-1]) + '<li aria-current="page">' + esc(migas[-1][0]) + '</li>'
+    return ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
+            + '<header class="bk-continuacion"><h1>' + heading + '</h1>' + intro + '</header>' + body + '</main>')
+
+
+def ficha_papel(items):
+    """Lista de enlaces con su dato debajo (bk-ranking--papel); `items`: [(dirección, texto, dato)]."""
+    return ('<ul class="bk-ranking bk-ranking--papel">' + ''.join('<li><a href="' + esc(href) + '">' + esc(text) + '</a> <small>' + esc(small) + '</small></li>' for href, text, small in items) + '</ul>')
+
+
+def busca_en_lista(label):
+    """Buscador de los índices que son una lista de enlaces (sagas, premios, oficios, categorías): filtra lo que ya está en
+    la página (assets/lista-busca.js, solo en estas páginas). Desactivado hasta que carga el JS, como los del catálogo."""
+    return ('<div class="catalogue-search-area bk-busca"><label class="catalogue-search"><span class="sr-only">' + esc(label) + '</span><input type="search" maxlength="100" autocomplete="off" placeholder="'
+            + esc(label) + '" data-lista-busca disabled></label><p class="bk-busca__estado" role="status" data-lista-estado></p></div><script defer src="/assets/lista-busca.js?v=1"></script>')
+
+
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'bolsillo', 'ebook', 'audiolibro')
 # Formatos del filtro y de la ordenación por precio: el bolsillo se compra desde la casilla, no se filtra aparte.
 PRICE_FILTER_FORMATS = ('tapa-dura', 'tapa-blanda', 'ebook', 'audiolibro')
@@ -5734,10 +5754,8 @@ def carousel_controls(ident, which):
             f'<button type="button" data-related-next aria-controls="{ident}-list" aria-label="Ver libros {which} siguientes">→</button></div>')
 
 
-def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more='', formato=None, destinos=None):
-    """Fila de portadas con flechas; `books`: [(libro, motivo o None)]. `full` (ficha de libro): insignia, nota y precio;
-    `here`: id de la ficha abierta, que se marca y no se enlaza; `more`: enlace detrás de la fila;
-    `destinos`: {id: (dirección, nombre)} cuando la portada representa otra cosa que su libro (una saga)."""
+def carousel_items(books, authors=True, full=True, here=None, formato=None, destinos=None):
+    """Las portadas de `carousel`, sin la fila: la página de parecidos las enseña en rejilla."""
     def item(x, why):
         cover = image(x, True, '150px' if full else '120px', 'catalogue-related__image', '')
         href, title = (destinos or {}).get(x['id']) or (url(x), display_title(x['titulo']))
@@ -5750,7 +5768,14 @@ def carousel(ident, heading, label, which, books, authors=True, full=False, here
         who = '<p>' + esc(', '.join(x['autores'])) + '</p>' if authors else ''
         return ('<li' + (' class="bk-aqui"' if x['id'] == here else '') + '>' + head + who + (f'<p class="catalogue-related__why">{esc(why)}</p>' if why else '')
                 + (carousel_facts(x, formato) if full else '') + '</li>')
-    items = ''.join(item(x, why) for x, why in books)
+    return ''.join(item(x, why) for x, why in books)
+
+
+def carousel(ident, heading, label, which, books, authors=True, full=False, here=None, more='', formato=None, destinos=None):
+    """Fila de portadas con flechas; `books`: [(libro, motivo o None)]. `full` (ficha de libro): insignia, nota y precio;
+    `here`: id de la ficha abierta, que se marca y no se enlaza; `more`: enlace detrás de la fila;
+    `destinos`: {id: (dirección, nombre)} cuando la portada representa otra cosa que su libro (una saga)."""
+    items = carousel_items(books, authors, full, here, formato, destinos)
     return (f'<section class="catalogue-related" data-related-carousel aria-labelledby="{ident}">'
             f'<div class="catalogue-related__head"><h2 id="{ident}">{esc(heading)}</h2>' + carousel_controls(ident, which) + '</div>'
             f'<ul id="{ident}-list" tabindex="0" aria-label="{esc(label)}">' + items + '</ul>' + more + '</section>')
@@ -7784,7 +7809,7 @@ def render_sagas_index(sagas, data, template):
            ('¿Qué sagas se venden más ahora?', 'Por ventas en Amazon: ' + '; '.join(f'«{s["nombre"]}»' + (f', de {s["autores"][0]}' if s['autores'] and s['autores'][0] not in COLLECTIVE_AUTHORS else '') for s in orden[:5]) + '.'),
            ('¿Cuál es la saga más larga del catálogo?', f'«{larga["nombre"]}», con {len(larga["entregas"])} libros.')]
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + '<header class="bk-continuacion"><h1>' + SAGAS_NOMBRE + '</h1><p>' + esc(summary) + '</p></header>' + filas
+            + '<header class="bk-continuacion"><h1>' + SAGAS_NOMBRE + '</h1><p>' + esc(summary) + '</p></header>' + busca_en_lista('Busca una saga o su autor') + filas
             + ficha_seccion('sagas-todas', 'Todas, de la A a la Z', lista)
             + ficha_preguntas('sagas-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + '</main>')
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -8042,11 +8067,11 @@ def render_parecidos(b, picks, data, template):
     facts = ('<p>Cada libro comparte con «' + esc(shown) + '» al menos un género de Amazon y, además, el público, el autor o la saga. '
              'No se cuentan otras ediciones del mismo libro.</p>'
              '<p><a href="' + url(b) + '">Ver la ficha de «' + esc(shown) + '»</a></p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="' + url(b) + '">' + esc(shown) + '</a></li><li aria-current="page">Libros parecidos</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Libros parecidos · Libros recomendados</p><h1>' + esc(heading) + '</h1><p>' + esc(summary) + '</p></header>'
-            '<section aria-labelledby="parecidos-lista"><h2 id="parecidos-lista">Libros parecidos a ' + esc(shown) + '</h2>' + facts
-            + '<ol class="catalogue-author-books">' + _book_items([x for x, _, _ in picks], notes, anchor) + '</ol></section>'
-            '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (shown, url(b)), ('Libros parecidos', parecidos_url(b))]
+    main = ficha_portada(trail, esc(heading),
+                         ficha_seccion('parecidos-lista', 'Libros parecidos a ' + esc(shown), '<ul class="catalogue-related__rejilla">' + carousel_items([(x, notes[x['id']]) for x, _, _ in picks]) + '</ul>', 'catalogue-related catalogue-related--rejilla')
+                         + ficha_seccion('parecidos-criterio', 'Cómo se eligen', facts, 'bk-caja')
+                         + '<div class="catalogue-end"><a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>', '<p>' + esc(summary) + '</p>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#parecidos', 'name': title, 'numberOfItems': len(picks),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(x), 'name': display_title(x['titulo'])} for i, (x, _, _) in enumerate(picks)]}
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -8054,8 +8079,9 @@ def render_parecidos(b, picks, data, template):
          'about': {'@id': SITE + url(b) + '#book'},
          'dateModified': max(x['fecha_actualizacion'] for x in [b, *(x for x, _, _ in picks)]), 'mainEntity': {'@id': canonical + '#parecidos'}},
         item_list,
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (shown, url(b)), ('Libros parecidos', parecidos_url(b))])]}
+        _breadcrumb_schema(trail)]}
     page = render_detail_page(template, main, canonical, title + ' | David Porto Díaz', summary, schema, b)
+    page = page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
     if not parecidos_indexable(picks):
         page = page.replace('<meta name="robots" content="index,follow,max-image-preview:large" />', '<meta name="robots" content="noindex,follow" />', 1)
     return page
@@ -8323,7 +8349,7 @@ def render_oficio_indice(oficio, gente, data, template):
         letras.setdefault(p['slug'][0].upper(), []).append(p)
     summary = f'{miles(len(gente))} personas: {o["del_libro"][:1].lower() + o["del_libro"][1:]} del catálogo, con todas sus obras y los autores con los que trabajan.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p>' + oficios_enlaces(data, oficio) + '</header>'
+            + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p>' + oficios_enlaces(data, oficio) + '</header>' + busca_en_lista('Busca un nombre')
             + ficha_seccion('oficio-mas', 'Con más obras', '<ul class="bk-ranking">' + ''.join(fila(p) for p in gente[:20]) + '</ul>', 'bk-caja')
             + ''.join(ficha_seccion('letra-' + l.lower(), l, '<ul class="bk-ranking">' + ''.join(fila(p) for p in ps) + '</ul>') for l, ps in sorted(letras.items()))
             + '</main>')
@@ -8437,7 +8463,7 @@ def render_premios_indice(paginas, data, template, root=ROOT):
 
     grupos = [(g, [p for p in paginas if p['grupo'] == g['id']]) for g in premios_libros.lista(root)['grupos']]
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + '<header class="bk-continuacion"><h1>Premios literarios</h1><p>' + esc(summary) + '</p></header>'
+            + '<header class="bk-continuacion"><h1>Premios literarios</h1><p>' + esc(summary) + '</p></header>' + busca_en_lista('Busca un premio o un ganador')
             + ''.join(ficha_seccion('premios-' + g['id'], esc(g['nombre']), '<ul class="bk-ranking bk-ranking--papel">' + ''.join(map(fila, ps)) + '</ul>', 'bk-caja') for g, ps in grupos if ps)
             + PREMIOS_FUENTE + '</main>')
     schema = {'@context': 'https://schema.org', '@graph': [
@@ -8614,7 +8640,7 @@ def render_pantalla_personas(oficio, gente, data, template):
     summary = f'{miles(len(gente))} personas con dos o más películas o series basadas en libros del catálogo, ' + {
         'actores': 'con sus personajes', 'directores': 'con lo que han dirigido', 'musicos': 'con sus bandas sonoras'}[oficio] + ' y los libros de cada una.'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p>' + oficios_enlaces(data, oficio) + '</header>'
+            + '<header class="bk-continuacion"><h1>' + esc(o['muchos']) + '</h1><p>' + esc(summary) + '</p>' + oficios_enlaces(data, oficio) + '</header>' + busca_en_lista('Busca un nombre')
             + ficha_seccion('oficio-mas', 'Con más películas y series', '<ul class="bk-ranking bk-ranking--papel">' + ''.join(fila(p) for p in gente[:20]) + '</ul>', 'bk-caja')
             + ''.join(ficha_seccion('letra-' + l.lower(), l, '<ul class="bk-ranking bk-ranking--papel">' + ''.join(fila(p) for p in ps) + '</ul>') for l, ps in sorted(letras.items()))
             + '</main>')
@@ -8801,30 +8827,27 @@ def render_category(c, data, books, template, active_authors=()):
     summary = ' '.join(facts)
     intro_html = '<p>' + esc(summary) + (' Con más libros: ' + _spanish_list([author_link(n) + ' (' + str(k) + ')' for n, k in top_authors[:3]]) + '.' if top_authors else '') + '</p>'
 
-    def section(key, title, intro, items):
-        return ('<section aria-labelledby="category-' + key + '"><h2 id="category-' + key + '">' + esc(title) + '</h2><p>' + esc(intro)
-                + '</p><ul class="catalogue-author-books">' + _book_items(items, None, anchor) + '</ul></section>') if items else ''
+    def section(key, title, label, which, items, more=''):
+        return carousel('category-' + key, title, label, which, [(b, publication_date_label(b)) for b in items], full=True, more=more) if items else ''
 
     # Con «Incluir próximamente»: la cifra del enlace cuenta también lo que aún no ha salido (789, no 722).
     whole = '&estado=todos'
     if parent:
         fragment = 'grande=' + c['tipo'] + '&tipo=' + c['slug']
-        children = [('<a href="/recomendaciones/#' + esc(fragment + '&gen=' + s + whole) + '">' + esc(n) + '</a>', k) for s, n, k in c['subs'][:CATEGORY_CHILDREN]]
+        children = [('/recomendaciones/#' + fragment + '&gen=' + s + whole, n, k) for s, n, k in c['subs'][:CATEGORY_CHILDREN]]
         children_title = 'Subgéneros'
         siblings = [g for g in parent['generos'] if g is not c and g['page']][:CATEGORY_RELATED]
-        related = ([('<a href="' + parent['link'] + '">' + esc(parent['title']) + '</a>', len(parent['libros']))] if parent['page'] else []) + [
-            ('<a href="' + g['link'] + '">' + esc(g['title']) + '</a>', len(g['libros'])) for g in siblings]
+        related = ([(parent['link'], parent['title'], len(parent['libros']))] if parent['page'] else []) + [(g['link'], g['title'], len(g['libros'])) for g in siblings]
     else:
         fragment = 'grande=' + c['tipo']
-        children = [('<a href="' + esc(g['link']) + '">' + esc(g['title']) + '</a>', len(g['libros']))
+        children = [(g['link'], g['title'], len(g['libros']))
                     for g in c['generos'] if g['key'] not in category_config()['excluir']][:CATEGORY_CHILDREN]
         children_title = 'Géneros'
-        related = [('<a href="' + t['link'] + '">' + esc(t['title']) + '</a>', len(t['libros'])) for t in amazon_categories(data, books)
+        related = [(t['link'], t['title'], len(t['libros'])) for t in amazon_categories(data, books)
                    if t is not c and t['page']][:CATEGORY_RELATED]
-    children_html = ('<section aria-labelledby="category-children"><h2 id="category-children">' + children_title + ' de ' + esc(_lower_first(heading)) + '</h2><ul class="directory-list">'
-                     + ''.join('<li>' + a + ' (' + miles(k) + ')</li>' for a, k in children) + '</ul></section>') if children else ''
-    authors_html = ('<section aria-labelledby="category-authors"><h2 id="category-authors">Autores con más libros</h2><p>'
-                    + ', '.join(author_link(n) + ' (' + str(k) + ')' for n, k in top_authors) + '.</p></section>') if top_authors else ''
+    cuantos = lambda filas: ficha_papel([(href, text, miles(k) + (' libro' if k == 1 else ' libros')) for href, text, k in filas])  # noqa: E731
+    children_html = ficha_seccion('category-children', children_title + ' de ' + esc(_lower_first(heading)), cuantos(children), 'bk-caja') if children else ''
+    authors_html = ficha_seccion('category-authors', 'Autores con más libros', '<ul class="bk-ranking">' + ''.join('<li><span>' + author_link(n) + '</span> <small>' + miles(k) + (' libro' if k == 1 else ' libros') + '</small></li>' for n, k in top_authors) + '</ul>', 'bk-caja') if top_authors else ''
     label = _lower_first(heading)
     faq = []
     if upcoming:
@@ -8833,25 +8856,22 @@ def render_category(c, data, books, template, active_authors=()):
         faq.append(('¿Cuáles son las últimas novedades en ' + label + '?', 'Las más recientes: ' + '; '.join('«' + display_title(b['titulo']) + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in released[:3]) + '.'))
     if top_authors:
         faq.append(('¿Qué autores tienen más libros en ' + label + '?', ', '.join(n + ' (' + str(k) + ')' for n, k in top_authors[:5]) + '.'))
-    faq_html = ('<section aria-labelledby="category-faq"><h2 id="category-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>') if faq else ''
-    related_html = ('<section aria-labelledby="category-related"><h2 id="category-related">Categorías relacionadas</h2><ul class="directory-list">'
-                    + ''.join('<li>' + a + ' (' + miles(k) + ')</li>' for a, k in related) + '</ul></section>') if related else ''
+    faq_html = ficha_preguntas('category-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(a) + '</p>') for q, a in faq))
+    related_html = ficha_seccion('category-related', 'Categorías relacionadas', cuantos(related), 'bk-caja') if related else ''
     all_link = '/recomendaciones/#' + esc(fragment + whole)
-    actions = ([('#category-recent', 'Novedades')] if shown_recent else []) + ([('#category-upcoming', 'Próximos lanzamientos')] if shown_upcoming else []) + [(all_link, 'Ver los ' + miles(count) + ' libros con filtros')]
-    actions_html = '<nav class="genre-actions" aria-label="Explorar ' + esc(label) + '">' + ''.join('<a href="' + h + '">' + esc(t) + '</a>' for h, t in actions) + '</nav>'
+    all_html = '<p class="bk-ver-todo"><a href="' + all_link + '">Ver los ' + miles(count) + ' libros con filtros</a></p>'
+    tabs = ficha_pestanas([('category-' + key, text) for key, text, on in (('recent', 'Novedades', shown_recent), ('upcoming', 'Próximos', shown_upcoming), ('latest', 'Más libros', latest),
+                                                                         ('children', children_title, children), ('authors', 'Autores', top_authors), ('faq', 'Preguntas', faq)) if on])
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Categorías', CATEGORIES_BASE)]
     if parent:
         trail.append((parent['nombre'], parent['link']))
     trail.append((c['nombre'], c['link']))
-    crumbs = ''.join('<li><a href="' + h + '">' + esc(n) + '</a></li>' for n, h in trail[:-1]) + '<li aria-current="page">' + esc(c['nombre']) + '</li>'
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Categorías · Libros recomendados</p><h1>' + esc(heading) + '</h1>' + intro_html + actions_html + '</header>'
-            + children_html
-            + section('recent', 'Novedades', 'Publicados en los últimos ' + str(NOVELTY_DAYS) + ' días.', shown_recent)
-            + section('upcoming', 'Próximos lanzamientos', 'Por fecha de salida prevista, de la más cercana a la más lejana.', shown_upcoming)
-            + section('latest', 'Más libros recientes', 'Ediciones ordenadas de la más reciente a la más antigua.', latest)
-            + authors_html + faq_html + related_html
-            + '<div class="catalogue-end"><a class="text-action" href="' + CATEGORIES_BASE + '">Todas las categorías</a> · <a class="text-action" href="' + all_link + '">Explorar con filtros</a></div></main>')
+    main = ficha_portada(trail, esc(heading), tabs
+                         + section('recent', 'Novedades', 'Novedades de ' + label, 'nuevos', shown_recent)
+                         + section('upcoming', 'Próximos lanzamientos', 'Próximos lanzamientos de ' + label, 'próximos', shown_upcoming)
+                         + section('latest', 'Más libros recientes', 'Más libros de ' + label, 'recientes', latest)
+                         + children_html + authors_html + faq_html + related_html
+                         + '<div class="catalogue-end"><a class="text-action" href="' + CATEGORIES_BASE + '">Todas las categorías</a> · <a class="text-action" href="' + all_link + '">Explorar con filtros</a></div>', intro_html + all_html)
     listed = shown_recent + shown_upcoming + latest
     item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': heading, 'numberOfItems': len(listed),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(listed)]}
@@ -8860,7 +8880,8 @@ def render_category(c, data, books, template, active_authors=()):
          'about': {'@type': 'Thing', 'name': c['nombre']}, 'dateModified': genre_modified(selected, anchor),
          'mainEntity': {'@id': canonical + '#lista'}, 'isPartOf': {'@id': SITE + (parent['link'] if parent and parent['page'] else CATEGORIES_BASE)}},
         item_list, _breadcrumb_schema(trail)]}
-    return render_detail_page(template, main, canonical, _category_title(heading), summary, schema, (listed or selected)[0])
+    page = render_detail_page(template, main, canonical, _category_title(heading), summary, schema, (listed or selected)[0])
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 def render_categories_index(data, books, template):
@@ -8874,20 +8895,18 @@ def render_categories_index(data, books, template):
         if not (t['page'] or items):
             continue
         head = '<a href="' + t['link'] + '">' + esc(t['nombre']) + '</a>' if t['page'] else esc(t['nombre'])
-        blocks += ('<section aria-labelledby="cat-' + t['slug'] + '"><h2 id="cat-' + t['slug'] + '">' + head + ' (' + miles(len(t['libros'])) + ')</h2>'
-                   + ('<ul class="directory-list">' + ''.join('<li><a href="' + g['link'] + '">' + esc(g['title']) + '</a> (' + miles(len(g['libros'])) + ')</li>' for g in items) + '</ul>' if items else '')
-                   + '</section>')
+        blocks += ficha_seccion('cat-' + t['slug'], head + ' <small>' + miles(len(t['libros'])) + ' libros</small>', ficha_papel([(g['link'], g['title'], miles(len(g['libros'])) + ' libros') for g in items]) if items else '', 'bk-caja')
     summary = (miles(len(pages)) + ' categorías de libros del árbol de Amazon con página propia, de ' + miles(len(tree))
                + ' tipos de libro: novedades, próximos lanzamientos y autores con más libros de cada una.')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Categorías</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Libros recomendados</p><h1>Libros por categoría</h1><p>' + esc(summary) + '</p></header>'
-            + blocks
-            + '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Categorías', CATEGORIES_BASE)]
+    main = ficha_portada(trail, 'Libros por categoría', busca_en_lista('Busca una categoría') + blocks
+                         + '<div class="catalogue-end"><a class="text-action" href="' + WEEK_URL + '">Libros que salen esta semana</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>', '<p>' + esc(summary) + '</p>')
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros por categoría', 'description': summary, 'inLanguage': 'es',
          'dateModified': genre_modified(books, data_anchor(books)), 'hasPart': [{'@id': SITE + c['link']} for c in pages]},
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Categorías', CATEGORIES_BASE)])]}
-    return render_detail_page(template, main, canonical, 'Libros por categoría: novedades y próximos | David Porto Díaz', summary, schema)
+        _breadcrumb_schema(trail)]}
+    page = render_detail_page(template, main, canonical, 'Libros por categoría: novedades y próximos | David Porto Díaz', summary, schema)
+    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 def category_registry_entries(pages):
@@ -8987,7 +9006,7 @@ def render_week_page(books, data, template):
                    + ': por día de salida, con editorial y edición de cada uno.')
     else:
         summary = 'Esta semana, del ' + label + ', no hay libros con día de salida en el catálogo. Debajo, lo que llega las próximas semanas.'
-    shown = []
+    shown, tabs = [], []
     days = ''
     for offset in range(7):
         day = monday + timedelta(days=offset)
@@ -8998,28 +9017,27 @@ def render_week_page(books, data, template):
         shown += visible
         name = DAYS_ES[offset].capitalize() + ' ' + str(day.day) + ' de ' + MONTHS_ES[day.month]
         state = 'hoy' if day == today else ('ya a la venta' if day < today else 'próximamente')
-        more = ('<p><a href="' + esc(catalogue_range_url(day, day)) + '">Ver los ' + str(len(selected)) + ' libros del ' + esc(DAYS_ES[offset]) + '</a></p>') if len(selected) > len(visible) else ''
-        days += ('<section aria-labelledby="week-' + day.isoformat() + '"><h2 id="week-' + day.isoformat() + '">' + esc(name) + ' · ' + str(len(selected))
-                 + (' libro' if len(selected) == 1 else ' libros') + '</h2><p>' + esc(state.capitalize()) + '.</p><ul class="catalogue-author-books">' + _book_items(visible, anchor=anchor) + '</ul>' + more + '</section>')
+        more = ('<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(day, day)) + '">Ver los ' + str(len(selected)) + ' libros del ' + esc(DAYS_ES[offset]) + '</a></p>') if len(selected) > len(visible) else ''
+        days += carousel('week-' + day.isoformat(), name + ' · ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'), 'Libros del ' + DAYS_ES[offset], 'del ' + DAYS_ES[offset],
+                         [(b, state.capitalize()) for b in visible], full=True, more=more)
+        tabs.append(('week-' + day.isoformat(), DAYS_ES[offset].capitalize() + ' ' + str(day.day)))
     genres = top_genres(week, 10)
     context = ''
     if genres:
-        context = ('<section aria-labelledby="week-genres"><h2 id="week-genres">Géneros de la semana</h2><p>'
-                   + ' · '.join('<a href="' + esc(pages.get(c['ruta'], c['href'])) + '">' + esc(c['nombre']) + '</a> (' + str(n) + ')' for c, n in genres) + '</p>'
-                   + '<p><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver los ' + str(len(week)) + ' libros de la semana con filtros de formato, edad y precio</a>.</p></section>')
-    ahead = ''
-    ahead_facts = []
+        context = ficha_seccion('week-genres', 'Géneros de la semana', ficha_papel([(pages.get(c['ruta'], c['href']), c['nombre'], str(n) + (' libro' if n == 1 else ' libros')) for c, n in genres])
+                                + '<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver los ' + str(len(week)) + ' libros de la semana con filtros</a></p>', 'bk-caja')
+    ahead, ahead_facts = [], []
     for k in range(1, WEEK_AHEAD + 1):
         first = monday + timedelta(days=7 * k)
         selected = between(first, first + timedelta(days=6))
         if not selected:
             continue
         lead = top_genres(selected, 3)
-        ahead += ('<li><a href="' + esc(catalogue_range_url(first, first + timedelta(days=6))) + '">Semana del ' + esc(week_range_label(first)) + '</a>: '
-                  + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + (' (' + ', '.join(esc(c['nombre']) + ' ' + str(n) for c, n in lead) + ')' if lead else '') + '</li>')
+        ahead.append((catalogue_range_url(first, first + timedelta(days=6)), 'Semana del ' + week_range_label(first),
+                      str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + (': ' + ', '.join(c['nombre'] + ' ' + str(n) for c, n in lead) if lead else '')))
         ahead_facts.append('del ' + week_range_label(first) + ', ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'))
-    upcoming_html = ('<section aria-labelledby="week-ahead"><h2 id="week-ahead">Las próximas semanas</h2><ul>' + ahead + '</ul>'
-                     '<p><a href="/' + ICS_PATH + '">Añadir los próximos lanzamientos a tu calendario</a> · <a href="/' + NEWS_FEED_PATH + '">Novedades por RSS</a></p></section>') if ahead else ''
+    upcoming_html = ficha_seccion('week-ahead', 'Las próximas semanas', ficha_papel(ahead)
+                                  + '<p class="bk-ver-todo"><a href="/' + ICS_PATH + '">Añadir los próximos lanzamientos a tu calendario</a> · <a href="/' + NEWS_FEED_PATH + '">Novedades por RSS</a></p>', 'bk-caja') if ahead else ''
     faq = [('¿Qué libros salen esta semana en España?',
             ('Del ' + label + ' salen ' + str(len(week)) + ' libros del catálogo; por ejemplo: ' + '; '.join('«' + display_title(b['titulo']) + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in sorted(week, key=lambda b: (weight(b), b['fecha_publicacion'], b['titulo'].casefold(), b['id']))[:3]) + '.') if week
             else 'Del ' + label + ' no hay libros con día de salida en el catálogo.')]
@@ -9027,11 +9045,11 @@ def render_week_page(books, data, template):
         faq.append(('¿Qué géneros tienen más novedades esta semana?', ', '.join(c['nombre'] + ' (' + str(n) + ')' for c, n in genres[:5]) + '.'))
     if ahead_facts:
         faq.append(('¿Qué libros salen las próximas semanas?', 'Semana ' + '; semana '.join(ahead_facts[:3]) + '. Puedes suscribirte al calendario de próximos lanzamientos.'))
-    faq_html = '<section aria-labelledby="week-faq"><h2 id="week-faq">Preguntas frecuentes</h2>' + ''.join('<h3>' + esc(q) + '</h3><p>' + esc(a) + '</p>' for q, a in faq) + '</section>'
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue catalogue-author-page" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li aria-current="page">Novedades de la semana</li></ol></nav>'
-            '<header class="catalogue-author-hero"><p class="eyebrow">Novedades · Libros recomendados</p><h1>Libros que salen esta semana en España (' + esc(label) + ')</h1><p>' + esc(summary) + '</p></header>'
-            + context + days + upcoming_html + launch_links(launch_slugs(data, books)) + faq_html
-            + '<div class="catalogue-end"><a class="text-action" href="' + CATEGORIES_BASE + '">Libros por categoría</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div></main>')
+    faq_html = ficha_preguntas('week-faq', 'Preguntas', ''.join(detail_question(q, '<p>' + esc(a) + '</p>') for q, a in faq))
+    tabs += [(i, t) for i, t, on in (('week-genres', 'Géneros', genres), ('week-ahead', 'Próximas semanas', ahead), ('week-faq', 'Preguntas', True)) if on]
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Novedades de la semana', WEEK_URL)]
+    main = ficha_portada(trail, 'Libros que salen esta semana en España (' + esc(label) + ')', ficha_pestanas(tabs) + days + context + upcoming_html + launch_links(launch_slugs(data, books)) + faq_html
+                         + '<div class="catalogue-end"><a class="text-action" href="' + CATEGORIES_BASE + '">Libros por categoría</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>', '<p>' + esc(summary) + '</p>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#lista', 'name': 'Libros que salen del ' + label, 'numberOfItems': len(shown),
                  'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'url': SITE + url(b), 'name': display_title(b['titulo'])} for i, b in enumerate(shown)]}
     modified = max([monday.isoformat()] + ([genre_modified(week, anchor)] if week else []))
@@ -9039,10 +9057,10 @@ def render_week_page(books, data, template):
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros que salen esta semana en España', 'description': summary,
          'inLanguage': 'es', 'dateModified': min(modified, anchor), 'temporalCoverage': monday.isoformat() + '/' + sunday.isoformat(), 'mainEntity': {'@id': canonical + '#lista'}},
         item_list,
-        _breadcrumb_schema([('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Novedades de la semana', WEEK_URL)])]}
+        _breadcrumb_schema(trail)]}
     page = render_detail_page(template, main, canonical, 'Libros que salen esta semana en España | David Porto Díaz', summary, schema, (shown or dated or books)[0])
     feed = '<link rel="alternate" type="application/rss+xml" title="Novedades de libros" href="/' + NEWS_FEED_PATH + '">'
-    return page.replace('</head>', feed + '\n</head>', 1)
+    return page.replace('</head>', feed + '\n' + FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
 # Próximos lanzamientos de un género, por semanas (David, 27/12: la de misterio, aprobada; las demás, con el mismo diseño). Una página fija que se renueva sola, no una por

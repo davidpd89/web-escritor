@@ -1,7 +1,7 @@
 /* Professional resources V1 — publisher directory as an editorial ledger. */
 html.v1 .editorial-card[hidden]{display:none}
 html.v1 [data-editoriales-directory] .id-cards{display:block;border-top:1px solid var(--color-border)}
-html.v1 [data-editoriales-directory] .editorial-card{margin:0;padding:1.35rem 0;border:0;border-bottom:1px solid var(--color-border);border-radius:0;box-shadow:none;background:transparent}
+html.v1 [data-editoriales-directory] .editorial-card{content-visibility:auto;contain-intrinsic-size:auto 490px;margin:0;padding:1.35rem 0;border:0;border-bottom:1px solid var(--color-border);border-radius:0;box-shadow:none;background:transparent}
 /* Flex children default to min-width:auto, so a long title could not shrink
    and pushed the "Verificado" badge out of the card: 6px of horizontal page
    overflow at 1440px, where the card grid lands on five narrow columns.
