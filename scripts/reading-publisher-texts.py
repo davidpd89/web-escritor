@@ -151,7 +151,7 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
     rows = []
     for p in publishers:
-        n = len(publisher_books(p, books))
+        n = sum(map(au.portada_provisional.en_la_web, publisher_books(p, books)))  # solo libros con página
         if not n:
             continue
         h = source_hash(p)  # solo mira la identidad: montar el payload de cada sello eran 36 minutos del relevo (27/12)

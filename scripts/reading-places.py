@@ -42,6 +42,7 @@ def load_module(name, rel):
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import demanda_google  # noqa: E402
 import documentar_obras  # noqa: E402
+import portada_provisional  # noqa: E402
 
 st = load_module('reading_screen_texts_for_places', 'scripts/reading-screen-texts.py')
 au, rt, catalogue = st.au, st.rt, st.catalogue
@@ -54,7 +55,7 @@ def hechos(out=OUT):
 
 
 def con_lugar(b):
-    return b['estado'] == 'publicado' and any(CON_LUGAR.search(r) for r in b.get('categorias_amazon') or [] if isinstance(r, str))
+    return portada_provisional.en_la_web(b) and any(CON_LUGAR.search(r) for r in b.get('categorias_amazon') or [] if isinstance(r, str))
 
 
 def libros_pendientes(books, vistos, buscados=None):

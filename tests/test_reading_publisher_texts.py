@@ -54,6 +54,8 @@ class SellosDelDirectorioTest(unittest.TestCase):
             _, books, publishers = rpt.context(root, data)
             self.assertEqual([(p['slug'], p['grupo'], len(rpt.publisher_books(p, books))) for p in publishers],
                              [('sello-norte', 'Grupo Faro', 1), ('casa-sur', 'Grupo Faro', 2)])
+            books[-1]['autopublicado'] = True  # 31/12: sin libros con página no se pide el texto
+            self.assertEqual([p['slug'] for p in rpt.pending(data, books, publishers, {}, root / 'out')], ['casa-sur'])
 
 
 class ValidateTest(unittest.TestCase):

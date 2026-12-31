@@ -35,6 +35,7 @@ from gpt_modo import modo as gpt_modo  # noqa: E402
 from reading_titles import display_title  # noqa: E402
 import coherencia_sagas  # noqa: E402  (el número en la saga no es el puesto en nuestra lista)
 import demanda_google  # noqa: E402
+import portada_provisional  # noqa: E402  (qué libros tienen página)
 import texto_fuentes  # noqa: E402  (fuentes que no lo son y frases de lo que no se encontró)
 import textos_ya_publicados  # noqa: E402
 
@@ -259,7 +260,9 @@ def pending(data, books, authors, state=None, out=OUT, today=None, buscados=None
     votes = catalogue.audit_ratings()
     rows = []
     for a in authors:
-        if not eligible(a, books):
+        # 31/12: 2.234 textos hechos (el 12 %) eran de autores sin ningún libro con página, así que nadie los veía. Entran solos
+        # cuando su libro tiene portada. Es solo la cola: lo ya hecho se conserva y se publica igual.
+        if not eligible(a, books) or not any(map(portada_provisional.en_la_web, author_books(a, books))):
             continue
         # La huella solo mira la identidad: montar aquí el payload entero (con sus autores parecidos) de cada uno costaba
         # minutos con los 26.000 autores que ya tienen página (25/12).

@@ -54,6 +54,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import amazon_fichas_completas as fichas  # noqa: E402
 import gh_listas  # noqa: E402
+import portada_provisional  # noqa: E402
 import resenas_piloto as piloto  # noqa: E402  (listas del contrato del piloto y carga del catálogo)
 import textos_casi_duplicados as tcd  # noqa: E402
 from reading_amazon_market import edge_extract, page_is_captcha  # noqa: E402
@@ -167,7 +168,7 @@ def prioridad(catalogo, auditoria, buscados=None):
     cola, obras = [], set()
     for clave in sorted(buscados or {}, key=lambda k: (-buscados[k], k)):
         libro = catalogo.get(clave) or {}
-        if (libro.get('estado') == 'publicado' and (libro.get('sinopsis_completa') or '').strip()
+        if (portada_provisional.en_la_web(libro) and (libro.get('sinopsis_completa') or '').strip()
                 and (libro.get('fecha_publicacion') or '9') <= hoy() and piloto.clave_obra(libro) not in obras):
             obras.add(piloto.clave_obra(libro))
             cola.append((libro, ((auditoria.get(clave) or {}).get('valoracion') or {}).get('numero_valoraciones') or 0))

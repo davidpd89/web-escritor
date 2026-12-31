@@ -35,6 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import portada_provisional  # noqa: E402
 import textos_casi_duplicados as tcd  # noqa: E402
 
 SALIDA = ROOT / 'data' / 'resenas-seo-piloto.json'
@@ -146,7 +147,7 @@ def seleccionar(catalogo, auditoria, n=10):
         libro = catalogo.get(k)
         if not val.get('numero_valoraciones') or not libro:
             continue
-        if libro.get('estado') != 'publicado' or not (libro.get('sinopsis_completa') or '').strip():
+        if not portada_provisional.en_la_web(libro) or not (libro.get('sinopsis_completa') or '').strip():
             continue
         filas.append((-val['numero_valoraciones'], k, libro, val, v.get('fecha')))
     filas.sort(key=lambda f: (f[0], f[1]))
