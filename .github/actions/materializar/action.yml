@@ -68,6 +68,7 @@ runs:
           pagefind
           data/content-registry.json
           .local/materializado.huella
+          .local/materializado.despues.huella
         key: generados-v4-${{ steps.huella.outputs.huella }}
     # ADR 0003 fase 1c: tras una fusión, los QA que arrancan a la vez no construyen cada uno: esperan a que
     # «Generados en main» guarde la caché en main (scripts/esperar_cache_main.py). Fase 2a: en una PR esperan al
@@ -108,6 +109,7 @@ runs:
           pagefind
           data/content-registry.json
           .local/materializado.huella
+          .local/materializado.despues.huella
         key: ${{ steps.restore.outputs.cache-primary-key }}
     # --asegurar no hace nada mientras lo generado esté versionado (el checkout ya lo trae) y, tras el corte,
     # construye con la cadena única. Solo se guarda caché si de verdad construyó.
@@ -145,6 +147,7 @@ runs:
           pagefind
           data/content-registry.json
           .local/materializado.huella
+          .local/materializado.despues.huella
         key: ${{ steps.restore.outputs.cache-primary-key }}
     # Solo mientras lo generado esté versionado: tras el corte la cadena ya deja pagefind/ (va en la caché de arriba).
     # Pagefind fuera de git (primer paso del corte): el índice depende del HTML versionado, no del código, así que

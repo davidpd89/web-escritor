@@ -294,7 +294,7 @@ def lineas_de_procesos() -> str | None:
     return r.stdout.lower().replace('\\', '/') if r.returncode == 0 else None
 
 
-LOCAL_DESECHABLE = {'__pycache__', 'materializado.huella'}
+LOCAL_DESECHABLE = {'__pycache__', 'materializado.huella', 'materializado.despues.huella'}
 
 
 def estado_local(path: Path) -> bool:

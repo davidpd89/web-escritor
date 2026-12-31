@@ -65,6 +65,9 @@ FUENTES = ('data/**', 'scripts/build-*.py', 'scripts/materializar_generados.py',
            '**/*.html.tmpl', '**/*.html')
 TESTIGO = 'assets/page-order.generated.js'   # si está versionado, lo generado sigue en git (antes del corte)
 HUELLA = Path('.local') / 'materializado.huella'
+# Huella del árbol DESPUÉS de construir. La cadena reescribe ficheros versionados que también son fuente (las
+# convocatorias del día, ver DEL_DIA): con la caché restaurada el árbol ya no tiene la huella con la que se construyó.
+HUELLA_DESPUES = Path('.local') / 'materializado.despues.huella'
 
 
 # Páginas escritas a mano dentro de carpetas generadas: son fuente y se versionan (.gitignore las niega con `!`).
@@ -233,12 +236,15 @@ def asegurar(root: Path = ROOT) -> bool:
     if versionado(root):
         return False
     actual, marca = huella(root), root / HUELLA
-    if (root / TESTIGO).exists() and marca.exists() and marca.read_text(encoding='utf-8') == actual:
+    despues = root / HUELLA_DESPUES
+    if (root / TESTIGO).exists() and any(m.exists() and m.read_text(encoding='utf-8') == actual for m in (marca, despues)):
         return False
     print('Materializando lo generado (cambiaron las fuentes)…', flush=True)
     construir(root)
     marca.parent.mkdir(parents=True, exist_ok=True)
     marca.write_text(actual, encoding='utf-8')
+    # 31/12: cada despliegue entre medianoche y el refresco del radar restauraba la caché buena y lo rehacía todo (22 min).
+    despues.write_text(huella(root), encoding='utf-8')
     return True
 
 

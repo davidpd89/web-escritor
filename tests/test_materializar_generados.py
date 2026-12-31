@@ -195,7 +195,8 @@ jobs:
         self.assertIn('key: generados-v4-${{ steps.huella.outputs.huella }}', texto)
         self.assertIn('python3 scripts/materializar_generados.py --huella', texto)
         # restore, restore2 (tras esperar al productor, ADR 0003 fase 1c) y save
-        self.assertEqual(texto.count('          ' + mat.HUELLA.as_posix() + chr(10)), 3)
+        for marca in (mat.HUELLA, mat.HUELLA_DESPUES):
+            self.assertEqual(texto.count('          ' + marca.as_posix() + chr(10)), 3)
         self.assertNotIn("hashFiles('data/**'", texto)
 
     def test_la_cache_lleva_las_carpetas_de_salida_de_la_cadena(self):
@@ -432,6 +433,30 @@ class AsegurarAntesDeLaSuite(unittest.TestCase):
             (root / mat.TESTIGO).unlink()
             self.assertTrue(self._asegurar(root, construidas))      # falta lo generado: se rehace
             self.assertEqual(len(construidas), 3)
+
+    def test_una_fuente_que_reescribe_la_cadena_no_obliga_a_construir_dos_veces(self):
+        """31/12: la cadena pone el día en convocatorias-escritores/index.html (versionado y fuente). El despliegue
+        restauraba la caché de main y, con ese fichero ya cambiado, lo volvía a construir todo."""
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            root, git = self._repo(d, versionar_generado=False)
+            pagina = root / mat.DEL_DIA[0]
+            pagina.parent.mkdir()
+            pagina.write_text('ayer', encoding='utf-8')
+            git('add', '.')
+            construidas = []
+            def construir(r):
+                construidas.append(r)
+                (r / mat.TESTIGO).write_text('//', encoding='utf-8')
+                pagina.write_text('hoy', encoding='utf-8')
+            with mock.patch.object(mat, 'construir', construir):
+                clave = mat.huella(root)
+                self.assertTrue(mat.asegurar(root))
+                self.assertEqual((root / mat.HUELLA).read_text(encoding='utf-8'), clave)  # la clave de la caché no cambia
+                self.assertFalse(mat.asegurar(root))      # el árbol restaurado es el resultado: nada que hacer
+                pagina.write_text('editada a mano', encoding='utf-8')
+                self.assertTrue(mat.asegurar(root))       # una edición sí se construye
+            self.assertEqual(len(construidas), 2)
 
 
 class RutasNuevas(unittest.TestCase):
