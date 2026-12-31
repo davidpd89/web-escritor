@@ -125,6 +125,17 @@ class Correos(unittest.TestCase):
         for trozo in (POR_CLAVE['colaborar'], POR_CLAVE['cable'], POR_CLAVE['idea']):
             self.assertIn(trozo, despues)
 
+    def test_a_quien_ya_dio_su_web_no_se_le_pregunta_si_tiene(self):
+        con = {**PERSONA, 'web': 'https://ana.example/'}
+        _, texto = correo.preguntas(con)
+        self.assertNotIn(POR_CLAVE['web'], texto)
+        self.assertNotIn('Si no la tienes', texto)
+        r, libres, _ = cuestionario.leer(texto.replace(cuestionario.CON_WEB['p'], cuestionario.CON_WEB['p'] + '\nA la portada'), con)
+        self.assertEqual(r['web'], 'A la portada')
+        self.assertEqual(cuestionario.web(r, con['web']), ('si', 'https://ana.example/'))
+        self.assertEqual(cuestionario.a_ficha(r, libres, con['web'])['redes'], [{'nombre': 'Su web', 'url': 'https://ana.example/'}])
+        self.assertIn('https://ana.example/', correo.segundo(con, 'nada')[1])
+
     def test_investigar_no_cuenta_nada_privado(self):
         texto = correo.investigar({**PERSONA, 'apertura': 'Me dijo que está enferma.'})
         self.assertIn('Ana Prueba', texto)

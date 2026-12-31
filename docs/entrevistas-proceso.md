@@ -9,7 +9,7 @@ Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositori
 
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
 2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se
-   rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `enlaces` (redes y web encontradas),
+   rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `web` (si nos la dio al escribir, para no preguntarle si tiene), `enlaces` (redes y web encontradas),
    `portada`, `en_la_web` (las fichas que ya existan), `a_elegir` (tres preguntas opcionales) y `colaborar` (tres ideas que le peguen).
 3. `entrevista_correo.py preguntas <persona.json>`: primer correo.
 4. Contesta en el propio correo. Su texto se guarda como `respuestas.txt` en la misma carpeta: vale con el correo citado o solo con números.
@@ -49,7 +49,7 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 ## Los correos
 
 El texto está en `scripts/entrevista_correo.py`. `python scripts/entrevista_borrador.py <correo>.html --hilo <dirección del hilo>`
-lo deja como respuesta a su correo, en borrador. A mano no se copia de la página: el ancho queda fijo en 600 px y en el móvil se sale.
+lo deja como respuesta a su correo, en borrador. Con `--rehacer` cambia el borrador que ya hubiera. A mano no se copia de la página: el ancho queda fijo en 600 px y en el móvil se sale.
 Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloques de color que se pueden saltar y lo largo, en la guía.
 
 | Correo | Qué lleva | Asunto, si no va en su hilo |

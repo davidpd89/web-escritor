@@ -51,6 +51,9 @@ BANCO = (
     campo('empezar', 'Si alguien no te ha leído, ¿por cuál de tus libros empieza?', destino='empezar'),
 )
 
+# La de «web» para quien ya nos dio la suya (`web` de persona.json).
+CON_WEB = campo('web', '¿A qué página de tu web quieres que enlace?', 'A la portada, a la del libro o a la que prefieras.')
+
 # El primer correo: (título, claves). PROPIAS, las pensadas para esa persona; OFICIO, la de su oficio; A_ELEGIR, las de `a_elegir`.
 PROPIAS, OFICIO, A_ELEGIR = 'propias', 'oficio', 'a_elegir'
 NECESARIO = (
@@ -101,6 +104,8 @@ def _llave(texto):
 def correo(dato, partes=NECESARIO + OPCIONAL):
     """[(título, [(número, clave, pregunta, ayuda)])], numeradas de corrido. Las propias llevan la clave (PROPIAS, posición)."""
     por_clave, n, salida = {c['clave']: c for c in BANCO}, 0, []
+    if dato.get('web'):
+        por_clave['web'] = CON_WEB
     especiales = {PROPIAS: [campo((PROPIAS, i), p) for i, p in enumerate(dato.get('propias', ()))],
                   OFICIO: [c for c in BANCO if c.get('oficio') == (dato.get('oficio') or 'Escritura')],
                   A_ELEGIR: [por_clave[k] for k in dato.get('a_elegir') or ELEGIBLES]}
@@ -126,11 +131,11 @@ def leer(texto, dato=None):
     dato = dato or {}
     propias = dato.get('propias', ())
     lineas = texto.replace('\r\n', '\n').replace('\xa0', ' ').split('\n')
-    por_texto = {**{_llave(c['p']): c['clave'] for c in BANCO}, **{_llave(p): (PROPIAS, i) for i, p in enumerate(propias)}}
+    por_texto = {**{_llave(c['p']): c['clave'] for c in (*BANCO, CON_WEB)}, **{_llave(p): (PROPIAS, i) for i, p in enumerate(propias)}}
     grupos = correo(dato)
     por_numero = {n: clave for _, grupo in grupos for n, clave, _, _ in grupo}
     cortes = {_llave(x) for x in (FIN, DESPEDIDA, *(titulo for titulo, _ in grupos))}
-    ayudas = {_llave(c['ayuda']) for c in BANCO if c['ayuda']}
+    ayudas = {_llave(c['ayuda']) for c in (*BANCO, CON_WEB) if c['ayuda']}
 
     # Contestó arriba con números y dejó el correo original debajo: solo cuenta lo de arriba.
     corte = next((i for i, x in enumerate(lineas) if CABECERA_CITA.match(x) or CITA.match(x)), len(lineas))
@@ -193,10 +198,12 @@ def direcciones(texto):
     return salida
 
 
-def web(respuestas):
-    """¿Tiene web? -> ('si', dirección) | ('quiere', '') | ('no', '') | ('', '') si no lo dice."""
+def web(respuestas, ya=''):
+    """¿Tiene web? -> ('si', dirección) | ('quiere', '') | ('no', '') | ('', '') si no lo dice. `ya`: la que nos dio al escribir."""
     dicho = respuestas.get('web', '')
     url = next((d['url'] for d in direcciones(dicho) if d['nombre'] == 'Su web'), '')
+    if ya:
+        return 'si', url or ya
     llave = _llave(dicho)
     if url or re.match(r'si\b', llave):
         return 'si', url
@@ -215,7 +222,7 @@ def colaboraciones(respuestas, dato=None):
     return [c for c, (patron, _, _) in COLABORA.items() if re.search(patron, dicho)]
 
 
-def a_ficha(respuestas, propias=()):
+def a_ficha(respuestas, propias=(), ya=''):
     """Coloca las respuestas en los campos de data/entrevistas/<slug>.json. Lo que no se publica (permiso, ideas…) no entra."""
     ficha = {'preguntas': [], 'propias': list(propias), 'estanteria': []}
     for c in BANCO:
@@ -228,7 +235,7 @@ def a_ficha(respuestas, propias=()):
             ficha['estanteria'] = [_recomendado(x) for x in r.split('\n') if x.strip()][:3]
         else:
             ficha[destino] = r
-    enlaces = direcciones('\n'.join(respuestas.get(k, '') for k in ('web', 'redes')))
+    enlaces = direcciones(f"{web(respuestas, ya)[1]}\n{respuestas.get('web', '')}\n{respuestas.get('redes', '')}")
     if enlaces:
         ficha['redes'] = enlaces
     return ficha

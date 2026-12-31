@@ -30,6 +30,7 @@ NUEVA = {
     'apertura': '',      # una frase sobre lo que contó en su correo
     'presentacion': '',  # la presentación que valida, 60-90 palabras
     'propias': [],       # 2 o 3 preguntas pensadas para esa persona (5 como máximo). La heredada: «Laura Gil te pregunta: ¿…?»
+    'web': '',           # su web, si la dio al escribir: así no se le pregunta si tiene
     'enlaces': [],       # web y perfiles suyos encontrados y abiertos, para que solo confirme
     'portada': '',       # dirección de la portada encontrada, si la hay
     'a_elegir': [],      # claves del banco para «Una pregunta más»; vacío, las de siempre
@@ -179,8 +180,8 @@ def cargar(ruta: Path) -> dict:
     for clave, valen in (('colaborar', cuestionario.COLABORA), ('a_elegir', [c['clave'] for c in cuestionario.BANCO if c.get('destino')])):
         if set(dato[clave]) - set(valen):
             raise CorreoError(f'{clave}: ' + ', '.join(valen))
-    if any(not url.startswith('https://') for url in [*dato['enlaces'], *filter(None, [dato['portada']])]):
-        raise CorreoError('enlaces y portada: direcciones completas, con https://')
+    if any(not url.startswith('https://') for url in [*dato['enlaces'], *filter(None, [dato['portada'], dato['web']])]):
+        raise CorreoError('web, enlaces y portada: direcciones completas, con https://')
     if any(url and not url.startswith(SITIO + '/') for url in dato['en_la_web'].values()):
         raise CorreoError(f'en_la_web: direcciones completas de {SITIO}')
     return dato
@@ -220,7 +221,7 @@ def que_hare(dato):
 
 INVESTIGAR = """Busca en internet información pública sobre {nombre} ({oficio}) y su libro «{libro}». Es para preparar una entrevista.
 
-Dame solo lo que hayas leído en una página, con su dirección al lado de cada dato. Si no encuentras algo, escribe «no encontrado».
+Dame solo lo que hayas leído en una página, con su dirección al lado de cada dato, escrita entera (https://…) y como texto, no como enlace con nombre. Si no encuentras algo, escribe «no encontrado».
 Si hay varias personas con ese nombre, dime cómo sabes que es la que hizo ese libro.
 
 1. Quién es: de dónde, a qué se dedica, qué más ha publicado y en qué orden.
@@ -248,7 +249,7 @@ def preguntas(dato):
              f'**La portada.** He encontrado [esta]({dato["portada"]}); si la tienes más grande, mándamela.' if dato['portada'] else '**La portada del libro** en alta resolución.',
              '**Lo que quieras enseñar:** tu mesa, un boceto, un mapa, una página con tachones, un vídeo.']
     antes = {
-        'Tu presentación': [p('Yo abriré la entrevista con este texto. Lo he escrito con lo que me contaste y lo que he leído sobre ti:'), cita(dato['presentacion'])],
+        'Tu presentación': [p('Yo abriré la entrevista con este texto. Lo he escrito con lo que me contaste y lo que hay publicado sobre ti:'), cita(dato['presentacion'])],
         'La entrevista': [p('Contesta como si me lo contaras en persona, sin preocuparte de que quede bonito. Escribe las respuestas para esta entrevista, sin copiarlas de otra web. '
                             'Si ya te han hecho alguna de estas preguntas, me gustará saber qué contestarías ahora.')],
         'Dónde encontrarte': [p('Esto saldrá en tu página, con sus enlaces.')]
@@ -258,8 +259,8 @@ def preguntas(dato):
         'Tu espacio en la web': [p('La entrevista no se queda sola. La uno a estas páginas para que quien llegue a una te descubra en las demás. No cuestan nada.'), fichas(que_hare(dato)),
                                  p('Cuantas más cosas tengan que no estén en otra parte, más fácil es que alguien llegue a ti buscando.')],
         'Que te encuentren en internet': [
-            lista('**Si tienes web,** enlaza la entrevista desde tu página de prensa o la del libro. Así el buscador entiende que todo habla de la misma persona. Te mandaré el enlace listo para pegar.',
-                  '**Si no la tienes,** tu entrevista y tu ficha pueden hacer de página tuya: ponlas en tus perfiles o al final del libro.',
+            lista(('**En tu web,**' if dato['web'] else '**Si tienes web,**') + ' enlaza la entrevista desde tu página de prensa o la del libro. Así el buscador entiende que todo habla de la misma persona. Te mandaré el enlace listo para pegar.',
+                  *(() if dato['web'] else ('**Si no la tienes,** tu entrevista y tu ficha pueden hacer de página tuya: ponlas en tus perfiles o al final del libro.',)),
                   '**En redes,** al compartir la entrevista sale sola una imagen con tu foto y una frase tuya. Te mandaré también el texto.',
                   '**Los textos, nuevos.** Cuando dos webs dicen lo mismo, el buscador suele enseñar solo una.'),
             p(f'{_a_guia("con-web", "En la guía lo explico paso a paso")}, con ejemplos para copiar.')],
@@ -322,7 +323,7 @@ def segundo(dato, texto):
         datos += 'Una sinopsis con palabras nuevas, distinta de la contraportada.', 'El enlace donde prefieres que se compre.'
         extra = 'Como lo has publicado tú, lo doy de alta a mano. Mándame:' if dato['autopublicado'] else 'De los datos me encargo yo. Mándame lo que solo tienes tú:'
         bloques.append(('La ficha de tu libro', [p(f'{extra}'), lista(*datos, 'Lo que quieras enseñar: primer capítulo, booktrailer, mapa, canciones, premios.'), p(f'Así queda una completa: {_modelo("libro")}.')]))
-    tiene, url = cuestionario.web(r)
+    tiene, url = cuestionario.web(r, dato['web'])
     if tiene == 'si':
         bloques.append(('Tu web', [p(f'¿En qué página de {"[tu web](" + url + ")" if url else "tu web"} pondrías la entrevista? Van bien la de prensa, la de «Sobre mí» o la del libro. Cuando se publique te mando el enlace listo para pegar.'),
                                    p(f'{_a_guia("con-web", "Aquí explico el resto")}, con unos datos que ayudan al buscador a saber qué perfiles son tuyos.')]))

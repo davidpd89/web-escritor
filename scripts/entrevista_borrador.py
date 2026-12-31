@@ -22,7 +22,7 @@ def cuerpo(html: str) -> str:
     return (dentro.group(1) if dentro else html).strip()
 
 
-def pegar(contexto, pagina, html: str):
+def pegar(contexto, pagina, html: str, rehacer: bool = False):
     copia = contexto.new_page()
     try:
         copia.set_content('<p>correo</p>')
@@ -37,7 +37,7 @@ def pegar(contexto, pagina, html: str):
     pagina.bring_to_front()
     caja = pagina.locator(CAJA).last
     caja.click()
-    pagina.keyboard.press('Control+Home')
+    pagina.keyboard.press('Control+a' if rehacer else 'Control+Home')
     pagina.keyboard.press('Control+v')
     pagina.wait_for_timeout(5000)  # Gmail guarda el borrador solo
     return caja
@@ -47,6 +47,7 @@ def main() -> None:
     a = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     a.add_argument('correo', type=Path)
     a.add_argument('--hilo', help='dirección del hilo en Gmail: el borrador queda como respuesta')
+    a.add_argument('--rehacer', action='store_true', help='cambia el borrador que ya hay en el hilo; se pierde lo escrito a mano')
     a.add_argument('--asunto', default='')
     a.add_argument('--puerto', type=int, default=9297)
     o = a.parse_args()
@@ -61,13 +62,16 @@ def main() -> None:
             pagina.goto(o.hilo or f'{GMAIL}#inbox?compose=new')
             if o.hilo:
                 pagina.locator('div[role=main] h2').first.wait_for(timeout=30000)
-                if pagina.locator(CAJA).count():
-                    raise SystemExit('Ese hilo ya tiene un borrador: se deja como está.')
-                pagina.locator('div[role=main] span[role=link]').filter(has_text=re.compile(r'^Responder$')).last.click()
+                pagina.wait_for_timeout(2000)  # el borrador se pinta después del hilo
+                hay = pagina.locator(CAJA).count()
+                if hay and not o.rehacer:
+                    raise SystemExit('Ese hilo ya tiene un borrador: se deja como está. Con --rehacer se cambia.')
+                if not hay:
+                    pagina.locator('div[role=main] span[role=link]').filter(has_text=re.compile(r'^Responder$')).last.click()
             pagina.locator(CAJA).last.wait_for(timeout=30000)
             if not o.hilo:
                 pagina.locator('input[name=subjectbox]').last.fill(o.asunto)
-            caja = pegar(contexto, pagina, html)
+            caja = pegar(contexto, pagina, html, o.rehacer)
             palabras = len(caja.inner_text().split())
             if palabras < 100:
                 raise SystemExit(f'El correo no se ha pegado bien ({palabras} palabras). Revisa el borrador.')

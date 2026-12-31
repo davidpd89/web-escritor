@@ -82,7 +82,7 @@ def main() -> None:
     if a.respuestas:
         dato = json.loads(a.persona.read_text(encoding='utf-8-sig')) if a.persona else {'oficio': a.oficio}
         respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), dato)
-        contestado = cuestionario.a_ficha(respuestas, libres)
+        contestado = cuestionario.a_ficha(respuestas, libres, dato.get('web', ''))
         for linea in sueltas:
             print('Sin colocar:', linea)
         for clave in ('presentacion', 'firma', 'web', 'redes', 'extras', 'requisitos', 'colaborar', 'idea', 'cable'):
