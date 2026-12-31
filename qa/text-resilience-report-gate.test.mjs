@@ -27,6 +27,34 @@ for (const selector of [
 ]) {
   assert.equal(classifyIntentionalVisualHiding({ selector }), 'catalogue-card-designed-truncation', selector);
 }
+// Run 52952666906 (31/12): los mismos avances con el marcado nuevo.
+for (const selector of [
+  'ul.catalogue-grid > li.catalogue-card:nth-of-type(9) > div > p.catalogue-card__description:nth-of-type(4) > span',
+  'ul.catalogue-grid > li.catalogue-card:nth-of-type(1) > div > p.catalogue-author:nth-of-type(2) > a',
+  'div > details.concurso-detalle > summary > span.catalogue-card__description',
+  'ul.catalogue-grid > li.catalogue-card.radar-card.radar-card--unconfirmed:nth-of-type(3) > div > p.concurso-premio:nth-of-type(2)',
+]) {
+  assert.equal(classifyIntentionalVisualHiding({ selector }), 'catalogue-card-designed-truncation', selector);
+}
+for (const selector of [
+  'section.catalogue-related:nth-of-type(2) > ul > li:nth-of-type(3) > a:nth-of-type(2)',
+  'section.catalogue-related > ul > li > p',
+  'section.catalogue-related > ul > li.bk-aqui:nth-of-type(5) > strong',
+  'section.bk-bloque.catalogue-related.catalogue-related--rejilla > ul.catalogue-related__rejilla > li:nth-of-type(2) > a:nth-of-type(2)',
+]) {
+  assert.equal(classifyIntentionalVisualHiding({ selector }), 'related-rail-designed-truncation', selector);
+}
+for (const selector of [
+  'section.catalogue-related > h2',
+  'section.catalogue-related > p',
+  'section.catalogue-related > ul > li > a > span',
+  'section.catalogue-faq > ul > li > a',
+  'main > p.catalogue-card__description > span',
+  'main > p.concurso-premio',
+  'li.catalogue-card > div > p.catalogue-format > a',
+]) {
+  assert.equal(classifyIntentionalVisualHiding({ selector }), null, selector);
+}
 // Fuera de los avances de tarjeta, un recorte sigue contando.
 assert.equal(classifyIntentionalVisualHiding({ selector: 'li.catalogue-card > div > p.catalogue-format' }), null);
 assert.equal(classifyIntentionalVisualHiding({ selector: 'main > p.catalogue-author' }), null);
