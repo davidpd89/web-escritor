@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuarto volumen de la Saga Dollanganger interesa a quien ya siguió a la familia en los tomos anteriores. Con 576 páginas, Semillas del ayer pide una lectura continuada y no funciona como entrada suelta a la serie de V. C. Andrews.",
+      "texto": "Seguidores de la Saga Dollanganger que van por orden tienen aquí la cuarta entrega de cinco. Son 576 páginas de V. C. Andrews para continuar la saga familiar antes del cierre.",
       "evidencias": [
         "saga_amazon",
         "numero_paginas",
         "autores",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La Saga Dollanganger se lee aquí como saga y vida familiar, en clave de novela contemporánea. El peso está en la continuidad entre entregas: este cuarto tomo, de un total de cinco, se apoya en lo acumulado antes y deja la historia a un paso del cierre.",
-      "evidencias": [
-        "saga_amazon",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Al llegar al cuarto volumen, la lectura pide recordar lo acumulado por la familia Dollanganger en las entregas anteriores. El tono oscuro y emotivo de V. C. Andrews se sostiene en esa continuidad, pensado para un público adulto que ya sigue la saga.",
+      "evidencias": [
+        "saga_amazon",
+        "autores"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Montserrat Solanas firma la traducción y Víctor Viano la portada de Semillas del ayer. La referencia a la 4ª edición de Los JET de Plaza & Janés distingue esta presentación de la tapa dura y de las versiones en bolsillo y Kindle.",
+      "texto": "Montserrat Solanas firma la traducción y Víctor Viano la portada de esta presentación. Se anuncia como cuarta edición en Los JET de Plaza & Janés, en tapa dura.",
       "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles",
-        "editorial",
-        "saga_amazon"
+        "edicion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Si hubiera espinas, también de V. C. Andrews, comparte con Semillas del ayer el marco de la saga familiar. Frente a ese título afín, este ocupa el cuarto lugar de cinco en la Saga Dollanganger, por lo que su lectura depende más de los tomos previos.",
+      "texto": "Si hubiera espinas pertenece al mismo universo de V. C. Andrews y se lee antes en la secuencia Dollanganger. Semillas del ayer avanza hasta el cuarto lugar, más cerca del final de cinco.",
       "evidencias": [
         "afines_catalogo",
         "saga_amazon",
-        "autores",
         "titulo"
       ],
       "enlaces": [
@@ -47,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bfdda536da52cf76",
+  "fuente_hash": "c2d2f43577296d5f",
   "origen": "meta-web"
 }

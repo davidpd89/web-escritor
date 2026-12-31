@@ -1,37 +1,46 @@
 {
   "id": "isbn-9788484837831",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores a partir de los 16 años que disfrutan con la lógica encuentran en Jeremy Stangroom una colección de enigmas exigentes. El acertijo de Einstein abre su serie de desafíos y el resto pide el pensamiento lateral y la aplicación fría de sus reglas.",
+      "texto": "A partir de los dieciséis años, resulta apto para mentes aficionadas a la deducción pura y a los problemas con trampa. Jeremy Stangroom reúne enigmas que exigen orden mental desde el primer enunciado.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado desde los dieciséis años por la aridez de sus planteamientos y la ausencia de tramas narrativas. No encierra escenas delicadas, aunque puede frustrar a quien espere pasatiempos ligeros.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El dilema del bibliotecario, el problema de la Bella Durmiente y el error del jugador marcan el tipo de paradoja. Cada enigma ejercita la materia gris adivinando de principio a fin, sin limitarse a un solo problema.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como banco de pruebas para el razonamiento, entre El dilema del bibliotecario, El error del jugador y el Problema de la Bella Durmiente. El reto consiste en sostener la coherencia hasta cerrar cada caso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Discurso del método, publicado en 1637, funda el pensamiento racionalista de Descartes. Este libro, en cambio, propone problemas breves y paradójicos para resolverlos como desafíos mentales.",
+      "texto": "Se acerca a El enigma de tu pareja en el gusto por los retos de ingenio, pero cambia el formato y el pulso. Aquel planteamiento reparte pruebas variadas para jugar en pareja, y este concentra la exigencia en lógica fría.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388115882"
+        "isbn-9788408330615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "72eff452b0f6ba08",
-  "origen": "meta-web"
+  "fuente_hash": "ecc3467a2a0b411c",
+  "origen": "gemini-web"
 }

@@ -1,36 +1,39 @@
 {
   "id": "isbn-9788499535159",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de clásicos que disfrutan con la sátira social y las historias de supervivencia mediante el ingenio. El recorrido de Lázaro por distintos oficios y amos permite conocer una sociedad marcada por las desigualdades, el hambre y las apariencias.",
+      "texto": "A quien vuelve al pícaro le sigue Lázaro de amo en amo, del ciego que lo azota al clérigo avaro. Sus 188 páginas reúnen la primera y la segunda partes, editadas incompletas hasta el siglo XIX.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La necesidad de alimentarse condiciona las decisiones de Lázaro y revela las contradicciones de quienes lo emplean. Los abusos, la falsa prosperidad y la corrupción religiosa aparecen a través de episodios donde el protagonista desarrolla sus propias estrategias de supervivencia.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada amo enseña una astucia o una miseria: el escudero de Toledo es más pobre que Lázaro y el fraile lo hace andar sin descanso. Al final, casado por el arcipreste de San Salvador, defiende a su esposa ante las habladurías.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El hambre infinita comparte el interés por la alimentación como necesidad fundamental de la existencia humana. Su recorrido histórico utiliza el arte para explorar esa cuestión, mientras que Lazarillo de Tormes convierte la búsqueda de sustento en motor de una narración picaresca y social.",
+      "texto": "Donde cantan las ballenas sigue a Candelaria, de doce años, en una prosa contemporánea sobre el tiempo y el dolor. La noche de los niños da energía a la voz de las mujeres contra la soledad, lejos de los amos y del hambre de Lázaro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388617003"
+        "isbn-9788426409232",
+        "isbn-9788466341554"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8fedeea7187de106",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bcff90b5bd6f3ad3",
+  "origen": "meta-web"
 }

@@ -1,38 +1,47 @@
 {
   "id": "isbn-9788490551646",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 16 años, el lector interesado en la conversión religiosa y en el Oxford del siglo XIX tiene aquí a Charles Reading. John Henry Newman publicó esta novela autobiográfica en 1848, poco después de descubrir la Iglesia Católica bajo una nueva luz.",
+      "texto": "A partir de los dieciséis años, atrae a quienes buscan una novela de formación intelectual sobre el debate religioso del siglo XIX. John Henry Newman retrata la vida en Oxford y las dudas de Charles Reading.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Indicada desde los dieciséis años por la densidad doctrinal de sus discusiones y su extensión. No contiene violencia explícita, pero exige paciencia ante polémicas teológicas y retratos satíricos de época.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Víctor García Ruiz renueva por completo la traducción y firma la introducción de esta quinta edición de Ediciones Encuentro. Muchas notas explicativas son también nuevas para hacer más accesible el mundo universitario de Oxford al público hispanohablante.",
+      "modulo": "encaje_documentado",
+      "texto": "Combina crónica universitaria y relato de conciencia en una historia de raíz autobiográfica. El conflicto gira en torno al desgarro personal que supone revisar la propia fe frente al entorno.",
       "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La búsqueda de las raíces del anglicanismo y de la verdad guía a Charles Reading entre polémicas y personajes pintorescos de Oxford. El lirismo y los tonos satíricos conviven con el rigor de las ideas en esta historia de conversión.",
+      "modulo": "esta_edicion",
+      "texto": "Esta quinta entrega en tapa blanda renueva por completo la traducción y suma notas explicativas para facilitar su lectura. Cuenta con introducción y traducción de Víctor García Ruiz.",
       "evidencias": [
-        "sinopsis_editorial"
+        "edicion",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ensayo sobre el desarrollo de la doctrina cristiana expone el pensamiento de John Henry Newman en forma de ensayo. Perder y Ganar pone esas mismas cuestiones en una novela, con Charles Reading viviendo la conversión dentro del Oxford universitario.",
+      "texto": "Se enlaza con Ensayo sobre el desarrollo de la doctrina cristiana en el mismo núcleo de inquietud espiritual de John Henry Newman. Cambia el vehículo: aquel texto expone su pensamiento de forma sistemática, mientras aquí el debate se encarna en una novela.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9781998242627"
@@ -42,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1d513a90fe45920e",
-  "origen": "meta-web"
+  "fuente_hash": "f5a2c76714d75c9e",
+  "origen": "gemini-web"
 }

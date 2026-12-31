@@ -1,37 +1,41 @@
 {
   "id": "isbn-9788491051367",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Convence a los lectores que disfrutan siguiendo genealogías y disputas de corona en forma de ciclo teatral. El tomo incluye desde la trilogía de Enrique VI hasta Enrique VIII en un recorrido continuo.",
+      "texto": "Quien busque el teatro político de William Shakespeare tiene reunidos sus dramas de reyes en un solo tomo. El conjunto sigue el pulso de la dinastía Tudor, de Ricardo II a Enrique VIII, más allá del lance puntual.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obsesión por el trono vertebra piezas como Ricardo III, El rey Juan y las dos partes de Enrique IV. En lugar de crónica lineal, el foco cae en el individuo que queda oculto bajo la corona.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Funciona como tercer volumen de cinco en la serie editada e introducida por Andreu Jaume. Mantiene criterios de traducción poética en formato de bolsillo para consultar el ciclo completo.",
+      "texto": "Penguin Clásicos reúne en bolsillo las siete piezas con introducción y edición de Andreu Jaume. El aparato busca sostener en castellano el verso y la prosa originales dentro del tercer volumen de la serie.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Observa la Guerra de las Dos Rosas y la reforma anglicana desde el desgaste humano de cada reinado. Más que la crónica seca, importa la distancia entre la corona y quien la lleva.",
-      "evidencias": [
+        "edicion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se aparta de Tragedias porque privilegia la continuidad cronológica de tronos antes que el arquetipo aislado. Con Ricardo II comparte la obsesión por la legitimidad, aunque aquí queda inserta en un arco mayor.",
+      "texto": "Ricardo II aísla uno de los reinados sobre la ambición, mientras aquí se lee en diálogo con Enrique V y Enrique VIII. Comedias desplaza el foco hacia el enredo escénico frente a la sombra dinástica de este volumen.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491051350",
+        "isbn-9788491051343",
+        "isbn-9788467059557",
         "isbn-9788467023909"
       ]
     }
@@ -39,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "09f74989eec91460",
+  "fuente_hash": "fd073c0d43090d52",
   "origen": "gemini-web"
 }

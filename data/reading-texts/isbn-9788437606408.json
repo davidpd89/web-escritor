@@ -1,45 +1,46 @@
 {
   "id": "isbn-9788437606408",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El origen de la poesía homérica ofrece un interés particular para estudiantes y aficionados a la literatura clásica. El volumen combina el acercamiento a la epopeya con el examen de los materiales tradicionales que contribuyeron a su composición.",
+      "texto": "A quien vuelve a Homero le plantea Ediciones Cátedra la polémica sobre su autoría, su fecha y su uniformidad. Sus 456 páginas presentan la epopeya construida con el folklore mediterráneo, el anatolio y la saga griega.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El nombre de Homero, supuesto o no, cubre a un poeta que dio uniformidad de lengua y estilo a elementos heredados. El mundo mágico y la saga griega se ordenan así en una monumental epopeya dramática.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción en prosa acerca la narración homérica al ritmo de un cuento o una novela. El trabajo editorial también incorpora las discusiones sobre la identidad de su autor, la datación del poema y la coherencia de los elementos que lo integran.",
+      "texto": "La traducción se ofrece en prosa suelta, con tono de novela o cuento, en la colección Letras Universales. Esa elección acerca el poema a la lectura narrativa y acompaña la discusión sobre quién lo compuso.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El folclore mediterráneo y anatolio constituye parte del sustrato cultural que alimenta la epopeya. Su estudio permite examinar cómo los materiales procedentes de las tradiciones griegas y del imaginario mágico adquirieron una expresión literaria común.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ilíada (edición especial conmemorativa) permite acercarse a otra de las grandes composiciones de la tradición homérica. Su conflicto se concentra en la guerra de Troya, mientras que la Odisea reúne motivos de procedencias folclóricas y mitológicas en una epopeya de mayor diversidad temática.",
+      "texto": "Pack Homero junta La odisea y La Ilíada en un pack conmemorativo de bolsillo, con los dos poemas épicos. Odisea en otra edición subraya los diez años de regreso de Odiseo tras la guerra de Troya, sin este aparato de Cátedra.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413625164",
-        "isbn-9788491058137"
+        "isbn-9788491058144",
+        "isbn-9789361905452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0befd7daf847576d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "6685f49f1d3bf261",
+  "origen": "meta-web"
 }

@@ -1,37 +1,38 @@
 {
   "id": "isbn-9788411267755",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lee la tradición de La Celestina entra en los bajos fondos de Roma del primer tercio del siglo XVI. Francisco Delicado sigue a los judíos españoles llegados tras el Santo Oficio de 1481.",
+      "texto": "A los lectores de clásicos renacentistas con oralidad deslenguada les conviene este volumen de Francisco Delicado. El relato retrata los barrios prostibularios de la Roma del siglo XVI y la presencia de judíos españoles tras el Santo Oficio.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los barrios prostibularios de Roma se cuentan en diálogos con alusiones sexuales de gran fuerza expresiva. Marcelino Menéndez y Pelayo lo vio como un retablo de figurillas que hablan más que narran.",
+      "modulo": "encaje_documentado",
+      "texto": "Su estructura dialogada emparenta el texto con la estela de La Celestina más que con la novela convencional. El conflicto brota del habla callejera y las metáforas eróticas en una obra que pasó por anónima tras hallarse en Viena.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los Bandos de Verona rehace Romeo y Julieta junto a Monteses y Castelvines de Lope de Vega. El gran libro del aguardiente anisado español trata una tradición de bebidas, lejos de la Roma prostibularia.",
+      "texto": "La lozana andaluza coincide con su propia variante en el catálogo al conservar el mismo cuadro renacentista, pero cambia la presentación. El volumen de Linkgua Ediciones reúne trescientas seis páginas en un formato de catálogo distinto.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788498160345",
-        "isbn-9788419209610"
+        "isbn-9788415863007"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "87a381b1d69bdf4c",
-  "origen": "meta-web"
+  "fuente_hash": "20835c3e599e2e02",
+  "origen": "gemini-web"
 }

@@ -1,42 +1,47 @@
 {
   "id": "isbn-9781890701574",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela juvenil de 15 a 17 años contada en primera persona, dirigida a lectores que buscan relatos de acompañamiento a personas mayores. Cecilia Silva Reyes reúne 112 páginas en tapa blanda centradas en el vínculo intergeneracional.",
+      "texto": "Está pensada para los lectores de quince a diecisiete años que se sienten atraídos por los relatos de acompañamiento. A lo largo de sus ciento doce páginas en primera persona, Cecilia Silva Reyes sigue a una joven que cuida de sus mayores a pesar de sus propios reveses.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores",
         "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda el valor social de quienes han envejecido y la vertiente asistencial de la geriatría desde anécdotas de cercanía. El enfoque rehúye el tono clínico para mostrar cómo la ayuda mutua sostiene a la protagonista.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada de quince a diecisiete años por su brevedad y tono accesible. El foco en la fragilidad física, el abandono social y los apuros de la protagonista puede resultar duro para quien busque una lectura evasiva.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una ficción breve centrada en el vínculo entre generaciones más que en el giro argumental. El conflicto nace de responder al desgaste ajeno cuando la propia vida tampoco ofrece tregua.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Por si tu avión se cae, desplaza la supervivencia extrema hacia el cuidado cotidiano de ancianos. Comparte con Una mujer valiente la voz testimonial de resistencia, aunque aquí el eje es el servicio a terceros.",
+      "texto": "Comparte con Aquellas mujercitas el peso del carácter y la iniciativa femenina ante las estrecheces. Se aparta en el marco: Louisa May Alcott despliega una saga familiar decimonónica, y aquí todo gira en torno a la geriatría cotidiana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498297478",
-        "isbn-9789945964028"
+        "isbn-9788475618364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5f2a1e8fa1119294",
+  "fuente_hash": "0357917cdecd7330",
   "origen": "gemini-web"
 }

@@ -1,19 +1,25 @@
 {
   "id": "isbn-9781968387822",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segunda entrega de La hija de un borracho, recomendada a lectores de dramas familiares duros que toleren el derrumbe de Olivia Parker tras la muerte de Leo. Funciona como relato autónomo sobre su descenso al alcohol y al escándalo viral.",
+      "texto": "Segundo de La hija de un borracho, sigue a Olivia Parker tras la muerte de Leo y puede leerse por separado. Quien busque una caída completa, de McKinsey al vino y a perder la casa, encuentra aquí ese tramo entero.",
       "evidencias": [
         "saga_amazon",
-        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Olivia prometió a los seis años no parecerse a su padre y durante quince años no probó el alcohol. La negativa a dar a Leo ocho mil dólares, su muerte y el vídeo viral convierten la culpa en adicción y desarraigo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En comparación con Nunca seré como mi padre, este tomo cambia la promesa infantil por la ejecución del colapso tras el despido en McKinsey. Con Su dinero, mi venganza comparte el universo de Howard Kane, pero aquí manda el derrumbe íntimo antes del ajuste de cuentas.",
+      "texto": "Nunca seré como mi padre se detiene en la promesa infantil y las heridas de origen, mientras este volumen narra el derrumbe adulto de Olivia. Su dinero, mi venganza parte de ciento veintidós días sobria y gira hacia el thriller psicológico familiar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7009a12ef915f96e",
-  "origen": "gemini-web"
+  "fuente_hash": "6f478eddb086e9b8",
+  "origen": "meta-web"
 }

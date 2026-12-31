@@ -1,37 +1,33 @@
 {
   "id": "isbn-9788420631189",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pedro Salinas, poeta de la Generación del 27, firma aquí un volumen de ensayo y crítica literaria de 100 páginas. Interesa a quien lo conoce por La voz a ti debida y quiere acercarse a su prosa ensayística en Alianza Editorial.",
+      "texto": "A quien completa a Pedro Salinas más allá de su poesía le llega este volumen de Alianza Editorial. Su brevedad, de 100 páginas según la edición citada, lo sitúa como lectura corta de su obra en prosa.",
       "evidencias": [
-        "genero_amazon",
+        "sinopsis_editorial",
         "numero_paginas",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La lectura se sitúa en el terreno del ensayo, lejos del amor como descubrimiento que recogen La voz a ti debida y Razón de amor. Son las 100 páginas de la prosa de Pedro Salinas para quien quiere leerlo fuera de sus versos amorosos y de su imagen de poeta de la Generación del 27.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El volumen se presenta dentro de Alianza Tres, con rústica con solapas, como pieza de su producción no poética. Para situarlo conviene leerlo junto a su poesía amorosa y a sus cartas, donde el amor ordena su mirada.",
       "evidencias": [
-        "genero_amazon",
-        "numero_paginas",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas a Katherine Whitmore testimonia la historia de amor de Pedro Salinas con una profesora norteamericana, en clave íntima. La voz a ti debida recoge en cambio su poesía de la Generación del 27, mientras este volumen es ensayo y crítica literaria.",
+      "texto": "La voz a ti debida recupera su voz esencial de la Generación del 27 en edición especial de cantos tintados. La poesía de Rubén Darío lo muestra como profesor en Sevilla, Madrid y Cambridge, en su faceta de estudioso literario.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490664766",
+        "isbn-9788483076507",
         "isbn-9791370093648"
       ]
     }
@@ -39,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "40083b764d427c72",
+  "fuente_hash": "ed2da9003f7ef3fb",
   "origen": "meta-web"
 }

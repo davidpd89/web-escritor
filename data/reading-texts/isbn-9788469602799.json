@@ -1,34 +1,22 @@
 {
   "id": "isbn-9788469602799",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La compilación de rarezas de Astérix está dirigida a los seguidores que buscan documentos, bocetos y piezas inéditas de René Goscinny y Albert Uderzo. Editorial Bruño publica sus 56 páginas con la traducción de Carles Santamaría.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "autores",
-        "otros_papeles",
-        "editorial",
-        "numero_paginas",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La propuesta funciona como apéndice de archivo más que como álbum narrativo unitario, con piezas como La vuelta al cole gala o Lutecia Olímpica. Su brevedad en tapa dura y Kindle favorece la consulta puntual.",
+      "texto": "Astérix y lo nunca visto interesa a lectores infantiles que ya conocen al personaje y quieren explorar historias breves de su universo. El volumen reúne historietas y materiales poco habituales, entre ellos El nacimiento de Astérix y Lutecia Olímpica. Su estructura permite leer cada pieza por separado.",
       "evidencias": [
         "sinopsis_editorial",
-        "formatos_disponibles"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y Cleopatra ofrece una aventura larga y cerrada del ciclo, mientras este tomo agrupa materiales sueltos y de taller. Astérix el galo cumple la función de puerta de entrada cronológica que aquí no se busca.",
+      "texto": "Astérix el galo presenta el comienzo de la serie mediante una aventura completa, mientras Astérix y lo nunca visto reúne relatos breves y materiales complementarios. Astérix y Cleopatra también pertenece al mismo universo, pero responde al formato habitual de álbum narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788469602539",
@@ -39,6 +27,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b5eaf4a91a495383",
-  "origen": "gemini-web"
+  "fuente_hash": "85bdb8a366243710",
+  "origen": "copilot-web"
 }

@@ -1,40 +1,36 @@
 {
   "id": "isbn-9788413848334",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Biografía novelada de 420 páginas para quienes buscan desmontar el mito edulcorado de Sissi. Ana Polo Alonso revisa la vida de Elisabeth de Wittelsbach lejos de la postal cortesana.",
+      "texto": "Sissi interesa a quienes buscan la historia documentada de Elisabeth de Wittelsbach más allá de su imagen romántica. Ana Polo Alonso examina su matrimonio, los conflictos con la corte de Viena y sus problemas de salud. La narración también aborda las circunstancias de su asesinato.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El choque entre la imagen pública y las crisis íntimas vertebra el recorrido desde su nacimiento en 1837. La tensión nace del aislamiento palaciego, los conflictos conyugales y el deterioro físico.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida de Elisabeth de Wittelsbach se reconstruye cuestionando las versiones populares sobre su matrimonio y sus viajes. Ana Polo Alonso presta atención a su resistencia a las normas cortesanas, su anorexia y sus depresiones. El contraste entre la figura pública y la experiencia personal organiza el relato.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte interés por la reconstrucción vital de mujeres marcadas por su época con Vals Negro, aunque aquí manda la revisión histórica de un icono real. Cambia el enigma rural de Allí donde el silencio por el desgaste de la realeza centroeuropea.",
+      "texto": "Eugenia de Montijo, la última emperatiz de Francia también recupera la trayectoria de una emperatriz cuya imagen pública ha eclipsado otras facetas. Mientras ese libro destaca su influencia política y educativa, Sissi examina las tensiones personales, matrimoniales y sanitarias de Elisabeth de Wittelsbach.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788477653189",
-        "isbn-9788418168291"
+        "isbn-9788415436928"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c6baa8adf0921337",
-  "origen": "gemini-web"
+  "fuente_hash": "fd85d79a15448990",
+  "origen": "copilot-web"
 }

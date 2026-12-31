@@ -1,32 +1,41 @@
 {
   "id": "isbn-9788467930429",
-  "familia": "infantil",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles interesados en el universo cinematográfico de Harry Potter y Animales fantásticos, este álbum reúne información visual sobre personajes, criaturas y objetos relacionados con las artes oscuras. Sus 48 páginas permiten acercarse a estos elementos mediante un formato de coleccionista.",
+      "texto": "Las Artes Oscuras interesa a seguidores de las películas de Harry Potter y Animales fantásticos que quieren conocer sus elementos más siniestros. Jody Revenson reúne información sobre los mortífagos, los horrocruxes y los obscurus. El álbum se centra en los personajes y las manifestaciones de magia oscura del universo cinematográfico.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon",
-        "afines_catalogo"
+        "autores",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La magia oscura de las películas de Harry Potter y Animales fantásticos constituye el centro de este álbum. Sus contenidos incluyen a los mortífagos, los horrocruxes y los obscurus, elementos asociados a las amenazas del mundo mágico. El enfoque permite conocer estos componentes desde su representación cinematográfica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Callejón Diagon comparte el formato de álbum cinematográfico y la exploración de escenarios del mundo mágico, mientras que este volumen se concentra en personajes y elementos vinculados a las artes oscuras. Duelos de magos se centra en enfrentamientos entre personajes, por lo que ofrece una aproximación más centrada en la acción.",
+      "texto": "Harry Potter: Explorar el callejón Diagon también funciona como guía ilustrada del mundo mágico, pero se concentra en sus establecimientos y espacios comerciales. Harry Potter: Artefactos del Mundo Mágico dirige la atención hacia objetos y creaciones, mientras Las Artes Oscuras reúne personajes y elementos vinculados a la magia siniestra.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788467963014"
+        "isbn-9788467944013",
+        "isbn-9788448049157"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4b40fe91c8aee5b1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "102bcfb111977e07",
+  "origen": "copilot-web"
 }

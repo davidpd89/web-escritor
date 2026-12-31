@@ -1,49 +1,51 @@
 {
   "id": "isbn-9788469603895",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A lectores de 10 a 12 años que disfrutan descifrando y clasificando se les recomienda este bloc de actividades. Las propuestas desarrollan memoria, creatividad y concentración para convertirse en un auténtico galo.",
+      "texto": "Los seguidores de Astérix de 10 a 12 años encontrarán ejercicios de lógica, memoria y creatividad. El bloc propone resolver enigmas, reconocer relaciones y ordenar información mediante actividades ambientadas en el universo de los galos. Su contenido se centra en la participación del lector, no en seguir una aventura protagonizada por los personajes.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Descifrar, adivinar y clasificar se recomienda de 10 a 12 años en 128 páginas de actividades. El contenido es jugar por Belenos, sin aventura delicada documentada en las propuestas.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Descifrar, adivinar y clasificar sustituyen aquí a seguir una aventura dibujada, en 128 páginas en tapa blanda. Las actividades desarrollan memoria, creatividad y concentración mientras el lector juega a convertirse en un auténtico galo, por Belenos.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los acertijos de Astérix se resuelven directamente como ejercicios independientes de observación y razonamiento. Las propuestas alternan tareas de deducción, identificación y organización de elementos, además de actividades que trabajan la imaginación. El bloc permite repartir los ejercicios entre distintas sesiones sin necesidad de seguir el orden narrativo de los álbumes.",
       "evidencias": [
         "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los ejercicios de Astérix están recomendados para niños de 10 a 12 años. El bloc reúne 128 páginas de actividades que requieren atención, memoria y capacidad para resolver pequeños problemas. Su presentación en tapa blanda y la variedad de tareas permiten trabajar diferentes habilidades sin depender de una lectura narrativa continuada.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bloc de actividades Astérix. A partir de 6 años propone colorear, observar y contar para lectores más pequeños. Este bloc sube a descifrar y clasificar para desarrollar la concentración de 10 a 12 años.",
+      "texto": "Los juegos de deducción y clasificación distinguen este bloc de Bloc de actividades Astérix. A partir de 6 años, centrado en colorear, observar y contar. Ambos utilizan los personajes galos como contexto para realizar ejercicios. Astérix en América, en cambio, desarrolla una aventura de Astérix y Obélix que los lleva a un continente desconocido, con una estructura narrativa en lugar de actividades.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "edad_recomendada"
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788469603888"
+        "isbn-9788469603888",
+        "isbn-9788469625316"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "881d518c30d4736b",
-  "origen": "meta-web"
+  "fuente_hash": "08ab9dab0ee83d85",
+  "origen": "copilot-web"
 }

@@ -1,36 +1,38 @@
 {
   "id": "isbn-9788420653549",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores de filosofía interesados en el pensamiento tardío de Nietzsche y en su crítica del cristianismo. El ensayo aborda la superación del nihilismo y permite acercarse a una de las líneas centrales del proyecto filosófico que el autor vinculó a la transvaloración de todos los valores.",
+      "texto": "Lectores de Friedrich Nietzsche interesados en su pensamiento tardío encuentran aquí su ataque al cristianismo y al nihilismo. El texto se presenta como quintaesencia de La voluntad de poder, su última gran obra proyectada.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El texto desarrolla una crítica filosófica del cristianismo y plantea la necesidad de superar el nihilismo. Su argumentación forma parte del pensamiento tardío de Nietzsche y se relaciona con el proyecto de revisión de los valores que articulaba su última obra proyectada.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El volumen presenta el texto restablecido tras las manipulaciones y mutilaciones que sufrió en su primera transmisión editorial. Incorpora la traducción de Andrés Sánchez Pascual y recupera las páginas que habían sido alteradas, ofreciendo una versión que subsana aquellas intervenciones.",
+      "texto": "Andrés Sánchez Pascual firma la traducción de un texto restablecido tras las manipulaciones de Elisabeth Förster-Nietzsche. Alianza Editorial lo ofrece en tapa dura y Kindle dentro de Biblioteca Nietzsche, con 192 páginas.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion",
-        "edicion"
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Cristianismo y nihilismo ocupan el centro de una argumentación que propugna superar ambos. El enfoque se vincula con La voluntad de poder y con la transvaloración de todos los valores, dentro del pensamiento tardío de Friedrich Nietzsche.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ecce homo comparte la aproximación al pensamiento de Nietzsche desde una escritura vinculada a sus últimos años, aunque adopta un planteamiento autobiográfico. Así habló Zaratustra desarrolla sus ideas mediante una construcción filosófica y literaria diferente, mientras que este volumen concentra su argumentación en la crítica del cristianismo.",
+      "texto": "Ecce homo fue terminado en noviembre de 1888 y se lee como balance personal, mientras El Anticristo concentra su embate en el cristianismo. Así habló Zaratustra recurre a un filósofo persa del siglo VI a.C.; aquí la voz es directa y polémica.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788420653556",
@@ -41,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f227d518f2e1bccd",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b10e708f0dff6581",
+  "origen": "meta-web"
 }

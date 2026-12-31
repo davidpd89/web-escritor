@@ -1,21 +1,30 @@
 {
   "id": "isbn-9788433979766",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela breve e intensa sobre un día que marca una vida. Jane Fairchild, criada huérfana de 22 años, se cita por última vez con Paul Sheringham el 30 de marzo de 1924.",
+      "texto": "La prosa contenida de Graham Swift seduce a lectores de ficción psicológica atraídos por un solo día decisivo. Traducida por Jesús Zulaika Goicoechea, la novela sigue a Jane Fairchild el treinta de marzo de 1924 y su posterior giro hacia la escritura.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Construye un drama íntimo sobre la despedida de una relación secreta antes de una boda de conveniencia. El conflicto se proyecta en el tiempo cuando lo ocurrido aquel domingo moldea su oficio en una librería de Oxford.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Doce cuentos de posguerra cruza las grandes historias con las pequeñas en los doce relatos de Graham Swift. El Domingo de las Madres concentra el erotismo, la pasión y la melancolía en una sola jornada de 1924, la del último encuentro de Jane Fairchild con su amante Paul Sheringham antes de la boda de él.",
+      "texto": "Dialoga con Doce cuentos de posguerra en la atención a las fisuras de clase y memoria de Graham Swift. Cambia el aliento: aquel volumen fracciona el pulso en relatos, y este concentra toda la resonancia en una vida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "autores"
       ],
       "enlaces": [
         "isbn-9788433949929"
@@ -25,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1d1c3bfe00ab951f",
-  "origen": "meta-web"
+  "fuente_hash": "695cc4c6cab353bb",
+  "origen": "gemini-web"
 }

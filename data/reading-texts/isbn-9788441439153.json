@@ -1,44 +1,49 @@
 {
   "id": "isbn-9788441439153",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensayo de Kakuzo Okakura para quienes buscan una aproximación cultural y serena a Oriente más allá del recetario. Plantea el té como llave hacia el silencio y la sensibilidad estética.",
+      "texto": "El libro del té interesa a lectores que quieren comprender la filosofía japonesa a través de una práctica cultural cotidiana. Kakuzo Okakura utiliza el té para reflexionar sobre la serenidad, la amistad y la sensibilidad estética. Su enfoque es filosófico y literario, no un manual de preparación de infusiones.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editada por Editorial Edaf el 4 de febrero de 2019, esta entrega de 176 páginas reúne el tratado de Kakuzo Okakura con la traducción de Alfonso Colodrón. Consta en tapa blanda y Kindle dentro del catálogo en castellano. Su extensión contenida facilita releer pasajes breves sobre filosofía y estética.",
+      "texto": "El libro del té incorpora en esta edición la traducción de Alfonso Colodrón. El volumen presenta las reflexiones de Kakuzo Okakura sobre la cultura asiática y la dimensión espiritual de una costumbre cotidiana. Forma parte de la colección Arca de sabiduría y reúne el texto en 176 páginas.",
       "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "autores",
         "traduccion",
-        "formatos_disponibles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ceremonia del té sirve como punto de partida para examinar la relación entre estética, espiritualidad y vida cotidiana. Kakuzo Okakura contrapone sensibilidades culturales de Oriente y Occidente y relaciona el silencio con la experiencia interior. La reflexión incorpora recuerdos y sentimientos personales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Atlas mundial del café, centrado en orígenes, cata y elaboración, este tratado prioriza la contemplación y el arte de vivir. Comparte con él la atención a una bebida cargada de tradición.",
+      "texto": "Bushido. El alma de Japón también explica valores culturales japoneses, pero los estudia mediante la tradición samurái. Elogio de la prudencia comparte el interés por una filosofía aplicable a la conducta cotidiana, aunque recupera la sabiduría aristotélica en lugar de la sensibilidad oriental.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419043559",
-        "isbn-9791387934064"
+        "isbn-9788434441408",
+        "isbn-9788410404199"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "acacd6ffa825f171",
-  "origen": "gemini-web"
+  "fuente_hash": "ebcb022c5580b61b",
+  "origen": "copilot-web"
 }

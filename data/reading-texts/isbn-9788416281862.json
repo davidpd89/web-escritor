@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788416281862",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de novela negra que prefieran investigaciones extensas y violentas, esta historia reúne varios crímenes aparentemente independientes en Málaga. Ramón Castillo, superviviente de una emboscada, acepta investigar la muerte de Lidia Rivas a petición de un asesino encarcelado. Las conexiones que descubre amenazan su propia seguridad.",
+      "texto": "Quienes siguen el noir español de intrigas cruzadas encuentran aquí un caso en Málaga con un asesino entre rejas. Juan Francisco Andrade Bellido enfrenta a Ramón Castillo a las pistas tras el hallazgo de Lidia Rivas.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un thriller de investigación donde un antiguo mentor de Europol empuja la pesquisa. El conflicto crece al enlazar muertes ignoradas, un suicidio y el pulso con El Ciclista.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El club del Misterio 1 - Asesinato en el pueblo también propone resolver un crimen mediante pistas, pero convierte la investigación en una actividad de lógica con acertijos. La muerte de Lidia Rivas desarrolla una trama policial de 536 páginas, con asesinatos relacionados, personajes ambiguos y una amenaza creciente para el investigador.",
+      "texto": "Comparte con Noches de Reikiavik el arranque a partir de un cadáver hallado en el agua y el clima policial sombrío. Cambia la geografía y el engranaje: aquel caso se sitúa en una capital nórdica, y este teje redes entre Málaga y la cárcel.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788403526419",
-        "isbn-9786073861854"
+        "isbn-9788490569351"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6c048c38efc40d7b",
-  "origen": "copilot-web"
+  "fuente_hash": "bc9a9be4ea7fa9fe",
+  "origen": "gemini-web"
 }

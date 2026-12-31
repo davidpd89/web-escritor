@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788413410999",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "My Hero Academia nº 21 interesa desde los 9 años a lectores de manga de superhéroes con combates urbanos. Los nômu vuelven a amenazar la ciudad y Endeavor debe intervenir. La preocupación por Todoroki añade un componente familiar al enfrentamiento con las criaturas.",
+      "texto": "Adecuado para lectores desde nueve años que ya conocen la jerarquía de My Hero Academia y buscan acción directa. Kohei Horikoshi coloca en el centro a Endeavor cuando los nômu golpean la ciudad.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de nueve años por su dinámica de combate habitual en el shonen. La presión familiar sobre Todoroki y los destrozos urbanos resultan asumibles para quien lleve al día la serie.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La recomendación comienza a los 9 años y el tomo tiene 200 páginas. Los ataques de los nômu introducen violencia fantástica y peligro para la ciudad. La intervención de Endeavor y su preocupación por Todoroki permiten seguir el conflicto desde la acción heroica y los vínculos familiares.",
+      "modulo": "encaje_documentado",
+      "texto": "Funciona como episodio de choque dentro del arco principal, apoyado en la figura del número uno. La tensión nace de responder a un ataque masivo mientras pesa la responsabilidad paterna.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 03 se sitúa en los primeros momentos de formación escolar de los héroes. My Hero Academia nº 19 desarrolla un festival que ofrece un descanso de las amenazas habituales. El tomo 21 se concentra en un ataque de los nômu y en la intervención de Endeavor para proteger la ciudad.",
+      "texto": "Se enlaza con My Hero Academia nº 02 en su retrato de la vocación heroica bajo presión. Cambia el estadio: aquel tomo arranca la formación escolar de Midoriya, y aquí todo se mide en la calle.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416816613",
-        "isbn-9788491735342"
+        "isbn-9788416693511"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6184d1bdd644d4a1",
-  "origen": "copilot-web"
+  "fuente_hash": "5956cfcba3de9765",
+  "origen": "gemini-web"
 }

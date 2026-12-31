@@ -1,42 +1,39 @@
 {
   "id": "isbn-9788494443497",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cuaderno de 128 páginas para lectores dispuestos a afrontar el deterioro de una madre sin filtro literario. Annie Ernaux transcribe las visitas de los años ochenta con traducción de Lydia Vázquez Jiménez.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La escritura funciona aquí como un desahogo inmediato tras cada visita a una residencia de ancianos, desde los años ochenta hasta la muerte en 1986. El conflicto se tensa entre el trastorno ante el Alzheimer y la persistencia de la voz, los gestos y la risa de la madre. Son 128 páginas transcritas sin retoque literario, con traducción de Lydia Vázquez Jiménez.",
+      "texto": "Las notas de visita de Annie Ernaux conmueven a quienes buscan una crónica sin pulir sobre el deterioro de una madre. Con traducción de Lydia Vázquez Jiménez, el volumen recoge el tránsito entre principios de los años ochenta y 1986.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
+        "autores",
         "traduccion"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Observa la pérdida de memoria y el ingreso en residencia desde el estupor de cada regreso. Su enfoque conserva la inmediatez del apunte para aferrarse a la voz y los gestos que sobreviven al olvido.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la desnudez confesional con La mujer helada, pero abandona la ficción social por el registro bruto del duelo. Frente a El hombre joven, no busca el impulso creativo sino dejar constancia del estupor.",
+      "texto": "Se vincula con Una mujer en la deuda filial y la escritura sobria de Annie Ernaux. Cambia la arquitectura: aquel libro recompone una biografía completa tras la muerte, y este deja ver el desconcierto en caliente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788419047359",
-        "isbn-9788494443404"
+        "isbn-9788412175318"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bc690cc17386b8b3",
+  "fuente_hash": "397cde6da164c2f2",
   "origen": "gemini-web"
 }
