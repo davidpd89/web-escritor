@@ -1,47 +1,38 @@
 {
   "id": "isbn-9788415757917",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anagramanias se dirige por su título a quien se detiene en los anagramas y en el juego con las palabras. Mario Coll firma un volumen que la editorial incluye en misterio, publicado por Arena Libros el 2026-11-13. La edición en castellano suma 209 páginas.",
+      "texto": "Ferdinand de Saussure y sus hipogramas interesan a lectores de lingüística y psicoanálisis. Mario Coll estudia los anagramas como palabras-tema escondidas y sus resonancias en el lenguaje.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Anagramanias, de Mario Coll, consta en tapa blanda (bunko) con 209 páginas. Arena Libros publica la edición en castellano el 2026-11-13, identificada por el ISBN 9788415757917. La editorial incluye el título en misterio. No figuran tapa dura, Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las conexiones entre investigación lingüística y psicoanálisis forman el centro del trabajo. El enfoque no se queda en el juego de letras: busca cómo una palabra-tema resuena dentro de un texto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) comparte el interés por el lenguaje literario. Anagramanias se separa porque su título remite a anagramas, mientras que Dos soledades: Un diálogo sobre la novela en América Latina (Hispánica) se presenta como diálogo sobre la novela.",
+      "texto": "Antropologia Paso A Paso presenta al Homo sapiens entre familia, trabajo y amistad, un marco antropológico general. Cuando los monos sabían escribir estudia al dios maya C, mitad hombre y mitad mono, lejos de Saussure.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420454160"
+        "isbn-9788498408683",
+        "isbn-9782806635730"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0bb3bead1c9c6775",
+  "encargo": 2,
+  "fuente_hash": "0f8e51bca2ba2cdd",
   "origen": "meta-web"
 }

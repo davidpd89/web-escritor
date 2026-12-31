@@ -4,38 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El volumen 21 de Eerie se dirige a aficionados al cómic clásico de terror que siguen sus recopilaciones históricas. Recupera personajes como Torre, Darklon y Hunter e incorpora material relacionado con la celebración del número 100 de la publicación original.",
+      "texto": "Tomo de archivo para aficionados al terror de revista que quieren completar la serie Eerie desde su tramo más veterano. Reúne historias protagonizadas por Torre, Darklon y Hunter, con el aliciente del número 100.",
       "evidencias": [
-        "titulo",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendado a partir de los 14 años, este recopilatorio de terror gráfico incorpora una temática apocalíptica. Puede resultar inquietante para adolescentes especialmente sensibles a las atmósferas amenazantes y a las historias que evocan el fin del mundo.",
+      "texto": "Recomendado desde los 14 años por su imaginería apocalíptica y el tono macabro propio de la cabecera. La traducción de Ignacio Bentz conserva el sabor de antología clásica en 264 páginas.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
+        "traduccion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El formato recopilatorio recupera distintas figuras recurrentes del universo de Eerie junto con material conmemorativo de la publicación. La propuesta combina el atractivo del terror gráfico con el interés histórico de recorrer una colección clásica a través de sus sucesivos archivos.",
+      "texto": "Funciona como selección retrospectiva de episodios breves donde la catástrofe y lo sobrenatural se resuelven en golpe seco. Interesa más por su valor hemerográfico que por un arco cerrado.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Creepy nº 11/29 ofrece otra recopilación de historietas de terror para aficionados a las publicaciones clásicas. Eerie nº 21/27 añade el interés particular de recuperar personajes reconocibles de su propia colección y material asociado a la celebración de uno de sus números emblemáticos.",
+      "texto": "A diferencia de Eerie 19/27, este volumen marca el salto hacia el hito del centenario dentro de la misma colección. Con Creepy nº 11/29 comparte el formato de terror antológico, pero cambia el catálogo de personajes por la otra cabecera hermana.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411406505",
         "isbn-9788411406130"
       ]
     }
@@ -43,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "30dfe4867ea0e17f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "a460bc8a75e10392",
+  "origen": "gemini-web"
 }

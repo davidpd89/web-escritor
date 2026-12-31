@@ -52,6 +52,25 @@ export function classifyIntentionalVisualHiding(entry) {
   if (selector.includes('ul.catalogue-tags.catalogue-tags--compact') && /^a(?:[:.]|$)/.test(lastStep)) {
     return 'catalogue-card-designed-truncation';
   }
+  // Same card teasers after two markup changes: the description text moved into
+  // an inner span (that span carries the line-clamp) and the author is a link.
+  if (selector.includes('li.catalogue-card')
+    && /(^| > )p\.(?:catalogue-card__description[^ ]* > span|catalogue-author[^ ]* > a)(?::nth-of-type\(\d+\))?$/.test(selector)) {
+    return 'catalogue-card-designed-truncation';
+  }
+  // Literary calls: teaser inside a <summary> (opening it shows the full text)
+  // and prize clamped to three lines. Source: radar-convocatorias.css.
+  if (/details\.concurso-detalle[^ ]* > summary > span\.catalogue-card__description(?:[:.]|$)/.test(selector)
+    || (selector.includes('li.catalogue-card.radar-card') && /^p\.concurso-premio(?:[:.]|$)/.test(lastStep))) {
+    return 'catalogue-card-designed-truncation';
+  }
+  // Related-books rail: cover, title clamped to two lines and author on one
+  // line. The full title and author are the linked fiche's own heading; the
+  // current book (li.bk-aqui, not a link) is the h1 of the page itself.
+  // Source: ficha-libro.css. Only direct children of the rail's items.
+  if (/section\.[^ ]*catalogue-related[^ ]* > ul[^ ]* > li[^ ]* > (?:a|p|strong)(?::nth-of-type\(\d+\))?$/.test(selector)) {
+    return 'related-rail-designed-truncation';
+  }
 
   return null;
 }

@@ -1,48 +1,42 @@
 {
   "id": "isbn-9788469604168",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a fans de Astérix que ya tienen la aventura clásica y dudan si repetirla en esta edición especial limitada. El álbum en tapa dura suma material para mirar con calma después de leerlo, así que su valor está en coleccionar, no en descubrir la historia.",
+      "texto": "Los aficionados a Astérix que disfrutan de los choques urbanísticos hallarán una tirada especial con documentos de contexto sobre el álbum. La traducción de Víctor Mora acompaña los dibujos de Albert Uderzo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El álbum de 56 páginas se lee como la aventura conocida, pero el interés añadido está detrás. Ocho páginas de extras contextualizan la historia y revelan secretos con documentos originales.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "La edición 2015 limitada se distingue por su nueva cubierta y por 8 páginas de extras con información curiosa y documentos originales. Esos extras contextualizan el álbum y revelan muchos de sus secretos, con traducción de Víctor Mora e ilustración de Albert Uderzo.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "traduccion",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Astérix el galo. Edición 2024 es el cómic fundacional en edición especial limitada. La Residencia de los Dioses apuesta por una aventura clásica posterior, también con extras y nueva cubierta.",
+      "modulo": "esta_edicion",
+      "texto": "Esta tirada de 2015 añade portada renovada y ocho páginas con notas, curiosidades y materiales de archivo que explican la gestación del tomo. Son 56 páginas encuadernadas en tapa dura.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Astérix en Bretaña. Edición 2012, comparte el gesto de reedición con cubierta actualizada, aunque aquí pesa más el dossier documental. A diferencia de Astérix en América, no apuesta por el viaje transatlántico.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469642863"
+        "isbn-9788469625316",
+        "isbn-9788421688595"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "39e190c627639f44",
-  "origen": "meta-web"
+  "fuente_hash": "8605cdc7a4405be6",
+  "origen": "gemini-web"
 }

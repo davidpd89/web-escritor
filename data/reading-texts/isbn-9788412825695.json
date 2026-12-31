@@ -4,36 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Kafka que quieran juzgar por sí mismos su relación con su editor Kurt Wolff. Las cartas traducidas se sitúan en el contexto de las publicaciones y de la recepción de su obra en vida.",
+      "texto": "Kurt Wolff como editor de Franz Kafka interesa a lectores que conocen los mitos sobre su obra no reconocida. Las cartas permiten juzgar si su relación fue tan armoniosa como Wolff contó en sus recuerdos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La traducción reúne las cartas dirigidas a Kurt Wolff y a la Kurt Wolff Verlag. Se presentan en el contexto de las publicaciones y de la recepción de lo que Kafka vio publicado en vida.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Ápeiron Ediciones ofrece la traducción de las cartas a Kurt Wolff y a la Kurt Wolff Verlag en sus 108 páginas en tapa blanda. El material se presenta de manera clara y sencilla para que cada lector responda a la pregunta inicial.",
-      "evidencias": [
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "temas_y_enfoque",
-      "texto": "El enfoque cuestiona los mitos: que Wolff fuera su único editor, que su relación fuera armoniosa o que a Kafka no le importara publicar. También revisa la idea de su vida alejada del ambiente literario de su época.",
+      "texto": "Si Kafka quería publicar, si le importaba el reconocimiento y si vivía apartado del ambiente literario son las dudas de fondo. El enfoque deja el material ordenado para que cada lector responda sobre editor y escritor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En La metamorfosis y otros cuentos, la ficción reúne La condena y El fogonero tras el relato principal. Aquí no hay ficción: hay cartas a un editor, con las publicaciones y la recepción de la obra como asunto central.",
+      "texto": "Diarios (1914-1923) muestra la escritura íntima de Kafka en esos años, sin un destinatario editorial. La metamorfosis y otros cuentos reúne su ficción, frente a estas cartas sobre cómo esa obra llegaba a imprenta.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788402095046",
         "isbn-9788466397148"
       ]
     }
@@ -41,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a73307e1fd326073",
+  "fuente_hash": "5c5dec89d6dbbef6",
   "origen": "meta-web"
 }

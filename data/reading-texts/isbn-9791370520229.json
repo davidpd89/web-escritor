@@ -4,17 +4,20 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, este tercer volumen se recomienda a aficionados al manga romántico de evolución sentimental pausada. Los encuentros cotidianos entre Amane y Mahiru adquieren mayor importancia afectiva durante una etapa de su relación marcada por la llegada del invierno.",
+      "texto": "Cierre de la trilogía de Devir para seguidores de la cercanía entre Amane y Mahiru. En 178 páginas, Saekisan y Suzu Yuki llevan la relación hasta la víspera navideña con traducción de Rubén Suárez Abadín.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
         "saga_amazon",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "editorial",
+        "numero_paginas",
+        "autores",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada comienza en los 12 años y el contenido descrito gira alrededor del acercamiento afectivo entre dos jóvenes. Las comidas compartidas, las visitas de amigos y la incertidumbre sentimental sitúan el conflicto en el terreno de las relaciones personales cotidianas.",
+      "texto": "A partir de los 12 años, gira en torno a celos suaves, afecto contenido y la visita de Itsuki y Chitose sin escenas explícitas. Su ritmo pausado puede resultar escaso para quien busque drama intenso.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,20 +25,21 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una relación inicialmente organizada alrededor de las comidas compartidas empieza a adquirir un significado sentimental diferente. La celebración navideña y la presencia de los amigos introducen nuevas circunstancias en una historia cuya tensión depende de la evolución gradual de los sentimientos.",
+      "texto": "Las cenas compartidas dan paso al primer invierno conjunto de Amane y Mahiru, justo cuando la víspera navideña reúne a Itsuki y Chitose en casa. En 178 páginas, el conflicto nace de temer que la intimidad crecida altere un pacto tácito. Propone un romance pausado de afecto doméstico sin grandes giros externos.",
       "evidencias": [
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cocinando juntas, comiendo juntas, vol. 6 comparte el desarrollo pausado del romance mediante experiencias relacionadas con la comida. Frente a su relación entre mujeres y su componente de crítica social, El ángel de al lado me mima demasiado Núm. 03 concentra la atención en el acercamiento afectivo de dos estudiantes.",
+      "texto": "Continúa el acercamiento de El ángel de al lado me mima demasiado núm. 02, desplazando el foco del secreto casero a la celebración invernal. Frente a Cocinando juntas, comiendo juntas, vol. 6, prescinde del apunte de crítica social para quedarse en el romance adolescente.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791387885908",
         "isbn-9791399277753"
       ]
     }
@@ -43,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2bc1c5135667fb8d",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b28653f77add3f9e",
+  "origen": "gemini-web"
 }

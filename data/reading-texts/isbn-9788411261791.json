@@ -1,48 +1,42 @@
 {
   "id": "isbn-9788411261791",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una obra de referencia para quienes estudian tácticas irregulares y conflictos armados del siglo XX. Ernesto Che Guevara sistematiza en 1960 la teoría del foquismo a partir de su experiencia en Cuba.",
+      "texto": "Para investigadores adultos de historia revolucionaria que quieran examinar directamente el pensamiento político-militar de Ernesto Che Guevara. El manual combina su interpretación del foquismo con experiencias de la guerrilla cubana. Su lectura permite estudiar una doctrina insurgente de 1960 y su posterior recepción por fuerzas contrainsurgentes.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Reunida en The Che Guevara Library con encuadernación en tapa dura y 164 páginas, conserva el carácter de manual histórico. Incluye la dedicatoria a Camilo Cienfuegos y el recorrido por su recepción internacional.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Analiza la aplicación de núcleos armados en América Latina, África y Asia, junto con su traducción por la CIA. El enfoque es doctrinal y documental, con advertencias sobre agotar vías legales.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "autores",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La presentación en tapa dura de Linkgua reúne 164 páginas de un manual publicado originalmente en Cuba en 1960. El volumen pertenece a The Che Guevara Library y conserva el interés histórico de un texto dedicado a Camilo Cienfuegos. Su formato permite consultar una formulación temprana del pensamiento guerrillero de Guevara.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la trayectoria revolucionaria del autor con Diario de Bolivia, pero adopta el formato de tratado táctico en lugar del registro de campaña. Con La idea de América Latina cambia el terreno: allí pesa el debate histórico y cultural; aquí, la estrategia.",
+      "texto": "Diario de Bolivia ofrece otra vía de acercamiento a la figura de Ernesto Che Guevara, aunque su descripción comercial no permite precisar su contenido. Manual Profesional de Consultoría Política también trata la organización estratégica, pero desde campañas, gobiernos y organizaciones sociales. La guerra de guerrillas pertenece a un contexto histórico de insurgencia armada, no de gestión política institucional.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788498167511",
-        "isbn-9788425453625"
+        "isbn-9786076803264"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8b31bcd9f6465463",
-  "origen": "gemini-web"
+  "fuente_hash": "b9a0d3ad5af15bc0",
+  "origen": "copilot-web"
 }

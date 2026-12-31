@@ -4,39 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 6 a 9 años, niños que ya leen solos y se reconocen leyendo bajo la mesa o entre sábanas. Timothée de Fombelle y Benjamin Chaud convierten esas posturas en una celebración humorística de la lectura.",
+      "texto": "De 6 a 9 años, divierte a lectores que ya reconocen el placer de esconderse con un libro en cualquier rincón. Timothée de Fombelle y Benjamin Chaud convierten las manías posturales en una galería cómica.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "autores",
-        "otros_papeles"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La franja de 6 a 9 años encaja con un álbum de 128 páginas para hojear y comentar en voz alta. Las ilustraciones de Benjamin Chaud sostienen el humor de cada postura, también para quien aún lee con ayuda.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Volumen de 128 páginas en tapa dura, con traducción de Aurora Ballester Gassó, que amplía la duración habitual de un álbum para la franja de 6 a 9 años. Su estructura en viñetas facilita ojearlo por tramos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Alma 2. La hechicera comparte autor, pero sigue a Alma buscando a Lam y a Joseph tras el oro de La Douce Amélie. Aquí no hay viaje ni búsqueda: el centro son los niños leyendo con los pies en alto.",
+      "texto": "Comparte la inventiva de Timothée de Fombelle con Alma 2. La hechicera, pero abandona la aventura fantástica por una celebración humorística del lector. A diferencia de La vida entera, carece de arco dramático histórico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410860582"
+        "isbn-9788410860582",
+        "isbn-9788432251726"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "329fc0524ba73c5c",
-  "origen": "meta-web"
+  "fuente_hash": "7cf7421f734251db",
+  "origen": "gemini-web"
 }

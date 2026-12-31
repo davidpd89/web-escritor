@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Escrito por Moisés Afer, Los collares y los perros del capitán en el siglo XXI se mueve entre el teatro y el arte y el diseño. Sus 84 páginas breves lo acercan a quienes buscan una pieza dramática con cruce visual.",
+      "texto": "Quienes buscan teatro contemporáneo sobre el desgaste laboral y la identidad encontrarán aquí una pieza ágil de 84 páginas. Moisés Afer lleva a escena las fricciones del empleo actual.",
       "evidencias": [
-        "titulo",
         "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra contrapone rutinas de búsqueda de trabajo con un entorno dominado por algoritmos y exigencias de carrera. El conflicto muestra cómo muta la violencia en la vida profesional.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Contraforma ofrece esta obra de 84 páginas en tapa blanda y también en Kindle, ambos en castellano. La edición impresa fija el formato de 2026-11-10, mientras que el archivo digital evita esperar al envío físico.",
-      "evidencias": [
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Con respecto a La llama y el vagabundo, de Moisés Afer, mantiene la firma del mismo autor, pero aquí el vínculo declarado con arte y diseño pesa más en la ficha. En contraste con 1936: 278 (Teatro), de Andrés Lima, Albert Boronat, Juan Cavestany, Juan Mayorga, no se apoya en una dramaturgia coral histórica.",
+      "texto": "Con La llama y el vagabundo comparte la voz de Moisés Afer, pero aquí el escenario es dramático y urbano en lugar de fabulado. Frente a El narciso en su opinión, deja atrás el enredo cortesano para examinar la precariedad.",
       "evidencias": [
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791399145380",
-        "isbn-9788410060739"
+        "isbn-9788448271916"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "babd6d73cf41cb34",
+  "encargo": 2,
+  "fuente_hash": "acd04a90b72bdb28",
   "origen": "gemini-web"
 }

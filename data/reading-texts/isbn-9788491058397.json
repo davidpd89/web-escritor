@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores dispuestos a una novela de 1024 páginas sobre adulterio y sociedad. Anna Karénina, casada con Karénin, se enamora del militar Vronski en un retrato donde felicidad y desdicha conviven.",
+      "texto": "Una novela coral de gran aliento para lectores dispuestos a sostener un fresco largo sobre deseo, prestigio y condena social. León Tolstói articula el romance entre Anna Karénina y Vronski junto al entorno de Karénin.",
       "evidencias": [
-        "numero_paginas",
+        "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Vronski y Karénin sitúan a Anna entre romance estrepitoso y caída en desgracia. El conflicto se expande a todo un tiempo y lugar, con una sociedad examinada en detalle.",
+      "texto": "La ruptura conyugal funciona como prisma para examinar cómo conviven el privilegio y la exclusión en su época. No es solo el pulso de una pasión sino la anatomía de sus consecuencias.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Irene y Laura Andresco firman la traducción de esta edición especial en tapa dura. Las hermanas Andresco aportan la versión española que distingue el volumen de Penguin Clásicos.",
+      "texto": "Esta edición conmemorativa en tapa dura de Penguin Clásicos reúne la traducción de Irene y Laura Andresco. El volumen apuesta por un formato duradero adecuado para relecturas pausadas.",
       "evidencias": [
+        "edicion",
+        "editorial",
         "sinopsis_editorial",
-        "edicion"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Crimen y castigo se centra en la culpa en edición especial conmemorativa. Los hermanos Karamázov sigue a Dmitri, Iván y Aliosha, frente al adulterio de Anna y el retrato social que lo rodea.",
+      "texto": "Comparte la ambición moral y el peso del siglo XIX con Crimen y castigo, pero desplaza el conflicto desde el delito hacia el ostracismo afectivo. Frente a Ana Karenina, prioriza el acabado conmemorativo de la colección.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788491056270",
-        "isbn-9788491056287"
+        "isbn-9788467032802"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fa3879211287bc90",
-  "origen": "meta-web"
+  "fuente_hash": "12cb707afe054638",
+  "origen": "gemini-web"
 }

@@ -1,23 +1,31 @@
 {
   "id": "isbn-9788466350273",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La cuarta historia de Las Siete Hermanas está orientada a lectores de novelas sobre pertenencia y descubrimiento personal. El desarraigo de CeCe, su distanciamiento de Star y la búsqueda de sus antecedentes australianos articulan una narración que conecta experiencias separadas por cien años.",
+      "texto": "Quien sigue Las Siete Hermanas en orden llega aquí al cuarto volumen, centrado en CeCe D'Aplièse. Su lectura interesa especialmente a quien quiera seguir el rastro de las hermanas adoptadas por Pa Salt y ver cómo CeCe, alejada de Star y de la escuela de arte, busca su origen entre Londres, Tailandia y Australia.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "CeCe parte de una fotografía y del nombre de una pionera australiana para reconstruir un pasado que desconoce. Esa búsqueda presente se cruza con la llegada de Kitty McBride a Adelaida cien años antes, de modo que el conflicto avanza entre la identidad de CeCe y la fortuna perlera de Drummond y Andrew.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La hermana sombra presenta la historia de Star, cuya separación de CeCe tiene consecuencias en el comienzo de La hermana perla. Ambas entregas permiten acercarse a los destinos individuales de dos hermanas estrechamente relacionadas, desde perspectivas personales diferentes.",
+      "texto": "La hermana sombra comparte la estructura de búsqueda familiar, pero sigue a Star, la hermana de la que CeCe se está distanciando. La hermana luna continúa después con Tiggy en el quinto volumen, mientras este se detiene en CeCe y desplaza el pasado hasta la Australia de Kitty McBride y la industria de la perla.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466388818",
         "isbn-9788466381147"
       ]
     }
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5704dc89e2fd39f9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "2880d15160193c14",
+  "origen": "meta-web"
 }

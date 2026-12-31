@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los desarrolladores de sistemas embebidos y estudiantes de electrónica pueden aprender a crear interfaces gráficas con LVGL y ESP32. El manual enseña a incorporar botones, menús, calendarios y controles interactivos mediante ejercicios. Las prácticas utilizan especialmente la pantalla CYD para construir interfaces aplicables a dispositivos reales.",
+      "texto": "Makers, estudiantes, docentes e ingenieros aprenden a crear interfaces gráficas con ESP32 y la biblioteca LVGL. Tomás Domínguez Mínguez va de los conceptos básicos a pantallas completas, personalizadas y funcionales en 352 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Los ejercicios avanzan desde los elementos básicos de LVGL hasta la organización de pantallas completas. Incluyen estilos, tipografías, imágenes, calendarios, eventos y temporizadores. También permiten practicar con dispositivos de entrada y desarrollar interfaces destinadas a proyectos electrónicos reales.",
+      "texto": "El libro enseña a usar sus widgets, sus botones y sus imágenes junto a sus menús desplegables, sus calendarios y sus teclados virtuales. Sus ejercicios prácticos se apoyan en pantallas reales, sobre todo en la pantalla CYD, y trabajan sus eventos, sus temporizadores y sus encoders rotatorios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El aprendizaje práctico de programación relaciona Interfaces gráficas con LVGL y ESP32 con Inteligencia artificial con Python. En el primero, Tomás Domínguez Mínguez explica cómo diseñar pantallas táctiles, organizar sus controles y gestionar eventos en microcontroladores ESP32. El segundo, de Juan Ignacio Sellés Rodenas, enseña a desarrollar sistemas de aprendizaje automático y redes neuronales mediante Python.",
+      "texto": "Inteligencia artificial con Python enseña aprendizaje automático paso a paso, sin pantallas embebidas. Diseño gráfico digital se dirige al perfil de diseñador de contenidos digitales, no a microcontroladores ESP32 ni a LVGL.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788441541290",
         "isbn-9788426742803"
       ]
     }
@@ -32,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8360eace0ea26ef0",
-  "origen": "copilot-web"
+  "fuente_hash": "95c26ef1cde972b0",
+  "origen": "meta-web"
 }

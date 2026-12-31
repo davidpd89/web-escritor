@@ -74,6 +74,7 @@ html.v1 .bk-perfil .bk-ranking li{display:flex;align-items:baseline;justify-cont
 html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:.35rem;color:var(--bk-gris);font-size:.78rem;font-weight:400;}
 /* Lo que no cabe al lado baja de línea; antes el título se partía palabra por palabra («El / alcalde / de / Zalamea»). */
 html.v1 .bk-perfil .bk-ranking li>small{flex:0 1 auto;margin-left:0;}
+html.v1 .bk-perfil .bk-ranking li>span{min-width:0;overflow-wrap:anywhere;}
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
 /* Buscador de los índices que son una lista de enlaces (30/12): el campo del catálogo, con el recuento debajo. */
 html.v1 .bk-perfil .bk-busca{max-width:34rem;margin:0 0 1.4rem;}

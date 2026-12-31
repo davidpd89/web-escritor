@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El sexto Harry Potter interesa a lectores desde los 10 años que ya conocen los conflictos anteriores de Hogwarts. La amenaza de Voldemort crece mientras Dumbledore prepara a Harry para una confrontación decisiva. Un manual de Pociones lleno de anotaciones introduce otro misterio, vinculado a la identidad del Príncipe Mestizo.",
+      "texto": "Sexto volumen de la saga, pensado para lectores que ya conocen el curso de Hogwarts y quieren volver a él con ilustraciones de Xavier Bonet. El hallazgo de las anotaciones del Príncipe Mestizo tensa el sexto año.",
       "evidencias": [
         "saga_amazon",
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 10 años, Harry Potter y el Misterio del Príncipe presenta una atmósfera más amenazadora que la de una aventura escolar convencional. Voldemort provoca miedo en el mundo mágico y Dumbledore prepara una batalla próxima. La tensión, los secretos y la incertidumbre sobre las intenciones de otros personajes pueden inquietar a lectores sensibles.",
+      "texto": "Recomendado desde los 10 años, aunque su tono es más sombrío que el de los primeros cursos por el avance de Voldemort y los preparativos de batalla. El secreto oculto en el manual de Pociones añade un componente de recelo constante.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,36 +20,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El regreso de Harry a su sexto curso combina el aprendizaje mágico con una amenaza que afecta a todo su mundo. El antiguo libro de Pociones le proporciona ventajas académicas, pero también plantea dudas sobre su propietario. La narración desarrolla así dos tensiones paralelas: la preparación del enfrentamiento con Voldemort y la investigación de un secreto.",
+      "texto": "Combina la vida académica en Hogwarts con el aprendizaje de la historia oculta que Dumbledore exige para afrontar el conflicto. El conflicto nace de fiarse de un cuaderno ajeno que acelera los éxitos del protagonista.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Xavier Bonet aporta nuevas cubiertas, guardas ilustradas y dibujos al comienzo de cada capítulo. También incorpora composiciones dobles dedicadas a escenas de la novela, dentro de un formato de mayor tamaño. La traducción corresponde a Gemma Rovira Ortega, de modo que esta versión combina el texto en español con una presentación gráfica renovada.",
+      "texto": "Incorpora cubiertas, guardas, cabeceras de capítulo y láminas dobles firmadas por Xavier Bonet, primer ilustrador español de la serie. Conserva la traducción de Gemma Rovira Ortega en 576 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
+        "edicion",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la Orden del Fénix es el volumen anterior de la saga y también cuenta con una edición ilustrada por Xavier Bonet. El Misterio del Príncipe continúa la historia en el sexto curso y centra parte de su intriga en un libro de Pociones de procedencia desconocida. Ambos comparten una presentación gráfica pensada para acompañar la lectura.",
+      "texto": "A diferencia de Harry Potter y la cámara secreta, aquí el misterio de un objeto antiguo convive con una amenaza bélica abierta y no con un encierro escolar. Con Harry Potter y la Orden del Fénix comparte el clima de vigilancia institucional, pero concentra el estudio en la figura del rival.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419275844"
+        "isbn-9788419275844",
+        "isbn-9788419275813"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3b91b67581fa4ae7",
-  "origen": "copilot-web"
+  "fuente_hash": "13e077bf8e0d951e",
+  "origen": "gemini-web"
 }

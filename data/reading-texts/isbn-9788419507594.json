@@ -1,53 +1,48 @@
 {
   "id": "isbn-9788419507594",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para acercar la literatura clásica a lectores desde los 10 años mediante una edición ilustrada. La aventura sobrenatural de Scrooge ofrece una introducción a cuestiones como la empatía y la generosidad sin prescindir de la narración original.",
+      "texto": "Desde los 10 años, para lectores infantiles que quieran acercarse a un clásico navideño con elementos fantásticos y una enseñanza moral. Las visitas de tres fantasmas permiten explorar el egoísmo, la empatía y la posibilidad de cambiar. El texto íntegro y las ilustraciones favorecen una lectura que combina el entretenimiento con la reflexión sobre la generosidad.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad de referencia es de 10 años en adelante. Las visitas de los fantasmas y las revelaciones sobre la vida del protagonista pueden provocar cierta inquietud, aunque el relato se orienta hacia la empatía y la transformación personal.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Tres visitantes sobrenaturales muestran a un empresario avaro diferentes momentos de su existencia. La sucesión de visiones convierte una noche navideña en una oportunidad para reconsiderar sus prioridades y su relación con otras personas.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara presenta el texto completo en 128 páginas, con traducción de Lara Miquel Brecia e ilustraciones de Laurablue Ferrer y Paula Zamudio. La presentación en tapa dura acompaña una propuesta de acercamiento infantil a la literatura clásica.",
+      "texto": "Alfaguara ofrece el texto íntegro en tapa dura, con ilustraciones de Laurablue Ferrer y Paula Zamudio. La traducción corresponde a Lara Miquel Brecia. Frente a versiones adaptadas para lectores más pequeños, esta edición conserva la obra completa y añade una presentación ilustrada de 128 páginas.",
       "evidencias": [
-        "editorial",
         "sinopsis_editorial",
-        "traduccion",
+        "edicion",
         "otros_papeles",
+        "traduccion",
+        "numero_paginas",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado a partir de los 10 años, Cuento de Navidad reúne 128 páginas en tapa dura y conserva el texto íntegro de Charles Dickens. Las ilustraciones acompañan una historia fantástica con un mensaje sobre la empatía y la solidaridad. Las apariciones de fantasmas y las visiones del futuro pueden inquietar a los lectores más sensibles.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "edicion",
-        "edad_recomendada"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos góticos permite explorar la vertiente inquietante de la literatura clásica mediante una recopilación de distintos autores. Cuento de Navidad concentra sus elementos sobrenaturales en una sola historia cuyo propósito principal es la transformación moral del protagonista.",
+      "texto": "Canción de Navidad ofrece una versión adaptada e ilustrada, más indicada para quienes necesitan una lectura simplificada. Cuento de Navidad, de Pequeños Placeres, comparte la ambientación victoriana. Esta edición de Alfaguara se diferencia por conservar el texto completo y presentarlo con ilustraciones de dos artistas.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "otros_papeles"
       ],
       "enlaces": [
-        "isbn-9788414073575",
+        "isbn-9788469866191",
         "isbn-9791399221107",
         "isbn-9791370192709"
       ]
@@ -56,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "93f7d27fb0f8b219",
-  "origen": "chatgpt-web"
+  "fuente_hash": "025b326f917d72ed",
+  "origen": "copilot-web"
 }

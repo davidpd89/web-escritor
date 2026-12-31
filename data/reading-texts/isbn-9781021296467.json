@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta de interés para lectores que investigan las controversias históricas alrededor de la Compañía de Jesús. Publicado originalmente en 1820, el texto permite estudiar el discurso acusatorio contra la orden y las posiciones religiosas enfrentadas de aquella época.",
+      "texto": "Panfleto histórico de 210 páginas para quienes investigan la polémica anticlerical decimonónica más que el balance neutral. Atribuido a Ignacio De Lozoya, recoge una requisitoria dura contra la Compañía de Jesús.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Las acusaciones contra los jesuitas se presentan desde una posición abiertamente hostil hacia la orden. El carácter polémico del escrito permite examinar cómo se construía un discurso de oposición religiosa mediante la denuncia de presuntas conductas criminales e inmorales.",
+      "texto": "La trayectoria de la Compañía de Jesús se revisa desde su fundación hasta 1820 a través de un catálogo de supuestos delitos, intrigas y abusos. El enfoque es abiertamente polémico, respaldado en el testimonio ante el Congreso de Cádiz durante la Guerra de Independencia. Sus 210 páginas exigen contraste historiográfico antes que tomarlas por balance neutral.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Monjas comparte el interés por la historia de las comunidades religiosas. Su perspectiva se concentra en la experiencia cotidiana de las mujeres que vivían en conventos, mientras que Los Jesuitas construye una denuncia histórica de las supuestas actuaciones de una orden masculina.",
+      "texto": "Comparte el interés por el conflicto religioso con Monjas, pero abandona la vida cotidiana conventual por el alegato acusatorio. A diferencia de Los fariseos, no analiza fuentes bíblicas sino controversia moderna.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387869434"
+        "isbn-9788430122875"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "517e96f276329701",
-  "origen": "chatgpt-web"
+  "fuente_hash": "95de94cacaa8689b",
+  "origen": "gemini-web"
 }

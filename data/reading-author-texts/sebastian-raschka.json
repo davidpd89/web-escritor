@@ -1,0 +1,120 @@
+{
+  "slug": "sebastian-raschka",
+  "identificado": true,
+  "intro": "Sebastian Raschka es un investigador alemán especializado en inteligencia artificial, aprendizaje automático y modelos de lenguaje de gran tamaño (LLM). Doctor en Biología Cuantitativa, ha trabajado como profesor de Estadística en la Universidad de Wisconsin-Madison y como ingeniero de investigación en Lightning AI. Es conocido por sus libros Python Machine Learning y Build a Large Language Model (From Scratch). Sus publicaciones combinan fundamentos matemáticos, programación en Python y aplicaciones prácticas de inteligencia artificial.",
+  "biografia": "Sebastian Raschka es un investigador y autor alemán originario de Herne, Alemania. Estudió Biología y Genética Molecular en la Universidad Heinrich Heine de Düsseldorf y posteriormente se trasladó a Estados Unidos. Realizó sus estudios de doctorado en la Universidad Estatal de Míchigan, donde se especializó en biología cuantitativa y desarrolló investigaciones relacionadas con la biología computacional y el reconocimiento molecular.\n\nEn 2015 publicó Python Machine Learning con la editorial Packt, un manual sobre algoritmos de aprendizaje automático y su implementación mediante Python. Posteriormente trabajó como profesor adjunto de Estadística en la Universidad de Wisconsin-Madison, donde impartió materias relacionadas con el aprendizaje automático y las redes neuronales. También participó en investigaciones sobre clasificación estadística, visión artificial y aprendizaje profundo. Su actividad incluye el desarrollo de herramientas de código abierto, entre ellas la biblioteca MLxtend.\n\nEn 2022 publicó Machine Learning with PyTorch and Scikit-Learn, escrito junto con Yuxi Hayden Liu y Vahid Mirjalili. Ese mismo año comenzó su etapa profesional en Lightning AI, donde trabajó en investigación e ingeniería de inteligencia artificial. En 2024 aparecieron Machine Learning Q and AI y Build a Large Language Model (From Scratch). Este último explica la construcción de modelos de lenguaje mediante Python y PyTorch. En 2026 publicó Build a Reasoning Model (From Scratch), dedicado a técnicas de razonamiento, evaluación, aprendizaje por refuerzo y destilación de modelos. Actualmente desarrolla investigación independiente sobre modelos de lenguaje y sistemas de inteligencia artificial.",
+  "por_donde_empezar": [
+    {
+      "titulo": "Python Machine Learning",
+      "motivo": "Publicado originalmente en 2015, es uno de sus libros más conocidos y una entrada a los fundamentos del aprendizaje automático con Python. Explica algoritmos de clasificación, preparación de datos, evaluación de modelos y redes neuronales mediante ejemplos de programación."
+    },
+    {
+      "titulo": "Machine Learning con PyTorch y Scikit-Learn",
+      "motivo": "Es una continuación temática y actualización de los contenidos de Python Machine Learning, aunque puede leerse de forma independiente. Incorpora PyTorch, redes neuronales profundas, transformers, visión artificial y aprendizaje por refuerzo."
+    },
+    {
+      "titulo": "Construcción de grandes modelos de lenguaje desde cero",
+      "motivo": "Es la edición española de Build a Large Language Model (From Scratch), publicado originalmente en 2024. Está dirigido a lectores con conocimientos de Python que quieran comprender cómo se construyen, entrenan y ajustan los modelos de lenguaje mediante código."
+    }
+  ],
+  "obras": [
+    {
+      "titulo": "Instant Heat Maps in R: How-To",
+      "anio": 2013
+    },
+    {
+      "titulo": "Python Machine Learning",
+      "anio": 2015
+    },
+    {
+      "titulo": "Machine Learning con PyTorch y Scikit-Learn",
+      "anio": 2022,
+      "titulo_original": "Machine Learning with PyTorch and Scikit-Learn"
+    },
+    {
+      "titulo": "Construcción de grandes modelos de lenguaje desde cero",
+      "anio": 2024,
+      "titulo_original": "Build a Large Language Model (From Scratch)",
+      "saga": "From Scratch"
+    },
+    {
+      "titulo": "El Machine Learning y la inteligencia artificial. 30 preguntas y respuestas sobre el aprendizaje automático y la IA",
+      "anio": 2024,
+      "titulo_original": "Machine Learning Q and AI: 30 Essential Questions and Answers on Machine Learning and AI"
+    },
+    {
+      "titulo": "Build a Reasoning Model (From Scratch)",
+      "anio": 2026,
+      "saga": "From Scratch"
+    }
+  ],
+  "sagas": [
+    {
+      "nombre": "From Scratch",
+      "libros": [
+        "Construcción de grandes modelos de lenguaje desde cero",
+        "Build a Reasoning Model (From Scratch)"
+      ]
+    }
+  ],
+  "parecidos": [
+    {
+      "nombre": "Andrew Hunt",
+      "motivo": "Ambos escriben manuales técnicos dirigidos a programadores y profesionales del software, con explicaciones prácticas, ejemplos de código y atención a la implementación de soluciones informáticas."
+    },
+    {
+      "nombre": "Andrejus Korolkovas",
+      "motivo": "Comparten el interés por las aplicaciones científicas de la química y la biología: Korolkovas aborda el diseño de fármacos y Raschka ha investigado métodos computacionales para su descubrimiento."
+    }
+  ],
+  "faq": [
+    {
+      "pregunta": "¿Quién es Sebastian Raschka?",
+      "respuesta": "Es un investigador alemán especializado en aprendizaje automático, aprendizaje profundo y modelos de lenguaje. Ha trabajado en la Universidad de Wisconsin-Madison y en Lightning AI, y es autor de varios manuales técnicos sobre inteligencia artificial y programación."
+    },
+    {
+      "pregunta": "¿Cuál es el libro más conocido de Sebastian Raschka?",
+      "respuesta": "Python Machine Learning, publicado originalmente en 2015, es una de sus obras de referencia. También es conocido por Build a Large Language Model (From Scratch), publicado en 2024, que explica cómo desarrollar un modelo de lenguaje utilizando Python y PyTorch."
+    },
+    {
+      "pregunta": "¿En qué orden se leen los libros de Sebastian Raschka?",
+      "respuesta": "Para estudiar aprendizaje automático, se puede empezar por Python Machine Learning y continuar con Machine Learning con PyTorch y Scikit-Learn. Para profundizar en modelos de lenguaje, el recorrido comienza con Construcción de grandes modelos de lenguaje desde cero y continúa con Build a Reasoning Model (From Scratch). Este último también puede leerse de forma independiente."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre Python Machine Learning y Machine Learning con PyTorch y Scikit-Learn?",
+      "respuesta": "Python Machine Learning apareció en 2015 y tuvo nuevas ediciones en 2017 y 2019. Machine Learning con PyTorch y Scikit-Learn se publicó originalmente en 2022 como una evolución del proyecto, con contenidos actualizados y un cambio de TensorFlow a PyTorch para el aprendizaje profundo. También incorpora capítulos sobre transformers y redes neuronales de grafos."
+    },
+    {
+      "pregunta": "¿Qué estudios tiene Sebastian Raschka y a qué se dedica actualmente?",
+      "respuesta": "Estudió Biología y Genética Molecular en Düsseldorf y obtuvo un doctorado en Biología Cuantitativa en la Universidad Estatal de Míchigan. Tras trabajar en la universidad y en Lightning AI, desarrolla investigación independiente sobre inteligencia artificial, especialmente modelos de lenguaje y sistemas de alto rendimiento."
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Sebastian Raschka - Página oficial y trayectoria profesional",
+      "url": "https://sebastianraschka.com/"
+    },
+    {
+      "titulo": "Sebastian Raschka - Bibliografía completa",
+      "url": "https://sebastianraschka.com/all-books/"
+    },
+    {
+      "titulo": "Universidad de Wisconsin-Madison - New Faculty Focus: Sebastian Raschka",
+      "url": "https://ls.wisc.edu/news/new-faculty-focus-sebastian-raschka"
+    },
+    {
+      "titulo": "Packt - Python Machine Learning",
+      "url": "https://www.packtpub.com/en-us/product/python-machine-learning-9781783555130"
+    },
+    {
+      "titulo": "Pragmatic Bookshelf - The Pragmatic Programmer, Andrew Hunt y David Thomas",
+      "url": "https://books.pragprog.com/titles/tpp20/the-pragmatic-programmer-20th-anniversary-edition/"
+    },
+    {
+      "titulo": "Google Books - Compendio esencial de química farmacéutica, Andrejus Korolkovas",
+      "url": "https://books.google.com/books/about/Compendio_esencial_de_qu%C3%ADmica_farmac%C3%A9u.html?id=9YRC9kBL2REC"
+    }
+  ],
+  "fecha_revision": "2026-12-31",
+  "origen": "copilot-web"
+}

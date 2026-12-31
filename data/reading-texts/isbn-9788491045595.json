@@ -1,38 +1,40 @@
 {
   "id": "isbn-9788491045595",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una visión total de la guerra en 120 páginas interesa a lectores de Valle-Inclán y de la Gran Guerra. El relato nace de su visita al frente francés en 1916. Se publicó en 1917.",
+      "texto": "Vale para lectores de Valle-Inclán que buscan su giro moderno en un texto breve de 1917. La visita de dos meses al frente francés en 1916, invitado por el Gobierno francés, alimenta el relato.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La visión total de la guerra se aparta del parte bélico y busca una forma radicalmente moderna. Sus 120 páginas lo sitúan como punto de inflexión en la trayectoria de Valle-Inclán.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El enfoque busca abarcar la guerra como conjunto, no una sola batalla. Marca un giro hacia la renovación novelesca en su trayectoria. La edición es de Margarita Santos Zas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Luces de Bohemia inaugura el esperpento como forma de ver la realidad. Tirano Banderas lleva la renovación a una dictadura americana. La Media Noche la aplica al frente de 1916.",
+      "texto": "Sonata de otoño presenta al Marqués de Bradomín, feo, católico y sentimental, en otro registro de Valle-Inclán. Tirano Banderas nace de su segundo viaje a México en 1921, lejos del frente de la Primera Guerra Mundial.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467020489",
-        "isbn-9788491045564"
+        "isbn-9788491045564",
+        "isbn-9788418567926",
+        "isbn-9788417782153",
+        "isbn-9788490749494"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "70d4c4ce51693cee",
+  "fuente_hash": "66a4ab7b5011daeb",
   "origen": "meta-web"
 }
