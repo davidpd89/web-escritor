@@ -487,6 +487,26 @@ def _ngramas(tokens, n):
             if sum(t in marcas for t in tokens[i:i + n]) <= 1}   # «np en el pazo de np» no es una frase copiada
 
 
+# Palabras de enlace: no dicen nada por sí solas, así que no cuentan para saber si un tramo repetido es una frase copiada.
+ENLACE = frozenset("""a al algo ante antes aquel aquella asi aun aunque cada como con contra cual cuando de del desde donde
+    dos durante e el ella ellas ellos en entre era es esa ese eso esta estas este esto estos fue ha han hasta hay la las le les
+    lo los mas me mientras muy ni no nos o para pero por porque que quien se ser si sin sobre son su sus tambien tan todo todos
+    tras un una unas uno unos y ya""".split())
+CON_CONTENIDO = 4                   # palabras con contenido de una ventana literal para tratarla como copia
+TRAMO_LARGO = 9                     # palabras seguidas iguales que son copia aunque casi todo sean enlaces
+
+
+def frases_copiadas(tokens, ajenos, ventana):
+    """Tramos iguales que de verdad son una frase ajena. «Tras la muerte de su padre» o «de un niño de once años» salen
+    en cualquier texto sobre ese libro: contarlas como copia costaba otra pregunta a GPT en 40 reseñas (31/12)."""
+    marcas = {tcd.MARCA, tcd.MARCA.lower(), tcd.CIFRA.lower()}
+    cortos = set().union(*(_ngramas(t, ventana) for t in ajenos)) if ajenos else set()
+    largos = set().union(*(_ngramas(t, TRAMO_LARGO) for t in ajenos)) if ajenos else set()
+    con_peso = {g for g in _ngramas(tokens, ventana) & cortos
+                if sum(t not in ENLACE and t not in marcas for t in g.split()) >= CON_CONTENIDO}
+    return con_peso | (_ngramas(tokens, TRAMO_LARGO) & largos)
+
+
 def solapamiento(texto, fuentes, libro, cfg):
     """(tramos literales de `ventana_literal` palabras, fracción de shingles de `shingle_solape` palabras del texto que
     aparecen en las fuentes). Se mide sobre el texto anonimizado: los nombres propios no cuentan como copia."""
@@ -494,9 +514,7 @@ def solapamiento(texto, fuentes, libro, cfg):
     nombres = nombres_libro(libro)
     propio = _tokens(texto, nombres)
     ajenos = [_tokens(f, nombres) for f in fuentes if f]
-    literal = set()
-    for t in ajenos:
-        literal |= _ngramas(propio, c['ventana_literal']) & _ngramas(t, c['ventana_literal'])
+    literal = frases_copiadas(propio, ajenos, c['ventana_literal'])
     mios = _ngramas(propio, c['shingle_solape'])
     suyos = set().union(*(_ngramas(t, c['shingle_solape']) for t in ajenos)) if ajenos else set()
     return sorted(literal), (round(len(mios & suyos) / len(mios), 3) if mios else 0.0)

@@ -77,6 +77,17 @@ class Contrato(unittest.TestCase):
                                      libro, CFG)
         self.assertEqual(literal, [])
 
+    def test_formula_comun_no_es_copia_y_frase_con_contenido_si(self):
+        """31/12: 40 reseñas volvieron a GPT por tramos que cualquiera escribiría al hablar del mismo libro."""
+        def literal(tramo):
+            return rl.solapamiento(f'Todo arranca {tramo} mientras nieva', [f'Empieza {tramo} cuando amanece'], LIBRO, CFG)[0]
+        for tramo in ('tras la muerte de su padre', 'de un niño de once años', 'la lealtad, el honor y la',
+                      'un reportaje sobre la recuperación de'):
+            self.assertEqual(literal(tramo), [], tramo)
+        for tramo in ('un hombre veinte años mayor que ella', 'cartas viejas guardadas dentro del armario azul',
+                      'lo que no se dice en la casa y lo que se calla'):
+            self.assertTrue(literal(tramo), tramo)
+
     def test_negativo_atribucion_plataforma_y_polemica_fallan(self):
         for frase, clave in ((' Es algo lento en su arranque.', 'juicio negativo'),
                              (' Un lector comenta que le gustó.', 'firma'),
