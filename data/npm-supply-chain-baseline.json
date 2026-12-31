@@ -231,7 +231,7 @@
       "dependencyType": "transitive-dev",
       "path": "pa11y-ci > globby > glob; @lhci/cli > chrome-launcher > rimraf > glob",
       "production": false,
-      "reachability": "glob 7.2.3 is reached only through pa11y-ci 5.0.0 (globby) expanding the URL/config globs committed in the repo, and through chrome-launcher's rimraf deleting its own temp profile. The bypass needs an absolute ignore pattern and braces in root/cwd; neither tool passes absolute ignore patterns and the CI paths (/home/runner/work/web-escritor) have no braces. The 7.x line has no patched release (fix is 14.0.6, incompatible API), and the direct glob>=9 override already pins 14.0.7.",
+      "reachability": "glob 7.2.3 is reached only through pa11y-ci 5.0.0 (globby) expanding the URL/config globs committed in the repo, and through chrome-launcher's rimraf deleting its own temp profile. The bypass needs an absolute ignore pattern and braces in root/cwd; neither tool passes absolute ignore patterns and the CI paths (/home/runner/work/web-escritor) have no braces. The 7.x line has no patched release (fix is 14.0.6, incompatible API), and the direct glob>=9 override already pins 15.0.20.",
       "fixAvailable": true,
       "decision": "accept-temporarily",
       "owner": "CI-Tooling",
