@@ -160,6 +160,26 @@ class IdaYVuelta(unittest.TestCase):
         self.assertEqual(libro['@id'], 'https://davidportodiaz.com/recomendaciones/libros/un-libro/#book')
         self.assertEqual(articulo['dateModified'], '2027-01-15')
 
+    def test_quien_traduce_ilustra_o_narra_se_enlaza_en_los_dos_sentidos(self):
+        for oficio, campo in (('traductores', 'traductores'), ('ilustradores', 'ilustradores'), ('narradores', 'narradores')):
+            with self.subTest(oficio):
+                nombre, ficha = 'Berta Ejemplo', f'/recomendaciones/{oficio}/berta-ejemplo/'
+                p = {'oficio': oficio, 'nombre': nombre, 'url': ficha, 'libros': [{**LIBRO, campo: [nombre]}]}
+                item = {**FICHA, 'nombre': nombre, 'autor': None, 'ficha_oficio': ficha}
+                with mock.patch.object(builder, 'oficios', return_value={oficio: [p]}), mock.patch.object(builder, 'gente_pantalla', return_value={}):
+                    builder.index_categories(self.data)
+                    with self.con():
+                        self.assertNotIn(PAGINA, builder.render_oficio(p, self.data, self.template, {}))
+                    with self.con(item):
+                        suya = builder.render_oficio(p, self.data, self.template, {})
+                    charla = builder.render_interview_page(self.template, item, *builder.interview_links(item, [AUTORA], [LIBRO], self.data))
+                self.assertIn(f'href="{PAGINA}"', suya)
+                self.assertIn(f'href="{ficha}"', charla)
+                persona = esquema(charla)['about'][0]
+                self.assertEqual(persona['@id'], f'https://davidportodiaz.com{ficha}#persona')
+                self.assertIn(f'"@id":"{persona["@id"]}"', suya.replace('": "', '":"'))
+                self.assertIn('subjectOf', suya)
+
     def test_sin_catalogo_la_entrevista_sale_igual(self):
         html = self.pagina(autor='nadie', isbn=['9788400000011'], redes=[])
         self.assertNotIn('Dónde seguir', html)

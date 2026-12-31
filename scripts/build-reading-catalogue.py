@@ -8350,6 +8350,9 @@ def render_oficio(p, data, template, autores):
         intro += f' Suman unas {miles(horas)} horas de audio.'
     suyo = autores.get(p['nombre'])
     aparte = f'<p>También escribe: <a href="{author_url(suyo)}">sus libros como autor o autora</a>.</p>' if suyo else ''
+    charla = entrevistas.de_oficio(p['url'])
+    if charla:
+        aparte += entrevistas.enlace_desde_ficha(charla, 'Leer su entrevista en ' + entrevistas.SECCION)
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros ' + o['que'] + ' ' + p['nombre']) + '">'
              + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in mejores) + '</ul>')
     chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in generos)
@@ -8382,6 +8385,8 @@ def render_oficio(p, data, template, autores):
     rol = {'traductores': 'traducción', 'ilustradores': 'ilustración', 'narradores': 'voz de audiolibros'}[p['oficio']]
     title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
     persona = persona_jsonld(p, data, autores, o['uno'])
+    if charla:
+        persona['subjectOf'] = {'@id': SITE + entrevistas.url(charla)}
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': persona['@id']}},
         persona,
@@ -9975,24 +9980,33 @@ def interview_seo(item):
     return next((t for t in titulos if len(t) <= 75), corto), next((d for d in metas if len(d) <= 160), metas[-1])
 
 
-def interview_links(item, authors, books):
-    """Sus páginas en el catálogo: la ficha de autor (o None) y los libros de los que habla, en el orden de `isbn`."""
+def interview_links(item, authors, books, data=None):
+    """Sus páginas en el catálogo: (dirección, identidad) de su ficha, la de autor o, si no, la de quien traduce, ilustra o
+    narra (vacías si no tiene), y los libros de los que habla, en el orden de `isbn`."""
     autor = next((a for a in authors if item.get('autor') and a['slug'] == item['autor']), None)
+    gente = [p for g in oficios(data).values() for p in g] if data and item.get('ficha_oficio') else []
+    oficio = next((p for p in gente if p['url'] == item['ficha_oficio']), None)
     por_isbn = {b.get('isbn13'): b for b in books if b.get('isbn13') in item.get('isbn', []) and portada_provisional.en_la_web(b)}
     sin = [x for x in item.get('isbn', []) if x not in por_isbn] + ([item['autor']] if item.get('autor') and not autor else [])
+    sin += [item['ficha_oficio']] if item.get('ficha_oficio') and not oficio else []
     if sin:
         print(f'Entrevista {item["slug"]}: sin página en el catálogo, no se enlaza: {", ".join(sin)}', flush=True)
-    return autor, [por_isbn[x] for x in item.get('isbn', []) if x in por_isbn]
+    ficha = ('', '')
+    if autor:
+        ficha = (author_url(autor), SITE + author_url(autor) + '#person')
+    elif oficio:
+        ficha = (oficio['url'], persona_jsonld(oficio, data, {a['nombre']: a for a in authors}, '')['@id'])
+    return ficha, [por_isbn[x] for x in item.get('isbn', []) if x in por_isbn]
 
 
-def render_interview_page(template, item, autor=None, libros=()):
+def render_interview_page(template, item, suya=('', ''), libros=()):
     """Una entrevista. Las de ejemplo van con noindex: así no entran en el sitemap ni se toman por reales."""
     canonical = SITE + entrevistas.BASE + item['slug'] + '/'
     canales = {**catalogue_channels(), 'whatsapp': 'https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28'}
     title, description = interview_seo(item)
     crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), (item['nombre'], entrevistas.BASE + item['slug'] + '/')]
-    ficha = author_url(autor) if autor else ''
-    persona = {'@type': 'Person', '@id': SITE + ficha + '#person' if ficha else canonical + '#persona', 'name': item['nombre'], 'jobTitle': item['profesion'],
+    ficha, identidad = suya
+    persona = {'@type': 'Person', '@id': identidad if ficha else canonical + '#persona', 'name': item['nombre'], 'jobTitle': item['profesion'],
                'image': SITE + item['foto'], **({'url': SITE + ficha} if ficha else {})}
     if item.get('redes'):
         persona['sameAs'] = [r['url'] for r in item['redes']]
@@ -10307,7 +10321,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     charlas = entrevistas.load(root)
     outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, [e for e in charlas if not e.get('ejemplo')])
     for e in charlas:
-        outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e, *interview_links(e, active_authors, books))
+        outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e, *interview_links(e, active_authors, books, data))
     outputs[entrevista_paginas.GUIA.lstrip('/') + 'index.html'] = render_interview_guide(template)
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
