@@ -19,6 +19,13 @@ class CarruselDelAutor(unittest.TestCase):
         self.assertIn('<h2 id="author-books">Otros libros de Autora Sintética</h2>', html)
         self.assertIn('aria-controls="author-books-list"', html)
 
+    def test_un_movil_de_densidad_3_baja_la_portada_reducida(self):
+        """La reducida tiene 320 px: si `sizes` pide más en el móvil, se descarga la original (31/12, 2,2 MB en Sagas)."""
+        for full in (True, False):
+            html = builder.carousel_items([(ficha(1, 'Uno', portada_local='/assets/reading-covers/isbn-1.webp', portada_ancho=800, portada_alto=1200), '')], full=full)
+            movil = html.split('sizes="(max-width: 700px) ')[1].split('px')[0]
+            self.assertLessEqual(int(movil) * 3, 320)
+
     def test_con_menos_de_tres_no_hay_carrusel(self):
         books = [ficha(1, 'Este'), ficha(2, 'Uno'), ficha(3, 'Dos')]
         self.assertEqual(self.html(books, books[0]), ('', []))
