@@ -1699,7 +1699,8 @@ def chat(question, port, wait_min, follow_up):
     os.environ['RRSS_CHATGPT_CDP_PORT'] = str(port)
     # 01/12: el Edge de libros (9240) compartia perfil con el 9224 de RRSS; dos Edge con el mismo --user-data-dir no conviven y cada
     # arranque cerraba el del otro (respuestas de RRSS con TargetClosedError todo el dia). Perfil propio: chatgpt_edge copia las cookies del 9223.
-    os.environ.setdefault('RRSS_CHATGPT_EDGE_PROFILE', 'C:\\Temp\\rrss-davidporto-chatgpt-libros')
+    # 31/12: lo mismo pasaba entre el 9240 y el 9263: el perfil de libros es solo del 9240 y cada puerto distinto lleva el suyo.
+    os.environ.setdefault('RRSS_CHATGPT_EDGE_PROFILE', 'C:\\Temp\\rrss-davidporto-chatgpt-libros' + ('' if port == 9240 else f'-{port}'))
     cc = rrss()
     import action_ledger as al
     import browser_common as bc
