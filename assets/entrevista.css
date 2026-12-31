@@ -29,7 +29,7 @@
 #contenido.solapa .solapa-libro img{display:block;width:100%;height:auto;box-shadow:0 6px 18px rgba(23,20,18,.22)}
 #contenido.solapa .solapa-libro p{margin:0 0 var(--space-3)}
 #contenido.solapa .solapa-libro .solapa-libro__titulo{font-family:var(--font-display);font-size:2.1rem!important;line-height:1.05!important;color:var(--azul)}
-#contenido.solapa .solapa-boton{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 var(--space-5);border:0;border-radius:2rem;background:var(--azul);color:#fff;font-family:var(--font-ui);font-size:.85rem;font-weight:700;text-decoration:none}
+#contenido.solapa .solapa-boton{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 var(--space-5);border:0;border-radius:2rem;background:var(--azul);color:#fff;font-family:var(--font-ui);font-size:.85rem;font-weight:700;text-decoration:none;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}
 #contenido.solapa .solapa-enlace{font-family:var(--font-ui);font-size:.85rem;font-weight:700;color:var(--azul)}
 #contenido.solapa .solapa-entradilla{margin-top:var(--space-7);font-size:1.3rem;line-height:1.6}
 #contenido.solapa .solapa-entradilla p::first-letter{float:left;margin:.08em .12em 0 0;font-family:var(--font-display);font-size:4.2em;line-height:.78;color:var(--azul)}
@@ -54,7 +54,7 @@
 #contenido.solapa .solapa-rapidas dt{font-family:var(--font-ui);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cielo)}
 #contenido.solapa .solapa-rapidas dt::before{content:counter(linea,decimal-leading-zero) " · "}
 #contenido.solapa .solapa-rapidas dd{margin:.25rem 0 0;font-family:var(--font-display);font-size:1.9rem;line-height:1.12;color:#fff}
-#contenido.solapa .solapa-lectores{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:var(--space-5)}
+#contenido.solapa .solapa-lectores{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(12rem,100%),1fr));gap:var(--space-5)}
 #contenido.solapa .solapa-lectores>div{border-top:4px solid var(--azul);padding-top:var(--space-3);font-size:var(--text-base)}
 #contenido.solapa .solapa-lectores h3{margin:0 0 var(--space-2);font-family:var(--font-display)!important;font-weight:400!important;font-size:1.6rem!important;color:var(--azul)}
 #contenido.solapa .solapa-estante{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5)}
@@ -79,6 +79,7 @@
 #contenido.solapa .solapa-red svg{fill:currentColor}
 #contenido.solapa .solapa-lado__comunidad strong{display:block;font-family:var(--font-ui);font-size:.95rem}
 #contenido.solapa .solapa-lado__comunidad small{display:block;font-size:.8rem;color:var(--petroleo)}
+#contenido.solapa .solapa-lado__comunidad .solapa-red+span{min-width:0;overflow-wrap:anywhere}
 #contenido.solapa .solapa-lado__sigue{padding:0 var(--space-2)}
 #contenido.solapa .solapa-lado__sigue a{display:flex;justify-content:space-between;padding:var(--space-3) 0;border-bottom:1px solid var(--petroleo);font-family:var(--font-display);font-size:1.35rem;color:var(--azul);text-decoration:none}
 #contenido.solapa .solapa-lado__sigue a::after{content:"→"}
@@ -95,7 +96,9 @@
 #contenido.solapa .solapa-rapidas{grid-template-columns:minmax(0,1fr);padding:var(--space-3) var(--space-5)}
 #contenido.solapa .solapa-rapidas div:nth-last-child(2){border-bottom:1px solid rgba(255,255,255,.28)}
 #contenido.solapa .solapa-estante{grid-template-columns:repeat(2,minmax(0,1fr))}
-#contenido.solapa .solapa-libro{grid-template-columns:6rem minmax(0,1fr)}
+#contenido.solapa .solapa-libro{display:flex;flex-wrap:wrap}
+#contenido.solapa .solapa-libro>:first-child{flex:none;width:6rem;max-width:100%}
+#contenido.solapa .solapa-libro>:last-child{flex:1 1 7rem;min-width:0}
 #contenido.solapa .solapa-bloque blockquote{padding:var(--space-6) var(--space-4) var(--space-5)}
 }
 /* Listado */
