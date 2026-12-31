@@ -70,12 +70,25 @@ class AcentoAudiolibro(unittest.TestCase):
             self.assertNotIn('Audiolibro en castellano', filas)
 
     def test_los_castellanos_guardados_estan_completos(self):
+        # 31/12: el acento lo reescribe la carga cada noche; si reclasifica una grabación, el builder la descarta
+        # (test_la_castellana_reclasificada_no_se_ofrece) en vez de poner main en rojo. Aquí, solo la forma.
         ruta = builder.ROOT / 'data/reading-audiolibros-castellanos.json'
-        acentos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))
         for latino, otra in json.loads(ruta.read_text(encoding='utf-8')).items():
-            self.assertEqual(acentos.get(latino), 'latino', latino)
-            self.assertNotEqual(acentos.get(otra['codigo'], 'castellano'), 'latino', otra)
+            self.assertTrue(re.fullmatch(r'[A-Z0-9]{10}', latino), latino)
             self.assertTrue(re.fullmatch(r'[A-Z0-9]{10}', otra['codigo']) and otra['voces'] and otra['minutos'] > 0, otra)
+
+    def test_la_castellana_reclasificada_no_se_ofrece(self):
+        libro = self.libro()
+        codigo = self.codigo(libro)
+        otra = {codigo: {'codigo': 'B0CASTELLA', 'voces': ['Jorge González'], 'minutos': 267}}
+        with mock.patch.object(builder, '_audiolibros_castellanos', lambda: otra):
+            with mock.patch.object(builder, '_acentos_audiolibro', lambda: {codigo: 'latino', 'B0CASTELLA': 'latino'}):
+                self.assertIsNone(builder.audiolibro_castellano(libro))
+            faq, filas = self.textos({codigo: 'latino', 'B0CASTELLA': 'latino'})
+            self.assertNotIn('También hay una en castellano', faq)
+            self.assertNotIn('Audiolibro en castellano', filas)
+            with mock.patch.object(builder, '_acentos_audiolibro', lambda: {codigo: 'latino'}):
+                self.assertEqual(builder.audiolibro_castellano(libro)['codigo'], 'B0CASTELLA')
 
     def test_el_fichero_solo_tiene_acentos_conocidos(self):
         datos = json.loads((builder.ROOT / 'data/reading-audiolibros.json').read_text(encoding='utf-8'))

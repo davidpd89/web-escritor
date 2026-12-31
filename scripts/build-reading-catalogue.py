@@ -3231,6 +3231,9 @@ def audiolibro_castellano(b):
     (28/12: «El Principito» o «Piense y hágase rico» tienen las dos). None si no consta."""
     codigo = re.search(r'/dp/([A-Z0-9]{10})', digital_offer(b, 'audiolibro').get('url') or '')
     otra = _audiolibros_castellanos().get(codigo[1]) if codigo else None
+    # 31/12: la carga puede reclasificar la «castellana» como latina (B0CL5CQZB4); entonces no se ofrece.
+    if otra and _acentos_audiolibro().get(otra['codigo'], 'castellano') != 'castellano':
+        return None
     return otra if otra and acento_audiolibro(b) == ACENTOS_AUDIOLIBRO['latino'] else None
 
 
