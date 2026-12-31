@@ -11,7 +11,8 @@ Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositori
 2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se
    rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `web` (si nos la dio al escribir, para no preguntarle si tiene), `enlaces` (redes y web encontradas),
    `portada`, `en_la_web` (las fichas que ya existan), y `a_elegir` (tres preguntas opcionales).
-3. `entrevista_correo.py preguntas <persona.json>`: primer correo.
+3. `entrevista_correo.py preguntas <persona.json>`: primer correo. Guarda también `enviado.json`, las preguntas tal como van, para
+   entender la respuesta aunque luego cambie el cuestionario: una vez enviado el correo, no se vuelve a ejecutar este paso.
 4. Contesta en el propio correo. Su texto se guarda como `respuestas.txt` en la misma carpeta: vale con el correo citado o solo con números.
 5. Se rellenan `apertura_segundo`, `repregunta`, `faltan`, `frase` (la suya que irá en grande) y `contesto` (respuesta a lo que pedía en
    «¿Te echo un cable?»), y `entrevista_correo.py segundo <persona.json>` escribe el segundo correo.
