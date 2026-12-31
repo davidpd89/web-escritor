@@ -494,13 +494,14 @@ const readingOffers = (() => {
     constructor(dataset, el = null, attrs = null) { this.dataset = dataset; this.el = el; this.attrs = attrs; this.isbn = ''; this.order = 0; this.row = -1; this.memo = null; }
   }
   const cardFromElement = el => { const card = new Card(el.dataset, el); card.isbn = el.querySelector('[data-isbn]')?.dataset.isbn || ''; return card; };
+  const dress = (el, dataset) => { for (const key in dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), dataset[key]); };
   const elementOf = card => {
     if (card.el) return card.el;
     const el = document.createElement('li');
     if (card.attrs) for (const [name, value] of card.attrs) el.setAttribute(name, value);
     else {
       el.className = 'catalogue-card'; el.setAttribute('data-catalogue-book', ''); el.setAttribute('data-card', 'libro');
-      for (const key in card.dataset) el.setAttribute('data-' + key.replace(/[A-Z]/g, c => '-' + c.toLowerCase()), card.dataset[key]);
+      dress(el, card.dataset);
     }
     return card.el = el;
   };
@@ -639,7 +640,7 @@ const readingOffers = (() => {
         fullCards = [...first, ...parts];
       }
       seed = null;
-      if (tapCards.size) for (const card of fullCards) { const li = card.el ? null : tapCards.get(card.dataset.bookId); if (li) { card.el = li; lazyCards.delete(card); } }
+      if (tapCards.size) for (const card of fullCards) { const li = card.el ? null : tapCards.get(card.dataset.bookId); if (li) { card.el = li; dress(li, card.dataset); if (li.firstChild) lazyCards.delete(card); } }
       first.slice(pageSize).forEach(card => { card.el.hidden = true; });
     } catch {
       cards.forEach(card => { card.el.hidden = false; });
@@ -1028,7 +1029,8 @@ const readingOffers = (() => {
   const NUMBER_LIMITS = [0, 1e5];
   const outOfRange = f => f.type === 'number' && f.value !== '' && !(f.value >= NUMBER_LIMITS[0] && f.value <= NUMBER_LIMITS[1]);
   const fieldValue = f => f.type === 'checkbox' ? (f.checked ? f.value : '') : outOfRange(f) ? '' : f.value.trim();
-  const setField = (f, value) => { if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
+  // La dirección guarda la búsqueda sin espacios sueltos: reponerla mientras se escribe se comería el espacio recién puesto.
+  const setField = (f, value) => { if (value && f === document.activeElement && f.type === 'search' && f.value.trim() === value) return; if (f.type === 'checkbox') { f.checked = !!value; f.value = value || '1'; } else { f.value = value; if (outOfRange(f)) f.value = ''; } };
   const values = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, f.disabled ? '' : fieldValue(f)])), ...Object.fromEntries(FACETS.map(k => [k, boxesOf(k).filter(b => b.checked).map(b => b.value)]))});
   // Vistas Kindle y Audiolibros (20/12, David): pulsar «Kindle» arriba es exactamente marcar solo Kindle en el panel.
   // El modo es «un solo formato marcado que tiene vista propia»: URL, título, h1, cabecera y enlaces pasan a los de esa vista.
@@ -1295,6 +1297,79 @@ const readingOffers = (() => {
     tapLive = false; setBusy('indice', true);
     return setTimeout(() => { const count = countLine(); if (count && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
   };
+  // Primera búsqueda (31/12): los libros con una palabra que empieza por lo escrito vienen en tarjetas/buscar-<tres letras>.json
+  // (catalogue_search_files), ya en su orden. Se enseñan los más pertinentes sin esperar a los textos de todo el catálogo;
+  // después apply() da la lista entera, que empieza por los mismos.
+  const searchFiles = new Map(), searchStart = word => /^[a-z0-9]{3}/.exec(word)?.[0] || '';
+  const searchFile = start => {
+    let job = searchFiles.get(start);
+    if (!job) {
+      job = fetch('/recomendaciones/tarjetas/buscar-' + start + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), {priority: 'high', signal: AbortSignal.timeout(20000)})
+        .then(r => { if (!r.ok) throw new Error('Search start unavailable'); return r.json(); })
+        .then(data => { if (data?.version !== root.dataset.catalogueVersion) throw new Error('Search start changed'); return data; });
+      job.catch(() => searchFiles.delete(start));
+      searchFiles.set(start, job);
+    }
+    return job;
+  };
+  // Filas de ese fichero que encabezan la búsqueda, o null si por este camino pueden faltar libros.
+  const searchLead = (data, word, terms, raw) => {
+    if (data.comunes.some(w => w.startsWith(word))) return null;
+    const least = data.palabras.some(w => w.startsWith(word)) ? 4 : 0, asked = askedOf(terms), rows = [];
+    for (const [id, title, author, seal, file] of data.libros) {
+      const card = new Card({title, author, publisher: data.sellos[seal]});
+      if (!terms.every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)))) continue;
+      const score = relevance(card, terms, raw, false, asked);
+      if (score > least) rows.push({id, title, file, score});
+    }
+    return rows.sort((a, b) => b.score - a.score).slice(0, pageSize);
+  };
+  let searchJob = 0, searchById = null;
+  const searchCard = ({id, title, file}, priority) => {
+    if (fullCards) {
+      searchById ??= new Map(fullCards.map(card => [card.dataset.bookId, card]));
+      const card = searchById.get(id); if (!card) return null;
+      const lazy = lazyCards.get(card); if (lazy?.page && !lazy.promise) lazy.shard = file;
+      return {el: elementOf(card), done: materialize(card, priority)};
+    }
+    let li = cards.find(card => card.dataset.bookId === id)?.el || tapCards.get(id);
+    if (li?.firstChild) return {el: li};
+    if (!li) {
+      li = document.createElement('li'); li.className = 'catalogue-card'; li.style.minHeight = '14rem';
+      dress(li, {catalogueBook: '', card: 'libro', bookId: id}); tapCards.set(id, li);
+    }
+    return {el: li, done: shardHtml(file, priority).then(own => {
+      if (!li.firstChild) fillCard(li, own.get(id));
+      const card = fullCards?.find(c => c.el === li); if (card) lazyCards.delete(card);
+    }).catch(() => { if (li.firstChild) return; const h3 = document.createElement('h3'); h3.textContent = title; li.append(h3); })};
+  };
+  const previewSearch = async v => {
+    const job = ++searchJob, grid = gridBox();
+    if (!v.q || !tapBase || !grid || staticFallback || syncing || (hydrated && searchWarmed && !textsMissing)) return;
+    const estado = JSON.parse(tapBase).estado;
+    if (tapKey({...v, q: '', estado: v.estado === 'todos' ? estado : v.estado}) !== tapBase || v.grande.length || (!touched && new URLSearchParams(location.hash.slice(1)).has('pagina'))) return;
+    const terms = queryOf(v), word = terms.map(([term]) => term).filter(searchStart).sort((a, b) => b.length - a.length)[0];
+    if (!word || terms.some(([term]) => /^97[89]\d/.test(term))) return;
+    try {
+      // El fichero se pide con la tercera letra; se pinta al dejar de teclear.
+      const [data] = await Promise.all([searchFile(searchStart(word)), new Promise(done => setTimeout(done, 180))]);
+      if (job !== searchJob) return;
+      const rows = searchLead(data, word, terms, v.q.toLocaleLowerCase('es').split(NO_WORD).filter(Boolean));
+      if (!rows?.length) return;
+      const page = rows.map((row, i) => searchCard(row, i < LEAD ? 'high' : 'low')).filter(Boolean), els = page.map(x => x.el);
+      const mark = () => { if (job === searchJob) markHits(els, terms); };
+      await Promise.race([Promise.all(page.slice(0, LEAD).map(x => x.done)), new Promise(done => setTimeout(done, LEAD_WAIT))]);
+      if (job !== searchJob) return;
+      if (!hydrated && !tapSaved) tapSaved = {els: [...grid.children], texts: ['count', 'refine-count', 'apply'].map(name => root.querySelector('[data-catalogue-' + name + ']')?.textContent)};
+      if (els.length !== grid.children.length || els.some((el, i) => grid.children[i] !== el)) grid.replaceChildren(...els);
+      for (const el of els) el.hidden = false;
+      tapShown = 'buscar'; tapPage = 1;
+      const empty = root.querySelector('[data-catalogue-empty]'); if (empty) empty.hidden = true;
+      root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = true;
+      root.dataset.cataloguePreview = v.q; setBusy('indice', false);
+      mark(); Promise.all(page.map(x => x.done)).then(mark);
+    } catch { /* sin fichero para ese comienzo, o de otra versión: se espera a la búsqueda completa */ }
+  };
   const tapPager = base => { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = !base; renderPrePager(); };
   // Verdadero si la lista queda ya como la dejaría apply().
   const previewTap = v => {
@@ -1302,7 +1377,8 @@ const readingOffers = (() => {
     const pure = tapKey(v) === tapBase && v.grande.length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
     const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = gridBox();
     tapPage = 1;
-    if (!grid || !pure || (slug && !file?.data)) { tapWait(); return false; }
+    if (!grid || !pure || (slug && !file?.data)) { tapWait(); previewSearch(v); return false; }
+    searchJob++; delete root.dataset.cataloguePreview;
     const at = name => root.querySelector('[data-catalogue-' + name + ']'), texts = ['count', 'refine-count', 'apply'];
     if (!tapSaved) { if (!slug) return false; tapSaved = {els: [...grid.children], texts: texts.map(name => at(name)?.textContent)}; }
     if (tapShown !== slug || !slug) {
@@ -1311,7 +1387,7 @@ const readingOffers = (() => {
         box.innerHTML = file.data.tarjetas.join('');
         file.els = [...box.content.children].map(li => {
           const id = li.dataset.bookId, kept = own.get(id) || tapCards.get(id);
-          if (kept) return kept;
+          if (kept?.firstChild) return kept;
           pruneOffers(li); renderNovelty(li); tapCards.set(id, li);
           return li;
         });
@@ -1931,7 +2007,7 @@ const readingOffers = (() => {
     if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
       const push = pushNext;
-      sayWaiting(wait); root.dataset.facetsPending = 'true';
+      sayWaiting(wait); root.dataset.facetsPending = 'true'; previewSearch(v);
       warmSearch().then(ok => { if (wait !== textWait) return; if (ok === false) { if (!syncing) delete root.dataset.facetsPending; return; } pushNext = push; apply(save); pushNext = false; });
       return;
     }
@@ -1950,7 +2026,7 @@ const readingOffers = (() => {
       });
       return;
     }
-    tapLive = false;
+    tapLive = false; searchJob++; delete root.dataset.cataloguePreview;
     if (restWait) { restWait = false; setBusy('resto', false); queueMicrotask(() => markReady()); }
     syncShowOnly(); previewCascade(v);
     const nullable = (x, y, desc = false) => x == null ? (y == null ? 0 : 1) : y == null ? -1 : desc ? y - x : x - y;
@@ -2397,7 +2473,9 @@ const readingOffers = (() => {
   // El mercado (reading-market.json, 260 KB comprimidos y una tarea de ~0,3 s al leerlo con CPU 4x) no lo usa la primera pantalla
   // Si se empieza por el buscador, va tras los textos: lo que estuviera bajando (medio mega) se corta.
   let marketJob = null, marketStop = null, wrote;
-  const loadMarket = () => marketJob || (marketJob = Promise.resolve(wrote).then(() => root.dataset.catalogueMarket === 'off' ? null : fetch('/assets/reading-market.json', { cache: 'no-cache', signal: (marketStop = new AbortController()).signal })).then(r => r?.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); return warmMarket().then(() => { renderMarket(); if (ready) restore(); }); } }).catch(() => {   }));
+  // Con una búsqueda a medias no se reponen los filtros de la dirección, que aún no la tiene: borraba las últimas letras
+  // (31/12). Lo escrito se aplica al acabar, ya con estos datos.
+  const loadMarket = () => marketJob || (marketJob = Promise.resolve(wrote).then(() => root.dataset.catalogueMarket === 'off' ? null : fetch('/assets/reading-market.json', { cache: 'no-cache', signal: (marketStop = new AbortController()).signal })).then(r => r?.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && Array.isArray(p.offers) && Array.isArray(p.ratings)) { payload = p; adoptMarket(); return warmMarket().then(() => { renderMarket(); if (ready && !typedPending && !(textsMissing && values().q)) restore(); }); } }).catch(() => {   }));
   const whenIdle = () => globalThis.requestIdleCallback ? requestIdleCallback(loadMarket, { timeout: 2000 }) : setTimeout(loadMarket, 0);
   if (document.readyState === 'complete') whenIdle(); else window.addEventListener('load', whenIdle, { once: true });
   refresh();
@@ -2434,6 +2512,7 @@ const readingOffers = (() => {
     form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
     root.addEventListener('input', () => { touched = true; }, true);
     root.addEventListener('change', () => { touched = true; }, true);
+    root.addEventListener('input', event => { if (event.target.matches?.('[data-filter="q"]') && !hydrated && tapBase) previewState(); });
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
@@ -2532,7 +2611,7 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { if (!warmWait) {
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { previewSearch(values()); if (!warmWait) {
             warmWait = true; root.dataset.facetsPending = 'true';
             warmSearch().then(async ok => {
               // Los textos eran de otra versión: se espera a que la página se ponga al día y se busca entonces. Sin esto la

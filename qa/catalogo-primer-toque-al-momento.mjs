@@ -10,6 +10,8 @@
 //   sin-datos  si esos ficheros fallan, el filtro funciona como siempre, con el índice.
 //   buscador   si lo primero es buscar, los precios y las listas de los botones no se bajan hasta tener los textos
 //              (con red lenta le quitaban la mitad del ancho de banda, 30/12).
+//   busqueda   la primera búsqueda enseña sus primeros libros con el índice bloqueado (tarjetas/buscar-<tres letras>.json),
+//              y al soltarlo la lista completa empieza por los mismos, sin volver a crear las tarjetas (31/12).
 //   corte      si los precios ya estaban bajando al tocar el buscador, se cortan y se vuelven a pedir tras los textos (31/12).
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogo-primer-toque-al-momento.mjs   (QA_CHANNEL=msedge en local)
 import assert from 'node:assert/strict';
@@ -121,6 +123,36 @@ try {
       await run.close('seguidas');
     })(),
   ]);
+  for (const words of ['quijote', 'harry potter', 'garcia lorca']) {
+    const run = await open(browser), { page } = run, box = page.locator('[data-reading-catalogue] [data-filter="q"]').first();
+    await box.click(); await box.pressSequentially(words, { delay: 40 });
+    await page.waitForFunction(q => document.querySelector('[data-reading-catalogue]').dataset.cataloguePreview === q, words, { timeout: LIMITE + 3000 });
+    const first = (await state(page)).tarjetas;
+    assert.ok(first.length, `${words}: la búsqueda espera al índice`);
+    await page.evaluate(() => { window.__cards = [...document.querySelectorAll('.catalogue-grid > li')]; });
+    run.release();
+    await page.waitForFunction(() => { const r = document.querySelector('[data-reading-catalogue]'); return !r.dataset.cataloguePreview && /^\d/.test(r.querySelector('[data-catalogue-count]').textContent.trim()); }, null, { timeout: 60000 });
+    await settled(page);
+    assert.deepEqual((await state(page)).tarjetas.slice(0, first.length), first, `${words}: la lista completa no empieza por lo que se enseñó`);
+    assert.ok(await page.evaluate(() => window.__cards.every(li => li.isConnected && li.querySelector('h3'))), `${words}: las tarjetas se vuelven a crear o quedan vacías`);
+    await box.fill(''); await page.waitForFunction(() => !location.hash); await settled(page);
+    assert.deepEqual((await state(page)).tarjetas, start.tarjetas, `${words}: vaciar la búsqueda no devuelve la lista de partida`);
+    await run.close('busqueda ' + words);
+  }
+  {
+    // Los precios y las valoraciones llegan con la búsqueda a medio escribir: no se come ninguna letra.
+    const run = await open(browser, { hold: false }), { page } = run, box = page.locator('[data-reading-catalogue] [data-filter="q"]').first();
+    let send; const market = new Promise(done => { send = done; });
+    await page.route(/reading-market\.json/, async route => { await market; await route.continue().catch(() => {}); });
+    await page.reload({ waitUntil: 'load' }); run.documents--;
+    await box.click(); await box.pressSequentially('don', { delay: 40 });
+    await page.waitForFunction(() => location.hash === '#q=don', null, { timeout: 60000 }); await settled(page);
+    const rest = ' quijote de la mancha miguel de cervantes', came = page.waitForResponse(/reading-market\.json/);
+    const typing = box.pressSequentially(rest, { delay: 120 }); send(); await typing; await came; await page.waitForTimeout(1500); await settled(page);
+    assert.equal(await box.inputValue(), 'don' + rest, 'al llegar los precios se pierden letras de la búsqueda');
+    assert.equal(new URLSearchParams(await page.evaluate(() => location.hash.slice(1))).get('q'), 'don' + rest, 'la dirección no queda con lo último escrito');
+    await run.close('letras');
+  }
   await Promise.all([
     (async () => {
       const run = await open(browser), { page } = run;
