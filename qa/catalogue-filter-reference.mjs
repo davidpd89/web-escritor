@@ -65,6 +65,7 @@ export function filtrar(libros, consulta, ctx = {}) {
   const fieldWords = b => [wordsOf(b.author), wordsOf(b.title), wordsOf(b.publisher)];
   const FIELD_WEIGHT = [3, 2, 1];
   const rawWords = (v.q || '').toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const LEADING = /^(?:el|la|los|las|lo|un|una|unos|unas|don|dona) /;
   const relevance = b => {
     let score = 0;
     const fields = fieldWords(b), long = terms.some(term => term.length > 2);
@@ -77,7 +78,8 @@ export function filtrar(libros, consulta, ctx = {}) {
       score += best;
     }
     const asked = wordsOf(terms.join(' ')).join(' '), head = wordsOf((b.title || '').split(/[:(.|]/)[0]).join(' ');
-    if (head && head === asked) score += 6; else if (head.startsWith(asked + ' ')) score += 2;
+    const bare = head.replace(LEADING, '');
+    if (asked) score += head === asked ? 6 : bare === asked ? 5 : head.startsWith(asked + ' ') || bare.startsWith(asked + ' ') ? 2 : 0;
     if (`${b.author || ''} ${b.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => rawWords.includes(w) && w.length >= 3)) score += 1;
     return score;
   };
