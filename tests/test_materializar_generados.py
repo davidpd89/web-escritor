@@ -153,10 +153,17 @@ class AccionMaterializar(unittest.TestCase):
     def test_la_huella_cambia_con_el_dia_de_madrid(self):
         import os
         from unittest import mock
-        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-07'}):
-            a = mat.huella(ROOT)
-        with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-08'}):
-            b = mat.huella(ROOT)
+        # Con un repositorio de un fichero: sobre el real leía dos veces las 68.000 fuentes (12 min en el pre-push, 31/12).
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+            (root / 'index.html').write_text('<p>uno</p>', encoding='utf-8')
+            subprocess.run(['git', 'add', 'index.html'], cwd=root, check=True)
+            with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-07'}):
+                a, otra_vez = mat.huella(root), mat.huella(root)
+            with mock.patch.dict(os.environ, {'CATALOGO_HOY': '2026-12-08'}):
+                b = mat.huella(root)
+        self.assertEqual(a, otra_vez)
         self.assertNotEqual(a, b)
 
     def test_adoptar_inserta_antes_del_primer_lector_y_hereda_la_condicion(self):
