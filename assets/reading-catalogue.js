@@ -1659,6 +1659,9 @@ const readingOffers = (() => {
     const plain = FACETS.filter(k => !ROUTE_FACETS.includes(k) && pick(v[k]).length), routes = routeState(v), base = baseOf(v);
     return card => routes.fine(card) && plain.every(k => facetMatch(card, v, k)) && base(card);
   };
+  // La primera pasada prepara cada libro (sus rutas, si cumple texto y fechas): eran ~0,1 s seguidos en PC y ~0,5 s en móvil
+  // dentro del primer filtrado. Hecha antes a trozos, el filtrado encuentra lo mismo ya guardado (31/12).
+  const warmFilter = (v, stale) => inSlices(cards, matcher(v), stale);
   // Ordena `hits`. El orden de toda la lista se guarda, así que filtrar dentro de él ya no ordena nada.
   const inOrder = (hits, v, compare) => {
     const key = [v.orden, v.estado, Boolean(v.valoracion), Boolean(v.saga?.length), dataKey()].join('|');
@@ -1935,7 +1938,7 @@ const readingOffers = (() => {
       const done = tapLive && tapKey(v) === tapBase && v.grande.join() === tapShown;
       if (!done) sayWaiting(wait);
       restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', !done); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
-      addRest().then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
+      addRest().then(() => warmFilter(v, () => wait !== textWait)).then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
         if (wait !== textWait || syncing) return; textWait++; restWait = false; setBusy('resto', false); delete root.dataset.cataloguePainting; delete root.dataset.facetsPending; markReady();
         countLine().textContent = 'No se pudo preparar la búsqueda completa. Vuelve a intentarlo.';
       });
@@ -2618,7 +2621,9 @@ const readingOffers = (() => {
     if (root.querySelector('[data-filter="q"]')?.value.trim() || new URLSearchParams(location.hash.slice(1)).get('q')?.trim()) await warmSearch();
     if (touched) {
       const wanted = tapPage;
-      fitMode(); applyStep();
+      fitMode();
+      const asked = values(); if (!syncing && !(restCols && needsRest(asked))) await warmFilter(asked);
+      applyStep();
       if (wanted > 1) { currentPage = wanted; pushNext = true; apply(); pushNext = false; }
       // Quien empezó a escribir antes de cargar sigue en el mismo paso.
       editing = fields.find(f => f === document.activeElement && typed(f) && f.value.trim()) || null;

@@ -264,21 +264,21 @@ class FirmasPegadas(unittest.TestCase):
             self.assertEqual(n.normalizar_autores(libro), 0, f'{nombre} -> {libro}')
 
 
+class PalabraPartidaPorElGuion(unittest.TestCase):
+    def test_se_une_y_la_raya_de_inciso_no(self):
+        corpus = [{'sinopsis_completa': 'La historia de una red. Hay redes. Es la vida: vivir, vivirse, se.'} for _ in range(6)]
+        corpus += [{'sinopsis_completa': 'Se es y se vive. La vida vivir es, y se.'} for _ in range(6)]
+        casos = {
+            'Un paseo por su his- toria y más.': 'Un paseo por su historia y más.',
+            'Aprender a vivir- se dice pronto.': 'Aprender a vivir- se dice pronto.',
+            'El topo -el agente en la propia red- es el tema.': 'El topo -el agente en la propia red- es el tema.',
+            'Una clínica- proponen los autores.': 'Una clínica- proponen los autores.',
+        }
+        libros = [{'sinopsis_completa': c} for c in casos]
+        self.assertEqual(n.unir_palabras_partidas(corpus + libros), 1)
+        self.assertEqual([b['sinopsis_completa'] for b in libros], list(casos.values()))
+        self.assertEqual(n.unir_palabras_partidas(corpus + libros), 0)
+
+
 if __name__ == '__main__':
     unittest.main()
-
-
-def test_palabra_partida_por_el_guion_de_imprenta_se_une_y_la_raya_de_inciso_no():
-    import reading_normalizar as n
-    corpus = [{'sinopsis_completa': 'La historia de una red. Hay redes. Es la vida: vivir, vivirse, se.'} for _ in range(6)]
-    corpus += [{'sinopsis_completa': 'Se es y se vive. La vida vivir es, y se.'} for _ in range(6)]
-    casos = {
-        'Un paseo por su his- toria y más.': 'Un paseo por su historia y más.',
-        'Aprender a vivir- se dice pronto.': 'Aprender a vivir- se dice pronto.',
-        'El topo -el agente en la propia red- es el tema.': 'El topo -el agente en la propia red- es el tema.',
-        'Una clínica- proponen los autores.': 'Una clínica- proponen los autores.',
-    }
-    libros = [{'sinopsis_completa': c} for c in casos]
-    assert n.unir_palabras_partidas(corpus + libros) == 1
-    assert [b['sinopsis_completa'] for b in libros] == list(casos.values())
-    assert n.unir_palabras_partidas(corpus + libros) == 0
