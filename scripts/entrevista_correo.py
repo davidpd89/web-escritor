@@ -188,6 +188,9 @@ def cargar(ruta: Path) -> dict:
     if any((padre / '.git').exists() for padre in ruta.parents):
         raise CorreoError(f'{ruta} está dentro de un repositorio. Los datos de una persona van fuera, en {CARPETA}')
     dato = {**NUEVA, **json.loads(ruta.read_text(encoding='utf-8-sig'))}
+    for clave, vacio in NUEVA.items():  # un texto suelto donde va una lista saldría letra a letra
+        if isinstance(vacio, list) and isinstance(dato[clave], str):
+            dato[clave] = [dato[clave]] if dato[clave].strip() else []
     faltan = [k for k in ('slug', 'nombre', *(() if dato['sin_libro'] else ('libro',))) if not dato[k].strip()]
     if faltan:
         raise CorreoError('Falta en persona.json: ' + ', '.join(faltan))
@@ -383,19 +386,20 @@ def segundo(dato, texto):
 
 def publicada(dato):
     url, nombre, libro, ya = f'{SITIO}{BASE}{dato["slug"]}/', dato['nombre'], dato['libro'], dato['en_la_web']
+    de, sobre = ('mi trabajo', '') if dato['sin_libro'] else (f'«{libro}»', f' sobre «{libro}»')
     fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
     piezas = [p(f'Hola, {_pila(dato)}:'), p('Tu entrevista ya está publicada. Léela con calma y, si quieres cambiar algo, dímelo.'), boton('Leer mi entrevista', url)]
     if fichas_ya:
         piezas += [p('También puedes ver:'), fichas(fichas_ya)]
     piezas += [titulo(1, 'Para compartirla'), p('Te adjunto la imagen con tu foto y tu frase. En WhatsApp, X o Facebook sale sola al pegar el enlace. Este texto te vale para cualquier red:'),
-               copiable((dato['compartir'] or f'He pasado por «{SECCION}» para hablar de «{libro}», de cómo trabajo y de los libros que recomiendo.') + f'\n{url}'),
+               copiable((dato['compartir'] or f'He pasado por «{SECCION}» para hablar de {de}, de cómo trabajo y de los libros que recomiendo.') + f'\n{url}'),
                p('En Instagram, sube la imagen a una historia y añade el adhesivo de enlace.'),
-               titulo(2, 'Para presentarte'), p('Inclúyela en tu biografía, en tu dossier o cuando escribas a una librería. Si tienes web, pega esto en la página de prensa o en la del libro:'),
-               copiable(f'<a href="{url}">Entrevista a {nombre} sobre «{libro}»</a>'),
+               titulo(2, 'Para presentarte'), p('Inclúyela en tu biografía, en tu dossier o cuando escribas a una librería. Si tienes web, pega esto en ' + ('la página donde te presentas:' if dato['sin_libro'] else 'la página de prensa o en la del libro:')),
+               copiable(f'<a href="{url}">Entrevista a {nombre}{sobre}</a>'),
                p(f'Si no la tienes, pon la dirección de la entrevista en tus perfiles. {_a_guia("compartir", "Aquí hay más ideas")}.'),
-               titulo(3, 'Y ahora'), p('Avísame cuando tengas un libro nuevo, un premio o una presentación y actualizo tu ficha. Y si conoces a alguien que escriba, traduzca, ilustre o narre y a quien le gustaría participar, pásale mi contacto.'),
+               titulo(3, 'Y ahora'), p('Avísame cuando tengas ' + ('un trabajo nuevo' if dato['sin_libro'] else 'un libro nuevo') + ', un premio o una presentación y actualizo tu ficha. Y si conoces a alguien que escriba, traduzca, ilustre o narre y a quien le gustaría participar, pásale mi contacto.'),
                despedida('Gracias por contármelo. Un abrazo,')]
-    return montar(piezas, f'Ya se puede leer: {nombre} y «{libro}»')
+    return montar(piezas, f'Ya se puede leer: {nombre}' + ('' if dato['sin_libro'] else f' y «{libro}»'))
 
 
 def main() -> None:

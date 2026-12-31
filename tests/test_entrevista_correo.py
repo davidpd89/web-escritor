@@ -39,6 +39,20 @@ class SinLibro(unittest.TestCase):
         self.assertEqual({r[k] for k in ('sobre_el_libro', 'estanteria', 'extras')},
                          {f'Responde {n}.' for n, k, _, _ in cuestionario_suyo if k in ('sobre_el_libro', 'estanteria', 'extras')})
 
+    def test_el_aviso_de_publicada_tampoco_nombra_un_libro_que_no_hay(self):
+        texto = visible(' '.join(correo.publicada({**PERSONA, 'libro': '', 'sin_libro': True}))).lower()
+        for frase in ('«»', 'la del libro', 'un libro nuevo'):
+            self.assertNotIn(frase, texto)
+
+
+class Ficha(unittest.TestCase):
+    def test_un_texto_suelto_no_se_parte_en_letras(self):
+        with tempfile.TemporaryDirectory() as d:
+            ruta = Path(d) / 'persona.json'
+            ruta.write_text(json.dumps({**PERSONA, 'repregunta': '¿Y la llave?', 'faltan': ''}), encoding='utf-8')
+            dato = correo.cargar(ruta)
+        self.assertEqual((dato['repregunta'], dato['faltan']), (['¿Y la llave?'], []))
+
 
 class Lectura(unittest.TestCase):
     def test_entiende_un_correo_anterior_a_un_cambio_del_cuestionario(self):
