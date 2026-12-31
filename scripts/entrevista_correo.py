@@ -36,6 +36,7 @@ NUEVA = {
     'a_elegir': [],      # claves del banco para «Una pregunta más»; vacío, las de siempre
     'editorial': '',     # vacío si lo publicó por su cuenta
     'autopublicado': False,
+    'sin_libro': False,  # traduce, ilustra o narra y no hay un libro propio del que hablar: `libro` puede quedar vacío
     'en_la_web': {'libro': '', 'autor': '', 'editorial': ''},  # direcciones de las fichas que ya existan
     'apertura_segundo': '', 'repregunta': [], 'faltan': [],     # segundo correo; en `faltan`: foto, portada…
     'frase': '',         # segundo correo: la frase de sus respuestas que iría en grande junto a su foto
@@ -186,8 +187,8 @@ def cargar(ruta: Path) -> dict:
     ruta = ruta.resolve()
     if any((padre / '.git').exists() for padre in ruta.parents):
         raise CorreoError(f'{ruta} está dentro de un repositorio. Los datos de una persona van fuera, en {CARPETA}')
-    dato = {**NUEVA, **json.loads(ruta.read_text(encoding='utf-8-sig'))}
-    faltan = [k for k in ('slug', 'nombre', 'libro') if not dato[k].strip()]
+    dato = {**NUEVA, **cuestionario.persona(ruta)}
+    faltan = [k for k in ('slug', 'nombre', *(() if dato['sin_libro'] else ('libro',))) if not dato[k].strip()]
     if faltan:
         raise CorreoError('Falta en persona.json: ' + ', '.join(faltan))
     if dato['oficio'] not in OFICIOS:
@@ -226,10 +227,11 @@ def _a_guia(ancla, frase):
 def que_hare(dato):
     ya = dato['en_la_web']
     filas = [('Tu entrevista', f'Con tu foto, tu web y tus redes. Así queda: {_modelo("entrevista")}.')]
-    filas.append(('Tu libro', f'[Ya tiene su página]({ya["libro"]}). Dime si falta o sobra algo.' if ya['libro'] else
+    filas.append(('Los libros en los que has trabajado', 'Dime cuáles están publicados y se pueden contar. En su página pondré tu nombre y lo que hiciste.') if dato['sin_libro'] else
+                 ('Tu libro', f'[Ya tiene su página]({ya["libro"]}). Dime si falta o sobra algo.' if ya['libro'] else
                   f'Le hago su página, con sinopsis, datos y dónde comprarlo. Como esta: {_modelo("libro")}.'))
     filas.append(('Tu ficha', f'[Ya la tienes]({ya["autor"]}). Mándame lo que quieras cambiar.' if ya['autor'] else
-                  f'Biografía, libros, por dónde empezar y redes. Como la de {_modelo("autor")}.'))
+                  f'{"Biografía, trabajos y redes" if dato["sin_libro"] else "Biografía, libros, por dónde empezar y redes"}. Como la de {_modelo("autor")}.'))
     if dato['editorial']:
         filas.append(('Tu editorial', f'[{dato["editorial"]} ya está]({ya["editorial"]}). Si conoces un dato que falte, me sirve.' if ya['editorial'] else
                       f'Doy de alta {dato["editorial"]}. Como esta: {_modelo("editorial")}. Cuéntame lo que sepas: cómo nació, qué publica, si acepta manuscritos.'))
@@ -263,6 +265,7 @@ def preguntas(dato):
     grupos = cuestionario.correo(dato)
     necesario = sum(len(g) for _, g in grupos[:len(cuestionario.NECESARIO)])
     fotos = ['**Una foto tuya**, lo más grande que la tengas.',
+             '**Dos o tres trabajos tuyos** que te guste enseñar y que se puedan publicar.' if dato['sin_libro'] else
              f'**La portada.** He encontrado [esta]({dato["portada"]}); si la tienes más grande, mándamela.' if dato['portada'] else '**La portada del libro** en alta resolución.',
              '**Otras imágenes, si quieres:** tu mesa, un boceto, un mapa, una página con tachones… Lo que te apetezca enseñar.']
     antes = {
@@ -275,11 +278,11 @@ def preguntas(dato):
         'Tu espacio en la web': [p('La entrevista no se queda sola. La uno a estas páginas para que quien llegue a una te descubra en las demás. No cuestan nada.'), fichas(que_hare(dato)),
                                  p('A veces alguien llega buscando el mapa de una novela y acaba descubriendo a quien la escribió. Cuanto más tengan que no esté en otra parte, más fácil es que pase.')],
         'Que te encuentren en internet': [
-            lista(('**En tu web,**' if dato['web'] else '**Si tienes web o blog,**') + ' enlaza la entrevista desde tu página de prensa o la del libro. Así el buscador entiende que todo habla de la misma persona. Te mandaré el enlace listo para pegar.',
-                  *(() if dato['web'] else ('**Si no la tienes,** tu entrevista y tu ficha pueden hacer de página tuya: ponlas en tus perfiles o al final del libro.',)),
+            lista(('**En tu web,**' if dato['web'] else '**Si tienes web o blog,**') + ' enlaza la entrevista desde ' + ('la página donde te presentas' if dato['sin_libro'] else 'tu página de prensa o la del libro') + '. Así el buscador entiende que todo habla de la misma persona. Te mandaré el enlace listo para pegar.',
+                  *(() if dato['web'] else ('**Si no la tienes,** tu entrevista y tu ficha pueden hacer de página tuya: ponlas en tus perfiles' + ('.' if dato['sin_libro'] else ' o al final del libro.'),)),
                   '**En redes,** al compartir la entrevista sale sola una imagen con tu foto y una frase tuya. Te mandaré también el texto.'),
             p(f'{_a_guia("con-web", "En la guía lo explico paso a paso")}, con ejemplos para copiar.')],
-        '¿Hacemos algo juntos?': [p('Hay cosas que se quedan pequeñas en una entrevista y dan para una página entera: una escena que quitaste, lo que hay de verdad en tu libro, algo que guardas en un cajón y nunca supiste dónde publicar. Aquí tienen sitio. '
+        '¿Hacemos algo juntos?': [p('Hay cosas que se quedan pequeñas en una entrevista y dan para una página entera: ' + ('un boceto descartado, una frase que se resistió, algo que guardas' if dato['sin_libro'] else 'una escena que quitaste, lo que hay de verdad en tu libro, algo que guardas') + ' en un cajón y nunca supiste dónde publicar. Aquí tienen sitio. '
                                     f'{_a_guia("juntos", "Tienes más ideas en la guía")}, aunque seguro que se te ocurre otra mejor.')],
         '¿Te echo un cable?': [p(f'En la web tengo publicadas unas cuantas [herramientas gratuitas para quien escribe]({SITIO}/herramientas/) y tengo ganas de seguir haciendo más. Piensa en esa tarea que repites y que alguien tendría que haberte resuelto ya: a lo mejor es la siguiente.')],
         'Cajón desastre': [p('Si después de todo esto has llegado hasta aquí, eres una persona muy constante. Y valiente. Te dejo este cajón para lo que se haya quedado fuera, también para eso que ibas a callarte pensando que no me interesaría.')],
@@ -303,12 +306,12 @@ def preguntas(dato):
     for n, ((nombre, _), etiqueta) in enumerate(zip(cuestionario.OPCIONAL, cuestionario.ETIQUETAS, strict=True), n + 1):
         piezas.append(bloque(n, nombre, etiqueta, hechas[nombre]))
     piezas.append(resumen('**Contenido único.** Textos que no estén en otra web, para que Google te enseñe y te encuentren.',
-                          '**Contenido tuyo.** En la entrevista, en tu libro y en tu ficha, lo que solo puedes contar tú es lo que te diferencia.',
-                          f'**Para empezar me basta con lo blanco:** las {necesario} preguntas, tu foto y la portada.',
+                          '**Contenido tuyo.** ' + ('En la entrevista y en tu ficha' if dato['sin_libro'] else 'En la entrevista, en tu libro y en tu ficha') + ', lo que solo puedes contar tú es lo que te diferencia.',
+                          f'**Para empezar me basta con lo blanco:** las {necesario} preguntas, tu foto y {"dos o tres trabajos tuyos" if dato["sin_libro"] else "la portada"}.',
                           '**Sin prisa y en este mismo correo.** Lo opcional puede llegar otro día.',
                           '**Cualquier idea que tengas, cuéntamela.** Siempre estoy dispuesto a colaborar y a mejorar lo que haya.'))
     piezas.append(despedida(cuestionario.DESPEDIDA))
-    return montar(piezas, f'Tu presentación y {necesario} preguntas sobre «{dato["libro"]}»')
+    return montar(piezas, f'Tu presentación y {necesario} preguntas sobre ' + ('tu trabajo' if dato['sin_libro'] else f'«{dato["libro"]}»'))
 
 
 ENCARGOS = {
@@ -348,20 +351,20 @@ def segundo(dato, texto):
         bloques.append(('Me falta', [lista(*(x[0].upper() + x[1:] + '.' for x in faltan))]))
     if dato['frase']:
         bloques.append(('Tu frase', [p('De todo lo que me has escrito, esto lo pondría en grande junto a tu foto:'), cita(f'«{dato["frase"]}»'), p('¿Te gusta o prefieres otra?')]))
-    if not dato['en_la_web']['libro']:
+    if not dato['en_la_web']['libro'] and not dato['sin_libro']:
         datos = ('Título completo, ISBN, páginas, fecha y formatos.',) if dato['autopublicado'] else ()
         datos += 'Una sinopsis con palabras nuevas, distinta de la contraportada.', 'El enlace donde prefieres que se compre.'
         extra = 'Como lo has publicado tú, lo doy de alta a mano. Mándame:' if dato['autopublicado'] else 'De los datos me encargo yo. Mándame lo que solo tienes tú:'
         bloques.append(('La ficha de tu libro', [p(f'{extra}'), lista(*datos, 'Lo que quieras enseñar: primer capítulo, el enlace a un booktrailer, mapa, canciones, premios.'), p(f'Así queda una completa: {_modelo("libro")}.')]))
     tiene, url = cuestionario.web(r, dato['web'])
     if tiene == 'si':
-        bloques.append(('Tu web', [p(f'¿En qué página de {"[tu web](" + url + ")" if url else "tu web"} pondrías la entrevista? Van bien la de prensa, la de «Sobre mí» o la del libro. Cuando se publique te mando el enlace listo para pegar.'),
+        bloques.append(('Tu web', [p(f'¿En qué página de {"[tu web](" + url + ")" if url else "tu web"} pondrías la entrevista? Van bien la de prensa, la de «Sobre mí» o la {"de tus trabajos" if dato["sin_libro"] else "del libro"}. Cuando se publique te mando el enlace listo para pegar.'),
                                    p(f'{_a_guia("con-web", "Aquí explico el resto")}, con unos datos que ayudan al buscador a saber qué perfiles son tuyos.')]))
     elif tiene == 'quiere':
         bloques.append(('Tu futura web', [p('Si mañana la tuvieras, ¿qué te gustaría que encontrara quien llega por primera vez a conocerte? Cuéntamelo y te digo por dónde empezaría yo.'),
                                           p(f'Mientras, tu entrevista y tu ficha pueden hacer de página tuya. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
     elif tiene == 'no':
-        bloques.append(('Sin web también te encuentran', [p(f'Tu entrevista y tu ficha tendrán una dirección fija que puedes poner en tus perfiles o al final del libro. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
+        bloques.append(('Sin web también te encuentran', [p(f'Tu entrevista y tu ficha tendrán una dirección fija que puedes poner en tus perfiles{"" if dato["sin_libro"] else " o al final del libro"}. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
     elegidas = cuestionario.colaboraciones(r)
     bloques += [(ENCARGOS[c][0], [p(ENCARGOS[c][1])]) for c in elegidas]
     if len(elegidas) > 1:
@@ -380,19 +383,20 @@ def segundo(dato, texto):
 
 def publicada(dato):
     url, nombre, libro, ya = f'{SITIO}{BASE}{dato["slug"]}/', dato['nombre'], dato['libro'], dato['en_la_web']
-    fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
+    de, sobre = ('mi trabajo', '') if dato['sin_libro'] else (f'«{libro}»', f' sobre «{libro}»')
+    fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Un libro en el que has trabajado' if dato['sin_libro'] else 'Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
     piezas = [p(f'Hola, {_pila(dato)}:'), p('Tu entrevista ya está publicada. Léela con calma y, si quieres cambiar algo, dímelo.'), boton('Leer mi entrevista', url)]
     if fichas_ya:
         piezas += [p('También puedes ver:'), fichas(fichas_ya)]
     piezas += [titulo(1, 'Para compartirla'), p('Te adjunto la imagen con tu foto y tu frase. En WhatsApp, X o Facebook sale sola al pegar el enlace. Este texto te vale para cualquier red:'),
-               copiable((dato['compartir'] or f'He pasado por «{SECCION}» para hablar de «{libro}», de cómo trabajo y de los libros que recomiendo.') + f'\n{url}'),
+               copiable((dato['compartir'] or f'He pasado por «{SECCION}» para hablar de {de}, de cómo trabajo y de los libros que recomiendo.') + f'\n{url}'),
                p('En Instagram, sube la imagen a una historia y añade el adhesivo de enlace.'),
-               titulo(2, 'Para presentarte'), p('Inclúyela en tu biografía, en tu dossier o cuando escribas a una librería. Si tienes web, pega esto en la página de prensa o en la del libro:'),
-               copiable(f'<a href="{url}">Entrevista a {nombre} sobre «{libro}»</a>'),
+               titulo(2, 'Para presentarte'), p('Inclúyela en tu biografía, en tu dossier o cuando escribas a una librería. Si tienes web, pega esto en ' + ('la página donde te presentas:' if dato['sin_libro'] else 'la página de prensa o en la del libro:')),
+               copiable(f'<a href="{url}">Entrevista a {nombre}{sobre}</a>'),
                p(f'Si no la tienes, pon la dirección de la entrevista en tus perfiles. {_a_guia("compartir", "Aquí hay más ideas")}.'),
-               titulo(3, 'Y ahora'), p('Avísame cuando tengas un libro nuevo, un premio o una presentación y actualizo tu ficha. Y si conoces a alguien que escriba, traduzca, ilustre o narre y a quien le gustaría participar, pásale mi contacto.'),
+               titulo(3, 'Y ahora'), p('Avísame cuando tengas ' + ('un trabajo nuevo' if dato['sin_libro'] else 'un libro nuevo') + ', un premio o una presentación y actualizo tu ficha. Y si conoces a alguien que escriba, traduzca, ilustre o narre y a quien le gustaría participar, pásale mi contacto.'),
                despedida('Gracias por contármelo. Un abrazo,')]
-    return montar(piezas, f'Ya se puede leer: {nombre} y «{libro}»')
+    return montar(piezas, f'Ya se puede leer: {nombre}' + ('' if dato['sin_libro'] else f' y «{libro}»'))
 
 
 def main() -> None:

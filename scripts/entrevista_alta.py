@@ -80,7 +80,7 @@ def main() -> None:
     a = p.parse_args()
     contestado, respuestas = {}, {}
     if a.respuestas:
-        dato = json.loads(a.persona.read_text(encoding='utf-8-sig')) if a.persona else {'oficio': a.oficio}
+        dato = cuestionario.persona(a.persona) if a.persona else {'oficio': a.oficio}
         if a.persona:
             dato['enviado'] = cuestionario.enviado(a.persona)
         respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), dato)

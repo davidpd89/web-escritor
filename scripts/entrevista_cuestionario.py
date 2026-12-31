@@ -56,7 +56,13 @@ BANCO = (
 CON_WEB = campo('web', '¿A qué página de tu web quieres que enlace?', 'A la portada, a la del libro o a la que prefieras.')
 # La de «redes» cuando ya hemos encontrado algunas (`enlaces` de persona.json): se confirman en la misma pregunta.
 CON_ENLACES = campo('redes', '¿Son estos tus enlaces? ¿Falta o sobra alguno?', 'He encontrado los de abajo. Saldrán en tu página; añade Instagram, TikTok, Goodreads, un boletín…')
-FIJAS = (*BANCO, CON_WEB, CON_ENLACES)
+# Las que cambian para quien traduce, ilustra o narra y no tiene un libro propio que contar (`sin_libro` de persona.json).
+SIN_LIBRO = (
+    campo('sobre_el_libro', '¿En qué consiste lo que haces, contado a un amigo?', 'Dos o tres frases tuyas, sin currículum.', destino='sobre_el_libro'),
+    campo('estanteria', '¿Qué libro recomendarías a quien disfrute con tu trabajo?', 'Título, quién lo escribió y por qué.', destino='estanteria'),
+    campo('extras', '¿Qué te gustaría que se viera en tu página?', 'Los libros en los que has trabajado, láminas, portadas, premios o un apartado que se te ocurra a ti.'),
+)
+FIJAS = (*BANCO, CON_WEB, CON_ENLACES, *SIN_LIBRO)
 
 # El primer correo: (título, claves). PROPIAS, las pensadas para esa persona; OFICIO, la de su oficio; A_ELEGIR, las de `a_elegir`.
 PROPIAS, OFICIO, A_ELEGIR = 'propias', 'oficio', 'a_elegir'
@@ -80,6 +86,7 @@ RESUMEN = 'Resumen'
 FIN = 'Hasta aquí lo que necesito'  # separa las dos partes; también corta la última respuesta al leer
 DESPEDIDA = 'Tengo ganas de leerte. Un abrazo,'  # lo que va detrás de la última pregunta
 ELEGIBLES = ('pagina', 'victoria', 'subrayado')
+ELEGIBLES_SIN_LIBRO = ('victoria', 'mesa', 'camino')
 
 # clave: (cómo se reconoce en su respuesta, nombre, en qué consiste). Lo que se le pide después está en ENCARGOS, en entrevista_correo.py.
 COLABORA = {
@@ -102,22 +109,33 @@ COLABORA = {
     'conjunta': (r'sorteo|conjunta', 'Sorteo o lectura conjunta', 'Ponemos fecha, tú los ejemplares y yo la página y la difusión.'),
 }
 
+LISTAS = ('propias', 'enlaces', 'a_elegir', 'repregunta', 'faltan', 'contesto')  # campos de persona.json que son listas
+
 
 def _llave(texto):
     plano = unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', plano).strip()
 
 
+def persona(ruta):
+    """persona.json. Un texto suelto donde va una lista se toma como un solo elemento; si no, se partiría letra a letra."""
+    dato = json.loads(ruta.read_text(encoding='utf-8-sig'))
+    return {k: ([v] if v.strip() else []) if k in LISTAS and isinstance(v, str) else v for k, v in dato.items()}
+
+
 def correo(dato, partes=NECESARIO + OPCIONAL):
     """[(título, [(número, clave, pregunta, ayuda)])], numeradas de corrido. Las propias llevan la clave (PROPIAS, posición)."""
     por_clave, n, salida = {c['clave']: c for c in BANCO}, 0, []
+    sin_libro = dato.get('sin_libro')
+    if sin_libro:
+        por_clave.update({c['clave']: c for c in SIN_LIBRO})
     if dato.get('web'):
-        por_clave['web'] = CON_WEB
+        por_clave['web'] = {**CON_WEB, 'ayuda': 'A la portada, a la de tus trabajos o a la que prefieras.'} if sin_libro else CON_WEB
     if dato.get('enlaces'):
         por_clave['redes'] = CON_ENLACES
     especiales = {PROPIAS: [campo((PROPIAS, i), p) for i, p in enumerate(dato.get('propias', ()))],
                   OFICIO: [c for c in BANCO if c.get('oficio') == (dato.get('oficio') or 'Escritura')],
-                  A_ELEGIR: [por_clave[k] for k in dato.get('a_elegir') or ELEGIBLES]}
+                  A_ELEGIR: [por_clave[k] for k in dato.get('a_elegir') or (ELEGIBLES_SIN_LIBRO if sin_libro else ELEGIBLES)]}
     for titulo, claves in partes:
         grupo = []
         for clave in claves:

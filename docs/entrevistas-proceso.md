@@ -31,6 +31,7 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 | Caso | Qué se hace |
 | --- | --- |
 | Su libro ya está en el catálogo | `autor` + `isbn`. Nada más: las fichas enlazan solas a la entrevista y al revés. |
+| Traduce, ilustra o narra y no tiene libro propio | `sin_libro: true` en `persona.json`: las preguntas y los textos hablan de su trabajo, y `libro` puede quedar vacío. |
 | Autopublicado | Se dan de alta a mano el autor (`data/reading-authors.json`) y el libro (`data/reading-catalogue/`), con portada real. Con el ISBN en la entrevista ya tiene página, aunque la carga lo vuelva a marcar `autopublicado`. |
 | Traduce, ilustra o narra | `isbn` de los libros en los que ha trabajado. `autor` solo si también firma libros. |
 | Sin libro publicado o sin ISBN | Solo la entrevista, con `redes` y, si lo hay, `libro_enlace`. |
