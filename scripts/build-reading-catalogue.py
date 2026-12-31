@@ -1585,7 +1585,7 @@ def edition_compare(b, anchor):
     badges = edition_badges(editions, prices)
     heads = []
     for e, marks in zip(editions, badges):
-        cover = image(e, True, '120px', 'catalogue-editions__cover', '')
+        cover = image(e, True, '72px', 'catalogue-editions__cover', '')
         cover = cover if e['id'] == b['id'] else f'<a href="{url(e)}" tabindex="-1" aria-hidden="true">{cover}</a>'
         name = esc(e.get('editorial') or edition_format(e) or 'Edición')
         name = f'<span aria-current="page">{name}</span>' if e['id'] == b['id'] else f'<a href="{url(e)}">{name}</a>'
@@ -5769,10 +5769,15 @@ def carousel_controls(ident, which):
             f'<button type="button" data-related-next aria-controls="{ident}-list" aria-label="Ver libros {which} siguientes">→</button></div>')
 
 
+# En el móvil estas portadas se ven a 122 px. Con su ancho real, una pantalla de densidad 3 pide 360 y descarga la
+# original (hasta 270 KB), porque la reducida es de 320. Con 84 la reducida vale hasta densidad 3,8 sin que se note.
+PORTADA_CARRUSEL = '(max-width: 700px) 84px, 150px'
+
+
 def carousel_items(books, authors=True, full=True, here=None, formato=None, destinos=None):
     """Las portadas de `carousel`, sin la fila: la página de parecidos las enseña en rejilla."""
     def item(x, why):
-        cover = image(x, True, '150px' if full else '120px', 'catalogue-related__image', '')
+        cover = image(x, True, PORTADA_CARRUSEL, 'catalogue-related__image', '')
         href, title = (destinos or {}).get(x['id']) or (url(x), display_title(x['titulo']))
         title = esc(title)
         badge = carousel_badge(x) if full else ''
