@@ -784,6 +784,8 @@ const readingOffers = (() => {
   };
   // Texto de búsqueda reunido a trozos antes de la primera búsqueda escrita (24/12)
   const warmSearch = () => searchWarm || (searchWarm = (async (epoch, list) => {
+    // El resto del índice llega antes que los textos y hace falta para las tarjetas: se une en esa espera, no después.
+    if (textsMissing) addRest().catch(() => {});
     try { await addTexts(); } catch {
       searchWarm = null;
       const count = countLine(); if (count && !syncing) count.textContent = 'No se pudo cargar el buscador. Vuelve a intentarlo.';
@@ -1491,19 +1493,23 @@ const readingOffers = (() => {
   };
   const fillCard = (card, html) => { card.style.minHeight = ''; card.innerHTML = html; pruneOffers(card); renderNovelty(card); };
   // Lo que se ve sin desplazarse: se pide primero y la lista no cambia hasta que está.
-  const LEAD = matchMedia('(max-width:900px)').matches ? 4 : 8, LEAD_WAIT = 2500, SHARDS_PER_PAGE = 5;
+  const LEAD = matchMedia('(max-width:900px)').matches ? 4 : 8, LEAD_WAIT = 10000, SHARDS_PER_PAGE = 5;
   // De dónde sale cada tarjeta: de su página estática si de ella salen muchas (o ya está bajada) y, si no, de su fichero
   // por género. Una página pesa como cinco ficheros.
   const planCards = page => {
     const of = shards(), wanted = new Map();
     if (of) for (const card of page) { const lazy = lazyCards.get(card); if (lazy && lazy.page && !lazy.promise) { if (!wanted.has(lazy.page)) wanted.set(lazy.page, new Set()); wanted.get(lazy.page).add(of.get(card)); } }
+    // Con la mitad del índice por llegar no se sabe el fichero de cada tarjeta: antes que bajar 20 páginas enteras
+    // (900 KB) se espera a esa mitad, que ya viene de camino (31/12).
+    const far = card => { const lazy = lazyCards.get(card); return lazy && lazy.page && !lazy.promise && !pageCache.has(lazy.page) ? lazy.page : 0; };
+    const hold = !of && restCols && routeData && Number(root.dataset.catalogueTarjetas) > 0 && new Set(page.map(far).filter(Boolean)).size > SHARDS_PER_PAGE;
     return page.map((card, i) => {
       const lazy = lazyCards.get(card);
       if (lazy && lazy.page && !lazy.promise) lazy.shard = of && !pageCache.has(lazy.page) && wanted.get(lazy.page).size < SHARDS_PER_PAGE ? of.get(card) : undefined;
-      return materialize(card, i < LEAD ? 'high' : 'low');
+      return materialize(card, i < LEAD ? 'high' : 'low', hold && far(card) > 0);
     });
   };
-  const materialize = (card, priority = 'auto') => {
+  const materialize = (card, priority = 'auto', hold = false) => {
     const lazy = lazyCards.get(card);
     if (lazy === undefined) return;
     const el = elementOf(card);
@@ -1511,7 +1517,8 @@ const readingOffers = (() => {
     if (lazy.promise) return lazy.promise;
     el.style.minHeight = '14rem';
     const fromPage = () => pageHtml(lazy.page), id = card.dataset.bookId;
-    const source = lazy.shard === undefined ? fromPage() : shardHtml(lazy.shard, priority).then(cards => cards.has(id) ? cards : fromPage(), fromPage);
+    const fromShard = shard => shard === undefined ? fromPage() : shardHtml(shard, priority).then(cards => cards.has(id) ? cards : fromPage(), fromPage);
+    const source = hold ? addRest().then(() => fromShard(shards()?.get(card)), fromPage) : fromShard(lazy.shard);
     return lazy.promise = source.then(cards => {
       const html = cards.get(card.dataset.bookId);
       if (html === undefined) throw new Error('Card missing');
