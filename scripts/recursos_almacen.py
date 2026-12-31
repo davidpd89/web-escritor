@@ -317,6 +317,21 @@ class Repaso:
         return self
 
 
+SIN_MAPA = 'su mapa web no se deja leer'
+
+
+def corte(avisos, escribir=print):
+    """Lo que corta el run. Un mapa web perdido no: las fichas conocidas se han repasado y solo faltan las nuevas.
+
+    Penguin retiró sus mapas (31/12/2026, todos 404) y cada día salía en rojo sin que nadie pudiera hacer nada:
+    se queda en advertencia y la búsqueda de un índice nuevo va en .ci/pendientes/."""
+    for a in avisos:
+        if SIN_MAPA in a:
+            escribir(f'::warning::{a}')
+    graves = [a for a in avisos if SIN_MAPA not in a]
+    return '\n'.join(f'::error::{a}' for a in graves) or None
+
+
 def recoger(catalogo, almacen, hoy, *, pedir, guardar, segundos, indices=None, reloj=time.monotonic, cada=GUARDAR_CADA):
     """Mira las fichas que tocan, una editorial por hilo. Devuelve (cuenta por editorial, avisos)."""
     indices = INDICES if indices is None else indices
@@ -328,7 +343,7 @@ def recoger(catalogo, almacen, hoy, *, pedir, guardar, segundos, indices=None, r
         except (OSError, ValueError, KeyError) as exc:
             candidatos, total = None, repr(exc)[:120]
         if not candidatos or not total:
-            avisos.append(f'{host}: su mapa web no se deja leer ({total})')  # las fichas conocidas se repasan igual
+            avisos.append(f'{host}: {SIN_MAPA} ({total})')  # las fichas conocidas se repasan igual
         repasos.append(Repaso(host, libros, almacen, candidatos if candidatos and total else lambda _libro: [], hoy, cerrojo))
 
     def sigue():
@@ -375,8 +390,9 @@ def main():
     _, avisos = recoger(catalogue_store.load(ROOT / 'data/reading-catalogue.json'), almacen,
                         datetime.now(ZoneInfo('Europe/Madrid')).date(), pedir=pedidor,
                         guardar=guardador(copy.deepcopy(almacen)), segundos=args.minutos * 60)
-    if avisos:
-        sys.exit('\n'.join(f'::error::{a}' for a in avisos))
+    fallo = corte(avisos)
+    if fallo:
+        sys.exit(fallo)
 
 
 if __name__ == '__main__':
