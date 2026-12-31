@@ -14,6 +14,11 @@ const filtrar = async (page, grupo, valor) => {
   if (!(await facet.evaluate((el) => el.open))) await facet.locator('summary').click();
   await page.locator(`input[data-facet="${grupo}"][value="${valor}"]`).check();
 };
+// En el móvil la hoja es modal: para volver a la página se cierra con «Ver N ciudades».
+const cerrarHoja = async (page) => {
+  const ver = page.locator('dialog[data-catalogue-refine][open] [data-catalogue-apply]');
+  if (await ver.count()) await ver.click();
+};
 const browser = await chromium.launch({ headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? { executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH } : {}) });
 try {
   for (const width of [390, 1280]) {
@@ -42,6 +47,17 @@ try {
     const spain = await visible();
     assert.ok(spain > 0 && spain < total, `${width}: filtro de país`);
     assert.equal(spain, await cumplen(['espana']), `${width}: solo ciudades de España`);
+    if (width < 900) {
+      const hoja = page.locator('dialog[data-catalogue-refine]');
+      assert.equal(await hoja.evaluate((el) => el.matches(':modal')), true, `${width}: la hoja de filtros es modal`);
+      assert.match(await hoja.locator('[data-catalogue-apply]').innerText(), new RegExp(`Ver ${spain} ciudad`, 'i'), `${width}: el botón dice cuántas`);
+      await page.keyboard.press('Escape');
+      assert.equal(await hoja.isVisible(), false, `${width}: Escape cierra la hoja`);
+      await pulsarFlotante(page.locator('[data-catalogue-mobile-sort]'));
+      await page.locator('.catalogue-sort-sheet select').selectOption('az');
+      assert.ok(page.url().includes('orden=az'), `${width}: ordenar desde la hoja`);
+      assert.equal(await page.locator('.catalogue-sort-sheet').count(), 0, `${width}: elegir orden cierra la hoja`);
+    }
     await filtrar(page, 'pais', 'irlanda');
     assert.equal(await visible(), await cumplen(['espana', 'irlanda']), `${width}: dos países suman`);
     await filtrar(page, 'tiene', 'lugares');
@@ -51,6 +67,7 @@ try {
     await page.getByRole('button', { name: 'Restablecer' }).click();
     await page.waitForFunction((n) => parseInt(document.querySelector('[data-atlas-count]').textContent, 10) === n, total);
     assert.equal(await visible(), total, `${width}: restablecer`);
+    await cerrarHoja(page);
 
     await page.locator('input[data-filter="q"]').fill('pessoa');
     const found = await visible();
@@ -58,6 +75,7 @@ try {
     await page.locator('input[data-filter="q"]').fill('zzzz-sin-resultados');
     assert.equal(await visible(), 0);
     assert.equal(await page.locator('[data-atlas-empty]').isVisible(), true, `${width}: estado vacío`);
+    if (width < 900) await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'));
     await page.getByRole('button', { name: 'Restablecer' }).click();
     await page.waitForFunction((n) => parseInt(document.querySelector('[data-atlas-count]').textContent, 10) === n, total);
 
@@ -115,7 +133,8 @@ try {
     await page.getByRole('button', { name: 'Restablecer' }).focus();
     await page.keyboard.press('Enter');
     await page.waitForFunction(() => document.querySelector('button[type="reset"]').disabled);
-    assert.equal(await page.evaluate(() => document.activeElement.matches('input[data-filter="q"]')), true, `${width}: foco tras restablecer`);
+    const destino = width < 900 ? '[data-catalogue-apply]' : 'input[data-filter="q"]';
+    assert.equal(await page.evaluate((s) => document.activeElement.matches(s), destino), true, `${width}: foco tras restablecer`);
     await context.close();
 
     // Fixture con el triple de entradas: tanda intermedia con el botón presente.
