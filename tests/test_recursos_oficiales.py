@@ -283,6 +283,20 @@ class Recogida(unittest.TestCase):
         self.assertEqual((leidas, len(avisos)), ([PEN], 1))
         self.assertEqual(almacen[PEN_ISBN]['mirado'], '2026-12-29')
 
+    def test_un_mapa_perdido_advierte_sin_poner_el_run_en_rojo(self):
+        # 31/12/2026: Penguin retiró sus mapas (404) y el run salía en rojo cada día sin nada que hacer.
+        def vacio():
+            return (lambda _b: [], 0)
+        almacen = {PEN_ISBN: {'ficha_editorial': PEN, 'mirado': '2026-01-01', 'hasta': '2026-02-01'}}
+        _, _, avisos, _ = pasada([libro(PEN_ISBN)], almacen, {PEN: penguin()}, {r.PENGUIN: vacio})
+        escritas = []
+        self.assertIsNone(almacen_r.corte(avisos, escribir=escritas.append))
+        self.assertEqual(len(escritas), 1)
+        self.assertTrue(escritas[0].startswith('::warning::www.penguinlibros.com'))
+        # Lo demás (web cambiada, 403/429) sigue cortando el run.
+        fallo = almacen_r.corte(avisos + ['www.planetadelibros.com: rechaza las lecturas (403/429)'], escribir=escritas.append)
+        self.assertEqual(fallo, '::error::www.planetadelibros.com: rechaza las lecturas (403/429)')
+
 
 class Aplicar(unittest.TestCase):
     def test_no_toca_lo_no_mirado_ni_cambia_por_la_fecha(self):
