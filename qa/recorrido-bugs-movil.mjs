@@ -111,11 +111,15 @@ async function primerToque(navegador, nombreDisp, v) {
   // hasta 20 s a que la vista pedida se vea; el primer toque debe valer
   await p2.waitForFunction(() => window.__pestana.lista != null, null, { timeout: 20000 }).catch(() => null);
   const carga = cargaDesde(marca);
-  const { t0, lista } = await p2.evaluate(() => window.__pestana);
+  // Sin medida: la página cambió de documento a mitad (versión nueva publicada, o el conmutador siguió su enlace antes
+  // de activarse). No es un fallo por sí solo; la vista y el recuento se comprueban igual abajo.
+  await p2.waitForLoadState('domcontentloaded').catch(() => null);
+  const medida = await p2.evaluate(() => window.__pestana || null).catch(() => null);
+  const { t0, lista } = medida || { t0: 0, lista: null };
   // El resto de comprobaciones (vista, recuento, próximos) miran el estado ya asentado, panel incluido.
   await p2.waitForFunction(LISTO, null, { timeout: 20000 }).catch(() => null);
   const s = await p2.evaluate(ESTADO);
-  return { ctx2, p2, s, carga, tardo: lista == null ? 20000 : Math.round(lista - t0) };
+  return { ctx2, p2, s, carga, recargada: !medida, tardo: lista == null ? 20000 : Math.round(lista - t0) };
 }
 
 async function recorrer(nombreDisp) {
@@ -191,10 +195,12 @@ async function recorrer(nombreDisp) {
       // Lenta con el PC cargado: se repite una vez; si sigue cargado, se anota como medida no fiable y no es bug.
       let m = await primerToque(navegador, nombreDisp, v);
       if (m.tardo > PESTANA_LENTA_MS && m.carga > CARGA_NO_FIABLE) { await m.ctx2.close(); m = await primerToque(navegador, nombreDisp, v); }
-      const { ctx2, p2, s, tardo, carga } = m;
+      else if (m.recargada) { await m.ctx2.close(); m = await primerToque(navegador, nombreDisp, v); }
+      const { ctx2, p2, s, tardo, carga, recargada } = m;
       const pc = `PC al ${Math.round(carga * 100)} %`;
       if (VERBOSO) console.log(`   · pestana ${v}: activa en ${tardo} ms (${pc})`);
-      if (s.vista === v && tardo > PESTANA_LENTA_MS && carga > CARGA_NO_FIABLE) console.log(`  AVISO no fiable pestana-lenta-${v}: ${tardo} ms con el ${pc}`);
+      if (recargada) console.log(`  AVISO sin medida pestana-${v}: la página cambió de documento durante las dos medidas`);
+      else if (s.vista === v && tardo > PESTANA_LENTA_MS && carga > CARGA_NO_FIABLE) console.log(`  AVISO no fiable pestana-lenta-${v}: ${tardo} ms con el ${pc}`);
       else if (s.vista === v && tardo > PESTANA_LENTA_MS) bug(`pestana-lenta-${v}`, 'baja', `la pestana «${v}» tarda ${tardo} ms en verse pintada tras el primer toque (${pc})`, `${LISTADO}, tocar «${v}» sin esperar`);
       paso(`pestana ${v} (primer toque)`);
       if (s.vista !== v) bug(`pestana-primer-toque-${v}`, 'alta', `al primer toque en «${v}» la pestana activa es «${s.vista}» (${s.textoRecuento}; url ${s.url})`, `${LISTADO}, tocar «${v}» sin esperar la hidratacion, en ${nombreDisp}`);
