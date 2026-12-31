@@ -73,6 +73,19 @@ class FacetCountTests(unittest.TestCase):
         source = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
         self.assertIn("[(SPECIAL_EDITION, 'Todas las ediciones especiales'), *", source)
 
+    def test_sagas_cuenta_tambien_los_tomos_por_salir(self):
+        # Marcar «Sagas» pasa la vista a todos (#3216): su número era el de los publicados y al marcarla salían más.
+        books = [book('a', 'novela', '2026-11-01'), book('b', 'novela', '2026-12-01'), book('c', 'novela', '2026-11-01')]
+        antes = dict(m.EN_SAGA)
+        m.EN_SAGA.update({'a': 'Dune|0001', 'b': 'Dune|0002'})
+        try:
+            counts = m.facet_counts(self.data, books, '2026-11-13')
+        finally:
+            m.EN_SAGA.clear()
+            m.EN_SAGA.update(antes)
+        self.assertEqual(counts[('saga', m.DE_SAGA)], 2)
+        self.assertEqual(counts[('genero', 'novela')], 2)
+
     def test_facet_box_prints_the_count(self):
         html = m.facet_group('genero', 'Género', [('novela', 'Novela'), ('poesia', 'Poesía')],
                              counts={('genero', 'novela'): 411})

@@ -26,8 +26,8 @@ const books = n => Array.from({ length: n }, (_, i) => ({ order: i, dataset: {
 } }));
 
 // Lo de alrededor del bloque, reducido a lo que toca: base por estado, páginas, fechas y precio.
-const build = (cards, state) => new Function('cards', 'state', 'routeData', `${rules}
-  const ROUTE_KEYS = catalogueRules.ROUTE_KEYS, FACETS = ['grupo', 'genero', 'formato', ...ROUTE_KEYS], ROUTE_FACETS = ROUTE_KEYS, pick = catalogueRules.pick, routeTable = catalogueRules.routeTable(routeData);
+const build = (cards, state, extra = []) => new Function('cards', 'state', 'routeData', 'extra', `${rules}
+  const ROUTE_KEYS = catalogueRules.ROUTE_KEYS, FACETS = ['grupo', 'genero', 'formato', ...extra, ...ROUTE_KEYS], ROUTE_FACETS = ROUTE_KEYS, effectiveView = catalogueRules.view, pick = catalogueRules.pick, routeTable = catalogueRules.routeTable(routeData);
   let cardsEpoch = 0, marketEpoch = 0, restCols = null, fuzzyQuery = null, fuzzyStart = false;
   const today = () => state.day, form = {querySelector: () => ({})};
   const memoFor = card => card.memo || (card.memo = {}), cardGroups = c => catalogueRules.groups(c.dataset), cardCategories = c => catalogueRules.categories(c.dataset);
@@ -60,7 +60,7 @@ ${between}${facetValues}${motor}
   };
   const tally = v => { const t = facetTally(v); for (const card of cards) t.add(card); return t.done(); };
   const kids = (hits, v) => { const t = routeTally(routeState(v)); hits.forEach(t.add); return t.into(new Map(ROUTE_FACETS.map(k => [k, new Map()]))); };
-  return {FACETS, matches, naive, tally, matcher, inOrder, kids, changeDay: d => { state.day = d; }, restArrives: () => { restCols = null; }, restMissing: () => { restCols = ['x']; }};`)(cards, state, routeData);
+  return {FACETS, matches, naive, tally, matcher, inOrder, kids, changeDay: d => { state.day = d; }, restArrives: () => { restCols = null; }, restMissing: () => { restCols = ['x']; }};`)(cards, state, routeData, extra);
 
 const plainCounts = counts => ({ ...counts, totalsBy: [...counts.totalsBy].map(([k, s]) => [k, [...s].sort()]), countsBy: [...counts.countsBy].map(([k, m]) => [k, [...m].sort((a, b) => a[0] < b[0] ? -1 : 1)]), pageCounts: [...counts.pageCounts].sort() });
 const randomState = () => ({
@@ -109,4 +109,19 @@ test('otro toque en una casilla no vuelve a mirar estado, texto, fechas ni preci
   assert.ok(first > 0);
   env.tally({ ...v, grande: ['novela'] }); cards.filter(env.matcher({ ...v, gen: ['g1'] }));
   assert.equal(state.base, first);
+});
+
+test('la casilla «Sagas» promete los mismos libros que enseña al marcarla, con los tomos por salir', () => {
+  const cards = books(300);
+  for (const card of cards) if (card.order % 3 === 0) card.dataset.categories += ' de-saga';
+  const env = build(cards, { day: '2026-12-29', base: 0 }, ['saga']);
+  let upcoming = 0;
+  for (let i = 0; i < 200; i++) {
+    const v = { ...randomState(), saga: [] }, shown = v.estado || 'publicados', marked = { ...v, saga: ['de-saga'], estado: shown === 'publicados' ? 'todos' : shown };
+    // Las rutas de Amazon y el resto de casillas marcadas también cuentan: el número es el de marcarla con todo lo demás puesto.
+    const wanted = cards.filter(c => env.matches(c, marked)).length;
+    assert.equal(env.tally(v).countsBy.get('saga').get('de-saga') || 0, wanted, JSON.stringify(v));
+    if (!v.estado && wanted > cards.filter(c => env.matches(c, { ...marked, estado: '' })).length) upcoming++;
+  }
+  assert.ok(upcoming > 5, `solo ${upcoming} combinaciones con tomos por salir: la prueba no mira nada`);
 });

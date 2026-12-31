@@ -1703,6 +1703,8 @@ const readingOffers = (() => {
     // Sin filtro de páginas, precio o fecha, sus límites salen de los libros de la vista (23/12, fila 024): con «||» entraban
     // también los próximos y «Publicado desde» dejaba elegir hasta 2027 con 0 libros.
     const base = baseOf(v), pageBase = v.paginas ? baseOf({...v, paginas: ''}) : base, priceBase = v.precio_min || v.precio_max ? baseOf({...v, precio_min: '', precio_max: ''}) : base, dateBase = v.desde || v.hasta ? baseOf({...v, desde: '', hasta: ''}) : base;
+    // Marcar «Sagas» pasa la vista de publicados a todos (los tomos por salir también son de la saga): su número ya los cuenta (31/12).
+    const sagaBase = plain.includes('saga') && !pick(v.saga).length && effectiveView(v) === 'publicados' ? baseOf({...v, estado: 'todos'}) : null, counted = sagaBase ? plain.filter(k => k !== 'saga') : plain;
     const routes = routeState(v), routeCounts = routeTally(routes);
     let lowPrice = Infinity, highPrice = -Infinity, lowDate = '', highDate = '';
     const add = card => {
@@ -1720,11 +1722,12 @@ const readingOffers = (() => {
           if (dateField && dateBase(card)) { const b = boundsOf(card); if (b.lower && (!lowDate || b.lower < lowDate)) lowDate = b.lower; if (b.upper && b.upper > highDate) highDate = b.upper; }
         }
       }
+      if (sagaBase && !failed && routeFine && formatOk) for (const x of facetValues(card, 'saga')) if (sagaBase(card)) bump('saga', x);
       if (!formatOk || !base(card)) return;
       if (!failed) routeCounts.add(card);
       if (!routeFine) return;
       if (failed) for (const x of facetValues(card, failing)) bump(failing, x);
-      else for (const k of plain) for (const x of facetValues(card, k)) bump(k, x);
+      else for (const k of counted) for (const x of facetValues(card, k)) bump(k, x);
     };
     return {add, done: () => { const {totalsBy, anyRange} = totals.done(); return {totalsBy, countsBy: routeCounts.into(countsBy), pageCounts, anyRange, lowPrice, highPrice, lowDate, highDate}; }};
   }

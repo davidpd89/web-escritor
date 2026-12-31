@@ -4108,7 +4108,12 @@ def facet_counts(data, books, anchor):
     counts = {}
     index = category_index(data)
     for b in books:
-        if not out_by_anchor(b, anchor) or portada_provisional.es_provisional(b):
+        if portada_provisional.es_provisional(b):
+            continue
+        # «Sagas» enseña también los tomos por salir (el JS pasa la vista a «todos» al marcarla): se cuentan aquí.
+        if b['id'] in EN_SAGA:
+            counts[('saga', DE_SAGA)] = counts.get(('saga', DE_SAGA), 0) + 1
+        if not out_by_anchor(b, anchor):
             continue
         cats = categories(data, b, index)
         group = book_group(cats, b)
@@ -4118,7 +4123,7 @@ def facet_counts(data, books, anchor):
         # en cada tipo; el género se pinta bajo el tipo que más libros le da (genre_sections).
         keys += [('seccion', cid, group) for kind, cid in keys if kind == 'genero']
         keys += [('formato', f) for f in book_formats(b)]  # los mismos que filtra la tarjeta: sin el Kindle repetido entre ediciones
-        keys += extra_tokens(b)
+        keys += [k for k in extra_tokens(b) if k[0] != 'saga']
         keys += list(route_facet_keys(b))
         for key in keys:
             counts[key] = counts.get(key, 0) + 1
