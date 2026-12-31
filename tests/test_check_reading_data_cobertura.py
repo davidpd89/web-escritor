@@ -26,6 +26,8 @@ CODIGO = {
     'test_catalogue_index.CatalogueIndexTest.test_card_files_hold_every_card_once_with_the_html_of_its_page',
     # Primera pulsación de cada botón: compara el fichero generado con filtrar el índice; si difieren, falla el generador.
     'test_catalogue_index.CatalogueIndexTest.test_first_tap_files_match_what_filtering_the_index_gives',
+    # Primera búsqueda: compara los ficheros generados con las filas del índice; si falta un libro, falla el generador.
+    'test_catalogue_index.CatalogueIndexTest.test_search_files_hold_every_book_under_each_word_of_its_title_and_author',
     # Muestra de 40 libros con uno roto a propósito: la validación previa de la publicación de Amazon aparta ese libro.
     'test_amazon_publicacion_robusta.CatalogoValidadoAntesDeLaPR.test_el_libro_que_falla_vuelve_a_main_y_el_resto_sale',
     'test_amazon_publicacion_robusta.CatalogoValidadoAntesDeLaPR.test_una_sinopsis_rota_no_llega_a_la_pr',

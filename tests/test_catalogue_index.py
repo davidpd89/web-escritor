@@ -70,6 +70,7 @@ class CatalogueIndexTest(unittest.TestCase):
         builder.OWN_TEXTS.clear()
         builder.OWN_TEXTS.update(builder.load_own_texts(ROOT))
         books = builder.validate(data, ROOT)
+        cls.data = data
         # Más de dos páginas, con libros de portada provisional y sin ella, sin recorrer los 25.000 del catálogo.
         books = sorted(books, key=lambda b: b['id'])[:builder.CATALOGUE_PAGE_SIZE * 2 + 30]
         template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
@@ -78,6 +79,7 @@ class CatalogueIndexTest(unittest.TestCase):
         cls.files = builder.catalogue_index_files(data, cls.ctx)
         cls.cards = builder.catalogue_card_files(cls.ctx, cls.pages)
         cls.tap = builder.catalogue_first_tap_files(cls.ctx, cls.pages)
+        cls.search = builder.catalogue_search_files(data, cls.ctx)
         cls.raw = cls.files[builder.CATALOGUE_INDEX_PATH]
         base, texts = json.loads(cls.raw), json.loads(cls.files[builder.CATALOGUE_TEXTS_PATH])
         cls.base, cls.texts = base, texts
@@ -114,6 +116,25 @@ class CatalogueIndexTest(unittest.TestCase):
             self.assertEqual(shown, ids[:builder.CATALOGUE_PAGE_SIZE])
             for li in data['tarjetas']:
                 self.assertTrue(any(li in page for page in self.pages), li[:200])
+
+    def test_search_files_hold_every_book_under_each_word_of_its_title_and_author(self):
+        """La primera búsqueda se pinta con estos ficheros: ningún libro puede faltar en el de una palabra suya."""
+        prefix = f'{builder.CATALOGUE_CARDS_DIR}/buscar-'
+        files = {name[len(prefix):-5]: json.loads(text) for name, text in self.search.items()}
+        self.assertTrue(files)
+        cards = {name: json.loads(text) for name, text in self.cards.items()}
+        for start, data in files.items():
+            self.assertRegex(start, '^[a-z0-9]{3}$')
+            self.assertEqual(data['version'], self.ctx['version'])
+            self.assertEqual(data['comunes'], sorted(w for w in builder.CATALOGUE_SEARCH_COMMON if w.startswith(start)))
+            for book_id, _title, _author, seal, number in data['libros']:
+                self.assertLess(seal, len(data['sellos']))
+                self.assertIn(book_id, json.dumps(cards[f'{builder.CATALOGUE_CARDS_DIR}/{number}.json']))
+        at = {c: i for i, c in enumerate(builder.CATALOGUE_INDEX_COLS)}
+        for b, cells in zip(self.ctx['books'], builder.catalogue_index_rows(self.data, self.ctx), strict=True):
+            for word in builder._search_words(cells[at['title']]) + builder._search_words(cells[at['author']]):
+                if re.fullmatch('[a-z0-9]{3}', word[:3]) and word not in builder.CATALOGUE_SEARCH_COMMON:
+                    self.assertIn(b['id'], [row[0] for row in files[word[:3]]['libros']], f"{b['id']}: falta en «{word}»")
 
     def test_header_matches_the_pages(self):
         index, size = self.index, builder.CATALOGUE_PAGE_SIZE

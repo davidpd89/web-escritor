@@ -4630,15 +4630,10 @@ def catalogue_first_tap_files(ctx, hubs):
     return files
 
 
-def catalogue_card_files(ctx, hubs):
-    """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
-
-    Al filtrar, el JS sacaba cada tarjeta de su página estática: los 48 de «Acción y aventura» están en 27 páginas (1 MB,
-    8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
-    lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
+def _card_file_numbers(ctx):
+    """{id: número del fichero de su tarjeta}. La misma cuenta que `shards` en el JS."""
     routes = (amazon_routes() or {}).get('routes') or []
-    cards = {i: inner for i, (_attrs, inner) in _static_cards(hubs).items()}
-    groups, files, total = {}, {}, 0
+    groups, numbers, total = {}, {}, 0
     for b in ctx['books']:
         own = book_routes(b)
         parts = routes[own[0]].split('|') if own else ['', '', '', '']
@@ -4646,9 +4641,70 @@ def catalogue_card_files(ctx, hubs):
         if group[0] % CATALOGUE_CARDS_SIZE == 0:
             group[1], total = total, total + 1
         group[0] += 1
-        files.setdefault(group[1], {})[b['id']] = cards[b['id']]
+        numbers[b['id']] = group[1]
+    return numbers
+
+
+def catalogue_card_files(ctx, hubs):
+    """Tarjetas en ficheros de CATALOGUE_CARDS_SIZE, juntas por categoría (tipo, género y grupo de su primera ruta).
+
+    Al filtrar, el JS sacaba cada tarjeta de su página estática: los 48 de «Acción y aventura» están en 27 páginas (1 MB,
+    8 s con móvil lento, 26/12). Aquí caben en unos pocos ficheros de ~8 KB. El número de fichero no se publica: el JS
+    lo calcula con el índice (`shards`), así que la cuenta de las dos partes tiene que ser la misma."""
+    cards, numbers, files = {i: inner for i, (_attrs, inner) in _static_cards(hubs).items()}, _card_file_numbers(ctx), {}
+    for b in ctx['books']:
+        files.setdefault(numbers[b['id']], {})[b['id']] = cards[b['id']]
     return {f'{CATALOGUE_CARDS_DIR}/{n}.json': json.dumps({'version': ctx['version'], 'tarjetas': own}, ensure_ascii=False, separators=(',', ':')) + '\n'
             for n, own in files.items()}
+
+
+# Palabras que están en miles de títulos: no llevan a ningún libro y harían enorme su fichero de búsqueda.
+CATALOGUE_SEARCH_COMMON = frozenset("""and como con cuando del desde donde edicion edition ella ellas ellos entre esta este esto for from hasta las libro
+    los mas muy nos para pero por porque que ser sin sobre son spanish sus the todo todos tus una uno unos unas with your""".split())
+
+
+def _search_words(text):
+    """Las palabras de un texto como las saca el JS (`wordsOf`): sin tildes, en minúsculas y partidas por lo que no sea letra o número."""
+    plain = re.sub('[\u0300-\u036f]', '', unicodedata.normalize('NFD', text or '')).lower()
+    return ''.join(c if c.isalnum() else ' ' for c in plain).split()
+
+
+def catalogue_search_files(data, ctx):
+    """Primeros resultados de una búsqueda sin el índice: un fichero por cada comienzo de tres letras.
+
+    La primera búsqueda esperaba a los textos de los 44.000 libros (1,3 MB, detrás de otro 1 MB de índice): 16 s con móvil
+    lento (31/12). Quien escribe «quijote» solo necesita los libros con una palabra que empieza por «qui» en el título o el
+    autor. Cada fila lleva lo justo para casar y puntuar (`relevance`) y el número del fichero de su tarjeta. Van en el orden
+    por defecto de apply() (fecha, con portada antes, orden del catálogo), que es el desempate a igual puntuación.
+    `comunes` y `palabras` dicen cuándo faltan libros: palabras sin indexar y palabras de editorial con ese comienzo."""
+    numbers, at = _card_file_numbers(ctx), {c: i for i, c in enumerate(CATALOGUE_INDEX_COLS)}
+
+    def date(row):
+        month, year = row[at['published-month']], row[at['year']]
+        return row[at['published']] or (month and month + '-01') or (year and year + '-01-01')
+
+    def starts(words):
+        return {w[:3] for w in words if re.fullmatch('[a-z0-9]{3}', w[:3])}
+
+    rows = [(b['id'], row) for b, row in zip(ctx['books'], catalogue_index_rows(data, ctx))]
+    rows.sort(key=lambda r: bool(r[1][at['no-cover']]))
+    rows.sort(key=lambda r: date(r[1]), reverse=True)  # estable, y sin fecha ('') al final
+    found, publishers = {}, {}
+    for book_id, row in rows:
+        title, author, publisher = (row[at[c]] for c in CATALOGUE_TEXT_COLS)
+        for start in starts(w for w in _search_words(title) + _search_words(author) if w not in CATALOGUE_SEARCH_COMMON):
+            found.setdefault(start, []).append((book_id, title, author, publisher, numbers[book_id]))
+        for word in _search_words(publisher):
+            publishers.setdefault(word[:3], set()).add(word)
+    files = {}
+    for start, own in found.items():
+        names = sorted({row[3] for row in own})
+        where = {name: i for i, name in enumerate(names)}
+        files[f'{CATALOGUE_CARDS_DIR}/buscar-{start}.json'] = json.dumps(
+            {'version': ctx['version'], 'comunes': sorted(w for w in CATALOGUE_SEARCH_COMMON if w.startswith(start)),
+             'palabras': sorted(publishers.get(start, ())), 'sellos': names,
+             'libros': [[i, title, author, where[publisher], n] for i, title, author, publisher, n in own]}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    return files
 
 
 def catalogue_index_files(data, ctx):
@@ -10276,7 +10332,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     template = (root / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     hub_ctx = hub_context(data, books)
     hubs = render_hub_pages(data, books, template, hub_ctx)
-    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs), **catalogue_first_tap_files(hub_ctx, hubs)})
+    outputs = Salidas({'recomendaciones/index.html': hubs[0], **catalogue_index_files(data, hub_ctx), **catalogue_card_files(hub_ctx, hubs), **catalogue_first_tap_files(hub_ctx, hubs), **catalogue_search_files(data, hub_ctx)})
     for number, page in enumerate(hubs[1:], start=2):
         outputs[catalogue_page_url(number).lstrip('/') + 'index.html'] = page
     fases.marca('hubs y portada')

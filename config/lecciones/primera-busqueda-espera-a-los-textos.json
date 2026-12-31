@@ -1,0 +1,12 @@
+{
+  "id": "primera-busqueda-espera-a-los-textos",
+  "clase": "rendimiento",
+  "invariante": "Los primeros resultados de una búsqueda no esperan a los textos de todos los libros: salen de tarjetas/buscar-<tres letras>.json, que tiene todo libro con una palabra de su título o autor que empieza así, y la lista completa empieza después por esos mismos libros. Se mide aparte el tiempo hasta el primer resultado y hasta el recuento.",
+  "control": [
+    "scripts/build-reading-catalogue.py",
+    "assets/reading-catalogue.js",
+    "tests/test_catalogue_index.py",
+    "qa/catalogo-primer-toque-al-momento.mjs"
+  ],
+  "estado": "automatica"
+}
