@@ -2,7 +2,7 @@ import { createRequire } from 'module';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
-import { respuestaCompleta, vecesEn } from './gpt-respuesta.mjs';
+import { segundosDeCalma, vecesEn } from './gpt-respuesta.mjs';
 // Conductor de ChatGPT web por CDP: pregunta por stdin, respuesta por stdout, argv[2] opcional conversación a seguir.
 // GPT_PUERTO elige el Edge (nunca 9240: es el de los textos). Búsqueda web siempre; el modo, por proceso.
 // La pregunta entra por stdin y la respuesta sale por stdout: sin rutas en argv (Sonar: path traversal).
@@ -131,7 +131,7 @@ if (!enviada) await cerrar(6);
 const recorte = (t) => t.split('ChatGPT dijo:').length - 1 > previas ? t.slice(t.lastIndexOf('ChatGPT dijo:')) : '';
 // Espera real: la respuesta tras el último «ChatGPT dijo:» debe existir y no crecer durante 40 s (máx. 25 min).
 const ultima = async () => { let t = ''; try { t = await page.locator('main').last().innerText({timeout: 60000}); } catch (e) { return prev; } return recorte(t).replace(/ChatGPT puede cometer errores[\s\S]*$/, ''); };
-let prev = '', estable = 0, reintentos = 0, recargas = 0;
+let prev = '', estable = 0, acabada = false, reintentos = 0, recargas = 0;
 // ChatGPT corta a veces la respuesta con «Error en la secuencia de mensajes» y un botón «Reintentar» (03/12):
 // sin pulsarlo, el bucle esperaba 25 min a una respuesta que ya no llega. Se pulsa hasta 2 veces y luego se falla rápido.
 const reintentar = page.locator('main').getByRole('button', {name: /^(Reintentar|Retry|Volver a intentarlo|Try again)$/});
@@ -162,14 +162,15 @@ for (let i = 0; i < 300; i++) {
   const pensando = /Pensando|Thinking|Buscando|Searching|Razonando/.test(cur.slice(0, 400)) && cur.length < 3000;
   // La prosa breve terminada no debe esperar 25 min por no llegar a 1500 caracteres.
   const terminada = await respuestasTerminadas.count() > terminadasAntes;
-  const completa = respuestaCompleta(cur, terminada);
-  estable = (cur === prev && completa && !ocupado && !pensando) ? estable + 5 : 0;
+  const calma = segundosDeCalma(cur, terminada);
+  estable = (cur === prev && calma < Infinity && !ocupado && !pensando) ? estable + 5 : 0;
   prev = cur;
-  if (estable >= 60) break;
+  acabada = estable >= calma;
+  if (acabada) break;
 }
 const t = await page.locator('main').last().innerText({timeout: 120000}).catch(() => ''); const respuesta = recorte(t) || prev;
 // Agotar el bucle sin respuesta estable es un fallo, no un OK: quien llama lo reintenta.
-if (!respuesta || estable < 60) { console.error('sin respuesta completa', respuesta.length, page.url()); await cerrar(5); }
+if (!respuesta || !acabada) { console.error('sin respuesta completa', respuesta.length, page.url()); await cerrar(5); }
 // Esperar a que stdout vacíe antes de salir: con tubería en Windows la escritura es asíncrona.
 await new Promise((ok) => process.stdout.write(respuesta, 'utf8', ok));
 console.error('OK', respuesta.length, page.url());
