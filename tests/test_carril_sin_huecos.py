@@ -65,6 +65,7 @@ class SinHuecos(unittest.TestCase):
         libros = [{'autores': ['desconocido']}, {'autores': ['desconocido']}, {'autores': ['con-bio']},
                   {'autores': ['con-wikidata']}, {'autores': ['con-wikidata']}]
         with mock.patch.object(au, 'read_json', return_value={}), \
+                mock.patch.object(au.portada_provisional, 'en_la_web', return_value=True), \
                 mock.patch.object(au, 'author_books', lambda a, books: [b for b in books if a['nombre'] in b['autores']]):
             orden = [a['slug'] for a in au.pending({}, libros, autores)]
         self.assertEqual(orden, ['con-wikidata', 'con-bio', 'desconocido'])
