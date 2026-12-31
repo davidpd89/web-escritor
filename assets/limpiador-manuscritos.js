@@ -26,10 +26,10 @@
     summary.replaceChildren();
     r.applied.filter(a => enabled.includes(a.id)).forEach(a => {
       const box = document.createElement('div'), dt = document.createElement('span'), dd = document.createElement('strong');
-      dt.textContent = a.label; dd.textContent = a.count ? `${fmt(a.count)} cambio(s)` : 'sin cambios'; box.append(dt, dd); summary.appendChild(box);
+      dt.textContent = a.label; dd.textContent = a.count ? `${fmt(a.count)} ${a.count === 1 ? 'cambio' : 'cambios'}` : 'sin cambios'; box.append(dt, dd); summary.appendChild(box);
     });
     results.hidden = false;
-    status.textContent = r.totalChanges ? `${fmt(r.totalChanges)} corrección(es) aplicadas. No se ha enviado ningún dato.` : 'No se encontró nada que corregir con las opciones seleccionadas.';
+    status.textContent = r.totalChanges ? `${fmt(r.totalChanges)} ${r.totalChanges === 1 ? 'corrección aplicada' : 'correcciones aplicadas'}. No se ha enviado ningún dato.` : 'No se encontró nada que corregir con las opciones seleccionadas.';
   }
 
   form.addEventListener('submit', e => { e.preventDefault(); run(); });
