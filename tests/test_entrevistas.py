@@ -1,6 +1,7 @@
 """/recomendaciones/entrevistas/: mismo marco que autores y catálogo, y solo sale lo aprobado y bien formado."""
 import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -56,6 +57,21 @@ class Entrevistas(unittest.TestCase):
         html = self.pagina([FICHA])
         self.assertIn('Ana &lt;Prueba&gt;', html)
         self.assertIn('/recomendaciones/entrevistas/ana-prueba/', html)
+
+    def test_imagenes_del_listado_existen(self):
+        html = self.pagina([])
+        rutas = set(re.findall(r'/assets/entrevistas/listado-[a-z0-9-]+[.](?:webp|jpg)', html))
+        self.assertIn('/assets/entrevistas/listado-compartir.jpg', rutas)
+        self.assertGreaterEqual(len(rutas), 7)
+        for ruta in rutas:
+            self.assertTrue((ROOT / ruta.lstrip('/')).is_file(), ruta)
+
+    def test_buscadores_descripcion_corta_y_lista_solo_con_entrevistas(self):
+        vacia, con_una = self.pagina([]), self.pagina([FICHA])
+        self.assertLessEqual(len(re.search(r'<meta name="description" content="([^"]+)"', vacia)[1]), 160)
+        self.assertNotRegex(vacia, r'"ItemList"')
+        self.assertRegex(con_una, r'"ItemList"')
+        self.assertRegex(vacia, r'"BreadcrumbList"')
 
     def test_el_ejemplo_no_se_indexa_ni_se_lista(self):
         item = next(e for e in entrevistas.load(ROOT) if e['slug'] == 'ejemplo')

@@ -9872,38 +9872,30 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
 
 
 def render_interviews_page(data, template, items):
-    """/recomendaciones/entrevistas/ (30/12, David: mismo formato que autores y catálogo): la invitación y las tarjetas."""
+    """/recomendaciones/entrevistas/: el contenido lo monta entrevistas.listado; aquí van la meta, las migas y el esquema."""
     title = 'Entrevistas a escritores, traductores e ilustradores | David Porto Díaz'
-    description = ('Entrevistas a quienes escriben, traducen, ilustran y narran libros. '
-                   '¿Quieres contar tu trabajo? Escríbeme y te mando las preguntas.')
+    description = ('Entrevistas a escritores, traductores, ilustradores y narradores: cómo trabajan, de dónde sale cada libro y qué leen. '
+                   '¿Quieres contar tu historia?')
     canonical = SITE + entrevistas.BASE
+    imagen = SITE + '/assets/entrevistas/listado-compartir.jpg'
     crumbs = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE)]
     nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{crumbs[-1][0]}</li>'
-    cards = []
-    for i in items:
-        ficha = entrevistas.BASE + i['slug'] + '/'
-        cover = ('<span class="catalogue-cover-box"><img class="catalogue-book-cover" src="' + esc(i['foto']) + '" alt="' + esc(i['nombre'])
-                 + '" width="800" height="1200" loading="lazy" decoding="async"></span>')
-        body = (f'<p class="eyebrow catalogue-when">{esc(i["profesion"])}</p><h3><a href="{ficha}">{esc(i["nombre"])}</a></h3>'
-                f'<p class="catalogue-author">{esc(i["libro"])}</p><p class="catalogue-card__description">«{esc(i["frase"])}»</p>')
-        cards.append(f'<li class="catalogue-card" data-groups="{esc(i["oficio"])}" data-dates="{i["fecha"]}"><a class="catalogue-card__cover" href="{ficha}">'
-                     f'{cover}</a><div>{body}</div></li>')
-    listado = (f'<h2 class="sr-only">Todas las entrevistas</h2><ul class="catalogue-grid">{"".join(cards)}</ul>' if cards else
-               '<div class="solapa-primeras"><h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p></div>')
+    pie = (f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
+           f'<p><a class="text-action" href="{AUTHORS_BASE}">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p>')
     main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub solapa" data-family="recomendaciones">'
-            + entrevistas.cabecera_seccion('h1') + '<div class="solapa-tabs">' + oficios_enlaces(data, 'entrevistas') + '</div>'
-            '<div class="solapa-invita"><div><h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
-            '<p>Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
-            'para que más personas puedan encontrarte y conocer tu trabajo.</p></div>'
-            '<div class="solapa-invita__accion"><a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a>'
-            '<p>Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p></div></div>'
-            + listado + f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
-            '<p><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></main>')
-    schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Entrevistas', 'description': description,
-         'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}},
-        _breadcrumb_schema(crumbs)]}
-    return render_detail_page(template, main, canonical, title, description, schema, None).replace('</head>', entrevistas.CSS + '\n</head>', 1)
+            + entrevistas.listado(items, oficios_enlaces(data, 'entrevistas'), pie) + '</main>')
+    coleccion = {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': f'Entrevistas: {entrevistas.SECCION}', 'description': description,
+                 'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}, 'primaryImageOfPage': {'@type': 'ImageObject', 'url': imagen, 'width': 1200, 'height': 630}}
+    if items:
+        coleccion['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': [
+            {'@type': 'ListItem', 'position': n, 'url': canonical + i['slug'] + '/', 'name': f'Entrevista a {i["nombre"]}'} for n, i in enumerate(items, 1)]}
+    schema = {'@context': 'https://schema.org', '@graph': [coleccion, _breadcrumb_schema(crumbs)]}
+    page = render_detail_page(template, main, canonical, title, description, schema, None).replace('</head>', entrevistas.CSS + '\n</head>', 1)
+    alt = f'{entrevistas.SECCION}: entrevistas en davidportodiaz.com'
+    for key, value in (('og:image', imagen), ('twitter:image', imagen), ('og:image:width', '1200'), ('og:image:height', '630'),
+                       ('og:image:alt', alt), ('twitter:image:alt', alt)):
+        page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
+    return page
 
 
 def render_interview_page(template, item):

@@ -14,7 +14,7 @@ from pathlib import Path
 BASE = '/recomendaciones/entrevistas/'
 SECCION = 'La voz del libro'  # nombre de la sección (30/12, propuesta de ChatGPT: se entiende a la primera)
 LEMA = 'Conversaciones con quienes escriben, traducen, ilustran y narran'
-CSS = '<link rel="stylesheet" href="/assets/entrevista.css?v=2">'
+CSS = '<link rel="stylesheet" href="/assets/entrevista.css?v=3">'
 MAX_FRASE = 15
 NUEVA_PESTANA = '<span class="sr-only"> (otra pestaña)</span>'  # el mismo aviso que el resto del catálogo (WCAG G201)
 OFICIOS = ('Escritura', 'Traducción', 'Ilustración', 'Narración')
@@ -103,10 +103,79 @@ def compartir(url, nombre):
             f'aria-label="Copiar enlace" title="Copiar enlace">{cadena}</button></div></div>')
 
 
-def cabecera_seccion(etiqueta='h2'):
-    """El rótulo de la sección: lo que se reconoce en todas sus páginas."""
-    return (f'<div class="solapa-rotulo"><p class="solapa-rotulo__sobre">Entrevistas</p><{etiqueta} class="solapa-rotulo__nombre">'
-            f'<a href="{BASE}">{SECCION}</a></{etiqueta}><p class="solapa-rotulo__lema">{LEMA}</p></div>')
+def cabecera_seccion(etiqueta):
+    """El rótulo. En el listado es el h1 («Entrevistas: La voz del libro»); en cada entrevista enlaza al listado."""
+    nombre = f'<span class="solapa-rotulo__titulo">{SECCION}</span>' if etiqueta == 'h1' else f'<a class="solapa-rotulo__titulo" href="{BASE}">{SECCION}</a>'
+    return (f'<div class="solapa-rotulo"><{etiqueta} class="solapa-rotulo__nombre"><span class="solapa-rotulo__sobre">Entrevistas<span class="sr-only">: </span></span>'
+            f'{nombre}</{etiqueta}><p class="solapa-rotulo__lema">{LEMA}</p></div>')
+
+
+# Fotos CC0 del listado: procedencia en data/entrevistas/README.md.
+FOTOS_OFICIO = (
+    ('Escritura', 'escritura', 'Plumín de una estilográfica sobre una hoja escrita a mano', 'De dónde sale una historia y qué se queda por el camino.'),
+    ('Traducción', 'traduccion', 'Página de un diccionario de francés', 'Buscar la palabra que haga sonar igual el libro en otro idioma.'),
+    ('Ilustración', 'ilustracion', 'Pinceles en una vasija de barro', 'Lo que un dibujo cuenta antes de la primera línea.'),
+    ('Narración', 'narracion', 'Micrófonos antiguos de estudio', 'Ponerle voz a un libro que escribió otra persona.'),
+)
+BLOQUES = (  # los de docs/entrevistas-proceso.md
+    ('La chispa', 'De dónde salió el libro, contado de corrido.'),
+    ('Mi trozo favorito', 'Una frase, una escena o un detalle, y por qué ese.'),
+    ('La conversación', 'Cómo llegaste a esto, tus manías, lo más difícil y cómo es tu mesa.'),
+    ('En una línea', 'Papel o pantalla, mañana o noche, música o silencio.'),
+    ('Para quién es', 'A quién se lo darías y por dónde se empieza a leerte.'),
+    ('De cosecha propia', 'Preguntas pensadas solo para ti.'),
+    ('Tu estantería', 'Tres libros de otras personas que recomiendas.'),
+)
+
+
+def _titulo(texto):
+    return f'<h2 class="solapa-titulo"><span>{texto}</span></h2>'
+
+
+def _invitacion(vacio):
+    carga = 'fetchpriority="high"' if vacio else 'loading="lazy"'
+    return ('<section class="solapa-pliego solapa-pliego--invita"><div class="solapa-pliego__foto">'
+            '<img src="/assets/entrevistas/listado-invitacion.webp" srcset="/assets/entrevistas/listado-invitacion-800.webp 800w, /assets/entrevistas/listado-invitacion.webp 1400w" '
+            f'sizes="(max-width:48rem) 100vw, 48rem" width="1400" height="933" alt="Una estilográfica abierta sobre una hoja de papel" {carga} decoding="async"></div>'
+            f'<div class="solapa-pliego__texto"><p class="solapa-etiqueta">{"La primera puede ser la tuya" if vacio else "La próxima puede ser la tuya"}</p>'
+            '<h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
+            '<p>Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
+            'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
+            '<a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a>'
+            '<p class="solapa-nota">Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p></div></section>')
+
+
+def _destacada(i):
+    ficha = BASE + i['slug'] + '/'
+    return ('<section class="solapa-pliego solapa-pliego--persona"><div class="solapa-pliego__foto">'
+            f'<img src="{escape(i["foto"])}" width="800" height="1000" alt="Retrato de {escape(i["nombre"])}" fetchpriority="high" decoding="async"></div>'
+            f'<div class="solapa-pliego__texto"><p class="solapa-etiqueta">Última entrevista · {escape(i["profesion"])}</p>'
+            f'<h2><a href="{ficha}">{escape(i["nombre"])}</a></h2><p class="solapa-pliego__frase">«{escape(i["frase"])}»</p>'
+            f'<p>Hablamos de <cite>{escape(i["libro"])}</cite>.</p><a class="solapa-boton" href="{ficha}">Leer la entrevista<span class="sr-only"> a {escape(i["nombre"])}</span></a></div></section>')
+
+
+def _ficha(i):
+    ficha = BASE + i['slug'] + '/'
+    return (f'<li><img src="{escape(i["foto"])}" width="800" height="1000" alt="" loading="lazy" decoding="async">'
+            f'<p class="solapa-etiqueta">{escape(i["profesion"])}</p><h3><a href="{ficha}">{escape(i["nombre"])}</a></h3>'
+            f'<p class="solapa-fichas__frase">«{escape(i["frase"])}»</p><p class="solapa-fichas__libro">{escape(i["libro"])}</p></li>')
+
+
+def listado(items, pestanas, pie):
+    """El contenido del listado: primero las entrevistas (la última, en grande) y después la invitación, los oficios y el índice."""
+    oficios = ''.join(f'<li><img src="/assets/entrevistas/listado-{clave}.webp" width="640" height="800" alt="{alt}" loading="lazy" decoding="async">'
+                      f'<h3>{nombre}</h3><p>{texto}</p></li>' for nombre, clave, alt, texto in FOTOS_OFICIO)
+    bloques = ''.join(f'<div><dt>{nombre}</dt><dd>{texto}</dd></div>' for nombre, texto in BLOQUES)
+    publicadas = _destacada(items[0]) if items else ''
+    if items[1:]:
+        publicadas += _titulo('Más conversaciones') + f'<ul class="solapa-fichas">{"".join(map(_ficha, items[1:]))}</ul>'
+    return (cabecera_seccion('h1') + f'<div class="solapa-tabs">{pestanas}</div>' + publicadas + _invitacion(not items)
+            + _titulo('Cuatro maneras de hacer un libro') + f'<ul class="solapa-oficios">{oficios}</ul>'
+            + _titulo('Así es la entrevista') + '<section class="solapa-indice"><div class="solapa-indice__foto">'
+            '<img src="/assets/entrevistas/listado-indice.webp" width="900" height="1125" alt="Libro abierto con las páginas en abanico" loading="lazy" decoding="async"></div>'
+            f'<div><dl>{bloques}</dl><p class="solapa-nota">Puedes saltarte lo que no encaje contigo. Tus respuestas se publican tal como las escribas.</p>'
+            f'<a class="solapa-enlace" href="{BASE}ejemplo/">Ver una entrevista de ejemplo <span aria-hidden="true">→</span></a></div></section>'
+            f'<div class="solapa-pie">{pie}</div>')
 
 
 def cuerpo(item, url, canales):

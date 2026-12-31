@@ -10,3 +10,14 @@ Obligatorios: `slug` (igual que el fichero), `nombre`, `oficio` (Escritura, Trad
 - Enlaces de Amazon (`libro_enlace`, `estanteria[].enlace`): con `tag=davidporto-21`.
 - Bloques, todos opcionales: `sobre_el_libro`, `entradilla`, `chispa`, `trozo` (`cita`, `texto`), `preguntas` (`p`, `r`, `imagen`, `alt`, `pie`), `rapidas`, `lectores`, `se_parece`, `empezar`, `propias` (5 como máximo), `estanteria` (`titulo`, `autor`, `motivo`, `enlace`).
 - En los textos largos, una línea en blanco (`\n\n`) separa párrafos. Las respuestas no se reescriben con IA.
+
+## Fotos del listado
+
+`assets/entrevistas/listado-*.webp`: licencia CC0, viradas al azul de la web. `listado-compartir.jpg` (1200×630) sale de la de la invitación.
+
+- Escritura: Aaron Burden, stocksnap.io/photo/pen-ink-V8A98C0U96
+- Narración: Candace McDaniel, stocksnap.io/photo/microphones-studio-V0KU6TZHST
+- Invitación: rawpixel.com/image/3305216
+- Ilustración: rawpixel.com/image/6020335
+- Traducción: rawpixel.com/image/5945585
+- Índice: rawpixel.com/image/5904901
