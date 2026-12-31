@@ -31,9 +31,23 @@ const LISTADO = '/recomendaciones/';
 const hallazgos = [];
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// La rejilla lleva aria-busy desde el toque hasta que cambian las tarjetas: sin mirarlo se leían las anteriores y salían
+// «la página 2 repite la 1» y «quijote no filtra» (31/12) con la web bien.
 const LISTO = () => {
   const r = document.querySelector('[data-reading-catalogue]');
-  return Boolean(r) && !r.dataset.facetsPending && !r.dataset.cataloguePainting;
+  return Boolean(r) && !r.dataset.facetsPending && !r.dataset.cataloguePainting && !r.querySelector('[aria-busy="true"]');
+};
+
+// Una carga que agota el plazo se repite una vez: con el PC o la red cargados, un solo fallo dejaba sin mirar el resto del
+// recorrido. Si la segunda tampoco llega, es fallo.
+const abrir = async (pag, ruta) => {
+  try {
+    await pag.goto(BASE + ruta, { waitUntil: 'load' });
+  } catch (e) {
+    if (e.name !== 'TimeoutError') throw e;
+    console.log(`  AVISO carga repetida: ${ruta} no llegó en 30 s`);
+    await pag.goto(BASE + ruta, { waitUntil: 'load' });
+  }
 };
 
 // Estado visible del listado, leido del DOM tal como lo ve el lector.
@@ -77,7 +91,7 @@ async function primerToque(navegador, nombreDisp, v) {
   if (JS_LOCAL) await ctx2.route(/\/assets\/reading-catalogue\.js(\?.*)?$/, (r) => r.fulfill({ status: 200, contentType: 'application/javascript; charset=utf-8', body: JS_LOCAL }));
   const p2 = await ctx2.newPage();
   await p2.addInitScript(() => { try { localStorage.setItem('nl-popup-ts', String(Date.now())); } catch { /* sin storage */ } });
-  await p2.goto(BASE + LISTADO, { waitUntil: 'load' });
+  await abrir(p2, LISTADO);
   await p2.waitForTimeout(800); // primer toque real: sin esperar a la hidratacion completa
   const marca = cpuMarca();
   // La página apunta el frame en que la vista se ve pintada (rAF): ni el sondeo de Playwright ni sus pausas cuentan.
@@ -97,11 +111,15 @@ async function primerToque(navegador, nombreDisp, v) {
   // hasta 20 s a que la vista pedida se vea; el primer toque debe valer
   await p2.waitForFunction(() => window.__pestana.lista != null, null, { timeout: 20000 }).catch(() => null);
   const carga = cargaDesde(marca);
-  const { t0, lista } = await p2.evaluate(() => window.__pestana);
+  // Sin medida: la página cambió de documento a mitad (versión nueva publicada, o el conmutador siguió su enlace antes
+  // de activarse). No es un fallo por sí solo; la vista y el recuento se comprueban igual abajo.
+  await p2.waitForLoadState('domcontentloaded').catch(() => null);
+  const medida = await p2.evaluate(() => window.__pestana || null).catch(() => null);
+  const { t0, lista } = medida || { t0: 0, lista: null };
   // El resto de comprobaciones (vista, recuento, próximos) miran el estado ya asentado, panel incluido.
   await p2.waitForFunction(LISTO, null, { timeout: 20000 }).catch(() => null);
   const s = await p2.evaluate(ESTADO);
-  return { ctx2, p2, s, carga, tardo: lista == null ? 20000 : Math.round(lista - t0) };
+  return { ctx2, p2, s, carga, recargada: !medida, tardo: lista == null ? 20000 : Math.round(lista - t0) };
 }
 
 async function recorrer(nombreDisp) {
@@ -177,10 +195,12 @@ async function recorrer(nombreDisp) {
       // Lenta con el PC cargado: se repite una vez; si sigue cargado, se anota como medida no fiable y no es bug.
       let m = await primerToque(navegador, nombreDisp, v);
       if (m.tardo > PESTANA_LENTA_MS && m.carga > CARGA_NO_FIABLE) { await m.ctx2.close(); m = await primerToque(navegador, nombreDisp, v); }
-      const { ctx2, p2, s, tardo, carga } = m;
+      else if (m.recargada) { await m.ctx2.close(); m = await primerToque(navegador, nombreDisp, v); }
+      const { ctx2, p2, s, tardo, carga, recargada } = m;
       const pc = `PC al ${Math.round(carga * 100)} %`;
       if (VERBOSO) console.log(`   · pestana ${v}: activa en ${tardo} ms (${pc})`);
-      if (s.vista === v && tardo > PESTANA_LENTA_MS && carga > CARGA_NO_FIABLE) console.log(`  AVISO no fiable pestana-lenta-${v}: ${tardo} ms con el ${pc}`);
+      if (recargada) console.log(`  AVISO sin medida pestana-${v}: la página cambió de documento durante las dos medidas`);
+      else if (s.vista === v && tardo > PESTANA_LENTA_MS && carga > CARGA_NO_FIABLE) console.log(`  AVISO no fiable pestana-lenta-${v}: ${tardo} ms con el ${pc}`);
       else if (s.vista === v && tardo > PESTANA_LENTA_MS) bug(`pestana-lenta-${v}`, 'baja', `la pestana «${v}» tarda ${tardo} ms en verse pintada tras el primer toque (${pc})`, `${LISTADO}, tocar «${v}» sin esperar`);
       paso(`pestana ${v} (primer toque)`);
       if (s.vista !== v) bug(`pestana-primer-toque-${v}`, 'alta', `al primer toque en «${v}» la pestana activa es «${s.vista}» (${s.textoRecuento}; url ${s.url})`, `${LISTADO}, tocar «${v}» sin esperar la hidratacion, en ${nombreDisp}`);
@@ -202,7 +222,7 @@ async function recorrer(nombreDisp) {
       return;
     }
     // ---- carga y CLS ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     await esperar();
     paso('carga');
     await pausa(1500);
@@ -216,7 +236,7 @@ async function recorrer(nombreDisp) {
 
     let s;
     // ---- buscador ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     await esperar();
     const caja = page.locator('input[data-filter=q]').first();
     await caja.scrollIntoViewIfNeeded();
@@ -263,7 +283,7 @@ async function recorrer(nombreDisp) {
     }
 
     // ---- paginacion ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     await esperar();
     const sig = page.locator('.catalogue-pagination a', { hasText: 'Siguiente' }).first();
     if (await sig.count()) {
@@ -292,7 +312,7 @@ async function recorrer(nombreDisp) {
     }
 
     // ---- ficha y volver atras (bfcache) con filtro activo ----
-    await page.goto(`${BASE}${LISTADO}#estado=novedades`, { waitUntil: 'load' });
+    await abrir(page, `${LISTADO}#estado=novedades`);
     await esperar();
     await pausa(800);
     const antesFicha = await coherencia('novedades antes de ficha');
@@ -328,7 +348,7 @@ async function recorrer(nombreDisp) {
     }
 
     // ---- cajas de precio y compartir en el listado ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     await esperar();
     const cajas = await page.evaluate((tag) => [...document.querySelectorAll('[data-catalogue-book] .catalogue-formats')].slice(0, 12).map((c) => ({
       titulo: c.getAttribute('aria-label')?.slice(0, 60),
@@ -359,10 +379,10 @@ async function recorrer(nombreDisp) {
     }
 
     // ---- enlaces a autor / editorial de una ficha real ----
-    await page.goto(`${BASE}${LISTADO}`, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     const href = await page.evaluate(() => document.querySelector('[data-catalogue-book] a[href*="/recomendaciones/libros/"]')?.getAttribute('href'));
     if (href) {
-      await page.goto(BASE + href, { waitUntil: 'load' });
+      await abrir(page, href);
       const enl = await page.evaluate(() => [...document.querySelectorAll('a[href*="/recomendaciones/autores/"],a[href*="/recomendaciones/editoriales/"]')].slice(0, 4).map((a) => a.getAttribute('href')));
       for (const e of enl) {
         const r = await ctx.request.get(BASE + e);
@@ -372,7 +392,7 @@ async function recorrer(nombreDisp) {
     }
 
     // ---- casillas de filtro (pista samuel94) ----
-    await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+    await abrir(page, LISTADO);
     await esperar();
     await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap' }).catch(() => null);
     await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);
@@ -452,7 +472,7 @@ async function desplegar(loc) {
 
 // Abre el panel «Filtrar» y espera a que el índice completo esté pintado (mismas esperas que las casillas).
 async function abrirPanel(page, esperar) {
-  await page.goto(BASE + LISTADO, { waitUntil: 'load' });
+  await abrir(page, LISTADO);
   await esperar();
   await pulsarFlotante(page.locator('[data-catalogue-refine-toggle]'), { gesto: 'tap' }).catch(() => null);
   await page.waitForFunction(() => document.querySelector('[data-catalogue-refine]')?.open, null, { timeout: 6000 }).catch(() => null);

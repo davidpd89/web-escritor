@@ -482,6 +482,7 @@ const readingOffers = (() => {
     restCols = null; facetCache = null; paintedKey = '';
     hasDiscounts = hasDiscounts || cards.some(card => card.dataset.formatDiscounts);
     renderMarket();
+    await yieldTask();
   })().catch(error => { restAdd = null; throw error; }));
   // Lo que la vista no trae: cualquier casilla o campo marcado salvo estado, texto, fechas y formato, y los órdenes que no
   // sean por fecha o por el mercado (ventas, valoración).
@@ -536,12 +537,18 @@ const readingOffers = (() => {
     // Autores y sellos: ficheros de `size` tarjetas seguidas, en el orden del índice.
     if (root.dataset.catalogueHub && !shardOf && fullCards && size > 0) { shardOf = new Map(); for (const card of fullCards) if (card.row >= 0) shardOf.set(card, Math.floor(card.row / size)); }
     if (shardOf || restCols || !fullCards || !(size > 0) || !routeData) return shardOf;
-    const groups = new Map(); let next = 0; shardOf = new Map();
+    // La primera ruta se repite en miles de libros: se descompone una vez (31/12).
+    const groups = new Map(), byRoute = new Map(); let next = 0; shardOf = new Map();
     for (const card of fullCards) {
-      const first = (card.dataset.rutas || '').split(' ')[0], parts = first === '' ? [] : String(routeData.routes[Number(first)] ?? '').split('|');
-      const key = [parts[0], parts[1], parts[3]].join('|'), group = groups.get(key) || {n: 0, id: 0};
+      const first = parseInt(card.dataset.rutas, 10);
+      let group = byRoute.get(first);
+      if (!group) {
+        const parts = String(routeData.routes[first] ?? '').split('|'), key = [parts[0], parts[1], parts[3]].join('|');
+        group = groups.get(key); if (!group) groups.set(key, group = {n: 0, id: 0});
+        byRoute.set(first, group);
+      }
       if (group.n % size === 0) group.id = next++;
-      group.n++; groups.set(key, group); shardOf.set(card, group.id);
+      group.n++; shardOf.set(card, group.id);
     }
     return shardOf;
   };
@@ -1555,9 +1562,16 @@ const readingOffers = (() => {
 
     // Solo miran ofertas las tarjetas que tienen alguna (antes se creaban 26.000 listas vacías en cada refresco).
     // Sin el resto del índice no se sabe el mayor descuento: las opciones siguen como estaban hasta que llega (addRest).
-    let best = 0;
-    if (!restCols) for (const card of cards) if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
-    if (!restCols) for (const o of root.querySelectorAll('[data-filter="descuento"] option')) if (o.value) o.disabled = !readingOffers.pending && Number(o.value) > best;
+    // Se deja de mirar al llegar a la opción más alta: recorrer los 41.000 libros enteros bloqueaba el primer filtro (31/12).
+    if (!restCols) {
+      const options = [...root.querySelectorAll('[data-filter="descuento"] option')].filter(o => o.value), top = Math.max(0, ...options.map(o => Number(o.value)));
+      let best = 0;
+      for (const card of cards) {
+        if (best >= top) break;
+        if (card.dataset.formatDiscounts || offersIndex.has(card.dataset.bookId)) for (const o of matchingOffers(card, {})) if (o.pct > best) best = o.pct;
+      }
+      for (const o of options) o.disabled = !readingOffers.pending && Number(o.value) > best;
+    }
     // «Mejor valorados» ordena por la nota de Amazon de los últimos 30 días (compareRatings): sin ninguna, no se ofrece.
     const valid = {offers: validOffer, ratings: r => validRating(r) && r.fuente === 'amazon' && fresh(r, 720), sales_ranks: validRank};
     for (const o of root.querySelectorAll('[data-sort-market]')) { const k = o.dataset.sortMarket; o.disabled = !market[k]?.some(valid[k]); o.hidden = o.disabled; }

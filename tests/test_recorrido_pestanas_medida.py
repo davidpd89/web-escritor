@@ -39,3 +39,11 @@ def test_con_el_pc_cargado_se_repite_y_no_cuenta_como_bug():
     assert re.search(r'm\.tardo > PESTANA_LENTA_MS && m\.carga > CARGA_NO_FIABLE\) \{ await m\.ctx2\.close\(\); m = await primerToque', bucle)
     aviso = bucle.index('AVISO no fiable pestana-lenta-')
     assert aviso < bucle.index("bug(`pestana-lenta-${v}`"), 'con el PC cargado se anota y no se llama a bug()'
+
+
+def test_una_recarga_a_mitad_no_rompe_el_recorrido():
+    """29/12 y antes: «Cannot destructure property 't0'» cortaba el iPhone entero al recargarse la página."""
+    cuerpo = _primer_toque()
+    assert 'window.__pestana || null' in cuerpo and 'recargada: !medida' in cuerpo
+    aviso = RECORRIDO.index('AVISO sin medida pestana-')
+    assert aviso < RECORRIDO.index('bug(`pestana-primer-toque-${v}`'), 'la vista se comprueba también sin medida'
