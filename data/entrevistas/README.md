@@ -1,6 +1,6 @@
 # Entrevistas («La voz del libro»)
 
-Un fichero `<slug>.json` por persona; `ejemplo.json` enseña todos los campos. El recorrido y las preguntas: `docs/entrevistas-proceso.md`.
+Un fichero `<slug>.json` por persona; `ejemplo.json` enseña todos los campos. El recorrido: `docs/entrevistas-proceso.md`. Las preguntas: `scripts/entrevista_cuestionario.py`.
 
 Obligatorios: `slug` (igual que el fichero), `nombre`, `oficio` (Escritura, Traducción, Ilustración o Narración), `profesion`, `libro`, `frase` (15 palabras como máximo), `foto`, `fecha` (AAAA-MM-DD).
 

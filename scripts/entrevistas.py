@@ -99,6 +99,8 @@ def load(root: Path) -> list[dict]:
             raise InterviewError(f'{path.name}: faltan {", ".join(missing)}')
         if item['slug'] != path.stem or not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', item['slug']):
             raise InterviewError(f'{path.name}: el slug debe ser el nombre del fichero, en minúsculas y con guiones')
+        if item['slug'] in ('guia', 'cuestionario'):
+            raise InterviewError(f'{path.name}: esa dirección ya es una página de la sección (entrevista_paginas.py)')
         if item['oficio'] not in OFICIOS:
             raise InterviewError(f'{path.name}: oficio debe ser uno de {", ".join(OFICIOS)}')
         if len(item['frase'].split()) > MAX_FRASE:
@@ -110,7 +112,8 @@ def load(root: Path) -> list[dict]:
         for enlace in [item.get('libro_enlace', '')] + [x.get('enlace', '') for x in item.get('estanteria', [])]:
             if re.search(r'amazon\.|amzn\.', enlace) and 'tag=davidporto-21' not in enlace:
                 raise InterviewError(f'{path.name}: enlace de Amazon sin la etiqueta de afiliado')
-        for img in [item['foto'], item.get('libro_portada'), item.get('compartir')] + [q.get('imagen') for q in item.get('preguntas', [])]:
+        tarjeta = item.get('compartir') if item.get('aprobada') is True else None      # se crea justo antes de aprobar
+        for img in [item['foto'], item.get('libro_portada'), tarjeta] + [q.get('imagen') for q in item.get('preguntas', [])]:
             if img and not (img.startswith('/assets/entrevistas/') and (root / img[1:]).is_file()):
                 raise InterviewError(f'{path.name}: no existe la imagen {img}')
         if len(item.get('propias', [])) > 5:
@@ -209,7 +212,8 @@ def _invitacion(vacio):
             '<p>Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
             'para que más personas puedan encontrarte y conocer tu trabajo.</p>'
             '<a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a>'
-            '<p class="solapa-nota">Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p></div></section>')
+            '<p class="solapa-nota">Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas. '
+            f'<a href="{BASE}guia/">Qué hago con tu libro</a>.</p></div></section>')
 
 
 def _destacada(i):

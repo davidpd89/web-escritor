@@ -33,6 +33,14 @@ class Entrevistas(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(entrevistas.load(self.raiz(tmp, aprobada=False)), [])
 
+    def test_recien_dada_de_alta_no_rompe_la_web(self):
+        tarjeta = '/assets/entrevistas/ana-prueba-compartir.jpg'        # aún sin crear
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(entrevistas.load(self.raiz(tmp, aprobada=False, compartir=tarjeta)), [])
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(entrevistas.InterviewError):
+                entrevistas.load(self.raiz(tmp, compartir=tarjeta))
+
     def test_frase_larga_se_rechaza(self):
         with tempfile.TemporaryDirectory() as tmp:
             with self.assertRaises(entrevistas.InterviewError):
