@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T22:16:19Z",
+  "generated_at": "2026-12-31T04:16:37Z",
   "networks": [
     {
       "id": "bluesky",
       "profile_url": "https://bsky.app/profile/davidportoescritor.bsky.social",
-      "followers": 6036,
-      "observed_at": "2026-12-30T22:16:19Z",
-      "valid_until": "2027-01-01T22:16:19Z",
+      "followers": 6040,
+      "observed_at": "2026-12-31T04:16:37Z",
+      "valid_until": "2027-01-02T04:16:37Z",
       "source": "bluesky-public-appview",
       "status": "ok"
     },
     {
       "id": "mastodon",
       "profile_url": "https://mastodon.social/@davidportodiaz",
-      "followers": 1925,
-      "observed_at": "2026-12-30T22:16:19Z",
-      "valid_until": "2027-01-01T22:16:19Z",
+      "followers": 1930,
+      "observed_at": "2026-12-31T04:16:37Z",
+      "valid_until": "2027-01-02T04:16:37Z",
       "source": "mastodon-public-search",
       "status": "ok"
     },
@@ -32,27 +32,27 @@
     {
       "id": "instagram",
       "profile_url": "https://www.instagram.com/davidportodiaz/",
-      "followers": 3497,
-      "observed_at": "2026-12-30T22:16:19Z",
-      "valid_until": "2027-01-01T22:16:19Z",
+      "followers": 3500,
+      "observed_at": "2026-12-31T04:16:37Z",
+      "valid_until": "2027-01-02T04:16:37Z",
       "source": "instagram-public-profile",
       "status": "ok"
     },
     {
       "id": "tiktok",
       "profile_url": "https://www.tiktok.com/@davidportoescritor",
-      "followers": 3024,
-      "observed_at": "2026-12-30T22:16:19Z",
-      "valid_until": "2027-01-01T22:16:19Z",
-      "source": "tiktok-public-profile",
-      "status": "ok"
+      "followers": null,
+      "observed_at": null,
+      "valid_until": null,
+      "source": null,
+      "status": "pending"
     },
     {
       "id": "pinterest",
       "profile_url": "https://www.pinterest.com/davidportodiaz/",
       "followers": 9,
-      "observed_at": "2026-12-30T22:16:19Z",
-      "valid_until": "2027-01-01T22:16:19Z",
+      "observed_at": "2026-12-31T04:16:37Z",
+      "valid_until": "2027-01-02T04:16:37Z",
       "source": "pinterest-public-profile",
       "status": "ok"
     },
@@ -76,9 +76,9 @@
     }
   ],
   "totals": {
-    "follower_relationships": 14491,
-    "valid_until": "2027-01-01T22:16:19Z",
-    "coverage": 5,
+    "follower_relationships": 11479,
+    "valid_until": "2027-01-02T04:16:37Z",
+    "coverage": 4,
     "eligible": 8,
     "label": "Seguidores sumados en redes con datos vigentes (no personas únicas)"
   }
