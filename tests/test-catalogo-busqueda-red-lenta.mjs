@@ -66,4 +66,7 @@ test('las tarjetas de una búsqueda no esperan a que acaben los textos para unir
 test('la guía no se ofrece mientras una lista busca o carga', () => {
   const guia = readFileSync(new URL('../assets/guia-web.js', import.meta.url), 'utf8');
   assert.match(guia, /const enUso = .*aria-busy="true".*data-catalogue-painting/);
+  // Ni el aviso ni la guía automática de la primera visita salen con una búsqueda o un filtro puestos.
+  assert.match(guia, /const puedeOfrecer = \(\) => !yaBusca\(\)/);
+  assert.match(guia, /if \(noOfrecer\(\) \|\| yaBusca\(\)\) return;/);
 });

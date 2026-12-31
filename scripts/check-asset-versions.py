@@ -191,7 +191,7 @@ TRACKED_ASSETS = {
     "manecillas-book.js": "1",
     "v1-editorial-interior-v4.js": "19",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
-    "guia-web.js": "14",
+    "guia-web.js": "15",
     "guia-web.css": "3",
     "vendor/driver/driver.js.iife.js": "1",
     "vendor/driver/driver.css": "1",

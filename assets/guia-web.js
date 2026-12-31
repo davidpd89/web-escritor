@@ -412,13 +412,16 @@
   }
 
   // Se comprueba antes y después de esperar el CSS: en ese rato pueden abrir la guía o cambiar la pantalla.
-  const puedeOfrecer = () => !aviso && !activa && !abriendo && !hayModal() && !noOfrecer() && pasosVisibles().length >= 2;
+  const puedeOfrecer = () => !yaBusca() && !aviso && !activa && !abriendo && !hayModal() && !noOfrecer() && pasosVisibles().length >= 2;
   // Nunca aparece mientras se usa la página: salía bajo el cursor entre pointerdown y pointerup y el clic de una
   // casilla de filtros acababa en <body> (la casilla no se marcaba, 20/12). Espera a 2,5 s sin tocar ni desplazar.
   let ultimoUso = 0;
   'pointerdown pointerup keydown wheel touchstart scroll'.split(' ').forEach((t) => addEventListener(t, () => { ultimoUso = Date.now(); }, { capture: true, passive: true }));
   // Tampoco mientras una lista busca o carga: tapaba los resultados que se estaban esperando (31/12).
   const enUso = () => Date.now() - ultimoUso < 2500 || !!document.querySelector('main [aria-busy="true"], main [data-catalogue-painting]');
+  // Quien ya busca o filtra sabe usar la página: la guía le taparía lo que ha pedido. Le queda el botón «?».
+  const yaBusca = () => location.hash.includes('=') || !!document.querySelector('main [data-facet]:checked')
+    || [...document.querySelectorAll('main input[type="search"]')].some((i) => i.value.trim());
   let ofreciendo = false;
   async function ofrecer() {
     if (ofreciendo || !puedeOfrecer()) return;
@@ -552,12 +555,17 @@
       return;
     }
     // El botón no estorba: se pone en cuanto la página está cargada.
-    if (leer().todo !== 'no') setTimeout(() => { void ponerBoton(); }, 1500);
+    // Con la lista aún cargando no hay pasos que enseñar: se vuelve a intentar, o el botón no salía nunca.
+    const intentarBoton = async (quedan) => {
+      await ponerBoton();
+      if (!boton && quedan && zona.id !== 'general') setTimeout(() => { void intentarBoton(quedan - 1); }, 3000);
+    };
+    if (leer().todo !== 'no') setTimeout(() => { void intentarBoton(8); }, 1500);
     if (noOfrecer()) return;
     // Primero el contenido y los avisos propios de la página; la guía, después y sin estorbar. Sin tope de
     // espera: si el banner de analítica sigue abierto, se ofrece en cuanto se cierre.
     const probar = () => {
-      if (noOfrecer()) return;
+      if (noOfrecer() || yaBusca()) return;
       if (hayOtroAviso() || enUso()) {
         setTimeout(probar, 2000);
         return;
