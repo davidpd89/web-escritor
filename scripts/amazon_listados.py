@@ -693,7 +693,9 @@ def _leer(path, default):
 def _escribir(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix('.tmp')
-    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8')
+    # Sin sangrado: con él, json no usa su codificador en C. 31/12/2026: guardar una página de listado gastaba 13 s de
+    # procesador en los dos ficheros grandes (44 y 13 MB); así, 3 s.
+    tmp.write_text(json.dumps(data, ensure_ascii=False, sort_keys=True) + '\n', encoding='utf-8')
     tmp.replace(path)
 
 
