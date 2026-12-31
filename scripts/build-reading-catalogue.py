@@ -6994,9 +6994,10 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         context+='<p>Géneros y temas presentes en sus libros:</p>'+tags(list(topics.values()))
     if publishers:
         context+='<p>Editoriales: '+', '.join(publisher_link(b) for b in publishers.values())+'.</p>'
-    ranked=similar_authors(a,data,books,all_authors,limit=8) if all_authors else []
-    related=ranked[:6]
-    related_pool={o['nombre']:o for o in (ranked if own else [])}
+    related=similar_authors(a,data,books,all_authors) if all_authors else []
+    # Los parecidos de su texto se eligieron entre los de aquel día: vale cualquiera que siga teniendo ficha. Exigir que
+    # siguieran entre los 8 primeros de hoy borraba 29 de 63 al cambiar el catálogo (31/12).
+    con_ficha=una_vez('autores-por-nombre',(all_authors,),lambda:{o['nombre']:o for o in all_authors}) if own else {}
     context+=amazon_author_line(a,selected)
     today=(anchor or '')[:10]
     # Próximo = su primer día posible cae después de hoy: una fecha parcial del mes en curso sigue en la lista.
@@ -7031,7 +7032,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     faq=(author_saga_faq(data,selected,own) if person_like and first else [])+faq
     parts={}
     if own:
-        parts=author_text_parts(a,own,selected,related_pool,filas,start_shown=bool(author_start_card(own,selected,anchor)),portadas={n:libro_de_autor(n,books) for n in related_pool})
+        parts=author_text_parts(a,own,selected,con_ficha,filas,start_shown=bool(author_start_card(own,selected,anchor)),portadas={n:libro_de_autor(n,books) for n in (x.get('nombre') for x in own.get('parecidos') or []) if n in con_ficha})
         # Las del catálogo que el texto propio ya responde (nacimiento, géneros) ceden su sitio a las suyas.
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     if first and related and 'parecidos' not in parts:
