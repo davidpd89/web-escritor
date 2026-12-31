@@ -17,6 +17,7 @@
   var refine = root.querySelector('[data-catalogue-refine]');
   var toggle = root.querySelector('[data-catalogue-refine-toggle]');
   var toggleCount = root.querySelector('[data-catalogue-refine-count]');
+  var applyButton = root.querySelector('[data-catalogue-apply]');
   var PAGE = 24;
   var limit = PAGE;
   var leida = '';
@@ -93,13 +94,14 @@
         input.disabled = n === 0 && !input.checked;
       });
     });
-    if (toggleCount) toggleCount.textContent = chosenTotal ? '(' + chosenTotal + ')' : '';
+    if (toggleCount) toggleCount.textContent = chosenTotal ? '· ' + chosenTotal + (chosenTotal === 1 ? ' activo' : ' activos') : '';
     if (count) {
       var total = shown === 1 ? '1 resultado' : shown + ' resultados';
       // Tras «Mostrar más» el total no cambia: el estado anuncia cuántas se ven ya.
       if (limit > PAGE && shown > PAGE) total += shownNow >= shown ? ' · se muestran todos' : ' · se muestran ' + shownNow;
       count.textContent = total;
     }
+    if (applyButton) applyButton.textContent = 'Ver ' + shown + (shown === 1 ? ' ciudad' : ' ciudades');
     if (empty) empty.hidden = shown !== 0;
     var dirty = Boolean(query) || KEYS.some(function (key) { return state[key].length; });
     if (reset) reset.disabled = !dirty;
@@ -167,28 +169,92 @@
     target.focus();
   }
   if (more) more.addEventListener('click', showMore);
-  form.addEventListener('submit', function (event) { event.preventDefault(); filtered(); closePanel(); });
+  form.addEventListener('submit', function (event) { event.preventDefault(); filtered(); if (isOpen()) { closePanel(); showResults(); } });
   form.addEventListener('reset', function (event) {
     window.setTimeout(function () {
       if (search && !form.contains(search)) search.value = '';
       filtered(event);
+      // Con la hoja del móvil abierta, el buscador queda detrás: el foco se queda dentro, en «Ver N ciudades».
+      if (isOpen()) { if (applyButton) applyButton.focus(); return; }
       var active = document.activeElement;
       if (search && (!active || active === document.body || active === reset)) search.focus();
     }, 0);
   });
 
-  // Panel común: plegar y desplegar en escritorio, hoja de filtros en el móvil.
+  // Panel común: plegar y desplegar en escritorio; en el móvil, la misma hoja modal que el resto de listados.
+  var mobile = window.matchMedia('(max-width:900px)');
+  var smooth = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+  function isOpen() { return Boolean(refine && refine.localName === 'dialog' && refine.open); }
   function openPanel() {
-    if (!refine) return;
-    refine.setAttribute('open', '');
+    if (!refine || refine.localName !== 'dialog' || refine.open) return;
     refine.setAttribute('data-open', '');
+    refine.showModal();
     if (toggle) toggle.setAttribute('aria-expanded', 'true');
+    document.documentElement.setAttribute('data-filtros-abiertos', '');
   }
-  function closePanel() {
-    if (!refine) return;
-    refine.removeAttribute('open');
+  function closePanel() { if (isOpen()) refine.close(); }
+  function panelClosed() {
     refine.removeAttribute('data-open');
     if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    document.documentElement.removeAttribute('data-filtros-abiertos');
+  }
+  function showResults() {
+    var head = root.querySelector('.catalogue-results-head') || grid;
+    window.setTimeout(function () { if (head) head.scrollIntoView({ block: 'start', behavior: smooth }); }, 60);
+  }
+  function fitPanel() {
+    if (!refine) return;
+    closePanel();
+    var tag = mobile.matches ? 'dialog' : 'div';
+    if (refine.localName !== tag) {
+      var next = document.createElement(tag);
+      Array.prototype.forEach.call(refine.attributes, function (attr) {
+        if (attr.name !== 'open' && attr.name !== 'data-open') next.setAttribute(attr.name, attr.value);
+      });
+      while (refine.firstChild) next.appendChild(refine.firstChild);
+      refine.replaceWith(next);
+      refine = next;
+      if (tag === 'dialog') {
+        refine.addEventListener('close', panelClosed);
+        // Tocar el fondo oscurecido, por encima de la hoja, la cierra.
+        refine.addEventListener('click', function (event) {
+          if (event.target === refine && event.clientY < refine.getBoundingClientRect().top) closePanel();
+        });
+      }
+    }
+    // En el móvil los grupos salen plegados, salvo los que ya tienen algo elegido.
+    groups.forEach(function (group) { group.open = !mobile.matches || Boolean(group.querySelector('input:checked')); });
+  }
+  function openSort() {
+    var sheet = document.createElement('dialog');
+    var head = document.createElement('div');
+    var title = document.createElement('h2');
+    var done = document.createElement('button');
+    var select = sort.cloneNode(true);
+    sheet.className = 'catalogue-sort-sheet';
+    sheet.setAttribute('aria-label', 'Ordenar');
+    head.className = 'catalogue-sort-sheet__head';
+    title.textContent = 'Ordenar';
+    done.type = 'button';
+    done.textContent = '×';
+    done.setAttribute('aria-label', 'Cerrar');
+    ['id', 'name', 'form', 'data-atlas-sort', 'data-filter'].forEach(function (name) { select.removeAttribute(name); });
+    select.setAttribute('aria-label', 'Ordenar por');
+    select.value = sort.value;
+    select.addEventListener('change', function () {
+      sheet.close();
+      sort.value = select.value;
+      sort.dispatchEvent(new Event('change', { bubbles: true }));
+      showResults();
+    });
+    done.addEventListener('click', function () { sheet.close(); });
+    sheet.addEventListener('close', function () { sheet.remove(); });
+    head.appendChild(title);
+    head.appendChild(done);
+    sheet.appendChild(head);
+    sheet.appendChild(select);
+    layout.appendChild(sheet);
+    sheet.showModal();
   }
   root.addEventListener('click', function (event) {
     var el = event.target.closest('button');
@@ -202,17 +268,13 @@
       var group = key && form.querySelector('[data-facet-group="' + key + '"]');
       if (group) { group.open = true; var s = group.querySelector('summary'); if (s) s.focus(); }
     } else if (el.hasAttribute('data-catalogue-refine-toggle')) {
-      if (refine && refine.hasAttribute('open')) closePanel(); else openPanel();
+      if (isOpen()) closePanel(); else openPanel();
     } else if (el.hasAttribute('data-catalogue-apply')) {
       closePanel();
-      if (toggle) toggle.focus();
-    } else if (el.hasAttribute('data-catalogue-mobile-sort') && sort) {
-      sort.scrollIntoView({ block: 'center' });
-      sort.focus();
+      showResults();
+    } else if (el.hasAttribute('data-catalogue-mobile-sort') && sort && layout) {
+      openSort();
     }
-  });
-  document.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && refine && refine.hasAttribute('open')) { closePanel(); if (toggle) toggle.focus(); }
   });
 
   if (fieldset) fieldset.disabled = false;
@@ -222,4 +284,6 @@
   readUrl();
   order();
   apply();
+  fitPanel();
+  mobile.addEventListener('change', fitPanel);
 })();

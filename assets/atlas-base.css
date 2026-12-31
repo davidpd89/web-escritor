@@ -270,5 +270,10 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   html.v1[data-guia-aviso] body .catalogue-layout{padding-bottom:4rem;}
   html.v1[data-guia-aviso="catalogo"] body .dp-guia-aviso{position:fixed;bottom:calc(5rem + env(safe-area-inset-bottom));}
 }
+/* Botón flotante del móvil (31/12): como en los demás listados; sin esto, con un filtro puesto partía «Ordena-r». */
+@media(max-width:700px){
+  html.v1 .catalogue-mobile-tools{left:.5rem;right:.5rem;transform:none;width:fit-content;max-width:calc(100vw - 1rem);margin-inline:auto;justify-content:center;box-sizing:border-box;background:var(--catalogue-deep);box-shadow:0 10px 30px color-mix(in srgb,var(--color-accent) 33.3%,transparent);}
+  html.v1 .reading-catalogue .catalogue-mobile-tools button,html.v1 .reading-catalogue .catalogue-mobile-tools .catalogue-refine-toggle{flex:1 1 auto;min-width:0;gap:.35rem;word-break:keep-all;overflow-wrap:normal;padding-inline:clamp(.6rem,2.5vw,1.15rem);}
+}
 /* Atlas (26/12): la hoja de filtros del móvil por encima de las tarjetas del índice. */
 @media(max-width:900px){html.v1 .atlas-catalogue .catalogue-refine[open]{z-index:calc(var(--z-sticky,100) + 2);background:#fff;overflow-y:auto}}
