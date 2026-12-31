@@ -330,7 +330,9 @@ class BuilderTest(unittest.TestCase):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)
         text['fecha_revision'] = '2026-11-23'
         a = {'nombre': 'Ana Pérez', 'slug': 'ana-perez'}
-        book = {'id': 'isbn-9788400000001', 'titulo': 'La niebla (Edición especial)', 'slug': 'la-niebla'}
+        book = {'id': 'isbn-9788400000001', 'titulo': 'La niebla (Edición especial)', 'slug': 'la-niebla',
+                'edicion': 'Tapa blanda', 'autores': ['Ana Pérez'], 'portada_ancho': 400, 'portada_alto': 600,
+                'portada_local': '/assets/reading-covers/isbn-9788400000001.webp'}
         parts = builder.author_text_parts(a, text, [book], {'Luis Gómez': {'nombre': 'Luis Gómez', 'slug': 'luis-gomez'}})
         before = ''.join(parts[k][2] for k in ('empezar', 'obras', 'sagas'))
         after = parts['biografia'][2] + parts['parecidos'][2]

@@ -53,21 +53,17 @@ try {
   page.on("response", (r) => { if (r.status() >= 400) red.push({ url: r.url(), estado: r.status() }); });
 
   const extrae = () => {
-    const secciones = [...document.querySelectorAll("section.catalogue-author-text")].filter((s) => s.querySelector("#sagas"));
+    // Cada saga es un carrusel con portadas dentro de #sagas (31/12); los tomos sin ficha enlazan a Amazon.
     const out = [];
-    for (const s of secciones) {
-      for (const h of s.querySelectorAll("h3")) {
-        const ol = h.nextElementSibling;
-        if (!ol || ol.tagName !== "OL") continue;
-        out.push({
-          nombre: h.textContent.trim(),
-          items: [...ol.querySelectorAll("li")].map((li) => {
-            const a = li.querySelector("a");
-            const href = a ? new URL(a.href).pathname : "";
-            return { texto: li.textContent.replace(/\s+/g, " ").trim(), interno: href.startsWith("/recomendaciones/libros/") ? href : "" };
-          }),
-        });
-      }
+    for (const s of document.querySelectorAll("#sagas [data-related-carousel]")) {
+      out.push({
+        nombre: s.querySelector("h2").textContent.replace(/^Saga\s+/, "").trim(),
+        items: [...s.querySelectorAll("li")].map((li) => {
+          const a = li.querySelector("a:not(.catalogue-related__cover)");
+          const href = a ? new URL(a.href).pathname : "";
+          return { texto: (a || li).textContent.replace(/\s+/g, " ").trim(), interno: href.startsWith("/recomendaciones/libros/") ? href : "" };
+        }),
+      });
     }
     return out;
   };
@@ -78,7 +74,7 @@ try {
     const urlAutor = `/recomendaciones/autores/${slug}/`;
     const r = await page.goto(base + urlAutor, { waitUntil: "domcontentloaded" }).catch(() => null);
     if (!r || r.status() >= 400) { anota("autor-sin-pagina", { slug, estado: r?.status() ?? 0 }); continue; }
-    const pintadas = (await page.evaluate(extrae)).find((s) => s.nombre === saga.nombre);
+    const pintadas = (await page.evaluate(extrae)).find((s) => s.nombre === saga.nombre.replace(/^Saga\s+/, "").trim());
     if (!pintadas) { anota("saga-no-pintada", { slug, saga: saga.nombre }); continue; }
     if (pintadas.items.length !== saga.libros.length) anota("saga-longitud", { slug, saga: saga.nombre, datos: saga.libros.length, pagina: pintadas.items.length });
     pintadas.items.forEach((it, i) => {

@@ -8,6 +8,7 @@ Datos sintéticos: ningún libro ni autor real.
 import datetime as dt
 import importlib.util
 import inspect
+import re
 import sys
 import unittest
 from pathlib import Path
@@ -76,6 +77,58 @@ class FichaAutorComoCatalogoTest(unittest.TestCase):
         # Primero «Próximas ediciones» y después los publicados, como en la página.
         self.assertEqual(facts.book_links, [builder.url(b) for b in [self.books[3], *builder.catalogue_order(self.books[:3])]])
         self.assertEqual(facts.dates, sorted(facts.dates, reverse=True))
+
+
+TEXTO = {'slug': 'autora-sur', 'intro': 'Novelista de prueba.', 'biografia': 'Nació junto al mar.', 'fuentes': [{'url': 'https://ejemplo.invalid/', 'titulo': 'Ficha'}],
+         'por_donde_empezar': [{'titulo': 'Libro 1', 'motivo': 'Es la entrada natural.'}, {'titulo': 'Libro perdido', 'motivo': 'Para seguir.'}],
+         'obras': [{'titulo': 'Libro 1', 'anio': 2024}, {'titulo': 'Libro 2', 'anio': 2025}],
+         'sagas': [{'nombre': 'La costa', 'libros': ['Libro 1', 'Libro 2', 'Libro perdido']}],
+         'parecidos': [{'nombre': 'Autor Norte', 'motivo': 'Comparte el tono.'}],
+         'faq': [{'pregunta': '¿En qué orden se leen los libros de Autora Sur?', 'respuesta': 'Se pueden leer sueltos.'}]}
+
+
+class FichaAutorSinListasPlanasTest(unittest.TestCase):
+    """David, 31/12: «diseño plano de Word» y «preguntas duplicadas». Sagas, por dónde empezar y parecidos llevan
+    portada, y cada pregunta sale una vez."""
+    def setUp(self):
+        self.template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
+        self.data = {'categorias': [], 'libros': [], 'libro_categorias': []}
+        builder.index_categories(self.data)
+        otro = {**AUTORA, 'slug': 'autor-norte', 'nombre': 'Autor Norte'}
+        self.autores = [AUTORA, otro]
+        self.books = [libro(1, '2024-03-01'), libro(2, '2025-06-01'), {**libro(3, '2025-01-01'), 'autores': ['Autor Norte']}]
+        for patch in (mock.patch.dict(builder.AUTHOR_TEXTS, {'autora-sur': TEXTO}, clear=True),
+                      mock.patch.object(builder, 'similar_authors', lambda *a, **k: []),
+                      mock.patch.object(builder, 'image', lambda b, *a, **k: f'<img data-portada="{b["titulo"]}">')):
+            patch.start()
+            self.addCleanup(patch.stop)
+        self.page = builder.render_author(AUTORA, self.data, self.books, self.template, self.autores, '2026-12-23')
+
+    def trozo(self, desde, hasta):
+        return self.page[self.page.index(desde):].split(hasta, 1)[0]
+
+    def test_empezar_y_parecidos_con_portada_y_motivo(self):
+        for ancla, cierre, n in (('id="empezar"', '</ol>', 2), ('id="parecidos"', '</ul>', 1)):
+            bloque = self.trozo(ancla, cierre)
+            self.assertEqual((bloque.count('<li>'), bloque.count('data-portada='), bloque.count('<p>')), (n, n, n), bloque)
+        # No está entre los del cálculo de hoy (similar_authors, vacío aquí) y sale igual: tiene ficha.
+        self.assertIn('data-portada="Libro 3"', self.trozo('id="parecidos"', '</ul>'))
+
+    def test_cada_saga_es_una_fila_de_portadas_con_lo_que_falta(self):
+        bloque = self.trozo('<div id="sagas">', 'id="parecidos"')
+        self.assertIn('data-related-carousel', bloque)
+        for titulo in TEXTO['sagas'][0]['libros']:
+            self.assertIn(f'data-portada="{titulo}"', bloque)
+
+    def test_cada_pregunta_una_vez_y_el_orden_dentro_de_la_suya(self):
+        preguntas = re.findall(r'<summary[^>]*>(¿.*?)</summary>', self.page)
+        self.assertEqual(len(preguntas), len(set(preguntas)))
+        self.assertEqual(sum('orden' in q for q in preguntas), 1, preguntas)
+        self.assertEqual(self.page.count('id="obras"'), 1)
+        self.assertLess(self.page.index('id="author-faq"'), self.page.index('id="obras"'))
+
+    def test_la_biografia_va_arriba_y_aparte(self):
+        self.assertLess(self.page.index('bk-biografia'), self.page.index('id="empezar"'))
 
 
 class ClavesDeTituloTest(unittest.TestCase):
