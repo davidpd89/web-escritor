@@ -125,7 +125,8 @@ def eventos(texto: str, convert_charrefs: bool = True, directorio: Path | None =
     fd, tmp = tempfile.mkstemp(dir=ruta.parent, suffix='.tmp')
     try:
         with os.fdopen(fd, 'wb') as fh:
-            fh.write(zlib.compress(marshal.dumps(evs), 6))
+            # 31/12: nivel 1 (4 ms por ficha frente a 11 con el 6, y 19 KB frente a 16; leer cuesta lo mismo).
+            fh.write(zlib.compress(marshal.dumps(evs), 1))
         os.replace(tmp, ruta)
     except OSError:
         try:

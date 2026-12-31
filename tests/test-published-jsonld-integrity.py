@@ -1,5 +1,7 @@
 import json
+import os
 import unittest
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
@@ -178,37 +180,68 @@ class Reglas(unittest.TestCase):
                          {'paridad-titulo', 'paridad-precio'})
 
 
+def _problema_bloque(url, number, block):
+    """(problema o None, Book con traductor/ilustrador) de un bloque JSON-LD."""
+    try:
+        value = json.loads(block)
+    except ValueError as exc:
+        return f'{url}: bloque {number} con JSON inválido: {exc}', []
+    if not isinstance(value, (dict, list)):
+        return f'{url}: JSON-LD raíz inválida', []
+    objects = list(nodes(value))
+    if not objects:
+        return f'{url}: JSON-LD vacío', []
+    contexts = [x.get('@context') for x in objects if '@context' in x]
+    if not any(isinstance(c, str) and c.rstrip('/') in ('https://schema.org', 'http://schema.org') for c in contexts):
+        return f'{url}: bloque {number} sin contexto Schema.org', []
+    return None, [node for node in objects
+                  if node.get('@type') == 'Book' and any(p in node for p in PERSONAS_CON_FUENTE.values())]
+
+
+def analizar_pagina(url):
+    """(url, ruta, fallos de jsonld_reglas, [(nº de bloque, problema, Book con personas)]) o None si no hay página.
+
+    Sin catálogo: los Book con traductor o ilustrador vuelven al proceso principal, que es el único que lo carga."""
+    path = urlsplit(url).path
+    file = ROOT / (path.lstrip('/') + 'index.html' if path.endswith('/') else path.lstrip('/'))
+    if not file.is_file():
+        return None
+    html = file.read_text(encoding='utf-8')
+    parser = Scripts()
+    parser.feed(html)
+    # Vocabulario schema.org, mínimos de Google, duplicados y paridad del Book con el HTML visible.
+    de_pagina = (jsonld_reglas.errores_pagina(parser.blocks)
+                 + jsonld_reglas.paridad(html, jsonld_reglas.libros(parser.blocks, url)))
+    return url, path, de_pagina, [(n, *_problema_bloque(url, n, b)) for n, b in enumerate(parser.blocks, 1)]
+
+
+def repartir(funcion, urls):
+    """`funcion` sobre cada url, en orden, sin las None. 31/12: en serie, las ~71.000 páginas tardaban 470 s en un
+    runner normal y no acabaron en 900 s en uno lento (runs 52918780983 y 52919836930): en Actions, un proceso por núcleo."""
+    procesos = (os.cpu_count() or 1) if os.environ.get('GITHUB_ACTIONS') == 'true' else 1
+    if procesos == 1:
+        return [r for r in map(funcion, urls) if r]
+    with ProcessPoolExecutor(max_workers=procesos) as pool:
+        return [r for r in pool.map(funcion, urls, chunksize=64) if r]
+
+
 class TestJsonLd(unittest.TestCase):
     def test_jsonld_on_published_pages(self):
         urls = sitemap_urls.locs(ROOT)
         checked = 0
         fallos: dict[str, list[str]] = {}
         de_libros: dict[str, str] = {}  # 27/12: sin nombrar libros, un dato mal puesto tumbó la carga entera (5.256 altas)
-        for url in urls:
-            path = urlsplit(url).path
-            file = ROOT / (path.lstrip('/') + 'index.html' if path.endswith('/') else path.lstrip('/'))
-            if not file.is_file():
-                continue
-            html = file.read_text(encoding='utf-8')
-            parser = Scripts()
-            parser.feed(html)
-            # Vocabulario schema.org, mínimos de Google, duplicados y paridad del Book con el HTML visible.
-            for codigo, detalle in (jsonld_reglas.errores_pagina(parser.blocks)
-                                    + jsonld_reglas.paridad(html, jsonld_reglas.libros(parser.blocks, url))):
+        for url, path, de_pagina, bloques in repartir(analizar_pagina, urls):
+            for codigo, detalle in de_pagina:
                 fallos.setdefault(codigo, []).append(f'{path} {detalle}')
                 if path.startswith('/recomendaciones/libros/') and (libro := libro_de(path)):
                     de_libros.setdefault(libro['id'], f'JSON-LD {codigo}: {detalle}')
-            for number, block in enumerate(parser.blocks, 1):
+            for number, problema, con_personas in bloques:
                 with self.subTest(url=url, block=number):
-                    value = json.loads(block)
-                    self.assertIsInstance(value, (dict, list), f'{url}: JSON-LD raíz inválida')
-                    objects = list(nodes(value))
-                    self.assertTrue(objects, f'{url}: JSON-LD vacío')
-                    contexts = [x.get('@context') for x in objects if '@context' in x]
-                    self.assertTrue(any(isinstance(c, str) and c.rstrip('/') in ('https://schema.org', 'http://schema.org') for c in contexts), f'{url}: bloque {number} sin contexto Schema.org')
-                    for node in objects:
-                        if node.get('@type') == 'Book' and any(p in node for p in PERSONAS_CON_FUENTE.values()):
-                            self.assertEqual(personas_incumplen(node, libro_de(path)), [], f'{url}: translator/illustrator')
+                    if problema:
+                        self.fail(problema)
+                    for node in con_personas:
+                        self.assertEqual(personas_incumplen(node, libro_de(path)), [], f'{url}: translator/illustrator')
                     checked += 1
         self.assertGreater(checked, 0, 'Ningún JSON-LD publicado fue analizado')
         resumen = '\n'.join(f'{c}: {len(v)} (p. ej. {"; ".join(v[:3])})' for c, v in sorted(fallos.items(), key=lambda kv: -len(kv[1])))
