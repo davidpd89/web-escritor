@@ -271,7 +271,9 @@ def paridad(html: str, libros: list[dict]) -> list[tuple[str, str]]:
     out = []
     if not libros:
         return out
-    texto = norm(visible(html))
+    # 31/12: una vez por página; se recalculaba por cada precio y fecha (dos tercios del contrato, que no acabó en 900 s).
+    pagina = visible(html)
+    texto = norm(pagina)
     titulo = norm(h1(html))
     b = libros[0]
     nombre = norm(b.get('name'))
@@ -288,9 +290,9 @@ def paridad(html: str, libros: list[dict]) -> list[tuple[str, str]]:
         for of in _lista(nd.get('offers')):
             if isinstance(of, dict) and of.get('price') not in (None, ''):
                 p = str(of['price']).replace('.', ',')
-                if p not in visible(html) and str(of['price']) not in visible(html):
+                if p not in pagina and str(of['price']) not in pagina:
                     out.append(('paridad-precio', f'{of["price"]} {of.get("priceCurrency", "")}'))
         fecha = str(nd.get('datePublished') or '')
-        if fecha[:4].isdigit() and fecha[:4] not in visible(html):
+        if fecha[:4].isdigit() and fecha[:4] not in pagina:
             out.append(('paridad-fecha', fecha))
     return out
