@@ -367,6 +367,18 @@ class BuilderTest(unittest.TestCase):
         self.assertIn(") if on]", source)
 
 
+class SoloConPaginaTest(unittest.TestCase):
+    """31/12: 2.234 textos de autores sin ningún libro con página, hechos y sin nadie que pudiera leerlos."""
+
+    def test_sin_ningun_libro_con_pagina_no_se_pide_el_texto(self):
+        def libro(i, autor, **extra):
+            return {'id': i, 'titulo': i, 'estado': 'publicado', 'autores': [autor], 'fecha_publicacion': '2026-01-01', **extra}
+        books = [libro('a', 'Visible'), libro('b', 'Visible', autopublicado=True), libro('c', 'Oculto', autopublicado=True), libro('d', 'Borrador', estado='borrador')]
+        authors = [{'nombre': n, 'slug': n.lower()} for n in ('Visible', 'Oculto', 'Borrador')]
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(builder, 'audit_ratings', return_value={}):
+            self.assertEqual([a['slug'] for a in rat.pending({'libros': books}, books, authors, {}, Path(d))], ['visible'])
+
+
 class IndicePrestadoTest(unittest.TestCase):
     """31/12: con el catálogo del carril de libros nadie activaba el índice y cada autor recorría los 50.000 libros."""
 

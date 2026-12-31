@@ -35,6 +35,7 @@ class LugaresTest(unittest.TestCase):
             self.assertEqual([b['id'] for b in rp.libros_pendientes([{**x, 'slug': x['id']} for x in libros], set(), {'a': 40})], ['a', 'b'])
             self.assertEqual([b['id'] for b in rp.libros_pendientes(libros, set())], ['b', 'a'])
             self.assertEqual([b['id'] for b in rp.libros_pendientes(libros, {'a2'})], ['b'])
+            self.assertEqual(rp.libros_pendientes([libro('z', 'Sin página', autopublicado=True)], set()), [])
 
     def test_solo_vale_lo_comprobado_con_su_fuente(self):
         malos = [lugar(certeza='media'), lugar(fuente='https://www.amazon.es/dp/1'), lugar(fuente='https://davidportodiaz.com/x'), lugar(fuente='https://es.wikipedia.org'),
