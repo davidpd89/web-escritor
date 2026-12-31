@@ -183,7 +183,7 @@ class Paginas(unittest.TestCase):
 
 class Borrador(unittest.TestCase):
     def test_se_pega_el_cuerpo_sin_el_titulo_del_documento(self):
-        html, _ = correo.montar(correo.preguntas(PERSONA), 'avance')
+        html, _ = correo.preguntas(PERSONA)[-2:]
         dentro = borrador.cuerpo(html)
         self.assertNotIn('<title', dentro)
         self.assertIn('max-width:600px', dentro)
