@@ -75,6 +75,18 @@ async function submenuVisible(page, key) {
   });
 }
 
+// El desplegable se abre y se cierra con una transición: con el equipo cargado, un plazo fijo la pillaba a medias.
+// Devuelve el estado en que queda; si en 2 s no llega al esperado, la prueba falla igual.
+async function submenuQueda(page, key, visible) {
+  const limite = Date.now() + 2000;
+  let ahora = await submenuVisible(page, key);
+  while (ahora !== visible && Date.now() < limite) {
+    await page.waitForTimeout(30);
+    ahora = await submenuVisible(page, key);
+  }
+  return ahora;
+}
+
 async function assertNavVisible(page, label, territories = TERRITORIES) {
   assert.equal(await page.locator('.masthead-nav__list a[data-territory]').count(), territories.length, `${label}: ${territories.length} territorios`);
   for (const [key, href] of territories) {
@@ -109,7 +121,7 @@ async function assertNavVisible(page, label, territories = TERRITORIES) {
     const key = await page.evaluate(() => document.activeElement?.getAttribute?.('data-territory') || '');
     if (key && !seen.includes(key)) {
       seen.push(key);
-      assert.equal(await submenuVisible(page, key), true, `focus ${key}: submenu visible`);
+      assert.equal(await submenuQueda(page, key, true), true, `focus ${key}: submenu visible`);
     }
   }
   assert.deepEqual(new Set(seen), new Set(allWithBeta.map(([key]) => key)), `1440: Tab alcanza los ${allWithBeta.length} territorios`);
@@ -118,10 +130,10 @@ async function assertNavVisible(page, label, territories = TERRITORIES) {
   for (const [key] of allWithBeta) {
     await page.locator(`[data-territory="${key}"]`).hover();
     await page.waitForTimeout(120);
-    assert.equal(await submenuVisible(page, key), true, `hover ${key}: submenu visible`);
+    assert.equal(await submenuQueda(page, key, true), true, `hover ${key}: submenu visible`);
     for (const [other] of allWithBeta) {
       if (other === key) continue;
-      assert.equal(await submenuVisible(page, other), false, `hover ${key}: submenu ${other} sigue oculto`);
+      assert.equal(await submenuQueda(page, other, false), false, `hover ${key}: submenu ${other} sigue oculto`);
     }
     if (key === 'reader') {
       const first = page.locator(`#masthead-submenu-${key} a`).first();
@@ -138,7 +150,7 @@ async function assertNavVisible(page, label, territories = TERRITORIES) {
   await trigger.click();
   await page.waitForTimeout(150);
   assert.equal(await trigger.getAttribute('aria-expanded'), 'true', 'trigger: abierto tras click');
-  assert.equal(await submenuVisible(page, 'reader'), true, 'trigger click: submenu visible');
+  assert.equal(await submenuQueda(page, 'reader', true), true, 'trigger click: submenu visible');
   await page.keyboard.press('Escape');
   assert.equal(await trigger.getAttribute('aria-expanded'), 'false', 'trigger: cerrado tras Escape');
   assert.ok(await trigger.evaluate(el => el === document.activeElement), 'Escape: foco vuelve al trigger');
@@ -157,7 +169,7 @@ for (const [width, height] of [[1024, 900]]) {
   await page.locator('.masthead-nav').scrollIntoViewIfNeeded();
   await page.locator('[data-territory="reader"]').hover();
   await page.waitForTimeout(120);
-  assert.equal(await submenuVisible(page, 'reader'), true, `${width}: hover revela submenu`);
+  assert.equal(await submenuQueda(page, 'reader', true), true, `${width}: hover revela submenu`);
   assert.ok((await page.evaluate(() => window.__homeMastheadCls || 0)) <= .1, `${width}: CLS <= 0.1`);
   assert.deepEqual(errors.pageErrors, [], `${width}: pageerror`);
   assert.deepEqual(errors.consoleErrors, [], `${width}: console error`);
@@ -191,7 +203,7 @@ for (const [width, height] of [[768, 1000], [390, 900], [320, 900]]) {
   await assertNavVisible(page, 'no-js');
   await page.locator('[data-territory="reader"]').hover();
   await page.waitForTimeout(120);
-  assert.equal(await submenuVisible(page, 'reader'), true, 'no-js: submenu via :hover sigue activo');
+  assert.equal(await submenuQueda(page, 'reader', true), true, 'no-js: submenu via :hover sigue activo');
   assert.deepEqual(errors.pageErrors, [], 'no-js: pageerror');
   assert.deepEqual(errors.consoleErrors, [], 'no-js: console error');
   await context.close();
