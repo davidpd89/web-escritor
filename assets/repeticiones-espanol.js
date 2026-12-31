@@ -52,7 +52,7 @@ function render(data) {
     : empty('No se han detectado duplicados inmediatos.');
 
   $('[data-echoes]', results).innerHTML = data.echoes.length
-    ? data.echoes.slice(0, 25).map(x => `<li><div><strong>${esc(x.word)}</strong><span>${x.count} apariciones · ${x.closePairs} pares a ≤${data.windowSize} palabras · distancia mínima ${x.closestGap}</span></div>${sampleList(x.samples)}</li>`).join('')
+    ? data.echoes.slice(0, 25).map(x => `<li><div><strong>${esc(x.word)}</strong><span>${x.count} apariciones · ${x.closePairs} ${x.closePairs === 1 ? 'par' : 'pares'} a ≤${data.windowSize} palabras · distancia mínima ${x.closestGap}</span></div>${sampleList(x.samples)}</li>`).join('')
     : empty('No se han detectado ecos con la ventana elegida.');
 
   $('[data-dominant]', results).innerHTML = data.dominantWords.length
@@ -72,7 +72,7 @@ function render(data) {
     : empty('No se han detectado secuencias repetidas de 2–5 palabras.');
 
   $('[data-tics]', results).innerHTML = data.customTics.length
-    ? data.customTics.map(x => `<li><div><strong>${esc(x.tic)}</strong><span>${x.count} apariciones</span></div>${sampleList(x.samples)}</li>`).join('')
+    ? data.customTics.map(x => `<li><div><strong>${esc(x.tic)}</strong><span>${x.count} ${x.count === 1 ? 'aparición' : 'apariciones'}</span></div>${sampleList(x.samples)}</li>`).join('')
     : empty(ticsInput.value.trim() ? 'Ninguno de tus tics personalizados aparece en el texto.' : 'Añade palabras o expresiones arriba si quieres vigilarlas de forma explícita.');
 }
 

@@ -225,7 +225,7 @@ export function render(result, root) {
   const chapterRoot = root.querySelector('[data-dialogue-chapters]');
   const meaningfulChapters = result.chapters.length > 1 || result.chapters[0]?.title !== 'Texto completo';
   chapterRoot.innerHTML = meaningfulChapters
-    ? result.chapters.map(ch => `<li><strong>${escapeHtml(ch.title)}</strong> · ${fmt(ch.dialoguePercentage, 1)} % · ${fmt(ch.dialogueWords)}/${fmt(ch.totalWords)} palabras · ${fmt(ch.interventions)} intervenciones</li>`).join('')
+    ? result.chapters.map(ch => `<li><strong>${escapeHtml(ch.title)}</strong> · ${fmt(ch.dialoguePercentage, 1)} % · ${fmt(ch.dialogueWords)}/${fmt(ch.totalWords)} palabras · ${fmt(ch.interventions)} ${ch.interventions === 1 ? 'intervención' : 'intervenciones'}</li>`).join('')
     : '<li>No se han detectado encabezados de capítulo. Prueba con líneas como «Capítulo 1», «Capítulo I» o encabezados Markdown.</li>';
 
   root.querySelector('[data-dialogue-caveat]').textContent = result.caveats[0];

@@ -40,7 +40,7 @@
   }
 
   function render(data) {
-    summary.textContent = `${data.counts.totalNames} nombres · ${data.counts.comparedPairs} parejas comparadas · ${data.counts.high} alertas altas · ${data.counts.medium} medias`;
+    summary.textContent = `${data.counts.totalNames} ${data.counts.totalNames === 1 ? 'nombre' : 'nombres'} · ${data.counts.comparedPairs} ${data.counts.comparedPairs === 1 ? 'pareja comparada' : 'parejas comparadas'} · ${data.counts.high} ${data.counts.high === 1 ? 'alerta alta' : 'alertas altas'} · ${data.counts.medium} ${data.counts.medium === 1 ? 'media' : 'medias'}`;
     results.hidden = false;
 
     if (!data.flagged.length) {

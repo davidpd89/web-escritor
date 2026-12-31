@@ -25,7 +25,7 @@
     const scenePcts = sharesToPercentLabels(data.povs.map(pov => pov.sceneShare));
     const wordPcts = data.completeWords ? sharesToPercentLabels(data.povs.map(pov => pov.wordShare)) : null;
     summary.replaceChildren(); data.povs.forEach((pov,rowIndex) => { const tr=document.createElement('tr'); [pov.pov,fmt(pov.sceneCount),scenePcts[rowIndex],data.completeWords?fmt(pov.wordCount):'—',wordPcts?wordPcts[rowIndex]:'—',fmt(pov.longestRun),fmt(pov.maxInternalGap)].forEach((value,i)=>{const cell=document.createElement(i===0?'th':'td');if(i===0)cell.scope='row';cell.textContent=value;if(i===0)cell.classList.add(tone(pov.order));tr.appendChild(cell);}); summary.appendChild(tr); });
-    results.hidden=false; app.dataset.state='result'; setStatus(`Vista creada con ${data.totalScenes} escenas. No se ha enviado ningún dato.`);
+    results.hidden=false; app.dataset.state='result'; setStatus(`Vista creada con ${data.totalScenes} ${data.totalScenes===1?'escena':'escenas'}. No se ha enviado ningún dato.`);
   }
   function renderTotals(data) {
     summaryHead.innerHTML = TOTALS_HEAD;

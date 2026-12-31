@@ -75,7 +75,7 @@ if (tool) {
       lastNames=parseNames(namesInput.value);
       const worker=new Worker('/assets/analizador-capitulos.worker.js',{type:'module'});
       const result=await new Promise((resolve,reject)=>{ worker.onmessage=ev=>ev.data?.ok?resolve(ev.data.result):reject(new Error(ev.data?.error||'No se pudo analizar.')); worker.onerror=()=>reject(new Error('No se pudo iniciar el analizador.')); worker.postMessage({chapters,names:lastNames}); });
-      worker.terminate(); last=result; render(result,lastNames); status.textContent=`${result.chapterCount} capítulos analizados. El texto no se ha enviado a ningún servidor.`;
+      worker.terminate(); last=result; render(result,lastNames); status.textContent=`${result.chapterCount===1?'1 capítulo analizado':`${result.chapterCount} capítulos analizados`}. El texto no se ha enviado a ningún servidor.`;
       const chapterBand=result.chapterCount<=5?'1_5':result.chapterCount<=20?'6_20':'gt20';
       const wordBand=result.totalWords<20000?'lt20k':result.totalWords<80000?'20k_79k':'gte80k';
       window.dispatchEvent(new CustomEvent('dp:analytics',{detail:{event:'chapter_analyzer_run',target:`${chapterBand}|${wordBand}`}}));

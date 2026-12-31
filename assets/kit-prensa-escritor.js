@@ -29,7 +29,7 @@ function init(root) {
     }
     const totalBytes = assets.reduce((sum, item) => sum + item.file.size, 0);
     if (totalBytes > 25 * 1024 * 1024) {
-      setStatus('Los assets superan 25 MiB. Reduce el tamaño antes de generar el kit.', true);
+      setStatus('Los archivos superan 25 MiB. Reduce el tamaño antes de generar el kit.', true);
       return;
     }
 
@@ -195,6 +195,6 @@ function renderSummary(el, built, assets, size, filename) {
   const strong = document.createElement('strong');
   strong.textContent = filename;
   const span = document.createElement('span');
-  span.textContent = `${mib} MiB · ${assets.length} asset(s) · ${built.checklist.length} pendiente(s) recomendado(s)`;
+  span.textContent = `${mib} MiB · ${assets.length} ${assets.length === 1 ? 'archivo' : 'archivos'} · ${built.checklist.length} ${built.checklist.length === 1 ? 'pendiente recomendado' : 'pendientes recomendados'}`;
   el.append(strong, span);
 }
