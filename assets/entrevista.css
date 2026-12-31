@@ -166,7 +166,8 @@
 /* Guía */
 #contenido.solapa .solapa-guia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-7);align-items:center;margin-bottom:var(--space-8)}
 #contenido.solapa .solapa-guia__foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
-#contenido.solapa .solapa-guia h1{max-width:none;margin:0 0 var(--space-4);font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(2.4rem,1.6rem + 3vw,4rem)!important;line-height:1.04!important;text-wrap:balance;color:var(--azul)}
+#contenido.solapa .solapa-guia h1{max-width:none;margin:0 0 var(--space-4)}
+#contenido.solapa .solapa-titular{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.4rem,1.6rem + 3vw,4rem);line-height:1.04;letter-spacing:0;text-wrap:balance;color:var(--azul)}
 #contenido.solapa .solapa-guia__texto>p:not(.solapa-etiqueta){font-family:var(--font-reading);font-size:var(--text-lg);line-height:1.6}
 #contenido.solapa .solapa-guia ol{list-style:none;margin:var(--space-5) 0 0;padding:0;counter-reset:cap}
 #contenido.solapa .solapa-guia li{counter-increment:cap;border-bottom:1px solid color-mix(in srgb,var(--petroleo) 45%,transparent)}

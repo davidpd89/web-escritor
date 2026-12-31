@@ -134,6 +134,6 @@ def guia(pie):
                      f'<div class="solapa-capitulo__texto">{texto}</div></section>' for n, (ancla, titulo, texto) in enumerate(caps, 1))
     return (cabecera_seccion('p') + '<header class="solapa-guia"><div class="solapa-guia__foto">'
             '<img src="/assets/entrevistas/listado-indice.webp" width="900" height="1125" alt="Libro abierto con las páginas en abanico" fetchpriority="high" decoding="async"></div>'
-            f'<div class="solapa-guia__texto"><p class="solapa-etiqueta">Guía para quienes hacen libros</p><h1>{GUIA_TITULO}</h1>'
+            f'<div class="solapa-guia__texto"><p class="solapa-etiqueta">Guía para quienes hacen libros</p><h1><span class="solapa-titular">{GUIA_TITULO}</span></h1>'
             '<p>Lo que hago yo cuando te entrevisto y lo que puedes hacer tú, en pocos minutos y sin saber de informática.</p>'
             f'<nav aria-label="Contenido de la guía"><ol>{indice}</ol></nav></div></header>{cuerpo}<div class="solapa-pie">{pie}</div>')
