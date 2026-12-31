@@ -28,6 +28,18 @@ def visible(html):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html))
 
 
+class SinLibro(unittest.TestCase):
+    def test_a_quien_no_tiene_libro_propio_no_se_le_habla_de_su_libro(self):
+        persona = {**PERSONA, 'oficio': 'Ilustración', 'libro': '', 'sin_libro': True, 'editorial': ''}
+        texto = visible(' '.join(correo.preguntas(persona))).lower().replace('la voz del libro', '')
+        for frase in ('tu libro', 'del libro', '«»', 'la portada', 'cerrar el tuyo'):
+            self.assertNotIn(frase, texto)
+        cuestionario_suyo = [x for _, grupo in cuestionario.correo(persona) for x in grupo]
+        r, _, _ = cuestionario.leer('\n'.join(f'{n}. {p}\nResponde {n}.' for n, _, p, _ in cuestionario_suyo), persona)
+        self.assertEqual({r[k] for k in ('sobre_el_libro', 'estanteria', 'extras')},
+                         {f'Responde {n}.' for n, k, _, _ in cuestionario_suyo if k in ('sobre_el_libro', 'estanteria', 'extras')})
+
+
 class Lectura(unittest.TestCase):
     def test_entiende_un_correo_anterior_a_un_cambio_del_cuestionario(self):
         viejo = [(titulo, [(n, k, f'Antes decía {n}, ¿no?', f'Ayuda antigua {n}.') for n, k, _, _ in grupo])
