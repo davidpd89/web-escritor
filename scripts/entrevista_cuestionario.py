@@ -6,6 +6,7 @@ contestan (`leer`, que usan el segundo correo y entrevista_alta.py). Cambiar una
 """
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 
@@ -22,18 +23,18 @@ BANCO = (
     campo('palabra', '¿Qué palabra o frase te costó más traducir y qué hiciste con ella?', oficio='Traducción', destino='preguntas'),
     campo('escena', '¿Cómo decides qué escena se dibuja y cuál se deja imaginar?', oficio='Ilustración', destino='preguntas'),
     campo('voz', '¿Cómo encuentras la voz de cada personaje?', oficio='Narración', destino='preguntas'),
-    campo('estanteria', '¿Qué libro de otra persona recomendarías a quien acabe de cerrar el tuyo?', 'Título, autor y qué tiene que ver contigo.', destino='estanteria'),
+    campo('estanteria', '¿Qué libro de otra persona recomendarías a quien acabe de cerrar el tuyo?', 'Título, quién lo escribió y por qué se lo darías a quien acaba de leer el tuyo.', destino='estanteria'),
     campo('pregunta', '¿De qué te habría gustado hablar un poco más?', 'Cuéntamelo aquí. También puedes escribir tu propia pregunta y contestarla.', destino='preguntas'),
     campo('heredada', '¿Qué le preguntarías a la próxima persona que entreviste?', 'Se la haré de tu parte y te contaré qué responde.', destino='preguntas'),
     campo('firma', '¿Con qué nombre firmas?', 'El mismo en todas partes ayuda a que te encuentren.'),
-    campo('web', '¿Tienes página web?', 'Si la tienes, ponme la dirección. Si no, dime si te gustaría tenerla.'),
+    campo('web', '¿Tienes web o blog?', 'Si es que sí, ponme la dirección. Si es que no, cuéntame qué te ha frenado: no te hace falta, no sabes por dónde empezar, lo vas dejando…'),
     campo('redes', '¿Qué redes o perfiles quieres que salgan?', 'Instagram, TikTok, Goodreads, un boletín… Pega los enlaces.'),
-    campo('permiso', '¿Puedo publicar tus respuestas e imágenes en davidportodiaz.com y en mis redes?', 'Dime también si prefieres ver antes la página. Si algún día quieres retirarlas, me lo dices.'),
-    campo('extras', '¿Qué te gustaría añadir a la página de tu libro?', 'Primer capítulo, booktrailer, lista de canciones, mapa, premios, orden de la saga o un apartado que se te ocurra a ti.'),
+    campo('permiso', '¿Puedo publicar tus respuestas e imágenes en davidportodiaz.com y en mis redes?', 'Con un sí me basta. Si algún día quieres retirarlas, me lo dices.'),
+    campo('extras', '¿Qué te gustaría añadir a la página de tu libro?', 'Primer capítulo, el enlace a un booktrailer, lista de canciones, mapa, premios, orden de la saga o un apartado que se te ocurra a ti.'),
     campo('requisitos', '¿Hay algo que no quieras que publique?', 'Una de las páginas, un dato, una foto. Sin explicaciones.'),
-    campo('colaborar', '¿Te apetece alguna de estas ideas?', 'Con el nombre me basta. No hace falta decidirlo ahora.'),
-    campo('idea', '¿Se te ocurre otra cosa que podamos hacer juntos?', 'Las raras también valen.'),
+    campo('colaborar', '¿Qué te gustaría que hiciéramos?', 'Con una línea me vale, aunque la idea esté a medias. Las raras también cuentan.'),
     campo('cable', '¿Qué tarea te quita más tiempo o qué llevas meses queriendo hacer?', 'Dime también qué herramientas usas. Con una frase me vale; si sé cómo resolverlo, te cuento cómo lo haría.'),
+    campo('cajon', '¿Se me ha olvidado algo?', 'Pon lo que quieras: sugerencias, fallos, mejoras, lo que sea.'),
     # Para elegir en el bloque «Una pregunta más» (`a_elegir` de persona.json).
     campo('pagina', '¿Por qué página te gustaría que alguien abriera tu libro?', 'Dime el número y qué se encuentra allí.', destino='preguntas'),
     campo('victoria', '¿Qué detalle te costó mucho y casi nadie nota?', destino='preguntas'),
@@ -46,13 +47,16 @@ BANCO = (
     campo('lector', '¿Qué libro te hizo lector o lectora?', destino='preguntas'),
     campo('mesa', '¿Cómo es tu mesa mientras trabajas?', 'Si quieres, adjunta una foto.', destino='preguntas'),
     campo('consejo', '¿Qué te habría gustado saber antes de publicar?', destino='preguntas'),
-    campo('lectores', '¿A quién se lo darías?', destino='lectores'),
+    campo('lectores', '¿Qué tipo de lector va a disfrutar más con tu libro?', 'Qué suele leer, qué anda buscando o en qué momento le vendría bien.', destino='lectores'),
     campo('se_parece', '¿Qué libros, películas o series le gustan a quien disfruta del tuyo?', destino='se_parece'),
     campo('empezar', 'Si alguien no te ha leído, ¿por cuál de tus libros empieza?', destino='empezar'),
 )
 
 # La de «web» para quien ya nos dio la suya (`web` de persona.json).
 CON_WEB = campo('web', '¿A qué página de tu web quieres que enlace?', 'A la portada, a la del libro o a la que prefieras.')
+# La de «redes» cuando ya hemos encontrado algunas (`enlaces` de persona.json): se confirman en la misma pregunta.
+CON_ENLACES = campo('redes', '¿Son estos tus enlaces? ¿Falta o sobra alguno?', 'He encontrado los de abajo. Saldrán en tu página; añade Instagram, TikTok, Goodreads, un boletín…')
+FIJAS = (*BANCO, CON_WEB, CON_ENLACES)
 
 # El primer correo: (título, claves). PROPIAS, las pensadas para esa persona; OFICIO, la de su oficio; A_ELEGIR, las de `a_elegir`.
 PROPIAS, OFICIO, A_ELEGIR = 'propias', 'oficio', 'a_elegir'
@@ -66,9 +70,13 @@ OPCIONAL = (
     ('Una pregunta más, la que quieras', (A_ELEGIR,)),
     ('Tu espacio en la web', ('extras', 'requisitos')),
     ('Que te encuentren en internet', ()),
-    ('¿Hacemos algo juntos?', ('colaborar', 'idea')),
+    ('¿Hacemos algo juntos?', ('colaborar',)),
     ('¿Te echo un cable?', ('cable',)),
+    ('Cajón desastre', ('cajon',)),
 )
+# Encima del título de cada bloque opcional, en el mismo orden.
+ETIQUETAS = ('Para la entrevista', 'Tus páginas', 'Explicación a fondo', 'Ideas para más adelante', 'Herramientas y consejos', 'Lo último')
+RESUMEN = 'Resumen'
 FIN = 'Hasta aquí lo que necesito'  # separa las dos partes; también corta la última respuesta al leer
 DESPEDIDA = 'Tengo ganas de leerte. Un abrazo,'  # lo que va detrás de la última pregunta
 ELEGIBLES = ('pagina', 'victoria', 'subrayado')
@@ -85,15 +93,14 @@ COLABORA = {
     'personajes': (r'personajes sin|quien es quien', 'Quién es quién', 'Una guía de personajes sin destripar nada, para no perderse.'),
     'portada': (r'portada|boceto', 'La portada que pudo ser', 'Los bocetos que se quedaron fuera y por qué ganó el que ganó.'),
     'idiomas': (r'idioma|dos voces|versiones', 'Una frase, dos versiones', 'La misma frase en dos idiomas o en dos voces, y cómo llegaste a la buena.'),
+    'escena': (r'escena', 'La escena eliminada', 'Recuperas una escena que se quedó fuera del libro y cuentas por qué.'),
+    'verdad': (r'de verdad|hechos reales|que es real', 'Qué hay de verdad', 'Tres detalles de tu libro: cuáles son reales, cuáles inventados y cuáles están a medias.'),
+    'final': (r'despues del final|dia siguiente|epilogo', 'Después del final', 'Una escena breve sobre lo que hace un personaje al día siguiente de terminar el libro.'),
+    'rara': (r'busqueda|investig|documentacion', 'La búsqueda más rara', 'Tres cosas insólitas que tuviste que averiguar para tu libro, y para qué.'),
+    'diccionario': (r'diccionario|glosario', 'El diccionario del libro', 'Cinco palabras inventadas, antiguas o difíciles de traducir, y la historia de cada una.'),
+    'escondido': (r'escondid|a plena vista|guino', 'A plena vista', 'Tres detalles escondidos en el texto o en las ilustraciones, para volver a abrir el libro.'),
     'conjunta': (r'sorteo|conjunta', 'Sorteo o lectura conjunta', 'Ponemos fecha, tú los ejemplares y yo la página y la difusión.'),
 }
-# Tres por correo, para que elegir sea fácil. Se cambian con `colaborar` en persona.json.
-OFRECE = {'Escritura': ('resenas', 'rincon', 'lugares'), 'Traducción': ('idiomas', 'resenas', 'rincon'),
-          'Ilustración': ('portada', 'lista', 'rincon'), 'Narración': ('pronuncia', 'idiomas', 'resenas')}
-
-
-def ofrecidas(dato):
-    return tuple(dato.get('colaborar') or OFRECE[dato.get('oficio') or 'Escritura'])
 
 
 def _llave(texto):
@@ -106,6 +113,8 @@ def correo(dato, partes=NECESARIO + OPCIONAL):
     por_clave, n, salida = {c['clave']: c for c in BANCO}, 0, []
     if dato.get('web'):
         por_clave['web'] = CON_WEB
+    if dato.get('enlaces'):
+        por_clave['redes'] = CON_ENLACES
     especiales = {PROPIAS: [campo((PROPIAS, i), p) for i, p in enumerate(dato.get('propias', ()))],
                   OFICIO: [c for c in BANCO if c.get('oficio') == (dato.get('oficio') or 'Escritura')],
                   A_ELEGIR: [por_clave[k] for k in dato.get('a_elegir') or ELEGIBLES]}
@@ -124,6 +133,20 @@ CITA = re.compile(r'^\s*(?:>\s?)+')
 CABECERA_CITA = re.compile(r'^\s*(?:El .{5,200}escribió:|De: .+|-{3,} ?Mensaje original.*)\s*$')
 
 
+def recordar(ruta, dato):
+    """Guarda junto a persona.json las preguntas tal como se le mandan: así se entiende su respuesta aunque luego cambie el cuestionario."""
+    ruta.with_name('enviado.json').write_text(json.dumps(correo(dato), ensure_ascii=False, indent=1) + '\n', encoding='utf-8', newline='\n')
+
+
+def enviado(ruta):
+    """Lo que guardó `recordar`, o nada si no se guardó."""
+    guardado = ruta.with_name('enviado.json')
+    if not guardado.exists():
+        return []
+    return [(titulo, [(n, tuple(clave) if isinstance(clave, list) else clave, p, ayuda) for n, clave, p, ayuda in grupo])
+            for titulo, grupo in json.loads(guardado.read_text(encoding='utf-8'))]
+
+
 def leer(texto, dato=None):
     """Su correo -> ({clave: respuesta}, [{p, r}] de las preguntas propias, [líneas sin dueño]). `dato`: persona.json.
 
@@ -131,11 +154,16 @@ def leer(texto, dato=None):
     dato = dato or {}
     propias = dato.get('propias', ())
     lineas = texto.replace('\r\n', '\n').replace('\xa0', ' ').split('\n')
-    por_texto = {**{_llave(c['p']): c['clave'] for c in (*BANCO, CON_WEB)}, **{_llave(p): (PROPIAS, i) for i, p in enumerate(propias)}}
-    grupos = correo(dato)
+    grupos = dato.get('enviado') or correo(dato)
+    mandadas = [x for _, grupo in grupos for x in grupo]
+    por_texto = {**{_llave(c['p']): c['clave'] for c in FIJAS}, **{_llave(p): (PROPIAS, i) for i, p in enumerate(propias)},
+                 **{_llave(p): clave for _, clave, p, _ in mandadas}}
     por_numero = {n: clave for _, grupo in grupos for n, clave, _, _ in grupo}
-    cortes = {_llave(x) for x in (FIN, DESPEDIDA, *(titulo for titulo, _ in grupos))}
-    ayudas = {_llave(c['ayuda']) for c in (*BANCO, CON_WEB) if c['ayuda']}
+    cortes = {_llave(x) for x in (FIN, DESPEDIDA, RESUMEN, *ETIQUETAS, *(titulo for titulo, _ in grupos))}
+    ayudas = {_llave(x) for x in (*(c['ayuda'] for c in FIJAS), *(x[3] for x in mandadas)) if x}
+    puestos = {re.sub(r'^https?://(www\.)?', '', x).rstrip('/') for x in dato.get('enlaces', ())}  # los que van debajo de la pregunta de sus redes
+    trozos = lambda x: {y.rstrip('/') for y in re.split(r'[\s()<>*•]+|[-:]\s', re.sub(r'https?://(www\.)?', ' ', x) + ' ') if y.rstrip('/')}
+    nuestro = lambda x: _llave(x) in ayudas or bool(trozos(x)) and trozos(x) <= puestos
 
     # Contestó arriba con números y dejó el correo original debajo: solo cuenta lo de arriba.
     corte = next((i for i, x in enumerate(lineas) if CABECERA_CITA.match(x) or CITA.match(x)), len(lineas))
@@ -165,13 +193,16 @@ def leer(texto, dato=None):
                 entera += ' ' + CITA.sub('', lineas[i + extra])
             if encontrada:
                 continue
-        if _llave(re.sub(r'^\s*\*?0\d\s+', '', cruda)) in cortes:
+        if _llave(re.sub(r'^\s*\*?[01]\d\s+', '', cruda)) in cortes:
+            previas = respuestas.get(actual, [])
+            while previas and re.fullmatch(r'\s*([01]\d)?\s*', previas[-1]):  # el número suelto que va encima del título
+                previas.pop()
             actual = None
             continue
         if actual is None:
             if cruda.strip() and not citada:
                 sueltas.append(cruda.strip())
-        elif not citada and (not cruda.strip() or _llave(cruda) not in ayudas):
+        elif not citada and (not cruda.strip() or not nuestro(cruda)):
             respuestas.setdefault(actual, []).append(cruda.rstrip())
     limpias = {k: v for k, v in ((k, re.sub(r'\n{3,}', '\n\n', '\n'.join(v)).strip()) for k, v in respuestas.items()) if v}
     libres = [{'p': p, 'r': limpias.pop((PROPIAS, i))} for i, p in enumerate(propias) if (PROPIAS, i) in limpias]
@@ -207,18 +238,16 @@ def web(respuestas, ya=''):
     llave = _llave(dicho)
     if url or re.match(r'si\b', llave):
         return 'si', url
-    if re.search(r'gustaria|interesa|me encantaria|quiero|querria|mas adelante|futuro', llave) and not re.search(r'no me (interesa|gustaria)', llave):
+    if re.search(r'gustaria|interesa|me encantaria|quiero|querria|mas adelante|futuro|por donde empezar|no se como|dejando|pendiente', llave) and not re.search(r'no me (interesa|gustaria)', llave):
         return 'quiere', ''
     return ('no', '') if llave else ('', '')
 
 
-def colaboraciones(respuestas, dato=None):
-    """Claves de COLABORA que ha elegido, escritas a su manera. Una negativa («reseñas no») obliga a leerla: no se adivina."""
+def colaboraciones(respuestas):
+    """Claves de COLABORA que se reconocen en su propuesta, escrita a su manera. Una negativa («reseñas no») obliga a leerla: no se adivina."""
     dicho = _llave(respuestas.get('colaborar', ''))
     if re.match(r'(no|nada|de momento no|ahora no)\b', dicho):
         return []
-    if re.search(r'\btod[oa]s?\b', dicho) and len(dicho) < 40:
-        return list(ofrecidas(dato or {}))
     return [c for c, (patron, _, _) in COLABORA.items() if re.search(patron, dicho)]
 
 

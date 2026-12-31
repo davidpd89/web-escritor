@@ -39,6 +39,11 @@ def pegar(contexto, pagina, html: str, rehacer: bool = False):
     caja.click()
     pagina.keyboard.press('Control+a' if rehacer else 'Control+Home')
     pagina.keyboard.press('Control+v')
+    # La firma automática de Gmail lleva el teléfono y el correo ya se despide.
+    caja.evaluate("""b => { b.querySelectorAll('.gmail_signature, .gmail_signature_prefix').forEach(e => e.remove());
+        b.dispatchEvent(new InputEvent('input', {bubbles: true})); }""")
+    pagina.keyboard.press('Control+End')
+    pagina.keyboard.type(' ')  # sin una tecla de verdad, Gmail no guarda lo quitado
     pagina.wait_for_timeout(5000)  # Gmail guarda el borrador solo
     return caja
 

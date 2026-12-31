@@ -81,13 +81,17 @@ def main() -> None:
     contestado, respuestas = {}, {}
     if a.respuestas:
         dato = json.loads(a.persona.read_text(encoding='utf-8-sig')) if a.persona else {'oficio': a.oficio}
+        if a.persona:
+            dato['enviado'] = cuestionario.enviado(a.persona)
         respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), dato)
         contestado = cuestionario.a_ficha(respuestas, libres, dato.get('web', ''))
         for linea in sueltas:
             print('Sin colocar:', linea)
-        for clave in ('presentacion', 'firma', 'web', 'redes', 'extras', 'requisitos', 'colaborar', 'idea', 'cable'):
+        for clave in ('presentacion', 'firma', 'web', 'redes', 'extras', 'requisitos', 'colaborar', 'cable', 'cajon'):
             if respuestas.get(clave):
                 print(f'Para leer ({clave}):', respuestas[clave])
+        if dato.get('enlaces') and not cuestionario.direcciones(respuestas.get('redes', '')):
+            print('Enlaces que le propusimos, por si los da por buenos:', *dato['enlaces'])
         print('Permiso:', respuestas.get('permiso', 'NO LO HA DADO: no se publica'))
     datos = {**{k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro', 'frase')}}
     datos.update({k: v for k, v in (('autor', a.autor), ('isbn', a.isbn)) if v})

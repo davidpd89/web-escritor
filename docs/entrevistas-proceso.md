@@ -10,7 +10,7 @@ Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositori
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
 2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se
    rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `web` (si nos la dio al escribir, para no preguntarle si tiene), `enlaces` (redes y web encontradas),
-   `portada`, `en_la_web` (las fichas que ya existan), `a_elegir` (tres preguntas opcionales) y `colaborar` (tres ideas que le peguen).
+   `portada`, `en_la_web` (las fichas que ya existan), y `a_elegir` (tres preguntas opcionales).
 3. `entrevista_correo.py preguntas <persona.json>`: primer correo.
 4. Contesta en el propio correo. Su texto se guarda como `respuestas.txt` en la misma carpeta: vale con el correo citado o solo con números.
 5. Se rellenan `apertura_segundo`, `repregunta`, `faltan`, `frase` (la suya que irá en grande) y `contesto` (respuesta a lo que pedía en
@@ -44,7 +44,7 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 
 | Igual para todos | Se adapta a cada persona |
 | --- | --- |
-| Cómo funciona, preguntas fijas de su oficio, fotos y permiso, qué páginas hacemos, guía | Apertura, presentación, preguntas propias, enlaces encontrados, portada, editorial, tres preguntas a elegir y tres ideas de colaboración |
+| Cómo funciona, preguntas fijas de su oficio, fotos y permiso, qué páginas hacemos, guía | Apertura, presentación, preguntas propias, enlaces encontrados, portada, editorial, tres preguntas a elegir |
 
 ## Los correos
 
@@ -54,7 +54,7 @@ Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloqu
 
 | Correo | Qué lleva | Asunto, si no va en su hilo |
 | --- | --- | --- |
-| `preguntas` | Gracias, cómo funciona, su presentación, entrevista, redes, fotos y permiso. Opcional: más preguntas, sus páginas, que le encuentren, colaborar y echarle un cable | `asunto` de `persona.json`, con algo suyo |
+| `preguntas` | Gracias, cómo funciona, aviso en rojo de contenido inédito, su presentación, entrevista, redes, fotos y permiso. Opcional: más preguntas, sus páginas, que le encuentren, colaborar (abierto, con enlace a las ideas de la guía), herramientas y cajón desastre. Al final, resumen | `asunto` de `persona.json`, con algo suyo |
 | `segundo` | Lo que me comentaba, repregunta, lo que falta, su frase, ficha del libro, web, colaboraciones y editorial | «Clara, ya tengo algunas cosas para tu página» |
 | `publicada` | Enlaces, texto e imagen para compartir y código para su web | «Clara, tu entrevista ya está publicada» |
 
@@ -67,6 +67,6 @@ Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloqu
 
 - Sus enlaces no se dan a cambio de nada: no se pide enlace de vuelta como condición ni se cobra.
 - Las preguntas fijas son iguales para todos; las de «De cosecha propia» se piensan para cada persona.
-- Las respuestas no se reescriben con IA.
+- Las respuestas no se reescriben con IA. Ni en los correos ni en la guía se habla de IA.
 - Sin permiso por escrito, `aprobada` no va a `true`.
 - Autopublicados: su libro y su ficha se crean a mano, sin tocar la carga. Es la única excepción a «solo libros con editorial».

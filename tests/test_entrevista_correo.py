@@ -29,6 +29,22 @@ def visible(html):
 
 
 class Lectura(unittest.TestCase):
+    def test_entiende_un_correo_anterior_a_un_cambio_del_cuestionario(self):
+        viejo = [(titulo, [(n, k, f'Antes decía {n}, ¿no?', f'Ayuda antigua {n}.') for n, k, _, _ in grupo])
+                 for titulo, grupo in cuestionario.correo(PERSONA)]
+        with tempfile.TemporaryDirectory() as d:
+            ruta, original = Path(d) / 'persona.json', cuestionario.correo
+            cuestionario.correo = lambda dato: viejo
+            try:
+                cuestionario.recordar(ruta, PERSONA)
+            finally:
+                cuestionario.correo = original
+            guardado = cuestionario.enviado(ruta)
+        self.assertEqual(guardado, viejo)
+        texto = '\n'.join(f'{n}. {p}\n{ayuda}\n' + ('De una foto.\n' if k == 'chispa' else '') for _, grupo in guardado for n, k, p, ayuda in grupo)
+        r, libres, _ = cuestionario.leer(texto, {**PERSONA, 'enviado': guardado})
+        self.assertEqual((r, libres), ({'chispa': 'De una foto.'}, []))
+
     def test_reconoce_cada_pregunta_por_su_texto(self):
         r, libres, sueltas = cuestionario.leer(marcado(web='Todavía no.', estanteria='1. Rebeca, Daphne du Maurier: por la casa\n2. Nada: sí')
                                                + f'\n\n2. {PROPIAS[0]}\nPorque se oye.', PERSONA)
@@ -78,16 +94,14 @@ class Lectura(unittest.TestCase):
         self.assertEqual(d, [{'nombre': 'Su web', 'url': 'https://ana.example'}, {'nombre': 'Instagram', 'url': 'https://www.instagram.com/ana'}])
 
     def test_ramas(self):
-        for dicho, tiene in (('Sí', 'si'), ('ana.example', 'si'), ('No', 'no'), ('No, pero me gustaría', 'quiere'), ('Todavía no, más adelante', 'quiere'), ('No, y no me interesa', 'no'), ('', '')):
+        for dicho, tiene in (('Sí', 'si'), ('ana.example', 'si'), ('No', 'no'), ('No, pero me gustaría', 'quiere'), ('No, no sé por dónde empezar', 'quiere'), ('Todavía no, más adelante', 'quiere'), ('No, y no me interesa', 'no'), ('', '')):
             with self.subTest(dicho):
                 self.assertEqual(cuestionario.web({'web': dicho} if dicho else {})[0], tiene)
         self.assertEqual(cuestionario.colaboraciones({'colaborar': 'No, gracias, reseñas no'}), [])
         self.assertEqual(cuestionario.colaboraciones({'colaborar': 'Escribir reseñas y un rincón'}), ['resenas', 'rincon'])
         for clave, (_, nombre, _) in cuestionario.COLABORA.items():
             self.assertEqual(cuestionario.colaboraciones({'colaborar': nombre}), [clave])
-        self.assertEqual(cuestionario.colaboraciones({'colaborar': 'Todas'}, {'oficio': 'Narración'}), list(cuestionario.OFRECE['Narración']))
         self.assertEqual(set(correo.ENCARGOS), set(cuestionario.COLABORA))
-        self.assertEqual(set(cuestionario.OFRECE), set(entrevistas.OFICIOS))
 
     def test_ficha_que_admite_la_web(self):
         r, libres, _ = cuestionario.leer(marcado(sobre_el_libro='Un faro.', estanteria='Rebeca, Daphne du Maurier: la casa', redes='instagram.com/ana',
@@ -122,8 +136,25 @@ class Correos(unittest.TestCase):
         antes, despues = texto.split(cuestionario.FIN)
         for trozo in ('Ana Prueba escribe de noche.', 'instagram.com/ana', 'faro.jpg', POR_CLAVE['permiso']):
             self.assertIn(trozo, antes)
-        for trozo in (POR_CLAVE['colaborar'], POR_CLAVE['cable'], POR_CLAVE['idea']):
+        for trozo in (POR_CLAVE['colaborar'], POR_CLAVE['cable'], POR_CLAVE['cajon'], cuestionario.RESUMEN.upper()):
             self.assertIn(trozo, despues)
+
+    def test_sus_enlaces_se_confirman_en_la_misma_pregunta(self):
+        con = {**PERSONA, 'enlaces': ['https://www.instagram.com/ana/', 'https://ana.example/libros/']}
+        _, texto = correo.preguntas(con)
+        self.assertNotIn(POR_CLAVE['redes'], texto)
+        bloque = texto.split(cuestionario.CON_ENLACES['p'])[1].split('04 ')[0]
+        self.assertIn('ana.example/libros', bloque)
+        for sin_citar in (bloque, bloque.replace('- ', '')):
+            r, _, _ = cuestionario.leer(f"1. {cuestionario.CON_ENLACES['p']}{sin_citar}\nSí, y tiktok.com/@ana\n\n04\n\nFotos y permiso\n", con)
+            self.assertEqual(r['redes'], 'Sí, y tiktok.com/@ana')
+
+    def test_el_aviso_va_arriba_y_no_se_habla_de_ia(self):
+        html, texto = correo.preguntas(PERSONA)
+        self.assertLess(texto.index('DEBEN SER INÉDITOS'), texto.index(POR_CLAVE['presentacion']))
+        self.assertIn(correo.ROJO, html)
+        for pieza in (html, correo.segundo(PERSONA, '')[0], correo.publicada(PERSONA)[0], str(paginas.capitulos())):
+            self.assertNotRegex(pieza, r'(?i)inteligencia artificial|\bIA\b')
 
     def test_a_quien_ya_dio_su_web_no_se_le_pregunta_si_tiene(self):
         con = {**PERSONA, 'web': 'https://ana.example/'}
