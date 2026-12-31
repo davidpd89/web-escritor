@@ -684,6 +684,8 @@ const readingOffers = (() => {
   const FIELD_WEIGHT = [3, 2, 1];
   // Título sin subtítulo ni colección: buscarlo entero («la asistenta») va antes que otro que empieza igual (25/12).
   const titleHead = card => card.titleHead ?? (card.titleHead = wordsOf((card.dataset.title || '').split(/[:(.|]/)[0]).join(' '));
+  // El artículo o el «don» del principio no aleja el título: «quijote» es «Don Quijote de la Mancha» antes que «Cómo leer El Quijote» (31/12).
+  const LEADING = /^(?:el|la|los|las|lo|un|una|unos|unas|don|dona) /;
   const askedOf = terms => wordsOf(terms.map(([term]) => term).join(' ')).join(' ');
   const relevance = (card, terms, raw = [], fuzzy = false, asked = askedOf(terms)) => {
     let score = 0;
@@ -696,8 +698,9 @@ const readingOffers = (() => {
       fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
-    // El título sin subtítulo solo se mira si el título entero ya empieza por lo buscado.
-    if (asked && (fieldsOfCard[1].join(' ') + ' ').startsWith(asked + ' ')) { const head = titleHead(card); if (head === asked) score += 6; else if (head.startsWith(asked + ' ')) score += 2; }
+    // El título sin subtítulo solo se mira si el título entero, con o sin su artículo, ya empieza por lo buscado.
+    const begins = s => (s + ' ').startsWith(asked + ' '), title = asked && fieldsOfCard[1].join(' ');
+    if (title && (begins(title) || begins(title.replace(LEADING, '')))) { const head = titleHead(card), bare = head.replace(LEADING, ''); score += head === asked ? 6 : bare === asked ? 5 : begins(head) || begins(bare) ? 2 : 0; }
     // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
     const own = raw.length ? `${card.dataset.author || ''} ${card.dataset.title || ''}` : '', written = w => w.length >= 3 && raw.includes(w);
     if (own && (/^[\x00-\x7f]*$/.test(own) ? fieldsOfCard[0].some(written) || fieldsOfCard[1].some(written) : own.toLocaleLowerCase('es').split(NO_WORD).some(written))) score += 1;

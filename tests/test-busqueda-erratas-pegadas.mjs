@@ -44,6 +44,16 @@ test('el título buscado entero va antes que otro que empieza igual, aunque sea 
   assert.deepEqual(filtrar(libros, { q: 'la asistenta' }, { today: '2026-12-20' }).ids, ['asistenta', 'vigila']);
 });
 
+test('el artículo o el «don» del título no lo deja detrás de los libros que hablan de él', () => {
+  const libros = [libro('congo', 'Quijote en el Congo', 'Xavier Aldekoa'), libro('leer', 'Cómo leer El Quijote', 'Jesús Pons'),
+    { ...libro('mancha', 'Don Quijote de la Mancha', 'Miguel de Cervantes'), published: '2025-01-01' }, { ...libro('entero', 'El Quijote (Clásicos)', 'Miguel de Cervantes'), published: '2016-04-07' }];
+  assert.deepEqual(filtrar(libros, { q: 'quijote' }, { today: '2026-12-31' }).ids, ['entero', 'mancha', 'congo', 'leer']);
+  // Con el artículo escrito, el título literal sigue mandando sobre el que no lo lleva.
+  const sombras = [libro('con', 'La sombra', 'Ana Ruiz'), { ...libro('sin', 'Sombra', 'Eva Gil'), published: '2020-01-01' }];
+  assert.deepEqual(filtrar(sombras, { q: 'sombra' }, { today: '2026-12-31' }).ids, ['sin', 'con']);
+  assert.equal(filtrar(sombras, { q: 'la sombra' }, { today: '2026-12-31' }).ids[0], 'con');
+});
+
 test('sin palabra parecida, lo pegado se conserva', () => {
   const sinAlana = LIBROS.filter(b => b.bookId !== 'alana');
   assert.deepEqual(filtrar(sinAlana, { q: 'alanna' }, { today: '2026-12-20' }).ids, ['pegada']);
