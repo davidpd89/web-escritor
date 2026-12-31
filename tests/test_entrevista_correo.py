@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import entrevista_borrador as borrador  # noqa: E402
 import entrevista_correo as correo  # noqa: E402
 import entrevista_cuestionario as cuestionario  # noqa: E402
 import entrevista_paginas as paginas  # noqa: E402
@@ -178,6 +179,14 @@ class Paginas(unittest.TestCase):
             fichero = {'autores': 'data/reading-authors.json', 'entrevistas': 'data/entrevistas/ejemplo.json'}.get(tipo)
             if fichero:
                 self.assertIn(slug, (ROOT / fichero).read_text(encoding='utf-8'))
+
+
+class Borrador(unittest.TestCase):
+    def test_se_pega_el_cuerpo_sin_el_titulo_del_documento(self):
+        html, _ = correo.montar(correo.preguntas(PERSONA), 'avance')
+        dentro = borrador.cuerpo(html)
+        self.assertNotIn('<title', dentro)
+        self.assertIn('max-width:600px', dentro)
 
 
 if __name__ == '__main__':

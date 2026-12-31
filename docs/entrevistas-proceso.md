@@ -48,7 +48,8 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 
 ## Los correos
 
-El texto está en `scripts/entrevista_correo.py`. Para el borrador, se abre el `.html` en el navegador, se copia entero y se pega en Gmail.
+El texto está en `scripts/entrevista_correo.py`. `python scripts/entrevista_borrador.py <correo>.html --hilo <dirección del hilo>`
+lo deja como respuesta a su correo, en borrador. A mano no se copia de la página: el ancho queda fijo en 600 px y en el móvil se sale.
 Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloques de color que se pueden saltar y lo largo, en la guía.
 
 | Correo | Qué lleva | Asunto, si no va en su hilo |
