@@ -29,6 +29,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from reparto import repartir  # noqa: E402  (las páginas, entre los núcleos de la máquina)
+
 _PUBLISHER = None
 
 
@@ -237,19 +240,22 @@ def collect_urls(root: Path) -> dict[str, str | None]:
     for directory, folders, files in os.walk(root):
         folders[:] = sorted(f for f in folders if f not in EXCLUDE_DIRS and not f.startswith('.'))
         candidates.extend(Path(directory) / f for f in files if f.endswith('.html'))
-    for path in sorted(candidates):
+
+    def entrada(path: Path) -> tuple[str, str | None] | None:
         if should_skip_file(path, root):
-            continue
-        text = read_text(path)
-        canonical, noindex, date_modified = extract_meta(text)
+            return None
+        canonical, noindex, date_modified = extract_meta(read_text(path))
         if noindex:
-            continue
+            return None
         loc = normalize_canonical(canonical, root, path)
-        if not loc:
+        if not loc or loc.startswith(DOMAIN + "/WEB DAVID PORTO"):
+            return None
+        return loc, normalize_lastmod(date_modified)
+
+    for hallada in repartir(sorted(candidates), entrada):
+        if hallada is None:
             continue
-        if loc.startswith(DOMAIN + "/WEB DAVID PORTO"):
-            continue
-        lastmod = normalize_lastmod(date_modified)
+        loc, lastmod = hallada
         if loc in urls:
             prev = urls[loc]
             if lastmod and prev:
