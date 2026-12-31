@@ -29,10 +29,11 @@ ESPACIO_COMO_A = (
 
 # Dos frases pegadas. Con tres minúsculas delante y dos detrás quedan fuera siglas, iniciales y versiones («S.A.»,
 # «J.R.R.», «v2.Beta»); direcciones web y nombres de dominio («Booking.Com») se saltan enteros. Tras el fin de frase basta
-# una palabra corta entera («Madrid.De noche», «los otros.A lo largo»): 1.202 en el catálogo el 30/12.
+# una palabra corta entera («Madrid.De noche», «los otros.A lo largo»): 1.202 en el catálogo el 30/12. De una letra, solo
+# las que son palabra: «Wolf.E» es un nombre.
 PALABRA = re.compile(r'\S+')
 PEGADAS = re.compile(f'(?:(?<=[{_MINUSCULA}]{{3}})|(?<=[{_MINUSCULA}][»”]))([.!?…:;,])(?=[¡¿«“]?[{_MAYUSCULA}][{_MINUSCULA}]{{2}})'
-                     f'|(?<=[{_MINUSCULA}]{{3}})([.!?…])(?=[¡¿«“]?[{_MAYUSCULA}][{_MINUSCULA}]?(?!\\S))')
+                     f'|(?<=[{_MINUSCULA}]{{3}})([.!?…])(?=[¡¿«“]?(?:[{_MAYUSCULA}][{_MINUSCULA}]|[AYO])(?!\\S))')
 DIRECCION = re.compile(r'https?:|www\.|[@/#_]|\.(?:com|org|net|es|cat|info|exe)\b', re.I)
 
 

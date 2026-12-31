@@ -88,7 +88,9 @@ def words(text):
 def context(root=ROOT, data=None):
     if data is None:  # el carril de libros pasa el suyo: una segunda copia son ~500 MB
         data = catalogue_store.load(root / 'data/reading-catalogue.json')
-        catalogue.index_categories(data)
+    # `catalogue` no es aquí el mismo módulo que el del carril: sin su índice, cada autor recorría los 50.000 libros (31/12:
+    # 1.200 fichas, 49 minutos de CPU por catálogo nuevo).
+    catalogue.con_indice(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     authors = [a for a in read_json(root / 'data/reading-authors.json')['autores'] if a.get('slug')]
     return data, books, authors

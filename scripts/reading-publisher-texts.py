@@ -56,9 +56,9 @@ textos_ya_publicados = au.textos_ya_publicados
 def context(root=ROOT, data=None):
     if data is None:
         data = rt.catalogue_store.load(root / 'data/reading-catalogue.json')  # JSON único o troceado
-        catalogue.index_categories(data)
     else:
         data = dict(data)  # el catálogo es del carril de libros: el mercado se añade a una copia superficial
+    catalogue.con_indice(data)
     books = [b for b in data['libros'] if b['estado'] == 'publicado']
     publishers = read_json(root / 'data/reading-publishers.json')['editoriales']
     # Los sellos del directorio de manuscritos (Alfaguara, Planeta, Grijalbo…) tienen la misma ficha desde el 09/12 y se

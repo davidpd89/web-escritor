@@ -108,7 +108,7 @@ class FichaRenderizada(unittest.TestCase):
         cls.original = next(b for b in data['libros'] if b['estado'] == 'publicado' and b.get('isbn13') and m.amazon_destination(b))
 
     def render(self, **extra):
-        book = {k: v for k, v in self.original.items() if k not in ('traductores', 'otros_papeles', 'fragmento_url')}
+        book = {k: v for k, v in self.original.items() if k not in ('traductores', 'otros_papeles', 'fragmento_url', 'recursos_oficiales')}
         return m.render_book(self.data, {**book, **extra}, self.template)
 
     def test_isbn_en_la_ficha_tecnica_en_jsonld_y_meta(self):

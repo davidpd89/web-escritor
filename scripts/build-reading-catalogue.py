@@ -762,9 +762,15 @@ def index_categories(data, reparto=True):
     global CATEGORY_INDEX, REPARTO
     REPARTO = reparto
     index = {}
-    for r in data['libro_categorias']:
+    for r in data.get('libro_categorias', ()):
         index.setdefault(r['libro_id'], set()).add(r['categoria_id'])
     CATEGORY_INDEX = (data, index)
+
+
+def con_indice(data):
+    """Activa el índice de `data` si no es ya el activo: repetirlo tiraría lo calculado."""
+    if CATEGORY_INDEX is None or CATEGORY_INDEX[0] is not data:
+        index_categories(data)
 
 
 _CATALOGUE_CACHE: dict[str, object] = {}
