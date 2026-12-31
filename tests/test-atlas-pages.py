@@ -112,7 +112,7 @@ class AtlasPagesTest(unittest.TestCase):
     def test_entries_show_prices_questions_city_link_and_tagged_books(self) -> None:
         # 27/12/2026: las fichas ampliadas enseñan listas y preguntas, su propia fecha, su ciudad y sus libros.
         pages = json.loads(DATA.read_text(encoding="utf-8"))["pages"]
-        amplias = {slug: page for slug, page in pages.items() if page.get("books")}
+        amplias = {slug: page for slug, page in pages.items() if page.get("verified")}
         self.assertTrue(amplias)
         for slug, page in amplias.items():
             html = (ROOT / "atlas-literario" / slug / "index.html").read_text(encoding="utf-8")

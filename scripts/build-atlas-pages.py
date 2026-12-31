@@ -533,13 +533,17 @@ def section_html(s: dict) -> str:
             + "".join(f"<p><strong>{esc(q)}</strong> {esc(a)}</p>" for q, a in s.get("qa", [])))
 
 
-def entry_books(atlas: Atlas, page: dict) -> str:
+def chosen_books(atlas: Atlas, page: dict) -> str:
     """Libros elegidos para la ficha (editorial.json guarda la dirección y el título corto; portada y enlace salen del
     catálogo de ahora). Un libro que deja de estar en la web desaparece solo."""
     rows = [{**atlas.published[b["slug"]], "titulo": b["title"]} for b in page.get("books", []) if b["slug"] in atlas.published]
-    if not rows:
+    return "".join(book_item({**b, "portada": b.get("portada_local"), "amazon": b.get("amazon_busqueda_isbn")}) for b in rows)
+
+
+def entry_books(atlas: Atlas, page: dict) -> str:
+    items = chosen_books(atlas, page)
+    if not items:
         return ""
-    items = "".join(book_item({**b, "portada": b.get("portada_local"), "amazon": b.get("amazon_busqueda_isbn")}) for b in rows)
     heading = esc(page["books_title"])
     return (f'<h2 id="atlas-lecturas">{heading}</h2>'
             f'<div class="atlas-carousel" tabindex="0" role="region" aria-labelledby="atlas-lecturas"><ul class="atlas-books">{items}</ul></div>')
@@ -1061,9 +1065,16 @@ def book_item(b: dict) -> str:
         + "</li>")
 
 
-def books_block(city: dict) -> str:
+def books_block(atlas: Atlas, city: dict) -> str:
     if not city["libros"]:
-        return ""
+        # Oxford: ninguna novela con la ciudad como escenario demostrado, pero sí libros elegidos en su ficha.
+        page = atlas.pages.get(city["slug"], {})
+        items = chosen_books(atlas, page)
+        if not items:
+            return ""
+        heading = esc(page["books_title"])
+        return ficha_seccion("atlas-libros", heading, f'<div class="atlas-carousel" tabindex="0" role="region" aria-label="{heading}">'
+                             f'<ul class="atlas-books">{items}</ul></div>')
     items = "".join(book_item(b) for b in city["libros"])
     origin = data_origin(
         "Un libro entra si la sinopsis de su editorial dice que la historia pasa en la ciudad (frases como «en las calles de» "
@@ -1264,7 +1275,8 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
                + (f'<p class="atlas-pais">{bandera(city["pais"])}{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
     header = ficha_cabecera(fan(city["libros"]), heading, start_box(atlas, city), f"<p>{city_paragraph(city)}</p>")
     visits = visits_list(atlas, city["slug"])
-    tabs = [(i, t) for i, t, ok in (("atlas-libros", "Libros", city["libros"]), ("atlas-autores", "Autores", city["autores"]),
+    books = books_block(atlas, city)
+    tabs = [(i, t) for i, t, ok in (("atlas-libros", "Libros", books), ("atlas-autores", "Autores", city["autores"]),
                                     ("atlas-sitios", "Lugares", city["lugares"]), ("atlas-visitas", "Visitas", visits), ("atlas-ciudad", "La ciudad", True),
                                     ("atlas-preguntas", "Preguntas", True)) if ok]
     main = (
@@ -1272,7 +1284,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
         + breadcrumb_html([("Inicio", "/"), ("Atlas literario", "/atlas-literario/"), (name, None)])
         + header + ficha_pestanas(tabs)
         + f'<div class="atlas-city" data-pagefind-filter="atlas_entity:destination">'
-        + books_block(city) + authors_block(city) + places_block(city)
+        + books + authors_block(city) + places_block(city)
         + (ficha_seccion("atlas-visitas", VISITS_TITLE, visits) if visits else "") + city_section(atlas, city, cities) + faq_block(faq) + "</div>"
         + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(fecha_es(atlas.ed["verified"]))}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
