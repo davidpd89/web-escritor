@@ -198,6 +198,19 @@ srv.close();
       assert.equal(st.t,10000);
       assert.equal(st.urls.filter(u=>u.startsWith('cmp:')).length,1);
     }
+    // La API falla una vez (límite de peticiones) y luego contesta «ahead»: se reintenta y es SUPERSEDED, no rojo.
+    {
+      const LIVE='a'.repeat(40), EXP='b'.repeat(40);
+      let consultas=0;
+      const {opts}=rig((u)=>u.includes('/version.json')?json(200,{sha:LIVE})
+        :u.includes(`/_release/${LIVE}.json`)?json(200,{schemaVersion:1,sha:LIVE})
+        :u.startsWith('cmp:')?(++consultas===1?json(403,{}):json(200,{status:'ahead'})):json(404));
+      const {r,w}=await capture(()=>assertProductionRelease({origin:'http://x',sha:EXP,label:'m9',strict:true,exitOnSuperseded:false,
+        compareUrlFn:(a,b)=>`cmp:${a}...${b}`,...opts}));
+      assert.equal(r.superseded,true);
+      assert.equal(consultas,2);
+      assert.match(w.join(' | '),/respondió 403/);
+    }
   }finally{
     for(const [k,v] of Object.entries(saved)){if(v===undefined) delete process.env[k]; else process.env[k]=v}
     fs.rmSync(tmp,{recursive:true,force:true});
@@ -212,6 +225,8 @@ srv.close();
   const qa=path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/,'$1')),'..','qa');
   const manual=fs.readdirSync(qa).filter(f=>f.endsWith('.mjs')&&f!=='production-release-marker.mjs')
     .filter(f=>fs.readFileSync(path.join(qa,f),'utf8').includes('/_release/'));
+  const audit=fs.readFileSync(path.join(qa,'..','.github','workflows','postdeploy-deep-audit.yml'),'utf8');
+  assert.match(audit.split(/^jobs:/m)[0],/^  GITHUB_TOKEN: /m,'la auditoría pasa el token: sin él la API limita por IP');
   assert.deepEqual(manual,[],`marker fetched by hand (use assertProductionRelease): ${manual.join(', ')}`);
 }
 console.log('PASS production release marker selftest');

@@ -32,6 +32,9 @@ env:
   GIT_HTTP_LOW_SPEED_TIME: '120'
   # Estricto (solo hoy) en push, cron y dispatch; en PR, la gracia de site_clock (unos generados de ayer no tumban la PR).
   RELOJ_ESTRICTO: ${{ github.event_name == 'pull_request' && '0' || '1' }}
+  # qa/production-release-marker.mjs pregunta a la API si la web ya sirve una versión posterior. Sin token va anónima
+  # y comparte 60 consultas por hora con todos los que usan la misma IP del runner (31/12, run 52957059322).
+  GITHUB_TOKEN: ${{ github.token }}
 
 jobs:
   # Cron: como mucho una auditoría completa al día (UTC); a mano siempre. Ver scripts/postdeploy_ventana.py.

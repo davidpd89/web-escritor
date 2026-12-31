@@ -47,14 +47,18 @@ async function liveSuperseded({base, expected, compareUrlFn, timeoutMs, fetchFn=
     const want=safeSha(expected);
     if(!live||!want||live===want) return null;
     if(seen.has(live)) return seen.get(live);
-    seen.set(live,null);
     const m=await fetchFn(`${base}/_release/${live}.json?qa_release=live`,{headers:{'cache-control':'no-cache'},signal:AbortSignal.timeout(timeoutMs)});
     if(m.status!==200) return null;
     assert.deepEqual(await m.json(),{schemaVersion:1,sha:live});
     const headers={'user-agent':'david-porto-production-release-marker/1.0',accept:'application/vnd.github+json'};
     if(process.env.GITHUB_TOKEN) headers.authorization=`Bearer ${process.env.GITHUB_TOKEN}`;
     const c=await fetchFn(compareUrlFn(want,live),{headers,signal:AbortSignal.timeout(timeoutMs)});
-    if(c.status!==200) return null;
+    // 31/12 (run 52957059322): la API negó una consulta y ese «no sé» se recordaba como «no es posterior», así que
+    // 19 intentos acabaron en rojo con la web bien. Solo se recuerda una respuesta de verdad.
+    if(c.status!==200){
+      console.warn(`WARN release marker: la API de GitHub respondió ${Number(c.status)} al comparar versiones; se reintenta`);
+      return null;
+    }
     const status=String((await c.json()).status||'');
     const result=status==='ahead'?live:null;
     seen.set(live,result);
