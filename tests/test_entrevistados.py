@@ -95,6 +95,13 @@ class Autopublicados(unittest.TestCase):
             self.assertFalse(portada_provisional.en_la_web({**LIBRO, 'autopublicado': True, 'autorizacion_o_base_uso': portada_provisional.GENERATED_BASIS}))
             self.assertFalse(portada_provisional.en_la_web({**LIBRO, 'autopublicado': True, 'estado': 'borrador'}))
 
+    def test_los_que_david_conserva_tienen_pagina(self):
+        libro = {**LIBRO, 'autopublicado': True}
+        with mock.patch.object(entrevistas, 'isbn_entrevistados', return_value=frozenset()):
+            self.assertFalse(portada_provisional.en_la_web(libro))
+            for isbn in portada_provisional.AUTOPUBLICADOS_CON_PAGINA:
+                self.assertTrue(portada_provisional.en_la_web({**libro, 'isbn13': isbn}))
+
     def test_un_fichero_roto_no_para_la_carga(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = raiz(tmp)

@@ -83,6 +83,12 @@ def con_titulo_provisional(book: dict) -> bool:
     return bool(TITULO_PROVISIONAL.fullmatch((book.get('titulo') or '').strip()))
 
 
+# Autopublicados que David ha decidido conservar uno a uno, por ISBN.
+AUTOPUBLICADOS_CON_PAGINA = frozenset({
+    '9798199834025',  # «Te lo digo como amiga»: el que más enseñaba la IA de Google (31/12/2026)
+})
+
+
 def en_la_web(book: dict) -> bool:
     """¿Tiene el libro página en la web? Publicado y con portada real (David, 22/12: «quitar de la web los libros sin
     portada»). Los de portada provisional siguen en el catálogo con sus datos y vuelven solos cuando llega la portada.
@@ -90,11 +96,12 @@ def en_la_web(book: dict) -> bool:
     índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó.
     Tampoco los autopublicados (David, 23/12: la web es solo de libros con editorial): `autopublicado: true` lo
     deriva cada carga con el detector único (reading_autopublicado); el dato se conserva, solo no se publica.
-    Única excepción (David, 30/12): el libro de alguien entrevistado en «La voz del libro», por su ISBN; la carga puede
-    volver a marcarlo y sigue teniendo página.
+    Dos excepciones, por ISBN: el libro de alguien entrevistado en «La voz del libro» (David, 30/12) y los de
+    AUTOPUBLICADOS_CON_PAGINA; la carga puede volver a marcarlos y siguen teniendo página.
     Ni los que aún llevan el título de trabajo de la editorial: entran solos cuando llega el bueno."""
     return (book.get('estado') == 'publicado' and not es_provisional(book)
-            and (book.get('autopublicado') is not True or book.get('isbn13') in entrevistas.isbn_entrevistados())
+            and (book.get('autopublicado') is not True or book.get('isbn13') in AUTOPUBLICADOS_CON_PAGINA
+                 or book.get('isbn13') in entrevistas.isbn_entrevistados())
             and not con_titulo_provisional(book))
 
 
