@@ -8,12 +8,12 @@ la suya, igual en Open Graph que en Twitter.
 from __future__ import annotations
 
 import re
-import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 import tarjetas_compartir as tarjetas  # noqa: E402
 
 CARPETA = f"{tarjetas.SITE}/{tarjetas.CARPETA}/"
@@ -55,8 +55,8 @@ if tarjetas.aplicar(libro, "recomendaciones/libros/uno/index.html") != libro:
 if f"{CARPETA}sagas.jpg" not in tarjetas.aplicar(libro, "recomendaciones/sagas/index.html"):
     errors.append("el índice de sagas no lleva su tarjeta")
 
-paginas = subprocess.run(["git", "ls-files", "-z", "--", "*.html"], cwd=ROOT, check=True,
-                         capture_output=True).stdout.decode("utf-8").split("\0")
+paginas = arbol_publicado.run(["git", "ls-files", "-z", "--", "*.html"], cwd=ROOT, check=True,
+                              capture_output=True).stdout.decode("utf-8").split("\0")
 con_tarjeta = 0
 for rel in filter(None, paginas):
     ruta = ROOT / rel

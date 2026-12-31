@@ -61,7 +61,8 @@ class CorreoError(SystemExit):
 def _html(frase):
     frase = escape(frase, quote=False)
     frase = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', frase)
-    return re.sub(r'\[(.+?)\]\((https://[^\s)]+)\)', rf'<a href="\2" style="color:{AZUL};text-decoration:underline;">\1</a>', frase)
+    return re.sub(r'\[(.+?)\]\((https://[^\s)]+)\)',
+                  lambda m: f'<a href="{m.group(2)}" style="color:{AZUL};text-decoration:underline;">{m.group(1)}</a>', frase)
 
 
 def _plano(frase):
