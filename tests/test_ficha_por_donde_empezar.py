@@ -165,7 +165,7 @@ class PorDondeEmpezarTest(unittest.TestCase):
                 mock.patch.object(builder, 'audit_ratings', lambda root=None: {}):
             html = builder.render_book(data, books[1], TEMPLATE)
         self.assertEqual(html.count('¿Por dónde empezar?</summary>'), 1)
-        self.assertIn('<ol class="catalogue-author-start">', html)
+        self.assertIn('<ol class="catalogue-author-start bk-motivos">', html)
         self.assertLess(html.index('id="book-faq"'), html.index('¿Por dónde empezar?</summary>'))
 
     def test_real_audit_file_is_read(self):

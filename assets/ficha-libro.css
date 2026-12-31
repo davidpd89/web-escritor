@@ -173,7 +173,18 @@ html.v1 .bk .bk-preguntas summary::after{content:"+" / "";position:absolute;righ
 html.v1 .bk .bk-preguntas details[open]>summary::after{content:"–" / "";}
 html.v1 .bk .bk-preguntas details>:not(summary){max-width:none;margin:0;padding:0 1rem .9rem;color:#384250;font-size:.88rem;line-height:1.6;}
 html.v1 .bk .bk-preguntas details>:is(ul,ol){padding-left:2rem;list-style:disc;}
-html.v1 .bk .bk-preguntas .catalogue-author-start li{margin:0 0 .6rem;padding:0;border:0;background:none;list-style:none;}
+/* Tarjetas con portada, título y por qué: por dónde empezar, autores parecidos y colecciones de un sello. */
+html.v1 .bk .catalogue-author-start.bk-motivos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.9rem;margin:0;padding:0;list-style:none;}
+html.v1 .bk .catalogue-author-start.bk-motivos>li{position:relative;display:flex;gap:1rem;align-items:flex-start;margin:0;padding:1rem;border:1px solid var(--bk-linea);border-radius:12px;background:#fff;list-style:none;}
+html.v1 .bk .catalogue-author-start.bk-motivos>li:has(a):hover{border-color:var(--catalogue-blue);}
+html.v1 .bk .bk-motivos>li>div{flex:1;min-width:0;}
+html.v1 .bk .bk-motivos strong{font:700 1rem/1.35 var(--font-ui);}
+html.v1 .bk .bk-motivos strong a{line-height:inherit;}
+html.v1 .bk .bk-motivos strong a::after{content:"";position:absolute;inset:0;border-radius:12px;}
+html.v1 .bk .bk-motivos p{margin:.35rem 0 0;color:#384250;font:400 .88rem/1.55 var(--font-ui);}
+html.v1 .bk .bk-motivos__portada{flex:none;width:76px;}
+html.v1 .bk .bk-motivos__portada img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 3px 8px rgba(23,20,18,.18);}
+html.v1 .bk .bk-preguntas .catalogue-author-start.bk-motivos{padding:0 1rem 1rem;}
 
 /* Compra a mano en el móvil: aparece al pasar de largo el botón (reading-catalogue.js). */
 .bk-fija{display:none;}

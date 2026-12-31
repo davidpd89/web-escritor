@@ -39,9 +39,6 @@ html.v1 .bk-perfil .bk-bloque{margin:0 0 2.2rem;}
 html.v1 .bk-perfil .bk-bloque>h2{margin-bottom:.8rem;}
 html.v1 .bk-perfil :is(.bk-bloque,.bk-plegada) h3{margin:1.1rem 0 .5rem;font:700 1rem/1.35 var(--font-ui);}
 html.v1 .bk-perfil .bk-bloque .catalogue-grid{margin-top:.4rem;}
-html.v1 .bk-perfil .catalogue-author-start{padding-left:1.25rem;}
-html.v1 .bk-perfil .catalogue-author-start li{margin:0 0 .8rem;}
-html.v1 .bk-perfil .catalogue-author-start p{margin-top:.2rem;font-size:.93rem;line-height:1.55;}
 html.v1 .bk-perfil .bk-plegada{margin:0 0 .8rem;padding:0;}
 html.v1 .bk-perfil .bk-plegada>summary{position:relative;display:flex;align-items:center;min-height:56px;padding:.8rem 3rem .8rem 1.5rem;list-style:none;cursor:pointer;}
 html.v1 .bk-perfil .bk-plegada>summary::-webkit-details-marker{display:none;}
@@ -57,6 +54,10 @@ html.v1 .bk-perfil :is(.bk-plegada__cuerpo li,.bk-ranking li,.bk-ranking li>span
 /* Premios: la obra ganadora va en letra menor (17 px de alto). */
 html.v1 .bk-perfil .bk-ranking small>a{padding-block:4px;}
 html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
+/* La biografía, bajo la cabecera y distinta de las preguntas. */
+html.v1 .bk-perfil .bk-biografia{margin:1.4rem 0 1.6rem;border:1px solid var(--bk-linea);border-inline-start:4px solid var(--catalogue-blue);background:#fff;}
+html.v1 .bk-perfil .bk-preguntas .bk-larga{grid-column:1/-1;}
+html.v1 .bk-perfil .bk-preguntas .bk-ranking{padding-left:1rem;list-style:none;}
 
 /* Próximos y novedades: una fila que se desliza (también en escritorio, 27/12 p19), con la tarjeta del catálogo, su
    fecha y sus enlaces. La rejilla dejaba una fila con uno o dos libros sueltos y alargaba mucho la página. */
