@@ -43,6 +43,8 @@ CODIGO = {
     'test_amazon_listados_aplicar.PublicacionTest.test_el_listado_llega_al_catalogo_y_al_mercado_sin_registro_de_ficha',
     # Libros sintéticos a, b, c… con opiniones de prueba: comprueba cómo se leen las temporadas de la ficha.
     'test_reading_taxonomy_children.ChildrenGenreTests.test_seasons_marked_by_the_ficha',
+    # Frases de prueba, no sinopsis del catálogo: cuándo se une una palabra partida por el guion de imprenta.
+    'test_reading_normalizar.PalabraPartidaPorElGuion.test_se_une_y_la_raya_de_inciso_no',
     # Muestra verificada de Amazon guardada en tests/fixtures: prueban la carga con datos fijos, no un libro del catálogo.
     'test_amazon_formatos_verificados.MuestraVerificada.test_la_muestra_es_real_y_suficiente',
     'test_amazon_formatos_verificados.MuestraVerificada.test_el_caso_de_control_queda_con_kindle',
