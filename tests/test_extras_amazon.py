@@ -83,6 +83,8 @@ class Extras(unittest.TestCase):
         self.assertEqual(html.count('is-sin-cartel'), 1)
         self.assertRegex(html, r'<a class="bk-pantalla__cartel"[^>]*tabindex="-1" aria-hidden="true"')
         self.assertNotIn('<a class="bk-pantalla__cartel"', extras.lista_piezas([cartel], '', HOY))
+        self.assertIn('is-sin-cartel', extras.lista_piezas([cartel, VIEJA], TAG, HOY))
+        self.assertNotIn('is-sin-cartel', extras.lista_piezas([VIEJA], TAG, HOY))  # ninguna con carátula: sin huecos
 
     def test_el_alta_de_prime_va_aparte_y_solo_si_hay_algo_incluido(self):
         self.assertEqual(extras.lista_piezas([CINE, CINE], TAG, HOY).count('bk-pantalla__alta'), 1)

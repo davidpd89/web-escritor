@@ -49,6 +49,7 @@ STATE = ROOT / '.local/reading-texts/state.json'
 AUTHOR_OUT = ROOT / '.local/reading-author-texts/out'  # fichas de autor: scripts/reading-author-texts.py
 PUBLISHER_OUT = ROOT / '.local/reading-publisher-texts/out'  # fichas de sello: scripts/reading-publisher-texts.py
 SCREEN_OUT = ROOT / '.local/reading-screen-texts/out'  # películas y series: scripts/reading-screen-texts.py
+SAGA_OUT = ROOT / '.local/reading-saga-texts/out'  # páginas de saga: scripts/reading-saga-texts.py
 PLACES_OUT = ROOT / '.local/reading-places/out'  # lugares de cada libro, para el atlas: scripts/reading-places.py
 CLASIFICACION = ROOT / '.local/reading-texts/clasificacion.json'  # segunda opinión de ChatGPT sobre género y público
 VEREDICTOS = ROOT / '.local/clasificacion-veredictos/estado.json'  # scripts/reading-classification-verdicts.py
@@ -2106,10 +2107,11 @@ _INTERCALADAS = {'n': 0}
 _PREPARADAS = {}
 
 
-# Lo que se escribe entre lotes de libros. Los autores van un turno sí y otro no: el 27/12 quedaban 23.000 por escribir,
-# frente a unos 260 sellos, 670 obras llevadas a la pantalla y los lugares de cada libro para el atlas.
-FICHAS = {'autor': 'reading-author-texts', 'editorial': 'reading-publisher-texts', 'pantalla': 'reading-screen-texts', 'lugares': 'reading-places'}
-CICLO = ('autor', 'editorial', 'autor', 'pantalla', 'autor', 'lugares')
+# Lo que se escribe entre lotes de libros. Las sagas van un turno sí y otro no (31/12): son unas 900 páginas que se buscan y
+# no tenían ni una línea propia, y lo que queda de autores es casi todo gente con un solo libro.
+FICHAS = {'autor': 'reading-author-texts', 'editorial': 'reading-publisher-texts', 'pantalla': 'reading-screen-texts',
+          'saga': 'reading-saga-texts', 'lugares': 'reading-places'}
+CICLO = ('saga', 'autor', 'saga', 'editorial', 'saga', 'pantalla', 'saga', 'lugares')
 
 
 def tipo_de_turno(turno):
@@ -2582,10 +2584,11 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     authors_out = AUTHOR_OUT if out == OUT else out.parent / 'author-texts-none'
     publishers_out = PUBLISHER_OUT if out == OUT else out.parent / 'publisher-texts-none'
     screen_out = SCREEN_OUT if out == OUT else out.parent / 'screen-texts-none'
+    saga_out = SAGA_OUT if out == OUT else out.parent / 'saga-texts-none'
     places_out = PLACES_OUT if out == OUT else out.parent / 'places-none'
     verdicts_state = VEREDICTOS if out == OUT else out.parent / 'veredictos-none.json'
     pending_verdicts = any(isinstance(e, dict) and e.get('aceptado') for e in (read_json(verdicts_state, {}) or {}).values())
-    nada_nuevo = not texts and not any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out, places_out))         and not pending_verdicts
+    nada_nuevo = not texts and not any(any(d.glob('*.json')) for d in (authors_out, publishers_out, screen_out, saga_out, places_out))         and not pending_verdicts
     interrumpida = recuperar_interrumpida(publisher)
     if nada_nuevo and interrumpida:
         # Sin textos nuevos la PR anterior no se sustituye: se retoma por el camino de siempre (regenerar y publicar).
@@ -2640,6 +2643,8 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     # Películas y series de los libros (scripts/reading-screen-texts.py).
     if any(screen_out.glob('*.json')):
         load_module('reading_screen_texts', 'scripts/reading-screen-texts.py').copy_valid(tree, screen_out)
+    if any(saga_out.glob('*.json')):
+        load_module('reading_saga_texts', 'scripts/reading-saga-texts.py').copy_valid(tree, saga_out)
     if any(places_out.glob('*.json')):
         load_module('reading_places', 'scripts/reading-places.py').copy_valid(tree, places_out)
     # Restos de ChatGPT (marcas entity, citas, campos internos) de todo lo copiado: así no vuelven en cada tanda.
@@ -2704,10 +2709,12 @@ def _publish_once(out, publisher):  # skipcq: PY-R1000 - heredada, refactor con 
     authors_count = len([p for p in paths if p.startswith('data/reading-author-texts/')])
     publishers_count = len([p for p in paths if p.startswith('data/reading-publisher-texts/')])
     screen_count = len([p for p in paths if p.startswith('data/reading-screen-texts/')])
+    saga_count = len([p for p in paths if p.startswith('data/reading-saga-texts/')])
     title = f'Orientación propia en {count} fichas de lectura' + (f', {authors_count} de autor' if authors_count else '') \
-        + (f', {publishers_count} de editorial' if publishers_count else '') + (f', {screen_count} de películas y series' if screen_count else '')
+        + (f', {publishers_count} de editorial' if publishers_count else '') + (f', {screen_count} de películas y series' if screen_count else '') \
+        + (f', {saga_count} de saga' if saga_count else '')
     if verdicts_count:
-        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count or publishers_count or screen_count else \
+        title = (title + f' y {verdicts_count} veredictos de clasificación') if count or authors_count or publishers_count or screen_count or saga_count else \
             f'Veredictos de clasificación de {verdicts_count} libros'
     git('switch', '-q', '-c', branch, cwd=tree)
     git_add(paths, cwd=tree)

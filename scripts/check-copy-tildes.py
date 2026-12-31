@@ -443,6 +443,7 @@ def files():
 AUTHOR_PAGE = re.compile(r"(?:^|/)recomendaciones/autores/([^/]+)/index\.html$")
 PERSON_PAGE = re.compile(r"(?:^|/)recomendaciones/(?:autores|traductores|ilustradores|narradores|actores|directores|musicos)/[^/]+/index\.html$")
 PUBLISHER_PAGE = re.compile(r"(?:^|/)recomendaciones/editoriales/([^/]+)/index\.html$")
+SAGA_PAGE = re.compile(r"(?:^|/)recomendaciones/sagas/([^/]+)/index\.html$")
 
 
 BOOK_PAGE = re.compile(r"(?:^|/)recomendaciones/libros/[^/]+/index\.html$")
@@ -475,6 +476,8 @@ def own_title_words(rel: str) -> set[str]:
     folder = "data/reading-author-texts"
     if not match:
         match, folder = PUBLISHER_PAGE.search(rel), "data/reading-publisher-texts"
+    if not match:
+        match, folder = SAGA_PAGE.search(rel), "data/reading-saga-texts"
     if not match:
         return set()
     path = ROOT / folder / f"{match.group(1)}.json"

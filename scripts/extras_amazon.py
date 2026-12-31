@@ -173,7 +173,7 @@ def fila_tarjeta(libro, tag, hoy):
     hay, filas = en_pantalla(libro), ''
     video = next((p for p in hay['piezas'] if p.get('asin')), None)
     if video:
-        nombre, ver = 'Serie' if video['tipo'] in SERIES else 'Película', f'{AMAZON}/dp/{video["asin"]}'
+        nombre, ver = ('Serie' if video['tipo'] in SERIES else 'Película') + (' de la saga' if hay['saga'] else ''), f'{AMAZON}/dp/{video["asin"]}'
         texto, url, gc, mas = (('Gratis con Prime', PRIME, 'prime-prueba-tarjeta', 'prueba de Amazon Prime que se renueva de pago') if _con_prime(video, hoy)
                                else ('Prime Video', ver, 'prime-video-tarjeta', 'para alquilar o comprar'))
         filas = _celda(f'pantalla:{EN_PRIME}', nombre, texto, url, gc, titulo_y_anio(video), mas, tag, ver)
@@ -281,6 +281,8 @@ def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-fi
     """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla. `gente`:
     {(campo, nombre): página} de quienes tienen la suya."""
     fichas, gente = [], gente or {}
+    # Si ninguna tiene carátula, los recuadros vacíos solo alargan la página.
+    con_cartel = any(p.get('imagen') for p in piezas)
 
     def nombre(campo, n, papel=''):
         url = gente.get((campo, n))
@@ -296,7 +298,7 @@ def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-fi
                      + f'Ver en Prime Video<span class="sr-only">: {escape(titulo_y_anio(p))} (otra pestaña)</span></a>')
         texto = (textos or {}).get(p['id'])
         gratis = f'<span class="bk-pantalla__prime">Inclui{"do" if p["tipo"] in MASCULINO else "da"} con Prime</span>' if enlace and _con_prime(p, hoy) else ''
-        fichas.append(f'<li>{_caratula(p, enlace, medicion)}<p class="bk-pantalla__clase"><span class="bk-pantalla__tipo">{escape(p["tipo"])}</span>{gratis}</p>'
+        fichas.append(f'<li>{_caratula(p, enlace, medicion) if con_cartel else ""}<p class="bk-pantalla__clase"><span class="bk-pantalla__tipo">{escape(p["tipo"])}</span>{gratis}</p>'
                    f'<h3>{escape(titulo_y_anio(p))}</h3>' + (f'<p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>' if meta else '')
                    + (f'<p class="bk-pantalla__original">Título original: {escape(p["original"])}</p>' if p.get('original') else '')
                    + (f'<p>{escape(texto)}</p>' if texto else '')
