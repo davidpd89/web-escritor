@@ -6339,22 +6339,48 @@ def similar_authors(a, data, books, all_authors, limit=6):
     # Los mismos géneros dan la misma lista: con una página por cada uno de los 26.000 autores, compararlos todos con
     # todos no acaba. Se guarda la lista sin quitar al propio autor, con hueco de sobra para el límite.
     if _SIMILAR_MODEL.get('listas_de') is not all_authors:
-        _SIMILAR_MODEL.update(listas={}, listas_de=all_authors)
+        _SIMILAR_MODEL.update(listas={}, listas_de=all_authors, grupos=_grupos_por_genero(all_authors, by_author))
     hechas, clave = _SIMILAR_MODEL['listas'], frozenset(mine)
     if limit < SIMILAR_GUARDADOS and clave in hechas:
         return [o for o in hechas[clave] if o['nombre'] != a['nombre']][:limit]
-    ranked = []
-    for other in all_authors:
-        theirs = by_author.get(other['nombre'], set())
-        shared = mine & theirs
-        if other['nombre'] in COLLECTIVE_AUTHORS or not shared:
-            continue
-        score = round(sum(weight[g] ** 2 for g in sorted(shared)) / (norm_mine * (norms[other['nombre']] or 1)), 9)
+    # Se puntúa cada combinación de géneros, no cada autor, y solo las que comparten alguno (31/12/2026: autor por autor,
+    # preparar la cola de textos y publicarlos pasaba de una hora).
+    grupos, con_genero = _SIMILAR_MODEL['grupos']
+    suma = {}
+    for g in sorted(mine):
+        peso = weight[g] ** 2
+        for i in con_genero.get(g, ()):
+            suma[i] = suma.get(i, 0) + peso
+    puntuados = {}
+    for i, total in suma.items():
+        norma, autores = grupos[i][0], grupos[i][1]
+        score = round(total / (norm_mine * (norms[norma] or 1)), 9)
         if score >= 0.35:
-            ranked.append((-score, other['nombre'], other))
-    ordenados = [o for _, _, o in sorted(ranked, key=lambda t: (t[0], t[1]))[:max(limit + 1, SIMILAR_GUARDADOS)]]
+            puntuados.setdefault(score, []).append(autores)
+    cuantos, ordenados = max(limit + 1, SIMILAR_GUARDADOS), []
+    for score in sorted(puntuados, reverse=True):
+        empatados = [o for autores in puntuados[score] for o in autores[:cuantos]]
+        ordenados += sorted(empatados, key=lambda o: o['nombre'])
+        if len(ordenados) >= cuantos:
+            break
+    ordenados = ordenados[:cuantos]
     hechas[clave] = ordenados
     return [o for o in ordenados if o['nombre'] != a['nombre']][:limit]
+
+
+def _grupos_por_genero(all_authors, by_author):
+    """Autores que comparten exactamente los mismos géneros, y qué grupos tiene cada género."""
+    por_clave = {}
+    for o in all_authors:
+        generos = by_author.get(o['nombre'])
+        if generos and o['nombre'] not in COLLECTIVE_AUTHORS:
+            por_clave.setdefault(frozenset(generos), []).append(o)
+    grupos, con_genero = [], {}
+    for generos, autores in por_clave.items():
+        for g in generos:
+            con_genero.setdefault(g, []).append(len(grupos))
+        grupos.append((autores[0]['nombre'], sorted(autores, key=lambda o: o['nombre'])))
+    return grupos, con_genero
 
 
 AUTHOR_WORK_NUMBER = re.compile(r'\s*:\s*(\d{1,4})\s*$')
