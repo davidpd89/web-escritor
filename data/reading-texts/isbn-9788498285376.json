@@ -4,35 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición crítica de doscientas sesenta y dos páginas, útil para filólogos e historiadores del teatro del siglo XVIII. Recupera una tragedia temprana de Cándido María Trigueros con amplio aparato introductorio.",
+      "texto": "Especialistas en dramaturgia dieciochesca y filólogos hallan aquí una tragedia de corte griego acompañada de aparato crítico. Las 122 primeras páginas preparan la lectura de Ciane de Siracusa en este volumen de 262 páginas.",
       "evidencias": [
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El cruce entre modelo clásico y preceptiva neoclásica vertebra la pieza temprana de Cándido María Trigueros. Su enfoque prioriza el contexto textual y la fijación filológica frente a la puesta en escena comercial.",
+      "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Combina el molde griego con reglas neoclásicas y destina las ciento veintidós primeras páginas al estudio preliminar del Dr. Álvaro Ibáñez Chacón. El interés radica en el cotejo textual.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La banda y la flor comparte el rescate de dramaturgia histórica en colección académica, pero cambia de siglo y registro. Este tomo se detiene en el clasicismo ilustrado frente a la comedia palatina.",
+      "texto": "Frente a La banda y la flor, cambia el enredo palatino barroco por la contención trágica ilustrada con estudio preliminar. Con Abordajes comparte la mirada crítica sobre el texto, pero se ciñe a una obra neoclásica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788484899051"
+        "isbn-9788484899051",
+        "isbn-9788433878045"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "083ed7e2a57bc058",
+  "fuente_hash": "7450469926f507e0",
   "origen": "gemini-web"
 }

@@ -1,30 +1,29 @@
 {
   "id": "isbn-9788416540693",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Útil para quienes prefieran una aproximación visual a los mecanismos del beneficio y la producción antes de afrontar el tratado. Karl Marx llega en cuatrocientas páginas con traducción de Maite Madinabeitia.",
+      "texto": "Ayuda a lectores que quieren acercarse a Karl Marx en manga antes que al tratado completo. Sus 400 páginas siguen a los propietarios del dinero y de la fuerza de trabajo hasta la producción.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El secreto de la obtención de beneficios se explica con viñetas y con la traducción de Maite Madinabeitia. El formato cambia la entrada a la obra, pero el asunto sigue siendo el lugar oculto de la producción.",
+      "evidencias": [
+        "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Traduce a secuencia gráfica el tránsito del dinero y la fuerza de trabajo por el espacio productivo. Prioriza la claridad de escena sobre el aparato crítico exhaustivo.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Resume el mismo núcleo conceptual que El capital: Crítica de la economía política. Antología, pero cambia el ensayo por la narración secuencial. Frente a El CAPITAL. OBRA Completa, reduce la densidad documental para ganar accesibilidad.",
+      "texto": "El capital en antología ofrece el texto de Karl Marx seleccionado para leerlo en prosa. El CAPITAL. OBRA Completa apunta a la obra entera, mientras que el manga recorta el camino con dibujos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788420674261",
@@ -35,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1cc1fab5d457ba91",
-  "origen": "gemini-web"
+  "fuente_hash": "5c17f28e3233bca0",
+  "origen": "meta-web"
 }

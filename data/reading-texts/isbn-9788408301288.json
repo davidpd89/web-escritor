@@ -1,47 +1,49 @@
 {
   "id": "isbn-9788408301288",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta crónica autobiográfica sobre la juventud y la amistad está pensada para quienes disfrutan de los relatos confesionales con ironía. Dolly Alderton repasa sus tropiezos sentimentales y los afectos que sostienen sus veinte años.",
+      "texto": "Las amistades femeninas durante la veintena son el centro de estas memorias de Dolly Alderton. Interesan a lectores de relatos autobiográficos sobre los primeros años de la vida adulta, con humor y episodios sentimentales difíciles. Las relaciones entre amigas tienen tanto peso como las experiencias amorosas.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El libro alterna episodios cómicos y balances afectivos sin seguir una trama de ficción convencional. Su fuerza reside en el retrato de un grupo cercano frente a la precariedad emocional.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cantos tintados y encuadernación en tapa dura distinguen esta tirada de Booket, que conserva la traducción de Anna Valor Blanquer. Es una presentación pensada para regalar o conservar sin añadir material nuevo.",
+      "texto": "Los cantos tintados distinguen esta tirada limitada de Todo lo que sé sobre el amor. Publicada el 9 de abril de 2025, conserva la traducción de Anna Valor Blanquer y presenta las memorias de Dolly Alderton en una edición especial de tapa dura. El cambio es de presentación: la historia autobiográfica sigue centrada en la amistad y las relaciones de la veintena.",
       "evidencias": [
+        "titulo",
+        "fecha_publicacion",
         "edicion",
-        "editorial",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los desengaños sentimentales y las amistades que acompañan el paso a la edad adulta se cuentan desde la experiencia personal de Dolly Alderton. El humor convive con los momentos de vulnerabilidad y las relaciones fallidas. La amistad femenina funciona como eje del relato, no como un asunto secundario respecto a las parejas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Ghosting, su debut de ficción, aquí predomina el ensayo memorialístico en primera persona. Con Querida Dolly comparte el consejo y la complicidad de la autora, pero con una estructura más narrativa.",
+      "texto": "Querida Dolly comparte las cuestiones sobre amor y amistad, pero las desarrolla desde las consultas y respuestas de la autora, mientras que Todo lo que sé sobre el amor parte de sus propias vivencias. Ghosting también se ocupa de las relaciones sentimentales, aunque lo hace mediante una novela. Aquí el punto de partida es autobiográfico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408334781",
-        "isbn-9788408283751"
+        "isbn-9788408283751",
+        "isbn-9788408334781"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "671b7f8b828b4150",
-  "origen": "gemini-web"
+  "fuente_hash": "4ab338dcf01a097d",
+  "origen": "copilot-web"
 }

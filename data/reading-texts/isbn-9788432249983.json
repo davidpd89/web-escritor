@@ -1,51 +1,49 @@
 {
   "id": "isbn-9788432249983",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien lea la crónica callejera sin rodeos hallará en Pedro Lemebel una voz afilada y cercana. Sus estampas pasan de Bellavista y el norte de Chile a Buenos Aires o Cuba.",
+      "texto": "Las crónicas íntimas de Pedro Lemebel interesan a lectores de literatura autobiográfica y memoria urbana latinoamericana. El autor recoge encuentros amorosos, amistades y experiencias de la noche santiaguina. Su escritura alterna la observación social con recuerdos personales y desplazamientos por Chile, Cuba y Buenos Aires.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Reúne 232 páginas entre el testimonio íntimo, la escena nocturna y el pulso político. El hilo no es una trama cerrada, sino el roce constante entre deseo, precariedad y calle.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Seix Barral publica esta edición en tapa blanda dentro de Biblioteca Breve, con prólogo de Cynthia Rimsky. Llegó a librerías el 3 de junio de 2026 en formato impreso y digital.",
+      "texto": "Adiós mariquita linda incorpora un prólogo de Cynthia Rimsky que acompaña las crónicas de Pedro Lemebel. La edición reúne textos sobre sus relaciones personales y sus recorridos por Santiago y otros lugares. Esta presentación permite acceder a su vertiente autobiográfica con una introducción firmada por otra escritora.",
       "evidencias": [
-        "editorial",
-        "edicion",
         "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles"
+        "autores",
+        "edicion",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La vida nocturna de Santiago y los encuentros afectivos articulan una escritura donde lo íntimo convive con la denuncia. Lemebel parte de experiencias personales, amistades y viajes para observar las relaciones sociales y sexuales. El enfoque es fragmentario y testimonial, con episodios vinculados a Bellavista, el norte de Chile y Cuba.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mantiene el cruce entre afecto y militancia de Tengo miedo torero, también de Pedro Lemebel, pero abandona la novela unitaria por piezas breves. Cambia el registro si se pasa a El fin de los buenos tiempos, centrado en lazos familiares.",
+      "texto": "Tengo miedo torero comparte con Adiós mariquita linda la relación entre sexualidad y contexto político, pero desarrolla una historia de amor mediante una novela. Adiós mariquita linda reúne experiencias y observaciones personales de Pedro Lemebel. El estafador también parte de hechos concretos, aunque utiliza la investigación periodística para reconstruir un engaño.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788432249990",
-        "isbn-9788432220753"
+        "isbn-9788499429755"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ea329bad905fd52a",
-  "origen": "gemini-web"
+  "fuente_hash": "106db64c9dc8f4c9",
+  "origen": "copilot-web"
 }

@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788417560812",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores del terror gótico redescubren a Henry James a través de las ilustraciones de Ana Juan. Su estilo perturbador reinterpreta una historia donde todo asombra y nada es lo que parece.",
+      "texto": "A los lectores de Henry James que buscan un nuevo ángulo visual. Esta edición de Editorial Planeta suma los dibujos de Ana Juan a la traducción de José Bianco, y el texto gana capas de duda en cada relectura.",
+      "evidencias": [
+        "autores",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El terror gótico se apoya aquí en el contraste entre lo escrito y lo dibujado. Lejos de resolver el enigma, los trazos de Ana Juan multiplican la sospecha sobre lo que ocurre en escena y obligan a revisar cada detalle.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Lo escondido entre las líneas del texto se cruza con lo que sugieren los trazos de los dibujos. La lectura invita a volver sobre la historia para revisar qué se ha visto y qué se ha imaginado.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Otra vuelta de tuerca en edición bilingüe presenta a la institutriz, el caserón aislado y los dos niños en texto paralelo. Cuentos de fantasmas reúne relatos sobrenaturales de Henry James escritos entre 1868 y 1908.",
+      "texto": "Frente a Cuentos de fantasmas, que reúne relatos breves de 1868 a 1908, esta propuesta concentra la tensión en una sola historia reinterpretada con imágenes. Comparte con Henry James el pulso inquietante, pero cambia el formato de antología por el diálogo constante entre prosa y dibujo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9781836472865",
-        "isbn-9791370182724",
-        "isbn-9781836472858"
+        "isbn-9791370182724"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57ffc864d1bb74ad",
-  "origen": "meta-web"
+  "fuente_hash": "c89d96dd60fd820d",
+  "origen": "gemini-web"
 }

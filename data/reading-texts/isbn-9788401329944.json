@@ -4,35 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El enigma de Cambises es el primer libro de la serie Yusuf Khalifa, compuesta por tres entregas. Interesa a lectores de novelas de misterio con acción y aventuras que quieren seguir una historia desde su comienzo. Paul Sussman desarrolla esta primera entrega en una narración extensa de 464 páginas.",
+      "texto": "Primera entrega de Yusuf Khalifa, orientada a lectores de intriga y aventuras que buscan entrar desde el principio en una trilogía. Paul Sussman abre este ciclo de tres títulos en 464 páginas bajo el sello de Plaza & Janés. Sirve a quien prefiere una novela larga con estructura seriada antes que un caso aislado.",
       "evidencias": [
         "saga_amazon",
-        "genero_amazon",
+        "autores",
         "numero_paginas",
-        "titulo",
-        "autores"
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El enigma de Cambises constituye la primera entrega de las tres novelas de Yusuf Khalifa. Su clasificación corresponde al suspense y a la aventura, por lo que propone una lectura centrada en el desarrollo de un misterio. El volumen permite comenzar la serie sin haber leído ninguna entrega anterior.",
+      "texto": "Plantea un arranque de trilogía articulado alrededor del misterio y el desplazamiento rápido, con el peso propio de sus 464 páginas. Llega en tapa blanda y Kindle de Plaza & Janés, pensado para quien asume un recorrido de largo aliento en la serie de Yusuf Khalifa.",
       "evidencias": [
         "saga_amazon",
-        "genero_amazon",
-        "titulo"
+        "formatos_disponibles",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Código Da Vinci también pertenece al ámbito del thriller de enigmas y comparte con El enigma de Cambises el interés por el suspense. La novela de Paul Sussman se distingue por inaugurar la serie Yusuf Khalifa, compuesta por tres entregas. Su estructura de inicio de serie permite seguir después la trayectoria del protagonista.",
+      "texto": "Encaja en el pulso de enigma comercial de El Código Da Vinci y en la acción itinerante de El imperio del agua, aunque aquí se inaugura el recorrido de Yusuf Khalifa. Se aleja del costumbrismo juvenil de Bis.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
-        "genero_amazon",
-        "titulo",
-        "autores"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788401466144",
         "isbn-9788467202397"
       ]
     }
@@ -40,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2801bb39ebccb717",
-  "origen": "copilot-web"
+  "fuente_hash": "598997377a54fbf3",
+  "origen": "gemini-web"
 }

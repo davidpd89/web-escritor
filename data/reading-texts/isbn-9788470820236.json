@@ -1,39 +1,45 @@
 {
   "id": "isbn-9788470820236",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La recopilación en dos volúmenes de las comedias de Lope de Vega interesa a lectores que quieran conocer la amplitud de su producción teatral y consultar distintas piezas de su repertorio. También permite comparar esta recopilación con otras entregas editoriales de sus comedias.",
+      "texto": "Las comedias de Lope de Vega reunidas en dos volúmenes interesan a lectores y estudiantes de teatro clásico español. El conjunto permite dedicar una lectura continuada a su dramaturgia, en lugar de limitarse a una pieza aislada. Su extensión de 840 páginas resulta más adecuada para el estudio o la consulta prolongada.",
       "evidencias": [
         "titulo",
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen se sitúa en el repertorio de comedias de Lope de Vega. Su interés reside en la reunión de piezas teatrales del dramaturgo y en su relación con la tradición editorial de las distintas partes de sus comedias.",
+      "modulo": "encaje_documentado",
+      "texto": "Las comedias de Lope de Vega se presentan aquí como un conjunto teatral distribuido en dos volúmenes. La lectura permite situar distintas piezas dentro de la producción dramática del autor. El perro del hortelano, con su conflicto amoroso, y El villano en su rincón sirven como referencias para aproximarse por separado a su teatro.",
       "evidencias": [
         "titulo",
+        "autores",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comedias. Parte XV reúne también la producción teatral de Lope en dos volúmenes y permite comparar distintas entregas de su repertorio. Comedias. Parte XIX comparte esa organización editorial, aunque corresponde a otra parte de la colección y a una publicación histórica diferente.",
+      "texto": "El perro del hortelano ofrece una aproximación individual al teatro de Lope de Vega mediante un conflicto de amor prohibido. El villano en su rincón también permite centrarse en una sola pieza. Comedias, en cambio, reúne textos en dos volúmenes y se presta a una lectura más extensa de su producción dramática.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788424929305",
-        "isbn-9788424939342"
+        "isbn-9788411820004",
+        "isbn-9791370843229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "df27d3e99193f98a",
-  "origen": "chatgpt-web"
+  "fuente_hash": "be7c18d4b3355cbe",
+  "origen": "copilot-web"
 }

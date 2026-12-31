@@ -1,40 +1,48 @@
 {
   "id": "isbn-9788408289685",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de literatura deportiva que quieren una carrera contada desde dentro. Tim Krabbé participó en cerca de mil carreras y narra los 137 kilómetros del Tour de Mont Aigoual.",
+      "texto": "A aficionados al ciclismo de carretera que quieran experimentar una competición desde dentro de una novela. Los 137 kilómetros de una carrera concentran decisiones tácticas, esfuerzos físicos y rivalidades. Su narración rápida y sus 152 páginas también encajan con lectores que buscan ficción deportiva breve.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La novela convierte una carrera ciclista en una sucesión de ataques, persecuciones y pactos entre competidores. El recorrido del Tour de Mont Aigoual proporciona una estructura cerrada y una presión constante. Bajo la estrategia deportiva aparece una reflexión sobre el comportamiento humano cuando ganar exige calcular cada movimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Marta Arguilé Bernal firma la traducción de esta edición de Geoplaneta en tapa blanda, de 152 páginas. La novela se publicó en 1978 y desde entonces se ha traducido a más de 50 idiomas como obra de culto deportiva.",
+      "texto": "Geoplaneta publica esta versión en tapa blanda, con 152 páginas y traducción de Marta Arguilé Bernal. La obra apareció originalmente en 1978 y ha circulado internacionalmente desde entonces. No se documentan prólogos, ilustraciones ni materiales añadidos que permitan atribuir a esta edición otras particularidades.",
       "evidencias": [
-        "traduccion",
         "edicion",
         "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Entrenamiento del ciclista se dirige a quien tiene poco tiempo y quiere volver a la cabeza del pelotón en 6 horas a la semana. El ciclista no da pautas de entrenamiento: sigue las escapadas, las persecuciones, los ataques y las alianzas durante los 137 kilómetros del Tour de Mont Aigoual.",
+      "texto": "Bajo el sol de Satán comparte la intensidad narrativa, aunque desplaza el conflicto hacia cuestiones espirituales y no hacia una competición física. Caín también plantea interrogantes sobre la conducta humana, pero desde la relación entre religión y política. El ciclista concreta esas tensiones en decisiones deportivas inmediatas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788499104584"
+        "isbn-9786316925015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "257bc757cbe3463b",
-  "origen": "meta-web"
+  "fuente_hash": "98413022da811d79",
+  "origen": "copilot-web"
 }

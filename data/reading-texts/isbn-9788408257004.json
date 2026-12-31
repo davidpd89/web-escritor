@@ -1,30 +1,31 @@
 {
   "id": "isbn-9788408257004",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A los lectores que buscan testimonios reales sobre la violencia machista les ofrece una lectura directa y cruda. En este volumen, Sandra Sabatés recoge diez historias de mujeres supervivientes que reconstruyen sus vidas a partir de los cuentos clásicos.",
+      "texto": "Para lectores adultos interesados en testimonios sobre violencia machista y en su representación cultural. Sandra Sabatés reúne diez experiencias reales y las relaciona con cuentos conocidos para denunciar agresiones normalizadas. No es una lectura infantil: incluye referencias a violaciones, abuso y otras formas de violencia contra las mujeres.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Construye un recorrido testimonial donde el mito infantil sirve de espejo para denuncias actuales. El contraste entre las fábulas conocidas y las agresiones sufridas marca el pulso de cada entrevista.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El libro confronta imágenes tradicionales de los cuentos con experiencias reales de mujeres que han sufrido violencia. Las entrevistas permiten examinar la anulación personal, las agresiones sexuales y los procesos de reconstrucción. La denuncia social se articula mediante testimonios, sin presentar las situaciones descritas como episodios ficticios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Voces que cuentan, una antología coral en viñetas con firmas diversas, aquí la voz de Sandra Sabatés sostiene en prosa todo el conjunto. Coinciden en dar espacio a relatos de denuncia, aunque este volumen concentra el foco en diez entrevistas extensas.",
+      "texto": "Pelea como una chica recupera las vidas de mujeres que desafiaron los prejuicios de su época, mientras que No me cuentes cuentos recoge testimonios de mujeres que han sufrido violencia machista. Voces que cuentan también da espacio a las experiencias femeninas, pero lo hace mediante una antología de relatos en formato de novela gráfica. Aquí, las entrevistas y las referencias a cuentos tradicionales sostienen una denuncia de la violencia real.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408196235",
         "isbn-9788413415123"
       ]
     }
@@ -32,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7f83023df8962fd8",
-  "origen": "gemini-web"
+  "fuente_hash": "79816a5f0e7bd0fc",
+  "origen": "copilot-web"
 }

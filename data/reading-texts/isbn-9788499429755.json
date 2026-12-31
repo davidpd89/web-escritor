@@ -1,30 +1,37 @@
 {
   "id": "isbn-9788499429755",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las más de cincuenta denuncias y los cerca de tres millones de euros que se le atribuyen interesan a los lectores de la crónica periodística de sucesos. Guillem Sánchez sigue la trayectoria de Francisco Gómez Manzanares, el hombre que se hacía llamar David y que se presentaba como sargento de Salvamento Marítimo.",
+      "texto": "A quien le interesan las crónicas de engaños reales le sirve el caso de Francisco Gómez Manzanares. Su denuncia inicial en Barcelona en 2017, por ochocientos euros y un viaje prometido, destapó más de cincuenta denuncias y unos tres millones de euros estafados por toda España.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Tres millones de euros estafados permiten a Guillem Sánchez mirar pelotazos, tragaperras y redes sociales. El dolor de las estafas sentimentales se cruza con la adoración española por el éxito y las apariencias.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Horizonte de estrellas es una obra de ficción ganadora del Premio Minotauro, en el terreno de la novela. El estafador reconstruye un caso real desde una denuncia de ochocientos euros en Barcelona en 2017 hasta el dolor de las estafas sentimentales.",
+      "texto": "La cueva de Alí Babá pregunta por miles de millones en cooperación internacional y su control. Aquí el dinero se pierde persona a persona, con un seductor carismático; Horizonte de estrellas es ficción premiada, no crónica.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788445012321"
+        "isbn-9788445012321",
+        "isbn-9788423441655"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "deb0df18bbcf9fa3",
+  "fuente_hash": "60760441326447b2",
   "origen": "meta-web"
 }

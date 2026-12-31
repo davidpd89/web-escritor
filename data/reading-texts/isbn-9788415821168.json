@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788415821168",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores desde los 9 años interesados en el aprendizaje ninja encontrarán una etapa de preparación de Naruto. El entrenamiento con un nuevo maestro concede protagonismo a la adquisición de habilidades y al esfuerzo necesario para afrontar una prueba decisiva.",
+      "texto": "A partir de 9 años y en catalán, Naruto entrena con el ermitaño Gama-Sennin para la fase final. Es el volumen 11 de 72, así que conviene venir de los tomos anteriores del manga.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La exigencia de superar una prueba importante aporta tensión a este episodio recomendado desde los 9 años. El conflicto gira alrededor de la preparación del protagonista y de su relación con un instructor misterioso, Gama-Sennin.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 184 páginas en tapa blanda piden ya hábito de manga desde los 9 años. El entrenamiento para la tercera prueba ocupa el tomo, sin cerrar todavía esa fase final.",
       "evidencias": [
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto Català n. 06/72 desarrolla una etapa anterior del examen de ascenso a chûnin. Los dos episodios comparten el proceso de formación del protagonista, aunque este volumen dedica mayor atención al entrenamiento con Gama-Sennin para afrontar la fase final de las pruebas.",
+      "texto": "Naruto Català n. 32/72 y Naruto Català n. 35/72 continúan la misma serie en catalán mucho más adelante. Este tomo 11 se queda en la preparación con Gama-Sennin, antes de la fase final de la prueba.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788415821113"
+        "isbn-9788415821373",
+        "isbn-9788415821403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "598be451af8b54fe",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0656c960e3e0c31d",
+  "origen": "meta-web"
 }

@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los coleccionistas de Biblioteca Superman que llegan a su volumen 19 tras el regreso del Hombre de Acero. Reúne Action Comics 644 a 646, Superman 35 y 36 y The Adventures of Superman 458 y 459.",
+      "texto": "Es un tomo de enlace para los lectores que siguen la reconstrucción editorial de Superman tras su regreso a casa. El volumen junta los episodios de Action Comics, Superman, The Adventures of Superman y Justice League Europe.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La incertidumbre de la nueva etapa marca el mundo de Superman después de su regreso a casa. Esos siete números de tres cabeceras se leen como continuación ordenada de la colección.",
+      "texto": "Ordena un tramo de transición donde conviven varias cabeceras sin cerrar un único conflicto mayor. Sirve para medir el tono de las series regulares en 176 páginas.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Biblioteca superman 18 contiene los números inmediatamente anteriores, de Superman 32 a Action Comics 643. Biblioteca superman 20 sigue con Superman 37 y 38 y suma Justice League Europe 9.",
+      "texto": "Frente a Biblioteca superman 18, este volumen prosigue el pulso tras el retorno del personaje en lugar de asentarlo. Con Biblioteca superman 20 comparte el reparto creativo, pero precede al despliegue de la fortaleza ártica y Brainiac.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9f6dcb1be733623b",
-  "origen": "meta-web"
+  "fuente_hash": "bc9f5d7d21bc0a7f",
+  "origen": "gemini-web"
 }

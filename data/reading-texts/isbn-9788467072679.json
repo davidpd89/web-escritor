@@ -1,24 +1,25 @@
 {
   "id": "isbn-9788467072679",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien disfruta siguiendo una pista de arte encontrará a Carlos del Amor tras un posible Velázquez en manos privadas. Un historiador del arte de Barcelona le escribe sobre el retrato de una dama desconocida.",
+      "texto": "A lectores adultos interesados en el arte y en las novelas que mezclan investigación y recreación histórica. La posible atribución de un retrato a Velázquez permite alternar pesquisas contemporáneas con escenas imaginadas de la vida del pintor. Resulta adecuada para quien disfruta de las dudas documentales tanto como de la narración.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La dama del siglo XVII se busca en museos, archivos, laboratorios de restauración, coleccionistas y subastas. En paralelo se imagina a Velázquez casi niño, aprendiz en el taller sevillano de Pacheco y luego pintor del Rey en Madrid.",
+      "modulo": "encaje_documentado",
+      "texto": "Una pista recibida por correo pone en marcha la búsqueda de la identidad de una mujer retratada y de la autoría de un óleo antiguo. La investigación atraviesa archivos, museos y espacios del mercado artístico, mientras la ficción reconstruye episodios de Velázquez. La tensión nace de la distancia entre lo verificable y lo imaginado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retratarte recorre cuadros y las historias que guarda cada mirada. Una dama desconocida convierte esa mirada en novela: una sola obra posible de Velázquez y la identidad de su modelo.",
+      "texto": "Retratarte comparte el interés por las historias que pueden descubrirse al observar una pintura, pero aquí esa curiosidad adopta la forma de una búsqueda narrativa concreta. Amarte explora los vínculos sentimentales presentes en el arte; Una dama desconocida desplaza el centro hacia la atribución de una obra y el pasado de su posible creador.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -31,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "02a4cb7b7bfa5b94",
-  "origen": "meta-web"
+  "fuente_hash": "54e9a6ad968f902f",
+  "origen": "copilot-web"
 }

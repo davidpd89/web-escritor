@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Manual técnico de 376 páginas para los programadores y equipos de software que quieran orquestar agentes y flujos persistentes con Claude Code. Eden Marco estructura el trabajo en terminal e IDE con un caso en Next.js.",
+      "texto": "Un manual técnico de 376 páginas orienta a desarrolladores que quieren automatizar proyectos y delegar tareas en Claude Code. Eden Marco baja de los prompts sueltos a sistemas coordinados.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas",
-        "genero_amazon"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "contenido_y_uso",
-      "texto": "Detalla comandos slash, hooks, memoria persistente, servidores MCP, skills y subagentes para mantener la calidad del código. Marcombo lo edita en tapa blanda y Kindle como referencia de ingeniería.",
+      "texto": "La obra cubre sus comandos slash, los hooks, la memoria persistente, los servidores MCP y los patrones multiagente aplicados a un proyecto con Next.js. Sirve para estructurar un código mantenible en su terminal o en el entorno de desarrollo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Agentes de IA en acción. Segunda Edición, baja al ciclo de vida del repositorio y al control de herramientas en el entorno de desarrollo. Con Desarrollo Multiplataforma con Inteligencia Artificial comparte la asistencia generativa, pero prioriza la coordinación multiagente sobre las apps cliente.",
+      "texto": "Con Agentes de IA en acción coincide en el diseño de flujos y protocolos, aunque aquí el recorrido se ancla en el entorno de Claude Code y un caso práctico. Frente a Inteligencia artificial con Python, deja atrás los fundamentos de modelos para centrarse en orquestación.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441553132",
-        "isbn-9786630450613"
+        "isbn-9788426742803"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e97e2b986b13766",
+  "fuente_hash": "c45cc46c32d21b82",
   "origen": "gemini-web"
 }

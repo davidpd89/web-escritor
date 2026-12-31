@@ -4,15 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca una entrada breve a la filosofía de Séneca tiene aquí una selección de sus cartas a Lucilio. En sus 114 páginas, el lector se acerca al estoicismo a través de la reflexión sobre cómo afrontar las dificultades y gobernar sus propias pasiones.",
+      "texto": "Una selección epistolar de 114 páginas para lectores que prefieren la pedagogía moral en piezas cortas dirigidas a un interlocutor. Séneca reúne en Olañeta Ediciones consejos traducidos por Jerónimo Sahagún.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Conocerse y transformar el alma es el movimiento que propone esta selección traducida por Jerónimo Sahagún. La serenidad, la libertad interior y la coherencia se plantean como resultado de ese trabajo sobre las pasiones.",
+      "texto": "Aborda la adversidad, la virtud, el tiempo y la muerte como ejercicios de autodominio interior en la traducción de Jerónimo Sahagún. El formato epistolar dirigido a Lucilio convierte la doctrina estoica en una conversación formativa. Prioriza la coherencia cotidiana antes que el tratado sistemático.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
@@ -20,12 +24,14 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas a Lucilio en edición íntegra reúne las 124 epístolas y exige una lectura mucho más larga. Esta selección reduce el corpus para quedarse con los principios fundamentales y con una guía manejable de serenidad estoica.",
+      "texto": "Comparte el corpus de correspondencia con Cartas de un estoico, pero ofrece una antología compacta de 114 páginas. Frente a Cartas a Lucilio: Edición íntegra, prioriza la lectura selectiva sobre el conjunto exhaustivo.",
       "evidencias": [
         "afines_catalogo",
+        "numero_paginas",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788491056898",
         "isbn-9791388182495"
       ]
     }
@@ -33,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9f3acf236dd85312",
-  "origen": "meta-web"
+  "fuente_hash": "389d3e4e1e0b21dc",
+  "origen": "gemini-web"
 }

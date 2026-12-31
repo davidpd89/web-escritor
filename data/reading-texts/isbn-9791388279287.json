@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados a la historia del arte que no rehúyen su lado oscuro recorrerán con Manuel López un museo distinto. En sus salas, la belleza de las obras convive con la violencia y con la muerte que representan.",
+      "texto": "Interesa a quien lea la historia del arte atendiendo a cómo la violencia y la muerte conviven con la belleza durante siglos. Manuel López arma un recorrido de trescientas veintiocho páginas en Temas de Hoy sobre piezas donde lo atroz tiene peso expositivo. Conviene si se busca ensayo visual de largo aliento y no una crónica de sucesos ni un catálogo de museo convencional.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El recorrido expositivo que plantea Manuel López examina la pervivencia de lo macabro en la creación artística. Ordena las piezas de su catálogo donde el impacto visual pesa tanto como el contexto histórico.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El hilo es cómo el arte ha dado forma, durante siglos, a lo más atroz de nuestra especie. Cada una de las obras reunidas permite mirar de qué manera la pintura y la escultura han representado el crimen y su violencia.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Monstruos Yokai sitúa el miedo japonés en el bosque, el pozo o la trastienda de un templo. El museo del crimen busca el horror dentro de las obras de arte y de su historia de siglos.",
+      "texto": "Frente a El secreto mejor guardado del gran Museo del Prado, abandona el tono lúdico y el cuento para centrarse en la violencia. Con Monstruos Yokai comparte el atractivo de lo inquietante, pero sin el anclaje en el folclore japonés.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9791388306181",
         "isbn-9791388220029"
       ]
     }
@@ -32,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e96b6c8914c3c0a3",
-  "origen": "meta-web"
+  "fuente_hash": "55a52678e5f060f3",
+  "origen": "gemini-web"
 }

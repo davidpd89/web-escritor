@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788418395031",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de Mujercitas tienen su continuación con Jo Bhaer, de soltera Jo March, en Plumfield. Louisa May Alcott, abolicionista y sufragista, la pone a codirigir la escuela y guardería con Fritz.",
+      "texto": "De 4 a 12 años según la recomendación, aunque sus 320 páginas piden ya lectura sostenida. Jo Bhaer, antes Jo March, codirige con Fritz la escuela y guardería de Plumfield tras Mujercitas.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 4 a 12 años es amplia para un clásico ilustrado por Giselfust de esta extensión. El contenido gira en torno a educación honesta y humanista, sin escenas delicadas señaladas en el argumento.",
+      "evidencias": [
+        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "320 páginas ilustradas por Giselfust en Clásicos ilustrados se recomiendan de 4 a 12 años. La traducción de Concha Cardeñoso acompaña una educación honesta y un aprendizaje humanista.",
+      "modulo": "encaje_documentado",
+      "texto": "Plumfield pone a los niños en el centro y a Jo ya adulta como educadora junto a Fritz. La lectura avanza por la vida de la escuela, más que por un conflicto único de las hermanas March.",
       "evidencias": [
-        "numero_paginas",
-        "edad_recomendada",
-        "otros_papeles",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mujercitas presenta a sus hermanas Meg, Jo y Beth antes de su llegada a Plumfield, con el sueño de Jo de convertirse en una escritora famosa y con el piano que desea Beth. Un cuento de enfermera sigue a su narradora, Kate Snow, en su cuidado de Elinor, la hija pequeña de la familia Carruth y su extraña enfermedad mental.",
+      "texto": "Mujercitas sigue a Meg, Jo, Beth y Amy creciendo durante la guerra de Secesión. Aquellas mujercitas continúa el paso a la vida adulta de las hermanas, mientras Hombrecitos desplaza el foco a los niños de Plumfield.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788497944618",
-        "isbn-9788494911590",
-        "isbn-9786316925787",
-        "isbn-9788494147579"
+        "isbn-9791370311377",
+        "isbn-9788414065259",
+        "isbn-9788497946711",
+        "isbn-9788475618364"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c729b2a183ccd2e",
+  "fuente_hash": "94f0bd2003ecb2f5",
   "origen": "meta-web"
 }

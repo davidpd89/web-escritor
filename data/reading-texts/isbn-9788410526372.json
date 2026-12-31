@@ -1,46 +1,41 @@
 {
   "id": "isbn-9788410526372",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adultos y lectores jóvenes que buscan una relectura filosófica encuentran en estas 128 páginas la conversación del aviador tras su avería. Antoine de Saint-Exupéry arma un diálogo breve sobre sentido vital y afectos.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 6 años resulta accesible en su superficie, aunque la melancolía y el aislamiento del desierto piden matices en lectura infantil. El tono de despedida y pérdida pesa más en quienes leen sin mediación.",
+      "texto": "El principito puede leerse desde los 6 años y también ofrece una segunda lectura a los adultos. Su lenguaje sencillo permite seguir el encuentro entre un aviador y un niño llegado de otro planeta. Las conversaciones sobre amistad, amor y sentido de la vida adquieren distintos matices según la edad y la experiencia del lector.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Un piloto perdido en el Sáhara topa con un niño venido de otro planeta y contrasta la lógica adulta con la mirada sencilla. El conflicto reside en conservar la capacidad de asombro frente al desgaste de crecer.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "Almuzara publica en enero de 2025 este tomo en tapa blanda con una nueva traducción y dibujos de Bernardo Fuentes. Reemplaza el aparato visual clásico por una propuesta compacta de librería.",
+      "texto": "Bernardo Fuentes ilustra esta versión de El principito, publicada por Almuzara el 14 de enero de 2025. Incorpora una nueva traducción del texto de Antoine de Saint-Exupéry. La combinación de imágenes y texto ofrece una presentación del encuentro en el Sahara y de las reflexiones que surgen durante las conversaciones entre sus protagonistas.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion",
+        "autores",
         "editorial",
         "fecha_publicacion"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Mi primer Principito con pictogramas reduce la experiencia a códigos visuales para niños desde 3 años, sin el desarrollo simbólico completo. El Principito (Pop-up Edition) suma desplegables tridimensionales al texto íntegro.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 6 años, el relato del pequeño príncipe y el aviador permite una lectura acompañada por sus ilustraciones. Sus 128 páginas y su estilo sencillo facilitan seguir la historia sin una estructura extensa. Las preguntas sobre el amor, la amistad y la existencia también permiten comentarlo con lectores de mayor edad.",
       "evidencias": [
-        "afines_catalogo"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Mi primer Principito con pictogramas adapta el acercamiento al personaje para niños desde los 3 años, mientras que esta versión conserva el relato literario y sus reflexiones. El Principito en edición Pop-up utiliza ilustraciones desplegables como elemento distintivo. La versión de Almuzara acompaña el texto con dibujos de Bernardo Fuentes y una nueva traducción.",
+      "evidencias": [
+        "afines_catalogo",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469663387",
@@ -53,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "58892a88690bc3b2",
-  "origen": "gemini-web"
+  "fuente_hash": "d18f5cc877248e97",
+  "origen": "copilot-web"
 }
