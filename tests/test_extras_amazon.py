@@ -1,4 +1,5 @@
 """Servicios de Amazon por libro (película, banda sonora, estudiantes, listas): solo donde los hay de verdad."""
+import importlib
 import json
 import re
 import sys
@@ -15,6 +16,7 @@ import libros_en_pantalla as pantalla  # noqa: E402
 HOY, TAG = '2026-12-27', 'davidporto-21'
 CINE = {'id': 'F1', 'titulo': 'Mujercitas', 'anio': 2019, 'tipo': 'Película', 'direccion': ['Greta Gerwig'], 'reparto': ['Saoirse Ronan', 'Emma Watson'],
         'minutos': 135, 'original': 'Little Women', 'asin': 'B0CBLFGBBW', 'prime': True, 'visto': HOY}
+IMAGEN = 'https://m.media-amazon.com/images/I/81abc._UL480_.jpg'
 VIEJA = {'id': 'F2', 'titulo': 'Las cuatro hermanitas', 'anio': 1933, 'tipo': 'Película'}
 SERIE = {'id': 'F3', 'titulo': 'Juego de tronos', 'anio': 2011, 'tipo': 'Serie'}
 DATOS = {'obras': {'Q1': {'nombre': 'Mujercitas', 'piezas': [VIEJA, CINE], 'musica': [{'asin': 'B0092LKAYO', 'titulo': 'Little Women (Soundtrack)', 'visto': HOY}]},
@@ -73,6 +75,25 @@ class Extras(unittest.TestCase):
             self.assertIn(dato, html)
         self.assertEqual(html.count('bk-pantalla__ver'), 1)
         self.assertEqual(extras.titulo_seccion(libro()), 'Películas')
+
+    def test_caratula_solo_si_la_hay_y_sin_repetir_enlace_para_lectores(self):
+        cartel = {**CINE, 'imagen': IMAGEN}
+        html = extras.lista_piezas([cartel, VIEJA], TAG, HOY)
+        self.assertEqual(html.count(f'src="{IMAGEN}"'), 1)
+        self.assertEqual(html.count('is-sin-cartel'), 1)
+        self.assertRegex(html, r'<a class="bk-pantalla__cartel"[^>]*tabindex="-1" aria-hidden="true"')
+        self.assertNotIn('<a class="bk-pantalla__cartel"', extras.lista_piezas([cartel], '', HOY))
+
+    def test_el_alta_de_prime_va_aparte_y_solo_si_hay_algo_incluido(self):
+        self.assertEqual(extras.lista_piezas([CINE, CINE], TAG, HOY).count('bk-pantalla__alta'), 1)
+        self.assertNotIn('bk-pantalla__alta', extras.lista_piezas([VIEJA], TAG, HOY))
+        self.assertNotIn('bk-pantalla__alta', extras.lista_piezas([CINE], TAG, '2027-04-01'))
+
+    def test_la_politica_de_imagenes_se_abre_solo_donde_hay_caratulas(self):
+        shell = importlib.import_module('build-site-shell')
+        pagina = '<html><head><meta charset="utf-8"></head><body>%s</body></html>'
+        self.assertIn('img-src \'self\' https://m.media-amazon.com', shell.apply_public_csp(pagina % f'<img src="{IMAGEN}">', 'x/index.html'))
+        self.assertNotIn('m.media-amazon.com', shell.apply_public_csp(pagina % '', 'x/index.html'))
 
     def test_muchas_adaptaciones_en_desplegable(self):
         for cuantas, plegadas in ((4, 0), (6, 3)):
@@ -282,6 +303,31 @@ class Turnos(unittest.TestCase):
             with mock.patch.object(pantalla, 'reunir', lambda libros, n=nuevo: n):
                 self.assertEqual(pantalla.escribir(self.local, []), 0)
         self.assertEqual(json.loads(ruta.read_text(encoding='utf-8')), DATOS)
+
+    def test_caratula_a_un_tamano_y_solo_de_amazon(self):
+        self.assertEqual(pantalla.caratula('https://m.media-amazon.com/images/I/81abc._AC_UY218_.jpg'), IMAGEN)
+        self.assertEqual(pantalla.caratula('https://m.media-amazon.com/images/I/81abc.jpg'), IMAGEN)
+        for ajena in (None, '', 'https://ejemplo.com/images/I/81abc.jpg'):
+            self.assertEqual(pantalla.caratula(ajena), '')
+
+    def test_una_busqueda_sin_caratula_no_borra_la_que_habia(self):
+        ruta = self.local / pantalla.DATOS
+        ruta.parent.mkdir()
+        antes, nuevo = json.loads(json.dumps(DATOS)), json.loads(json.dumps(DATOS))
+        pantalla.con_video(antes)[0]['imagen'] = IMAGEN
+        ruta.write_text(json.dumps(antes), encoding='utf-8')
+        with mock.patch.object(pantalla, 'reunir', lambda libros: nuevo):
+            pantalla.escribir(self.local, [])
+        self.assertEqual([p['imagen'] for p in pantalla.con_video(json.loads(ruta.read_text(encoding='utf-8')))], [IMAGEN])
+
+    def test_las_que_faltan_se_piden_una_vez(self):
+        ruta = self.local / pantalla.DATOS
+        ruta.parent.mkdir()
+        ruta.write_text(json.dumps(DATOS), encoding='utf-8')
+        pedir = mock.Mock(return_value={'itemsResult': {'items': [{'asin': CINE['asin'], 'images': {'primary': {'large': {'url': IMAGEN}}}}]}})
+        self.assertEqual(pantalla.poner_caratulas(self.local, pedir), 1)
+        self.assertEqual(pantalla.poner_caratulas(self.local, pedir), 0)
+        pedir.assert_called_once_with([CINE['asin']])
 
 
 if __name__ == '__main__':

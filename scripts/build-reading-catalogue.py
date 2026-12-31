@@ -246,7 +246,7 @@ def genre_channel_cta(group, source="book", config=None):
     )
 
 
-FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=3">'
+FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=4">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
 PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=4">'
@@ -2750,10 +2750,14 @@ def release_line(b, upcoming=False, ribbon=False):
 
 
 def byline(b):
-    """Editorial y páginas justo debajo del autor, sin etiquetas."""
+    """Editorial y páginas justo debajo del autor, sin etiquetas. Si la web tiene otra edición de la misma obra, también la
+    encuadernación: con la misma portada parecían el libro repetido (David, 31/12)."""
     pub = publisher_link(b)
     parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(etiqueta_paginas(b['numero_paginas'])).replace(' ', ' ') + '</span>') if b.get('numero_paginas') else '']
-    full = ' · '.join(x for x in (b.get('editorial') or '', etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '') if x)
+    formato = edition_format(b).split(' (')[0] if b['id'] in OTRAS_EDICIONES else ''
+    if formato:
+        parts.append(f'<span class="catalogue-pages">{esc(formato)}</span>')
+    full = ' · '.join(x for x in (b.get('editorial') or '', etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '', formato) if x)
     return '<p class="catalogue-byline" title="' + esc(full) + '">' + '<span aria-hidden="true"> · </span>'.join(x for x in parts if x) + '</p>' if any(parts) else ''
 
 
@@ -2893,6 +2897,7 @@ DE_SAGA = 'de-saga'
 EN_SAGA: dict[str, str] = {}
 # {id: formatos digitales que ya representa otra edición}. Lo llena preparar_estado con `digitales_repetidos`.
 DIGITAL_REPETIDO: dict[str, set[str]] = {}
+OTRAS_EDICIONES: dict[str, list[dict]] = {}
 
 
 def extra_tokens(b):
@@ -5298,14 +5303,15 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
           +ficha_migas(crumbs+'<li aria-current="page" class="sr-only">'+esc(shown)+'</li>')+ficha_cabecera(cover,heading,buy,text))
     channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
+    ediciones='' if compare else editions_carousel(b)
     saga_row,review=saga_carousel(data,b),reader_review_section(b)
     viewed,related,sold=book_carousels(data,b)
     near=viewed or related
     screen=extras_amazon.seccion(b,faq_title(b),tag,today,(pantalla_de(data).get(b['id']) or {}).get('url'), gente_pantalla_enlaces(data))
-    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
+    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('otras-ediciones','Ediciones',ediciones),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
                                ('vieron' if viewed else 'related-books','Libros parecidos',near),('book-faq','Preguntas',True)) if on]
     main+=ficha_pestanas(tabs)
-    main+=saga_row+compare+edition_data_section(b,technical_rows(data,b))+screen+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
+    main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
     main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
     authors=author_records()
@@ -5898,11 +5904,13 @@ def author_carousel_books(data, book):
     if not book.get('autores'):
         return []
     own, out, works = related_work(book), [], set()
+    ediciones = {e['id'] for e in OTRAS_EDICIONES.get(book['id'], ())}
     for x in cached(data, 'author_carousel', por_autor).get(book['autores'][0], []):
         work = related_work(x)
-        if x['id'] == book['id'] or same_work_as(own, work) or work in works:
+        if x['id'] == book['id'] or x['id'] in ediciones or same_work_as(own, work) or work in works:
             continue
         works.add(work)
+        ediciones.update(e['id'] for e in OTRAS_EDICIONES.get(x['id'], ()))
         out.append(x)
         if len(out) == AUTHOR_CAROUSEL[1]:
             break
@@ -6422,6 +6430,80 @@ def group_editions(selected):
         out.extend((p[0], p[1:]) for p in parts.values())
     first = {id(b): i for i, b in enumerate(selected)}
     return sorted(out, key=lambda pair: first[id(pair[0])])
+
+
+NUMERO_COLECCION = re.compile(r':\s*(\d{1,4})\s*(?=\(|$)')  # «Al este del Edén: 496 (Andanzas)»
+CORTE_TITULO = re.compile(r'\s*(?:[:(\[]|\.\s+(?=(?:nueva |primera |esta )?edicion\b))')
+
+
+def partes_titulo(titulo):
+    """(obra, subtítulo, número de colección, {paréntesis}) para comparar dos ediciones; la obra es lo que va antes del primer
+    corte. Las marcas de edición («Edición ilustrada», «(Bolsillo)») no cuentan en ninguna parte."""
+    plano = _plain(titulo)
+    numero = NUMERO_COLECCION.search(plano)
+    plano = NUMERO_COLECCION.sub(' ', plano)
+    base, resto = CORTE_TITULO.split(plano, 1)[0], ''
+    if len(base) < len(plano):
+        resto = plano[len(base):]
+    parentesis = {k for k in (_bracket_key(a or b) for a, b in BRACKETS.findall(resto) if not EDITION_WORDS.search(a or b)) if k}
+    trozos = [' '.join(re.findall(r'\w+', t)) for t in re.split(r'[:.]|\s-\s', BRACKETS.sub(' ', resto)) if not EDITION_WORDS.search(t)]
+    subtitulo = ' '.join(dict.fromkeys(t for t in trozos if t))
+    return ' '.join(re.findall(r'\w+', base)), subtitulo, int(numero[1]) if numero else 0, parentesis
+
+
+def otras_ediciones(books):
+    """{id: [las demás ediciones de la misma obra con página]}, de la más reciente a la más antigua.
+
+    Mismo primer autor y misma obra antes del subtítulo, y nada que las separe: ni el número de entrega, ni ser cómic una y la
+    otra no, ni más del doble y medio de páginas (una adaptación), ni dos subtítulos distintos. Dos paréntesis distintos valen
+    si son colecciones, es decir, si los llevan libros de tres autores o más: «(Clásicos)» sí, «(Asómate y mira)» no. En la
+    misma editorial, además, las dos sinopsis tienen que hablar de lo mismo."""
+    por_obra, usan = {}, {}
+    for b in books:
+        if not b.get('autores') or not portada_provisional.en_la_web(b):
+            continue
+        obra, subtitulo, numero, parentesis = partes_titulo(b['titulo'])
+        for k in parentesis:
+            usan.setdefault(k, set()).add(b['autores'][0])
+        if obra:
+            por_obra.setdefault((b['autores'][0], obra, adaptation_kind(b['titulo'])), []).append((b, subtitulo, numero, parentesis))
+
+    def parecidas(a, b, minimo):
+        x, y = (set(re.findall(r'\w{5,}', _plain(e.get('sinopsis_completa') or e.get('sinopsis') or ''))) for e in (a, b))
+        return bool(x and y) and len(x & y) >= minimo * min(len(x), len(y))
+
+    def misma(uno, otro):
+        (a, sub_a, num_a, par_a), (b, sub_b, num_b, par_b) = uno, otro
+        paginas = sorted((a.get('numero_paginas') or 0, b.get('numero_paginas') or 0))
+        entregas = entrega(a['titulo']), entrega(b['titulo'])
+        if (paginas[0] and paginas[1] > paginas[0] * 2.5) or (all(entregas) and entregas[0] != entregas[1]):
+            return False
+        if re.findall(r'\d+', sub_a) != re.findall(r'\d+', sub_b) or (num_a and num_b and num_a != num_b):
+            return False
+        if sub_a == sub_b and par_a == par_b and num_a == num_b:
+            return True
+        # Dos subtítulos distintos suelen ser dos títulos de una serie («Tom Gates: Planes geniales»): ahí se pide casi el mismo texto.
+        if parecidas(a, b, 0.75 if sub_a and sub_b and sub_a != sub_b else 0.4):
+            return True
+        raros = [k for k in par_a ^ par_b if len(usan[k]) < 3]
+        return not (raros or 0 < num_a + num_b < 20 or (sub_a and sub_b and sub_a != sub_b) or a.get('editorial') == b.get('editorial'))
+    out = {}
+    for libros in por_obra.values():
+        libros.sort(key=lambda x: (edition_date(x[0]), x[0]['id']), reverse=True)
+        for uno in libros if len(libros) > 1 else ():
+            demas = [otro[0] for otro in libros if otro[0]['id'] != uno[0]['id'] and misma(uno, otro)]
+            if demas:
+                out[uno[0]['id']] = demas
+    return out
+
+
+def editions_carousel(b):
+    """«Otras ediciones de este libro»: portada, encuadernación, editorial y año de cada una; '' si no hay."""
+    demas = OTRAS_EDICIONES.get(b['id'])
+    if not demas:
+        return ''
+    rasgos = [(e, ' · '.join(x for x in (edition_format(e), e.get('editorial'), edition_date(e)[:4]) if x)) for e in demas]
+    return carousel('otras-ediciones', 'Otras ediciones de este libro', 'Otras ediciones de ' + faq_title(b), 'de otras ediciones', rasgos, authors=False, full=True)
 
 
 _SIMILAR_MODEL: dict = {}
@@ -10369,6 +10451,8 @@ def preparar_estado(root, data, books):
     index_categories(data)
     EN_SAGA.clear()
     EN_SAGA.update({i: f'{nombre}|{puesto:04d}' for i, (nombre, _, puesto) in saga_index(data).items()})
+    OTRAS_EDICIONES.clear()
+    OTRAS_EDICIONES.update(otras_ediciones(books))
     DIGITAL_REPETIDO.clear()
     DIGITAL_REPETIDO.update(digitales_repetidos(books))
 
