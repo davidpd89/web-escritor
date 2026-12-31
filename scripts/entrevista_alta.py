@@ -37,8 +37,10 @@ def imagen(origen: Path, destino: Path, medida: tuple[int, int] | None) -> None:
     foto.save(destino, 'WEBP', quality=84, method=6)
 
 
-def fijas(destino: str, oficio: str) -> list[dict]:
-    return [{'p': c['p'], 'r': ''} for c in cuestionario.campos(oficio) if c.get('destino') == destino]
+def fijas(oficio: str) -> list[dict]:
+    """Las preguntas del correo que van a la entrevista, por responder."""
+    van = {c['clave'] for c in cuestionario.BANCO if c.get('destino') == 'preguntas'}
+    return [{'p': p, 'r': ''} for _, grupo in cuestionario.correo({'oficio': oficio}, cuestionario.NECESARIO) for _, clave, p, _ in grupo if clave in van]
 
 
 def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = None, contestado: dict | None = None) -> Path:
@@ -55,7 +57,7 @@ def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = 
         imagen(portada, imagenes / f'{slug}-portada.webp', None)
         item['libro_portada'] = f'/assets/entrevistas/{slug}-portada.webp'
     item.update({'redes': [], 'sobre_el_libro': '', 'entradilla': '', 'chispa': '', 'trozo': {'cita': '', 'texto': ''},
-                 'preguntas': fijas('preguntas', datos['oficio']), 'rapidas': fijas('rapidas', datos['oficio']),
+                 'preguntas': fijas(datos['oficio']), 'rapidas': [],
                  'lectores': '', 'se_parece': '', 'empezar': '', 'propias': [], 'estanteria': []})
     item.update({k: v for k, v in (contestado or {}).items() if v})
     ficha.write_text(json.dumps(item, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -67,9 +69,9 @@ def main() -> None:
     p.add_argument('slug')
     for campo in ('nombre', 'profesion', 'libro'):
         p.add_argument('--' + campo, required=True)
-    p.add_argument('--frase', help='si no está en --respuestas')
-    p.add_argument('--respuestas', type=Path, help='texto de su correo o mis-respuestas.txt')
-    p.add_argument('--persona', type=Path, help='persona.json del correo, por sus preguntas propias')
+    p.add_argument('--frase', required=True, help='la que aprobó en el segundo correo')
+    p.add_argument('--respuestas', type=Path, help='texto de su correo')
+    p.add_argument('--persona', type=Path, help='persona.json del correo, por sus preguntas')
     p.add_argument('--oficio', required=True, choices=entrevistas.OFICIOS)
     p.add_argument('--foto', required=True, type=Path)
     p.add_argument('--portada', type=Path)
@@ -78,20 +80,16 @@ def main() -> None:
     a = p.parse_args()
     contestado, respuestas = {}, {}
     if a.respuestas:
-        propias = json.loads(a.persona.read_text(encoding='utf-8')).get('propias', []) if a.persona else []
-        respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), propias)
+        dato = json.loads(a.persona.read_text(encoding='utf-8-sig')) if a.persona else {'oficio': a.oficio}
+        respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), dato)
         contestado = cuestionario.a_ficha(respuestas, libres)
         for linea in sueltas:
             print('Sin colocar:', linea)
-        for clave in ('presentacion', 'requisitos', 'idea', 'colaborar', 'invitado'):
+        for clave in ('presentacion', 'firma', 'web', 'redes', 'extras', 'requisitos', 'colaborar', 'idea', 'cable'):
             if respuestas.get(clave):
                 print(f'Para leer ({clave}):', respuestas[clave])
         print('Permiso:', respuestas.get('permiso', 'NO LO HA DADO: no se publica'))
-    frase = a.frase or contestado.get('frase')
-    if not frase:
-        raise SystemExit('Falta la frase: ponla con --frase')
-    contestado.pop('frase', None)
-    datos = {**{k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro')}, 'frase': frase}
+    datos = {**{k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro', 'frase')}}
     datos.update({k: v for k, v in (('autor', a.autor), ('isbn', a.isbn)) if v})
     print(alta(ROOT, a.slug, datos, a.foto, a.portada, contestado))
 

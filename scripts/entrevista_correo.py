@@ -2,7 +2,8 @@
 """Los tres correos de «La voz del libro», listos para pegar en un borrador de Gmail. No envía nada.
 
     python scripts/entrevista_correo.py nueva ana-perez             crea ~/Entrevistas/ana-perez/persona.json para rellenar
-    python scripts/entrevista_correo.py preguntas <persona.json>    primer correo: presentación, preguntas y qué haremos
+    python scripts/entrevista_correo.py investigar <persona.json>   la consulta para ChatGPT o Copilot: solo nombre, oficio y libro
+    python scripts/entrevista_correo.py preguntas <persona.json>    primer correo: qué necesito (en blanco) y lo opcional (en color)
     python scripts/entrevista_correo.py segundo <persona.json>      según lo contestado (respuestas.txt, en la misma carpeta)
     python scripts/entrevista_correo.py publicada <persona.json>    aviso con los enlaces y los textos para compartir
 
@@ -12,14 +13,13 @@ Las preguntas salen de entrevista_cuestionario.py y los ejemplos de entrevista_p
 from __future__ import annotations
 
 import argparse
-import base64
 import json
 import re
 from html import escape
 from pathlib import Path
 
 import entrevista_cuestionario as cuestionario
-from entrevista_paginas import CUESTIONARIO, EJEMPLOS, GUIA, SITIO
+from entrevista_paginas import EJEMPLOS, GUIA, SITIO
 from entrevistas import BASE, OFICIOS, SECCION
 
 CARPETA = Path.home() / 'Entrevistas'
@@ -29,11 +29,17 @@ NUEVA = {
     'asunto': '',        # del primer correo, con algo suyo: «Clara, aquella llave que no abría ninguna puerta»
     'apertura': '',      # una frase sobre lo que contó en su correo
     'presentacion': '',  # la presentación que valida, 60-90 palabras
-    'propias': [],       # 2 o 3 preguntas pensadas para esa persona (5 como máximo)
+    'propias': [],       # 2 o 3 preguntas pensadas para esa persona (5 como máximo). La heredada: «Laura Gil te pregunta: ¿…?»
+    'enlaces': [],       # web y perfiles suyos encontrados y abiertos, para que solo confirme
+    'portada': '',       # dirección de la portada encontrada, si la hay
+    'a_elegir': [],      # claves del banco para «Una pregunta más»; vacío, las de siempre
+    'colaborar': [],     # tres claves de COLABORA; vacío, las de su oficio
     'editorial': '',     # vacío si lo publicó por su cuenta
     'autopublicado': False,
     'en_la_web': {'libro': '', 'autor': '', 'editorial': ''},  # direcciones de las fichas que ya existan
     'apertura_segundo': '', 'repregunta': [], 'faltan': [],     # segundo correo; en `faltan`: foto, portada…
+    'frase': '',         # segundo correo: la frase de sus respuestas que iría en grande junto a su foto
+    'contesto': [],      # segundo correo: qué le digo a su idea o a lo que le quita tiempo, un párrafo por elemento
     'compartir': '',     # último correo: el texto que ella pondría en sus redes, con un detalle de la entrevista
 }
 
@@ -70,12 +76,24 @@ def titulo(n, frase):
             f'<h2 style="margin:0;font:400 25px/1.25 {SERIF};color:{TINTA};">{_html(frase)}</h2></td></tr></table>', f'\n{n:02d}  {frase.upper()}')
 
 
+def _tabla(celda, dentro, margen='0 0 20px'):
+    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:{margen};"><tr>'
+            f'<td {celda}>{dentro}</td></tr></table>')
+
+
 def cita(texto):
     parrafos = [x.strip() for x in texto.split('\n') if x.strip()]
-    dentro = ''.join(f'<p style="margin:0 0 {0 if i == len(parrafos) - 1 else 12}px;font:italic 400 18px/1.6 {SERIF};color:{TINTA};">{_html(x)}</p>'
+    dentro = ''.join(f'<p style="margin:0 0 {0 if i == len(parrafos) - 1 else 12}px;font:italic 400 19px/1.6 {SERIF};color:{TINTA};">{_html(x)}</p>'
                      for i, x in enumerate(parrafos))
-    return (f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 20px;"><tr>'
-            f'<td bgcolor="{CELESTE}" style="background:{CELESTE};padding:22px 24px;">{dentro}</td></tr></table>', '\n'.join(parrafos))
+    return _tabla(f'style="border-top:1px solid {AZUL};border-bottom:1px solid {AZUL};padding:20px 0;"', dentro, '0 0 24px'), '\n'.join(parrafos)
+
+
+def bloque(n, frase, etiqueta, piezas):
+    """Apartado opcional: sobre fondo de color y con su etiqueta, para verlo y saltárselo de un vistazo."""
+    cabeza = (f'<p style="margin:0 0 10px;font:600 13px/1.3 {SANS};color:{AZUL};">{etiqueta}</p>'
+              f'<h2 style="margin:0 0 16px;font:400 24px/1.25 {SERIF};color:{TINTA};">{_html(frase)}</h2>')
+    return (_tabla(f'bgcolor="{CELESTE}" style="background:{CELESTE};padding:26px 24px 12px;"', cabeza + ''.join(h for h, _ in piezas), '0 0 14px'),
+            '\n\n'.join([f'\n{n:02d}  {frase.upper()}', *(t for _, t in piezas)]))
 
 
 def pregunta(n, frase, ayuda=''):
@@ -110,9 +128,11 @@ def copiable(texto):
             f'<td style="border:1px solid {RAYA};padding:14px 16px;font:400 14px/1.6 {SANS};color:{TINTA};word-break:break-word;">{dentro}</td></tr></table>', texto)
 
 
-def fin():
-    return (f'<p style="margin:30px 0 0;padding:14px 0;border-top:1px solid {RAYA};font:italic 400 16px/1.4 {SERIF};color:{SUAVE};">{cuestionario.FIN}</p>',
-            '\n' + cuestionario.FIN)
+def fin(frase):
+    """La raya entre lo necesario y lo opcional."""
+    dentro = (f'<p style="margin:0 0 8px;font:400 25px/1.25 {SERIF};color:#ffffff;">{cuestionario.FIN}</p>'
+              f'<p style="margin:0;font:400 16px/1.6 {SANS};color:#ffffff;">{_html(frase)}</p>')
+    return _tabla(f'bgcolor="{AZUL}" style="background:{AZUL};padding:26px 24px;"', dentro, '36px 0 14px'), f'\n{cuestionario.FIN}\n\n{_plano(frase)}'
 
 
 def despedida(frase):
@@ -156,6 +176,11 @@ def cargar(ruta: Path) -> dict:
         raise CorreoError('oficio: ' + ', '.join(OFICIOS))
     if len(dato['propias']) > 5:
         raise CorreoError('Cinco preguntas propias como máximo')
+    for clave, valen in (('colaborar', cuestionario.COLABORA), ('a_elegir', [c['clave'] for c in cuestionario.BANCO if c.get('destino')])):
+        if set(dato[clave]) - set(valen):
+            raise CorreoError(f'{clave}: ' + ', '.join(valen))
+    if any(not url.startswith('https://') for url in [*dato['enlaces'], *filter(None, [dato['portada']])]):
+        raise CorreoError('enlaces y portada: direcciones completas, con https://')
     if any(url and not url.startswith(SITIO + '/') for url in dato['en_la_web'].values()):
         raise CorreoError(f'en_la_web: direcciones completas de {SITIO}')
     return dato
@@ -171,13 +196,6 @@ def _pila(dato):
     return dato.get('trato') or dato['nombre'].split()[0]
 
 
-def enlace_cuestionario(dato):
-    """Los datos van detrás de «#»: el navegador no los manda al servidor y la página los quita de la dirección."""
-    carga = {'n': _pila(dato), 'l': dato['libro'], 'o': dato['oficio'], 'i': dato['presentacion'], 'p': dato['propias']}
-    crudo = json.dumps(carga, ensure_ascii=False, separators=(',', ':')).encode()
-    return f'{SITIO}{CUESTIONARIO}#p=' + base64.urlsafe_b64encode(crudo).decode().rstrip('=')
-
-
 def _modelo(clave):
     nombre, ruta = EJEMPLOS[clave]
     return f'[{nombre}]({SITIO}{ruta})'
@@ -190,9 +208,8 @@ def _a_guia(ancla, frase):
 def que_hare(dato):
     ya = dato['en_la_web']
     filas = [('Tu entrevista', f'Con tu foto, tu web y tus redes. Así queda: {_modelo("entrevista")}.')]
-    filas.append(('Tu libro', (f'[Ya tiene su ficha]({ya["libro"]}). Dime si falta o sobra algo.' if ya['libro'] else
-                               f'Le hago su ficha, con sinopsis, datos y dónde comprarlo. Como esta: {_modelo("libro")}.')
-                  + ' Puedes añadir el primer capítulo, el booktrailer, una lista de canciones o un mapa.'))
+    filas.append(('Tu libro', f'[Ya tiene su página]({ya["libro"]}). Dime si falta o sobra algo.' if ya['libro'] else
+                  f'Le hago su página, con sinopsis, datos y dónde comprarlo. Como esta: {_modelo("libro")}.'))
     filas.append(('Tu ficha', f'[Ya la tienes]({ya["autor"]}). Mándame lo que quieras cambiar.' if ya['autor'] else
                   f'Biografía, libros, por dónde empezar y redes. Como la de {_modelo("autor")}.'))
     if dato['editorial']:
@@ -201,35 +218,72 @@ def que_hare(dato):
     return filas
 
 
+INVESTIGAR = """Busca en internet información pública sobre {nombre} ({oficio}) y su libro «{libro}». Es para preparar una entrevista.
+
+Dame solo lo que hayas leído en una página, con su dirección al lado de cada dato. Si no encuentras algo, escribe «no encontrado».
+Si hay varias personas con ese nombre, dime cómo sabes que es la que hizo ese libro.
+
+1. Quién es: de dónde, a qué se dedica, qué más ha publicado y en qué orden.
+2. El libro: editorial o autopublicado, ISBN, fecha, páginas, formatos, saga, premios y dirección de la portada más grande.
+3. Su web y sus perfiles públicos: la dirección exacta de cada uno.
+4. Qué ha contado ya en otras entrevistas y qué preguntas le repiten, para no hacérselas yo.
+5. Qué dicen quienes han leído el libro: qué destacan y qué discuten.
+6. Tres detalles concretos y poco conocidos de su obra o de su manera de trabajar.
+7. Cinco preguntas que solo se le podrían hacer a esta persona. Cada una sale de un dato anterior; dime de cuál.
+8. Si tiene editorial: cómo nació, qué publica, si acepta manuscritos y su web.
+
+No incluyas nada de su vida privada que no haya contado en público."""
+
+
+def investigar(dato):
+    """Solo datos públicos: nunca su correo ni lo que contó al escribir."""
+    return INVESTIGAR.format(**{k: dato[k] for k in ('nombre', 'oficio', 'libro')}) + '\n'
+
+
 def preguntas(dato):
     _exige(dato, 'apertura', 'presentacion')
-    grupos = cuestionario.correo(dato['propias'])
-    total = sum(len(g) for _, g in grupos)
+    grupos = cuestionario.correo(dato)
+    necesario = sum(len(g) for _, g in grupos[:len(cuestionario.NECESARIO)])
+    fotos = ['**Una foto tuya**, lo más grande que la tengas, y el nombre de quien la hizo.',
+             f'**La portada.** He encontrado [esta]({dato["portada"]}); si la tienes más grande, mándamela.' if dato['portada'] else '**La portada del libro** en alta resolución.',
+             '**Lo que quieras enseñar:** tu mesa, un boceto, un mapa, una página con tachones, un vídeo.']
     antes = {
-        'Tu presentación': [p('He preparado un primer borrador, con lo que me contaste y lo que he leído sobre ti, para que no empieces de cero. Corrígelo, añade lo que falte o cámbialo entero: tú decides cómo presentarte.'), cita(dato['presentacion'])],
-        'La entrevista': [p('Contesta como si me lo contaras en persona, sin preocuparte de que quede bonito. Solo te pido que sean palabras nuevas, que no estén ya en otra web.')],
-        'Dónde encontrarte': [p('Lo que me digas aquí saldrá en tu página con su enlace.')],
-        '¿Hacemos algo más?': [p('Es opcional y no hace falta decidirlo ahora: primero, tu página. Si después te apetece escribir, tienes sitio en mi web, con tu firma y un enlace a la tuya o a tus redes:'),
-                               lista('**Reseñas** de libros que hayas leído.', '**Tu rincón**, un apartado con tus artículos.', '**Tu biblioteca:** cinco libros que te han marcado.',
-                                     '**Los lugares de tu libro**, con tus fotos.')],
-        'Fotos y permiso': [p('Adjunta una foto tuya y la portada del libro, lo más grandes que las tengas.')],
+        'Tu presentación': [p('Yo abriré la entrevista con este texto. Lo he escrito con lo que me contaste y lo que he leído sobre ti:'), cita(dato['presentacion'])],
+        'La entrevista': [p('Contesta como si me lo contaras en persona, sin preocuparte de que quede bonito. Escribe las respuestas para esta entrevista, sin copiarlas de otra web. '
+                            'Si ya te han hecho alguna de estas preguntas, me gustará saber qué contestarías ahora.')],
+        'Dónde encontrarte': [p('Esto saldrá en tu página, con sus enlaces.')]
+        + ([p('He encontrado estos. Dime si son los buenos y si falta alguno:'), lista(*(f'[{re.sub("^https://(www[.])?", "", x).rstrip("/")}]({x})' for x in dato['enlaces']))] if dato['enlaces'] else []),
+        'Fotos y permiso': [p('Adjúntame a este correo:'), lista(*fotos)],
+        'Una pregunta más, la que quieras': [p('Elige una, o las que te apetezcan. Van a la entrevista con las demás.')],
+        'Tu espacio en la web': [p('La entrevista no se queda sola. La uno a estas páginas para que quien llegue a una te descubra en las demás. No cuestan nada.'), fichas(que_hare(dato)),
+                                 p('Cuantas más cosas tengan que no estén en otra parte, más fácil es que alguien llegue a ti buscando.')],
+        'Que te encuentren en internet': [
+            lista('**Si tienes web,** enlaza la entrevista desde tu página de prensa o la del libro. Así el buscador entiende que todo habla de la misma persona. Te mandaré el enlace listo para pegar.',
+                  '**Si no la tienes,** tu entrevista y tu ficha pueden hacer de página tuya: ponlas en tus perfiles o al final del libro.',
+                  '**En redes,** al compartir la entrevista sale sola una imagen con tu foto y una frase tuya. Te mandaré también el texto.',
+                  '**Los textos, nuevos.** Cuando dos webs dicen lo mismo, el buscador suele enseñar solo una.'),
+            p(f'{_a_guia("con-web", "En la guía lo explico paso a paso")}, con ejemplos para copiar.')],
+        '¿Hacemos algo juntos?': [p('Lo que hagas aquí lleva tu firma y un enlace a tu web o a tus redes. He pensado en esto para ti:'),
+                                  lista(*('**{1}.** {2}'.format(*cuestionario.COLABORA[c]) for c in cuestionario.ofrecidas(dato))),
+                                  p(f'{_a_guia("juntos", "Aquí tienes todas las ideas")}.')],
+        '¿Te echo un cable?': [p(f'Esto queda entre nosotros y no sale en la entrevista. Tengo unas cuantas [herramientas gratuitas para quien escribe]({SITIO}/herramientas/) y me gusta trastear con webs y con tareas que se pueden automatizar.')],
     }
-    ayudas = {'web': 'Si la tienes, ponme la dirección. Si no, dime si te gustaría tenerla.', 'colaborar': 'O cuéntame una idea tuya. Las raras también valen.',
-              'permiso': 'Dime también si prefieres ver antes la página o si hay algo que no quieras que publique.'}
-    piezas = [p(f'Hola, {_pila(dato)}:'), p('Gracias por escribirme. ' + dato['apertura']),
-              p(f'Te propongo una entrevista por escrito, sin prisa. Con ella prepararé tres páginas enlazadas entre sí: la entrevista, la de tu libro y la tuya, para que quien llegue a una te descubra en las demás.'),
-              p(f'Son {total} preguntas. **Contesta a este correo**, debajo de cada una o con su número, y sáltate las que no encajen contigo.'),
-              p('Si te resulta más cómodo, contesta desde esta página. No tienes que terminarla de una vez: lo que escribas se queda guardado en tu navegador.'),
-              boton('Abrir mi cuestionario', enlace_cuestionario(dato))]
-    n = 0
-    for n, (nombre, grupo) in enumerate(grupos, 1):
-        piezas += [titulo(n, nombre), *antes[nombre], *(pregunta(k, frase, ayudas.get(clave, ayuda)) for k, clave, frase, ayuda in grupo)]
-    piezas += [fin(), titulo(n + 1, 'Qué haré yo'),
-               p('Estas son tus páginas, con un ejemplo de cada una. No cuestan nada.'), fichas(que_hare(dato)),
-               p('Si prefieres que no publique alguna, dímelo. Y si echas en falta un apartado, propónmelo.'),
-               p(f'Si quieres saber más, {_a_guia("que-hago", "aquí lo explico a fondo")}: cómo trabajo, qué poner en tu web si la tienes y dónde conviene estar si no.'),
-               despedida('Tengo ganas de leerte. Un abrazo,')]
-    return montar(piezas, f'Tu presentación y {total} preguntas sobre «{dato["libro"]}»')
+    etiquetas = ('Para la entrevista', 'Tus páginas', 'Explicación a fondo', 'Ideas para más adelante', 'Entre nosotros')
+    hechas = {titulo: [*antes[titulo], *(pregunta(k, frase, ayuda) for k, _, frase, ayuda in grupo)] for titulo, grupo in grupos}
+    piezas = [p(f'Hola, {_pila(dato)}:'), p('Muchas gracias por escribirme. ' + dato['apertura']), p('Me encantaría entrevistarte. Lo haremos por correo y sin prisa:'),
+              fichas([('Yo preparo', 'Ya he escrito tu presentación y unas preguntas pensadas para ti.'),
+                      ('Tú contestas', '**Responde a este mismo correo**, debajo de cada pregunta o con su número. Puedes hacerlo en varios ratos y saltarte las que no encajen.'),
+                      ('Seguimos hablando', 'Leo lo que me cuentas y, si me quedo con ganas de más, te repregunto.'),
+                      ('Se publica', 'Te aviso con el enlace, una imagen y un texto para compartirla.')]),
+              p('**Lo que necesito de ti** para empezar: que revises tu presentación, contestes a la entrevista, me digas dónde encontrarte y me mandes las fotos con tu permiso. '
+                f'Son {necesario} preguntas, casi todas cortas, y van sobre fondo blanco. Lo que verás después en color es opcional y puede esperar a otro día.')]
+    for n, (nombre, _) in enumerate(cuestionario.NECESARIO, 1):
+        piezas += [titulo(n, nombre), *hechas[nombre]]
+    piezas.append(fin('Con esto ya puedes darle a responder. Lo que sigue es para cuando tengas un rato: lee solo lo que te interese.'))
+    for n, ((nombre, _), etiqueta) in enumerate(zip(cuestionario.OPCIONAL, etiquetas, strict=True), n + 1):
+        piezas.append(bloque(n, nombre, etiqueta, hechas[nombre]))
+    piezas.append(despedida(cuestionario.DESPEDIDA))
+    return montar(piezas, f'Tu presentación y {necesario} preguntas sobre «{dato["libro"]}»')
 
 
 ENCARGOS = {
@@ -238,6 +292,11 @@ ENCARGOS = {
     'lista': ('Tu biblioteca', 'Cinco libros que hayan dejado huella en tu manera de escribir o de leer, con dos o tres líneas sobre qué te llevas de cada uno. La publico con tu firma.'),
     'lugares': ('Los lugares de tu libro', 'Elige de tres a cinco sitios, reales o inventados, y cuéntame qué pasa en cada uno. Si tienes fotos hechas por ti, mándamelas.'),
     'dudas': ('Dudas de lectores', 'Mándame las cinco preguntas que más te hacen y tu respuesta. Las pongo en la ficha de tu libro.'),
+    'club': ('Club de lectura de una página', 'Dime qué página eliges, cópiame un fragmento corto y escribe tres preguntas para comentarla. Si quieres, añade qué contestarías tú a la última.'),
+    'pronuncia': ('Así se pronuncia', 'Grábame con el móvil una nota de voz con los nombres que más se atascan, uno detrás de otro, y escríbemelos en el mismo orden.'),
+    'personajes': ('Quién es quién', 'Hazme una lista de personajes con una línea cada uno: quién es al empezar el libro y con quién se relaciona. Nada de lo que pasa después.'),
+    'portada': ('La portada que pudo ser', 'Mándame dos o tres bocetos descartados, una línea sobre cada uno y el nombre de quien los hizo. Si no son tuyos, pregúntale antes si le parece bien.'),
+    'idiomas': ('Una frase, dos versiones', 'Elige una frase, mándame las dos versiones y cuéntame qué se perdía en la primera. Si trabajas con la voz, dos notas de audio.'),
     'conjunta': ('Sorteo o lectura conjunta', 'Dime cuántos ejemplares podrías aportar o qué semanas te vendrían bien, y te propongo un plan.'),
 }
 
@@ -245,17 +304,19 @@ ENCARGOS = {
 def segundo(dato, texto):
     """Solo lleva los bloques que hacen falta según lo contestado."""
     _exige(dato, 'apertura_segundo')
-    r, _, _ = cuestionario.leer(texto, dato['propias'])
+    r, _, _ = cuestionario.leer(texto, dato)
     faltan = list(dato['faltan'])
     if not r.get('permiso'):
         faltan.append('tu permiso para publicar las respuestas y las imágenes en davidportodiaz.com y en mis redes')
-    if not r.get('frase'):
-        faltan.append('una frase que te defina, de 15 palabras como máximo')
     bloques = []
+    if dato['contesto']:
+        bloques.append(('Lo que me comentabas', [p(x) for x in dato['contesto']]))
     if dato['repregunta']:
         bloques.append(('Me he quedado con ganas de más', [pregunta(i, x) for i, x in enumerate(dato['repregunta'], 1)]))
     if faltan:
         bloques.append(('Me falta', [lista(*(x[0].upper() + x[1:] + '.' for x in faltan))]))
+    if dato['frase']:
+        bloques.append(('Tu frase', [p('De todo lo que me has escrito, esto lo pondría en grande junto a tu foto:'), cita(f'«{dato["frase"]}»'), p('¿Te gusta o prefieres otra?')]))
     if not dato['en_la_web']['libro']:
         datos = ('Título completo, ISBN, páginas, fecha y formatos.',) if dato['autopublicado'] else ()
         datos += 'Una sinopsis con palabras nuevas, distinta de la contraportada.', 'El enlace donde prefieres que se compre.'
@@ -270,7 +331,7 @@ def segundo(dato, texto):
                                           p(f'Mientras, tu entrevista y tu ficha pueden hacer de página tuya. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
     elif tiene == 'no':
         bloques.append(('Sin web también te encuentran', [p(f'Tu entrevista y tu ficha tendrán una dirección fija que puedes poner en tus perfiles o al final del libro. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
-    elegidas = cuestionario.colaboraciones(r)
+    elegidas = cuestionario.colaboraciones(r, dato)
     bloques += [(ENCARGOS[c][0], [p(ENCARGOS[c][1])]) for c in elegidas]
     if len(elegidas) > 1:
         bloques[-len(elegidas)][1].insert(0, p('Has elegido varias cosas. Empieza por la que más te apetezca; las demás pueden esperar.'))
@@ -305,7 +366,7 @@ def publicada(dato):
 
 def main() -> None:
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument('paso', choices=('nueva', 'preguntas', 'segundo', 'publicada'))
+    a.add_argument('paso', choices=('nueva', 'investigar', 'preguntas', 'segundo', 'publicada'))
     a.add_argument('persona', help='persona.json (o el slug, con «nueva»)')
     a.add_argument('--respuestas', type=Path, help='por defecto, respuestas.txt junto a persona.json')
     o = a.parse_args()
@@ -321,8 +382,20 @@ def main() -> None:
         return
     ruta = Path(o.persona)
     dato = cargar(ruta)
+    if o.paso == 'investigar':
+        salida = ruta.with_name('investigar.txt')
+        salida.write_text(investigar(dato), encoding='utf-8', newline='\n')
+        print(salida)
+        return
     if o.paso == 'segundo':
-        html, texto = segundo(dato, (o.respuestas or ruta.with_name('respuestas.txt')).read_text(encoding='utf-8-sig'))
+        suyo = (o.respuestas or ruta.with_name('respuestas.txt')).read_text(encoding='utf-8-sig')
+        html, texto = segundo(dato, suyo)
+        dicho = cuestionario.leer(suyo, dato)[0]
+        for clave in ('idea', 'cable', 'requisitos', 'presentacion', *(() if cuestionario.colaboraciones(dicho, dato) else ('colaborar',))):
+            if dicho.get(clave):
+                print(f'Para leer ({clave}):', dicho[clave])
+        if (dicho.get('idea') or dicho.get('cable')) and not dato['contesto']:
+            print('OJO: propone o pide algo y `contesto` está vacío')
     else:
         html, texto = {'preguntas': preguntas, 'publicada': publicada}[o.paso](dato)
     print('Asunto:', asunto(o.paso, dato))

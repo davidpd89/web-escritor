@@ -1,21 +1,17 @@
 #!/usr/bin/env python3
-"""Las dos páginas de apoyo de «La voz del libro»: la guía para quien sale entrevistado y su cuestionario.
+"""La guía de «La voz del libro» (`/recomendaciones/entrevistas/guia/`): pública e indexable, lo breve a la vista y lo largo en desplegables.
 
-- Guía (`/recomendaciones/entrevistas/guia/`): pública e indexable. Lo breve a la vista y lo largo en desplegables.
-- Cuestionario (`/recomendaciones/entrevistas/cuestionario/`): noindex. Las preguntas salen de entrevista_cuestionario.py; lo que se
-  escribe se queda en el navegador de la persona (assets/entrevista.js), que después lo pega en su correo.
+Los correos (entrevista_correo.py) enlazan a sus capítulos: Gmail no admite desplegables.
 """
 from __future__ import annotations
 
 from html import escape
 
-import entrevista_cuestionario as cuestionario
-from entrevistas import BASE, OFICIOS, cabecera_seccion
+from entrevista_cuestionario import COLABORA
+from entrevistas import BASE, cabecera_seccion
 
 GUIA = BASE + 'guia/'
-CUESTIONARIO = BASE + 'cuestionario/'
-RESERVADOS = ('guia', 'cuestionario')
-JS = '<script src="/assets/entrevista.js?v=1"></script>'  # sin defer: retira de la dirección los datos personales antes que nada
+JS = '<script defer src="/assets/entrevista.js?v=1"></script>'
 SITIO = 'https://davidportodiaz.com'
 
 # Fichas reales que se enseñan como modelo, aquí y en el correo.
@@ -117,11 +113,7 @@ def capitulos():
              '<strong>Avísame si cambia algo:</strong> un premio, una edición nueva, otro libro. Actualizo tu ficha.'))),
         ('juntos', '¿Hacemos algo más?',
          '<p>La entrevista puede ser el principio. Si te apetece escribir, aquí tienes sitio, con tu firma y un enlace a tu web o a tus redes.</p>'
-         + _lista('<strong>Reseñas:</strong> lees un libro del catálogo y cuentas qué te ha parecido. Sale en su ficha con tu nombre.',
-                  '<strong>Tu rincón:</strong> un apartado tuyo dentro de la web para escribir de lo que quieras alrededor de los libros.',
-                  '<strong>Tu biblioteca:</strong> cinco libros que te han marcado y qué te llevas de cada uno.',
-                  '<strong>Los lugares de tu libro:</strong> de tres a cinco sitios, con tus fotos y lo que pasa en cada uno.',
-                  '<strong>Dudas de lectores:</strong> contestas lo que siempre te preguntan sobre tu libro o tu oficio.',
+         + _lista(*(f'<strong>{nombre}:</strong> {que[0].lower() + que[1:]}' for _, nombre, que in COLABORA.values()),
                   '<strong>Otra voz:</strong> me presentas a quien tradujo, ilustró o narró tu libro y le entrevisto.')
          + '<p>¿Tienes otra idea? Cuéntamela aunque te parezca rara.</p>'
          '<a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Tengo una idea">Proponme algo</a>'),
@@ -145,45 +137,3 @@ def guia(pie):
             f'<div class="solapa-guia__texto"><p class="solapa-etiqueta">Guía para quienes hacen libros</p><h1>{GUIA_TITULO}</h1>'
             '<p>Lo que hago yo cuando te entrevisto y lo que puedes hacer tú, en pocos minutos y sin saber de informática.</p>'
             f'<nav aria-label="Contenido de la guía"><ol>{indice}</ol></nav></div></header>{cuerpo}<div class="solapa-pie">{pie}</div>')
-
-
-def _campo(c):
-    ident = 'c-' + c['clave']
-    atributos = f' data-campo="{c["clave"]}" data-pregunta="{escape(c["p"])}"'
-    if c.get('si'):
-        atributos += f' data-si="{c["si"][0]}" data-si-valor="{escape(c["si"][1])}" hidden'
-    if c.get('oficio'):
-        atributos += f' data-oficio="{c["oficio"]}" hidden'
-    ayuda = f'<p class="solapa-ayuda" id="{ident}-ayuda">{escape(c["ayuda"])}</p>' if c['ayuda'] else ''
-    describe = f' aria-describedby="{ident}-ayuda"' if ayuda else ''
-    if c['tipo'] in ('opcion', 'varias'):
-        entrada = 'radio' if c['tipo'] == 'opcion' else 'checkbox'
-        opciones = ''.join(f'<label><input type="{entrada}" name="{c["clave"]}" value="{escape(o)}"><span>{escape(o)}</span></label>' for o in c['opciones'])
-        return f'<fieldset class="solapa-campo"{atributos}{describe}><legend>{escape(c["p"])}</legend>{ayuda}<div class="solapa-opciones">{opciones}</div></fieldset>'
-    control = (f'<input type="text" id="{ident}" name="{c["clave"]}" autocomplete="off"{describe}>' if c['tipo'] == 'linea'
-               else f'<textarea id="{ident}" name="{c["clave"]}" rows="4"{describe}></textarea>')
-    return f'<div class="solapa-campo"{atributos}><label for="{ident}">{escape(c["p"])}</label>{ayuda}{control}</div>'
-
-
-def cuestionario_html():
-    pasos = ''
-    for n, (clave, titulo, tiempo, texto, campos) in enumerate(cuestionario.PASOS, 1):
-        propias = '<div data-propias></div>' if clave == 'entrevista' else ''
-        presenta = '<blockquote data-presentacion hidden></blockquote>' if clave == 'ti' else ''
-        pasos += (f'<details class="solapa-paso" id="paso-{clave}"{" open" if n == 1 else ""}><summary><span class="solapa-num" aria-hidden="true">{n:02d}</span>'
-                  f'<span class="solapa-paso__titulo">{titulo}</span><span class="solapa-paso__estado" data-estado>{tiempo}</span></summary>'
-                  f'<div class="solapa-paso__dentro"><p>{texto}</p>{presenta}{"".join(map(_campo, campos))}{propias}</div></details>')
-    oficios = ''.join(f'<label><input type="radio" name="oficio" value="{o}"><span>{o}</span></label>' for o in OFICIOS)
-    return (cabecera_seccion('p') + '<header class="solapa-saludo"><p class="solapa-etiqueta">Tu cuestionario</p>'
-            '<h1 data-saludo>Cuéntame tu libro</h1><p>Se guarda solo en este navegador: puedes cerrarlo y seguir otro día. '
-            'Contesta lo que quieras. Para publicar me basta con la entrevista, una foto tuya y tu permiso.</p></header>'
-            '<noscript><p class="solapa-aviso">Tu navegador tiene desactivado JavaScript. Contesta directamente a mi correo, que lleva las mismas preguntas.</p></noscript>'
-            '<form class="solapa-cuestionario" data-cuestionario autocomplete="off">'
-            f'<fieldset class="solapa-campo solapa-campo--oficio"><legend>¿Qué haces?</legend><div class="solapa-opciones">{oficios}</div></fieldset>{pasos}</form>'
-            '<section class="solapa-envio" aria-labelledby="envio"><h2 id="envio">Mándamelo</h2><ol>'
-            '<li>Copia tus respuestas.</li><li>Contesta a mi correo y pégalas.</li><li>Adjunta tu foto y la portada del libro, en grande. Si quieres, añade la de tu mesa.</li></ol>'
-            '<div class="solapa-envio__botones"><button type="button" class="solapa-boton" data-copiar-respuestas>Copiar mis respuestas</button>'
-            '<button type="button" class="solapa-boton solapa-boton--claro" data-descargar>Descargarlas</button></div>'
-            '<p class="solapa-nota" role="status" data-aviso></p>'
-            f'<p class="solapa-nota">¿Tienes dudas? <a href="{GUIA}">Aquí explico qué hago con todo esto</a>. '
-            '<button type="button" class="solapa-texto" data-borrar>Borrar lo escrito</button></p></section>')

@@ -9931,32 +9931,24 @@ def render_interviews_page(data, template, items):
     return page
 
 
-def render_interview_support(template, ruta):
-    """La guía (indexable) y el cuestionario (noindex) de las entrevistas: scripts/entrevista_paginas.py."""
-    es_guia = ruta == entrevista_paginas.GUIA
+def render_interview_guide(template):
+    """La guía para quien sale entrevistado: scripts/entrevista_paginas.py."""
+    ruta = entrevista_paginas.GUIA
     canonical = SITE + ruta
-    nombre = 'Guía' if es_guia else 'Cuestionario'
-    title = (entrevista_paginas.GUIA_TITULO if es_guia else 'Tu cuestionario: La voz del libro') + ' | David Porto Díaz'
-    description = entrevista_paginas.GUIA_META if es_guia else 'Las preguntas de tu entrevista. Lo que escribes se guarda solo en tu navegador.'
-    crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), (nombre, ruta)]
-    nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{nombre}</li>'
+    crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), ('Guía', ruta)]
+    nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + '<li aria-current="page">Guía</li>'
     pie = (f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
            f'<p><a class="text-action" href="{entrevistas.BASE}">Ver las entrevistas</a> <a class="text-action" href="/herramientas/">Herramientas para escritores</a></p>')
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue solapa" data-family="recomendaciones">'
-            + (entrevista_paginas.guia(pie) if es_guia else entrevista_paginas.cuestionario_html()) + '</main>')
+    main = f'<main id="contenido" tabindex="-1" class="v1-main reading-catalogue solapa" data-family="recomendaciones">{entrevista_paginas.guia(pie)}</main>'
     imagen = SITE + '/assets/entrevistas/listado-compartir.jpg'
-    pagina = {'@type': 'Article' if es_guia else 'WebPage', '@id': canonical, 'url': canonical, 'description': description, 'inLanguage': 'es',
-              'isPartOf': {'@id': SITE + entrevistas.BASE}, **({'headline': entrevista_paginas.GUIA_TITULO, 'image': imagen, 'datePublished': '2026-12-31',
-              'dateModified': '2026-12-31', 'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}} if es_guia else {'name': nombre})}
-    page = render_detail_page(template, main, canonical, title, description, {'@context': 'https://schema.org', '@graph': [pagina, _breadcrumb_schema(crumbs)]}, None)
+    pagina = {'@type': 'Article', '@id': canonical, 'url': canonical, 'headline': entrevista_paginas.GUIA_TITULO, 'description': entrevista_paginas.GUIA_META,
+              'inLanguage': 'es', 'image': imagen, 'datePublished': '2026-12-31', 'dateModified': '2026-12-31',
+              'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}, 'isPartOf': {'@id': SITE + entrevistas.BASE}}
+    page = render_detail_page(template, main, canonical, entrevista_paginas.GUIA_TITULO + ' | David Porto Díaz', entrevista_paginas.GUIA_META,
+                              {'@context': 'https://schema.org', '@graph': [pagina, _breadcrumb_schema(crumbs)]}, None)
     page = page.replace('</head>', entrevistas.CSS + '\n' + entrevista_paginas.JS + '\n</head>', 1)
     for key, value in (('og:image', imagen), ('twitter:image', imagen), ('og:image:width', '1200'), ('og:image:height', '630')):
         page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
-    if not es_guia:
-        page, puesto = re.subn(r'(<meta name="robots" content=")[^"]*', r'\1noindex,follow', page, count=1)
-        if not puesto:
-            page = page.replace('</head>', '<meta name="robots" content="noindex,follow">\n</head>', 1)
-        page = re.sub(r'<script defer src="/assets/newsletter-popup[.]js[^>]*></script>', '', page)  # nada que tape a quien escribe
     return page
 
 
@@ -10306,8 +10298,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, [e for e in charlas if not e.get('ejemplo')])
     for e in charlas:
         outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e, *interview_links(e, active_authors, books))
-    for ruta in (entrevista_paginas.GUIA, entrevista_paginas.CUESTIONARIO):
-        outputs[ruta.lstrip('/') + 'index.html'] = render_interview_support(template, ruta)
+    outputs[entrevista_paginas.GUIA.lstrip('/') + 'index.html'] = render_interview_guide(template)
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))

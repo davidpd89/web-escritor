@@ -8,13 +8,15 @@ Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): 
 Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositorio. Todo se deja **en borradores**: envía David.
 
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
-2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se busca a la persona y su libro, y se rellenan `apertura`,
-   `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias` y `en_la_web` (las fichas que ya existan).
+2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se
+   rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `enlaces` (redes y web encontradas),
+   `portada`, `en_la_web` (las fichas que ya existan), `a_elegir` (tres preguntas opcionales) y `colaborar` (tres ideas que le peguen).
 3. `entrevista_correo.py preguntas <persona.json>`: primer correo.
-4. Contesta. Su texto (o el `mis-respuestas.txt` del cuestionario) se guarda como `respuestas.txt` en la misma carpeta.
-5. Se rellenan `apertura_segundo`, `repregunta` y `faltan`, y `entrevista_correo.py segundo <persona.json>` escribe el segundo correo.
+4. Contesta en el propio correo. Su texto se guarda como `respuestas.txt` en la misma carpeta: vale con el correo citado o solo con números.
+5. Se rellenan `apertura_segundo`, `repregunta`, `faltan`, `frase` (la suya que irá en grande) y `contesto` (respuesta a lo que pedía en
+   «¿Te echo un cable?»), y `entrevista_correo.py segundo <persona.json>` escribe el segundo correo.
    Solo lleva lo que toca según diga que tiene web, que la quiere o que no, y según las colaboraciones que elija.
-6. `python scripts/entrevista_alta.py <slug> --nombre … --oficio … --profesion … --libro … --foto … --portada … --respuestas … --persona …`
+6. `python scripts/entrevista_alta.py <slug> --nombre … --oficio … --profesion … --libro … --frase … --foto … --portada … --respuestas … --persona …`
    prepara las imágenes (medida, WebP y sin datos de ubicación) y coloca cada respuesta en su sitio, tal cual. Avisa de lo que no
    sabe colocar y de si falta el permiso.
 7. Se une con el catálogo: `autor` (su ficha) e `isbn` (sus libros). Ver «Quién es y qué enlazamos».
@@ -32,22 +34,33 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 | Traduce, ilustra o narra | `isbn` de los libros en los que ha trabajado. `autor` solo si también firma libros. |
 | Sin libro publicado o sin ISBN | Solo la entrevista, con `redes` y, si lo hay, `libro_enlace`. |
 
+## La investigación
+
+1. `entrevista_correo.py investigar <persona.json>` escribe `investigar.txt`, la consulta lista para pegar. Solo lleva su nombre público y
+   su libro: nunca el correo, el teléfono ni lo que haya contado en privado.
+2. Se pasa a ChatGPT con búsqueda web. Si faltan redes, premios o ediciones, la misma consulta va a Copilot.
+3. Se abre cada dirección antes de usar el dato. Lo que no se pueda abrir, o pueda ser de otra persona con el mismo nombre, no se usa.
+4. Lo dudoso no se afirma en la presentación: se le pregunta.
+
+| Igual para todos | Se adapta a cada persona |
+| --- | --- |
+| Cómo funciona, preguntas fijas de su oficio, fotos y permiso, qué páginas hacemos, guía | Apertura, presentación, preguntas propias, enlaces encontrados, portada, editorial, tres preguntas a elegir y tres ideas de colaboración |
+
 ## Los correos
 
 El texto está en `scripts/entrevista_correo.py`. Para el borrador, se abre el `.html` en el navegador, se copia entero y se pega en Gmail.
-Gmail no admite desplegables: lo breve va en el correo y lo largo, en la guía.
+Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloques de color que se pueden saltar y lo largo, en la guía.
 
 | Correo | Qué lleva | Asunto, si no va en su hilo |
 | --- | --- | --- |
-| `preguntas` | Gracias, su presentación para que la corrija, preguntas, redes, colaboraciones, permiso y qué haremos | `asunto` de `persona.json`, con algo suyo |
-| `segundo` | Repregunta, lo que falta, ficha del libro, web, colaboraciones y editorial | «Clara, ya tengo algunas cosas para tu página» |
+| `preguntas` | Gracias, cómo funciona, su presentación, entrevista, redes, fotos y permiso. Opcional: más preguntas, sus páginas, que le encuentren, colaborar y echarle un cable | `asunto` de `persona.json`, con algo suyo |
+| `segundo` | Lo que me comentaba, repregunta, lo que falta, su frase, ficha del libro, web, colaboraciones y editorial | «Clara, ya tengo algunas cosas para tu página» |
 | `publicada` | Enlaces, texto e imagen para compartir y código para su web | «Clara, tu entrevista ya está publicada» |
 
-- **Preguntas:** `scripts/entrevista_cuestionario.py`, en un solo sitio para el correo, la página y la lectura de respuestas.
-- **Cuestionario** (`/recomendaciones/entrevistas/cuestionario/`, `noindex`): las mismas preguntas y alguna más. No envía nada: se guarda en
-  su navegador y lo pega en el correo.
+- **Preguntas:** `scripts/entrevista_cuestionario.py`, en un solo sitio para el correo y la lectura de respuestas.
+- **Pregunta heredada:** la que deja cada persona para la siguiente va en `propias`: «Laura Gil te pregunta: ¿…?».
 - **Guía** (`/recomendaciones/entrevistas/guia/`): qué hacemos, contenido nuevo, con web, sin web, compartir y colaborar.
-- Una colaboración nueva se añade en `colaborar`, `COLABORA`, `ENCARGOS` y la guía; una prueba avisa si falta en los correos.
+- Una colaboración nueva se añade en `COLABORA` y `ENCARGOS`; la guía la recoge sola y una prueba avisa si falta en los correos.
 
 ## Reglas
 

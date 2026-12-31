@@ -1,5 +1,4 @@
-"""Cuestionario y correos de «La voz del libro»: lo que se pregunta es lo que se sabe leer de vuelta. Todo inventado."""
-import base64
+"""Preguntas y correos de «La voz del libro»: lo que se pregunta es lo que se sabe leer de vuelta. Todo inventado."""
 import json
 import re
 import sys
@@ -17,11 +16,11 @@ import entrevistas  # noqa: E402
 PROPIAS = ['¿Por qué el faro no se ve nunca en la novela?', '¿Qué hay de tu abuela en Clara?']
 PERSONA = {**correo.NUEVA, 'slug': 'ana-prueba', 'nombre': 'Ana Prueba', 'libro': 'El faro', 'apertura': 'Me gustó lo del faro.',
            'presentacion': 'Ana Prueba escribe de noche.\nVive cerca del mar.', 'propias': PROPIAS, 'editorial': 'Sello de prueba', 'apertura_segundo': 'Qué bien.'}
-POR_CLAVE = {c['clave']: c['p'] for c in cuestionario.campos()}
+POR_CLAVE = {c['clave']: c['p'] for c in cuestionario.BANCO}
 
 
 def marcado(**r):
-    return '\n\n'.join(f'{cuestionario.MARCA} {POR_CLAVE[k]}\n{v}' for k, v in r.items())
+    return '\n\n'.join(f'1. {POR_CLAVE[k]}\n{v}' for k, v in r.items())
 
 
 def visible(html):
@@ -29,34 +28,34 @@ def visible(html):
 
 
 class Lectura(unittest.TestCase):
-    def test_lo_que_copia_la_pagina(self):
-        r, libres, sueltas = cuestionario.leer(marcado(frase='Escribo de noche.', estanteria='1. Rebeca, Daphne du Maurier: por la casa\n2. Nada: sí')
-                                               + f'\n\n{cuestionario.MARCA} {PROPIAS[0]}\nPorque se oye.', PROPIAS)
-        self.assertEqual(r['frase'], 'Escribo de noche.')
+    def test_reconoce_cada_pregunta_por_su_texto(self):
+        r, libres, sueltas = cuestionario.leer(marcado(web='Todavía no.', estanteria='1. Rebeca, Daphne du Maurier: por la casa\n2. Nada: sí')
+                                               + f'\n\n2. {PROPIAS[0]}\nPorque se oye.', PERSONA)
+        self.assertEqual(r['web'], 'Todavía no.')
         self.assertEqual(r['estanteria'].count('\n'), 1)
         self.assertEqual(libres, [{'p': PROPIAS[0], 'r': 'Porque se oye.'}])
         self.assertEqual(sueltas, [])
 
     def test_contestar_debajo_de_cada_pregunta(self):
-        """Ida y vuelta con el correo de verdad, citado con «> » y sin citar."""
-        _, texto = correo.preguntas(PERSONA)
-        esperado = {}
-        for citado in ('> ', ''):
-            lineas = []
-            for linea in texto.split('\n'):
-                lineas.append(citado + linea)
-                m = re.match(r'(\d+)\. ', linea)
-                if m:
-                    esperado[int(m[1])] = f'Respuesta {m[1]}, con «¿dudas?» y todo.'
-                    lineas += ['', esperado[int(m[1])], 'Segunda línea.', '']
-            r, libres, _ = cuestionario.leer('\n'.join(lineas), PROPIAS)
-            claves = [(n, c) for _, g in cuestionario.correo(PROPIAS) for n, c, _, _ in g]
-            with self.subTest(citado=citado):
-                self.assertEqual(len(claves), len(esperado))
-                for n, clave in claves:
-                    dada = libres[clave[1]]['r'] if isinstance(clave, tuple) else r[clave]
-                    self.assertTrue(dada.startswith(esperado[n] + '\nSegunda línea.'), (n, dada))
-                self.assertNotIn('Qué haré', r['permiso'])
+        """Ida y vuelta con el correo de verdad, citado con «> » y sin citar: a ninguna respuesta se le pega texto del correo."""
+        for oficio in entrevistas.OFICIOS:
+            persona = {**PERSONA, 'oficio': oficio}
+            _, texto = correo.preguntas(persona)
+            todas = {n: (clave, ayuda) for _, g in cuestionario.correo(persona) for n, clave, _, ayuda in g}
+            for citado in ('> ', ''):
+                lineas, abierta = [], None
+                for linea in texto.split('\n'):
+                    lineas.append(citado + linea)
+                    m = re.match(r'(\d+)\. ', linea)
+                    abierta = int(m[1]) if m else abierta
+                    if abierta and linea.strip() == (todas[abierta][1] or linea.strip()):
+                        lineas += ['', f'Respuesta {abierta}, con «¿dudas?» y todo.', 'Segunda línea.', '']
+                        abierta = None
+                r, libres, _ = cuestionario.leer('\n'.join(lineas), persona)
+                for n, (clave, _) in todas.items():
+                    with self.subTest(oficio=oficio, citado=citado, clave=clave):
+                        dada = libres[clave[1]]['r'] if isinstance(clave, tuple) else r.get(clave)
+                        self.assertEqual(dada, f'Respuesta {n}, con «¿dudas?» y todo.\nSegunda línea.')
 
     def test_preguntas_partidas_al_citar(self):
         texto = '> 12. ¿Puedo publicar tus respuestas e imágenes en davidportodiaz.com y en\n> mis redes?\nSí, claro.'
@@ -64,10 +63,12 @@ class Lectura(unittest.TestCase):
 
     def test_solo_con_los_numeros_y_el_correo_debajo(self):
         _, original = correo.preguntas(PERSONA)
-        mia = 'Hola, David:\n1. Está bien\n2) Escribo de noche.\n8. Estos:\n1. Rebeca, Daphne du Maurier: por la casa\n13. Sí\n\n'
+        n = {c: k for _, g in cuestionario.correo(PERSONA) for k, c, _, _ in g}
+        mia = (f'Hola, David:\n1. Está bien\n{n["sobre_el_libro"]}) Va de un faro.\n{n["estanteria"]}. Estos:\n1. Rebeca, Daphne du Maurier: por la casa\n'
+               f'{n["permiso"]}. Sí\n{n["colaborar"]}. El rincón\n\n')
         for cita in ('El lun, 4 ene 2027 a las 10:00, David Porto escribió:\n' + original, '\n'.join('> ' + x for x in original.split('\n'))):
-            r, _, sueltas = cuestionario.leer(mia + cita, PROPIAS)
-            self.assertEqual((r['presentacion'], r['frase'], r['permiso']), ('Está bien', 'Escribo de noche.', 'Sí'))
+            r, _, sueltas = cuestionario.leer(mia + cita, PERSONA)
+            self.assertEqual((r['presentacion'], r['sobre_el_libro'], r['permiso'], r['colaborar']), ('Está bien', 'Va de un faro.', 'Sí', 'El rincón'))
             self.assertIn('1. Rebeca', r['estanteria'])
             self.assertEqual(sueltas, ['Hola, David:'])
 
@@ -81,16 +82,18 @@ class Lectura(unittest.TestCase):
                 self.assertEqual(cuestionario.web({'web': dicho} if dicho else {})[0], tiene)
         self.assertEqual(cuestionario.colaboraciones({'colaborar': 'No, gracias, reseñas no'}), [])
         self.assertEqual(cuestionario.colaboraciones({'colaborar': 'Escribir reseñas y un rincón'}), ['resenas', 'rincon'])
-        opciones = next(c['opciones'] for c in cuestionario.campos() if c['clave'] == 'colaborar')
-        self.assertEqual([cuestionario.colaboraciones({'colaborar': o}) for o in opciones], [[c] for c, _ in cuestionario.COLABORA])
-        self.assertEqual(set(correo.ENCARGOS), {c for c, _ in cuestionario.COLABORA})
+        for clave, (_, nombre, _) in cuestionario.COLABORA.items():
+            self.assertEqual(cuestionario.colaboraciones({'colaborar': nombre}), [clave])
+        self.assertEqual(cuestionario.colaboraciones({'colaborar': 'Todas'}, {'oficio': 'Narración'}), list(cuestionario.OFRECE['Narración']))
+        self.assertEqual(set(correo.ENCARGOS), set(cuestionario.COLABORA))
+        self.assertEqual(set(cuestionario.OFRECE), set(entrevistas.OFICIOS))
 
     def test_ficha_que_admite_la_web(self):
-        r, libres, _ = cuestionario.leer(marcado(frase='Escribo.', trozo_cita='La luz.', estanteria='Rebeca, Daphne du Maurier: la casa', redes='instagram.com/ana',
-                                                 pregunta='¿Duermes?\nPoco.', heredada='¿A qué hora paras?', permiso='Sí, puedes publicarlas'), PROPIAS)
+        r, libres, _ = cuestionario.leer(marcado(sobre_el_libro='Un faro.', estanteria='Rebeca, Daphne du Maurier: la casa', redes='instagram.com/ana',
+                                                 pagina='La 40.', heredada='¿A qué hora paras?', permiso='Sí, puedes publicarlas'), PERSONA)
         ficha = cuestionario.a_ficha(r, libres)
         self.assertEqual(ficha['estanteria'], [{'titulo': 'Rebeca', 'autor': 'Daphne du Maurier', 'motivo': 'la casa'}])
-        self.assertEqual(ficha['propias'], [{'p': '¿Duermes?', 'r': 'Poco.'}])
+        self.assertEqual([x['r'] for x in ficha['preguntas']], ['¿A qué hora paras?', 'La 40.'])
         self.assertNotIn('permiso', json.dumps(ficha))
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -98,7 +101,7 @@ class Lectura(unittest.TestCase):
             (root / 'assets/entrevistas').mkdir(parents=True)
             (root / 'assets/entrevistas/a.webp').write_bytes(b'x')
             (root / 'data/entrevistas/ana-prueba.json').write_text(json.dumps(
-                {'slug': 'ana-prueba', 'nombre': 'Ana Prueba', 'oficio': 'Escritura', 'profesion': 'Escritora', 'libro': 'El faro', 'foto': '/assets/entrevistas/a.webp',
+                {'slug': 'ana-prueba', 'nombre': 'Ana Prueba', 'oficio': 'Escritura', 'profesion': 'Escritora', 'libro': 'El faro', 'frase': 'La luz.', 'foto': '/assets/entrevistas/a.webp',
                  'fecha': '2027-01-15', 'aprobada': True, **ficha}), encoding='utf-8')
             self.assertEqual(len(entrevistas.load(root)), 1)
 
@@ -106,26 +109,34 @@ class Lectura(unittest.TestCase):
 class Correos(unittest.TestCase):
     def test_el_primero_lleva_todas_y_cabe_en_gmail(self):
         html, texto = correo.preguntas(PERSONA)
-        for _, grupo in cuestionario.correo(PROPIAS):
+        for _, grupo in cuestionario.correo(PERSONA):
             for n, _, frase, _ in grupo:
                 self.assertIn(f'{n}. {frase}', texto)
                 self.assertIn(frase, visible(html))
         self.assertLess(len(html.encode()), 60_000)  # Gmail recorta a partir de unos 102 KB
         self.assertNotRegex(html, r'<(details|script|style|form)\b|\*\*|\]\(|None')
 
-    def test_el_enlace_lleva_sus_datos(self):
-        url = correo.enlace_cuestionario(PERSONA)
-        crudo = url.split('#p=')[1]
-        dato = json.loads(base64.urlsafe_b64decode(crudo + '=' * (-len(crudo) % 4)))
-        self.assertEqual((dato['n'], dato['p']), ('Ana', PROPIAS))
+    def test_lo_necesario_va_antes_que_lo_opcional(self):
+        _, texto = correo.preguntas({**PERSONA, 'enlaces': ['https://www.instagram.com/ana/'], 'portada': 'https://ejemplo.example/faro.jpg'})
+        antes, despues = texto.split(cuestionario.FIN)
+        for trozo in ('Ana Prueba escribe de noche.', 'instagram.com/ana', 'faro.jpg', POR_CLAVE['permiso']):
+            self.assertIn(trozo, antes)
+        for trozo in (POR_CLAVE['colaborar'], POR_CLAVE['cable'], POR_CLAVE['idea']):
+            self.assertIn(trozo, despues)
+
+    def test_investigar_no_cuenta_nada_privado(self):
+        texto = correo.investigar({**PERSONA, 'apertura': 'Me dijo que está enferma.'})
+        self.assertIn('Ana Prueba', texto)
+        for privado in ('enferma', 'escribe de noche', PROPIAS[1]):
+            self.assertNotIn(privado, texto)
 
     def test_el_segundo_solo_lo_que_toca(self):
         ya = {**PERSONA, 'editorial': '', 'en_la_web': {'libro': correo.SITIO + '/l/', 'autor': '', 'editorial': ''}}
-        _, completo = correo.segundo(ya, marcado(frase='Escribo.', permiso='Sí'))
+        _, completo = correo.segundo(ya, marcado(sobre_el_libro='Un faro.', permiso='Sí'))
         self.assertIn('Lo tengo todo', completo)
         self.assertNotIn('01 ', completo)
-        _, largo = correo.segundo({**PERSONA, 'repregunta': ['¿Y el perro?']}, marcado(web='Sí', web_url='ana.example', colaborar='Reseñas'))
-        for trozo in ('¿Y el perro?', 'Tu permiso', 'https://ana.example', 'SELLO DE PRUEBA', 'TUS RESEÑAS'):
+        _, largo = correo.segundo({**PERSONA, 'repregunta': ['¿Y el perro?'], 'frase': 'La luz no se ve, se oye.', 'contesto': ['Lo del mapa, sí.']}, marcado(web='Sí, ana.example', colaborar='Reseñas'))
+        for trozo in ('¿Y el perro?', 'La luz no se ve, se oye.', 'Lo del mapa, sí.', 'Tu permiso', 'https://ana.example', 'SELLO DE PRUEBA', 'TUS RESEÑAS'):
             self.assertIn(trozo, largo)
         self.assertNotIn('Has elegido varias', largo)
         self.assertIn('Has elegido varias', correo.segundo(PERSONA, marcado(colaborar='Reseñas y un rincón'))[1])
@@ -152,11 +163,14 @@ class Correos(unittest.TestCase):
 
 class Paginas(unittest.TestCase):
     def test_todas_las_preguntas_y_una_sola_vez(self):
-        claves = [c['clave'] for c in cuestionario.campos()]
+        claves = [c['clave'] for c in cuestionario.BANCO]
         self.assertEqual(len(claves), len(set(claves)))
-        html = paginas.cuestionario_html()
-        for clave in claves:
-            self.assertEqual(html.count(f'data-campo="{clave}"'), 1, clave)
+        self.assertEqual(len({c['p'] for c in cuestionario.BANCO}), len(claves))
+
+    def test_la_guia_cuenta_todas_las_colaboraciones(self):
+        html = ' '.join(str(x) for x in paginas.capitulos())
+        for _, nombre, _ in cuestionario.COLABORA.values():
+            self.assertIn(nombre, html)
 
     def test_los_ejemplos_existen(self):
         for _, ruta in paginas.EJEMPLOS.values():

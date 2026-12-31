@@ -99,7 +99,7 @@ def load(root: Path) -> list[dict]:
             raise InterviewError(f'{path.name}: faltan {", ".join(missing)}')
         if item['slug'] != path.stem or not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', item['slug']):
             raise InterviewError(f'{path.name}: el slug debe ser el nombre del fichero, en minúsculas y con guiones')
-        if item['slug'] in ('guia', 'cuestionario'):
+        if item['slug'] == 'guia':
             raise InterviewError(f'{path.name}: esa dirección ya es una página de la sección (entrevista_paginas.py)')
         if item['oficio'] not in OFICIOS:
             raise InterviewError(f'{path.name}: oficio debe ser uno de {", ".join(OFICIOS)}')
