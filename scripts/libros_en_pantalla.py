@@ -17,6 +17,7 @@ Trabaja solo, dentro del lector diario de Amazon (scripts/reading-amazon-audit.p
 import argparse
 import html
 import json
+import os
 import random
 import re
 import sys
@@ -434,14 +435,31 @@ def resultados(cuerpo):
     return salida
 
 
+def caratulas(cuerpo):
+    """{asin: imagen} de los resultados: la carátula que enseña Amazon, a un tamaño único."""
+    salida = {}
+    for trozo in re.split(r'(?=<div[^>]*[ ]data-asin="B[0-9A-Z]{9}")', cuerpo)[1:]:
+        imagen = re.search(r'<img[^>]*[ ]src="(https://m[.]media-amazon[.]com/images/I/[^"]+)"', trozo)
+        if imagen and (url := caratula(imagen.group(1))):
+            salida.setdefault(re.search(r'data-asin="(B[0-9A-Z]{9})"', trozo).group(1), url)
+    return salida
+
+
+def caratula(url):
+    """La misma imagen de Amazon a 480 px, sin las marcas de tamaño que trajera; '' si no es una imagen suya."""
+    suya = re.fullmatch(r'https://m[.]media-amazon[.]com/images/I/([A-Za-z0-9+%-]+)[.](?:[^/]*[.])?(jpg|png|webp)', url or '')
+    return f'https://m.media-amazon.com/images/I/{suya.group(1)}._UL480_.{suya.group(2)}' if suya else ''
+
+
 def leer_video(cuerpo):
-    salida = []
+    salida, imagenes = [], caratulas(cuerpo)
     for asin, titulo, texto in resultados(cuerpo):
         if 'Prime Video' not in texto or re.search(r'Tapa (blanda|dura)|Versión Kindle|DVD|Blu-ray', texto[:400]):
             continue
         anio = re.search(r'\b((?:18|19|20)\d\d)\b', texto[texto.find(titulo) + len(titulo):][:60])
         salida.append({'asin': asin, 'titulo': titulo, 'anio': int(anio.group(1)) if anio else None,
-                       'prime': bool(re.search(r'0,00 ?€ con una suscripción a Prime|Incluido con Prime', texto))})
+                       'prime': bool(re.search(r'0,00 ?€ con una suscripción a Prime|Incluido con Prime', texto)),
+                       **({'imagen': imagenes[asin]} if asin in imagenes else {})})
     return salida
 
 
@@ -601,6 +619,8 @@ def ficha_obra(obra, detalles, cache):
             pieza['original'] = original
         if visto:
             pieza.update(asin=visto['asin'], prime=visto['prime'], visto=visto['visto'])
+            if visto.get('imagen'):
+                pieza['imagen'] = visto['imagen']
         parecida = (norm(titulo) in obra['titulos'], bool(palabras & set(norm(titulo).split())))
         piezas.append(((bool(visto), bool(visto and visto['prime']), *parecida, p['fama']), pieza))
     # Primero las que se pueden ver; entre ellas, la que se llama como el libro («Donkey Xote» no abre la del Quijote).
@@ -653,6 +673,34 @@ def reunir(libros):
     return {'obras': fichas, 'libros': {i: v for i, v in asignados.items() if v}}
 
 
+def con_video(datos):
+    return [p for o in datos.get('obras', {}).values() for p in o.get('piezas', ()) if p.get('asin')]
+
+
+def guardar(ruta, datos):
+    ruta.write_text(json.dumps(datos, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+
+
+def poner_caratulas(arbol, pedir):
+    """Pide a la API de Amazon (`pedir(asins)`, de diez en diez) las carátulas que faltan. Devuelve cuántas pone."""
+    ruta = Path(arbol) / DATOS
+    datos = _leer(ruta, {})
+    faltan = sorted({p['asin'] for p in con_video(datos) if not p.get('imagen')})
+    halladas = {}
+    for i in range(0, len(faltan), 10):
+        for item in (pedir(faltan[i:i + 10]).get('itemsResult') or {}).get('items') or ():
+            grande = (((item.get('images') or {}).get('primary') or {}).get('large') or {}).get('url')
+            if url := caratula(grande):
+                halladas[item['asin']] = url
+    for p in con_video(datos):
+        if p['asin'] in halladas:
+            p['imagen'] = halladas[p['asin']]
+    if halladas:
+        guardar(ruta, datos)
+    print(f'Carátulas: {len(halladas)} de {len(faltan)} que faltaban', flush=True)
+    return len(halladas)
+
+
 def escribir(arbol, libros):
     """Deja el fichero en el árbol que se publica. Sin datos, o con la mitad de libros que antes, no toca el que hay."""
     nuevo, ruta = reunir(libros), Path(arbol) / DATOS
@@ -660,7 +708,12 @@ def escribir(arbol, libros):
     if nuevo is None or len(nuevo['libros']) < len(antes['libros']) / 2:
         print(f'Películas: sin escribir ({0 if nuevo is None else len(nuevo["libros"])} libros frente a {len(antes["libros"])})', flush=True)
         return 0
-    ruta.write_text(json.dumps(nuevo, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='\n')
+    # Una búsqueda guardada antes de recoger carátulas no borra la que ya se tenía.
+    imagenes = {p['asin']: p['imagen'] for p in con_video(antes) if p.get('imagen')}
+    for p in con_video(nuevo):
+        if not p.get('imagen') and p['asin'] in imagenes:
+            p['imagen'] = imagenes[p['asin']]
+    guardar(ruta, nuevo)
     en_prime = sum(any(p.get('asin') for o in usadas_en({0: v}) for p in nuevo['obras'][o]['piezas']) for v in nuevo['libros'].values())
     print(f'Películas: {len(nuevo["libros"])} libros con adaptación, {en_prime} con alguna en Prime Video y '
           f'{sum(any(nuevo["obras"][o].get("musica") for o in usadas_en({0: v})) for v in nuevo["libros"].values())} con banda sonora', flush=True)
@@ -670,9 +723,17 @@ def escribir(arbol, libros):
 def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('accion', choices=('wikidata', 'amazon', 'escribir'))
+    ap.add_argument('accion', choices=('wikidata', 'amazon', 'escribir', 'caratulas'))
     ap.add_argument('--max', type=int, default=5000)
     args = ap.parse_args()
+    if args.accion == 'caratulas':
+        import reading_amazon_market as mercado
+        from sondeo_amazon_formatos import env_local
+        claves = {**(env_local() or {}), **os.environ}
+        mercado.RESOURCES = ['images.primary.large']
+        api = mercado.CreatorsPrices(claves['AMAZON_CREATORS_CLIENT_ID'], claves['AMAZON_CREATORS_CLIENT_SECRET'], 'davidporto-21')
+        poner_caratulas(RAIZ, api.items)
+        return
     import reading_catalogue_store
     libros = reading_catalogue_store.load(RAIZ / 'data/reading-catalogue.json')['libros']
     if args.accion == 'wikidata':

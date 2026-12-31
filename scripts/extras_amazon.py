@@ -264,6 +264,19 @@ def titulo_seccion(libro):
     return que_son(en_pantalla(libro)['piezas']).capitalize()
 
 
+def _caratula(pieza, enlace, medicion):
+    """La carátula de Prime Video, que lleva a la película; sin ella, un recuadro con la claqueta o la pantalla. Es un segundo
+    enlace al mismo sitio que el botón: queda fuera del teclado y de los lectores de pantalla."""
+    if not pieza.get('imagen'):
+        serie = ' is-serie' if pieza['tipo'] in SERIES else ''
+        return f'<span class="bk-pantalla__cartel is-sin-cartel{serie}" aria-hidden="true"></span>'
+    imagen = f'<img src="{escape(pieza["imagen"])}" alt="" width="480" height="360" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+    if not enlace:
+        return f'<span class="bk-pantalla__cartel" aria-hidden="true">{imagen}</span>'
+    return (f'<a class="bk-pantalla__cartel" href="{enlace}" target="_blank" rel="sponsored nofollow noopener noreferrer" '
+            f'tabindex="-1" aria-hidden="true" data-gc="{medicion}">{imagen}</a>')
+
+
 def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-ficha', a_la_vista=None, gente=None):
     """Una tarjeta por adaptación: qué es, de cuándo, quién la hizo, su texto propio ({id: texto}) y dónde verla. `gente`:
     {(campo, nombre): página} de quienes tienen la suya."""
@@ -276,21 +289,25 @@ def lista_piezas(piezas, tag, hoy, textos=None, medicion='prime-video-seccion-fi
         papeles = p.get('papeles') or {}
         datos = [(k, _lista([nombre(c, n, papeles.get(n, '') if c == 'reparto' else '') for n in p[c]]))
                  for k, c in (('Dirección', 'direccion'), ('Creación', 'creacion'), ('Reparto', 'reparto'), ('Música', 'musica')) if p.get(c)]
-        meta = [p['tipo'], *([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
-        boton = ''
-        if p.get('asin') and tag:
-            boton = (f'<a class="bk-pantalla__ver" href="{AMAZON}/dp/{p["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{medicion}">'
-                     + ('Incluida con Prime' if _con_prime(p, hoy) else 'Ver en Prime Video')
-                     + f'<span class="sr-only">: {escape(titulo_y_anio(p))}, en Prime Video (otra pestaña)</span></a>')
+        meta = [*([', '.join(p['pais'])] if p.get('pais') else []), *([_duracion(p['minutos'])] if p.get('minutos') and p['tipo'] not in SERIES else [])]
+        boton, enlace = '', f'{AMAZON}/dp/{p["asin"]}?tag={tag}' if p.get('asin') and tag else ''
+        if enlace:
+            boton = (f'<a class="bk-pantalla__ver" href="{enlace}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="{medicion}">'
+                     + f'Ver en Prime Video<span class="sr-only">: {escape(titulo_y_anio(p))} (otra pestaña)</span></a>')
         texto = (textos or {}).get(p['id'])
-        fichas.append(f'<li><h3>{escape(titulo_y_anio(p))}</h3><p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>'
+        gratis = f'<span class="bk-pantalla__prime">Inclui{"do" if p["tipo"] in MASCULINO else "da"} con Prime</span>' if enlace and _con_prime(p, hoy) else ''
+        fichas.append(f'<li>{_caratula(p, enlace, medicion)}<p class="bk-pantalla__clase"><span class="bk-pantalla__tipo">{escape(p["tipo"])}</span>{gratis}</p>'
+                   f'<h3>{escape(titulo_y_anio(p))}</h3>' + (f'<p class="bk-pantalla__meta">{escape(" · ".join(meta))}</p>' if meta else '')
                    + (f'<p class="bk-pantalla__original">Título original: {escape(p["original"])}</p>' if p.get('original') else '')
                    + (f'<p>{escape(texto)}</p>' if texto else '')
                    + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in datos) + '</dl>' if datos else '') + boton + '</li>')
     # Nunca un desplegable para una sola.
     vista = a_la_vista if a_la_vista and len(fichas) > a_la_vista + 1 else len(fichas)
     return (f'<ul>{"".join(fichas[:vista])}</ul>'
-            + (f'<details><summary>Ver otras {len(fichas) - vista} adaptaciones</summary><ul>{"".join(fichas[vista:])}</ul></details>' if fichas[vista:] else ''))
+            + (f'<details><summary>Ver otras {len(fichas) - vista} adaptaciones</summary><ul>{"".join(fichas[vista:])}</ul></details>' if fichas[vista:] else '')
+            + (f'<p class="bk-pantalla__alta">¿Aún no tienes Prime? <a href="{PRIME}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="prime-prueba-seccion">'
+               'Prueba Prime gratis<span class="sr-only"> (suscripción de Amazon, de pago al acabar la prueba; otra pestaña)</span></a></p>'
+               if tag and any(p.get('asin') and _con_prime(p, hoy) for p in piezas) else ''))
 
 
 def lista_musica(musica, tag):

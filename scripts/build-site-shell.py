@@ -1038,6 +1038,8 @@ def apply_public_csp(text: str, rel_path: str) -> str:
         policy = policy.replace(
             "style-src 'self' 'unsafe-inline';", f"style-src 'self' {style_hashes};".replace(" ;", ";")
         )
+    if 'src="https://m.media-amazon.com/' in text:  # carátulas de películas y series: solo en las páginas que las llevan
+        policy = policy.replace("img-src 'self' ", "img-src 'self' https://m.media-amazon.com ")
     hashes = inline_script_hashes(text)
     if hashes:
         hash_list = " ".join(f"'{h}'" for h in hashes)
