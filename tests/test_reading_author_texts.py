@@ -367,6 +367,23 @@ class BuilderTest(unittest.TestCase):
         self.assertIn(") if on]", source)
 
 
+class IndicePrestadoTest(unittest.TestCase):
+    """31/12: con el catálogo del carril de libros nadie activaba el índice y cada autor recorría los 50.000 libros."""
+
+    def test_con_catalogo_prestado_queda_activo_el_indice_y_no_se_repite(self):
+        data = {'libros': [{'id': 'a', 'estado': 'publicado'}], 'libro_categorias': [{'libro_id': 'a', 'categoria_id': 'c'}]}
+        antes = builder.CATEGORY_INDEX
+        try:
+            with mock.patch.object(rat, 'read_json', return_value={'autores': []}):
+                rat.context(ROOT, data)
+                activo = builder.CATEGORY_INDEX
+                self.assertIs(activo[0], data)
+                rat.context(ROOT, data)
+                self.assertIs(builder.CATEGORY_INDEX, activo, 'volver a indexar tiraría lo ya calculado')
+        finally:
+            builder.CATEGORY_INDEX = antes
+
+
 class LoopTest(unittest.TestCase):
     def run_loop(self, saved, publish_every, fail_after=None):
         from types import SimpleNamespace

@@ -37,6 +37,10 @@ builder = texts.catalogue
 class ReadingTextsTest(unittest.TestCase):
     _sweep = None
 
+    def setUp(self):
+        # Los tests con datos falsos dejan activo su índice: sin este, los siguientes recorrían 50.000 libros por libro.
+        builder.con_indice(self.data)
+
     @classmethod
     def setUpClass(cls):
         cls.data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')

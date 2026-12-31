@@ -33,7 +33,7 @@ ROTOS = {
     'CAT LOGO DEL C LEBRE': 'CATÁLOGO DEL CÉLEBRE',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
-         'la Entidad.Exe', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
+         'la Entidad.Exe', 'Wolf.E (Los Soldados)', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
          'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29',
          'EVOLUCIO´N', 'UN DI´A',
          'volver a casa, dar a luz y tiran a matar', 'L O A O', 'Pe a pa', 'Marca m s en la talla', 'Plan a o plan b',

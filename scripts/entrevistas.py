@@ -16,6 +16,7 @@ SECCION = 'La voz del libro'  # nombre de la sección (30/12, propuesta de ChatG
 LEMA = 'Conversaciones con quienes escriben, traducen, ilustran y narran'
 CSS = '<link rel="stylesheet" href="/assets/entrevista.css?v=2">'
 MAX_FRASE = 15
+NUEVA_PESTANA = '<span class="sr-only"> (otra pestaña)</span>'  # el mismo aviso que el resto del catálogo (WCAG G201)
 OFICIOS = ('Escritura', 'Traducción', 'Ilustración', 'Narración')
 REQUIRED = ('slug', 'nombre', 'oficio', 'profesion', 'libro', 'frase', 'foto', 'fecha')
 
@@ -70,7 +71,7 @@ def _icono(nombre):
 def _enlace(href, text, cls='solapa-enlace'):
     externo = href.startswith('http')
     rel = ' target="_blank" rel="sponsored nofollow noopener noreferrer"' if externo else ''
-    return f'<a class="{cls}" href="{escape(href)}"{rel}>{escape(text)} <span aria-hidden="true">{"↗" if externo else "→"}</span></a>'
+    return f'<a class="{cls}" href="{escape(href)}"{rel}>{escape(text)} <span aria-hidden="true">{"↗" if externo else "→"}</span>{NUEVA_PESTANA if externo else ""}</a>'
 
 
 def _qa(preguntas, clase=''):
@@ -93,7 +94,7 @@ def compartir(url, nombre):
     redes = (('WhatsApp', f'https://wa.me/?text={texto}%20{u}'), ('Telegram', f'https://t.me/share/url?url={u}&text={texto}'),
              ('X', f'https://x.com/intent/post?text={texto}&url={u}'), ('Facebook', f'https://www.facebook.com/sharer/sharer.php?u={u}'),
              ('LinkedIn', f'https://www.linkedin.com/sharing/share-offsite/?url={u}'))
-    enlaces = ''.join(f'<a href="{escape(h)}" target="_blank" rel="nofollow noopener noreferrer" aria-label="Compartir en {t}" title="{t}">{_icono(t)}</a>'
+    enlaces = ''.join(f'<a href="{escape(h)}" target="_blank" rel="nofollow noopener noreferrer" aria-label="Compartir en {t} (otra pestaña)" title="{t}">{_icono(t)}</a>'
                       for t, h in redes)
     cadena = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" '
               'stroke-linecap="round" d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>')
@@ -146,7 +147,7 @@ def cuerpo(item, url, canales):
         f'<section class="solapa-bloque" id="{ident}"><header><p class="solapa-etiqueta">{n:02d} · {sobre}</p><h2>{titulo}</h2></header>{dentro}</section>'
         for n, (ident, sobre, titulo, dentro) in enumerate((x for x in bloques if x[3]), 1))
     red = lambda nombre_red, href, que: (f'<li><a href="{escape(href)}" target="_blank" rel="noopener"><span class="solapa-red">{_icono(nombre_red)}</span>'
-                                         f'<span><strong>{nombre_red}</strong><small>{que}</small></span></a></li>')
+                                         f'<span><strong>{nombre_red}</strong><small>{que}</small></span>{NUEVA_PESTANA}</a></li>')
     lado = ('<aside class="solapa-lado" aria-label="Más en la web">'
             '<div class="solapa-lado__participa"><p class="solapa-etiqueta">Participa</p><h2>¿Nos sentamos a conversar?</h2>'
             '<p>Si escribes, traduces, ilustras o narras libros, quiero conocer tu historia.</p>'
