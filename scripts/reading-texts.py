@@ -38,6 +38,7 @@ import reading_taxonomy
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import chatgpt_pausa
 import portada_provisional
+from codigo_usado import parte_usada, usos_de
 import textos_ya_publicados
 from author_names import work_key
 from meta_control import atomic_json, merge_json, worker_state
@@ -398,7 +399,7 @@ def payload(data, b, con_afines=True):
                        'textos_afines': {x['id']: f"{x['titulo']} {' '.join(x['autores'])} {source_text(x)}" for x, _ in affines}}}
 
 
-_RUTAS_DE = {'data': None}
+_RUTAS_DE = {'data': None, 'rutas': None, 'names': {}}
 MAX_GENERO_AMAZON = 4
 
 
@@ -411,7 +412,9 @@ def genero_amazon(data, b):
     rutas = catalogue.amazon_routes()
     if not rutas:
         return []
-    names = {k: dict(v) for k, v in rutas['names'].items()}
+    if _RUTAS_DE['rutas'] is not rutas:  # la misma tabla para todos: montarla por libro era un 15 % del cálculo (31/12)
+        _RUTAS_DE.update(rutas=rutas, names={k: dict(v) for k, v in rutas['names'].items()})
+    names = _RUTAS_DE['names']
     out = []
     for i in rutas['books'].get(b['id'], []):
         v = rutas['values'][i]
@@ -763,7 +766,20 @@ def codigo_de_payload(codigo):
     return TRAMO_CARRIL.sub(b'', codigo)
 
 
-CODIGO_AL_ARRANCAR = [codigo_de_payload((ROOT / rel).read_bytes()) if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE]
+def codigo_del_catalogo(codigo, propio):
+    """Del generador de la web, solo lo que este fichero le pide: maquetar una página no cambia ningún texto (31/12)."""
+    return parte_usada(codigo, usos_de(propio, 'catalogue'))
+
+
+def _codigo_al_arrancar():
+    leido = {rel: (ROOT / rel).read_bytes() if (ROOT / rel).exists() else rel.encode() for rel in PENDING_CODE}
+    propio, generador = leido['scripts/reading-texts.py'], 'scripts/build-reading-catalogue.py'
+    if (ROOT / generador).exists():
+        leido[generador] = codigo_del_catalogo(leido[generador], propio)
+    return [codigo_de_payload(codigo) for codigo in leido.values()]
+
+
+CODIGO_AL_ARRANCAR = _codigo_al_arrancar()
 
 
 _HUELLA = {}
@@ -865,6 +881,7 @@ PENDING_LOCK_POLL_S = 10
 # 24/12: con el equipo sin memoria el cálculo pasaba de 30 min sin escribir una línea; el bucle lo daba por colgado, lo
 # mataba y la tanda siguiente empezaba de cero: cuatro horas sin una sola ficha. Cada tramo guarda lo hecho y lo dice.
 PENDING_SAVE_S = 60
+PENDING_SAVE_CADA = 5  # guarda uno de cada cinco avisos: escribir la caché (16 MB) cada minuto era un cuarto del cálculo (31/12)
 PENDING_WAIT_LINE_S = 300
 
 
@@ -1002,7 +1019,7 @@ def urgencia(b, hoy=None):
 def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, complete):
     dirty = False
     hoy = datetime.now(ZoneInfo('Europe/Madrid')).date()
-    beat = time.monotonic()
+    beat = guardado = time.monotonic()
     # Cada payload busca afines entre todo el catálogo: sin el índice, categories() recorre todas las relaciones
     # por libro y afín, y el coste crece con el cubo del catálogo (con 1.800 libros, horas).
     catalogue.index_categories(data)
@@ -1012,7 +1029,9 @@ def _pending_rows(data, out, state, only, key, books_cache, saved_cache, lock, c
         if only is not None and b['id'] not in only:  # solo esos libros: el resto del catálogo cuenta para los afines
             continue
         if lock is not None and time.monotonic() - beat >= PENDING_SAVE_S:
-            write_pending_cache(out, key, books_cache, saved_cache, False)  # a medias: si muere aquí, el siguiente sigue
+            if time.monotonic() - guardado >= PENDING_SAVE_S * PENDING_SAVE_CADA:
+                write_pending_cache(out, key, books_cache, saved_cache, False)  # a medias: si muere aquí, el siguiente sigue
+                guardado = time.monotonic()
             try:
                 os.utime(lock)  # sigo vivo: los otros carriles esperan en vez de calcular lo mismo
             except OSError:
