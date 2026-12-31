@@ -2,6 +2,7 @@
 // Si existe data/reading-catalogue.json (forma antigua o fixture) se lee; si no, la carpeta troceada.
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 export function readCatalogue(root = process.cwd()) {
   const legacy = path.join(root, 'data/reading-catalogue.json');
@@ -45,9 +46,23 @@ export function esProvisional(book) {
 }
 // Título de trabajo de la editorial («Untitledja4687»): no sale hasta tener el bueno (portada_provisional.con_titulo_provisional).
 const TITULO_PROVISIONAL = /^untitled ?[a-z]{0,6}\d{3,}$/i;
+// Libros de personas entrevistadas (data/entrevistas, aprobada y sin ser la de ejemplo): los únicos autopublicados con página.
+let entrevistados;
+function isbnEntrevistados() {
+  if (entrevistados) return entrevistados;
+  const dir = fileURLToPath(new URL('../../data/entrevistas', import.meta.url));
+  entrevistados = new Set();
+  for (const name of fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWith('.json')) : []) {
+    const item = JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8'));
+    if (item.aprobada === true && !item.ejemplo) for (const isbn of item.isbn || []) entrevistados.add(isbn);
+  }
+  return entrevistados;
+}
 export function enLaWeb(book) {
   // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
-  return book.estado === 'publicado' && book.autopublicado !== true && !esProvisional(book)
+  // Salvo los de alguien entrevistado (David, 30/12), por ISBN.
+  return book.estado === 'publicado' && !esProvisional(book)
+    && (book.autopublicado !== true || isbnEntrevistados().has(book.isbn13))
     && !TITULO_PROVISIONAL.test(String(book.titulo || '').trim());
 }
 

@@ -8,9 +8,22 @@ Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): 
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
 2. Se prepara la respuesta con las preguntas y se deja **en borradores**. La envía David.
 3. La persona contesta con foto, portada y permiso.
-4. Se vuelca a `data/entrevistas/<slug>.json` y las imágenes a `assets/entrevistas/`.
-5. `python scripts/tarjeta_entrevista.py <slug>` crea la imagen para compartir.
-6. PR, fusión, revisar la página y mandarle el enlace.
+4. `python scripts/entrevista_alta.py <slug> --nombre … --oficio … --profesion … --libro … --frase … --foto … --portada …` prepara las
+   imágenes (medida, WebP y sin datos de ubicación) y el fichero con las preguntas fijas. Se pegan las respuestas tal cual.
+5. Se une con el catálogo: `autor` (su ficha) e `isbn` (sus libros). Ver «Quién es y qué enlazamos».
+6. `python scripts/tarjeta_entrevista.py <slug>` crea la imagen para compartir y `aprobada` pasa a `true`.
+7. PR, fusión, revisar la página y dejar en borradores el correo de aviso.
+
+El repositorio es público: el fichero no se sube hasta tener el permiso, y su correo o teléfono no se suben nunca.
+
+## Quién es y qué enlazamos
+
+| Caso | Qué se hace |
+| --- | --- |
+| Su libro ya está en el catálogo | `autor` + `isbn`. Nada más: las fichas enlazan solas a la entrevista y al revés. |
+| Autopublicado | Se dan de alta a mano el autor (`data/reading-authors.json`) y el libro (`data/reading-catalogue/`), con portada real. Con el ISBN en la entrevista ya tiene página, aunque la carga lo vuelva a marcar `autopublicado`. |
+| Traduce, ilustra o narra | `isbn` de los libros en los que ha trabajado. `autor` solo si también firma libros. |
+| Sin libro publicado o sin ISBN | Solo la entrevista, con `redes` y, si lo hay, `libro_enlace`. |
 
 ## Correo con las preguntas
 
@@ -41,11 +54,21 @@ Asunto: Re: Entrevista
 >
 > **Tu estantería:** tres libros de otras personas que recomiendes, con una línea de por qué.
 >
-> Mándame también una foto tuya y la portada. Al enviarlo, confirma que puedo publicar tus respuestas e imágenes en davidportodiaz.com y en mis redes; si algún día quieres retirarlas, me lo dices. Me ayudo de una IA para preparar las preguntas y maquetar, pero tus respuestas se publican tal como las escribas.
+> Mándame también una foto tuya, la portada, el ISBN y los enlaces a tu web y tus redes, si quieres que salgan. Al enviarlo, confirma que puedo publicar tus respuestas e imágenes en davidportodiaz.com y en mis redes; si algún día quieres retirarlas, me lo dices. Me ayudo de una IA para preparar las preguntas y maquetar, pero tus respuestas se publican tal como las escribas.
+
+## Correo cuando se publica
+
+Asunto: Tu entrevista ya está publicada
+
+> ¡Hola, [nombre]! Ya está: [enlace a la entrevista]
+> Míralo con calma y, si quieres cambiar algo, dímelo. Puedes compartirla donde te apetezca; si tienes web, un enlace a la entrevista ayuda a que más gente la encuentre.
+> Gracias por contármelo.
 
 ## Reglas
+
+- Sus enlaces no se dan a cambio de nada: no se pide enlace de vuelta como condición ni se cobra.
 
 - Las preguntas fijas son iguales para todos; las de «De cosecha propia» se piensan para cada persona.
 - Las respuestas no se reescriben con IA.
 - Sin permiso por escrito, `aprobada` no va a `true`.
-- Autopublicados: su libro y su ficha se crean a mano, sin tocar la carga.
+- Autopublicados: su libro y su ficha se crean a mano, sin tocar la carga. Es la única excepción a «solo libros con editorial».

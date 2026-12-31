@@ -19,6 +19,8 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
+import entrevistas
+
 VARIANTES = ('a',)
 FONTS = Path(__file__).resolve().parents[1] / 'assets' / 'fonts'
 SERIF, SERIF_ITALIC, SANS = FONTS / 'is-normal-400-latin.woff2', FONTS / 'is-italic-400-latin.woff2', FONTS / 'mr-normal-400-700-latin.woff2'
@@ -88,8 +90,11 @@ def en_la_web(book: dict) -> bool:
     índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó.
     Tampoco los autopublicados (David, 23/12: la web es solo de libros con editorial): `autopublicado: true` lo
     deriva cada carga con el detector único (reading_autopublicado); el dato se conserva, solo no se publica.
+    Única excepción (David, 30/12): el libro de alguien entrevistado en «La voz del libro», por su ISBN; la carga puede
+    volver a marcarlo y sigue teniendo página.
     Ni los que aún llevan el título de trabajo de la editorial: entran solos cuando llega el bueno."""
-    return (book.get('estado') == 'publicado' and book.get('autopublicado') is not True and not es_provisional(book)
+    return (book.get('estado') == 'publicado' and not es_provisional(book)
+            and (book.get('autopublicado') is not True or book.get('isbn13') in entrevistas.isbn_entrevistados())
             and not con_titulo_provisional(book))
 
 

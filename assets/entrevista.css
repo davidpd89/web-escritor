@@ -4,9 +4,9 @@
 #contenido.solapa .solapa-aviso{margin:0 0 var(--space-4);padding:var(--space-3) var(--space-4);border-left:4px solid var(--azul);background:var(--cielo);font-size:var(--text-sm)}
 #contenido.solapa .solapa-rotulo{text-align:center;padding:var(--space-5) 0;border-bottom:3px double var(--azul);margin-bottom:var(--space-6)}
 #contenido.solapa .solapa-rotulo p{margin:0}
-#contenido.solapa .solapa-rotulo__sobre{font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--petroleo)}
-#contenido.solapa .solapa-rotulo__nombre{margin:.1em 0}
-#contenido.solapa .solapa-rotulo__nombre a{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.9rem,1.6rem + 5.6vw,5.6rem);line-height:1;letter-spacing:0;color:var(--azul);text-decoration:none}
+#contenido.solapa .solapa-rotulo__sobre{display:block;line-height:1.6;font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--petroleo)}
+#contenido.solapa .solapa-rotulo__nombre{margin:0 auto var(--space-2);text-align:center}
+#contenido.solapa .solapa-rotulo__titulo{display:block;font-family:var(--font-display);font-weight:400;font-size:clamp(2.9rem,1.6rem + 5.6vw,5.6rem);line-height:1;letter-spacing:0;color:var(--azul);text-decoration:none}
 #contenido.solapa .solapa-rotulo__lema{font-family:var(--font-reading);font-style:italic;font-size:var(--text-lg);color:var(--petroleo)}
 #contenido.solapa .solapa-cabecera{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:var(--space-7);align-items:center;background:var(--cielo);padding:var(--space-7);position:relative}
 #contenido.solapa .solapa-cabecera::after{content:"";position:absolute;left:0;bottom:var(--space-5);width:var(--space-6);height:1px;background:var(--azul);box-shadow:0 0 0 0 var(--azul)}
@@ -98,15 +98,65 @@
 #contenido.solapa .solapa-libro{grid-template-columns:6rem minmax(0,1fr)}
 #contenido.solapa .solapa-bloque blockquote{padding:var(--space-6) var(--space-4) var(--space-5)}
 }
-#contenido.solapa .solapa-tabs{display:flex;justify-content:center;margin-bottom:var(--space-4)}
+/* Listado */
+#contenido.solapa .solapa-tabs{display:flex;justify-content:center;margin-bottom:var(--space-6)}
 #contenido.solapa .solapa-tabs>*{justify-content:center}
-#contenido.solapa .solapa-invita{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--space-6);align-items:center;padding:var(--space-7);background:var(--azul);color:#fff}
-#contenido.solapa .solapa-invita h2{margin:0 0 var(--space-3);font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(1.9rem,1.5rem + 1.8vw,2.9rem)!important;line-height:1.08!important;color:#fff;text-align:left}
-#contenido.solapa .solapa-invita p{margin:0;font-family:var(--font-reading);font-size:var(--text-lg);text-align:left;color:#fff}
-#contenido.solapa .solapa-invita .solapa-invita__accion{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3)}
-#contenido.solapa .solapa-invita__accion p{font-family:var(--font-ui);font-size:var(--text-sm)}
-#contenido.solapa .solapa-invita .solapa-boton{background:#fff;color:var(--azul)}
-#contenido.solapa .solapa-primeras{margin:var(--space-7) 0;padding:var(--space-6);border:1px dashed var(--petroleo);text-align:center}
-#contenido.solapa .solapa-primeras h2{margin:0 0 var(--space-2);font-family:var(--font-display)!important;font-weight:400!important;font-size:2.2rem!important;color:var(--azul)}
-#contenido.solapa .solapa-primeras p{margin:0;font-family:var(--font-reading)}
-@media (max-width:62rem){#contenido.solapa .solapa-invita{grid-template-columns:minmax(0,1fr);padding:var(--space-5)}}
+#contenido.solapa .solapa-pliego{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;margin-bottom:var(--space-8)}
+#contenido.solapa .solapa-pliego__foto{grid-area:1/1/2/9}
+#contenido.solapa .solapa-pliego__foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+#contenido.solapa .solapa-pliego__texto{grid-area:1/7/2/13;position:relative;z-index:1;margin-block:var(--space-6);padding:var(--space-7) var(--space-6);background:#fff;text-align:center;box-shadow:0 1.5rem 3.5rem -1.5rem rgba(0,0,0,.35)}
+#contenido.solapa .solapa-pliego__texto::before{content:"";position:absolute;inset:.75rem;border:1px solid var(--petroleo);pointer-events:none}
+#contenido.solapa .solapa-pliego__texto>*{position:relative}
+#contenido.solapa .solapa-pliego h2{max-width:none;margin:0 auto var(--space-4);font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(2.1rem,1.5rem + 2vw,3.1rem)!important;line-height:1.06!important;text-align:center;text-wrap:balance;color:var(--azul)}
+#contenido.solapa .solapa-pliego p{max-width:34rem;margin:0 auto var(--space-5);font-family:var(--font-reading);font-size:var(--text-lg);line-height:1.55;text-align:center}
+#contenido.solapa .solapa-pliego .solapa-etiqueta{margin-bottom:var(--space-3);font-family:var(--font-ui);font-size:.75rem}
+#contenido.solapa .solapa-pliego .solapa-pliego__frase{font-family:var(--font-display);font-style:italic;font-size:clamp(1.5rem,1.2rem + 1vw,2rem);line-height:1.2}
+#contenido.solapa .solapa-pliego--persona .solapa-pliego__foto{grid-area:1/2/2/7}
+#contenido.solapa .solapa-pliego--persona .solapa-pliego__foto img{aspect-ratio:4/5}
+#contenido.solapa .solapa-pliego--persona .solapa-pliego__texto{grid-area:1/6/2/12}
+#contenido.solapa .solapa-pliego h2 a,#contenido.solapa .solapa-fichas h3 a{color:inherit;text-decoration:none}
+#contenido.solapa .solapa-pliego h2 a:hover,#contenido.solapa .solapa-fichas h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
+#contenido.solapa .solapa-pliego .solapa-nota{margin:var(--space-4) auto 0}
+#contenido.solapa .solapa-nota{font-family:var(--font-ui)!important;font-size:var(--text-sm)!important;line-height:1.5;color:var(--petroleo)}
+#contenido.solapa .solapa-titulo{display:flex;align-items:center;gap:var(--space-5);max-width:none;margin:0 0 var(--space-6);font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(2rem,1.5rem + 1.8vw,2.9rem)!important;line-height:1.08!important;text-align:center;color:var(--azul)}
+#contenido.solapa .solapa-titulo::before,#contenido.solapa .solapa-titulo::after{content:"";flex:1 1 2rem;border-top:3px double var(--azul)}
+#contenido.solapa .solapa-oficios,#contenido.solapa .solapa-fichas{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-6) var(--space-5);margin:0 0 var(--space-8);padding:0;text-align:center}
+#contenido.solapa .solapa-fichas{grid-template-columns:repeat(3,minmax(0,1fr))}
+#contenido.solapa .solapa-oficios img,#contenido.solapa .solapa-fichas img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;margin-bottom:var(--space-4)}
+#contenido.solapa .solapa-oficios h3,#contenido.solapa .solapa-fichas h3{max-width:none;margin:0 0 var(--space-2);font-family:var(--font-display)!important;font-weight:400!important;font-size:clamp(1.6rem,1.3rem + .9vw,2.1rem)!important;line-height:1.1!important;text-align:center;color:var(--azul)}
+#contenido.solapa .solapa-oficios p,#contenido.solapa .solapa-fichas p:not(.solapa-etiqueta){max-width:17rem;margin:0 auto;font-family:var(--font-reading);font-size:var(--text-base);line-height:1.45;text-align:center;text-wrap:balance}
+#contenido.solapa .solapa-fichas .solapa-fichas__frase{margin-bottom:var(--space-2)!important;font-style:italic}
+#contenido.solapa .solapa-fichas .solapa-fichas__libro{color:var(--petroleo)}
+#contenido.solapa .solapa-indice{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--space-7);align-items:center;margin-bottom:var(--space-8)}
+#contenido.solapa .solapa-indice__foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#contenido.solapa .solapa-indice dl{margin:0 0 var(--space-4)}
+#contenido.solapa .solapa-indice dl>div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--space-4);align-items:baseline;padding:var(--space-3) 0;border-bottom:1px solid color-mix(in srgb,var(--petroleo) 45%,transparent)}
+#contenido.solapa .solapa-indice dt{font-family:var(--font-display);font-size:1.6rem;line-height:1.1;color:var(--azul)}
+#contenido.solapa .solapa-indice dd{margin:0;font-family:var(--font-reading);font-size:var(--text-base);line-height:1.45}
+#contenido.solapa .solapa-indice .solapa-nota{margin:0 0 var(--space-3)}
+#contenido.solapa .solapa-indice .solapa-enlace{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem}
+#contenido.solapa .solapa-pie{padding-top:var(--space-5);border-top:3px double var(--azul);text-align:center}
+#contenido.solapa .solapa-pie ol{justify-content:center}
+#contenido.solapa .solapa-pie p{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--space-3) var(--space-6);max-width:none;margin:var(--space-3) auto 0}
+@media (max-width:62rem){
+#contenido.solapa .solapa-oficios{grid-template-columns:repeat(2,minmax(0,1fr))}
+#contenido.solapa .solapa-fichas{grid-template-columns:repeat(2,minmax(0,1fr))}
+#contenido.solapa .solapa-indice{grid-template-columns:minmax(0,1fr)}
+#contenido.solapa .solapa-indice__foto img{aspect-ratio:3/2}
+}
+@media (min-width:48.01rem) and (max-width:62rem){
+#contenido.solapa .solapa-pliego:not(.solapa-pliego--persona) .solapa-pliego__foto{align-self:stretch}
+#contenido.solapa .solapa-pliego:not(.solapa-pliego--persona) .solapa-pliego__foto img{height:100%;aspect-ratio:auto}
+#contenido.solapa .solapa-pliego:not(.solapa-pliego--persona) .solapa-pliego__texto{grid-area:1/6/2/13}
+}
+@media (max-width:48rem){
+#contenido.solapa .solapa-tabs{margin-bottom:var(--space-5)}
+#contenido.solapa .solapa-pliego,#contenido.solapa .solapa-oficios,#contenido.solapa .solapa-fichas,#contenido.solapa .solapa-indice{margin-bottom:var(--space-7)}
+#contenido.solapa .solapa-pliego .solapa-pliego__foto{grid-area:1/1/2/13}
+#contenido.solapa .solapa-pliego .solapa-pliego__texto{grid-area:2/1/3/13;margin:calc(var(--space-7)*-1) var(--space-3) 0;padding:var(--space-6) var(--space-5)}
+#contenido.solapa .solapa-oficios,#contenido.solapa .solapa-fichas{gap:var(--space-5) var(--space-4)}
+#contenido.solapa .solapa-titulo{gap:var(--space-3);text-wrap:balance}
+}
+@media (max-width:30rem){
+#contenido.solapa .solapa-indice dl>div{grid-template-columns:minmax(0,1fr);gap:.2rem}
+}

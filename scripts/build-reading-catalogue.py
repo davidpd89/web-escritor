@@ -5225,7 +5225,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     heading=(('<p class="bk-insignias">'+pills+'</p>' if pills else '')+'<h1>'+esc(book_heading(data,b))+'</h1>'
              '<div class="bk-firma"><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+'</div>'+saga_link(data,b)
              +(amazon_tags(b, limit=HEAD_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=HEAD_TAGS)))
-    text=synopsis_section(b)+sample_link(b)
+    charlas=entrevistas.de_libro(b.get('isbn13'))
+    text=synopsis_section(b)+sample_link(b)+''.join(entrevistas.enlace_desde_ficha(e,'Entrevista a '+e['nombre']+' sobre este libro') for e in charlas)
     if b.get('avisos_contenido'):
         text+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     if b.get('autoria_propia'):
@@ -5249,6 +5250,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
+    if charlas:
+        schema['@graph'][0]['subjectOf']=[{'@id':SITE+entrevistas.url(e)} for e in charlas]
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
     if (series_page := saga_page_of(data, b)) and not saga and b.get('saga_amazon') and schema['@graph'][0].get('isPartOf', {}).get('name') == amazon_saga_name(b):
         schema['@graph'][0]['isPartOf']['url'] = SITE + saga_url(series_page)
@@ -6777,7 +6780,7 @@ def author_is_thin(a, books_count):
     enlaza, pero sale «noindex,follow» y fuera del índice de autores, como los sellos finos. Al ganar un segundo libro,
     una biografía o su texto se indexa sola."""
     return (a.get('tipo') == 'bibliografico' and books_count <= 1 and not a.get('biografia_breve')
-            and a.get('slug') not in AUTHOR_TEXTS)
+            and a.get('slug') not in AUTHOR_TEXTS and not entrevistas.de_autor(a.get('slug')))
 
 
 def foto_de_amazon(a):
@@ -6866,6 +6869,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     shown_ids=[(AUTHOR_ID_LABELS[k],a['identificadores'][k]) for k in ('web','wikipedia') if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
     links=('<p class="catalogue-source">Más sobre '+esc(a['nombre'])+': '+' · '.join('<a href="'+esc(h)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+NEW_TAB+'</a>' for t,h in shown_ids)+'</p>') if shown_ids else ''
+    charla=entrevistas.de_autor(a['slug'])
+    if charla:
+        links=entrevistas.enlace_desde_ficha(charla,'Leer su entrevista en '+entrevistas.SECCION)+links
     faq_html=ficha_preguntas('author-faq','Preguntas frecuentes sobre '+esc(a['nombre']),''.join(detail_question(q,'<p>'+esc(r)+'</p>') for q,r in faq))
     trail=[('Inicio','/'),('Libros recomendados','/recomendaciones/'),('Autores',AUTHORS_BASE),(a['nombre'],author_url(a))]
     if not first:
@@ -6930,8 +6936,11 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         same.append('https://www.wikidata.org/wiki/'+a['wikidata'])
     same+=[a['identificadores'][k] for k in AUTHOR_ID_LABELS if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
     same+=amazon_author_sameas(a)
+    same+=[r['url'] for r in (charla or {}).get('redes',[])]
     if same:
         person['sameAs']=list(dict.fromkeys(same))
+    if charla:
+        person['subjectOf']={'@id':SITE+entrevistas.url(charla)}
     modified=max(collection_modified(a,selected),(own or {}).get('fecha_revision',''))
     page_name=a['nombre']+' · Información y libros'+('' if first else ': página '+str(page_number))
     graph=[person,{'@type':'CollectionPage','@id':canonical,'url':canonical,'name':page_name,'dateModified':modified,'mainEntity':{'@id':base+'#person'},'hasPart':[{'@id':SITE+url(b)+'#book'} for b in listed],**({'citation':cited} if cited and first else {})},_breadcrumb_schema(trail)]
@@ -9895,58 +9904,80 @@ def render_authors_index(authors, books, template, data=None, page_number=1, pub
 
 
 def render_interviews_page(data, template, items):
-    """/recomendaciones/entrevistas/ (30/12, David: mismo formato que autores y catálogo): la invitación y las tarjetas."""
+    """/recomendaciones/entrevistas/: el contenido lo monta entrevistas.listado; aquí van la meta, las migas y el esquema."""
     title = 'Entrevistas a escritores, traductores e ilustradores | David Porto Díaz'
-    description = ('Entrevistas a quienes escriben, traducen, ilustran y narran libros. '
-                   '¿Quieres contar tu trabajo? Escríbeme y te mando las preguntas.')
+    description = ('Entrevistas a escritores, traductores, ilustradores y narradores: cómo trabajan, de dónde sale cada libro y qué leen. '
+                   '¿Quieres contar tu historia?')
     canonical = SITE + entrevistas.BASE
+    imagen = SITE + '/assets/entrevistas/listado-compartir.jpg'
     crumbs = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE)]
     nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + f'<li aria-current="page">{crumbs[-1][0]}</li>'
-    cards = []
-    for i in items:
-        ficha = entrevistas.BASE + i['slug'] + '/'
-        cover = ('<span class="catalogue-cover-box"><img class="catalogue-book-cover" src="' + esc(i['foto']) + '" alt="' + esc(i['nombre'])
-                 + '" width="800" height="1200" loading="lazy" decoding="async"></span>')
-        body = (f'<p class="eyebrow catalogue-when">{esc(i["profesion"])}</p><h3><a href="{ficha}">{esc(i["nombre"])}</a></h3>'
-                f'<p class="catalogue-author">{esc(i["libro"])}</p><p class="catalogue-card__description">«{esc(i["frase"])}»</p>')
-        cards.append(f'<li class="catalogue-card" data-groups="{esc(i["oficio"])}" data-dates="{i["fecha"]}"><a class="catalogue-card__cover" href="{ficha}">'
-                     f'{cover}</a><div>{body}</div></li>')
-    listado = (f'<h2 class="sr-only">Todas las entrevistas</h2><ul class="catalogue-grid">{"".join(cards)}</ul>' if cards else
-               '<div class="solapa-primeras"><h2>Primeras entrevistas</h2><p>Todavía no hay ninguna publicada. La primera puede ser la tuya.</p></div>')
+    pie = (f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
+           f'<p><a class="text-action" href="{AUTHORS_BASE}">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p>')
     main = ('<main id="contenido" tabindex="-1" class="v1-main recommendations-hub reading-catalogue catalogue-authors-hub solapa" data-family="recomendaciones">'
-            + entrevistas.cabecera_seccion('h1') + '<div class="solapa-tabs">' + oficios_enlaces(data, 'entrevistas') + '</div>'
-            '<div class="solapa-invita"><div><h2>¿Escribes, traduces, ilustras o narras libros?</h2>'
-            '<p>Me gustaría conocer tu historia y plasmarla aquí con una pequeña entrevista por email, '
-            'para que más personas puedan encontrarte y conocer tu trabajo.</p></div>'
-            '<div class="solapa-invita__accion"><a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Escríbeme por email</a>'
-            '<p>Con el asunto «Entrevista»: tu nombre, tu profesión y tus libros o trabajos. Después te mando las preguntas.</p></div></div>'
-            + listado + f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
-            '<p><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a> · <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></p></main>')
-    schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Entrevistas', 'description': description,
-         'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}},
-        _breadcrumb_schema(crumbs)]}
-    return render_detail_page(template, main, canonical, title, description, schema, None).replace('</head>', entrevistas.CSS + '\n</head>', 1)
+            + entrevistas.listado(items, oficios_enlaces(data, 'entrevistas'), pie) + '</main>')
+    coleccion = {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': f'Entrevistas: {entrevistas.SECCION}', 'description': description,
+                 'inLanguage': 'es', 'isPartOf': {'@id': SITE + '/#website'}, 'primaryImageOfPage': {'@type': 'ImageObject', 'url': imagen, 'width': 1200, 'height': 630}}
+    if items:
+        coleccion['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': [
+            {'@type': 'ListItem', 'position': n, 'url': canonical + i['slug'] + '/', 'name': f'Entrevista a {i["nombre"]}'} for n, i in enumerate(items, 1)]}
+    schema = {'@context': 'https://schema.org', '@graph': [coleccion, _breadcrumb_schema(crumbs)]}
+    page = render_detail_page(template, main, canonical, title, description, schema, None).replace('</head>', entrevistas.CSS + '\n</head>', 1)
+    alt = f'{entrevistas.SECCION}: entrevistas en davidportodiaz.com'
+    for key, value in (('og:image', imagen), ('twitter:image', imagen), ('og:image:width', '1200'), ('og:image:height', '630'),
+                       ('og:image:alt', alt), ('twitter:image:alt', alt)):
+        page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
+    return page
 
 
-def render_interview_page(template, item):
+def interview_seo(item):
+    """Título y descripción con lo que se busca: el nombre, la profesión y el libro. Se acortan por piezas, sin cortar frases."""
+    oficio = item['profesion'][:1].lower() + item['profesion'][1:]
+    quien = f'Entrevista a {item["nombre"]}, {oficio}'
+    corto = f'Entrevista a {item["nombre"]}'  # con una profesión larga, sin ella
+    titulos = (f'{quien}: «{item["libro"]}» | David Porto Díaz', f'{quien}: «{item["libro"]}»', f'{quien} | David Porto Díaz', quien,
+               f'{corto}: «{item["libro"]}»', f'{corto} | David Porto Díaz')
+    base = f'{quien}, sobre «{item["libro"]}»'
+    metas = (f'{base}: cómo nació, su parte favorita, para quién es y qué libros recomienda.', f'{base}: cómo nació, para quién es y qué lee.', f'{base}.',
+             f'{corto}, sobre «{item["libro"]}».', f'{corto}: su historia, sus libros y lo que lee.')
+    return next((t for t in titulos if len(t) <= 75), corto), next((d for d in metas if len(d) <= 160), metas[-1])
+
+
+def interview_links(item, authors, books):
+    """Sus páginas en el catálogo: la ficha de autor (o None) y los libros de los que habla, en el orden de `isbn`."""
+    autor = next((a for a in authors if item.get('autor') and a['slug'] == item['autor']), None)
+    por_isbn = {b.get('isbn13'): b for b in books if b.get('isbn13') in item.get('isbn', []) and portada_provisional.en_la_web(b)}
+    sin = [x for x in item.get('isbn', []) if x not in por_isbn] + ([item['autor']] if item.get('autor') and not autor else [])
+    if sin:
+        print(f'Entrevista {item["slug"]}: sin página en el catálogo, no se enlaza: {", ".join(sin)}', flush=True)
+    return autor, [por_isbn[x] for x in item.get('isbn', []) if x in por_isbn]
+
+
+def render_interview_page(template, item, autor=None, libros=()):
     """Una entrevista. Las de ejemplo van con noindex: así no entran en el sitemap ni se toman por reales."""
     canonical = SITE + entrevistas.BASE + item['slug'] + '/'
     canales = {**catalogue_channels(), 'whatsapp': 'https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28'}
-    title = f'{item["nombre"]}: entrevista en {entrevistas.SECCION} | David Porto Díaz'
-    description = f'Entrevista a {item["nombre"]} sobre «{item["libro"]}»: cómo nació, su parte favorita, para quién es y qué libros recomienda.'
+    title, description = interview_seo(item)
     crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), (item['nombre'], entrevistas.BASE + item['slug'] + '/')]
-    persona = {'@type': 'Person', 'name': item['nombre'], 'jobTitle': item['profesion']}
+    ficha = author_url(autor) if autor else ''
+    persona = {'@type': 'Person', '@id': SITE + ficha + '#person' if ficha else canonical + '#persona', 'name': item['nombre'], 'jobTitle': item['profesion'],
+               'image': SITE + item['foto'], **({'url': SITE + ficha} if ficha else {})}
+    if item.get('redes'):
+        persona['sameAs'] = [r['url'] for r in item['redes']]
+    obras = [{'@type': 'Book', '@id': SITE + url(b) + '#book', 'url': SITE + url(b), 'name': display_title(b['titulo'])} for b in libros] \
+        or [{'@type': 'Book', 'name': item['libro']}]
     schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'Article', '@id': canonical, 'url': canonical, 'headline': title[:110], 'description': description, 'inLanguage': 'es',
-         'datePublished': item['fecha'], 'image': SITE + (item.get('compartir') or item['foto']),
-         'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}, 'about': persona},
+        {'@type': 'Article', '@id': canonical, 'url': canonical, 'headline': title.removesuffix(' | David Porto Díaz'), 'description': description, 'inLanguage': 'es',
+         'isPartOf': {'@id': SITE + entrevistas.BASE}, 'datePublished': item['fecha'], 'dateModified': item.get('actualizada') or item['fecha'], 'image': SITE + (item.get('compartir') or item['foto']),
+         'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}, 'about': [persona, *obras]},
         _breadcrumb_schema(crumbs)]}
-    page = render_detail_page(template, entrevistas.cuerpo(item, canonical, canales), canonical, title, description, schema, None)
+    cuerpo = entrevistas.cuerpo(item, canonical, canales, ficha, [(display_title(b['titulo']), url(b)) for b in libros])
+    page = render_detail_page(template, cuerpo, canonical, title, description, schema, None)
     page = page.replace('</head>', entrevistas.CSS + '\n</head>', 1)
     if item.get('compartir'):
         for key, value in (('og:image', SITE + item['compartir']), ('twitter:image', SITE + item['compartir']),
-                           ('og:image:width', '1200'), ('og:image:height', '630')):
+                           ('og:image:width', '1200'), ('og:image:height', '630'),
+                           ('og:image:alt', f'Entrevista a {item["nombre"]}'), ('twitter:image:alt', f'Entrevista a {item["nombre"]}')):
             page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
     if item.get('ejemplo'):
         page, puesto = re.subn(r'(<meta name="robots" content=")[^"]*', r'\1noindex,follow', page, count=1)
@@ -10244,7 +10275,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     charlas = entrevistas.load(root)
     outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, [e for e in charlas if not e.get('ejemplo')])
     for e in charlas:
-        outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e)
+        outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e, *interview_links(e, active_authors, books))
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))
