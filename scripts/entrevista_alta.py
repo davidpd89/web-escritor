@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Prepara una entrevista nueva: imágenes a su medida y data/entrevistas/<slug>.json con las preguntas fijas por responder.
 
-Uso: python scripts/entrevista_alta.py ana-perez --nombre "Ana Pérez" --oficio Escritura --profesion Escritora \
-         --libro "Su libro" --frase "Su frase." --foto foto.jpg [--portada portada.jpg] [--autor ana-perez] [--isbn 978…]
+Uso: python scripts/entrevista_alta.py ana-perez --nombre "Ana Pérez" --oficio Escritura --profesion Escritora \\
+         --libro "Su libro" --frase "Su frase." --foto foto.jpg [--portada portada.jpg] [--autor ana-perez] [--isbn 978…] \\
+         [--respuestas correo.txt --persona persona.json]
+
+Con --respuestas coloca lo que ha contestado (entrevista_cuestionario.py) y dice qué falta; las preguntas sin contestar no se publican.
 
 Queda con `aprobada: false`: pasa a true solo con su permiso por escrito (docs/entrevistas-proceso.md).
 """
@@ -16,13 +19,10 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+import entrevista_cuestionario as cuestionario
 import entrevistas
 
 ROOT = Path(__file__).resolve().parents[1]
-PREGUNTAS = ('¿Cómo acabaste haciendo esto?', '¿Qué libro te hizo lector o lectora?', '¿Tienes alguna manía al trabajar?',
-             '¿Qué fue lo más difícil de este libro?', '¿Cómo es tu mesa mientras trabajas?', '¿Qué te ha dicho un lector que no se te olvida?')
-RAPIDAS = ('Papel o pantalla', 'Mañana o noche', 'Música o silencio', 'Final cerrado o abierto', 'Una palabra que te guste',
-           'Un sitio para leer', 'Con qué personaje cenarías', 'Qué libro regalas')
 
 
 def imagen(origen: Path, destino: Path, medida: tuple[int, int] | None) -> None:
@@ -37,7 +37,13 @@ def imagen(origen: Path, destino: Path, medida: tuple[int, int] | None) -> None:
     foto.save(destino, 'WEBP', quality=84, method=6)
 
 
-def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = None) -> Path:
+def fijas(oficio: str) -> list[dict]:
+    """Las preguntas del correo que van a la entrevista, por responder."""
+    van = {c['clave'] for c in cuestionario.BANCO if c.get('destino') == 'preguntas'}
+    return [{'p': p, 'r': ''} for _, grupo in cuestionario.correo({'oficio': oficio}, cuestionario.NECESARIO) for _, clave, p, _ in grupo if clave in van]
+
+
+def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = None, contestado: dict | None = None) -> Path:
     ficha = root / f'data/entrevistas/{slug}.json'
     if not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', slug):
         raise SystemExit('El slug va en minúsculas, sin acentos y con guiones')
@@ -51,8 +57,9 @@ def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = 
         imagen(portada, imagenes / f'{slug}-portada.webp', None)
         item['libro_portada'] = f'/assets/entrevistas/{slug}-portada.webp'
     item.update({'redes': [], 'sobre_el_libro': '', 'entradilla': '', 'chispa': '', 'trozo': {'cita': '', 'texto': ''},
-                 'preguntas': [{'p': p, 'r': ''} for p in PREGUNTAS], 'rapidas': [{'p': p, 'r': ''} for p in RAPIDAS],
+                 'preguntas': fijas(datos['oficio']), 'rapidas': [],
                  'lectores': '', 'se_parece': '', 'empezar': '', 'propias': [], 'estanteria': []})
+    item.update({k: v for k, v in (contestado or {}).items() if v})
     ficha.write_text(json.dumps(item, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return ficha
 
@@ -60,17 +67,31 @@ def alta(root: Path, slug: str, datos: dict, foto: Path, portada: Path | None = 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('slug')
-    for campo in ('nombre', 'profesion', 'libro', 'frase'):
+    for campo in ('nombre', 'profesion', 'libro'):
         p.add_argument('--' + campo, required=True)
+    p.add_argument('--frase', required=True, help='la que aprobó en el segundo correo')
+    p.add_argument('--respuestas', type=Path, help='texto de su correo')
+    p.add_argument('--persona', type=Path, help='persona.json del correo, por sus preguntas')
     p.add_argument('--oficio', required=True, choices=entrevistas.OFICIOS)
     p.add_argument('--foto', required=True, type=Path)
     p.add_argument('--portada', type=Path)
     p.add_argument('--autor', help='slug de su ficha en /recomendaciones/autores/')
     p.add_argument('--isbn', action='append', default=[])
     a = p.parse_args()
-    datos = {k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro', 'frase')}
+    contestado, respuestas = {}, {}
+    if a.respuestas:
+        dato = json.loads(a.persona.read_text(encoding='utf-8-sig')) if a.persona else {'oficio': a.oficio}
+        respuestas, libres, sueltas = cuestionario.leer(a.respuestas.read_text(encoding='utf-8-sig'), dato)
+        contestado = cuestionario.a_ficha(respuestas, libres, dato.get('web', ''))
+        for linea in sueltas:
+            print('Sin colocar:', linea)
+        for clave in ('presentacion', 'firma', 'web', 'redes', 'extras', 'requisitos', 'colaborar', 'idea', 'cable'):
+            if respuestas.get(clave):
+                print(f'Para leer ({clave}):', respuestas[clave])
+        print('Permiso:', respuestas.get('permiso', 'NO LO HA DADO: no se publica'))
+    datos = {**{k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro', 'frase')}}
     datos.update({k: v for k, v in (('autor', a.autor), ('isbn', a.isbn)) if v})
-    print(alta(ROOT, a.slug, datos, a.foto, a.portada))
+    print(alta(ROOT, a.slug, datos, a.foto, a.portada, contestado))
 
 
 if __name__ == '__main__':

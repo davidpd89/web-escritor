@@ -58,6 +58,7 @@ import idiomas_libro
 import extras_amazon
 import obras_pantalla
 import oficios_libro
+import entrevista_paginas
 import entrevistas  # noqa: E402
 import premios_libros
 from pruebas_amazon import AUDIBLE_TITLE_TRIAL, AUDIBLE_TRIAL, KINDLE_UNLIMITED_TRIAL, audible_trial_url, precio_socio  # noqa: F401
@@ -9940,6 +9941,27 @@ def render_interviews_page(data, template, items):
     return page
 
 
+def render_interview_guide(template):
+    """La guía para quien sale entrevistado: scripts/entrevista_paginas.py."""
+    ruta = entrevista_paginas.GUIA
+    canonical = SITE + ruta
+    crumbs = [('Inicio', '/'), ('Autores', AUTHORS_BASE), ('Entrevistas', entrevistas.BASE), ('Guía', ruta)]
+    nav = ''.join(f'<li><a href="{href}">{esc(label)}</a></li>' for label, href in crumbs[:-1]) + '<li aria-current="page">Guía</li>'
+    pie = (f'<nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>{nav}</ol></nav>'
+           f'<p><a class="text-action" href="{entrevistas.BASE}">Ver las entrevistas</a> <a class="text-action" href="/herramientas/">Herramientas para escritores</a></p>')
+    main = f'<main id="contenido" tabindex="-1" class="v1-main reading-catalogue solapa" data-family="recomendaciones">{entrevista_paginas.guia(pie)}</main>'
+    imagen = SITE + '/assets/entrevistas/listado-compartir.jpg'
+    pagina = {'@type': 'Article', '@id': canonical, 'url': canonical, 'headline': entrevista_paginas.GUIA_TITULO, 'description': entrevista_paginas.GUIA_META,
+              'inLanguage': 'es', 'image': imagen, 'datePublished': '2026-12-31', 'dateModified': '2026-12-31',
+              'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': SITE + '/david-porto-diaz/'}, 'isPartOf': {'@id': SITE + entrevistas.BASE}}
+    page = render_detail_page(template, main, canonical, entrevista_paginas.GUIA_TITULO + ' | David Porto Díaz', entrevista_paginas.GUIA_META,
+                              {'@context': 'https://schema.org', '@graph': [pagina, _breadcrumb_schema(crumbs)]}, None)
+    page = page.replace('</head>', entrevistas.CSS + '\n' + entrevista_paginas.JS + '\n</head>', 1)
+    for key, value in (('og:image', imagen), ('twitter:image', imagen), ('og:image:width', '1200'), ('og:image:height', '630')):
+        page = re.sub(r'(<meta (?:name|property)="' + key + r'" content=")[^"]*', lambda m, v=value: m[1] + esc(v), page)
+    return page
+
+
 def interview_seo(item):
     """Título y descripción con lo que se busca: el nombre, la profesión y el libro. Se acortan por piezas, sin cortar frases."""
     oficio = item['profesion'][:1].lower() + item['profesion'][1:]
@@ -10286,6 +10308,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[entrevistas.BASE.lstrip('/') + 'index.html'] = render_interviews_page(data, template, [e for e in charlas if not e.get('ejemplo')])
     for e in charlas:
         outputs[entrevistas.BASE.lstrip('/') + e['slug'] + '/index.html'] = render_interview_page(template, e, *interview_links(e, active_authors, books))
+    outputs[entrevista_paginas.GUIA.lstrip('/') + 'index.html'] = render_interview_guide(template)
     for number in range(1, author_pages + 1):
         outputs[authors_page_url(number).lstrip('/') + 'index.html'] = render_authors_index(listed_authors, books, template, data, number, catalogue_publishers)
     outputs.update(hub_index_files(author_hub_spec(), una_vez('filas-autores', (listed_authors, books, data, catalogue_publishers), lambda: author_rows(listed_authors, books, data, catalogue_publishers, data_anchor(books)))))
@@ -10294,7 +10317,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
         outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), premiados=premiados,
-                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data)), ('Entrevistas', entrevistas.BASE)])
+                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data)), ('Entrevistas', entrevistas.BASE), ('Guía para quienes hacen libros', entrevista_paginas.GUIA)])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')

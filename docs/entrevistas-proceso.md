@@ -5,14 +5,23 @@ Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): 
 
 ## Recorrido
 
+Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositorio. Todo se deja **en borradores**: envía David.
+
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
-2. Se prepara la respuesta con las preguntas y se deja **en borradores**. La envía David.
-3. La persona contesta con foto, portada y permiso.
-4. `python scripts/entrevista_alta.py <slug> --nombre … --oficio … --profesion … --libro … --frase … --foto … --portada …` prepara las
-   imágenes (medida, WebP y sin datos de ubicación) y el fichero con las preguntas fijas. Se pegan las respuestas tal cual.
-5. Se une con el catálogo: `autor` (su ficha) e `isbn` (sus libros). Ver «Quién es y qué enlazamos».
-6. `python scripts/tarjeta_entrevista.py <slug>` crea la imagen para compartir y `aprobada` pasa a `true`.
-7. PR, fusión, revisar la página y dejar en borradores el correo de aviso.
+2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se
+   rellenan `apertura`, `presentacion` (60-90 palabras), `asunto`, dos o tres preguntas `propias`, `web` (si nos la dio al escribir, para no preguntarle si tiene), `enlaces` (redes y web encontradas),
+   `portada`, `en_la_web` (las fichas que ya existan), `a_elegir` (tres preguntas opcionales) y `colaborar` (tres ideas que le peguen).
+3. `entrevista_correo.py preguntas <persona.json>`: primer correo.
+4. Contesta en el propio correo. Su texto se guarda como `respuestas.txt` en la misma carpeta: vale con el correo citado o solo con números.
+5. Se rellenan `apertura_segundo`, `repregunta`, `faltan`, `frase` (la suya que irá en grande) y `contesto` (respuesta a lo que pedía en
+   «¿Te echo un cable?»), y `entrevista_correo.py segundo <persona.json>` escribe el segundo correo.
+   Solo lleva lo que toca según diga que tiene web, que la quiere o que no, y según las colaboraciones que elija.
+6. `python scripts/entrevista_alta.py <slug> --nombre … --oficio … --profesion … --libro … --frase … --foto … --portada … --respuestas … --persona …`
+   prepara las imágenes (medida, WebP y sin datos de ubicación) y coloca cada respuesta en su sitio, tal cual. Avisa de lo que no
+   sabe colocar y de si falta el permiso.
+7. Se une con el catálogo: `autor` (su ficha) e `isbn` (sus libros). Ver «Quién es y qué enlazamos».
+8. `python scripts/tarjeta_entrevista.py <slug>` crea la imagen para compartir y `aprobada` pasa a `true`.
+9. PR, fusión, revisar la página y `entrevista_correo.py publicada <persona.json>` (con `compartir`: su texto para redes), adjuntando la imagen.
 
 El repositorio es público: el fichero no se sube hasta tener el permiso, y su correo o teléfono no se suben nunca.
 
@@ -25,49 +34,38 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 | Traduce, ilustra o narra | `isbn` de los libros en los que ha trabajado. `autor` solo si también firma libros. |
 | Sin libro publicado o sin ISBN | Solo la entrevista, con `redes` y, si lo hay, `libro_enlace`. |
 
-## Correo con las preguntas
+## La investigación
 
-Asunto: Re: Entrevista
+1. `entrevista_correo.py investigar <persona.json>` escribe `investigar.txt`, la consulta lista para pegar. Solo lleva su nombre público y
+   su libro: nunca el correo, el teléfono ni lo que haya contado en privado.
+2. Se pasa a ChatGPT con búsqueda web. Si faltan redes, premios o ediciones, la misma consulta va a Copilot.
+3. Se abre cada dirección antes de usar el dato. Lo que no se pueda abrir, o pueda ser de otra persona con el mismo nombre, no se usa.
+4. Lo dudoso no se afirma en la presentación: se le pregunta.
 
-> ¡Hola, [nombre]! Qué alegría que te animes. Mi sección se llama «La voz del libro»: conversaciones con quienes escriben, traducen, ilustran y narran.
-> Contesta con tus palabras y sáltate lo que no encaje contigo. Así quedará: https://davidportodiaz.com/recomendaciones/entrevistas/ejemplo/
->
-> **Una frase que te defina** (15 palabras como máximo).
->
-> **La chispa.** ¿De dónde salió [libro]? Cuéntalo de corrido, en un par de párrafos.
->
-> **Mi trozo favorito.** Una frase, escena o detalle que te guste especialmente, y por qué.
->
-> **La conversación**
-> 1. ¿Cómo acabaste haciendo esto?
-> 2. ¿Qué libro te hizo lector o lectora?
-> 3. ¿Tienes alguna manía al trabajar?
-> 4. ¿Qué fue lo más difícil de este libro?
-> 5. ¿Cómo es tu mesa mientras trabajas? (Si quieres, manda una foto.)
-> 6. ¿Qué te ha dicho un lector que no se te olvida?
->
-> **En una línea:** papel o pantalla · mañana o noche · música o silencio · final cerrado o abierto · una palabra que te guste · un sitio para leer · con qué personaje cenarías · qué libro regalas.
->
-> **Para quién es:** ¿a quién se lo darías? ¿A qué se parece? ¿Por dónde se empieza a leerte?
->
-> **De cosecha propia** (preguntas para ti): [hasta 5]
->
-> **Tu estantería:** tres libros de otras personas que recomiendes, con una línea de por qué.
->
-> Mándame también una foto tuya, la portada, el ISBN y los enlaces a tu web y tus redes, si quieres que salgan. Al enviarlo, confirma que puedo publicar tus respuestas e imágenes en davidportodiaz.com y en mis redes; si algún día quieres retirarlas, me lo dices. Me ayudo de una IA para preparar las preguntas y maquetar, pero tus respuestas se publican tal como las escribas.
+| Igual para todos | Se adapta a cada persona |
+| --- | --- |
+| Cómo funciona, preguntas fijas de su oficio, fotos y permiso, qué páginas hacemos, guía | Apertura, presentación, preguntas propias, enlaces encontrados, portada, editorial, tres preguntas a elegir y tres ideas de colaboración |
 
-## Correo cuando se publica
+## Los correos
 
-Asunto: Tu entrevista ya está publicada
+El texto está en `scripts/entrevista_correo.py`. `python scripts/entrevista_borrador.py <correo>.html --hilo <dirección del hilo>`
+lo deja como respuesta a su correo, en borrador. Con `--rehacer` cambia el borrador que ya hubiera. A mano no se copia de la página: el ancho queda fijo en 600 px y en el móvil se sale.
+Gmail no admite desplegables: lo necesario va sobre blanco, lo opcional en bloques de color que se pueden saltar y lo largo, en la guía.
 
-> ¡Hola, [nombre]! Ya está: [enlace a la entrevista]
-> Míralo con calma y, si quieres cambiar algo, dímelo. Puedes compartirla donde te apetezca; si tienes web, un enlace a la entrevista ayuda a que más gente la encuentre.
-> Gracias por contármelo.
+| Correo | Qué lleva | Asunto, si no va en su hilo |
+| --- | --- | --- |
+| `preguntas` | Gracias, cómo funciona, su presentación, entrevista, redes, fotos y permiso. Opcional: más preguntas, sus páginas, que le encuentren, colaborar y echarle un cable | `asunto` de `persona.json`, con algo suyo |
+| `segundo` | Lo que me comentaba, repregunta, lo que falta, su frase, ficha del libro, web, colaboraciones y editorial | «Clara, ya tengo algunas cosas para tu página» |
+| `publicada` | Enlaces, texto e imagen para compartir y código para su web | «Clara, tu entrevista ya está publicada» |
+
+- **Preguntas:** `scripts/entrevista_cuestionario.py`, en un solo sitio para el correo y la lectura de respuestas.
+- **Pregunta heredada:** la que deja cada persona para la siguiente va en `propias`: «Laura Gil te pregunta: ¿…?».
+- **Guía** (`/recomendaciones/entrevistas/guia/`): qué hacemos, contenido nuevo, con web, sin web, compartir y colaborar.
+- Una colaboración nueva se añade en `COLABORA` y `ENCARGOS`; la guía la recoge sola y una prueba avisa si falta en los correos.
 
 ## Reglas
 
 - Sus enlaces no se dan a cambio de nada: no se pide enlace de vuelta como condición ni se cobra.
-
 - Las preguntas fijas son iguales para todos; las de «De cosecha propia» se piensan para cada persona.
 - Las respuestas no se reescriben con IA.
 - Sin permiso por escrito, `aprobada` no va a `true`.
