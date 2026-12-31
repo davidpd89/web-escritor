@@ -39,6 +39,11 @@ def pegar(contexto, pagina, html: str, rehacer: bool = False):
     caja.click()
     pagina.keyboard.press('Control+a' if rehacer else 'Control+Home')
     pagina.keyboard.press('Control+v')
+    # La firma automática de Gmail lleva el teléfono y el correo ya se despide.
+    caja.evaluate("""b => { b.querySelectorAll('.gmail_signature, .gmail_signature_prefix').forEach(e => e.remove());
+        b.dispatchEvent(new InputEvent('input', {bubbles: true})); }""")
+    pagina.keyboard.press('Control+End')
+    pagina.keyboard.type(' ')  # sin una tecla de verdad, Gmail no guarda lo quitado
     pagina.wait_for_timeout(5000)  # Gmail guarda el borrador solo
     return caja
 
@@ -53,7 +58,7 @@ def main() -> None:
     o = a.parse_args()
     html = cuerpo(o.correo.read_text(encoding='utf-8'))
 
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import TimeoutError, sync_playwright
     with sync_playwright() as pw:
         contexto = pw.chromium.connect_over_cdp(f'http://127.0.0.1:{o.puerto}', timeout=20000).contexts[0]
         pagina = contexto.new_page()
@@ -62,7 +67,11 @@ def main() -> None:
             pagina.goto(o.hilo or f'{GMAIL}#inbox?compose=new')
             if o.hilo:
                 pagina.locator('div[role=main] h2').first.wait_for(timeout=30000)
-                pagina.wait_for_timeout(2000)  # el borrador se pinta después del hilo
+                try:  # el borrador se pinta después del hilo, a veces con bastantes segundos de retraso
+                    pagina.locator(CAJA).last.wait_for(timeout=60000 if o.rehacer else 15000)
+                    pagina.wait_for_timeout(1500)
+                except TimeoutError:
+                    pass
                 hay = pagina.locator(CAJA).count()
                 if hay and not o.rehacer:
                     raise SystemExit('Ese hilo ya tiene un borrador: se deja como está. Con --rehacer se cambia.')

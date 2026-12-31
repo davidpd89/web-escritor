@@ -192,7 +192,7 @@ BLOQUES = (  # los de docs/entrevistas-proceso.md
     ('Mi trozo favorito', 'Una frase, una escena o un detalle, y por qué ese.'),
     ('La conversación', 'Cómo llegaste a esto, tus manías, lo más difícil y cómo es tu mesa.'),
     ('En una línea', 'Papel o pantalla, mañana o noche, música o silencio.'),
-    ('Para quién es', 'A quién se lo darías y por dónde se empieza a leerte.'),
+    ('Para quién es', 'Qué lector lo va a disfrutar más y por dónde se empieza a leerte.'),
     ('De cosecha propia', 'Preguntas pensadas solo para ti.'),
     ('Tu estantería', 'Tres libros de otras personas que recomiendas.'),
 )
@@ -283,7 +283,7 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
     cita = f'<blockquote>{escape(trozo["cita"])}</blockquote>' if trozo.get('cita') else ''
     favorito = cita + _parrafos(trozo.get('texto', ''))
     rapidas = ''.join(f'<div><dt>{escape(q["p"])}</dt><dd>{escape(q["r"])}</dd></div>' for q in item.get('rapidas', []))
-    lectores = ''.join(f'<div><h3>{t}</h3>{_parrafos(item[k])}</div>' for k, t in (('lectores', 'Se lo daría a…'), ('se_parece', 'Si te gustó…'),
+    lectores = ''.join(f'<div><h3>{t}</h3>{_parrafos(item[k])}</div>' for k, t in (('lectores', 'Lo disfrutará…'), ('se_parece', 'Si te gustó…'),
                        ('empezar', 'Por dónde empezar')) if item.get(k))
     estante = ''.join(
         '<li>' + (f'<img src="{escape(x["portada"])}" alt="Portada de {escape(x["titulo"])}" width="300" height="450" loading="lazy" decoding="async">'

@@ -83,7 +83,7 @@ def capitulos():
              'El libro: cuéntalo como se lo contarías a un amigo, sin copiar la contraportada.',
              'Las respuestas: un detalle concreto vale más que una frase redonda.'),
              '<p>Con lo que yo publique pasa lo mismo: en tu web, cuenta con tus palabras que te he entrevistado, cita una frase y enlaza al resto.</p>')),
-        ('con-web', 'Si tienes web',
+        ('con-web', 'Si tienes web o blog',
          '<p>Pon un enlace a tu entrevista y a la ficha de tu libro. El sitio natural es tu página de prensa, la de «Sobre mí» o la del libro. '
          'En el texto del enlace escribe de qué va, en lugar de «pincha aquí».</p>'
          + _codigo(CODIGO_ENLACE, 'Copiar enlace')
@@ -112,7 +112,7 @@ def capitulos():
              '<strong>Vuelve a compartirla</strong> cuando salga tu siguiente libro, en el Día del Libro o cuando firmes en una feria.',
              '<strong>Avísame si cambia algo:</strong> un premio, una edición nueva, otro libro. Actualizo tu ficha.'))),
         ('juntos', '¿Hacemos algo más?',
-         '<p>La entrevista puede ser el principio. Si te apetece escribir, aquí tienes sitio, con tu firma y un enlace a tu web o a tus redes.</p>'
+         '<p>La entrevista puede ser el principio. Si guardas algo en un cajón y nunca has sabido dónde publicarlo, aquí tiene sitio, con tu firma y un enlace a tu web o a tus redes.</p>'
          + _lista(*(f'<strong>{nombre}:</strong> {que[0].lower() + que[1:]}' for _, nombre, que in COLABORA.values()),
                   '<strong>Otra voz:</strong> me presentas a quien tradujo, ilustró o narró tu libro y le entrevisto.')
          + '<p>¿Tienes otra idea? Cuéntamela aunque te parezca rara.</p>'
@@ -122,8 +122,7 @@ def capitulos():
          + _fondo('<p>No. Si lo haces, ayuda a que os encuentren, pero la entrevista se publica igual.</p>', titulo='¿Tengo que enlazar tu web?')
          + _fondo('<p>Sí. Escríbeme y lo cambio o lo retiro.</p>', titulo='¿Puedo cambiar algo después de publicarlo?')
          + _fondo('<p>Sí. Lo publicado por tu cuenta también tiene su ficha cuando sale la entrevista.</p>', titulo='¿Vale si he autopublicado?')
-         + _fondo('<p>No puedo saberlo. Una ficha completa y bien enlazada ayuda, pero el orden lo decide cada buscador.</p>', titulo='¿Saldré el primero en Google?')
-         + _fondo('<p>Una inteligencia artificial me ayuda a preparar las preguntas y a maquetar. Tus respuestas se publican como las escribas.</p>', titulo='¿Usas inteligencia artificial?')),
+         + _fondo('<p>No puedo saberlo. Una ficha completa y bien enlazada ayuda, pero el orden lo decide cada buscador.</p>', titulo='¿Saldré el primero en Google?')),
     )
 
 
