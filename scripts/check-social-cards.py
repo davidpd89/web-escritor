@@ -26,7 +26,7 @@ from pathlib import Path
 from urllib.parse import urlparse, unquote
 
 SITE_ORIGIN = "https://davidportodiaz.com"
-DEFAULT_ARTICLE_CARD = "/assets/david-porto-imagen-compartir.jpg"
+DEFAULT_ARTICLE_CARD = "/assets/compartir/inicio.jpg"
 
 
 class MetaParser(HTMLParser):

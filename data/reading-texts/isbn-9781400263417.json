@@ -1,10 +1,18 @@
 {
   "id": "isbn-9781400263417",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los profesionales que necesitan mejorar sus resultados comerciales encontrarán aquí cinco guías de Brian Tracy. El volumen reúne herramientas para diferenciar una oferta, construir una marca, desarrollar las habilidades de los vendedores y establecer acuerdos comerciales.",
+      "texto": "Las cinco guías comerciales de Brian Tracy interesan a emprendedores, vendedores y responsables de equipos. El volumen reúne herramientas para definir una estrategia empresarial, captar clientes, dirigir departamentos de ventas y negociar acuerdos. Permite consultar cada materia por separado.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La estrategia empresarial se presenta como una combinación de planificación, conocimiento del cliente y ejecución comercial. Brian Tracy relaciona la diferenciación de productos con los hábitos de venta, la dirección de equipos y la negociación. El enfoque se basa en procedimientos aplicables a negocios y departamentos comerciales.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,11 +20,10 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Liderazgo y este volumen comparten la preocupación por el rendimiento de los equipos profesionales. La diferencia está en las responsabilidades que desarrollan: Liderazgo trabaja la dirección de personas, mientras que Estrategia y ventas se ocupa de la competitividad y el crecimiento comercial.",
+      "texto": "Liderazgo comparte el interés por la gestión de equipos, pero desarrolla la toma de decisiones y la influencia sobre las personas. Estrategia y ventas concentra ese aprendizaje en la actividad comercial: posicionamiento, captación de clientes, rendimiento de vendedores y acuerdos de negocio.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781400263387"
@@ -26,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d0aa6faa685b76ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "706bc6cbf95d870d",
+  "origen": "copilot-web"
 }

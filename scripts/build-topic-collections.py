@@ -32,9 +32,9 @@ ALLOWED_STATUS = {"draft", "ready"}
 ALLOWED_MODE = {"collection", "series"}
 ALLOWED_ITEM_TYPE = {"articulo", "proceso", "recomendacion", "recurso"}
 
-SHARE_IMAGE = f"{SITE}/assets/david-porto-imagen-compartir.jpg"
-SHARE_IMAGE_WIDTH = 1731
-SHARE_IMAGE_HEIGHT = 909
+SHARE_IMAGE = f"{SITE}/assets/compartir/cuaderno.jpg"
+SHARE_IMAGE_WIDTH = 1200
+SHARE_IMAGE_HEIGHT = 630
 
 
 class ValidationError(Exception):

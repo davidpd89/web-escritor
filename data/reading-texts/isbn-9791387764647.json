@@ -1,28 +1,27 @@
 {
   "id": "isbn-9791387764647",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los principiantes en el desarrollo de videojuegos pueden aprender a construir proyectos completos con Unity sin dominar previamente C#. El aprendizaje avanza desde la creación de escenarios y mecánicas hasta la programación de personajes inteligentes, con ejemplos de código y proyectos que permiten practicar los conceptos.",
+      "texto": "El desarrollo de videojuegos con Unity se explica desde cero, sin exigir conocimientos previos de C#. El manual interesa a quienes quieren aprender a crear sus propios escenarios 3D, programar el comportamiento de los personajes y desarrollar partidas multijugador. También introduce el entrenamiento de inteligencia artificial con ML-Agents y PyTorch.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La incorporación de comportamientos inteligentes y sistemas multijugador amplía el desarrollo convencional de videojuegos. El manual introduce el entrenamiento de modelos mediante ML-Agents y PyTorch, aborda la creación de aplicaciones para Android y ofrece material complementario con el código empleado.",
+      "modulo": "contenido_y_uso",
+      "texto": "Los ejercicios permiten construir entornos tridimensionales, definir mecánicas y programar NPCs. Después introducen las conexiones multijugador y el entrenamiento de agentes mediante ML-Agents y PyTorch. El libro incorpora código adaptable, proyectos de aplicación y material descargable desde la página de Ra-ma.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Programación en Red e IA con Unity comparte el aprendizaje progresivo del desarrollo de videojuegos mediante Unity y C#. Ambos manuales parten de conocimientos iniciales, aunque Unity e inteligencia artificial detalla expresamente el entrenamiento de modelos con PyTorch y ML-Agents, además del desarrollo para Android.",
+      "texto": "Programación en Red e IA con Unity comparte el aprendizaje de C#, las conexiones entre jugadores y la inteligencia artificial. Unity e inteligencia artificial organiza esos contenidos desde los fundamentos e incorpora expresamente ML-Agents, PyTorch y aplicaciones para Android, con ejemplos de programación y proyectos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791387764661"
@@ -32,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "df06ce3f3b1bc6e1",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c06e2fa7ef87f581",
+  "origen": "copilot-web"
 }

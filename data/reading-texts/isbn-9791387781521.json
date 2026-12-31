@@ -4,45 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinto tomo integral de Nana destinado a lectores de la serie que disfruten del choque entre exposición mediática y lealtades. Ai Yazawa entrega 568 páginas, nº 4 en Manga josei el 26 de diciembre de 2026.",
+      "texto": "El quinto volumen de Nana continúa las relaciones sentimentales de sus protagonistas y se recomienda desde los 12 años. La propuesta matrimonial de Ren y la fiesta a la que acude Hachi reabren conflictos personales ya establecidos. Es una entrega de continuidad que presupone conocer los vínculos anteriores.",
       "evidencias": [
         "saga_amazon",
-        "autores",
-        "numero_paginas",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 12 años, encaja por franja editorial aunque el interés gira en torno a decisiones adultas de pareja y reencuentros incómodos. Su lectura funciona mejor como tramo intermedio de la saga.",
-      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 12 años, Nana plantea relaciones afectivas marcadas por decisiones difíciles y encuentros incómodos. La propuesta de matrimonio de Ren adquiere dimensión pública, mientras Hachi debe coincidir con Takumi y Nobu en una celebración. Son conflictos sentimentales que requieren seguir las relaciones entre los personajes.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Anunciar la boda de Nana y Ren en rueda de prensa coincide con el lanzamiento de su sencillo y expone su intimidad. En paralelo, la fiesta de Shin obliga a Hachi a encarar a Takumi y Nobu.",
+      "texto": "La vida privada y la exposición pública se cruzan en este tramo de Nana. El anuncio del compromiso de Ren coincide con el lanzamiento de un sencillo, mientras Hachi afronta una reunión social cargada de tensiones personales. La historia avanza mediante decisiones afectivas y sus consecuencias entre personajes relacionados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Nana nº 04/07, más centrada en la convivencia inicial con Takumi, aquí el foco salta al escaparate público y la fiesta. Con Nana nº 06/07 comparte el nudo matrimonial, pero antes de la crisis de mudanza.",
+      "texto": "Nana nº 04 y Nana nº 06 son las lecturas contiguas a este volumen dentro de la misma historia de Ai Yazawa. El cuarto precede a los acontecimientos relacionados con el compromiso de Ren y la fiesta de Shin y Layla; el sexto continúa después. La comparación es de continuidad narrativa, no de historias independientes.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
-      "enlaces": [
-        "isbn-9791387780364",
-        "isbn-9791387918453"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
   "fuente_hash": "4d5980f3e62a4876",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

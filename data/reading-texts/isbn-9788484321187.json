@@ -4,37 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores sin base filológica que quieren ubicar las letras españolas. Eva Florensa firma este volumen de Booket orientado a acercar obras fundamentales desde los orígenes hasta finales del siglo XX. Funciona como puerta de entrada.",
-      "evidencias": [
-        "autores",
-        "editorial",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El propósito declarado es allanar el acceso a textos canónicos sin exigir erudición previa. A lo largo de 160 páginas ordena un panorama amplio antes que profundizar en un solo episodio. Pide curiosidad por el contexto histórico.",
+      "texto": "El sombrero de tres picos forma parte de una colección destinada a acercar la literatura española a lectores no especializados. Interesa a quienes buscan una primera aproximación a los clásicos mediante volúmenes de extensión moderada. Su presentación responde a una propuesta editorial que recorre distintas etapas de la tradición literaria.",
       "evidencias": [
         "sinopsis_editorial",
+        "titulo",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura de El sombrero de tres picos se integra en una selección de obras representativas de la literatura española. La colección busca facilitar el contacto con textos de distintas épocas sin exigir conocimientos académicos previos. El volumen permite abordar una obra individual dentro de ese recorrido por los clásicos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Historias con aroma a cafe comparte el formato de lectura breve y fragmentada, aunque cambia el foco hacia piezas de ficción centradas en una bebida. A diferencia de Astérix y sus amigos, no busca el humor de serie continuada.",
+      "texto": "Los viajes de Gulliver también permite acercarse a una obra clásica mediante una narración de carácter satírico, aunque pertenece a la tradición literaria irlandesa. El sombrero de tres picos se integra en una colección dedicada a la literatura española y orientada a lectores que buscan conocer sus obras representativas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788434506428",
-        "isbn-9791388178894"
+        "isbn-9788416574988"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "eff41f2d0f88ac8a",
-  "origen": "gemini-web"
+  "fuente_hash": "239aaef060a7b10c",
+  "origen": "copilot-web"
 }
