@@ -1,37 +1,38 @@
 {
   "id": "isbn-9788416415250",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alumnado de Laboratorio Clínico y Biomédico tiene aquí la hematología ordenada por técnicas. Sangre periférica, médula ósea, hemograma y series roja y blanca abren el temario del manual.",
+      "texto": "El análisis de sangre y médula ósea centra este manual de formación en laboratorio clínico. Interesa al alumnado del ciclo superior de Laboratorio Clínico y Biomédico y a quienes estudian técnicas hematológicas. Reúne procedimientos relacionados con el hemograma, las alteraciones celulares y la coagulación.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Plaquetas, hemostasia primaria, coagulación e inmunohematología ocupan la segunda mitad del programa. Cierra con hemodonación y preparación de hemoderivados, tras las neoplasias hematopoyéticas y la eritropatología.",
+      "modulo": "contenido_y_uso",
+      "texto": "El temario comienza con la formación de las células sanguíneas y su identificación morfológica. Continúa con los recuentos celulares, las enfermedades de las series roja y blanca, las plaquetas y las pruebas de coagulación. También incluye inmunohematología, compatibilidad sanguínea, donación y preparación de derivados.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Análisis Bioquímico cubre las técnicas del laboratorio de bioquímica clínica para el mismo ciclo. Técnicas de análisis hematológico se limita a la sangre: células, coagulación, compatibilidad y hemoderivados.",
+      "texto": "Atlas de Hematología Clínica se centra en reconocer células mediante imágenes microscópicas. Técnicas de análisis hematológico amplía ese trabajo hacia el hemograma, las alteraciones de las células sanguíneas, la hemostasia y la compatibilidad transfusional. Ambos sirven para estudiar procedimientos de laboratorio hematológico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416415236"
+        "isbn-9788411060622"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "02664f5eaa610429",
-  "origen": "meta-web"
+  "fuente_hash": "ba0e121a81c01ce4",
+  "origen": "copilot-web"
 }

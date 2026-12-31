@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y niñas de 7 a 9 años que leen clásicos ilustrados por capítulos. Heidi, huérfana, vive con su abuelo en los Alpes y luego altera la vida ordenada de la familia Sesemann en Fráncfort.",
+      "texto": "Heidi está recomendada para lectores de 7 a 9 años y cuenta la vida de una niña huérfana entre los Alpes y Fráncfort. La historia permite conocer su convivencia con un abuelo de carácter reservado y su posterior estancia con la familia Sesemann. Los cambios de hogar y el contraste entre la montaña y la ciudad sostienen la narración.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -12,29 +12,33 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La franja indicada es de 7 a 9 años, con 176 páginas e ilustraciones de Zuriñe Aguirre. Ese tamaño reparte la historia entre la montaña suiza y la casa de Fráncfort sin convertirla en álbum breve.",
+      "texto": "La historia de Heidi se presenta en una edición ilustrada recomendada de 7 a 9 años. Sus 176 páginas permiten seguir una narración más extensa que un cuento breve, acompañada por ilustraciones de Zuriñe Aguirre. La traducción corresponde a Th. Scheppelmann y mantiene el recorrido entre los Alpes y Fráncfort.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
         "otros_papeles",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ana de Álamos Ventosos sigue a Ana Shirley ya graduada, dirigiendo el Instituto Summerside. Heidi es más pequeña, huérfana, y su contraste principal es entre los Alpes con su abuelo y Fráncfort.",
+      "texto": "Heidi: Grandes Historias comparte la protagonista y su convivencia con el abuelo en las montañas suizas. La edición de Johanna Spyri publicada por Alma desarrolla también su estancia en Fráncfort, con traducción de Th. Scheppelmann e ilustraciones de Zuriñe Aguirre.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion",
+        "otros_papeles",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788418933486"
+        "isbn-9788408149255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ed64df875cad7e32",
-  "origen": "meta-web"
+  "fuente_hash": "f4a647d1afcdfd1b",
+  "origen": "copilot-web"
 }

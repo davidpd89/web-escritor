@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788415866176",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, para quien sigue el tomo 17, con Naruto de viaje de entrenamiento junto a Jiraiya. Kisame Hoshigai e Itachi Uchiha, hermano de Sasuke, llaman a su puerta para llevárselo.",
+      "texto": "El volumen 17 de Naruto continúa una serie de manga recomendada desde los 9 años. Interesa a quienes siguen el entrenamiento del protagonista y sus enfrentamientos con otros ninjas. La aparición de Itachi Uchiha, hermano de Sasuke, introduce un conflicto relacionado con el intento de capturar a Naruto.",
+      "evidencias": [
+        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El enfrentamiento entre ninjas y el intento de llevarse a Naruto sitúan este volumen desde los 9 años. La historia incluye amenazas, rivalidades familiares y situaciones de peligro. La presencia de Itachi Uchiha y Kisame Hoshigai añade tensión a un episodio que continúa conflictos establecidos en entregas anteriores.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, sus 184 páginas se sostienen en la aparición de Sasuke justo cuando intentan capturar a Naruto. La traducción sigue siendo de Daruma Serveis Lingüistics S.L.",
+      "modulo": "encaje_documentado",
+      "texto": "El viaje de entrenamiento de Naruto con Jiraiya se interrumpe cuando aparecen Kisame Hoshigai e Itachi Uchiha. Ambos intentan llevárselo, pero la llegada de Sasuke complica la situación. El conflicto combina el peligro inmediato para Naruto con la relación entre los hermanos Uchiha.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 26/72 (Manga Shonen) lleva a Sasuke a plantearse matar a su mejor amigo por poder. Naruto nº 13/72 (Manga Shonen) retrocede a su combate de examen contra Gaara en el estadio.",
+      "texto": "Naruto nº 20 continúa las aventuras del protagonista y presenta el regreso de Tsunade como quinta Hokage. Naruto nº 17 desarrolla un conflicto anterior, centrado en la aparición de Itachi Uchiha y el intento de capturar a Naruto. Ambos pertenecen a una narración continuada que se lee por orden de volumen.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788415866138",
-        "isbn-9788415866268"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "345b813aabad0dfd",
-  "origen": "meta-web"
+  "fuente_hash": "9a82859598e299bb",
+  "origen": "copilot-web"
 }

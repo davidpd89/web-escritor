@@ -1,28 +1,35 @@
 {
   "id": "isbn-9788469836071",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los niños de 11 a 13 años que quieran un clásico de aventuras adaptado viajarán con Gulliver a Liliput y Brobdingnag. También verán Laputa voladora y el país donde los caballos dominan a los hombres.",
+      "texto": "Los viajes de Gulliver están adaptados para lectores de 11 a 13 años. Interesan a quienes disfrutan de aventuras en territorios imaginarios y situaciones absurdas. Los encuentros con habitantes diminutos, gigantes y sociedades gobernadas por reglas extrañas permiten introducir una crítica de las costumbres humanas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las aventuras de Gulliver están recomendadas de 11 a 13 años y combinan humor con una crítica de la conducta humana. El protagonista sufre cautiverio en Liliput y encuentra sociedades que cuestionan la inteligencia y la autoridad de las personas. La sátira puede requerir cierta madurez para comprender su sentido político.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "176 páginas adaptadas por Lourdes Íñiguez Barrena e ilustradas por Dani Padrón encajan entre los 11 y los 13 años. La sátira sobre la sociedad inglesa del siglo XVIII queda tras los gigantes y diminutos.",
+      "modulo": "encaje_documentado",
+      "texto": "Los viajes de Gulliver utilizan sociedades imaginarias para cuestionar las costumbres y el comportamiento humano. En Liliput, los habitantes diminutos capturan al protagonista; en Brobdingnag encuentra gigantes y en Laputa conoce a científicos de conducta extravagante. Jonathan Swift convierte estas experiencias en una crítica de la sociedad inglesa del siglo XVIII y de las contradicciones de la Ilustración.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "otros_papeles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viajes de Gulliver se presenta como novela hilarante y sátira de la sociedad de su siglo. Los viajes de Gulliver adapta esa sátira para jóvenes, con ilustraciones de Dani Padrón.",
+      "texto": "Viajes de Gulliver también combina aventuras en territorios imaginarios con una sátira de las costumbres humanas. Los viajes de Gulliver de Anaya conserva los episodios de Liliput, Brobdingnag y Laputa, y presenta una versión de Lourdes Íñiguez Barrena acompañada por ilustraciones de Dani Padrón. Su lectura permite seguir las peripecias del protagonista y reconocer la crítica social que contienen.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -36,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "69cc7403f01c9c78",
-  "origen": "meta-web"
+  "fuente_hash": "b6cf0556cd62e79a",
+  "origen": "copilot-web"
 }
