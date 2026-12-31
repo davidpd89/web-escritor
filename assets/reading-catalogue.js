@@ -1367,7 +1367,7 @@ const readingOffers = (() => {
       const empty = root.querySelector('[data-catalogue-empty]'); if (empty) empty.hidden = true;
       root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = true;
       root.dataset.cataloguePreview = v.q; setBusy('indice', false);
-      mark(); Promise.all(page.map(x => x.done)).then(mark);
+      mark(); void Promise.all(page.map(x => x.done)).then(mark);
     } catch { /* sin fichero para ese comienzo, o de otra versión: se espera a la búsqueda completa */ }
   };
   const tapPager = base => { root.querySelector('[data-catalogue-pagination]')?.remove(); if (staticNav) staticNav.hidden = !base; renderPrePager(); };
@@ -1377,7 +1377,7 @@ const readingOffers = (() => {
     const pure = tapKey(v) === tapBase && v.grande.length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
     const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = gridBox();
     tapPage = 1;
-    if (!grid || !pure || (slug && !file?.data)) { tapWait(); previewSearch(v); return false; }
+    if (!grid || !pure || (slug && !file?.data)) { tapWait(); void previewSearch(v); return false; }
     searchJob++; delete root.dataset.cataloguePreview;
     const at = name => root.querySelector('[data-catalogue-' + name + ']'), texts = ['count', 'refine-count', 'apply'];
     if (!tapSaved) { if (!slug) return false; tapSaved = {els: [...grid.children], texts: texts.map(name => at(name)?.textContent)}; }
@@ -2007,7 +2007,7 @@ const readingOffers = (() => {
     if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
       const push = pushNext;
-      sayWaiting(wait); root.dataset.facetsPending = 'true'; previewSearch(v);
+      sayWaiting(wait); root.dataset.facetsPending = 'true'; void previewSearch(v);
       warmSearch().then(ok => { if (wait !== textWait) return; if (ok === false) { if (!syncing) delete root.dataset.facetsPending; return; } pushNext = push; apply(save); pushNext = false; });
       return;
     }
@@ -2611,7 +2611,7 @@ const readingOffers = (() => {
       const run = () => {
         typing = 0;
         // Primera búsqueda escrita: espera al texto preparado a trozos (warmSearch) y filtra una vez con lo que haya escrito.
-        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { previewSearch(values()); if (!warmWait) {
+        if (f.dataset.filter === 'q' && f.value && !searchWarmed) { void previewSearch(values()); if (!warmWait) {
             warmWait = true; root.dataset.facetsPending = 'true';
             warmSearch().then(async ok => {
               // Los textos eran de otra versión: se espera a que la página se ponga al día y se busca entonces. Sin esto la
