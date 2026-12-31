@@ -174,9 +174,14 @@ def _sin_punto_suelto_final(texto):
     return sin if sin and sin != cuerpo else texto
 
 
+# «(Colección de Normas de Seguridad del OIEA No.)»: el número de la colección, sin su número (31/12/2026). Detrás de una
+# letra: «(3 vol.)» dice cuántos volúmenes son y se queda.
+NUMERO_COLGADO = re.compile(r'(?<=[^\W\d_]) (?:No\.|N\.?º|Núm\.|Vol\.)(?=\)(?:$|, de ))')
+
+
 def signos_sueltos(texto):
-    """Quita el subtítulo vacío y el espacio antes de «,» «;» o del punto final. Idempotente."""
-    texto = _sin_subtitulo_vacio(texto)
+    """Quita el subtítulo vacío, el «No.» sin número y el espacio antes de «,» «;» o del punto final. Idempotente."""
+    texto = NUMERO_COLGADO.sub('', _sin_subtitulo_vacio(texto).rstrip())
     texto = ESPACIO_ANTES_COMA.sub('', texto)
     return _sin_punto_suelto_final(texto).strip() or texto
 

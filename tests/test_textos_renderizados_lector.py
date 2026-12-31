@@ -105,6 +105,10 @@ class TituloConSignosSueltosTest(unittest.TestCase):
         'La gotita , la esencia: Los cambios': 'La gotita, la esencia: Los cambios',
         'Las alas invisibles .': 'Las alas invisibles',
         'Un título normal: con subtítulo.': 'Un título normal: con subtítulo.',
+        'Instalaciones Geológicas (Colección de Normas del OIEA No.)': 'Instalaciones Geológicas (Colección de Normas del OIEA)',
+        'La vuelta al mundo de un novelista (3 vol.)': 'La vuelta al mundo de un novelista (3 vol.)',
+        'Historia del NO': 'Historia del NO',
+        'Normas (Serie OIEA No. 12)': 'Normas (Serie OIEA No. 12)',
         'Una historia sin fin ......': 'Una historia sin fin ......',   # los puntos suspensivos de la fuente no se tocan
     }
 
