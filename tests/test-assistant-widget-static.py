@@ -18,7 +18,7 @@ client = (ROOT / "assets/assistant.js").read_text(encoding="utf-8")
 knowledge = (ROOT / "assets/assistant-local-knowledge.mjs").read_text(encoding="utf-8")
 shell = (ROOT / "assets/v1-shell.js").read_text(encoding="utf-8")
 
-need("import('/assets/assistant-widget.js?v=2')" in shell, "V1 shell must lazy-load the assistant widget")
+need("import('/assets/assistant-widget.js?v=3')" in shell, "V1 shell must lazy-load the assistant widget")
 need('/assets/assistant-widget.css' in shell, "V1 shell must load widget styles")
 need('data-assistant-menu-link' in shell and "href = '/asistente/'" in shell, "Explore must expose the assistant as a real fallback link")
 need("asistente: ['Asistente'" in shell, "Explore preview copy for assistant missing")

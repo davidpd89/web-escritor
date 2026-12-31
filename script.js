@@ -209,7 +209,9 @@ if (initialScrollHash && initialScrollHash !== "#") {
     if (scheduled) return;
     scheduled = true;
     scheduleTask(() => {
-      btn.classList.toggle("is-visible", window.scrollY > 500);
+      const visible = window.scrollY > 500;
+      btn.classList.toggle("is-visible", visible);
+      document.documentElement.toggleAttribute("data-volver-arriba", visible);
       scheduled = false;
     }, "background");
   }, { passive: true });

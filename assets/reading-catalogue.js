@@ -79,8 +79,8 @@
       }
     };
     resize(); fold(folded); mobile.addEventListener('change', resize);
-    toggle.addEventListener('click', () => { if (panel.open) close(); else { panel.showModal(); toggle.setAttribute('aria-expanded', 'true'); } });
-    layout.addEventListener('close', () => toggle.setAttribute('aria-expanded', 'false'), true);
+    toggle.addEventListener('click', () => { if (panel.open) close(); else { panel.showModal(); toggle.setAttribute('aria-expanded', 'true'); document.documentElement.setAttribute('data-filtros-abiertos', ''); } });
+    layout.addEventListener('close', () => { toggle.setAttribute('aria-expanded', 'false'); document.documentElement.removeAttribute('data-filtros-abiertos'); }, true);
     layout.addEventListener('click', e => { if (mobile.matches && e.target === panel) { const r = panel.getBoundingClientRect(); if (e.clientY < r.top) close(); } });
     // Al plegar, el botón pulsado desaparece: el foco pasa al carril («Desplegar filtros») y no se cae al body (t21).
     layout.querySelector('[data-catalogue-fold]').addEventListener('click', () => { fold(true); layout.querySelector('[data-catalogue-unfold=""]')?.focus(); });
