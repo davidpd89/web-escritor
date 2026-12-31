@@ -417,7 +417,8 @@
   // casilla de filtros acababa en <body> (la casilla no se marcaba, 20/12). Espera a 2,5 s sin tocar ni desplazar.
   let ultimoUso = 0;
   'pointerdown pointerup keydown wheel touchstart scroll'.split(' ').forEach((t) => addEventListener(t, () => { ultimoUso = Date.now(); }, { capture: true, passive: true }));
-  const enUso = () => Date.now() - ultimoUso < 2500;
+  // Tampoco mientras una lista busca o carga: tapaba los resultados que se estaban esperando (31/12).
+  const enUso = () => Date.now() - ultimoUso < 2500 || !!document.querySelector('main [aria-busy="true"], main [data-catalogue-painting]');
   let ofreciendo = false;
   async function ofrecer() {
     if (ofreciendo || !puedeOfrecer()) return;
