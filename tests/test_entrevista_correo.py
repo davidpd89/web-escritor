@@ -44,6 +44,12 @@ class SinLibro(unittest.TestCase):
         for frase in ('«»', 'la del libro', 'un libro nuevo'):
             self.assertNotIn(frase, texto)
 
+    def test_su_web_y_sus_enlaces_tampoco_hablan_de_su_libro(self):
+        dato = {**PERSONA, 'libro': '', 'sin_libro': True, 'en_la_web': {**PERSONA['en_la_web'], 'libro': correo.SITIO + '/x/'}}
+        ayudas = [a for _, campos in cuestionario.correo({**dato, 'web': 'https://example.org/'}) for *_, a in campos]
+        self.assertNotIn('la del libro', ' '.join(filter(None, ayudas)))
+        self.assertNotIn('Tu libro', visible(' '.join(correo.publicada(dato))))
+
 
 class Ficha(unittest.TestCase):
     def test_un_texto_suelto_no_se_parte_en_letras(self):
@@ -52,6 +58,7 @@ class Ficha(unittest.TestCase):
             ruta.write_text(json.dumps({**PERSONA, 'repregunta': '¿Y la llave?', 'faltan': ''}), encoding='utf-8')
             dato = correo.cargar(ruta)
         self.assertEqual((dato['repregunta'], dato['faltan']), (['¿Y la llave?'], []))
+        self.assertEqual(set(cuestionario.LISTAS), {k for k, v in correo.NUEVA.items() if isinstance(v, list)})
 
 
 class Lectura(unittest.TestCase):

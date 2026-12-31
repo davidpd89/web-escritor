@@ -187,10 +187,7 @@ def cargar(ruta: Path) -> dict:
     ruta = ruta.resolve()
     if any((padre / '.git').exists() for padre in ruta.parents):
         raise CorreoError(f'{ruta} está dentro de un repositorio. Los datos de una persona van fuera, en {CARPETA}')
-    dato = {**NUEVA, **json.loads(ruta.read_text(encoding='utf-8-sig'))}
-    for clave, vacio in NUEVA.items():  # un texto suelto donde va una lista saldría letra a letra
-        if isinstance(vacio, list) and isinstance(dato[clave], str):
-            dato[clave] = [dato[clave]] if dato[clave].strip() else []
+    dato = {**NUEVA, **cuestionario.persona(ruta)}
     faltan = [k for k in ('slug', 'nombre', *(() if dato['sin_libro'] else ('libro',))) if not dato[k].strip()]
     if faltan:
         raise CorreoError('Falta en persona.json: ' + ', '.join(faltan))
@@ -361,13 +358,13 @@ def segundo(dato, texto):
         bloques.append(('La ficha de tu libro', [p(f'{extra}'), lista(*datos, 'Lo que quieras enseñar: primer capítulo, el enlace a un booktrailer, mapa, canciones, premios.'), p(f'Así queda una completa: {_modelo("libro")}.')]))
     tiene, url = cuestionario.web(r, dato['web'])
     if tiene == 'si':
-        bloques.append(('Tu web', [p(f'¿En qué página de {"[tu web](" + url + ")" if url else "tu web"} pondrías la entrevista? Van bien la de prensa, la de «Sobre mí» o la del libro. Cuando se publique te mando el enlace listo para pegar.'),
+        bloques.append(('Tu web', [p(f'¿En qué página de {"[tu web](" + url + ")" if url else "tu web"} pondrías la entrevista? Van bien la de prensa, la de «Sobre mí» o la {"de tus trabajos" if dato["sin_libro"] else "del libro"}. Cuando se publique te mando el enlace listo para pegar.'),
                                    p(f'{_a_guia("con-web", "Aquí explico el resto")}, con unos datos que ayudan al buscador a saber qué perfiles son tuyos.')]))
     elif tiene == 'quiere':
         bloques.append(('Tu futura web', [p('Si mañana la tuvieras, ¿qué te gustaría que encontrara quien llega por primera vez a conocerte? Cuéntamelo y te digo por dónde empezaría yo.'),
                                           p(f'Mientras, tu entrevista y tu ficha pueden hacer de página tuya. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
     elif tiene == 'no':
-        bloques.append(('Sin web también te encuentran', [p(f'Tu entrevista y tu ficha tendrán una dirección fija que puedes poner en tus perfiles o al final del libro. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
+        bloques.append(('Sin web también te encuentran', [p(f'Tu entrevista y tu ficha tendrán una dirección fija que puedes poner en tus perfiles{"" if dato["sin_libro"] else " o al final del libro"}. {_a_guia("sin-web", "Aquí tienes otros sitios gratuitos donde estar")}.')]))
     elegidas = cuestionario.colaboraciones(r)
     bloques += [(ENCARGOS[c][0], [p(ENCARGOS[c][1])]) for c in elegidas]
     if len(elegidas) > 1:
@@ -387,7 +384,7 @@ def segundo(dato, texto):
 def publicada(dato):
     url, nombre, libro, ya = f'{SITIO}{BASE}{dato["slug"]}/', dato['nombre'], dato['libro'], dato['en_la_web']
     de, sobre = ('mi trabajo', '') if dato['sin_libro'] else (f'«{libro}»', f' sobre «{libro}»')
-    fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
+    fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Un libro en el que has trabajado' if dato['sin_libro'] else 'Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
     piezas = [p(f'Hola, {_pila(dato)}:'), p('Tu entrevista ya está publicada. Léela con calma y, si quieres cambiar algo, dímelo.'), boton('Leer mi entrevista', url)]
     if fichas_ya:
         piezas += [p('También puedes ver:'), fichas(fichas_ya)]

@@ -109,10 +109,18 @@ COLABORA = {
     'conjunta': (r'sorteo|conjunta', 'Sorteo o lectura conjunta', 'Ponemos fecha, tú los ejemplares y yo la página y la difusión.'),
 }
 
+LISTAS = ('propias', 'enlaces', 'a_elegir', 'repregunta', 'faltan', 'contesto')  # campos de persona.json que son listas
+
 
 def _llave(texto):
     plano = unicodedata.normalize('NFKD', texto).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'[^a-z0-9]+', ' ', plano).strip()
+
+
+def persona(ruta):
+    """persona.json. Un texto suelto donde va una lista se toma como un solo elemento; si no, se partiría letra a letra."""
+    dato = json.loads(ruta.read_text(encoding='utf-8-sig'))
+    return {k: ([v] if v.strip() else []) if k in LISTAS and isinstance(v, str) else v for k, v in dato.items()}
 
 
 def correo(dato, partes=NECESARIO + OPCIONAL):
@@ -122,7 +130,7 @@ def correo(dato, partes=NECESARIO + OPCIONAL):
     if sin_libro:
         por_clave.update({c['clave']: c for c in SIN_LIBRO})
     if dato.get('web'):
-        por_clave['web'] = CON_WEB
+        por_clave['web'] = {**CON_WEB, 'ayuda': 'A la portada, a la de tus trabajos o a la que prefieras.'} if sin_libro else CON_WEB
     if dato.get('enlaces'):
         por_clave['redes'] = CON_ENLACES
     especiales = {PROPIAS: [campo((PROPIAS, i), p) for i, p in enumerate(dato.get('propias', ()))],
