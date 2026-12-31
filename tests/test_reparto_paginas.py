@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 spec = importlib.util.spec_from_file_location('build_reading_catalogue_reparto', ROOT / 'scripts/build-reading-catalogue.py')
 builder = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = builder  # los procesos hijos buscan la función por el nombre del módulo
 spec.loader.exec_module(builder)
 solo_linux = pytest.mark.skipif(not sys.platform.startswith('linux'), reason='el reparto usa fork, solo en Linux')
 
@@ -51,3 +52,9 @@ def test_un_error_de_datos_llega_con_su_motivo():
 
     with pytest.raises(builder.ValidationError, match='Libro roto'):
         list(builder.pinta_repartido(range(500), pinta, procesos=2))
+
+
+def test_sin_registrar_se_pinta_en_serie(monkeypatch):
+    monkeypatch.setattr(builder.sys, 'platform', 'linux')
+    monkeypatch.delitem(sys.modules, spec.name)
+    assert builder.procesos_para_pintar(builder.REPARTO_MINIMO) == 1

@@ -10171,6 +10171,8 @@ def procesos_para_pintar(paginas):
     solo los que quepan en la que queda. 1 = en serie (Windows, máquina justa o pocas páginas)."""
     if paginas < REPARTO_MINIMO or not sys.platform.startswith('linux'):
         return 1
+    if not hasattr(sys.modules.get(__name__), '_pinta_tarea'):  # cargado sin registrar: el hijo no la encontraría
+        return 1
     try:
         propia = int(re.search(r'VmRSS:\s+(\d+)', Path('/proc/self/status').read_text()).group(1))
         libre = int(re.search(r'MemAvailable:\s+(\d+)', Path('/proc/meminfo').read_text()).group(1))
