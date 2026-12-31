@@ -1,30 +1,37 @@
 {
   "id": "isbn-9788499982328",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien busca argumentos sobre vacunación infantil encuentra al pediatra Carlos González desmontando con ironía a sus detractores. La viruela ya ha sido vencida, pero sarampión, difteria y tosferina todavía acechan.",
+      "texto": "A padres con dudas sobre las vacunas les responde el pediatra Carlos González con su habitual ironía. Desmonta los argumentos contrarios y anima a seguir protegiendo la salud de sus hijos frente a las enfermedades.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La viruela vencida ya no exige vacunación, pero el sarampión, la difteria y la tosferina reaparecen en brotes. El enfoque histórico recuerda el tributo en vidas y atribuye esos brotes a la propaganda antivacunas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En defensa de las vacunas: Protege la salud de tu hijo es el manual de referencia posterior sobre enfermedades y epidemias actuales. Dieta y cáncer reflexiona sobre alimentación, con colaboración de Carlos González, sin protocolos de vacunación.",
+      "texto": "Bésame mucho defiende criar a los hijos con cariño y respeto, en la crianza general frente a esta defensa concreta de las vacunas. El mundo no es como crees desmonta falsas creencias amplias, sin centrarse en la salud infantil ni en las epidemias.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467076882",
-        "isbn-9788427044999"
+        "isbn-9788499986739",
+        "isbn-9788408265054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9711b7368d6b6b26",
+  "fuente_hash": "e313f908044746ac",
   "origen": "meta-web"
 }

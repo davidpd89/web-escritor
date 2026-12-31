@@ -1,31 +1,37 @@
 {
   "id": "isbn-9788419437402",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a seguidores de las MMA y de crónicas deportivas: John Kavanagh repasa su gimnasio y el ascenso de Conor McGregor. Prioriza la perspectiva de esquina sobre el espectáculo.",
+      "texto": "Vencer o aprender interesa a seguidores de las MMA que quieran conocer la trayectoria de John Kavanagh como entrenador. Su autobiografía relaciona el crecimiento de este deporte en Irlanda con la formación de Conor McGregor. La disciplina y el trabajo cotidiano ocupan un lugar central.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La evolución de las MMA en Irlanda se cuenta a través de la experiencia profesional de John Kavanagh. El entrenador recuerda la llegada de Conor McGregor a su gimnasio y su desarrollo como luchador. La narración relaciona la preparación deportiva con la perseverancia y las decisiones personales.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El manual de supervivencia del sas, no es un repertorio de técnicas ni protocolos aplicables, sino un relato biográfico. Frente a Baloncesto para educar, deja a un lado la pedagogía escolar para centrarse en la competición en el octágono.",
+      "texto": "Faustino Oro. Descubriendo a un prodigio también muestra la formación de un deportista desde la perspectiva de su primer entrenador, aunque se centra en el ajedrez. El baloncesto y la vida comparte el componente autobiográfico, pero reconstruye una trayectoria vinculada al baloncesto.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788499106182",
-        "isbn-9788416994731"
+        "isbn-9788415448792",
+        "isbn-9791399289244"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b10f3ff9cb374d42",
-  "origen": "gemini-web"
+  "fuente_hash": "9bbcf739b7bcf9a8",
+  "origen": "copilot-web"
 }

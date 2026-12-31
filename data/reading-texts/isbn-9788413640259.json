@@ -1,31 +1,39 @@
 {
   "id": "isbn-9788413640259",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juristas y alumnos de teoría constitucional hallan aquí un homenaje coral a Luigi Ferrajoli. El volumen reúne aportaciones en torno a su trayectoria como pensador, práctico del derecho y ciudadano cosmopolita.",
+      "texto": "Juristas y filósofos del derecho encontrarán aquí un homenaje coral a Luigi Ferrajoli. El volumen reúne trabajos dedicados a más de medio siglo de reflexión sobre el estado constitucional y los derechos de todos.",
       "evidencias": [
-        "genero_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El estado constitucional y la defensa de los derechos se abordan desde tres facetas de Ferrajoli: el estudioso audaz, el jurista práctico y el ciudadano cosmopolita. Sus 192 páginas evitan la glosa aislada para situar su legado en la teoría jurídica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Conecta con Declaración Universal de Derechos Humanos como punto de referencia normativo, aunque aquí predomina el debate doctrinal. Frente a Abordaje de la Ia en los Procesos Penales, el eje recae en la arquitectura garantista del Estado.",
+      "texto": "Declaración Universal de Derechos Humanos comparte el horizonte garantista de este homenaje, aunque como texto fundacional de 1948 frente a una compilación académica. Curso de Argumentación Jurídica profundiza en la técnica de persuasión racional, mientras aquí pesa más el retrato intelectual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399026368"
+        "isbn-9791399026368",
+        "isbn-9788498794366"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a898aa90502bfe54",
+  "fuente_hash": "ea9bcbcb94d68e55",
   "origen": "gemini-web"
 }

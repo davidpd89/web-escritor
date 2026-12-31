@@ -1,36 +1,38 @@
 {
   "id": "isbn-9788441532106",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Robert C. Martin enseña a limpiar el código a los desarrolladores, a los ingenieros y a los jefes de equipo de software. Junto a sus colegas de Object Mentor, presenta sus técnicas ágiles para crearlo de la forma correcta y mejorar como programador.",
+      "texto": "Los desarrolladores y los ingenieros de software que buscan mejorar su código tienen aquí las técnicas de Robert C. Martin. También les sirve a los directores de proyectos, a los jefes de equipo y a los analistas de sistemas que se preocupan por los fallos y por la pérdida de productividad.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La primera parte describe principios, patrones y prácticas y la segunda incluye casos de estudio de complejidad creciente. La tercera reúne una lista de heurística y síntomas de código erróneo, los smells.",
+      "modulo": "contenido_y_uso",
+      "texto": "Principios, patrones y prácticas ocupan la primera parte, seguida de casos de estudio de complejidad creciente. Cada caso funciona como ejercicio de limpieza y transformación, y el cierre reúne heurísticas y síntomas de código erróneo para revisar el trabajo propio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Reglamento electrotécnico para baja tensión: Rebt y sus instrucciones técnicas complementarias actualiza una norma técnica en febrero de 2023. Código Limpio: Manual de estilo para el desarrollo ágil de software (PROGRAMACIÓN) limpia código con problemas caso a caso.",
+      "texto": "El limpiador de código continúa la línea de Robert C. Martin desde la conducta profesional del programador, mientras Código Limpio se centra en escribir y limpiar código. La artesanía del código limpio pone el acento en disciplinas, estándares y ética, frente a los casos prácticos de este manual.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788495357687"
+        "isbn-9788441540842",
+        "isbn-9788441544994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "eef8bf0f166465d9",
+  "fuente_hash": "9f3bb2c2e7d45251",
   "origen": "meta-web"
 }

@@ -1,30 +1,30 @@
 {
   "id": "isbn-9788416922918",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para especialistas que buscan una pieza temprana de Calderón sin lagunas textuales. Paula Casariego Castiñeira edita en Iberoamericana Editorial Vervuert un título ausente de estudios conjuntos modernos.",
+      "texto": "Nadie fíe su secreto interesa a estudiosos del teatro de Calderón que necesitan una edición crítica de una obra temprana. Paula Casariego Castiñeira prepara el texto a partir de su tradición editorial, documentada desde mediados del siglo XVII. El volumen permite estudiar una comedia que carecía de un análisis textual conjunto.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "otros_papeles",
-        "editorial",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La edición reconstruye el trayecto desde la suelta de hacia 1650 y la recopilación de 1652 hasta la intervención de 1691. El enfoque combina revisión de colecciones previas con análisis literario de conjunto.",
+      "modulo": "encaje_documentado",
+      "texto": "La transmisión de Nadie fíe su secreto constituye el principal interés de esta edición académica. El texto apareció impreso hacia 1650, volvió a publicarse en 1652 y fue incorporado por Vera Tassis a una recopilación de 1691. La edición crítica moderna facilita el examen de esa trayectoria textual.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las manos blancas no ofenden, ofrece una aproximación más centrada en rescatar una pieza relegada que en un disfraz célebre. Con El Pintor de su Deshonra comparte el rigor anotado, pero cambia el peso de la recepción.",
+      "texto": "El Pintor de su Deshonra comparte el tratamiento académico mediante edición anotada y estudio textual. Las manos blancas no ofenden permite acercarse a otra comedia de Calderón, centrada en disfraces y enredos amorosos, mientras Nadie fíe su secreto destaca aquí por la recuperación crítica de su transmisión editorial.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788491921479",
@@ -35,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "45df842028c67889",
-  "origen": "gemini-web"
+  "fuente_hash": "18242bd9d52cd482",
+  "origen": "copilot-web"
 }

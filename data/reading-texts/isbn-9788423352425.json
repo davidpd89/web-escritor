@@ -1,23 +1,31 @@
 {
   "id": "isbn-9788423352425",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores que quieran juzgar por sí mismos el debate de los transgénicos en España. J. M. Mulet pregunta por los beneficios de la manipulación genética de los alimentos y por la opinión de los científicos frente a las campañas ecologistas.",
+      "texto": "Quienes desean contrastar consignas ecologistas con argumentos de laboratorio tienen aquí una defensa abierta de los transgénicos. J. M. Mulet repasa qué dicen los científicos sobre la modificación genética en la mesa.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Aborda la biotecnología alimentaria como un debate polarizado por tabúes y campañas públicas. Su enfoque examina beneficios, riesgos atribuidos y presiones cruzadas para que el lector forme criterio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Ecologismo real traslada la mirada científica al coche eléctrico, a la dieta y al recibo de la luz. Transgénicos sin miedo se concentra en la alimentación y en sus tabúes, mientras que Medicina sin engaños desmonta las flores de Bach y la homeopatía.",
+      "texto": "Hace pareja con Ecologismo real en el tono polémico y divulgativo de J. M. Mulet frente a los lugares comunes verdes. Cambia el blanco: aquel libro discute la gestión ambiental en bloque, y este acota los cultivos modificados.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788423350841",
         "isbn-9788423361441"
       ]
     }
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6a8a4f1937436ebb",
-  "origen": "meta-web"
+  "fuente_hash": "8e3e00b12c3e2db7",
+  "origen": "gemini-web"
 }

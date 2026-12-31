@@ -1,42 +1,46 @@
 {
   "id": "isbn-9788482167787",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, encaja con los aficionados a la montaña que buscan relatos de cordada y grandes paredes. Eneko Pou Azkarraga e Iker Pou Azkarraga repasan su giro vital desde el año 2000.",
+      "texto": "Desde los 16 años, a quien sigue la escalada le cuentan Eneko Pou Azkarraga e Iker Pou Azkarraga su vida encordados. Su decisión del año 2000 convirtió la montaña en su modo de vida y en sus viajes por el mundo.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Abre con un prólogo de los propios hermanos donde definen su recorrido como aventura continua y reúne sus recuerdos de Acción Directa o 7 paredes 7 continentes. Sua Edizioak la publica en tapa blanda con 272 páginas.",
+      "texto": "Sua Edizioak reúne en 272 páginas el relato de los dos hermanos, con su prólogo sobre la aventura continua. La repetición de Acción Directa por Iker y el proyecto de cinco años ordenan buena parte de su memoria compartida.",
       "evidencias": [
         "sinopsis_editorial",
         "editorial",
-        "edicion",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "Los Pirineos, los Picos de Europa con el Picu Urriellu y Mallorca como cuna del psicoblock marcan sus amores de montaña. El enfoque es autobiográfico y viajero: las paredes escaladas se cuentan junto a las personas extraordinarias conocidas.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a 100 motivos para que te guste el rugby, cambia la gradación de anécdotas colectivas por el diario de dos hermanos en roca. Con Murales de d10s comparte el culto a la épica deportiva, pero ancla la memoria en el Picu Urriellu y Mallorca.",
+      "texto": "Nanga sigue la fascinación de Simone Moro por el Nanga Parbat desde sus lecturas de niño, centrada en una sola montaña. Mi motor interior parte del accidente de Carlos Tatay en las motos, mientras que aquí dos hermanos repasan su vida de escalada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789878943848",
-        "isbn-9788418735837"
+        "isbn-9788466685115"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "10e13513ff5a7394",
-  "origen": "gemini-web"
+  "fuente_hash": "3cc65fa173852e65",
+  "origen": "meta-web"
 }

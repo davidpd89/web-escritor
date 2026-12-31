@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788468472720",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La espada que atraviesa a Barbablanca marca este tomo para lectores desde los 9 años. Mientras tanto, Luffy corre hacia el lugar donde aguarda Ace, aunque los mandos más fuertes de la Marina le cierran el paso.",
+      "texto": "A partir de 9 años, a quien sigue One Piece le llega Barbablanca atravesado por una espada. Luffy se da prisa para llegar hasta el cadalso de Ace, pero los pesos pesados de la Marina le impiden el paso.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El camino al cadalso de Ace ocupa 208 páginas de manga shonen desde los 9 años. La herida de Barbablanca y el bloqueo de la Marina sostienen un tramo de guerra dentro de la búsqueda del tesoro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación parte de los 9 años, en la franja de 9 a 12 años del manga shonen. La espada que atraviesa a Barbablanca y la ejecución que espera a Ace hacen este tomo especialmente duro.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "genero_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La herida inesperada de Barbablanca abre la pregunta por sus consecuencias en plena batalla. Al mismo tiempo, Luffy corre hacia Ace y choca con la Marina, en una carrera contra el cadalso.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 053 hace desaparecer a los compañeros de Luffy uno a uno a manos de Kuma. Aquí Luffy corre hacia el cadalso de Ace mientras Barbablanca cae atravesado por una espada.",
+      "texto": "One Piece nº 088 mantiene la búsqueda pirata del gran tesoro en un momento posterior de la serie. One Piece Party nº 04/07 parodia oficialmente el manga de Eiichiro Oda, frente a la gravedad de Barbablanca herido y de Ace camino del cadalso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468472041"
+        "isbn-9788491532088",
+        "isbn-9788491747147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1676b109a4400233",
+  "fuente_hash": "0dedda5d63e28f4b",
   "origen": "meta-web"
 }

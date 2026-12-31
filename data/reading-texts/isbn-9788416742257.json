@@ -1,50 +1,46 @@
 {
   "id": "isbn-9788416742257",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las Coplas de Jorge Manrique interesan a lectores de poesía medieval y a estudiantes de la tradición literaria española. El poema dedicado a su padre ha influido en autores posteriores, entre ellos Antonio Machado. El prólogo de Luis Alberto de Cuenca examina esa continuidad y explica la posición de Manrique dentro de la historia poética.",
+      "texto": "A lectores de poesía clásica les llega Jorge Manrique con el prólogo de Luis Alberto de Cuenca. Sus 96 páginas recogen el poema que él declara su favorito de nuestras letras, más de medio milenio después.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Luis Alberto de Cuenca firma un prólogo centrado en la influencia de Jorge Manrique sobre la poesía posterior. El volumen incorpora ilustraciones de Miguel Macho Villameriel y cuenta con la participación editorial de Vicenç Beltran Pepió. Estos materiales acompañan la lectura del poema y permiten situarlo dentro de su tradición literaria.",
+      "modulo": "encaje_documentado",
+      "texto": "La muerte del padre se lee aquí a través de su legado en Antonio Machado y en los poetas de los últimos doscientos años. Esa recepción convierte la lectura en un encuentro con el poema y con su memoria lírica posterior.",
       "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La muerte del padre proporciona el centro elegíaco de las Coplas y permite reflexionar sobre la memoria y la pérdida. El prólogo de Luis Alberto de Cuenca amplía esa lectura hacia la permanencia del poema en la literatura española. La referencia a Antonio Machado muestra cómo su influencia alcanzó a escritores de épocas posteriores.",
-      "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Ediciones Calamo lo presenta en tapa dura, con la redacción de Vicenç Beltran Pepió y las ilustraciones de Miguel Macho Villameriel. El prólogo de Luis Alberto de Cuenca sitúa a Jorge Manrique en el altar poético de Antonio Machado.",
+      "evidencias": [
+        "otros_papeles",
+        "sinopsis_editorial",
+        "edicion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Soledades, galerías y otros poemas permite continuar hacia Antonio Machado, uno de los autores que reconocieron la influencia de Jorge Manrique. De la naturaleza de las cosas también pertenece a una tradición poética antigua, aunque desarrolla una reflexión filosófica. Las Coplas concentran su expresión en la pérdida familiar y la memoria.",
+      "texto": "Campos de Castilla nace de la estancia de Antonio Machado en Soria y de su contacto con la tierra castellana. A los astros y a la luna reúne la poesía de Marcos-Ricardo Barnatán desde su llegada a España en los años sesenta, frente a este poema medieval.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467058932",
-        "isbn-9788437604138"
+        "isbn-9788437608662"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8655b2e3c9732987",
-  "origen": "copilot-web"
+  "fuente_hash": "2d0814de4c9753ed",
+  "origen": "meta-web"
 }

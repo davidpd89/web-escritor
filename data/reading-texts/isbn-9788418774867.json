@@ -1,30 +1,40 @@
 {
   "id": "isbn-9788418774867",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo libro de Narnia interesa a quien entra por primera vez en su tierra mágica. C. S. Lewis hace que cuatro hermanos atraviesen un armario y sufran la tiranía de la Bruja Blanca.",
+      "texto": "Segundo de Las Crónicas de Narnia, de siete, lleva a cuatro hermanos por un armario hasta la Bruja Blanca. Desde los 12 años, quien empiece la saga debe saber que antes va El sobrino del mago en esta numeración.",
       "evidencias": [
         "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Narnia vive un invierno eterno y solo el regreso de Aslan puede acabar con la tiranía y traer la primavera. El sacrificio necesario pone el conflicto entre la crueldad de la bruja y la restauración de la paz.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En El caballo y el muchacho, unos fugitivos huyen juntos hacia el norte. En El león, la bruja y el armario, el viaje empieza en un armario y el sacrificio debe poner fin al invierno eterno.",
+      "texto": "El sobrino del mago envía a dos amigos a otro mundo con un anillo y libera a una hechicera, como origen previo a este armario. El príncipe Caspian presenta a un falso rey en Narnia, ya con la tierra conocida y otro usurpador.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419802415"
+        "isbn-9788410647329",
+        "isbn-9788419802422",
+        "isbn-9788418774942"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aa1f24267e3f456c",
+  "fuente_hash": "0ee7aa236ed7d013",
   "origen": "meta-web"
 }

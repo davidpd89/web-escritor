@@ -1,37 +1,46 @@
 {
   "id": "isbn-9788497407731",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes que se acercan al teatro cómico leen la parodia en verso que Pedro Muñoz Seca escribió en 1918. Don Mendo, trovador sin fortuna, pasa de hombre de honor a don Juan tras la traición de Magdalena.",
+      "texto": "A partir de los doce años, sirve a lectores jóvenes y aulas que quieren entender la parodia del drama histórico en verso. Pedro Muñoz Seca invierte los roles del siglo XII entre un trovador desengañado y Magdalena.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los dramas históricos neorrománticos quedan satirizados en métrica, estilo y escenografía durante el reinado de Alfonso VII. Juegos de palabras y chistes encadenados sostienen el astracán.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendada desde los doce años por su humor verbal y el apoyo de la guía de lectura. Las burlas sobre el honor y los enredos amorosos son explícitamente cómicas, sin crudeza dramática.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Propone una farsa rimada de chistes encadenados y caricatura sobre el reinado de Alfonso VII. El conflicto nace de la traición amorosa que empuja a don Mendo a convertirse en un seductor sin freno.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El alcalde de Zalamea reúne ambientación histórica y temas humanos en un drama de Calderón. Don Mendo invierte ese modelo serio: caricatura, situaciones absurdas y una heroína convertida en arpía egoísta.",
+      "texto": "Coincide con Del teatro y otros males que acechan en los corrales en el gusto por el enredo en verso y la sátira escénica. Cambia la época y el blanco: Fernando Aguado mira a los corrales áureos, y aquí se ridiculiza el melodrama decimonónico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788497407175"
+        "isbn-9788419370396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3ecef29af8f4ff7b",
-  "origen": "meta-web"
+  "fuente_hash": "b894649fd65bd656",
+  "origen": "gemini-web"
 }

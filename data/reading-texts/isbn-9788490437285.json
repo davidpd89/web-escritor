@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788490437285",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, el décimo Club de las Zapatillas Rojas interesa a quienes siguen las aventuras escolares del grupo fuera de su entorno habitual. Una beca permite a las amigas pasar dos semanas en Nueva York. Las normas estrictas del colegio, sus propias Pitiminís y un supuesto fantasma complican el intercambio.",
+      "texto": "Décimo título de El Club de las Zapatillas Rojas, pensado desde los nueve años para quienes disfrutan de enredos de pandilla en viaje. Ana Punset traslada a las protagonistas a un intercambio de dos semanas en Nueva York.",
+      "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Adecuado a partir de los nueve años por su tono desenfadado y su conflicto escolar. La presencia de un supuesto fantasma funciona como guiño de aventura sin resultar perturbadora.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El intercambio escolar en Nueva York ofrece 256 páginas de lectura recomendada desde los 9 años. La historia combina normas académicas exigentes, rivalidades entre alumnas y la sospecha de una presencia fantasmal. Al ser el décimo volumen de El Club de las Zapatillas Rojas, continúa las relaciones establecidas entre sus protagonistas.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone una comedia coral de choque cultural entre normas estrictas y complicidad grupal. El apuro surge cuando la beca deja poco margen para el ocio y aparecen rivales locales.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Club de las Zapatillas Rojas 12 también enfrenta al grupo con alumnas populares que intimidan a otras compañeras, pero sitúa el conflicto en el acoso y las redes sociales. Nueva York, Let's Go traslada la rivalidad a un colegio extranjero y añade un misterio de fantasmas. El Club de las Zapatillas Rojas 8 comparte las tensiones con las Pitiminís.",
+      "texto": "Comparte con El Club de las Zapatillas Rojas 6 - ¡El mundo es nuestro! el pulso de grupo y la energía de Ana Punset. Cambia el escenario: este volumen concentra el roce en un instituto neoyorquino con aire de misterio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788490438312",
-        "isbn-9788490436134"
+        "isbn-9788490434529"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "acc7b701a2a3f320",
-  "origen": "copilot-web"
+  "fuente_hash": "05aeacbf20d417fa",
+  "origen": "gemini-web"
 }

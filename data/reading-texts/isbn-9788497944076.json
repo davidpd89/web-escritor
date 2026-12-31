@@ -1,57 +1,54 @@
 {
   "id": "isbn-9788497944076",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 10 años, Ebenezer Scrooge interesa a quien busca un clásico navideño breve con fantasmas. Su cambio tras las visitas de Nochebuena centra una novela corta de 1843, escrita en plena época victoriana.",
+      "texto": "Desde los 10 años, Canción de navidad interesa a lectores de historias navideñas con fantasmas y enseñanzas morales. Ebenezer Scrooge recibe visitas sobrenaturales durante Nochebuena que cuestionan su egoísmo. La ambientación victoriana relaciona el cambio personal con la solidaridad.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada parte de los 10 años para seguir la visita de varios fantasmas a Scrooge en Nochebuena. Su avaricia y su egoísmo, junto con la pobreza que Dickens conocía, pueden resultar duros para lectores sensibles.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La transformación de un hombre avaro tras una noche de apariciones articula el conflicto entre su egoísmo y la simpatía por los pobres. El fondo victoriano suma nostalgia por las tradiciones navideñas y costumbres nuevas como los árboles y las tarjetas.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edimat Libros lo incluye en Clásicos selección en tapa dura, con 192 páginas para una novela corta de 1843. También consta en tapa blanda, Kindle y audiolibro, así que el formato puede pesar más que el texto al elegir.",
+      "texto": "Canción de navidad se presenta en esta colección de clásicos con encuadernación de tapa dura. El volumen contiene la historia de Ebenezer Scrooge, publicada originalmente en 1843, y mantiene el argumento de sus encuentros con fantasmas durante Nochebuena. La edición tiene 192 páginas.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "edicion",
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de los 10 años, las 192 páginas de Canción de navidad permiten abordar una narración clásica relativamente breve. Las apariciones fantasmales pueden inquietar a lectores sensibles, aunque el argumento se orienta hacia la transformación moral de Scrooge. La historia transcurre durante la Navidad.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos góticos, una colección con Mary Shelley, Edgar Allan Poe y Bram Stoker, aquí hay una sola historia de fantasmas centrada en Scrooge. El cambio está en el foco: una antología gótica frente a la transformación navideña de un avaro en Nochebuena.",
+      "texto": "Cuento de Navidad presenta la misma historia en una adaptación destinada a lectores de 10 a 12 años. Grandes Esperanzas comparte con Canción de navidad el interés de Charles Dickens por las experiencias humanas y los conflictos sociales, pero desarrolla una narración de mayor amplitud.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788414073575"
+        "isbn-9788415497516",
+        "isbn-9788419087874",
+        "isbn-9791399221107",
+        "isbn-9791370192709"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "843b4b5a6d522718",
-  "origen": "meta-web"
+  "fuente_hash": "3ef26feca64ec952",
+  "origen": "copilot-web"
 }

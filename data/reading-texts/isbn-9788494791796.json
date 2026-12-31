@@ -1,37 +1,43 @@
 {
   "id": "isbn-9788494791796",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen a Guns N' Roses tienen aquí su historia en novela gráfica, con los guiones de Jim McCarthy. Las ilustraciones de Marc Olivent captan el espíritu peligroso de Axl Rose y de su primera formación.",
+      "texto": "Guns N' Roses, la novela gráfica del rock interesa a seguidores del grupo que quieren conocer su trayectoria mediante viñetas. Jim McCarthy y Marc Olivent reconstruyen la primera formación, la figura de Axl Rose y los cambios posteriores de integrantes. El relato combina historia musical e ilustración.",
       "evidencias": [
         "sinopsis_editorial",
+        "autores",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La primera y memorable formación del grupo y sus numerosos cambios se cuentan en viñetas durante tres décadas. El peligro de Axl Rose marca el tono de una biografía dibujada, no de un ensayo sobre su música.",
+      "modulo": "esta_edicion",
+      "texto": "La historia de Guns N' Roses se presenta con guion de Jim McCarthy e ilustraciones de Marc Olivent. La traducción española corresponde a Laura Roso Batiste. El volumen reúne en 160 páginas una narración gráfica sobre Axl Rose, los primeros integrantes del grupo y su evolución.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "La traducción de Laura Roso Batiste y las ilustraciones de Marc Olivent distinguen esta edición en tapa blanda. Jim McCarthy firma los guiones incisivos sobre Axl Rose y sobre los cambios del grupo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria de Guns N' Roses se reconstruye a través de sus integrantes y las transformaciones del grupo. Jim McCarthy centra el relato en Axl Rose y en los cambios de formación, mientras Marc Olivent aporta la representación visual. La estructura gráfica convierte la historia musical en una secuencia de escenas.",
       "evidencias": [
-        "traduccion",
-        "otros_papeles",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metallica, Nothing else matters aplica la novela gráfica de Jim McCarthy a la banda de heavy metal Metallica. Este volumen dibuja a Guns N' Roses, a Axl Rose y a los cambios de su formación.",
+      "texto": "Metallica, Nothing else matters también reconstruye la trayectoria de una banda de rock mediante el lenguaje de la novela gráfica. Guns N' Roses, la novela gráfica del rock se concentra en Axl Rose y los cambios internos del grupo, mientras la obra afín aborda la historia de Metallica.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788494696176"
@@ -41,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f4073d17d795cb90",
-  "origen": "meta-web"
+  "fuente_hash": "62eb67aa43e1c18f",
+  "origen": "copilot-web"
 }

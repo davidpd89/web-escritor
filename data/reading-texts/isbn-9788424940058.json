@@ -1,40 +1,43 @@
 {
   "id": "isbn-9788424940058",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Estudiantes de humanidades y curiosos de la Antigüedad hallarán aquí un repertorio exhaustivo de dioses y héroes. Robert Graves ordena fuentes clásicas con prosa ágil a lo largo de 832 páginas.",
+      "texto": "Los mitos griegos sirve a lectores que buscan una recopilación extensa de relatos sobre los dioses y héroes de la Antigüedad griega. Robert Graves organiza numerosas tradiciones mitológicas con un enfoque enciclopédico. Sus 832 páginas permiten consultar personajes y episodios dentro de una misma obra.",
       "evidencias": [
-        "autores",
+        "titulo",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Combina el rigor de un catálogo enciclopédico con el pulso narrativo del relato histórico. Cada entrada facilita localizar variantes y parentescos sin perder el hilo de la tradición.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La mitología de la Antigüedad griega se presenta mediante una recopilación organizada de relatos sobre dioses y héroes. Robert Graves reúne una amplia variedad de tradiciones y combina la exposición sistemática con recursos narrativos. El enfoque permite relacionar distintos personajes y episodios del imaginario mitológico.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las historias más bellas de la mitología griega, que adapta los episodios como cuentos ilustrados, este volumen prioriza el cruce sistemático de fuentes. Con Un paraíso de escombros comparte la vigencia de los nombres clásicos, pero abandona la meditación ensayística por el repertorio.",
+      "texto": "Mitología griega y romana comparte con Los mitos griegos la recopilación de tradiciones clásicas, pero incorpora también relatos romanos. Enciclopedia de Mitología reúne información sobre dioses, héroes y leyendas desde una perspectiva más amplia, mientras Robert Graves concentra su trabajo en las tradiciones de la Antigüedad griega.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788417127015",
-        "isbn-9791387605995"
+        "isbn-9788410943926",
+        "isbn-9788466242158"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0634dcef381e264b",
-  "origen": "gemini-web"
+  "fuente_hash": "7d1442741415bfb1",
+  "origen": "copilot-web"
 }

@@ -1,52 +1,42 @@
 {
   "id": "isbn-9788418008498",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición breve de 128 páginas en tapa blanda para lectores desde 7 años que quieren el clásico de Lewis Carroll con grabados históricos. Editorial Alma la publica en febrero de 2020. Sirve como entrada ágil al disparate.",
+      "texto": "A partir de los 7 años, Alicia en el país de las maravillas ofrece una aventura fantástica acompañada por los dibujos originales de John Tenniel. La historia de Lewis Carroll combina personajes insólitos y situaciones donde las reglas habituales dejan de funcionar.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 7 años, esta versión de Alicia en el país de las maravillas reúne el relato de Lewis Carroll en 128 páginas. Su formato de bolsillo incorpora las ilustraciones que John Tenniel realizó para la publicación original de 1865, conservando así una parte de su presentación histórica.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
+        "titulo",
         "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Siete años en adelante orientan una travesía donde las reglas cambian sin aviso y los juicios son caprichosos. La ironía verbal puede pasar desapercibida para los más pequeños sin acompañamiento.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Un descenso imprevisto lleva a Alicia a un territorio donde la fantasía y lo real pierden sus límites y cada encuentro altera la lógica cotidiana. El conflicto consiste en negociar reglas cambiantes ante personajes excéntricos. Esta edición de 128 páginas recupera los grabados de John Tenniel.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A través del espejo prolonga el juego de inversión de Lewis Carroll con una arquitectura de partida de ajedrez, frente al recorrido más episódico de este volumen. Alicia en el Pais de las Maravillas N/e ofrece otra aproximación escolar al mismo clásico. Ambas constan en su catálogo afín.",
+      "texto": "Alicia a través del espejo continúa la historia de Lewis Carroll y cambia el recorrido fantástico por situaciones organizadas alrededor de un tablero de ajedrez. Alicia en el País de las Maravill comparte el relato original, pero se presenta como otra edición ilustrada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788493869243",
-        "isbn-9788468200392"
+        "isbn-9788418008641",
+        "isbn-9788492683086",
+        "isbn-9788493869243"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d6a0ddd76a5ec8a6",
-  "origen": "gemini-web"
+  "fuente_hash": "2a526e8021ef45cb",
+  "origen": "copilot-web"
 }

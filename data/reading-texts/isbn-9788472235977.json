@@ -1,48 +1,47 @@
 {
   "id": "isbn-9788472235977",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El guion de Interiores interesa a estudiosos del cine de Woody Allen y lectores de textos cinematográficos. La película dialoga visualmente con Ingmar Bergman, pero desarrolla conflictos existenciales mediante personajes de conversación abundante. Su publicación permite examinar cómo Allen adapta el lenguaje audiovisual a una narración destinada a leerse.",
+      "texto": "Los guiones concebidos para leerse como relato atraen aquí a quienes siguen la vertiente más grave de Woody Allen. El texto traslada a un clima neoyorquino la sobriedad visual asociada a Ingmar Bergman.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Interiores combina una estética próxima al cine de Ingmar Bergman con personajes vinculados a las preocupaciones personales de Woody Allen. La acción se desarrolla mediante conversaciones que contrastan con la contención asociada al director homenajeado. El texto permite observar esa tensión entre imagen, diálogo y reflexión existencial.",
-      "evidencias": [
-        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Interiores forma parte de los guiones de Woody Allen publicados para su lectura y revisados personalmente por el autor. La traducción española de José Luis Guarner parte del texto original, no del doblaje cinematográfico. Las diferencias responden tanto a las adaptaciones de pantalla como a los cambios introducidos por Allen al preparar la versión escrita.",
+      "texto": "Publicada en Cuadernos Ínfimos por Tusquets Editores, esta versión revisada por el autor presenta matices respecto al doblaje español. José Luis Guarner firma la traducción de sus ciento setenta páginas.",
       "evidencias": [
-        "sinopsis_editorial",
         "edicion",
-        "autores"
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Explora la desazón existencial y los fantasmas íntimos a través de personajes que no dejan de hablar. El enfoque combina el tributo formal con una verborrea muy propia de su autor.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Annie Hall también permite acercarse al cine de Woody Allen mediante un texto vinculado a una de sus películas, pero pertenece a otra etapa de su filmografía. Interiores adopta una orientación existencial influida por Bergman y conserva el diálogo como elemento central. Hannah y sus hermanas ofrece otra lectura cinematográfica del mismo autor.",
+      "texto": "Recuerdos comparte la filiación cinéfila de Woody Allen, aunque cambia el referente. Aquel título mira hacia Federico Fellini, mientras este se apoya en el espejo de Bergman y en la edición de Cuadernos Ínfimos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edicion"
       ],
       "enlaces": [
-        "isbn-9788483108369",
-        "isbn-9788483106204",
-        "isbn-9788483106846"
+        "isbn-9788483106990"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d3f61d247a010b05",
-  "origen": "copilot-web"
+  "fuente_hash": "233d45293beee355",
+  "origen": "gemini-web"
 }
