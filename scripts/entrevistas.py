@@ -86,7 +86,7 @@ def url(item):
 
 def enlace_desde_ficha(item, texto):
     """La línea que lleva de la ficha del autor o del libro a la entrevista."""
-    return f'<p><a class="text-action" href="{url(item)}">{escape(texto)}</a></p>'
+    return f'<p><a class="text-action" href="{url(item)}">{escape(texto)}</a></p><div class="mt-28"></div>'
 
 
 def load(root: Path) -> list[dict]:
