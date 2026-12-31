@@ -32,6 +32,7 @@ import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
 from cerrojo_build_pesado import cerrojo  # noqa: E402  (un solo build pesado a la vez entre worktrees)
+from reparto import repartir  # noqa: E402  (las páginas, entre los núcleos de la máquina)
 
 import argparse
 import hashlib
@@ -44,6 +45,7 @@ from html.parser import HTMLParser
 import subprocess
 import sys
 import tempfile
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -156,7 +158,7 @@ def eligible_pages(root: Path) -> list[str]:
     """Return git-tracked *.html paths eligible for the local search index,
     sorted for deterministic manifest output."""
     by_source = load_registry_by_source(root)
-    eligible: list[str] = []
+    candidatas: list[str] = []
     for rel in git_tracked_html(root):
         if rel.startswith(INTERNAL_DIR_PREFIXES):
             continue
@@ -166,11 +168,9 @@ def eligible_pages(root: Path) -> list[str]:
                 continue
             if entry.get("searchIndex", True) is False:
                 continue
-        text = (root / rel).read_text(encoding="utf-8", errors="ignore")
-        if is_noindex(text):
-            continue
-        eligible.append(rel)
-    return eligible
+        candidatas.append(rel)
+    fuera = repartir(candidatas, lambda rel: is_noindex((root / rel).read_text(encoding="utf-8", errors="ignore")))
+    return [rel for rel, noindex in zip(candidatas, fuera) if not noindex]
 
 
 def inject_registry_search_title(text: str, entry: dict | None) -> str:
@@ -262,24 +262,31 @@ def build_src_tree(root: Path, pages: list[str], src_dir: Path) -> None:
         shutil.rmtree(src_dir)
     src_dir.mkdir(parents=True)
     by_source = load_registry_by_source(root)
-    fichas = enteras = listados = listados_enteros = 0
-    for rel in pages:
+
+    def copia(rel: str) -> tuple[str | None, bool]:
+        """Escribe la copia que lee Pagefind; devuelve qué página es y si se ha quedado entera."""
+        tipo, entera = None, False
         dst = src_dir / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
         source = (root / rel).read_text(encoding="utf-8", errors="ignore")
         if rel.startswith(FICHAS):
             reducida = documento_minimo(source)
-            fichas, enteras = fichas + 1, enteras + (reducida is source)
+            tipo, entera = "ficha", reducida is source
             source = reducida
         elif rel.startswith("recomendaciones/") and rel.count("/") >= 3:
             reducida = documento_listado(source)
-            listados, listados_enteros = listados + 1, listados_enteros + (reducida is source)
+            tipo, entera = "listado", reducida is source
             source = reducida
         dst.write_text(
             separate_blocks(inject_registry_public_url(
                 inject_registry_search_title(source, by_source.get(rel)), by_source.get(rel))),
             encoding="utf-8", newline="\n",
         )
+        return tipo, entera
+
+    cuenta = Counter(repartir(pages, copia))
+    enteras, listados_enteros = cuenta["ficha", True], cuenta["listado", True]
+    fichas, listados = enteras + cuenta["ficha", False], listados_enteros + cuenta["listado", False]
     if fichas:
         print(f"Fichas para el indice: {fichas - enteras} reducidas, {enteras} enteras.", flush=True)
     if listados:
@@ -321,15 +328,16 @@ def source_hashes(root: Path, pages: list[str]) -> dict[str, str]:
     one here either.
     """
     by_source = load_registry_by_source(root)
-    hashes: dict[str, str] = {}
-    for rel in pages:
+
+    def suma(rel: str) -> str:
         digest = hashlib.sha256()
         digest.update((root / rel).read_bytes().replace(b"\r\n", b"\n"))
         digest.update(b"\0pagefind-registry-label\0")
         label = str((by_source.get(rel) or {}).get("label") or "").strip()
         digest.update(label.encode("utf-8"))
-        hashes[rel] = digest.hexdigest()
-    return hashes
+        return digest.hexdigest()
+
+    return dict(zip(pages, repartir(pages, suma)))
 
 
 TEXT_ARTIFACT_SUFFIXES = (".js", ".css", ".json")

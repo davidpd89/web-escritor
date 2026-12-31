@@ -8,14 +8,12 @@ from __future__ import annotations
 
 import argparse
 import functools
-import gc
 import hashlib
 import html
 import importlib.util
 import json
 import heapq
 import math
-import multiprocessing
 import tempfile
 import zlib
 import os
@@ -26,8 +24,6 @@ import types
 import time
 from collections import Counter
 from collections.abc import MutableMapping
-from concurrent.futures import ProcessPoolExecutor
-from concurrent.futures.process import BrokenProcessPool
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, quote, quote_plus, urlparse
@@ -41,6 +37,7 @@ from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publi
 from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
+from reparto import repartir  # las páginas, entre los núcleos de la máquina
 from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
 import reading_cover_store as cover_store
@@ -10165,66 +10162,6 @@ class Salidas(MutableMapping):
         return len(self._donde)
 
 
-REPARTO_MINIMO = 2000  # con menos páginas, abrir procesos cuesta más de lo que ahorra
-REPARTO_EN_CASA = 60  # las primeras las pinta este proceso: llenan las cachés que heredan los demás
-
-
-def procesos_para_pintar(paginas):
-    """Cuántos procesos caben: uno por núcleo libre y, como cada uno puede acabar copiando toda la memoria de este,
-    solo los que quepan en la que queda. 1 = en serie (Windows, máquina justa o pocas páginas)."""
-    if paginas < REPARTO_MINIMO or not sys.platform.startswith('linux'):
-        return 1
-    if not hasattr(sys.modules.get(__name__), '_pinta_tarea'):  # cargado sin registrar: el hijo no la encontraría
-        return 1
-    try:
-        propia = int(re.search(r'VmRSS:\s+(\d+)', Path('/proc/self/status').read_text()).group(1))
-        libre = int(re.search(r'MemAvailable:\s+(\d+)', Path('/proc/meminfo').read_text()).group(1))
-    except (OSError, AttributeError):
-        return 1
-    return max(1, min(os.cpu_count() or 1, libre // max(propia, 1)))
-
-
-_PINTA = None  # (función, tareas) de la tanda en curso; los procesos hijos la heredan con todo lo cargado
-
-
-def _pinta_tarea(numero):
-    """Por número: enviado como dato, el libro llegaría copiado y las cachés comparan por identidad (`una_vez`)."""
-    pinta, tareas = _PINTA
-    return pinta(tareas[numero])
-
-
-def pinta_repartido(tareas, pinta, procesos=None):
-    """`pinta(tarea)` de cada tarea, en su orden, repartido entre procesos hijos que heredan el catálogo ya cargado.
-
-    31/12: las fichas de libro y de autor eran 526 de los 952 s del catálogo, en un núcleo de cuatro. `pinta` no puede
-    dejar nada apuntado en tablas globales (se perdería en el hijo): lo que tenga que contar, lo devuelve. Si un hijo
-    muere, lo que falte se pinta aquí, en serie."""
-    global _PINTA  # skipcq: PYL-W0603 - es la forma de que la hereden los hijos sin copiarla
-    tareas = list(tareas)
-    procesos = procesos or procesos_para_pintar(len(tareas))
-    en_casa = len(tareas) if procesos < 2 else REPARTO_EN_CASA
-    for tarea in tareas[:en_casa]:
-        yield pinta(tarea)
-    resto = tareas[en_casa:]
-    if not resto:
-        return
-    hechas, _PINTA = 0, (pinta, resto)
-    gc.collect()
-    gc.freeze()  # el recolector del hijo no toca (ni copia) lo heredado
-    try:
-        with ProcessPoolExecutor(procesos, mp_context=multiprocessing.get_context('fork')) as grupo:
-            for salida in grupo.map(_pinta_tarea, range(len(resto)), chunksize=50):
-                hechas += 1
-                yield salida
-    except BrokenProcessPool:
-        print(f'::warning title=Reparto cortado::Un proceso murió pintando; {len(resto) - hechas} páginas siguen en serie', file=sys.stderr, flush=True)
-        for tarea in resto[hechas:]:
-            yield pinta(tarea)
-    finally:
-        _PINTA = None
-        gc.unfreeze()
-
-
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     fases = _Fases('render_outputs')
@@ -10248,7 +10185,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         except ValidationError as exc:
             return exc.libro or b['id'], None, exc.regla or str(exc)
 
-    for ruta, bloque, fallo in pinta_repartido(books, pinta_libro):
+    for ruta, bloque, fallo in repartir(books, pinta_libro):
         if bloque is None:
             fallos[ruta] = fallo
         else:
@@ -10271,7 +10208,7 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
         a, number = tarea
         return author_page_url(a, number).lstrip('/') + 'index.html', Salidas.comprime(render_author(a, data, books, template, listed_authors, anchor, number))
 
-    for ruta, bloque in pinta_repartido([(a, n) for a in active_authors for n in range(1, author_pages_of[a['slug']] + 1)], pinta_autor):
+    for ruta, bloque in repartir([(a, n) for a in active_authors for n in range(1, author_pages_of[a['slug']] + 1)], pinta_autor):
         outputs.pon_bloque(ruta, bloque)
     fases.marca(f'fichas de autor ({len(active_authors)}, {sum(author_pages_of.values())} páginas)')
     catalogue_publishers = all_publisher_records(root)

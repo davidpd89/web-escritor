@@ -14,6 +14,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+from reparto import repartir  # noqa: E402  (las páginas, entre los núcleos de la máquina)
 import argparse
 import base64
 import hashlib
@@ -405,20 +406,21 @@ def tracked_html(root: Path) -> list[Path]:
 
 def collect_shell_pages(root: Path) -> tuple[list[Path], list[str]]:
     """Devuelve (páginas con shell, páginas V1 que se han saltado el contrato)."""
-    pages: list[Path] = []
-    escapees: list[str] = []
-    for path in sorted(tracked_html(root)):
+    def tipo(path: Path) -> str | None:
         rel = path.relative_to(root).as_posix()
         if rel.startswith("lab/"):
-            continue
+            return None
         text = path.read_text(encoding="utf-8", errors="replace")
         if not SHELL_PAGE_RE.search(text):
-            continue
+            return None
         if FOOTER_RE.search(text):
-            pages.append(path)
-        elif rel not in SHELL_EXEMPT:
-            escapees.append(rel)
-    return pages, escapees
+            return "shell"
+        return None if rel in SHELL_EXEMPT else "escapada"
+
+    paths = sorted(tracked_html(root))
+    tipos = list(zip(paths, repartir(paths, tipo)))
+    return ([path for path, t in tipos if t == "shell"],
+            [path.relative_to(root).as_posix() for path, t in tipos if t == "escapada"])
 
 
 # Qué entrada de la cabecera se resalta según el territorio de la página
@@ -1189,13 +1191,8 @@ def main() -> int:
             + " — o llevan el shell, o se declaran exentas con su motivo"
         )
 
-    changed: list[str] = []
-    for page in pages:
-        page_changed, outdated = process_page(page, nav, registry, extras, check=args.check)
-        if page_changed:
-            changed.append(page.relative_to(ROOT).as_posix())
-        if outdated:
-            continue
+    cambiadas = repartir(pages, lambda page: process_page(page, nav, registry, extras, check=args.check)[0])
+    changed = [page.relative_to(ROOT).as_posix() for page, cambia in zip(pages, cambiadas) if cambia]
 
     for rel in STANDALONE_CSP_PAGES:
         standalone = ROOT / rel
