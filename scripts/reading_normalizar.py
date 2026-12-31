@@ -540,7 +540,42 @@ def reparar_sustitucion(libros):
     return cambios
 
 
+# «una selección de su his- toria»: el guion con que la imprenta corta la palabra a final de línea, pegado tal cual por la
+# editorial (31/12/2026: 139 palabras publicadas). «el mundo- convertida en…» es una raya de inciso mal puesta: no se toca.
+PARTIDA = re.compile(r'\b([^\W\d_]{2,})[-\u00ad] +([^\W\d_]{2,})\b')
+INCISO_ABIERTO = re.compile(r'(?:^|\s)[-–—][^\W_][^.]*\Z')  # «-el agente infiltrado en la propia red- es…»
+PARTIDA_CAMPOS = ('sinopsis_completa', 'sinopsis_breve', 'descripcion_breve')
+PARTIDA_MIN = 5
+
+
+def unir_palabras_partidas(libros):
+    """«his- toria» → «historia». Manda el catálogo: se unen solo si la palabra entera sale PARTIDA_MIN veces o más y
+    también más que alguno de los dos trozos sueltos («toria» no existe; «vivir- se» y «sexual- es» son dos palabras)."""
+    def cortes(libro):
+        return [m for campo in PARTIDA_CAMPOS for m in PARTIDA.finditer(libro.get(campo) or '')]
+
+    rotos = [(b, hallados) for b in libros if (hallados := cortes(b))]
+    if not rotos:
+        return 0
+    buscadas = {p.casefold() for _, hallados in rotos for m in hallados for p in (m[1], m[2], m[1] + m[2])}
+    veces = dict.fromkeys(buscadas, 0)
+    for libro in libros:
+        for palabra in PALABRA.findall((libro.get('sinopsis_completa') or '').casefold()):
+            if palabra in veces:
+                veces[palabra] += 1
+
+    def unir(m):
+        if INCISO_ABIERTO.search(m.string, 0, m.start()):
+            return m[0]
+        entera = veces[(m[1] + m[2]).casefold()]
+        suelta = min(veces[m[1].casefold()], veces[m[2].casefold()])
+        return m[1] + m[2] if entera >= PARTIDA_MIN and entera > suelta else m[0]
+
+    return sum(_set(b, campo, PARTIDA.sub(unir, b[campo])) for b, _ in rotos for campo in PARTIDA_CAMPOS if b.get(campo))
+
+
 def normalizar(libros):
     """Normaliza cada libro; devuelve el número de campos reescritos."""
     libros = [b for b in libros if isinstance(b, dict)]
-    return sum(f(b) for b in libros for f in FUNCIONES) + reparar_sustitucion(libros) + compartir_voz(libros)
+    return (sum(f(b) for b in libros for f in FUNCIONES) + reparar_sustitucion(libros)
+            + unir_palabras_partidas(libros) + compartir_voz(libros))
