@@ -8,7 +8,7 @@
   const valid=(select,value)=>select&&value&&[...select.options].some(o=>o.value===value)?value:'';
   const readHash=()=>{const p=new URLSearchParams(location.hash.replace(/^#/,''));if(search)search.value=p.get('q')||'';if(genre)genre.value=valid(genre,p.get('genero')||'');if(status)status.value=valid(status,p.get('estado')||'');if(country)country.value=valid(country,p.get('pais')||'');if(sort)sort.value=valid(sort,p.get('orden')||'')||'availability';if(direct)direct.checked=p.get('directo')==='1';};
   const nextUrl=()=>{const p=new URLSearchParams();if(search?.value.trim())p.set('q',search.value.trim());if(genre?.value)p.set('genero',genre.value);if(status?.value)p.set('estado',status.value);if(country?.value)p.set('pais',country.value);if(sort?.value&&sort.value!=='availability')p.set('orden',sort.value);if(direct?.checked)p.set('directo','1');const h=p.toString();return `${location.pathname}${location.search}${h?`#${h}`:''}`;};
-  const reorder=()=>{if(!grid)return;const mode=sort?.value||'availability';const ordered=[...cards].sort((a,b)=>{if(mode==='name')return collator.compare(a.dataset.name||'',b.dataset.name||'');if(mode==='recent'){const byDate=String(b.dataset.verifiedAt||'').localeCompare(String(a.dataset.verifiedAt||''));return byDate||collator.compare(a.dataset.name||'',b.dataset.name||'');}return originalOrder.get(a)-originalOrder.get(b);});ordered.forEach(card=>grid.appendChild(card));};
+  const reorder=()=>{if(!grid)return;const mode=sort?.value||'availability';const ordered=[...cards].sort((a,b)=>{if(mode==='name')return collator.compare(a.dataset.name||'',b.dataset.name||'');if(mode==='recent'){const byDate=String(b.dataset.verifiedAt||'').localeCompare(String(a.dataset.verifiedAt||''));return byDate||collator.compare(a.dataset.name||'',b.dataset.name||'');}return originalOrder.get(a)-originalOrder.get(b);});if(ordered.some((card,index)=>grid.children[index]!==card))ordered.forEach(card=>grid.appendChild(card));};
   let lastRestoredUrl=location.href;
   // Familias de descubrimiento (data/genre-families.json): «familia:fantasia» incluye fantasía oscura, romantasy…
   // La ficha explica qué etiqueta literal la hace aparecer; la familia nunca garantiza aceptación.
@@ -25,5 +25,6 @@
   search?.addEventListener('input',()=>apply({historyMode:'replace'}));[genre,status,country,sort,direct].filter(Boolean).forEach(c=>c.addEventListener('change',()=>apply({historyMode:'push'})));
   reset?.addEventListener('click',()=>{if(search)search.value='';if(genre)genre.value='';if(status)status.value='';if(country)country.value='';if(sort)sort.value='availability';if(direct)direct.checked=false;apply({historyMode:'push'});search?.focus();});
   const restore=()=>{if(location.href===lastRestoredUrl)return;lastRestoredUrl=location.href;readHash();apply({historyMode:null});};window.addEventListener('hashchange',restore);window.addEventListener('popstate',restore);
-  readHash();apply({historyMode:null});
+  // Sin filtros en la dirección, el HTML ya viene contado y ordenado: recorrer las 150 tarjetas bloqueaba un móvil medio 0,7 s.
+  readHash();if(location.hash.length>1)apply({historyMode:null});
 })();

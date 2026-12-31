@@ -53,7 +53,7 @@ html.v1 .bk-perfil .bk-plegada__cuerpo{padding:0 1.5rem 1.3rem;font:400 .93rem/1
 html.v1 .bk-perfil .bk-plegada__cuerpo>*+*{margin-top:.6rem;}
 html.v1 .bk-perfil .bk-plegada__cuerpo ul:not([class]){padding-left:1.2rem;list-style:disc;}
 /* Fuentes: el enlace mide 20 px de alto; el relleno llega a los 24 que pide WCAG 2.5.8 sin mover el texto. */
-html.v1 .bk-perfil :is(.bk-plegada__cuerpo li,.bk-ranking li,.bk-ranking li>span)>a{padding-block:2px;}
+html.v1 .bk-perfil :is(.bk-plegada__cuerpo li,.bk-ranking li,.bk-ranking li>span)>a{display:inline-block;min-width:24px;padding-block:2px;}
 /* Premios: la obra ganadora va en letra menor (17 px de alto). */
 html.v1 .bk-perfil .bk-ranking small>a{padding-block:4px;}
 html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
@@ -75,6 +75,13 @@ html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:
 /* Lo que no cabe al lado baja de línea; antes el título se partía palabra por palabra («El / alcalde / de / Zalamea»). */
 html.v1 .bk-perfil .bk-ranking li>small{flex:0 1 auto;margin-left:0;}
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
+/* Buscador de los índices que son una lista de enlaces (30/12): el campo del catálogo, con el recuento debajo. */
+html.v1 .bk-perfil .bk-busca{max-width:34rem;margin:0 0 1.4rem;}
+html.v1 .bk-perfil .bk-busca__estado{min-height:1.4em;margin:.35rem 0 0;color:var(--bk-gris);font:400 .85rem/1.4 var(--font-ui);}
+/* «Libros parecidos»: las mismas portadas del carrusel, todas a la vista. */
+html.v1 .bk-perfil .catalogue-related--rejilla ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1.6rem 1.3rem;margin:0;padding:0;list-style:none;}
+html.v1 .bk-perfil .catalogue-related--rejilla li{gap:.15rem;padding:0;border:0;}
+@media(max-width:700px){html.v1 .bk-perfil .catalogue-related--rejilla ul{grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:1.3rem 1rem;}}
 
 /* Páginas 2 y siguientes: solo el título y la vuelta a la ficha. */
 /* Actores, directores y músicos: el papel va debajo del nombre; «Severus Snape, «Harry Potter y…»» no cabe al lado. */

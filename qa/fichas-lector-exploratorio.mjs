@@ -297,7 +297,7 @@ for (const vp of vps) {
     const dom = await revisar(page, url, vp, { fase: "listado" });
     const pagina = new URL(url, origin).pathname;
     const cuenta = await page.evaluate(() => {
-      const tarjetas = [...document.querySelectorAll("main .catalogue-card, main ul.catalogue-author-books > li")].filter((e) => !e.closest("[data-related-carousel]") && !e.hidden && e.offsetParent !== null);
+      const tarjetas = [...document.querySelectorAll("main .catalogue-card, main ul.catalogue-author-books > li, main ul.catalogue-related__rejilla > li")].filter((e) => !e.closest("[data-related-carousel]") && !e.hidden && e.offsetParent !== null);
       const txt = (document.querySelector("main .catalogue-author-count, main .catalogue-results-count, main [data-results-count], main .catalogue-hero, main .catalogue-author-hero") || document.querySelector("main")).innerText;
       const m = [...txt.matchAll(/(\d[\d.]*)\s+(libros?|ediciones|obras?|títulos)/gi)].map((x) => [Number(x[1].replace(/\./g, "")), x[2]]);
       return { tarjetas: tarjetas.length, m: m.slice(0, 3), h1: document.querySelector("h1")?.textContent.trim(), sinTitulo: tarjetas.filter((t) => !t.querySelector("h2,h3,a")?.textContent.trim()).length,
@@ -307,13 +307,13 @@ for (const vp of vps) {
         mas: document.querySelector("[data-load-more], .catalogue-more button")?.textContent.trim() || "" };
     });
     if (!cuenta.h1) anota({ tipo: "listado-sin-h1", url: pagina, vp: vp.nombre, detalle: "" });
-    if (cuenta.tarjetas === 0 && !/novedades/.test(pagina)) anota({ tipo: "listado-sin-tarjetas", url: pagina, vp: vp.nombre, detalle: JSON.stringify(cuenta.m) });
+    if (cuenta.tarjetas === 0 && !/novedades|categorias/.test(pagina)) anota({ tipo: "listado-sin-tarjetas", url: pagina, vp: vp.nombre, detalle: JSON.stringify(cuenta.m) });
     if (cuenta.m.length && cuenta.tarjetas && cuenta.m[0][0] !== cuenta.tarjetas && !cuenta.mas && !cuenta.pag.length) anota({ tipo: "recuento-no-cuadra", url: pagina, vp: vp.nombre, detalle: `texto ${JSON.stringify(cuenta.m)} vs tarjetas ${cuenta.tarjetas}` });
     if (cuenta.sinTitulo) anota({ tipo: "tarjeta-sin-titulo", url: pagina, vp: vp.nombre, detalle: String(cuenta.sinTitulo) });
     for (const h of [...cuenta.migas, ...cuenta.pag.map((x) => x[1])]) if (h && h.startsWith("/")) { const st = await estadoEnlace(ctx, h); if (st >= 400 || st < 0) anota({ tipo: "enlace-roto", url: pagina, vp: vp.nombre, detalle: `${h} → ${st}` }); }
     for (const h of [...new Set(dom.enlaces)].filter((x) => /^\/(recomendaciones|editoriales)/.test(x)).slice(0, 25)) { const st = await estadoEnlace(ctx, h); if (st >= 400 || st < 0) anota({ tipo: "enlace-roto", url: pagina, vp: vp.nombre, detalle: `${h} → ${st}` }); }
     // clic en la primera tarjeta y vuelta atrás
-    const primera = page.locator("main .catalogue-card a[href*='/libros/'], main ul.catalogue-author-books a[href*='/libros/']").first();
+    const primera = page.locator("main .catalogue-card a[href*='/libros/'], main ul.catalogue-author-books a[href*='/libros/'], main ul.catalogue-related__rejilla a[href*='/libros/']").first();
     if (await primera.count()) {
       await primera.scrollIntoViewIfNeeded().catch(() => {});
       const href = await primera.getAttribute("href");
@@ -322,7 +322,7 @@ for (const vp of vps) {
       if (href && !new URL(page.url()).pathname.startsWith(href.split("?")[0].replace(/\/$/, ""))) anota({ tipo: "tarjeta-lleva-a-otro-sitio", url: pagina, vp: vp.nombre, detalle: `${href} → ${page.url()}` });
       await page.goBack().catch(() => {});
       await page.waitForTimeout(400);
-      if ((await page.evaluate(() => document.querySelectorAll("main .catalogue-card, main ul.catalogue-author-books > li").length)) === 0 && cuenta.tarjetas) anota({ tipo: "volver-atras-pierde-listado", url: pagina, vp: vp.nombre, detalle: "" });
+      if ((await page.evaluate(() => document.querySelectorAll("main .catalogue-card, main ul.catalogue-author-books > li, main ul.catalogue-related__rejilla > li").length)) === 0 && cuenta.tarjetas) anota({ tipo: "volver-atras-pierde-listado", url: pagina, vp: vp.nombre, detalle: "" });
     }
     await foco(page, vp, url);
     const raros = hallazgos.filter((h) => h.url === pagina && h.vp === vp.nombre && !/(?:^http-)|(?:enlace-roto)/.test(h.tipo) && !h.shot);

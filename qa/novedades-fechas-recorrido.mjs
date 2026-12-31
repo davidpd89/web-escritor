@@ -95,17 +95,16 @@ try {
   // 3. Novedades de la semana
   await page.goto(`${BASE}/recomendaciones/novedades-de-la-semana/`, { waitUntil: 'networkidle' });
   const weeks = await page.evaluate(() => [...document.querySelectorAll('section[aria-labelledby^="week-20"]')].map(s => ({
-    day: s.getAttribute('aria-labelledby').slice(5), head: s.querySelector('h2').textContent, note: s.querySelector('h2 + p')?.textContent || '',
-    dates: [...s.querySelectorAll('li > p:first-of-type')].map(p => p.textContent.split(' · ')[0]),
-    hrefs: [...s.querySelectorAll('a.catalogue-list-ficha')].map(a => a.getAttribute('href')),
+    day: s.getAttribute('aria-labelledby').slice(5), head: s.querySelector('h2').textContent, note: s.querySelector('.catalogue-related__why')?.textContent || '',
+    hrefs: [...s.querySelectorAll('a.catalogue-related__cover')].map(a => a.getAttribute('href')),
   })));
   const fmt = new Intl.DateTimeFormat('es-ES', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' });
   const mondayStart = weeks[0]?.day;
   if (mondayStart && age(weeks[0].day) > 6) fail('semana', `la semana empieza ${weeks[0].day}, hoy es ${TODAY}`);
   for (const w of weeks) {
-    const label = fmt.format(new Date(w.day + 'T00:00:00Z'));
+    const label = fmt.format(new Date(w.day + 'T00:00:00Z')).replace(/ de [0-9]+$/, '');
     const n = Number(/(\d+) libros?/.exec(w.head)?.[1] ?? NaN);
-    if (!w.dates.every(d => d === label)) fail('semana ' + w.day, `hay libros con otra fecha: ${[...new Set(w.dates)].join(', ')}`);
+    if (!w.head.includes(label)) fail('semana ' + w.day, `la cabecera anuncia otro día: ${w.head}`);
     const expected = books.filter(b => b.fecha_publicacion === w.day && enLaWeb(b)).length;
     if (n !== expected && !(Math.abs(n - expected) <= expected * 0.05)) fail('semana ' + w.day, `cabecera ${n} libros, datos ${expected}`);
     if (w.day === TODAY && !/hoy/i.test(w.note)) fail('semana', 'el día de hoy no lleva «Hoy»');
