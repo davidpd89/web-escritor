@@ -80,7 +80,7 @@ class CatalogoRealTest(unittest.TestCase):
     def test_categories_with_a_page_list_each_book_once(self):
         for c in [p for p in self.pages if p['key'] in set(RETIRADOS.values())]:
             html = builder.render_category(c, self.data, self.books, self.template)
-            hrefs = re.findall(r'class="catalogue-list-ficha" href="([^"]+)"', html)
+            hrefs = re.findall(r'class="catalogue-related__cover" href="([^"]+)"', html)
             self.assertTrue(hrefs, c['key'])
             self.assertEqual(len(hrefs), len(set(hrefs)), c['key'] + ': libro repetido en las listas')
             self.assertNotIn(BASE, html)

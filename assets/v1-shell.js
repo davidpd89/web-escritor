@@ -920,14 +920,18 @@
 })();
 
 /* Móvil: los botones flotantes (filtros, Telegram, guía, asistente) se apartan mientras se baja, porque tapaban «Comprar en
-   Amazon», «Pruébalo gratis» y precios; vuelven en cuanto se sube (29/12/2026). El estilo está en v1-shell-base.css. */
+   Amazon», «Pruébalo gratis» y precios; vuelven en cuanto se sube (29/12/2026). El estilo está en v1-shell-base.css.
+   Solo cuenta lo que baja la persona: si la página se mueve sola tras un toque (al aplicar filtros baja a los resultados),
+   los botones siguen a la vista. Se quedaban escondidos hasta que subías (31/12/2026). */
 (() => {
   const root = document.documentElement;
-  let antes = window.scrollY;
+  let antes = window.scrollY, persona = true;
+  for (const gesto of ['touchmove', 'wheel', 'keydown']) window.addEventListener(gesto, event => { if (!event.key || [' ', 'PageDown', 'ArrowDown', 'End'].includes(event.key)) persona = true; }, { passive: true, capture: true });
+  window.addEventListener('click', () => { persona = false; }, { capture: true });
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     if (Math.abs(y - antes) < 8) return;
-    root.toggleAttribute('data-bajando', y > antes && y > 200);
+    if (persona || y < antes) root.toggleAttribute('data-bajando', y > antes && y > 200);
     antes = y;
   }, { passive: true });
 })();

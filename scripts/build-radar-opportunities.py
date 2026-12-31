@@ -441,7 +441,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
   <link rel="stylesheet" href="/assets/v1-tools.css?v=7" />
   <link rel="stylesheet" href="/assets/reading-catalogue.css?v=120">
   <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=8">
-  <script defer src="/assets/reading-catalogue.js?v=117"></script>
+  <script defer src="/assets/reading-catalogue.js?v=118"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
 <body data-back-to-top>
@@ -472,7 +472,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
 
   <footer class="site-footer"></footer>
 
-  <script defer src="/assets/v1-shell.js?v=58"></script>
+  <script defer src="/assets/v1-shell.js?v=59"></script>
   <script src="/assets/radar-convocatorias.js?v=11" defer></script>
 </body>
 </html>'''

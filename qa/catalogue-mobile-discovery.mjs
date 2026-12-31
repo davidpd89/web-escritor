@@ -99,6 +99,8 @@ try {
     assert.equal(await toggle.getAttribute('aria-expanded'), 'false', '«Aplicar filtros» no cierra Filtros');
     await page.waitForFunction(() => { const top = document.querySelector('.catalogue-results-head').getBoundingClientRect().top; return top > -60 && top < 220; }, null, { timeout: 5000 });
     assert.equal(await page.evaluate(() => window.__sinRecarga === true), true, '«Aplicar filtros» recarga la página');
+    // La página baja sola a los resultados: «Filtrar» y «Ordenar» tienen que seguir a la vista (31/12).
+    assert.equal(await page.evaluate(() => document.documentElement.hasAttribute('data-bajando')), false, 'al aplicar filtros se esconde la barra de Filtrar y Ordenar');
     await toggle.focus(); await page.keyboard.press('Enter');
     await page.locator('[data-catalogue-refine] button[type="reset"]').click();
     await page.waitForFunction(k => !location.hash.includes(`${k}=`), TYPE);
