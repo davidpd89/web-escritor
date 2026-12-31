@@ -61,6 +61,22 @@ class Formato(unittest.TestCase):
             self.assertEqual(len(entrevistas.load(raiz(tmp, actualizada='2027-02-01'))), 1)
 
 
+    def test_lo_que_se_salta_no_se_publica(self):
+        cambios = {b: [{'p': f'Respondida {b}', 'r': 'Sí.'}, {'p': f'Saltada {b}', 'r': ' '}] for b in ('preguntas', 'propias')}
+        with tempfile.TemporaryDirectory() as tmp:
+            item = entrevistas.load(raiz(tmp, rapidas=[{'p': 'Saltada', 'r': ''}], **cambios))[0]
+        html = entrevistas.cuerpo(item, 'https://x.es/', {'whatsapp': '#', 'telegram': '#', 'discord': '#'})
+        self.assertEqual(html.count('Respondida'), 2)
+        self.assertNotIn('Saltada', html)
+        self.assertNotIn('en-una-linea', html)
+
+    def test_profesion_larga_no_corta_el_titulo(self):
+        title, description = builder.interview_seo({**FICHA, 'nombre': 'Ana Pérez',
+                                                    'profesion': 'Escritora y profesora de literatura española e hispanoamericana'})
+        self.assertEqual(title, 'Entrevista a Ana Pérez: «Un libro»')
+        self.assertLessEqual(len(description), 160)
+
+
 class Autopublicados(unittest.TestCase):
     def visible(self, **cambios):
         with tempfile.TemporaryDirectory() as tmp:

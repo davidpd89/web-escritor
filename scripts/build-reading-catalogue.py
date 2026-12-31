@@ -9911,10 +9911,13 @@ def interview_seo(item):
     """Título y descripción con lo que se busca: el nombre, la profesión y el libro. Se acortan por piezas, sin cortar frases."""
     oficio = item['profesion'][:1].lower() + item['profesion'][1:]
     quien = f'Entrevista a {item["nombre"]}, {oficio}'
-    titulos = (f'{quien}: «{item["libro"]}» | David Porto Díaz', f'{quien}: «{item["libro"]}»', f'{quien} | David Porto Díaz', quien)
+    corto = f'Entrevista a {item["nombre"]}'  # con una profesión larga, sin ella
+    titulos = (f'{quien}: «{item["libro"]}» | David Porto Díaz', f'{quien}: «{item["libro"]}»', f'{quien} | David Porto Díaz', quien,
+               f'{corto}: «{item["libro"]}»', f'{corto} | David Porto Díaz')
     base = f'{quien}, sobre «{item["libro"]}»'
-    metas = (f'{base}: cómo nació, su parte favorita, para quién es y qué libros recomienda.', f'{base}: cómo nació, para quién es y qué lee.', f'{base}.')
-    return next((t for t in titulos if len(t) <= 75), quien), next((d for d in metas if len(d) <= 160), metas[-1])
+    metas = (f'{base}: cómo nació, su parte favorita, para quién es y qué libros recomienda.', f'{base}: cómo nació, para quién es y qué lee.', f'{base}.',
+             f'{corto}, sobre «{item["libro"]}».', f'{corto}: su historia, sus libros y lo que lee.')
+    return next((t for t in titulos if len(t) <= 75), corto), next((d for d in metas if len(d) <= 160), metas[-1])
 
 
 def interview_links(item, authors, books):

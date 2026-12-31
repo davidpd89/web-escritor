@@ -116,6 +116,8 @@ def load(root: Path) -> list[dict]:
         if len(item.get('propias', [])) > 5:
             raise InterviewError(f'{path.name}: como mucho 5 preguntas propias')
         _valida_vinculos(path, item)
+        for bloque in ('preguntas', 'rapidas', 'propias'):      # lo que se salta no se publica
+            item[bloque] = [q for q in item.get(bloque, []) if str(q.get('r') or '').strip()]
         if item.get('aprobada') is True:          # sin su permiso por escrito no se enseña
             out.append(item)
     return sorted(out, key=lambda x: (x['fecha'], x['slug']), reverse=True)
