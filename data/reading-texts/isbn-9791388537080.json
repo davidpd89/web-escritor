@@ -4,38 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 6 y los 9 años, este cuento permite acercarse a la neurodivergencia mediante un jardín simbólico. Gratea, una enredadera, representa las dificultades emocionales de su protagonista. Los Ocho Guardianes muestran distintas formas de apoyo relacionadas con la familia y la terapia.",
+      "texto": "De 6 a 9 años, convence a familias que buscan cuentos simbólicos sobre neurodivergencia. Verónica Medina García presenta a Gratea, una enredadera cuyo jardín cambia con sus emociones, y a los Ocho Guardianes del Jardín como metáfora del apoyo terapéutico. Su tapa dura de 36 páginas facilita la lectura compartida.",
       "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Treinta y seis páginas en tapa dura hacen una lectura breve y manejable para acompañar en voz alta. Su tramo de 6 a 9 años se apoya en figuras simbólicas como los Ocho Guardianes del Jardín.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Las 36 páginas permiten trabajar el cuento en sesiones breves de lectura compartida con niños de 6 a 9 años. El jardín cambia según las emociones de Gratea, lo que ofrece una representación visual y simbólica de sus experiencias. La edición se presenta en tapa dura.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El Jardín de los Mil Caminos comparte con Little MoMa y Bicho Bola la representación de las emociones mediante personajes imaginativos. Verónica Medina García utiliza una enredadera y ocho guardianes para explicar la neurodivergencia y los apoyos necesarios para afrontarla.",
+      "texto": "Con Little MoMa y Bicho Bola coincide en explorar el mundo interior desde la infancia, pero aquí manda una alegoría de terapia y apoyo. A diferencia de Pepuka y el Monstruo que se llevó su sonrisa, el relato gira en torno a herramientas emocionales repartidas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388050572"
+        "isbn-9791388050572",
+        "isbn-9788412329841"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "89460362b67f8207",
-  "origen": "copilot-web"
+  "fuente_hash": "cd69f0c7250a263e",
+  "origen": "gemini-web"
 }

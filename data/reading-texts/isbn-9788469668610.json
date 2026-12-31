@@ -1,37 +1,29 @@
 {
   "id": "isbn-9788469668610",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 10 años, la película recogida en álbum interesa a quien colecciona Astérix en papel. Se basa en El combate de los jefes y El adivino, dos álbumes míticos de la colección clásica.",
+      "texto": "Recomendable desde los 10 años para quienes prefieren una entrega corta de la serie: traslada al álbum el largometraje inspirado en El combate de los jefes y El adivino. El guion de René Goscinny se apoya en el dibujo de Albert Uderzo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El golpe de menhir se recomienda desde los 10 años como álbum en tapa dura de 48 páginas. Traslada la película animada basada en El combate de los jefes y El adivino, con traducción de Alfred Sala e ilustraciones de Albert Uderzo.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "traduccion",
+        "autores",
         "otros_papeles",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El formato álbum traslada la película de dibujos animados del mismo título a las páginas. La historia combina dos álbumes clásicos, El combate de los jefes y El adivino, en una obra para coleccionar.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas en tapa dura, se lee de una sentada y pide poco espacio en la biblioteca infantil. La traducción de Alfred Sala lo diferencia de otros volúmenes de la colección.",
       "evidencias": [
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sorpresa del César también adapta una película, pero desde Astérix gladiador y Astérix legionario. Astérix en América arranca en un día de pesca hacia un continente por descubrir, sin base en dos álbumes.",
+      "texto": "Tiene el mismo planteamiento de álbum cinematográfico que La sorpresa del César, pero con menor extensión y otro núcleo de gags. A diferencia de Astérix en América, no desplaza la acción a un territorio por descubrir.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -45,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bbf5377587c5771d",
-  "origen": "meta-web"
+  "fuente_hash": "e99438a790d7e936",
+  "origen": "gemini-web"
 }

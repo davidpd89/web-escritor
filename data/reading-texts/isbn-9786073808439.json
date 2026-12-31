@@ -4,27 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras de comedia romántica con toque fantástico y metro cotidiano. August, de veintitrés años, se enamora de Jane, una punk de los setenta atrapada en esa línea.",
+      "texto": "El romance entre August y Jane interesa a lectores de comedia romántica con elementos temporales. August, una joven escéptica de veintitrés años, conoce en el metro a alguien atrapado en otra época. La relación obliga a enfrentarse a una situación imposible y a revisar sus ideas sobre el amor.",
       "evidencias": [
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El romance crece en encuentros repetidos en el vagón, pero Jane no puede salir de la línea. August debe usar lo que intentaba dejar atrás y revisar su incredulidad ante videntes y amores de película.",
+      "texto": "Una última parada convierte los encuentros cotidianos en el metro en una historia romántica condicionada por una anomalía temporal. Jane pertenece a los años setenta y permanece atrapada en una línea ferroviaria. August debe recurrir a aspectos de su pasado que había rechazado para intentar ayudarla, mientras cambia su manera de relacionarse.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "The Pairing encierra a Theo y Kit, ex pareja, en tres semanas de tour europeo. Una última parada encierra a Jane en el metro y convierte el trayecto diario de August en cita imposible.",
+      "texto": "He besado a Shara Wheeler también desarrolla una relación sentimental alrededor de la búsqueda de una joven difícil de encontrar. Una última parada introduce un obstáculo sobrenatural: Jane permanece atrapada en el metro desde otra época. The Pairing comparte el interés por relaciones complejas, aunque parte de una historia amorosa anterior entre Theo y Kit.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
+        "isbn-9788427224667",
+        "isbn-9788427226180",
         "isbn-9786073847872"
       ]
     }
@@ -32,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5d0ee4d7ed4bc3d6",
-  "origen": "meta-web"
+  "fuente_hash": "58f71eaac2ffae9c",
+  "origen": "copilot-web"
 }

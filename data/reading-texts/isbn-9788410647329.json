@@ -4,38 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 10 años, quien empieza Las crónicas de Narnia por su primer libro conoce el origen de ese mundo. Dos amigos liberan a una hechicera y la canción de Aslan despierta Narnia.",
+      "texto": "Puerta de entrada a Las crónicas de Narnia para lectores jóvenes que quieren empezar por el nacimiento de ese mundo. C. S. Lewis narra en 192 páginas el viaje de dos amigos tras tocar un anillo y el despertar propiciado por Aslan.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Desde los 10 años, sus 192 páginas cuentan la llegada a otro mundo con el anillo mágico y la amenaza de la hechicera. Es el Libro 1 de la serie, antes de El león, la bruja y el armario.",
-      "evidencias": [
-        "edad_recomendada",
+        "titulo",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado desde los 10 años, este volumen de Harperkids en tapa blanda y traducción de Gemma Gallart ofrece una extensión ágil para primeros lectores de saga. Sus 192 páginas resultan manejables frente a ediciones integrales más pesadas.",
+      "evidencias": [
+        "edad_recomendada",
+        "editorial",
+        "formatos_disponibles",
+        "traduccion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las crónicas de Narnia reúne los libros 1 al 7 en edición de lujo con cantos tintados. Este volumen suelto, presentado como el libro de la película, se centra solo en El sobrino del mago y el nacimiento de Narnia.",
+      "texto": "Comparte universo y tono con El príncipe Caspian, pero retrocede al origen del reino en lugar de abordar disputas dinásticas. Frente a Las crónicas de Narnia, entrega una sola aventura acotada sin el peso de los siete tomos reunidos.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419802422",
         "isbn-9788418774942",
-        "isbn-9788410645981"
+        "isbn-9788410645981",
+        "isbn-9788419802453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2ae7419da4154b47",
-  "origen": "meta-web"
+  "fuente_hash": "75b76f82eebf21e8",
+  "origen": "gemini-web"
 }

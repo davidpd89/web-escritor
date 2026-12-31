@@ -1,36 +1,38 @@
 {
   "id": "isbn-9788432242809",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un pueblo de corcheros dividido por el futuro del entorno interesa a quien lee novela rural contemporánea. Nuria regresa al rincón del sur de España donde pasaba los veranos desde su infancia.",
+      "texto": "A lectores de narrativa rural contemporánea interesados en conflictos ambientales sin soluciones fáciles. La enfermedad de los alcornoques enfrenta las necesidades económicas de los habitantes con las prioridades conservacionistas de los visitantes. La tensión social se cruza con los miedos y las relaciones personales de la protagonista.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La seca acaba con los alcornoques y la población local busca nuevas formas de ganarse la vida. Los veraneantes de la ciudad quieren preservar el espacio natural protegido, mientras Nuria carga con su madre y un antiguo amor.",
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Nuria a un pueblo corchero permite observar dos proyectos incompatibles para un territorio amenazado por la seca. La defensa del entorno choca con la necesidad de mantener los medios de vida locales. El conflicto ecológico se entrelaza con recuerdos familiares y sentimentales que condicionan la posición de la protagonista.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La venganza de la geografía explica los conflictos internacionales desde el contexto geográfico de imperios y naciones. La seca baja esa presión del territorio a un pueblo concreto, entre corcheros y veraneantes.",
+      "texto": "La maestra y la Bestia también sitúa a una mujer en un entorno rural donde persisten tensiones del pasado, pero su contexto es el franquismo. El dueño del secreto explora los temores individuales durante la Transición. La seca traslada ese choque entre experiencia personal y circunstancias colectivas a una crisis ambiental actual.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788490567906"
+        "isbn-9788432244025",
+        "isbn-9788433901798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b1cfaf0f833a35d0",
-  "origen": "meta-web"
+  "fuente_hash": "dd481c90fd34d737",
+  "origen": "copilot-web"
 }

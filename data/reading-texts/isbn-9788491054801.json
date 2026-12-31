@@ -4,39 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores que desean conocer la narrativa navideña de Charles Dickens más allá de Canción de Navidad tienen aquí una recopilación. Las campanas y El Grillo del Hogar forman parte de una selección que permite explorar su tratamiento de la solidaridad, la infancia y las diferencias sociales.",
+      "texto": "Cinco relatos festivos reunidos en un tomo amplio, para quien quiere recorrer el universo navideño del autor más allá de su pieza más conocida. Junto a Canción de Navidad reúne cuatro historias adicionales —entre ellas la del grillo hogareño o la del hechizado— articuladas por la caridad y la redención.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La Navidad funciona como marco común para historias que combinan tradiciones populares, sueños y conflictos de conciencia. El contraste entre la celebración festiva y las desigualdades sociales permite que los relatos desarrollen una dimensión moral junto a sus componentes sentimentales.",
+      "texto": "El contraste entre el júbilo festivo y un tono elegíaco sostiene estas historias sobre la infancia y las desigualdades sociales. Quien lee se enfrenta a fábulas morales ligadas a leyendas populares y a los sueños que empujan a cambiar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El modelo editorial de este volumen conmemorativo es una publicación inglesa de 1852. Penguin Clásicos reúne los cinco relatos navideños en tapa dura y con la traducción de Nuria Salinas Villar, dentro de una edición especial de 528 páginas.",
+      "texto": "Penguin Clásicos publica este tomo de 528 páginas inspirado en la edición inglesa de 1852, con traducción de Nuria Salinas Villar. Integra Clásicos Universales y permite elegir entre tapa dura, tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "edicion",
+        "editorial",
+        "numero_paginas",
         "traduccion",
-        "numero_paginas"
+        "saga_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos victorianos de Navidad comparte el interés por las tradiciones festivas de la literatura británica, mediante una selección de distintos escritores. Cuento de Navidad ofrece una adaptación para edades de 10 a 12 años, centrada en una sola historia frente a la recopilación de Dickens.",
+      "texto": "Frente a Cuentos de Navidad, este volumen comparte el corpus de Dickens pero añade el marco de la edición conmemorativa de 1852 y la traducción de Nuria Salinas Villar. Con Cuentos victorianos de Navidad cambia el foco: allí conviven varias firmas de la época en lugar de un único autor.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "traduccion",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370090821",
-        "isbn-9788415497516"
+        "isbn-9788491052043",
+        "isbn-9791370090821"
       ]
     }
   ],
@@ -44,5 +47,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "c79be7083b6c7ae2",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }

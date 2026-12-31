@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788498412987",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El corazón de las tinieblas interesa a lectores desde los 14 años que estudian clásicos sobre colonialismo y conflictos morales. Marlow presencia las consecuencias de la violencia ejercida por Kurtz en territorio africano. La narración plantea cómo la barbarie puede surgir incluso entre quienes se consideran representantes de la civilización.",
+      "texto": "Desde los 14 años, para lectores juveniles preparados para una narración exigente sobre la violencia y la condición humana. El viaje asociado a Marlow y Kurtz transforma una aventura exterior en una exploración moral. Conviene a quienes disfrutan de los clásicos que plantean preguntas incómodas sin ofrecer respuestas sencillas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años. El relato contiene referencias a la barbarie, la crueldad y experiencias humanas perturbadoras, además de una mirada crítica sobre la violencia en territorios africanos. Su dificultad procede tanto de la oscuridad moral como de una narración que exige interpretar lo que los personajes descubren.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La violencia colonial aparece como manifestación de la capacidad humana para cometer atrocidades bajo una apariencia de superioridad moral. Joseph Conrad desarrolla esta reflexión mediante la relación entre Marlow y Kurtz, marcada por el horror que provoca la conducta del segundo. El enfoque literario conecta un episodio de barbarie con preguntas sobre la responsabilidad individual, la crueldad y la persistencia de estos comportamientos.",
+      "modulo": "encaje_documentado",
+      "texto": "La experiencia de Marlow ante las atrocidades vinculadas al capitán Kurtz convierte el relato de aventuras en una investigación de los límites morales del ser humano. La fascinación y el horror conviven en la mirada del testigo. La novela utiliza una situación extrema para cuestionar la supuesta estabilidad de los valores civilizados.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El corazón de las tinieblas de la Biblioteca Conrad presenta la misma historia de Marlow y Kurtz, por lo que constituye otra edición de la obra. La línea de sombra comparte el uso de una experiencia marítima para explorar conflictos interiores, pero se centra en la madurez. La edición escolar permite trabajar especialmente la dimensión moral de la violencia colonial.",
+      "texto": "El corazón de las tinieblas, en la Biblioteca Conrad, presenta la misma historia desde otra edición y destaca el viaje de Marlow por el Congo. La línea de sombra también convierte una experiencia exterior en aprendizaje interior, pero se concentra en el tránsito hacia la madurez. Este relato escolar profundiza en la violencia y la ambigüedad moral.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "edad_recomendada",
         "titulo"
       ],
       "enlaces": [
         "isbn-9788420669809",
-        "isbn-9788411485838",
-        "isbn-9788477022275"
+        "isbn-9788411485838"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7e3061ddef0a4767",
+  "fuente_hash": "7e515936491a01b4",
   "origen": "copilot-web"
 }

@@ -1,55 +1,51 @@
 {
   "id": "isbn-9788432249136",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectura de ensayo breve para quien busca el argumento original de Virginia Woolf sobre escritura y autonomía. Parte de las charlas de 1928 que ligaron la creación literaria con el margen económico propio.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Dieciséis años orienta el acceso a un texto argumentativo sin trama de ficción. El tono es discursivo y sitúa la desigualdad de acceso a recursos en el contexto posterior al sufragio femenino.",
+      "texto": "A partir de los 16 años, el ensayo de Virginia Woolf interesa a lectores de feminismo e historia literaria. Parte de unas conferencias de 1928 sobre las condiciones que permitían a las mujeres dedicarse a escribir. Su argumento relaciona la creación literaria con la autonomía económica y la disponibilidad de un espacio propio.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El recorrido responde a una pregunta concreta sobre qué condiciones permiten escribir novelas con libertad. Revisa la distancia histórica entre aquella conferencia y el camino que aún quedaba por recorrer.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Traducción de Laura Pujol en tapa dura de Austral Editorial con acompañamiento ilustrado. Reúne en un volumen compacto el ensayo clásico pensado para consulta directa.",
+      "texto": "Una habitación propia incorpora ilustraciones y la traducción de Laura Pujol. Esta presentación acompaña visualmente el ensayo que Virginia Woolf elaboró a partir de sus intervenciones de 1928. El texto conserva su planteamiento sobre la relación entre independencia material y libertad creativa.",
       "evidencias": [
+        "titulo",
         "traduccion",
-        "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La posibilidad de escribir novelas depende, para Woolf, de condiciones materiales que históricamente no estuvieron al alcance de muchas mujeres. El ensayo relaciona los recursos económicos con la privacidad y la libertad intelectual. Su razonamiento surge del debate sobre la presencia femenina en la literatura de su época.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Al faro comparte la voz de Virginia Woolf, pero este volumen gira en torno a la conferencia sobre la creación femenina y no a una escena familiar costera. En La señora Dalloway el foco se desplaza hacia la novela de conciencia.",
+      "texto": "Tres guineas continúa las preocupaciones de Virginia Woolf sobre la posición social de las mujeres, pero amplía la reflexión hacia otras instituciones. Una habitación propia concentra su argumento en la independencia necesaria para escribir. El estuche Virginia Woolf reúne este ensayo con La señora Dalloway, una novela que permite conocer su vertiente narrativa.",
       "evidencias": [
         "afines_catalogo",
-        "traduccion",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408315261",
-        "isbn-9781836472568"
+        "isbn-9788419243782",
+        "isbn-9788426432827",
+        "isbn-9788491057352"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "742ae8004ee44e67",
-  "origen": "gemini-web"
+  "fuente_hash": "a3d18abe0b8684b6",
+  "origen": "copilot-web"
 }

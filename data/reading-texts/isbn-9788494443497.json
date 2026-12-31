@@ -4,27 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las anotaciones personales sobre el alzhéimer materno interesarán a lectores de literatura autobiográfica centrada en los cuidados. Su escritura conserva las impresiones surgidas durante las visitas a una residencia, con especial atención a los gestos que mantienen reconocible el vínculo familiar.",
+      "texto": "Cuaderno de 128 páginas para lectores dispuestos a afrontar el deterioro de una madre sin filtro literario. Annie Ernaux transcribe las visitas de los años ochenta con traducción de Lydia Vázquez Jiménez.",
       "evidencias": [
+        "numero_paginas",
+        "autores",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El deterioro cognitivo de la madre obliga a la narradora a reconsiderar la identidad de una persona cuya presencia había definido su propia vida. Las notas, publicadas sin modificaciones posteriores, registran el desconcierto emocional de aquel periodo hasta el fallecimiento materno en 1986.",
+      "texto": "La escritura funciona aquí como un desahogo inmediato tras cada visita a una residencia de ancianos, desde los años ochenta hasta la muerte en 1986. El conflicto se tensa entre el trastorno ante el Alzheimer y la persistencia de la voz, los gestos y la risa de la madre. Son 128 páginas transcritas sin retoque literario, con traducción de Lydia Vázquez Jiménez.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mujer helada presenta la experiencia femenina dentro de una estructura familiar que incluye el matrimonio y la maternidad. No he salido de mi noche contempla las relaciones familiares desde otra etapa vital, cuando una hija presencia la pérdida progresiva de autonomía de su madre.",
+      "texto": "Comparte la desnudez confesional con La mujer helada, pero abandona la ficción social por el registro bruto del duelo. Frente a El hombre joven, no busca el impulso creativo sino dejar constancia del estupor.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419047359",
         "isbn-9788494443404"
       ]
     }
@@ -32,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8bf2b00ef1b42ada",
-  "origen": "chatgpt-web"
+  "fuente_hash": "bc690cc17386b8b3",
+  "origen": "gemini-web"
 }

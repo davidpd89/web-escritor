@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Especialmente indicado para historiadores y lectores interesados en las crónicas de la monarquía castellana. El volumen reúne los relatos de Pero López de Ayala sobre distintos reinados e incorpora las enmiendas atribuidas a Eugenio de Llaguno Amirola.",
+      "texto": "Volumen de 672 páginas para investigadores de la monarquía castellana que trabajan con cronística bajomedieval anotada. Reúne los reinados de Pedro I, Enrique II, Juan I y Enrique III con las enmiendas de Llaguno Amirola.",
       "evidencias": [
-        "titulo",
+        "numero_paginas",
+        "autores",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Articula el relato regio de Pero López de Ayala junto al aparato crítico y las correcciones reunidas por Eugenio de Llaguno Amirola. Su enfoque es filológico y documental, concebido para cotejar testimonios de época.",
+      "evidencias": [
         "sinopsis_editorial",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La sucesión de los reinados de Don Pedro, Don Enrique II, Don Juan I y Don Enrique III organiza el contenido histórico. El tratamiento mediante crónicas permite estudiar tanto la trayectoria de la monarquía castellana como la forma de registrar los acontecimientos políticos.",
-      "evidencias": [
-        "titulo",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Crónica de los Señores Reyes Católicos Don Fernando y Doña Isabel de Castilla y de Aragón comparte la organización del relato histórico alrededor de las figuras monárquicas. Cronicas de los Reyes de Castilla abarca otros reinados y permite ampliar el estudio de la tradición cronística castellana.",
+      "texto": "Comparte el formato de crónica cortesana con Crónica de los Señores Reyes Católicos Don Fernando y Doña Isabel de Castilla y de Aragón, pero cubre el ciclo dinástico previo del siglo XIV. A diferencia de Islas Filipinas, no aborda geografía ultramarina sino sucesión regia.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781021214751"
+        "isbn-9781021214751",
+        "isbn-9781021218971"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d97e1af727135285",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ed1a3432b4bcdad2",
+  "origen": "gemini-web"
 }

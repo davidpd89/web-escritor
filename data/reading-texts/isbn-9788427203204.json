@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La sexta aventura de Greg Heffley combina sospechas de vandalismo escolar con una tormenta que encierra a su familia. Recomendada de 8 a 12 años, interesa a lectores del humor basado en malentendidos y convivencia forzada. Greg debe esperar a que desaparezca la nieve mientras teme las explicaciones que tendrá que dar por los desperfectos del colegio.",
+      "texto": "Sexta entrega de Diario de Greg, pensada de 8 a 12 años para quienes siguen los apuros de Greg Heffley. Una nevada deja a la familia encerrada justo cuando crecen las sospechas del colegio.",
       "evidencias": [
+        "saga_amazon",
         "edad_recomendada",
-        "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Los lectores de 8 a 12 años pueden seguir esta sexta entrega de 224 páginas. El conflicto reúne dos situaciones: una acusación por daños en el colegio y el aislamiento doméstico causado por una nevada. La historia utiliza el encierro familiar para aumentar las dificultades de Greg antes de que pueda resolver sus problemas escolares.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Diario de Greg 5: La cruda realidad aborda las dificultades de hacerse mayor y asumir nuevas responsabilidades, mientras que ¡Atrapados en la nieve! combina una acusación escolar con el encierro familiar durante una tormenta. Diario de Greg 7: Buscando plan continúa la serie con un conflicto relacionado con el baile de San Valentín. La sexta entrega concentra su humor en las sospechas que recaen sobre Greg y en su convivencia forzada con los Heffley.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 224 páginas y traducción de ESTEBAN MORAN ORTIZ, mantiene un avance ágil para lectores de 8 a 12 años. Llega en tapa dura, Kindle y audiolibro, útil para alternar lectura y escucha.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "traduccion",
+        "edad_recomendada",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Continúa el mismo tono y elenco que Diario de Greg 5 y Diario de Greg 7, pero concentra el conflicto en el encierro doméstico por el temporal. Es la entrega base frente a la reedición vinculada a Disney+.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788427200692",
@@ -37,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "491a20618ab35758",
-  "origen": "copilot-web"
+  "fuente_hash": "c6294c66e87b2790",
+  "origen": "gemini-web"
 }

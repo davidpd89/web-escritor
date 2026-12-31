@@ -4,45 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Fórmula 1 sirve de escenario a un romance de rivalidad recomendado desde los 16 años. Interesa a lectores que disfrutan de protagonistas enfrentados por motivos profesionales. Asher Vega intenta salvar su carrera mientras Chiara Roux busca empezar de nuevo en Altrossa, donde sus conflictos laborales adquieren una dimensión sentimental.",
+      "texto": "Una novela de 592 páginas para seguidores del romance en escuderías que buscan roce constante entre pilotos y entorno. Iryna Zubkova cruza el declive de Asher Vega con la llegada de Chiara Roux.",
       "evidencias": [
-        "edad_recomendada",
+        "titulo",
+        "numero_paginas",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los 16 años marcan la edad recomendada para esta novela romántica. Asher arrastra problemas personales que amenazan su carrera deportiva, mientras Chiara intenta dejar atrás una etapa insatisfactoria. Los enfrentamientos, los secretos y la atracción entre ambos sostienen una historia de relaciones emocionalmente complicadas.",
+      "texto": "A partir de los 16 años, aborda el pasado que persigue a Asher Vega, la presión de patrocinadores y los choques emocionales con Chiara Roux. En 592 páginas, el conflicto afectivo se sostiene con fricción constante más que con acción de pista. Exige gusto por el drama romántico de larga distancia.",
       "evidencias": [
         "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Asher Vega necesita recuperar el control de su trayectoria en la Fórmula 1, pero sus patrocinadores y su equipo están perdiendo la confianza en él. Chiara Roux llega a Altrossa buscando otro rumbo profesional. La convivencia laboral provoca choques constantes y obliga a ambos a enfrentarse a asuntos que preferían mantener ocultos.",
+      "texto": "El paso por Altrossa junta a un piloto de Fórmula 1 al límite con una compañera que busca empezar de cero. La tensión nace de ceder el control profesional y cruzar límites pactados entre secretos. Es un sports romance centrado en la colisión de dos heridas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Los cantos tintados y el contenido inédito distinguen esta versión especial de Acelerando en rojo. La novela de Iryna Zubkova. ir_zu se presenta en tapa dura y conserva su historia de rivalidad romántica dentro de la Fórmula 1. Los materiales adicionales constituyen la principal diferencia respecto a las ediciones ordinarias.",
+      "texto": "Esta edición especial en tapa dura de Crossbooks añade cantos tintados y material inédito a la novela de Iryna Zubkova. Destaca frente a otros formatos disponibles por su acabado de colección. Pensada para quienes valoran el objeto tanto como la lectura.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
         "edicion",
-        "autores"
+        "editorial",
+        "autores",
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Amor sin frenos comparte con Acelerando en rojo el ambiente competitivo de la Fórmula 1 y el desarrollo de una relación sentimental dentro del deporte profesional. La primera pertenece al cierre de Dirty Air, mientras que Acelerando en rojo concentra el conflicto en la crisis de Asher y la llegada de Chiara a Altrossa.",
+      "texto": "Comparte el asfalto y la tensión de circuito con Amor sin frenos, pero abre aquí el arco de sus protagonistas. Frente a Cuaderno de lecturas, ofrece la ficción completa en vez de un registro de notas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788408276890",
         "isbn-9788427055803"
       ]
     }
@@ -50,6 +56,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9decdde3da498405",
-  "origen": "copilot-web"
+  "fuente_hash": "682eac788673fd97",
+  "origen": "gemini-web"
 }

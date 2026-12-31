@@ -4,16 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, se recomienda a lectores que quieren organizar sus próximas lecturas y conservar impresiones de sus libros favoritos. Iryna Zubkova propone un espacio personal para registrar títulos, reconocer tropos y reflexionar sobre preferencias literarias.",
+      "texto": "Cuaderno de 208 páginas en tapa dura de Crossbooks para lectores jóvenes que quieren registrar títulos, arquetipos y metas anuales. Iryna Zubkova acompaña las fichas con notas sobre sus preferencias literarias. Conviene a quien disfruta llevando un archivo propio de lecturas.",
       "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "numero_paginas",
+        "formatos_disponibles",
+        "editorial",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Está recomendado desde los 14 años. Su contenido gira alrededor de géneros, personajes, tropos y experiencias lectoras, sin que se describan escenas violentas o sexuales propias del cuaderno. La principal exigencia es tener interés por analizar y registrar lecturas.",
+      "texto": "A partir de los 14 años, carece de conflictos narrativos, giros dramáticos o escenas sensibles. Sirve como espacio privado de consulta y escritura sin exigencias de trama. Apto para cualquier pausa entre novelas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,27 +24,26 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "No desarrolla una trama de ficción. Funciona como diario lector y herramienta de organización, con espacio para anotar libros pendientes, favoritos y proyectos personales. Los apartados sobre géneros y arquetipos ayudan a identificar qué elementos dejan huella en cada lectura.",
+      "texto": "Alterna páginas pautadas para anotar lecturas con un repaso breve de géneros, tropos y proyectos pendientes. Su utilidad depende por completo de la constancia de quien lo rellena a lo largo del año. Funciona como bitácora antes que como libro de consulta cerrado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Acelerando en rojo ofrece una novela de la misma creadora, mientras Cuaderno de lecturas permite registrar y valorar experiencias como esa. Fable propone una historia fantástica marcada por los peligros del mar; el cuaderno, en cambio, sirve para ordenar impresiones sobre obras de distintos géneros.",
+      "texto": "Sirve como complemento de estantería para Acelerando en rojo. Edición especial, pero no aporta relato propio. Frente a Fable: Libro Uno, cambia la aventura marítima por la organización del catálogo personal.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408316572",
-        "isbn-9788417854348"
+        "isbn-9788408316572"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "53506129a07bb93c",
-  "origen": "copilot-web"
+  "fuente_hash": "0ecdfcf6b287685e",
+  "origen": "gemini-web"
 }

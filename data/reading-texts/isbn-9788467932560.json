@@ -4,51 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer volumen de Akira interesa a lectores adultos de manga que disfrutan de los misterios en grandes ciudades futuristas. La hostilidad de neo Tokyo y las incógnitas que rodean a sus jóvenes protagonistas establecen el punto de partida de la historia.",
+      "texto": "Lectores de manga adulto que buscan el arranque fundacional de la ciencia ficción japonesa hallan en 350 páginas el primer tomo de Katsuhiro Otomo. Sitúa a Tetsuo en una metrópolis convulsa.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El secreto de Akira constituye el centro de una intriga que altera la existencia de un grupo de compañeros. La incertidumbre sobre aquello que han encontrado y el entorno urbano caótico sostienen una narración de creciente amenaza.",
+      "texto": "El enigma en torno a Akira arrastra a Tetsuo y a su grupo hacia el desorden de la megalópolis de Neo Tokyo. Katsuhiro Otomo construye un thriller de ciencia ficción donde el secreto oculto altera el destino colectivo. Sus 350 páginas sostienen una escalada urbana y psicológica sin pausas.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Norma Editorial recupera Akira en su edición original, con un primer volumen de 350 páginas. Esta presentación permite comenzar la colección siguiendo la versión original del manga de Katsuhiro Otomo.",
+      "texto": "Esta edición en tapa blanda de Norma Editorial recupera el planteamiento original del manga en un tomo de 350 páginas. Marca el punto de partida frente a las reediciones posteriores.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "autores",
-        "sinopsis_editorial",
+        "edicion",
         "numero_paginas",
+        "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Akira color ofrece otra presentación de la misma historia y mantiene el misterio que da origen al conflicto. Su diferencia reside en el tratamiento gráfico a todo color y el gran formato de esa colección, por lo que ambas versiones comparten el contenido narrativo de partida.",
+      "texto": "Akira color 01 comparte el arranque argumental en Neo Tokyo, pero este volumen conserva la presentación original frente al coloreado integral. Frente a Akira color 02, abre el arco en lugar de continuarlo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467968248",
-        "isbn-9788467968255",
-        "isbn-9788467968262",
-        "isbn-9788467968293",
-        "isbn-9788467968279"
+        "isbn-9788467968255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fc4f504a48c9ea12",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f00f799edf29d10e",
+  "origen": "gemini-web"
 }

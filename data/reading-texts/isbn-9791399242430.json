@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aunque estemos rotos: 49 (Narrativa), de Angelina Peraza, se sitúa en relatos y narrativa contemporánea. Kálathos Ediciones SL lo publica en castellano, y el título lo identifica con el número 49 dentro de Narrativa.",
+      "texto": "Quienes prefieren cuentos corales sobre grietas domésticas tienen en Angelina Peraza una colección de 180 páginas. Abre con Nada, una pieza centrada en la incomodidad dentro de casa.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Varias voces enlazan heridas de niñez, silencios heredados y un humor contenido. El conflicto gira en torno a lo que pesa en el hogar y a cómo la lectura ayuda a nombrar la identidad.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "180 páginas tiene Aunque estemos rotos: 49 (Narrativa) en tapa blanda, ISBN 9791399242430. Kálathos Ediciones SL firma esta edición en castellano fechada el 2026-11-10, sin Kindle recogido.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "isbn13"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos autobiográficos: Volumen I (Narrativas hispánicas), de Álvaro Pombo, comparte la forma breve del cuento y añade el componente autobiográfico en el título. Aunque estemos rotos: 49 (Narrativa), de Angelina Peraza, se presenta como relatos sin esa marca autobiográfica.",
+      "texto": "Con Al otro lado comparte la apuesta por el relato contemporáneo de atmósfera tensa, pero aquí el anclaje es más doméstico y familiar. Frente a Una nube de periodistas, el humor es más seco y convive con el desgarro íntimo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788433947840"
+        "isbn-9788419550132",
+        "isbn-9791388386008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7fc1aba697799b41",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a85b3198ad661fde",
+  "origen": "gemini-web"
 }

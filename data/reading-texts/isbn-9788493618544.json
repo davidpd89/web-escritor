@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños de 5 a 6 años que comienzan a explorar los libros ilustrados y las historias sin texto. La narración sigue a una niña durante un día de playa y utiliza imágenes en dos tonos de acuarela para desarrollar visualmente la historia.",
+      "texto": "De 5 a 6 años, resulta idóneo para quienes buscan un álbum ilustrado sin texto donde el ritmo lo marcan las miradas. Suzy Lee construye el juego de una niña frente al mar con solo dos matices de acuarela.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "mas_vendidos_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "La edad recomendada es de 5 a 6 años. Tiene 40 páginas y está publicado en tapa dura. Es un libro sin palabras cuya historia se desarrolla mediante ilustraciones en dos tonos de acuarela.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Río, la perrita negra también cuenta una historia mediante situaciones protagonizadas por personajes cercanos al mundo infantil, aunque introduce el encuentro con un cachorro maltratado. La ola opta por una experiencia visual sin palabras, centrada en una niña y su jornada en la playa.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 40 páginas en tapa dura y franja de 5 a 6 años, ofrece una secuencia visual limpia que admite lecturas repetidas sin cansar. Barbara Fiore Editora apuesta por un objeto compacto centrado en la composición gráfica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Comparte con Río, la perrita negra la sensibilidad plástica de Suzy Lee, aunque aquí no hay trama de rescate sino un diálogo lúdico con la marea. A diferencia de La música del mar, prescinde de palabras para apoyarse por entero en el trazo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399153354"
+        "isbn-9791399153354",
+        "isbn-9788416733279"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f492ba6fadfb90e6",
-  "origen": "chatgpt-web"
+  "fuente_hash": "446f1bb65a74691c",
+  "origen": "gemini-web"
 }

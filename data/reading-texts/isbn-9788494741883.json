@@ -1,47 +1,41 @@
 {
   "id": "isbn-9788494741883",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores juveniles desde los 14 años que entran en la historia del hip hop por la novela gráfica encuentran el primer volumen. El Bronx de finales de los setenta acoge el nacimiento del movimiento global.",
+      "texto": "Desde 14 años, encaja con lectores interesados en la genealogía del hip hop en el Bronx de finales de los setenta: Ed Piskor abre la saga con retratos de DJs, raperos y grafiteros.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "autores",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El inicio indicado en los 14 años acompaña las 112 páginas de los raperos, los DJs y los artistas de grafiti legendarios. Las noches neoyorquinas traen a The Clash, Keith Haring y Blondie.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La saga de culto ganadora del Premio Eisner traza los retratos documentados del movimiento convertido en global. La atmósfera única de la época se recrea con suma agudeza en el dibujo.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra cruza la crónica musical con la escena nocturna neoyorquina, donde aparecen figuras como The Clash, Keith Haring o Blondie. Su enfoque combina la documentación de archivo con una puesta en página de ritmo acelerado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro Red Room se anuncia como el cómic no apto para todos los públicos de Ed Piskor. El libro Hip Hop Family Tree se anuncia desde los 14 años como la epopeya documentada del Bronx.",
+      "texto": "Frente a Red Room, abandona el giro extremo y perturbador para centrarse en la historia cultural documentada. Con España partida en dos comparte la ambición divulgativa en viñetas, pero cambia la guerra civil por una escena musical.",
       "evidencias": [
         "afines_catalogo",
-        "edad_recomendada",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411404235"
+        "isbn-9788411404235",
+        "isbn-9788491998686"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b600b379a30b4357",
-  "origen": "meta-web"
+  "fuente_hash": "16721c2b5707898b",
+  "origen": "gemini-web"
 }

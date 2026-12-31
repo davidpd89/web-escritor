@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788434506640",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años, para lectoras y lectores que quieren a los galos compitiendo en los juegos olímpicos. La aldea irreductible resiste en el año 50 antes de Jesucristo frente a los romanos.",
+      "texto": "De 9 a 12 años, quienes disfrutan del cruce entre cine y viñetas encontrarán aquí la participación de los galos en los juegos olímpicos frente a campamentos como Babaorum o Laudanum. René Goscinny figura como autor.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Se recomienda de 9 a 12 años y el álbum de la película suma 72 páginas. Los campamentos de Babaorum, Aquarium, Laudanum y Petibonum sitúan el humor frente a las guarniciones romanas.",
+      "modulo": "como_se_utiliza",
+      "texto": "Sirve como complemento directo tras ver la película para repasar sus escenas deportivas en formato ilustrado. Sus ilustraciones de Albert Uderzo ordenan la acción en secuencias claras.",
       "evidencias": [
-        "edad_recomendada",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 72 páginas en tapa dura, supera el metraje habitual de álbum breve y encaja en la franja de 9 a 12 años. El formato rígido resiste el uso repetido de lectores jóvenes.",
+      "evidencias": [
         "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La participación de los héroes en los juegos olímpicos mueve la aventura, con la aldea irreductible resistiendo a los romanos en el año 50 antes de Jesucristo. El deporte sustituye al viaje de encargo y pone a los galos a medirse compitiendo, en el álbum de la película.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
+        "formatos_disponibles",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y Cleopatra lleva a los héroes a conocer a la faraona fuera de la Galia. Astérix en los Juegos Olímpicos los pone a competir en los juegos, en álbum de la película.",
+      "texto": "Frente a Astérix en Bretaña y Astérix y los normandos, reúne la experiencia en un solo volumen vinculado a la pantalla en vez de un álbum doble. Con Astérix y Cleopatra comparte el humor de escapada fuera de la aldea.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469602539"
@@ -42,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4b092b935a57eda6",
-  "origen": "meta-web"
+  "fuente_hash": "a89fa9281ba0049f",
+  "origen": "gemini-web"
 }

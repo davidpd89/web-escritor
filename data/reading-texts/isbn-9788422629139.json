@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El séptimo y último volumen del Ciclo de la Fundación interesa a quienes desean completar la serie de Isaac Asimov. Su posición dentro de una saga de siete entregas lo sitúa como lectura de cierre, no como punto de partida. La obra pertenece al ámbito de la ciencia ficción galáctica desarrollado en el ciclo.",
+      "texto": "La séptima entrega del Ciclo de la Fundación, pensada para los lectores que completan el recorrido de Isaac Asimov. Funciona como un cierre de serie en la tapa blanda o el bolsillo de Círculo de Lectores.",
       "evidencias": [
         "saga_amazon",
-        "genero_amazon",
-        "autores"
+        "autores",
+        "formatos_disponibles",
+        "editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fundación y Tierra ocupa el cierre del Ciclo de la Fundación, una serie de siete volúmenes de Isaac Asimov. Su lugar en la secuencia permite abordarla como continuación de las entregas anteriores. La clasificación de ciencia ficción la vincula al mismo universo narrativo que las restantes novelas del ciclo.",
+      "texto": "Funciona como remate de un arco de siete títulos, por lo que exige conocer la mitología previa de la saga. Su presencia en formatos compactos facilita la relectura o el cierre de estantería.",
       "evidencias": [
         "saga_amazon",
-        "genero_amazon",
-        "autores",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hacia la Fundación se centra en Hari Seldon y en la lucha política por controlar la psicohistoria durante la crisis del Imperio Galáctico. Fundación y Tierra ocupa el extremo final del mismo ciclo. Bóvedas de acero / El sol desnudo ofrece otra vertiente de la ciencia ficción de Asimov, con sociedades futuras condicionadas por la tecnología.",
+      "texto": "A diferencia de Hacia la Fundación y Preludio a la Fundación, que se sitúan en los cimientos y la psicohistoria, aquí se aborda el tramo final del ciclo. Frente a Bóvedas de acero / El sol desnudo, amplía la escala de serie frente al relato de investigación.",
       "evidencias": [
         "afines_catalogo",
         "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788498006124",
+        "isbn-9788498004953",
         "isbn-9788498891294"
       ]
     }
@@ -37,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ca28fea5445c1643",
-  "origen": "copilot-web"
+  "fuente_hash": "e5115c3007042888",
+  "origen": "gemini-web"
 }

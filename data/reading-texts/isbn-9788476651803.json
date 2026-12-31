@@ -4,30 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Resulta útil para quien busca esta edición de 1992 preparada por Marisa Sotelo Vázquez. El ejemplar conserva el formato de rústica y el trabajo filológico de Promociones y Publicaciones Universitarias.",
+      "texto": "Lectores de Emilia Pardo Bazán que busquen una novela suya extensa tienen aquí La quimera en edición de Marisa Sotelo Vázquez. La publicó en Barcelona Promociones y Publicaciones Universitarias en 1992, dentro de Universitas-21.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La propuesta prioriza el texto anotado y el respaldo académico frente a una lectura ligera de bolsillo. Con 624 páginas en esta referencia, exige constancia de estudio desde el primer capítulo.",
+      "texto": "La quimera se ofrece en la edición preparada por Marisa Sotelo Vázquez para Universitas-21. Es la primera edición de Promociones y Publicaciones Universitarias, aparecida en Barcelona en 1992 con más de seiscientas páginas.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Sud-Exprés y otros relatos, no reúne piezas breves sino un volumen unitario de largo aliento. Con El Cisne de Vilamorta comparte el catálogo de la autora, pero cambia el peso del aparato crítico.",
+      "texto": "Sud-Exprés y otros relatos reúne ocho cuentos ferroviarios de Pardo Bazán con intriga, humor y mirada social. Frente a esa lectura breve y variada, La quimera exige seguir una sola novela de 624 páginas en la edición de Marisa Sotelo Vázquez.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788496663176",
         "isbn-9791399280838"
       ]
     }
@@ -35,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "90b1a19659e79c60",
-  "origen": "gemini-web"
+  "fuente_hash": "d07fde07316be66d",
+  "origen": "meta-web"
 }

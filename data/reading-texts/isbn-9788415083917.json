@@ -4,32 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de novela histórica que entran en la Rusia de las guerras napoleónicas. León Tolstói entrelaza a Pierre Bezújov, Andréi Bolkonski y Natasha Rostova con los acontecimientos que transformaron Europa.",
+      "texto": "Una panorámica de 512 páginas para quienes buscan drama histórico de gran escala con familias como los Bezújov, Bolkonski y Rostova. León Tolstói entrelaza campaña militar y vida íntima en la Rusia del XIX.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "titulo",
+        "numero_paginas",
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los campos de batalla conviven con las intrigas políticas, la vida cotidiana y las relaciones familiares. El amor, el destino, la muerte y la fe atraviesan a sus familias aristocráticas en tiempos de incertidumbre.",
+      "texto": "Alterna frentes bélicos y salones para medir cómo la historia pública altera afectos, fe y decisiones cotidianas. El conflicto no separa la épica de la psicología privada.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Jorge Fymark Vidovic López firma su traducción, su edición crítica y su prólogo desde el ruso. Alba la publica en tapa dura con 512 páginas, frente a su primera edición completa de Moscú en 1869.",
+      "texto": "Esta entrega en tapa dura de Alba Editorial incluye traducción, edición crítica y prólogo de Jorge Fymark Vidovic López. Condensada en un tomo, facilita consultar la obra sin repartirla en entregas separadas.",
       "evidencias": [
-        "traduccion",
-        "sinopsis_editorial",
         "edicion",
-        "numero_paginas"
+        "editorial",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Guerra y paz: Volumen II se sitúa en Moscú en 1812 como continuación de su historia. Jadzhi Murat enfrenta la vida sencilla del Cáucaso a su tradición, frente a las familias aristocráticas que aquí se entrelazan.",
+      "texto": "Comparte materia y cronología con Guerra y paz: Volumen II, pero reúne el arco en un único volumen anotado en lugar de parcelarlo. Frente a Jadzhi Murat, abre el foco hacia la Europa napoleónica y las sagas cortesanas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "91ac41062c1a5649",
-  "origen": "meta-web"
+  "fuente_hash": "c821f95004923a60",
+  "origen": "gemini-web"
 }
