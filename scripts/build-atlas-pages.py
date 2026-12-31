@@ -49,7 +49,7 @@ CSS_OLD = '<link rel="stylesheet" href="/assets/v1-cuaderno-topics.css?v=1"><lin
 CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=8">'
 # 25/12/2026 (David): el Atlas no depende del catálogo. Cargaba reading-catalogue.css y cada cambio de versión de esa hoja
 # obligaba a regenerar esta página; ahora tiene su propia copia de las reglas que usa.
-CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=2"><link rel="stylesheet" href="/assets/v1-atlas.css?v=8">'
+CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=3"><link rel="stylesheet" href="/assets/v1-atlas.css?v=8">'
 # Página de ciudad (27/12): misma base que el índice (atlas-base.css) y las reglas de ficha copiadas en v1-atlas.css.
 CSS_CITY = CSS_HUB
 HUB_SCRIPT = '<script defer src="/assets/atlas-catalogue.js?v=3"></script>'
@@ -261,7 +261,7 @@ def jsonld(canonical: str, name: str, description: str, modified: str, crumbs: l
 
 
 CSP_COLECCIONES = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">')
-MEDICION = '<script defer src="/script.js?v=202610-launch-36"></script>'
+MEDICION = '<script defer src="/script.js?v=202610-launch-37"></script>'
 
 
 # La letra es `font-display: optional`: si no llega con la página, la primera visita se queda en Arial (28/12). El catálogo

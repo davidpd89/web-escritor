@@ -35,9 +35,19 @@ class TelegramFabTest(unittest.TestCase):
 
     def test_no_tapa_los_filtros_en_movil(self):
         css = (ROOT / "assets" / "v1-recommendations.css").read_text(encoding="utf-8")
-        self.assertIn("body:has(.catalogue-refine[open]) .dp-telegram-fab{display:none}", css)
-        self.assertIn("body:has(.catalogue-mobile-tools) .dp-telegram-fab{bottom:", css)
-        self.assertIn("body:has(.catalogue-mobile-tools):has(.back-to-top.is-visible) .dp-telegram-fab{visibility:hidden}", css)
+        self.assertIn("html.v1[data-filtros-abiertos] .dp-telegram-fab{display:none}", css)
+        self.assertIn("html.v1 .dp-telegram-fab[data-con-barra]{bottom:", css)
+        self.assertIn("html.v1[data-volver-arriba] .dp-telegram-fab[data-con-barra]{visibility:hidden}", css)
+        # Cada marca del CSS la pone un guion: sin él, el botón taparía los filtros.
+        for guion, marca in (("v1-shell.js", "data-con-barra"), ("v1-shell.js", "data-con-comunidad"),
+                             ("../script.js", "data-volver-arriba"), ("assistant-widget.js", "data-asistente")):
+            self.assertIn(marca, css)
+            self.assertIn(marca, (ROOT / "assets" / guion).read_text(encoding="utf-8"), guion)
+
+    def test_sin_estilo_no_hay_boton(self):
+        """En el 404 bajo /recomendaciones/ faltaba la hoja y los iconos ocupaban todo el ancho."""
+        shell = (ROOT / "assets" / "v1-shell.js").read_text(encoding="utf-8")
+        self.assertEqual(shell.count("if (!conEstiloFab() ||"), 2)
 
 
 if __name__ == "__main__":

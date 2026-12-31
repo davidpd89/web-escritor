@@ -307,7 +307,7 @@
         style.dataset.assistantWidgetStyle = 'true';
         document.head.append(style);
       }
-      import('/assets/assistant-widget.js?v=2').catch(() => {});
+      import('/assets/assistant-widget.js?v=3').catch(() => {});
     };
     const schedule = () => {
       if ('requestIdleCallback' in window) requestIdleCallback(load, { timeout: 1400 });
@@ -334,7 +334,7 @@
           style.dataset.assistantWidgetStyle = 'true';
           document.head.append(style);
         }
-        import('/assets/assistant-widget.js?v=2')
+        import('/assets/assistant-widget.js?v=3')
           .then(() => q('.assistant-widget__launcher')?.click())
           .catch(() => { location.href = '/asistente/'; });
       });
@@ -858,8 +858,21 @@
   const TELEGRAM_FAB_URL = 'https://t.me/todos_libros_dp';
   // El de WhatsApp va a su izquierda y hereda sus reglas (cuándo se esconde y dónde se coloca).
   const WHATSAPP_FAB_URL = 'https://whatsapp.com/channel/0029VbA1LByGOj9glpneqU28';
+  // La página de error 404 bajo /recomendaciones/ no carga v1-recommendations.css: sin él, los iconos salían
+  // sin estilo y a todo el ancho.
+  const conEstiloFab = () => /^\/recomendaciones(\/|$)/.test(location.pathname)
+    && !!document.querySelector('link[rel~="stylesheet"][href*="v1-recommendations"]');
+
+  // Lo que la página tiene se anota en el propio botón: como body:has(...) en el CSS, cada cambio del
+  // catálogo volvía a calcular el estilo de toda la página (31/12).
+  function marcarFab(link) {
+    link.toggleAttribute('data-con-barra', !!document.querySelector('.catalogue-mobile-tools'));
+    link.toggleAttribute('data-con-comunidad', !!document.querySelector('.catalogue-community__join--telegram'));
+    document.body.append(link);
+  }
+
   function addWhatsappFab() {
-    if (!/^\/recomendaciones(\/|$)/.test(location.pathname) || document.querySelector('.dp-whatsapp-fab')) return;
+    if (!conEstiloFab() || document.querySelector('.dp-whatsapp-fab')) return;
     const link = document.createElement('a');
     link.className = 'dp-telegram-fab dp-whatsapp-fab';
     link.href = WHATSAPP_FAB_URL;
@@ -868,11 +881,11 @@
     link.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 21l1.6-4.7A9 9 0 1 1 8 19.6L3 21z"/><path d="M9 8.5c-.4 3 3 6.6 6.3 6.5l.7-1.6-2.2-1-1 1c-1.2-.4-2.3-1.6-2.8-2.7l1-1-1-2.2-1 1z" fill="currentColor" stroke="none"/></svg>'
       + '<span class="dp-telegram-fab__label" aria-hidden="true">Novedades en WhatsApp</span>';
     link.addEventListener('click', () => emit('whatsapp_fab_click', { path: location.pathname }));
-    document.body.append(link);
+    marcarFab(link);
   }
 
   function addTelegramFab() {
-    if (!/^\/recomendaciones(\/|$)/.test(location.pathname) || document.querySelector('.dp-telegram-fab')) return;
+    if (!conEstiloFab() || document.querySelector('.dp-telegram-fab')) return;
     const link = document.createElement('a');
     link.className = 'dp-telegram-fab';
     link.href = TELEGRAM_FAB_URL;
@@ -881,7 +894,7 @@
     link.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.4 3.6 2.9 10.8c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.5c.3-1.3-.5-1.8-1.4-1.5zM9.6 14.4l-.4 4.1-1.4-4.6 10.4-6.6-8.6 7.1z"/></svg>'
       + '<span class="dp-telegram-fab__label" aria-hidden="true">Novedades en Telegram</span>';
     link.addEventListener('click', () => emit('telegram_fab_click', { path: location.pathname }));
-    document.body.append(link);
+    marcarFab(link);
   }
 
   function initLrbHeaderV2() {

@@ -79,7 +79,7 @@ HASH_LOCK_PATH = ROOT / "scripts" / "asset-version-hashes.json"
 # that changes the given asset. Then run this checker; it will list every
 # page still on the old version, or still completely unversioned.
 TRACKED_ASSETS = {
-    "script.js": "202610-launch-36",
+    "script.js": "202610-launch-37",
     "email-reveal.js": "5",
     "styles.css": "202609-launch-1",
     "v1-fonts.css": "3",
@@ -97,7 +97,7 @@ TRACKED_ASSETS = {
     "v1-reflow-hardening-v7.css": "1",
     "v1-text-resilience-v8.css": "1",
     "v1-shell.css": "23",
-    "v1-shell.js": "57",
+    "v1-shell.js": "58",
     "v1-components.css": "3",
     "v1-families.css": "2",
     "newsletter-general.js": "6",
@@ -112,7 +112,7 @@ TRACKED_ASSETS = {
     "editoriales.css": "5",
     "v1-identity.css": "4",
     "v1-tools-publishing.css": "1",
-    "v1-recommendations.css": "6",
+    "v1-recommendations.css": "7",
     "v1-findability.css": "5",
     "v1-book.css": "4",
     "v1-editoriales-detail.css": "1",
@@ -122,7 +122,7 @@ TRACKED_ASSETS = {
     "noveris.css": "1",
     "v1-cuaderno-topics.css": "1",
     "v1-atlas.css": "8",
-    "atlas-base.css": "2",
+    "atlas-base.css": "3",
     "atlas-catalogue.js": "3",
     "v1-community.css": "5",
     "v1-catalogue-community.css": "3",
@@ -198,7 +198,7 @@ TRACKED_ASSETS = {
     "lista-busca.js": "1",
     "reading-list.css": "2",
     "reading-catalogue.css": "120",
-    "reading-catalogue.js": "114", "entrevista.css": "2",
+    "reading-catalogue.js": "115", "entrevista.css": "2",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "4",
     "v1-samuel.css": "2",
@@ -210,7 +210,7 @@ TRACKED_ASSETS = {
     "objeto-heredado.css": "3",
     "objeto-heredado.js": "1",
     "writer-tools.js": "2",
-    "assistant-widget.js": "2",
+    "assistant-widget.js": "3",
     "assistant-widget.css": "1",
     "assistant-widget-core.mjs": "1",
 }

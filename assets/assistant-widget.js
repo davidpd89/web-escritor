@@ -108,6 +108,7 @@ function mountAssistantWidget() {
 
   root.append(panel, hint, launcher);
   document.body.append(root);
+  document.documentElement.setAttribute('data-asistente', '');
 
   let frame = null;
   let frameReady = false;

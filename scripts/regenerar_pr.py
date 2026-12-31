@@ -67,7 +67,7 @@ def siguiente_version(version):
 def subir_version(asset, version, root=ROOT, chequeo=CHEQUEO):
     """Sube la versión en los ficheros seguidos y en TRACKED_ASSETS. Devuelve la nueva.
 
-    06/12 (#1859): `script.js?v=202610-launch-36` no era «numérica», se avisaba y se devolvía None; el asset seguía
+    06/12 (#1859): `script.js?v=202610-launch-37` no era «numérica», se avisaba y se devolvía None; el asset seguía
     cambiado y regenerar() daba 20 rondas para acabar en «no convergen». Sin número final se para aquí, con el motivo.
     """
     nueva = siguiente_version(version)
