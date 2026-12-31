@@ -14,6 +14,7 @@ from __future__ import annotations
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'scripts'))
 import arbol_publicado  # noqa: E402  (árbol publicado: versionado + generado en disco)
+import tarjetas_compartir  # noqa: E402  (imagen al compartir)
 from reparto import repartir  # noqa: E402  (las páginas, entre los núcleos de la máquina)
 import argparse
 import base64
@@ -1157,6 +1158,7 @@ def apply_shell(original: str, rel_path: str, nav: dict, by_id: dict[str, Entry]
     new_text = apply_support_note(new_text, has_note)
     new_text = apply_public_csp(new_text, rel_path)
     new_text = apply_referrer_policy(new_text, rel_path)
+    new_text = tarjetas_compartir.aplicar(new_text, rel_path)
 
     return new_text
 

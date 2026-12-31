@@ -69,16 +69,16 @@ def render(channels: list[dict]) -> str:
   <meta property="og:description" content="{META_DESCRIPTION}" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://davidportodiaz.com/apoyar/" />
-  <meta property="og:image" content="https://davidportodiaz.com/assets/david-porto-imagen-compartir.jpg" />
-  <meta property="og:image:width" content="1731" />
-  <meta property="og:image:height" content="909" />
+  <meta property="og:image" content="https://davidportodiaz.com/assets/compartir/inicio.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Apoya este proyecto | David Porto Díaz" />
   <meta property="og:locale" content="es_ES" />
   <meta property="og:site_name" content="David Porto Díaz" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Apoya este proyecto | David Porto Díaz" />
   <meta name="twitter:description" content="{META_DESCRIPTION}" />
-  <meta name="twitter:image" content="https://davidportodiaz.com/assets/david-porto-imagen-compartir.jpg" />
+  <meta name="twitter:image" content="https://davidportodiaz.com/assets/compartir/inicio.jpg" />
   <meta name="twitter:image:alt" content="Apoya este proyecto | David Porto Díaz" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="/favicon.ico" sizes="any" />
