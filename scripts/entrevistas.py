@@ -5,12 +5,14 @@ Formato: data/entrevistas/README.md. La página la pinta build-reading-catalogue
 """
 from __future__ import annotations
 
+import functools
 import json
 import re
 from html import escape
 from urllib.parse import quote
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parents[1]
 BASE = '/recomendaciones/entrevistas/'
 SECCION = 'La voz del libro'  # nombre de la sección (30/12, propuesta de ChatGPT: se entiende a la primera)
 LEMA = 'Conversaciones con quienes escriben, traducen, ilustran y narran'
@@ -23,6 +25,68 @@ REQUIRED = ('slug', 'nombre', 'oficio', 'profesion', 'libro', 'frase', 'foto', '
 
 class InterviewError(ValueError):
     pass
+
+
+def _isbn13(texto):
+    return (isinstance(texto, str) and re.fullmatch(r'97[89][0-9]{10}', texto) is not None
+            and sum(int(d) * (3 if n % 2 else 1) for n, d in enumerate(texto)) % 10 == 0)
+
+
+def _valida_vinculos(path, item):
+    """Lo que une la entrevista con el resto de la web y con la web y las redes de la persona. Todo opcional."""
+    if item.get('autor') and not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', item['autor']):
+        raise InterviewError(f'{path.name}: autor es el slug de su ficha en /recomendaciones/autores/')
+    isbn = item.get('isbn', [])
+    if not isinstance(isbn, list) or not all(map(_isbn13, isbn)):
+        raise InterviewError(f'{path.name}: isbn es una lista de ISBN de 13 cifras válidos')
+    for red in item.get('redes', []):
+        if not str(red.get('nombre') or '').strip() or not re.match(r'https://[^/ ]+[.][^/ ]+', str(red.get('url') or '')):
+            raise InterviewError(f'{path.name}: cada red lleva nombre y url con https://')
+        if re.search(r'amazon[.]|amzn[.]', red['url']):
+            raise InterviewError(f'{path.name}: los enlaces de Amazon van en libro_enlace, no en redes')
+    if item.get('actualizada') and not (re.fullmatch(r'[0-9]{4}-[0-9]{2}-[0-9]{2}', item['actualizada']) and item['actualizada'] >= item['fecha']):
+        raise InterviewError(f'{path.name}: actualizada AAAA-MM-DD, no anterior a fecha')
+
+
+@functools.lru_cache(maxsize=2)
+def publicadas(root: Path = ROOT) -> tuple[dict, ...]:
+    """Las que se enseñan de verdad: aprobadas y sin la de ejemplo."""
+    return tuple(e for e in load(root) if not e.get('ejemplo'))
+
+
+def de_autor(slug):
+    """Su entrevista más reciente, para enlazarla desde su ficha; None si no hay."""
+    return next((e for e in publicadas() if slug and e.get('autor') == slug), None)
+
+
+def de_libro(isbn):
+    """Entrevistas que hablan de esta edición, para enlazarlas desde su ficha."""
+    return [e for e in publicadas() if isbn and isbn in e.get('isbn', [])]
+
+
+@functools.lru_cache(maxsize=2)
+def isbn_entrevistados(root: Path = ROOT) -> frozenset[str]:
+    """Libros con entrevista publicada: los únicos autopublicados con página (portada_provisional.en_la_web).
+
+    Lo consulta también la carga: un fichero mal escrito aquí se salta (lo rechaza load() en la PR), nunca la para."""
+    out = set()
+    for path in (root / 'data' / 'entrevistas').glob('*.json'):
+        try:
+            item = json.loads(path.read_text(encoding='utf-8'))
+            if item.get('aprobada') is True and not item.get('ejemplo'):
+                out.update(x for x in item.get('isbn') or [] if _isbn13(x))
+        except (OSError, ValueError, AttributeError, TypeError):
+            continue
+    return frozenset(out)
+
+
+def url(item):
+    return f"{BASE}{item['slug']}/"
+
+
+def enlace_desde_ficha(item, texto):
+    """La línea que lleva de la ficha del autor o del libro a la entrevista."""
+    return f'<p><a class="text-action" href="{url(item)}">{escape(texto)}</a></p>'
 
 
 def load(root: Path) -> list[dict]:
@@ -51,6 +115,7 @@ def load(root: Path) -> list[dict]:
                 raise InterviewError(f'{path.name}: no existe la imagen {img}')
         if len(item.get('propias', [])) > 5:
             raise InterviewError(f'{path.name}: como mucho 5 preguntas propias')
+        _valida_vinculos(path, item)
         if item.get('aprobada') is True:          # sin su permiso por escrito no se enseña
             out.append(item)
     return sorted(out, key=lambda x: (x['fecha'], x['slug']), reverse=True)
@@ -178,14 +243,28 @@ def listado(items, pestanas, pie):
             f'<div class="solapa-pie">{pie}</div>')
 
 
-def cuerpo(item, url, canales):
-    """El <main> de una entrevista. Bloques fijos; el que no tenga respuesta no se pinta."""
+def _donde_seguir(item, ficha_autor, libros):
+    """Su web y sus redes (enlace normal, sin nofollow: es su sitio y lo ha dado ella) y sus páginas en esta web."""
+    propias = [(f'{escape(x["nombre"])}{NUEVA_PESTANA}', f'{escape(x["url"])}" target="_blank" rel="noopener') for x in item.get('redes', [])]
+    propias += [('Su ficha y sus libros', escape(ficha_autor))] if ficha_autor else []
+    propias += [(escape(titulo), escape(href)) for titulo, href in libros]
+    if not propias:
+        return ''
+    return (f'<div class="solapa-lado__sigue"><p class="solapa-etiqueta">Dónde seguir a {escape(item["nombre"])}</p><ul>'
+            + ''.join(f'<li><a href="{href}">{texto}</a></li>' for texto, href in propias) + '</ul></div>')
+
+
+def cuerpo(item, url, canales, ficha_autor='', libros=()):
+    """El <main> de una entrevista. Bloques fijos; el que no tenga respuesta no se pinta.
+
+    `ficha_autor` y `libros` (título, dirección) son sus páginas en el catálogo, si las tiene."""
     nombre = item['nombre']
     aviso = ('<p class="solapa-aviso"><strong>Ejemplo de formato.</strong> La persona, su libro y las respuestas son inventados y las fotos son '
              'de archivo (Pexels); sirve para ver cómo quedará tu entrevista.</p>') if item.get('ejemplo') else ''
     portada = (f'<img src="{escape(item["libro_portada"])}" alt="Portada de {escape(item["libro"])}" width="400" height="600" decoding="async">'
                if item.get('libro_portada') else '')
-    comprar = _enlace(item['libro_enlace'], item.get('libro_boton', 'Ver el libro'), 'solapa-boton') if item.get('libro_enlace') else ''
+    destino = item.get('libro_enlace') or (libros[0][1] if libros else '')
+    comprar = _enlace(destino, item.get('libro_boton', 'Ver el libro'), 'solapa-boton') if destino else ''
     cabecera = (f'<header class="solapa-portada">{cabecera_seccion("p")}<div class="solapa-cabecera"><div class="solapa-cabecera__texto">'
                 f'<p class="solapa-etiqueta">Entrevista · {escape(item["profesion"])}</p><h1><span class="solapa-nombre">{escape(nombre)}</span></h1>'
                 f'<p class="solapa-frase">«{escape(item["frase"])}»</p>{compartir(url, nombre)}</div>'
@@ -217,7 +296,7 @@ def cuerpo(item, url, canales):
         for n, (ident, sobre, titulo, dentro) in enumerate((x for x in bloques if x[3]), 1))
     red = lambda nombre_red, href, que: (f'<li><a href="{escape(href)}" target="_blank" rel="noopener"><span class="solapa-red">{_icono(nombre_red)}</span>'
                                          f'<span><strong>{nombre_red}</strong><small>{que}</small></span>{NUEVA_PESTANA}</a></li>')
-    lado = ('<aside class="solapa-lado" aria-label="Más en la web">'
+    lado = ('<aside class="solapa-lado" aria-label="Más en la web">' + _donde_seguir(item, ficha_autor, libros) +
             '<div class="solapa-lado__participa"><p class="solapa-etiqueta">Participa</p><h2>¿Nos sentamos a conversar?</h2>'
             '<p>Si escribes, traduces, ilustras o narras libros, quiero conocer tu historia.</p>'
             '<a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-subject="Entrevista">Quiero salir aquí</a></div>'
