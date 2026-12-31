@@ -10,6 +10,7 @@
 //   sin-datos  si esos ficheros fallan, el filtro funciona como siempre, con el índice.
 //   buscador   si lo primero es buscar, los precios y las listas de los botones no se bajan hasta tener los textos
 //              (con red lenta le quitaban la mitad del ancho de banda, 30/12).
+//   corte      si los precios ya estaban bajando al tocar el buscador, se cortan y se vuelven a pedir tras los textos (31/12).
 // Uso: QA_ORIGIN=http://127.0.0.1:4173 node qa/catalogo-primer-toque-al-momento.mjs   (QA_CHANNEL=msedge en local)
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
@@ -176,6 +177,28 @@ try {
       assert.match(found.recuento, /^\d+ libros?$/); assert.ok(found.tarjetas.length, 'la búsqueda no pinta nada');
       assert.deepEqual(errors, [], 'buscador: errores de JavaScript');
       await context.close(); console.log('ok', 'buscador');
+    })(),
+    (async () => {
+      const context = await browser.newContext({ viewport: { width: 390, height: 844 }, locale: 'es-ES', serviceWorkers: 'block' });
+      const page = await context.newPage(), steps = [], errors = [];
+      let release, open; const texts = new Promise(done => { release = done; }), market = new Promise(done => { open = done; });
+      page.on('pageerror', e => errors.push(e.message));
+      page.on('requestfailed', r => { if (/reading-market/.test(r.url())) steps.push('corte'); });
+      page.on('requestfinished', r => { if (/reading-market/.test(r.url())) steps.push('precios'); });
+      await page.route(/reading-market/, async route => { await market; await route.continue().catch(() => {}); });
+      await page.route(/indice-textos/, async route => { await texts; await route.continue().catch(() => {}); });
+      const first = page.waitForRequest(/reading-market/, { timeout: 60000 });
+      await page.goto(HUB, { waitUntil: 'load', timeout: 60000 }); await first;
+      const cut = page.waitForEvent('requestfailed', { predicate: r => /reading-market/.test(r.url()), timeout: 10000 });
+      await page.locator('[data-reading-catalogue] [data-filter="q"]').first().fill('quijote');
+      await cut;
+      const again = page.waitForRequest(/reading-market/, { timeout: 30000 });
+      release(); await again; open(); await settled(page);
+      await page.waitForFunction(() => /^\d+ libros?$/.test(document.querySelector('[data-catalogue-count]').textContent.trim()), null, { timeout: 30000 });
+      assert.ok((await state(page)).tarjetas.length, 'tras el corte la búsqueda no pinta nada');
+      assert.deepEqual(steps, ['corte', 'precios'], 'los precios se cortan una vez y acaban llegando');
+      assert.deepEqual(errors, [], 'corte: errores de JavaScript');
+      await context.close(); console.log('ok', 'corte');
     })(),
   ]);
 } finally { await browser.close(); }
