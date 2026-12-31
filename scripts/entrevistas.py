@@ -36,6 +36,8 @@ def _valida_vinculos(path, item):
     """Lo que une la entrevista con el resto de la web y con la web y las redes de la persona. Todo opcional."""
     if item.get('autor') and not re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', item['autor']):
         raise InterviewError(f'{path.name}: autor es el slug de su ficha en /recomendaciones/autores/')
+    if item.get('ficha_oficio') and not re.fullmatch(r'/recomendaciones/(traductores|ilustradores|narradores)/[a-z0-9]+(-[a-z0-9]+)*/', item['ficha_oficio']):
+        raise InterviewError(f'{path.name}: ficha_oficio es la dirección de su ficha: /recomendaciones/traductores/nombre/ (o ilustradores, narradores)')
     isbn = item.get('isbn', [])
     if not isinstance(isbn, list) or not all(map(_isbn13, isbn)):
         raise InterviewError(f'{path.name}: isbn es una lista de ISBN de 13 cifras válidos')
@@ -57,6 +59,11 @@ def publicadas(root: Path = ROOT) -> tuple[dict, ...]:
 def de_autor(slug):
     """Su entrevista más reciente, para enlazarla desde su ficha; None si no hay."""
     return next((e for e in publicadas() if slug and e.get('autor') == slug), None)
+
+
+def de_oficio(ficha):
+    """La entrevista más reciente de quien traduce, ilustra o narra, por la dirección de su ficha; None si no hay."""
+    return next((e for e in publicadas() if ficha and e.get('ficha_oficio') == ficha), None)
 
 
 def de_libro(isbn):

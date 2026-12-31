@@ -76,6 +76,7 @@ def main() -> None:
     p.add_argument('--foto', required=True, type=Path)
     p.add_argument('--portada', type=Path)
     p.add_argument('--autor', help='slug de su ficha en /recomendaciones/autores/')
+    p.add_argument('--ficha-oficio', help='dirección de su ficha si traduce, ilustra o narra: /recomendaciones/traductores/nombre/')
     p.add_argument('--isbn', action='append', default=[])
     a = p.parse_args()
     contestado, respuestas = {}, {}
@@ -94,7 +95,7 @@ def main() -> None:
             print('Enlaces que le propusimos, por si los da por buenos:', *dato['enlaces'])
         print('Permiso:', respuestas.get('permiso', 'NO LO HA DADO: no se publica'))
     datos = {**{k: getattr(a, k) for k in ('nombre', 'oficio', 'profesion', 'libro', 'frase')}}
-    datos.update({k: v for k, v in (('autor', a.autor), ('isbn', a.isbn)) if v})
+    datos.update({k: v for k, v in (('autor', a.autor), ('ficha_oficio', a.ficha_oficio), ('isbn', a.isbn)) if v})
     print(alta(ROOT, a.slug, datos, a.foto, a.portada, contestado))
 
 
