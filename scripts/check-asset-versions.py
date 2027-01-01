@@ -110,7 +110,7 @@ TRACKED_ASSETS = {
     "v1-no-js-pending.css": "1",
     "cuaderno-index.css": "1",
     "editoriales.css": "5",
-    "v1-identity.css": "4",
+    "v1-identity.css": "5",
     "v1-tools-publishing.css": "1",
     "v1-recommendations.css": "7",
     "v1-findability.css": "5",
