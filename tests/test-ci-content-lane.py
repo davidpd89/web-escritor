@@ -112,7 +112,7 @@ if lane.diff_range("pull_request", "a", "b", "x") != ("a...b",):
     falla("pull_request debe comparar con tres puntos (lo que aporta el PR)")
 if lane.decide("pull_request", "0" * 40, "HEAD", "x")[0] != "full":
     falla("diff imposible debe ser full")
-# Sin git real: el runner de python-tests no tiene origin/main (los workflows de la vía sí, con fetch-depth 0).
+# Sin git real: el runner de python-tests no tiene origin/main (los workflows de la vía sí, por «Historial de commits»).
 real_git, lane.git = lane.git, lambda *args: "base\n"
 try:
     if lane.diff_range("workflow_dispatch", "", "", "automation/reading-catalogue-textos-2026-11-03-1") != ("base", "HEAD"):
