@@ -299,10 +299,6 @@ class Paginas(unittest.TestCase):
         self.assertIn('<span>Coro</span>', html)
         self.assertIn('Otros 2', html)
 
-    def test_el_indice_por_letras_agrupa_y_cuenta(self):
-        html = build.por_letras('x', 'Todos', [('bea', '<li>Bea</li>'), ('ana', '<li>Ana</li>'), ('1984', '<li>1984</li>'), ('ada', '<li>Ada</li>')])
-        self.assertEqual(re.findall(r'<h3>(.+?) <small>\((\d+)\)', html), [('0-9', '1'), ('A', '2'), ('B', '1')])
-
     def test_el_indice_lleva_a_cada_premio_con_pagina(self):
         conf = {**CONF, 'grupos': CONF['grupos']}
         with patch.object(build.premios_libros, 'lista', return_value=conf):

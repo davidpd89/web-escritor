@@ -252,11 +252,14 @@ const readingOffers = (() => {
 
   // Vista Kindle o Audiolibros (/recomendaciones/kindle/, 20/12): sus tarjetas son un subconjunto del catálogo, así que
   // la hidratación lee todas las páginas, también la primera (BASE), y conserva las tarjetas ya pintadas.
-  const MODE_KEYS = ['', 'ebook', 'audiolibro', 'pantalla:en-prime-video', 'pantalla:con-banda-sonora'];
+  const MODE_KEYS = ['', 'ebook', 'audiolibro', 'pantalla:con-adaptacion', 'pantalla:con-banda-sonora'];
+  // «En Prime Video» fue un filtro aparte hasta el 01/01: sus enlaces guardados abren el que queda.
+  const oldFilter = () => { const now = location.href.replace(/([#&?])pantalla=en-prime-video/g, '$1pantalla=con-adaptacion'); if (now !== location.href) history.replaceState(history.state, '', now); };
+  oldFilter();
   const formatPage = MODE_KEYS.includes(root.dataset.catalogueFormatPage) ? root.dataset.catalogueFormatPage : '';
   // Índices de autores y sellos (26/12): sus datos llegan en indice-<hub>.json (build-reading-catalogue.py, hub_index_files)
   // y no en las 80 páginas del índice; si el JSON falla, se leen las páginas como antes.
-  const HUB = /^(autores|editoriales|sagas|traductores|ilustradores|narradores|actores|directores|musicos)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
+  const HUB = /^(autores|editoriales|sagas|traductores|ilustradores|narradores|actores|directores|musicos|pantalla)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
   const hubFetch = part => fetch(`/recomendaciones/indice-${HUB}${part}.json?v=${encodeURIComponent(root.dataset.catalogueVersion || '')}`, { signal: AbortSignal.timeout(30000) })
     .then(response => { if (!response.ok) throw new Error('Hub index unavailable'); return response.json(); });
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
@@ -1061,7 +1064,6 @@ const readingOffers = (() => {
   };
   // El estado que deja pulsar un botón: las vistas se excluyen entre sí y los demás filtros se conservan.
   const nextView = (v, f, on) => {
-    // «Con película o serie» no es una vista, solo un filtro: se queda.
     const [k, value] = modeParts(f), next = {...v, formato: [], pantalla: (v.pantalla || []).filter(p => !formatRoutes['pantalla:' + p])};
     if (on) return next;
     next[k] = [value]; next.precio_formato = '';
@@ -1169,10 +1171,11 @@ const readingOffers = (() => {
         if (w && h) { own.setAttribute('width', w); own.setAttribute('height', h); }
       }
       const cell = el.querySelector(pantalla ? '.catalogue-formats--card [data-cell-view="' + mode + '"] a' : '.catalogue-formats--card [data-purchase-format="' + mode + '"]');
-      const buy = cell && (cell.dataset.verHref || cell.dataset.buyHref || cell.getAttribute('href'));
-      if (!buy) continue;
-      for (const node of el.querySelectorAll('.catalogue-card__cover, h3 a')) if (/\bsponsored\b/.test(node.rel)) keep(node).setAttribute('href', buy);
-      const cta = el.querySelector('.catalogue-card__buy');
+      // Una película que no está en Prime Video enseña su fila, pero portada, título y botón siguen vendiendo el libro.
+      const buy = cell && (cell.dataset.verHref || (!pantalla && (cell.dataset.buyHref || cell.getAttribute('href'))));
+      if (!cell || (!buy && !pantalla)) continue;
+      if (buy) for (const node of el.querySelectorAll('.catalogue-card__cover, h3 a')) if (/\bsponsored\b/.test(node.rel)) keep(node).setAttribute('href', buy);
+      const cta = buy && el.querySelector('.catalogue-card__buy');
       if (cta) {
         const label = cta.getAttribute('aria-label') || '', obra = cell.dataset.obra, boton = formatRoutes[mode].boton;
         keep(cta, true).setAttribute('href', buy);
@@ -2680,7 +2683,7 @@ const readingOffers = (() => {
     form.addEventListener('submit', event => { event.preventDefault(); applyStep(); });
     // «Restablecer» dentro de una vista la conserva (como «Borrar todo»): el reset nativo vuelve a la casilla de la página estática.
     form.addEventListener('reset', () => { setTimeout(() => { applyStep(); }, 0); });
-    window.addEventListener('hashchange', () => { if (location.hash !== restoredHash) restore(); });
+    window.addEventListener('hashchange', () => { oldFilter(); if (location.hash !== restoredHash) restore(); });
     // Atrás/adelante entre /recomendaciones/ y /recomendaciones/kindle/ con el mismo hash no lanza hashchange.
     // Los pasos de la cascada (pushState con otro hash) tampoco lo lanzan en todos los motores: se compara también el hash.
     window.addEventListener('popstate', () => { clearTimeout(typing); typedPending = false; editing = null; if (location.pathname !== lastPath || location.hash !== restoredHash) restore(true); });

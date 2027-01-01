@@ -55,7 +55,7 @@ TARJETAS = {
     'catalogo': ('Libros recomendados', 'Por género, temática, edad y temporada', (_HP, _SOMBRA, _SAPIENS, _MOMO, _REINA)),
     'categorias': ('Libros por categoría', 'Novela, infantil, cómic, ensayo, cocina…', (_CIEN, _GREG, _JUNCO, _ALICIA, _DUNE)),
     'sagas': ('Sagas en orden', 'Qué libro va primero y dónde seguir', (_HP, _TRONOS, _REYES, _GREG, _DUNE)),
-    'pantalla': ('Del libro a la pantalla', 'Películas y series basadas en libros', (_DUNE, _ESPIRITUS, _HP, _HOBBIT, _REINA)),
+    'pantalla': ('Qué cambia del libro a la pantalla', 'Películas y series basadas en libros', (_DUNE, _ESPIRITUS, _HP, _HOBBIT, _REINA)),
     'musica': ('Leer con banda sonora', 'La música de las películas y series de cada libro', (_ORGULLO, _HP, _DUNE, _HOBBIT, _TRONOS)),
     'premios': ('Premios literarios', 'Los libros ganadores, año a año', (_JUNCO, _CIEN, _DUNE, _MOMO)),
     'novedades': ('Novedades de la semana', 'Los libros que salen estos días en España', 'calendario'),

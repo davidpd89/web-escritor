@@ -112,7 +112,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
         spec.loader.exec_module(pub)
         for base in ('recomendaciones/autores/', 'recomendaciones/editoriales/', 'recomendaciones/'):
             self.assertTrue(pub.allowed_path(base + 'pagina/2/index.html'), base)
-        for hub in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec(), *map(BRC.persona_hub_spec, BRC.PERSONA_HUB)):
+        for hub in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec(), BRC.obra_hub_spec(), *map(BRC.persona_hub_spec, BRC.PERSONA_HUB)):
             self.assertTrue(pub.allowed_path(BRC.hub_index_path(hub)), hub['key'])
             self.assertTrue(pub.allowed_path(f"{BRC.CATALOGUE_CARDS_DIR}/{hub['key']}-0.json"), hub['key'])
             self.assertTrue(pub.allowed_path(BRC.catalogue_page_url(3, hub['base']).lstrip('/') + 'index.html'), hub['key'])
@@ -199,7 +199,7 @@ class PiezasComunesConElCatalogoTests(unittest.TestCase):
         # Sin su clave en HUB, el JS trata el índice como el catálogo de libros y pide los ficheros que no son.
         js = (ROOT / 'assets' / 'reading-catalogue.js').read_text(encoding='utf-8')
         claves = re.search(r'const HUB = /\^\(([a-z|]+)\)\$/', js).group(1).split('|')
-        self.assertEqual(set(claves), {s['key'] for s in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec(), *map(BRC.persona_hub_spec, BRC.PERSONA_HUB))})
+        self.assertEqual(set(claves), {s['key'] for s in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec(), BRC.obra_hub_spec(), *map(BRC.persona_hub_spec, BRC.PERSONA_HUB))})
 
     def test_las_sagas_van_sin_fechas_y_en_femenino(self):
         html = BRC.render_hub_filters({'categorias': []}, self.ROWS, BRC.hub_facet_counts(self.ROWS), BRC.saga_hub_spec())

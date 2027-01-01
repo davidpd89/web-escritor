@@ -439,9 +439,9 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-families.css?v=2" />
   <link rel="stylesheet" href="/assets/v1-tools.css?v=8" />
-  <link rel="stylesheet" href="/assets/reading-catalogue.css?v=122">
+  <link rel="stylesheet" href="/assets/reading-catalogue.css?v=123">
   <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=8">
-  <script defer src="/assets/reading-catalogue.js?v=123"></script>
+  <script defer src="/assets/reading-catalogue.js?v=124"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
 <body data-back-to-top>
