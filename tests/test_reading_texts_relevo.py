@@ -312,11 +312,18 @@ class Relevo(unittest.TestCase):
     def test_retocar_el_carril_no_rehace_los_payloads(self):
         codigo = (ROOT / 'scripts/reading-texts.py').read_bytes()
         huella = rt.codigo_de_payload(codigo)
-        for propio in (b'def payload(', b'def _pending_rows(', b'def saved_summary('):
-            self.assertIn(propio, huella)
-        for ajeno in (b'def esperar(', b'class Relevo', b'class Lotes', b'def loop('):
+        for propio in (b'payload', b'_pending_rows', b'saved_summary', b'_affine_positions', b'validate_block'):
+            self.assertIn(b"name='" + propio + b"'", huella)
+        for ajeno in (b'def esperar(', b'class Relevo', b'class Lotes', b'def loop(', b'def compare_classification('):
             self.assertIn(ajeno, codigo)
-            self.assertNotIn(ajeno, huella)
+            self.assertNotIn(b"name='" + ajeno.split()[1].rstrip(b'(') + b"'", huella)
+
+    def test_solo_rehace_la_cola_el_codigo_que_decide_un_texto(self):
+        codigo = (ROOT / 'scripts/reading-texts.py').read_bytes()
+        huella = rt.codigo_de_payload(codigo)
+        self.assertIn(huella, rt.CODIGO_AL_ARRANCAR)
+        self.assertEqual(huella, rt.codigo_de_payload(codigo + b'\n\nFICHA_NUEVA = 1\n'))
+        self.assertNotEqual(huella, rt.codigo_de_payload(codigo.replace(b'def validate_block(', b'def validate_block(otro, ', 1)))
 
     def test_sin_libros_prueba_todas_las_clases_de_ficha_antes_de_esperar(self):
         vistas = []
@@ -373,7 +380,7 @@ class Relevo(unittest.TestCase):
         with mock.patch.object(rt, 'modulo_intercalado', return_value=(modulo, self.dir / 'fichas-base')):
             self.preparar(lotes.out, fichas=3)
         lotes.relevo.mirar()
-        with mock.patch.dict(rt._AUTORES, {'reading-author-texts': modulo, 'reading-publisher-texts': modulo}), \
+        with mock.patch.dict(rt._AUTORES, dict.fromkeys(rt.FICHAS.values(), modulo)), \
                 mock.patch.dict(rt._INTERCALADAS, {'n': 0}), mock.patch.dict(rt._PREPARADAS, clear=True):
             self.assertTrue(rt.ficha_intercalada(SimpleNamespace(send=None), lotes.out, lotes.fuente_fichas))
         kw = modulo.una_ficha.call_args.kwargs
@@ -389,17 +396,17 @@ class Relevo(unittest.TestCase):
         with mock.patch.object(rt, 'modulo_intercalado', return_value=(modulo, self.dir / 'fichas-base')):
             self.preparar(out, fichas=3)
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 4, 'una por tipo: el segundo relevo reutiliza las libres')
+            self.assertEqual(modulo.candidatas.call_count, len(rt.FICHAS), 'una por tipo: el segundo relevo reutiliza las libres')
             relevo = rt.Relevo(out, rt.codigo_relevo())
             relevo.mirar()
             self.assertEqual([relevo.payload(c)['slug'] for c in relevo.actual['fichas']['autor']], ['autor-0', 'autor-1'])
             libres.clear()  # todas tomadas: se calculan de nuevo
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 8)
+            self.assertEqual(modulo.candidatas.call_count, 2 * len(rt.FICHAS))
             libres.update({'autor-0', 'autor-1', 'autor-2'})
             self.seen = 'catalogo-B'  # catálogo nuevo: también de nuevo, aunque sigan libres
             self.preparar(out, fichas=3)
-            self.assertEqual(modulo.candidatas.call_count, 12)
+            self.assertEqual(modulo.candidatas.call_count, 3 * len(rt.FICHAS))
 
 
 if __name__ == '__main__':

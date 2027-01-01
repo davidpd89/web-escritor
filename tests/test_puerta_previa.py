@@ -170,6 +170,14 @@ def test_recortar_prefiere_los_contratos_de_lo_que_nombran_pocos(tmp_path: Path)
     assert 'tests/test_z.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 2)[0]
 
 
+def test_recortar_pone_delante_la_prueba_propia(tmp_path: Path) -> None:
+    """#3600 (31/12): reading-texts.py rompió test_reading_texts_relevo, delegado por ir detrás en el alfabeto."""
+    elegidos = {f'tests/test_a{i}.py': 'nombra scripts/reading-texts.py' for i in range(30)}
+    elegidos['tests/test_reading_texts_relevo.py'] = 'nombra scripts/reading-texts.py'
+    elegidos['tests/test_otro.py'] = 'nombra scripts/otro_script.py'
+    assert 'tests/test_reading_texts_relevo.py' in puerta_previa.recortar(elegidos, _repo(tmp_path, {}), 1)[0]
+
+
 def test_recortar_no_olvida_los_que_recorren_la_carpeta(tmp_path: Path) -> None:
     """#3216 (26/12): un servidor nuevo en qa/ rompió el contrato que recorre qa/ y la PR salió en verde."""
     elegidos = {f'tests/test_a{i}.py': 'nombra scripts/grande.py' for i in range(9)}

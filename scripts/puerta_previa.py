@@ -321,6 +321,15 @@ def umbral(hilos: int, media: float | None = None) -> int:
 NORMA_WORKFLOWS = 'tests/test_workflow_policy.py'
 
 
+def _es_suya(contrato: str, motivo: str) -> bool:
+    """¿Lleva el contrato el nombre del fichero que nombra? scripts/reading-texts.py -> tests/test_reading_texts_*.py"""
+    if not motivo.startswith('nombra '):
+        return False
+    modulo = Path(motivo.removeprefix('nombra ')).stem.replace('-', '_')
+    prueba = Path(contrato).stem.replace('-', '_').removeprefix('test_')
+    return prueba == modulo or prueba.startswith(modulo + '_')
+
+
 def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dict[str, str], int]:
     """(lo que se corre en local, contratos delegados a Actions): lo tocado directamente (contratos tocados y
     verificadores tras fusionar) más ANTES_DE_PUSH y, hasta `limite`, los más cercanos al cambio: los que recorren
@@ -331,7 +340,8 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     tocado entran en el mismo reparto: #3216 (26/12) añadió un servidor en qa/ sin el resolutor común y su contrato, que
     recorre qa/, se dejaba fuera siempre; main quedó en rojo tres veces. El cupo se reparte por turnos entre los motivos:
     #3467 (29/12) tocó un workflow y el JS del catálogo, los contratos de workflows lo llenaron y main quedó en rojo
-    por test_catalogue_index. El resto de lo elegido es lo delegado."""
+    por test_catalogue_index. Antes que nadie, las pruebas que llevan el nombre del fichero tocado: #3600 (31/12) cambió
+    reading-texts.py y test_reading_texts_relevo se delegó entre 445. El resto de lo elegido es lo delegado."""
     propios = {c: m for c, m in elegidos.items()
                if m == 'tocado' or m.startswith(('verificador tras fusionar', MOTIVO_DE_LOTE))}
     for c in ANTES_DE_PUSH:
@@ -347,6 +357,9 @@ def recortar(elegidos: dict[str, str], raiz: Path, limite: int = 0) -> tuple[dic
     turno: collections.Counter = collections.Counter()
     puesto = {}
     for c in cercanos:
+        if _es_suya(c, elegidos[c]):            # la prueba del propio fichero tocado no espera turno
+            puesto[c] = -1
+            continue
         puesto[c] = turno[elegidos[c]]
         turno[elegidos[c]] += 1
     cercanos.sort(key=puesto.__getitem__)       # estable: en cada turno, antes el motivo que nombran pocos
