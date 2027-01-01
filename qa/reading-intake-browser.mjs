@@ -59,7 +59,7 @@ try {
     const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
     assert.equal(ld['@graph'].find(x => x['@type'] === 'Book').isbn, b.isbn13);
     assert(!JSON.stringify(ld).includes('aggregateRating'));
-    if (b.editorial_slug || b.editorial_catalogo_slug) {
+    if (!b.autopublicado && (b.editorial_slug || b.editorial_catalogo_slug)) {  // los autopublicados no tienen sello
     // #2042: todo sello tiene ficha de catálogo; mismo orden que book_publisher_slug (catálogo primero).
     const publisherHref = '/recomendaciones/editoriales/' + (b.editorial_catalogo_slug || b.editorial_slug) + '/';
     assert(await page.locator('main a[href="' + publisherHref + '"]').count(), 'La ficha enlaza a la página de su editorial');
@@ -74,11 +74,11 @@ try {
   assert(await page.locator('main a[href="/recomendaciones/"]').count());
   await accordion.locator('summary').focus(); await page.keyboard.press('Enter');
   assert(await accordion.locator('a').first().isVisible());
-  for (const publisher of new Set(imported.filter(b => b.editorial_slug).map(b => b.editorial_slug))) {
+  for (const publisher of new Set(imported.filter(b => b.editorial_slug && !b.autopublicado).map(b => b.editorial_slug))) {
     await page.goto(base + '/editoriales/' + publisher + '/');
     const heading = page.getByRole('heading', { name: 'Libros de este sello en el catálogo de lectura' });
     assert(await heading.isVisible());
-    assert.equal(await heading.locator('..').locator('ul a').count(), books.filter(b => b.editorial_slug === publisher).length);
+    assert.equal(await heading.locator('..').locator('ul a').count(), books.filter(b => b.editorial_slug === publisher && !b.autopublicado).length);
   }
   // Calendar boundaries use Madrid's civil day, including the DST change.
   for (const [now, today] of [['2026-10-20T22:30:00Z', '2026-10-21'], ['2026-10-25T23:30:00Z', '2026-10-26']]) {
@@ -99,8 +99,8 @@ try {
   assert.deepEqual(errors, []);
   // Lo esperado sigue la regla de book_publisher_slug (#2042): todo libro publicado cuyo sello de catálogo, o en su
   // defecto el del directorio, es ese. Se recorren solo los sellos de catálogo de los importados para no alargar la QA.
-  const publisherSlug = b => b.editorial_catalogo_slug || b.editorial_slug || '';
-  for (const publisher of new Set(imported.filter(b => b.editorial_catalogo_slug).map(b => b.editorial_catalogo_slug))) {
+  const publisherSlug = b => b.autopublicado ? '' : b.editorial_catalogo_slug || b.editorial_slug || '';
+  for (const publisher of new Set(imported.filter(b => b.editorial_catalogo_slug && !b.autopublicado).map(b => b.editorial_catalogo_slug))) {
     // Paginada de 96 en 96 (#1828): se suman los libros de todas sus páginas siguiendo rel="next".
     let next = base + '/recomendaciones/editoriales/' + publisher + '/';
     const listed = new Set();

@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from auditar_lector_autor import FIN_VALIDO, INGLES, RESTOS, fold, strip_tags  # noqa: E402
+import reading_autopublicado  # noqa: E402
 from reading_autopublicado import _EMPRESA  # noqa: E402
 from reading_catalogue_publishers import KEY_TRADE_WORDS, publisher_key  # noqa: E402
 from reading_intake_core import normalize_text  # noqa: E402
@@ -110,6 +111,8 @@ def auditar_datos(publishers, books, authors_names, textos, wikidata=None):
     fallos = defaultdict(list)
     by_slug = defaultdict(list)
     for b in books:
+        if reading_autopublicado.sin_sello(b):  # en la web pone «Autopublicado», sin enlace a la ficha del sello
+            continue
         by_slug[b.get('editorial_catalogo_slug') or b.get('editorial_slug') or ''].append(b)
     activos = [p for p in publishers if by_slug.get(p['slug'])]
     # 1. Mismo sello con dos fichas: misma clave de casado (sin oficio, forma jurídica ni espacios).

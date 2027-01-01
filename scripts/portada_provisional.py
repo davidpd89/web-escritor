@@ -15,6 +15,7 @@ from __future__ import annotations
 import hashlib
 import html as _html
 import io
+import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -83,10 +84,12 @@ def con_titulo_provisional(book: dict) -> bool:
     return bool(TITULO_PROVISIONAL.fullmatch((book.get('titulo') or '').strip()))
 
 
-# Autopublicados que David ha decidido conservar uno a uno, por ISBN.
-AUTOPUBLICADOS_CON_PAGINA = frozenset({
-    '9798199834025',  # «Te lo digo como amiga»: el que más enseñaba la IA de Google (31/12/2026)
-})
+# Autopublicados con página, por ISBN (David, 01/01/2027: los que pueden traer tráfico). Elegidos con Search Console del
+# 1 al 28/12/2026 entre los 3.378 con portada real: al menos 1 clic o 10 impresiones, o puesto de Amazon en Libros por
+# debajo de 150.000; sin los sellos que fabrican en serie (Lucid Page Media, tiptop…). Recuperan todos los clics que
+# tenían. La lee también qa/lib/reading-catalogue.mjs.
+AUTOPUBLICADOS_CON_PAGINA = frozenset(json.loads(
+    Path(__file__).with_name('autopublicados-con-pagina.json').read_text(encoding='utf-8')))
 
 
 def en_la_web(book: dict) -> bool:
@@ -94,7 +97,7 @@ def en_la_web(book: dict) -> bool:
     portada»). Los de portada provisional siguen en el catálogo con sus datos y vuelven solos cuando llega la portada.
     Única regla para todo lo que enlaza a /recomendaciones/libros/<slug>/ (fichas, listados, sitemap, calendario,
     índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó.
-    Tampoco los autopublicados (David, 23/12: la web es solo de libros con editorial): `autopublicado: true` lo
+    Tampoco los autopublicados (David, 23/12), salvo los que traen tráfico: `autopublicado: true` lo
     deriva cada carga con el detector único (reading_autopublicado); el dato se conserva, solo no se publica.
     Dos excepciones, por ISBN: el libro de alguien entrevistado en «La voz del libro» (David, 30/12) y los de
     AUTOPUBLICADOS_CON_PAGINA; la carga puede volver a marcarlos y siguen teniendo página.

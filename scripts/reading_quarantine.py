@@ -548,7 +548,7 @@ def repair_retire_otra_lengua(books, root, today):
 
 def repair_autopublicado(books, root, today):
     """Campo derivado `autopublicado` (KDP, Lulu, autor-editor) en todo el catálogo, con el detector único
-    (reading_autopublicado). No retira nada: el panel lo ofrece como casilla del grupo «Edición». Corre tras
+    (reading_autopublicado). No retira nada: quién tiene página lo decide portada_provisional.en_la_web. Corre tras
     repair_normalizar, con la editorial y los autores ya limpios. No toca `fecha_actualizacion`: es un dato derivado."""
     from reading_autopublicado import marca
     return sum(marca(book) for book in books)
