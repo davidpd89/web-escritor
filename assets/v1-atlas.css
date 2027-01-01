@@ -203,6 +203,7 @@ html.v1 .atlas-ficha .atlas-abanico__img{position:absolute;bottom:4%;width:56%;h
 html.v1 .atlas-ficha .atlas-abanico__img:nth-child(1){left:2%;transform:rotate(-9deg);transform-origin:bottom right;}
 html.v1 .atlas-ficha .atlas-abanico__img:nth-child(2){left:22%;z-index:2;bottom:8%;}
 html.v1 .atlas-ficha .atlas-abanico__img:nth-child(3){right:2%;transform:rotate(9deg);transform-origin:bottom left;}
+html.v1 .atlas-ficha .atlas-abanico__img:only-child{left:22%;bottom:8%;transform:none;}
 html.v1 .atlas-ficha .atlas-abanico--vacio{aspect-ratio:1/1;border-radius:12px;background:var(--bk-fondo);}
 html.v1 .atlas-ficha .atlas-empieza h2{margin:0 0 .7rem;font:700 1.02rem/1.3 var(--font-ui);}
 html.v1 .atlas-ficha .atlas-empieza__libro{display:flex;gap:.8rem;align-items:flex-start;}

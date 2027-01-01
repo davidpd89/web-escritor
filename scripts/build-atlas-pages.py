@@ -46,10 +46,10 @@ SITE = _topics.SITE
 
 ATLAS_URL = f"{SITE}/atlas-literario/"
 CSS_OLD = '<link rel="stylesheet" href="/assets/v1-cuaderno-topics.css?v=1"><link rel="stylesheet" href="/assets/cuaderno-index.css?v=1">'
-CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=8">'
+CSS_PAGE = '<link rel="stylesheet" href="/assets/v1-atlas.css?v=9">'
 # 25/12/2026 (David): el Atlas no depende del catálogo. Cargaba reading-catalogue.css y cada cambio de versión de esa hoja
 # obligaba a regenerar esta página; ahora tiene su propia copia de las reglas que usa.
-CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=4"><link rel="stylesheet" href="/assets/v1-atlas.css?v=8">'
+CSS_HUB = '<link rel="stylesheet" href="/assets/atlas-base.css?v=4"><link rel="stylesheet" href="/assets/v1-atlas.css?v=9">'
 # Página de ciudad (27/12): misma base que el índice (atlas-base.css) y las reglas de ficha copiadas en v1-atlas.css.
 CSS_CITY = CSS_HUB
 HUB_SCRIPT = '<script defer src="/assets/atlas-catalogue.js?v=4"></script>'
@@ -533,11 +533,15 @@ def section_html(s: dict) -> str:
             + "".join(f"<p><strong>{esc(q)}</strong> {esc(a)}</p>" for q, a in s.get("qa", [])))
 
 
-def chosen_books(atlas: Atlas, page: dict) -> str:
+def chosen_rows(atlas: Atlas, page: dict) -> list[dict]:
     """Libros elegidos para la ficha (editorial.json guarda la dirección y el título corto; portada y enlace salen del
     catálogo de ahora). Un libro que deja de estar en la web desaparece solo."""
     rows = [{**atlas.published[b["slug"]], "titulo": b["title"]} for b in page.get("books", []) if b["slug"] in atlas.published]
-    return "".join(book_item({**b, "portada": b.get("portada_local"), "amazon": b.get("amazon_busqueda_isbn")}) for b in rows)
+    return [{**b, "portada": b.get("portada_local"), "amazon": b.get("amazon_busqueda_isbn")} for b in rows]
+
+
+def chosen_books(atlas: Atlas, page: dict) -> str:
+    return "".join(book_item(b) for b in chosen_rows(atlas, page))
 
 
 def entry_books(atlas: Atlas, page: dict) -> str:
@@ -962,10 +966,8 @@ def city_paragraph(city: dict) -> str:
 
 
 def city_counts(city: dict) -> str:
-    parts = [plural(len(city["autores"]), "autor", "autores"), plural(len(city["libros"]), "libro", "libros")]
-    if city["lugares"]:
-        parts.append(plural(len(city["lugares"]), "lugar", "lugares"))
-    return ", ".join(parts)
+    """Lo que hay, sin ceros: «0 autores» no dice nada, y «0 libros» contradecía a las lecturas elegidas de Oxford."""
+    return ", ".join(plural(len(city[k]), one, k) for k, one in (("autores", "autor"), ("libros", "libro"), ("lugares", "lugar")) if city[k])
 
 
 def city_lead(city: dict) -> str:
@@ -1273,7 +1275,10 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
     schema = jsonld(canonical, h1, description, atlas.ed["verified"], crumbs, [place])
     heading = (f'<h1>{esc(h1)}</h1><div class="bk-firma"><p>{esc(city_counts(city))}</p>'
                + (f'<p class="atlas-pais">{bandera(city["pais"])}{esc(city["pais"])}</p>' if city.get("pais") else "") + "</div>")
-    header = ficha_cabecera(fan(city["libros"]), heading, start_box(atlas, city), f"<p>{city_paragraph(city)}</p>")
+    # Sin libros ambientados allí: las lecturas elegidas de su ficha o, si tampoco, las fotos de sus autores.
+    covers = (city["libros"] or chosen_rows(atlas, atlas.pages.get(city["slug"], {}))
+              or [{"portada": a["foto"]} for a in city["autores"] if a.get("foto")])
+    header = ficha_cabecera(fan(covers), heading, start_box(atlas, city), f"<p>{city_paragraph(city)}</p>")
     visits = visits_list(atlas, city["slug"])
     books = books_block(atlas, city)
     tabs = [(i, t) for i, t, ok in (("atlas-libros", "Libros", books), ("atlas-autores", "Autores", city["autores"]),

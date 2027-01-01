@@ -12,7 +12,7 @@ import resenas_lectores
 
 DIAS = 7
 FICHERO = 'demanda-paginas.json'
-SECCIONES = ('autores', 'libros', 'editoriales', 'en-pantalla')
+SECCIONES = ('autores', 'libros', 'editoriales', 'en-pantalla', 'sagas')
 
 
 def de_informe(informe):
@@ -28,7 +28,10 @@ def de_informe(informe):
 
 def renovar(base=None, bajar=None):
     ruta = (base or resenas_lectores.almacen()) / FICHERO
-    if (resenas_lectores.leer(ruta, {}) or {}).get('fecha', '') > (dt.date.today() - dt.timedelta(days=DIAS)).isoformat():
+    guardado = resenas_lectores.leer(ruta, {}) or {}
+    # Una sección recién añadida no espera al lunes siguiente.
+    if set(SECCIONES) <= set(guardado.get('paginas') or {}) \
+            and guardado.get('fecha', '') > (dt.date.today() - dt.timedelta(days=DIAS)).isoformat():
         return False
     try:
         paginas = de_informe((bajar or resenas_lectores.bajar_informe)())

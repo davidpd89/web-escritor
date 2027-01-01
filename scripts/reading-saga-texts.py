@@ -70,14 +70,16 @@ def _sagas_de_autor(root):
 
 
 def _sagas(datos, root=ROOT):
-    """Payload de cada saga con página, primero las que más opiniones suman."""
+    """Payload de cada saga con página: primero las que Google ya enseña y, entre las demás, las que más opiniones suman."""
     datos = datos or rt.catalogue_store.load(root / 'data/reading-catalogue.json')
     catalogue.con_indice(datos)  # sin el índice nada se guarda en caché y cada autor vuelve a recorrer el catálogo
     catalogue.AUTHOR_TEXTS.clear()  # las sagas salen también de las fichas de autor
     catalogue.AUTHOR_TEXTS.update(_sagas_de_autor(root))
     notas = catalogue.audit_ratings(root)
     peso = lambda s: sum(max((notas.get(e['id']) or (0, 0))[1] for e in x['ediciones']) for x in s['entregas'])  # noqa: E731
-    return [_payload(s) for s in sorted(catalogue.amazon_sagas(datos), key=lambda s: (-peso(s), s['slug']))]
+    buscadas = au.demanda_google.impresiones('sagas')
+    return [_payload(s) for s in sorted(catalogue.amazon_sagas(datos),
+                                        key=lambda s: (-buscadas.get(s['slug'], 0), -peso(s), s['slug']))]
 
 
 def sagas_guardadas(out=OUT, datos=None):
