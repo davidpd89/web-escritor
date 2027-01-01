@@ -96,6 +96,11 @@ class DigitalMatchTests(unittest.TestCase):
         paper['itemInfo']['externalIds'] = {'eans': {'displayValues': ['9788417860790']}}
         self.assertEqual(offers(results(paper), formatos_compra=[]), {})
 
+    def test_a_kindle_at_89_cents_is_a_real_price(self):
+        """«El oráculo de Yuggoth» cuesta 0,89 € en Kindle (el mínimo de 0,99 $ en euros)."""
+        cheap = digital('B0HS3GJ2PV', 'El infinito en un junco: La invención de los libros en el mundo antiguo', 'Versión Kindle', amount=0.89)
+        self.assertEqual(offers(results(cheap))['ebook']['precio_centimos'], 89)
+
     def test_another_work_with_the_same_title_is_not_the_book(self):
         graphic = digital('B0D3G7DQMJ', 'El infinito en un junco (adaptación gráfica): Nueva versión revisada y aumentada', 'Versión Kindle', amount=10.44)
         self.assertEqual(offers(results(graphic)), {})
