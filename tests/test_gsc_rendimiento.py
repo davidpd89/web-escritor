@@ -194,6 +194,22 @@ class GscRendimientoTest(unittest.TestCase):
                 self.assertEqual(gsc.main(['--muestra', '0', '--altas', str(altas)]), 0)
         self.assertIn('Fichas nuevas', salida.getvalue())
 
+    def test_las_paginas_que_google_ensena_y_dan_404_salen_en_el_informe(self):
+        def fila(ruta, clics, impresiones):
+            return {'keys': [gsc.ORIGEN + ruta], 'clicks': clics, 'impressions': impresiones}
+        filas = [fila('/viva/', 90, 100), fila('/recomendaciones/libros/ida/', 6, 40),
+                 fila('/recomendaciones/libros/ida/#p', 1, 2), fila('/movida/', 3, 9), fila('/sin-respuesta/', 0, 5)]
+        codigos = {'/recomendaciones/libros/ida/': 404, '/movida/': 301, '/sin-respuesta/': None}
+        p = gsc.paginas_perdidas(filas, [gsc.ORIGEN + '/viva'], lambda u: codigos[u.replace(gsc.ORIGEN, '')])
+        self.assertEqual([(r['url'], r['clics'], r['impresiones']) for r in p['rotas']],
+                         [(gsc.ORIGEN + '/recomendaciones/libros/ida/', 7, 42)])
+        texto = gsc.informe_perdidas(p)
+        self.assertIn('1 direcciones dan 404 o 410: 7 clics en 28 días (7.0% del total)', texto)
+        self.assertIn('| libro | 1 | 7 | 42 |', texto)
+        self.assertIn('1 no contestaron', texto)
+        # Sin sitemap no se sabe qué vive: no se acusa a nadie.
+        self.assertEqual(gsc.informe_perdidas(gsc.paginas_perdidas(filas, [], lambda _u: 404)), '')
+
     def test_fallo_de_api_sale_con_1_y_sin_token_con_2(self):
         def rota(*_a, **_k):
             raise HTTPError('u', 403, 'prohibido', {}, io.BytesIO(b'sin permiso'))

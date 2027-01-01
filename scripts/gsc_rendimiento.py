@@ -26,9 +26,9 @@ import xml.etree.ElementTree as ET  # skipcq: BAN-B405 - solo lee sitemap-*.xml 
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
 from urllib.parse import quote
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sitemap_urls  # noqa: E402
@@ -263,6 +263,68 @@ def oportunidades(filas, tope=25):
     return sorted(utiles, key=lambda f: -int(f.get('impressions') or 0))[:tope]
 
 
+class _SinSeguir(HTTPRedirectHandler):
+    def redirect_request(self, *_args):
+        return None
+
+
+def estado_http(url, abrir=build_opener(_SinSeguir).open):
+    """Código con el que responde la página, sin seguir redirecciones; None si no contestó."""
+    req = Request(url, method='HEAD', headers={'User-Agent': 'web-escritor-gsc/1.0'})
+    try:
+        with abrir(req, timeout=30) as resp:
+            return resp.status
+    except HTTPError as e:
+        return e.code
+    except (URLError, TimeoutError, OSError):
+        return None
+
+
+def paginas_perdidas(filas, urls, estado=estado_http, tope=400, a_la_vez=8):
+    """Páginas que Google enseña y que ya no existen. Las que están en el sitemap viven; del resto se piden las `tope`
+    con más clics y se quedan las que dan 404 o 410 (una redirección conserva la visita). En diciembre de 2026 eran la
+    cuarta parte de los clics y ningún informe lo decía: el resumen de indexación solo mira URL del sitemap."""
+    vivas = {u.rstrip('/') for u in urls}
+    if not vivas:  # sin sitemap todo parecería perdido
+        return None
+    suma = {}
+    for f in filas:
+        url = f['keys'][0].split('#')[0].split('?')[0]
+        if url.startswith(ORIGEN) and url.rstrip('/') not in vivas:
+            c, i = suma.get(url, (0, 0))
+            suma[url] = (c + int(f.get('clicks') or 0), i + int(f.get('impressions') or 0))
+    fuera = sorted(suma.items(), key=lambda x: (-x[1][0], -x[1][1], x[0]))
+    with ThreadPoolExecutor(max_workers=a_la_vez) as ex:
+        codigos = list(ex.map(lambda x: estado(x[0]), fuera[:tope]))
+    rotas = [{'url': u, 'clics': c, 'impresiones': i, 'estado': cod}
+             for (u, (c, i)), cod in zip(fuera, codigos) if cod in (404, 410)]
+    return {'fuera': len(fuera), 'miradas': len(codigos), 'sin_respuesta': codigos.count(None), 'rotas': rotas,
+            'clics_total': sum(int(f.get('clicks') or 0) for f in filas)}
+
+
+def informe_perdidas(p, tope=25):
+    if p is None:
+        return ''
+    rotas = p['rotas']
+    clics = sum(r['clics'] for r in rotas)
+    lineas = ['', '## Páginas que Google enseña y ya no existen', '',
+              f"{len(rotas)} direcciones dan 404 o 410: {clics} clics en 28 días"
+              + (f" ({clics / p['clics_total']:.1%} del total)" if p['clics_total'] else '') + '. '
+              f"Miradas las {p['miradas']} con más clics de {p['fuera']} que no están en el sitemap"
+              + (f"; {p['sin_respuesta']} no contestaron" if p['sin_respuesta'] else '') + '.', '']
+    if rotas:
+        por = {}
+        for r in rotas:
+            n, c, i = por.get(tipo_de_pagina(r['url']), (0, 0, 0))
+            por[tipo_de_pagina(r['url'])] = (n + 1, c + r['clics'], i + r['impresiones'])
+        lineas += ['| Tipo | Páginas | Clics | Impresiones |', '|---|---|---|---|']
+        lineas += [f'| {t} | {n} | {c} | {i} |' for t, (n, c, i) in sorted(por.items(), key=lambda x: -x[1][1])]
+        lineas += ['', '<details><summary>Las que más clics pierden</summary>', '']
+        lineas += [f"- {r['url'].replace(ORIGEN, '')}: {r['clics']} clics, {r['impresiones']} impresiones" for r in rotas[:tope]]
+        lineas += ['', '</details>']
+    return '\n'.join(lineas) + '\n'
+
+
 def _tabla(filas, cabecera, clave):
     out = [f'| {cabecera} | Clics | Impresiones | CTR | Posición |', '|---|---|---|---|---|']
     for f in filas:
@@ -312,6 +374,7 @@ def main(argv=None):
     ap.add_argument('--altas', type=Path, help='data/reading-intake-state.json: mide también las fichas nuevas por tandas')
     ap.add_argument('--por-tanda', type=int, default=60, help='fichas nuevas que se inspeccionan de cada tanda')
     ap.add_argument('--salida', type=Path, help='JSON con todo el detalle')
+    ap.add_argument('--perdidas', type=Path, help='Markdown con las páginas que Google enseña y dan 404')
     args = ap.parse_args(argv)
     token = os.environ.get('GSC_TOKEN', '').strip()
     if not token:
@@ -343,19 +406,25 @@ def main(argv=None):
     texto = informe(totales, consultas, paginas, opps, inspecciones, ia)
     if tandas:
         texto += tabla_de_tandas(tandas, inspecciones + nuevas)
+    perdidas = paginas_perdidas(todas, todas_las_urls)
+    texto_perdidas = informe_perdidas(perdidas)
+    texto += texto_perdidas
     print(texto)
     resumen = os.environ.get('GITHUB_STEP_SUMMARY')
     if resumen:
         with open(resumen, 'a', encoding='utf-8') as f:
             f.write(texto)
+    for ruta in (args.salida, args.perdidas):
+        if ruta and not ruta.resolve().is_relative_to(Path.cwd().resolve()):
+            print(f'La salida debe quedar dentro del directorio de trabajo: {ruta}', file=sys.stderr)
+            return 2
+    if args.perdidas:
+        args.perdidas.resolve().write_text(texto_perdidas, encoding='utf-8')
     if args.salida:
         salida = args.salida.resolve()
-        if not salida.is_relative_to(Path.cwd().resolve()):
-            print(f'--salida debe quedar dentro del directorio de trabajo: {salida}', file=sys.stderr)
-            return 2
         salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
                                            'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones, 'inspecciones_altas': nuevas,
-                                           'ia': ia, 'todas_las_paginas': todas, 'consultas_paginas': cruce},
+                                           'ia': ia, 'todas_las_paginas': todas, 'consultas_paginas': cruce, 'perdidas': perdidas},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0
 
