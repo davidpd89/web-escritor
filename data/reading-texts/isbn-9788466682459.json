@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo caso de Susan Ryeland conviene a quien disfrutó resolviendo el enigma editorial del primero. Aquí la editora vuelve desde Creta para revisar una novela de Alan Conway que podría exculpar a un condenado.",
+      "texto": "El crimen de la habitación 12 es la segunda entrega de Susan Ryeland y se recomienda a lectores de enigmas construidos alrededor de libros. Una novela inspirada en un asesinato antiguo contiene la posible clave para demostrar la inocencia de un condenado. Susan debe releerla mientras investiga la desaparición de Cecily en un hotel inglés.",
       "evidencias": [
         "saga_amazon",
         "sinopsis_editorial"
@@ -12,26 +12,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La lectura combina una desaparición reciente con un asesinato ocurrido ocho años antes en Branlow Hall. Susan debe contrastar lo que cuenta la ficción de Conway con las evasivas del hotel, donde alguien sigue ocultando la verdad.",
+      "texto": "La desaparición de Cecily comienza después de que cuestione la condena de Stefan Codrescu por el asesinato de Frank Parris. Su sospecha procede de una novela escrita por Alan Conway sobre aquel crimen. Susan Ryeland, antigua editora del autor, investiga cómo una obra de ficción puede revelar contradicciones en un caso aparentemente resuelto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un asesinato brillante presenta a Susan y el juego entre edición e investigación que aquí regresa con otro crimen. La diferencia es que ahora la novela sospechosa ya existe y la hija desaparecida convierte la relectura en una búsqueda urgente.",
+      "texto": "Un asesinato brillante inicia la serie Susan Ryeland y comparte el interés por los enigmas detectivescos relacionados con la literatura. El crimen de la habitación 12 utiliza una novela de Alan Conway para reexaminar un asesinato cometido ocho años antes. Ambas historias proponen una investigación en la que leer e interpretar textos resulta decisivo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788466672542"
+        "isbn-9788466672542",
+        "isbn-9788466674294"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1851496beeef6d70",
-  "origen": "meta-web"
+  "fuente_hash": "0cddac97ecf52a3e",
+  "origen": "copilot-web"
 }

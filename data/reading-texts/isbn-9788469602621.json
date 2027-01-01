@@ -4,19 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de Astérix que prefieren el enredo verbal antes que las batallas: Julio César apuesta por un agitador para romper desde dentro la concordia de la aldea. Albert Uderzo acompaña el juego de sospechas.",
+      "texto": "La cizaña se recomienda desde los 14 años a lectores de Astérix interesados en las intrigas y el humor. Julio César intenta vencer a los galos sin recurrir directamente a la fuerza: introduce a un personaje que provoca enfrentamientos entre vecinos. El conflicto gira alrededor de la confianza que mantiene unida a la aldea.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada comienza en los 14 años. Las 48 páginas permiten seguir en una lectura breve cómo una comunidad empieza a desconfiar de sus propios miembros. El relato se apoya en las ilustraciones de Albert Uderzo y presenta un conflicto de manipulación y convivencia mediante el humor característico de las aventuras de Astérix.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cambia el desplazamiento exterior de Astérix y los normandos por un conflicto doméstico en el que cada vecino desconfía del otro. Comparte con Los laureles del César el humor de enredo, aunque con mayor peso de la manipulación.",
+      "texto": "La cizaña comparte con Astérix y los normandos y Los laureles del César el universo de Astérix y las aventuras de los galos. Aquí, Julio César recurre a un provocador para debilitar la unión de la aldea desde dentro. El interés está en observar cómo los rumores y las sospechas pueden enfrentar a personajes que antes actuaban juntos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788469602560",
@@ -27,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c7acc42b505e9bd5",
-  "origen": "gemini-web"
+  "fuente_hash": "4c400fabd9bd2ff4",
+  "origen": "copilot-web"
 }

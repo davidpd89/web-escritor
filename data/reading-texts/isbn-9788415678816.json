@@ -1,31 +1,39 @@
 {
   "id": "isbn-9788415678816",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entrena tu cerebro interesa a lectores que quieren aplicar la neuroplasticidad a sus hábitos y su rendimiento cotidiano. Marta Romo Vega relaciona el funcionamiento cerebral con el sueño, la alimentación, el ejercicio y las emociones. También propone observar las propias necesidades mediante una entrevista imaginaria con el cerebro.",
+      "texto": "Utilidad clara para los lectores que prefieren las pautas breves de neurociencia aplicadas a su rutina antes que los tratados clínicos. Marta Romo Vega organiza en 192 páginas los ejercicios sobre su sueño, su juego, su descanso y sus vínculos.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Parte de la neuroplasticidad como margen de maniobra ante el desgaste cotidiano y propone una especie de diálogo con las propias necesidades. Combina nutrición, movimiento y pausas sin exigir cambios drásticos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cerebro que cura también relaciona la salud cerebral con el bienestar general. Entrena tu cerebro se concentra en pequeños cambios cotidianos relacionados con la actividad física, el descanso, la meditación y los vínculos sociales. El cerebro de la gente feliz comparte el enfoque neurocientífico, aunque dirige su atención a la ansiedad.",
+      "texto": "Con Cerebro activo, vida feliz comparte el repertorio de rutinas para sostener el rendimiento mental, aunque aquí destaca el enfoque de entrevista con uno mismo. Frente a El cerebro que cura, prioriza la microgestión diaria.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417622299",
-        "isbn-9788466393201"
+        "isbn-9788449345692"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2ae3ae29f2ef0b07",
-  "origen": "copilot-web"
+  "fuente_hash": "82cc362ab6bb2a3c",
+  "origen": "gemini-web"
 }

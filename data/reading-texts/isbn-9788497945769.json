@@ -4,16 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 6 a 10 años, Phileas Fogg interesa a quien empieza con los viajes de Julio Verne. Forma parte de Julio Verne para niños y encadena situaciones divertidas durante la vuelta al mundo.",
-      "evidencias": [
-        "edad_recomendada",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada va de 6 a 10 años, con una extensión de 208 páginas en esta edición. El contenido señalado es de aventuras y viajes alrededor del mundo, sin escenas delicadas descritas.",
+      "texto": "Entre los 6 y los 10 años, esta versión de 208 páginas acerca a Phileas Fogg a lectores que aún no afrontarían un volumen largo. La gracia está en seguir su recorrido mundial sabiendo que en la época de Verne ya era posible viajar así. Las situaciones divertidas sostienen el avance de etapa en etapa.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -21,20 +12,33 @@
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja señalada va de los 6 a los 10 años, aunque también se clasifica para 6 a 8 en ficción literaria y lugares y culturas. El contenido delicado es escaso: predominan los contratiempos del viaje y el entretenimiento. Conviene revisar si el niño lee ya textos de 208 páginas con autonomía.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Verne se inspiró en un anuncio de agencia que ofrecía recorrer el mundo como viaje turístico. Esa posibilidad real en 1873 permitía identificarse con Phileas Fogg y seguir su proyección viajera.",
+      "texto": "Verne se inspiró en un anuncio de una agencia que ofrecía viajes turísticos alrededor del mundo, y eso se nota en la identificación con Fogg. El lector puede imaginarse haciendo el mismo recorrido que el protagonista. Por eso el relato funciona como aventura de itinerario: cada etapa acerca o aleja la meta de los ochenta días.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los hijos del capitán Grant busca al capitán Grant por la Patagonia, Australia y Nueva Zelanda. Aquí el motor no es una búsqueda, sino completar la vuelta al mundo con Phileas Fogg y su criado.",
+      "texto": "Los hijos del capitán Grant cambia la vuelta contrarreloj por una búsqueda que pasa por la Patagonia, Australia y Nueva Zelanda. La vuelta al mundo en ochenta días de Aula de Literatura subraya la apuesta y el plazo de Fogg y su criado. Esta edición, de 208 páginas, pone el acento en lectores de 6 a 10 años.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788428551779",
         "isbn-9788467763393"
       ]
     }
@@ -42,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2e9f25978179e685",
+  "fuente_hash": "4ba7c40bd6055399",
   "origen": "meta-web"
 }

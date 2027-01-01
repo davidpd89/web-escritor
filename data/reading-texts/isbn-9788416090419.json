@@ -1,41 +1,51 @@
 {
   "id": "isbn-9788416090419",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El ejército entero contra el árbol sagrado atrae a lectores desde 9 años que siguen la guerra final. Los cinco Kage se unen tras el anhelo de Naruto, mientras él y Sasuke colaboran para frenar el tsukuyomi infinito de Obito.",
+      "texto": "A lectores de manga shōnen a partir de 9 años que sigan la serie Naruto: esta entrega reúne a los ninjas de distintas aldeas en una batalla contra el poder de Obito y muestra la colaboración entre Naruto y Sasuke para detener el tsukuyomi infinito.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "genero_amazon",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "192 páginas en tapa blanda y Kindle corresponden a la recomendación desde los 9 años. Obito, el árbol sagrado y los cinco Kage forman un frente coral que pide conocer la batalla ya en marcha.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 9 años. Incluye combates entre ninjas, amenazas, poderes destructivos y una situación de guerra en la que los personajes afrontan un peligro considerable.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Manga de acción y aventuras centrado en una confrontación entre fuerzas enfrentadas. La cooperación entre antiguos rivales y la resistencia colectiva ante un enemigo poderoso articulan este tramo de la historia.",
+      "evidencias": [
+        "genero_amazon",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 62/72 cierra la resurrección de ultratumba cuando Itachi detiene a Kabuto. Naruto nº 46/72 lleva el ataque de los seis Pain a la Villa de la Hoja, mientras aquí el ejército y los cinco Kage van contra el árbol sagrado.",
+      "texto": "Naruto nº 69/72 continúa directamente este conflicto y acerca la historia a su desenlace. Naruto nº 67/72 comparte la batalla colectiva y el protagonismo de los ninjas, pero corresponde al tramo inmediatamente anterior de los acontecimientos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788415480761",
-        "isbn-9788415866466"
+        "isbn-9788416244416",
+        "isbn-9788416051403"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "aa0ef2c170c16d6b",
-  "origen": "meta-web"
+  "fuente_hash": "6a4c8270ba0fc6a5",
+  "origen": "chatgpt-web"
 }

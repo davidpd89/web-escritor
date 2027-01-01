@@ -1,10 +1,17 @@
 {
   "id": "isbn-9788467067095",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Identificar los síntomas de la ansiedad es el punto de partida de Enrique Rojas. Quien conviva con estrés, fobias u obsesiones encontrará claves para entender ese trastorno y afrontarlo con herramientas básicas.",
+      "texto": "Quien quiere reconocer síntomas de ansiedad y entender cómo tratarla tiene aquí una guía de Enrique Rojas. El planteamiento relaciona el trastorno con el estrés, la competitividad y las redes sociales.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La ansiedad se explica desde los cambios de la sociedad actual y sus exigencias profesionales y personales. Enrique Rojas busca dar herramientas básicas para afrontar fobias, obsesiones y estrés.",
       "evidencias": [
         "sinopsis_editorial",
         "titulo"
@@ -12,20 +19,19 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Todo lo que tienes que saber sobre la vida busca la madurez emocional en sentido amplio. Aquí Rojas se ciñe a la ansiedad en una sociedad de redes sociales y exigencias inalcanzables; El castillo de la felicidad mira a construir bienestar.",
+      "texto": "Todo lo que tienes que saber sobre la vida se centra en la madurez emocional y el desarrollo personal. Cómo superar la ansiedad se limita, en cambio, a identificar y vencer ese trastorno.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467063479",
-        "isbn-9788467081480"
+        "isbn-9788467063479"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "50a134fb45906a10",
+  "fuente_hash": "5be51407cd9ddba6",
   "origen": "meta-web"
 }

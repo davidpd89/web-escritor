@@ -4,38 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien vuelve a los clásicos de amor y secreto tiene a Jane, huérfana e institutriz de Adèle. Charlotte Brontë la enfrenta a su destino y a Edward Rochester, tutor de su pupila.",
+      "texto": "Los lectores a partir de 12 años que buscan novelas de formación con enigma doméstico hallan aquí el clásico de Charlotte Brontë. Penguin Clásicos reúne sus 600 páginas en tapa dura, tapa blanda o audiolibro.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores",
-        "afines_catalogo"
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años resulta viable por su arco de aprendizaje, pero contiene maltrato infantil en el internado y un secreto oculto en la casa de Edward Rochester. El tono gótico y el vocabulario decimonónico exigen paciencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Del orfanato miserable a la casa de Rochester, la inteligencia de Jane la saca de su infancia. El amor incipiente se enturbia cuando aparece un oscuro secreto en esa casa.",
+      "texto": "Tras sobrevivir a un orfanato hostil, Jane asume la tutela de Adèle y se acerca al dueño de la finca, hasta que una sombra amenaza su estabilidad. La trama mide la independencia moral frente al deseo y la dependencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Toni Hill firma la traducción y Stevie Davies aporta el estudio introductorio de esta edición. Los cantos pintados y la tapa dura de Penguin Clásicos completan un volumen de 600 páginas.",
+      "texto": "Penguin Clásicos ofrece esta edición especial en tapa dura con cantos pintados, traducción de Toni Hill e introducción de Stevie Davies. Mantiene las 600 páginas de la novela dentro del catálogo impreso y en audiolibro.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
         "editorial",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El profesor ofrece otra novela de Charlotte Brontë para seguir con su mundo tras Jane Eyre. Aquí el centro es una institutriz huérfana y el secreto que rodea a Edward Rochester.",
+      "texto": "Estuche Hermanas Brontë suma la pasión desatada de Cumbres borrascosas, mientras aquí domina el pulso introspectivo de una institutriz. Jane Eyre: 13 conserva el mismo recorrido vital, pero sin el aparato crítico de esta tirada.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788413293554",
+        "isbn-9788491058403",
         "isbn-9791399083491"
       ]
     }
@@ -43,6 +56,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "35e94709f3c18f1c",
-  "origen": "meta-web"
+  "fuente_hash": "2b759d20f5023c63",
+  "origen": "gemini-web"
 }

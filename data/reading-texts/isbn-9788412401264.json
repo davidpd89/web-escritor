@@ -4,34 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los crímenes de Steamfield abre una trilogía juvenil para lectores de misterio detectivesco con ambientación steampunk. Andrew Anderson comienza a trabajar en el Daily Jameson cuando una serie de asesinatos amenaza la ciudad. La investigación reúne a un periodista de origen humilde, Abby y el agente Michael en un entorno de prejuicios sociales.",
+      "texto": "De 8 a 16 años, el inicio de la trilogía Steamfield interesa a lectores de misterios detectivescos con estética steampunk. Andrew Anderson investiga una cadena de asesinatos mientras comienza a trabajar como redactor e ilustrador. La historia incorpora desigualdades sociales, conspiraciones y una investigación compartida con Abby y Michael.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 8 y los 16 años, Los crímenes de Steamfield combina una aventura juvenil con una investigación de asesinatos. El peligro que amenaza a la ciudad y la existencia de varias víctimas pueden inquietar a lectores sensibles a la violencia criminal. La extensión de 202 páginas permite seguir el primer caso de una trilogía.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Steamfield es una ciudad atravesada por diferencias de clase y disputas de poder que complican una investigación criminal. El ascenso profesional de Andrew Anderson queda interrumpido por unos asesinatos relacionados con una posible conspiración. La novela combina procedimientos detectivescos, conflictos sociales y elementos de estética steampunk.",
+      "texto": "Una sucesión de asesinatos interrumpe el comienzo de la carrera periodística de Andrew Anderson en el Daily Jameson. Junto a Abby y al agente Michael, investiga indicios de una conspiración que afecta a Steamfield. El misterio utiliza una ambientación steampunk para explorar las diferencias de clase y las relaciones de poder de la ciudad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las Crónicas de Steamfield recupera a Andrew Anderson y Abby Rawson después de los crímenes que marcaron su pasado. Los crímenes de Steamfield cuenta el comienzo de esa experiencia, cuando Andrew acaba de incorporarse al Daily Jameson. La investigación de un asesino y una conspiración permite conocer el origen de sus vínculos con la ciudad.",
+      "texto": "Las Crónicas de Steamfield recupera a Andrew Anderson y Abby Rawson años después de los crímenes que marcaron sus vidas. El club de las Luces Rotas también presenta jóvenes enfrentados a dificultades, aunque se centra en conflictos emocionales. Los crímenes de Steamfield desarrolla una investigación criminal con conspiraciones y elementos steampunk.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388225413"
+        "isbn-9791388225413",
+        "isbn-9791388225109"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4291126d4d3e1b1c",
+  "fuente_hash": "95852d8b9d67418d",
   "origen": "copilot-web"
 }

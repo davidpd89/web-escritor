@@ -3,32 +3,45 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "352 páginas en tapa dura con cantos pintados forman la única presentación disponible de Virginia Evans en Vintage Espanol. No hay otra opción entre los formatos disponibles para La Corresponsal en castellano.",
+      "modulo": "para_quien",
+      "texto": "Las lectoras de novela epistolar tienen 352 páginas con Sybil Van Antwerp y sus cartas. Casi cada mañana, a las diez y media, escribe a su hermano y su mejor amiga. También escribe al presidente de la universidad que no le permite auditar su clase.",
       "evidencias": [
         "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una persona de su pasado le obliga a examinar su periodo más doloroso. Su carta escrita durante años, nunca enviada, pide ser leída. Perdonar se vuelve necesario para seguir adelante con su vida plena.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Sus cantos pintados distinguen esta edición de lujo en tapa dura. Madre, abuela, esposa, divorciada y abogada distinguida componen su vida. Soberbia de la juventud y sabiduría de la vejez se cruzan en cartas.",
+      "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "idioma"
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La amiga estupenda (Dos amigas 1) (edición especial con cantos pintados): Edición Con Cantos Pintados/ Sprayed Edges Edition (Campaña | Edición con cantos tintados), de Elena Ferrante, comparte cantos pintados. La Corresponsal, de Virginia Evans, no se presenta como primera entrega de una serie.",
+      "texto": "La novela Basta con vivir trata la fuerza de la solidaridad entre sus mujeres. La edición Tan poca vida celebra su décimo aniversario con sus cantos pintados, frente a las cartas nunca enviadas de Sybil.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466360593"
+        "isbn-9788426431301",
+        "isbn-9788423352876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "62b8ce7961ba6f14",
+  "encargo": 2,
+  "fuente_hash": "6baee57925fb7900",
   "origen": "meta-web"
 }

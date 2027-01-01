@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de 12 años en adelante interesados en historias juveniles sobre la amistad y la salud mental. La experiencia de Aza permite examinar las dificultades de mantener sus relaciones personales y cumplir sus responsabilidades mientras sus pensamientos adquieren un peso creciente.",
+      "texto": "Novela juvenil desde 12 años con foco psicológico, pensada para lectores que busquen cercanía con la ansiedad mental: Aza sigue el rastro de Russell Pickett empujada por Daisy. Destaca por la honestidad con que retrata la rumiación.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde 12 años es pertinente si se acompaña el retrato de una espiral mental constante y la presión por rendir en todo. El conflicto gira en torno a la fragilidad interior más que a la acción policial.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,28 +21,22 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "El malestar psicológico de Aza puede resultar delicado para jóvenes que atraviesan dificultades emocionales semejantes. La narración concede importancia a los pensamientos que la abruman y a la presión que experimenta al intentar responder a las expectativas familiares, escolares y afectivas.",
+      "modulo": "encaje_documentado",
+      "texto": "Utiliza una recompensa por un fugitivo como pretexto para acercar a Aza a Davis mientras su mente no concede tregua. El relato mide cuánto cuesta sostener la amistad cuando la atención propia está secuestrada.",
       "evidencias": [
         "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La recompensa por localizar a Russell Pickett proporciona una línea de misterio dentro de una historia de crecimiento personal. La iniciativa investigadora de Daisy y el acercamiento a Davis introducen conflictos afectivos y diferencias sociales que amplían el alcance de las pesquisas.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Will Grayson, Will Grayson construye su historia alrededor de dos chicos cuyas vidas coinciden mediante un nombre compartido. Mil veces hasta siempre concentra la experiencia narrativa en Aza y desarrolla sus vínculos personales alrededor de una investigación sobre la desaparición de un millonario.",
+      "texto": "Con Will Grayson, Will Grayson comparte la mirada empática sobre la juventud, pero aquí el eje es la intimidad de una sola conciencia. Frente a Frankenstein, prescinde del terror gótico para situar lo inquietante en el laberinto mental.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466785365",
         "isbn-9788466353434"
       ]
     }
@@ -41,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c125a6a9041c861",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f7d1535caf152d1d",
+  "origen": "gemini-web"
 }

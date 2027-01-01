@@ -4,40 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los ataques a barcos atribuidos a una criatura desconocida interesan a lectores de aventuras marítimas con enigmas científicos. Julio Verne presenta una expedición organizada para investigar la amenaza, con el profesor Pierre Aronnax y el arponero Ned Land entre sus participantes. La aparición del capitán Nemo transforma la búsqueda del supuesto animal en otra clase de exploración.",
+      "texto": "Pese a la edad indicada de 7 a 10 años, las 608 páginas piden un lector ya hecho o un adulto que vuelva al clásico. El profesor Pierre Aronnax se embarca para cazar a la criatura que hunde buques en distintos mares. Ned Land, el rey de los arponeros, va en la misma fragata.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad marcada va de 7 a 10 años, pero la extensión de 608 páginas y la traducción de Miguel Salabert piden un lector ya hecho. Hay ataques a buques que se van a pique y una expedición armada contra la supuesta bestia. Conviene tratarla como edición extensa, no como lectura breve para pequeños.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Diversos naufragios provocan un debate entre científicos y periódicos sobre la existencia de un animal marino extraordinario. Una fragata parte para localizarlo y cuenta con Pierre Aronnax como especialista y Ned Land como arponero. La investigación inicial da paso al encuentro con el capitán Nemo, cuyo papel modifica las expectativas de los expedicionarios.",
+      "texto": "Periódicos y científicos debaten si el animal que ataca los barcos es real y por qué se comporta así. La fragata sale a acabar con la amenaza, pero el encuentro decisivo es con el Capitán Nemo. El giro convierte una cacería marina en una aventura mucho más fantástica de lo previsto.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Julio Verne - Veinte mil leguas de viaje submarino presenta una versión ilustrada y adaptada del mismo relato para lectores desde los 9 años. Esta publicación de Alianza Editorial desarrolla la historia en 608 páginas y utiliza la traducción de Miguel Salabert. Julio Verne - Viaje al centro de la Tierra comparte la exploración de espacios desconocidos, pero sitúa sus peligros bajo la superficie terrestre.",
+      "texto": "Veinte mil leguas de viaje submarino en la colección de Molino presenta la misma historia para lectores desde los 9 años, con ilustraciones. Los hijos del capitán Grant, en esa misma colección, se centra en la búsqueda de un capitán. Esta edición de Alianza, con 608 páginas, exige bastante más aguante.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
         "numero_paginas",
-        "traduccion"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9788427243569",
-        "isbn-9788427245655",
-        "isbn-9788427299870",
-        "isbn-9788427244795",
-        "isbn-9788427245648"
+        "isbn-9788427244801"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "97f6431ef28f6ff8",
-  "origen": "copilot-web"
+  "fuente_hash": "a5c1a6ccdd22f3bf",
+  "origen": "meta-web"
 }

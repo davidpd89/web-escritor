@@ -4,26 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Adecuado para seguidores de Astérix que quieren ver a la aldea fuera de su terreno habitual: viajar a Grecia para competir sin poción mágica altera su ventaja clásica. La traducción de Jaime Perich da voz al torneo.",
+      "texto": "A partir de los 14 años, este Astérix interesa a quienes disfrutan del humor basado en las reglas y sus trampas. Los galos viajan a Grecia para competir contra los romanos, pero la prohibición de recurrir a la poción mágica cambia las condiciones del enfrentamiento. El ingenio tiene que ocupar el lugar de la fuerza extraordinaria.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "como_se_utiliza",
-      "texto": "Se lee como una entrega autónoma dentro de la serie y permite observar cómo actúan los galos cuando la poción mágica queda vetada en Grecia. Las 48 páginas caben en una sola sesión de lectura.",
+      "texto": "Los Juegos Olímpicos sirven para leer una aventura completa de Astérix sin seguir una trama anterior. La competición en Grecia plantea una dificultad concreta: los galos deben enfrentarse a los romanos sin aprovechar su poción mágica. El conflicto permite comentar las reglas deportivas, las ventajas injustas y las soluciones ingeniosas.",
       "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Los Juegos Olímpicos de Astérix están recomendados desde los 14 años y se desarrollan en 48 páginas ilustradas por Albert Uderzo. La extensión permite completar el episodio en una sesión de lectura. El humor gira alrededor de una competición deportiva en la que la ventaja habitual de los galos queda anulada por las reglas.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Astérix y los normandos, aquí el conflicto no nace de un choque generacional sino de las reglas de una prueba deportiva. Comparte con El regalo del César el gusto por la sátira coral, sin depender de intrigas en la aldea.",
+      "texto": "Astérix y los normandos comparte con Astérix y los Juegos Olímpicos el protagonismo del galo y su universo de aventuras. En este episodio, la competición se celebra en Grecia y los participantes descubren que no pueden utilizar la poción mágica. El regalo del César pertenece también a la serie, pero aquí el conflicto gira alrededor de las reglas deportivas y la rivalidad con los romanos.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -35,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "46c1d5c3448db7c8",
-  "origen": "gemini-web"
+  "fuente_hash": "b9c2564b4cc2b161",
+  "origen": "copilot-web"
 }

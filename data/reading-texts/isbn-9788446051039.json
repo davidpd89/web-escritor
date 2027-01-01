@@ -4,31 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está destinado a los lectores de poesía clásica y de estudio filológico que buscan un aparato crítico en castellano. Dante Alighieri despliega el Purgatorio en una edición de quinientas setenta y seis páginas con la traducción de Raffaele Pinto.",
+      "texto": "El Purgatorio de Dante interesa a lectores que desean estudiar la Divina comedia mediante una edición crítica en castellano. La traducción de Raffaele Pinto forma parte de una publicación vinculada al séptimo centenario de la muerte del poeta. Su planteamiento académico ayuda a examinar la construcción poética y las ideas sobre la condición humana.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
         "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura lenta y anotada, pensada para desmenuzar arquitectura verbal y simbolismo. El peso recae en el tránsito moral del poema más que en la fluidez de una primera aproximación.",
+      "texto": "El Purgatorio ocupa una parte del recorrido espiritual y poético de la Divina comedia. Su lectura combina la interpretación de una obra literaria compleja con preguntas sobre el lugar del ser humano en el universo. Esta publicación crítica permite abordar el texto desde su elaboración formal y desde las ideas que articulan el viaje.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con Divina comedia liberada. Purgatorio en el tramo del viaje, pero cambia el filtro editorial. Aquella propuesta aligera la lectura, mientras esta prioriza el rigor crítico por el séptimo centenario.",
+      "texto": "La divina comedia presenta el conjunto de la obra acompañado de grabados de Gustave Doré, mientras que Divina Comedia (Selección) ofrece una aproximación abreviada. Divina comedia. Purgatorio concentra la atención en una de sus partes y utiliza una edición crítica traducida por Raffaele Pinto. Su enfoque favorece el estudio detallado del poema.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ],
       "enlaces": [
+        "isbn-9791399290806",
         "isbn-9788437623597",
-        "isbn-9791388154706",
         "isbn-9788491055235"
       ]
     }
@@ -36,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dde3e479b755ff27",
-  "origen": "gemini-web"
+  "fuente_hash": "9eda9e89fe43686f",
+  "origen": "copilot-web"
 }

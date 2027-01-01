@@ -4,28 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores de narrativa literaria y a quienes estudian la obra de Unamuno. San Manuel Bueno, Martir se presenta en un volumen breve de la colección Alianza Cien, dedicado a una obra de este autor.",
+      "texto": "San Manuel Bueno, Martir interesa a lectores de Unamuno que busquen una obra breve para acercarse a su literatura. La publicación de Alianza Cien reúne el texto en unas 64 páginas. Su extensión facilita una lectura concentrada y permite trabajar el lenguaje del autor sin abordar un volumen largo de sus escritos.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "San Manuel Bueno, Martir forma parte de la producción literaria de Unamuno. Su presencia en una colección de obras literarias permite situarla dentro de su trayectoria narrativa, aunque no hay elementos argumentales concretos que permitan desarrollar otros aspectos temáticos.",
+      "texto": "San Manuel Bueno, Martir forma parte de la producción literaria de Unamuno y se presenta en un volumen breve de Alianza Cien. La obra se relaciona con las preocupaciones religiosas y de conciencia características del autor. Su reducido formato favorece una aproximación concentrada a esas cuestiones desde la narración literaria.",
       "evidencias": [
         "titulo",
         "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Constelaciones de Lo Cotidiano comparte con San Manuel Bueno, Martir su presentación como obra literaria en un volumen dedicado a textos de autor. Se diferencia por reunir una selección de escritos de Walter Benjamin, en lugar de presentar una obra individual.",
+      "texto": "Constelaciones de Lo Cotidiano reúne textos seleccionados de Walter Benjamin y comparte con San Manuel Bueno, Martir el interés por una lectura literaria de reflexión. El volumen de Unamuno presenta una obra concreta y breve, mientras que el de Benjamin se organiza como selección de escritos. La diferencia principal está en la unidad del texto frente a la recopilación.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "titulo",
+        "autores",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9786076393376"
@@ -35,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "75873feb7d4d2f24",
-  "origen": "chatgpt-web"
+  "fuente_hash": "f584bf0fe7d19118",
+  "origen": "copilot-web"
 }

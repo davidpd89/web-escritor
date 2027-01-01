@@ -1,23 +1,27 @@
 {
   "id": "isbn-9788412387728",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Convoca a los lectores juveniles y adultos que prefieren una novela de crecimiento emocional centrada en la empatía y el desarraigo. Emma Kelsen desarrolla en 297 páginas el tránsito de Sergio tras cumplir veinte años.",
+      "texto": "Quien busca una historia de superación con amor tiene aquí a Sergio, de 20 años, tras descubrir su fragilidad. Su viaje al corazón de África lo enfrenta a estigmas y a otros perdidos.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Sergio pasa de sentirse invencible a renacer y emprender un viaje para salvar a otros. En África, ser diferente puede implicar condena o muerte, y allí descubre lazos más fuertes que la sangre.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hace pareja con Pintaré tu alma. en el pulso de búsqueda identitaria y superación de la firma de Emma Kelsen. Cambia el escenario: aquella se encierra en un marco histórico; este sitúa el conflicto en el corazón de África.",
+      "texto": "Pintaré tu alma sitúa a su protagonista, Emilia, recluida en una jaula de cristal durante el siglo XVI y sometida a las normas impuestas a su género. El árbol de las almas olvidadas, en cambio, sigue a Sergio en su viaje hasta África, donde su búsqueda de aceptación se cruza con el amor y con la condena de quienes son diferentes.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788412387735"
@@ -27,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e720b3f228286c54",
-  "origen": "gemini-web"
+  "fuente_hash": "c6cb7d553f0088d6",
+  "origen": "meta-web"
 }

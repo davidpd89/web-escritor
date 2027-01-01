@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Thriller de Daniel Silva, pensado para lectores que siguen a Gabriel Allon entre un acto en la Galería Courtauld y un crimen en Devon y Cornualles. La muerte de Charlotte Blake reactiva su pasado encubierto.",
+      "texto": "Thriller de espionaje y arte, pensado para lectores de intriga clásica que prefieren tramas internacionales con ritmo medido. Gabriel Allon enlaza una recuperación en Londres con un asesinato en la costa de Cornualles.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La muerte de la profesora Charlotte Blake en un pueblo costero de Cornualles abre fisuras en el relato del asesino en serie local. Un teléfono desaparecido y una sigla en su cuaderno empujan a Gabriel Allon hacia un entramado de coberturas, poder y codicia. Sus 400 páginas sostienen el suspense entre la investigación policial y el contraespionaje.",
+      "texto": "La muerte de Charlotte Blake introduce fisuras en el caso de un asesino en serie, desde un móvil desaparecido hasta una nota breve. El cruce entre el pasado encubierto de Allon y el mercado del arte impulsa la persecución.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
-        "genero_amazon"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con El coleccionista coincide en el cruce de obras robadas y conspiración, pero aquí el motor es un homicidio local con huellas en el despacho. Frente a La obra maestra, prioriza el rastreo policial sobre el golpe simétrico.",
+      "texto": "La obra maestra repite el tándem de Gabriel Allon, espionaje y robo artístico, con un enigma centrado en el golpe. El coleccionista mantiene el mismo tono de conspiración internacional, pero con otro foco de investigación.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788410642423",
         "isbn-9788410021327",
         "isbn-9788410645677"
       ]
@@ -34,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3f29c35bd9dc9db5",
+  "fuente_hash": "f2a7615e619e7609",
   "origen": "gemini-web"
 }

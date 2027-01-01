@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil desde 14 años para aficionados a relecturas góticas con música, misterio y romance sombrío. A. G. Howard traslada el mito de El fantasma de la ópera a la academia RoseBlood.",
+      "texto": "Para lectores a partir de 14 años interesados en la fantasía juvenil con elementos góticos y románticos. La historia combina una academia marcada por un pasado oscuro, un talento musical que perjudica físicamente a su protagonista y el vínculo que establece con un violinista enmascarado.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años resulta asumible su atmósfera de internado opresivo y malestar físico ligado al canto. La amenaza gira en torno a la obsesión artística más que al terror explícito.",
+      "texto": "La edad recomendada es a partir de 14 años. La trama contiene enfermedad, malestar físico, un entorno descrito como oscuro y una amenaza sobrenatural relacionada con el talento musical de la protagonista.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,21 +21,20 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Rune Germain enferma al entonar partituras inéditas y encuentra apoyo en el violinista enmascarado Thorn. Con traducción de Sonia Tanco, sus 384 páginas tensionan vínculo y perdición.",
+      "texto": "La novela reinterpreta elementos del Fantasma de la ópera mediante una historia juvenil de misterio, música y atracción sentimental. El talento excepcional de Rune, lejos de ser una ventaja sin consecuencias, se convierte en el origen de su enfermedad y de un peligro creciente.",
       "evidencias": [
-        "numero_paginas",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Un extraño dueto comparte el diálogo moderno con El fantasma de la ópera, pero aquí el foco se concentra en el internado y el vínculo con Thorn. Frente a Engaños, cambia el giro de cuentos de hadas por el melodrama musical.",
+      "texto": "Un extraño dueto comparte la referencia al Fantasma de la ópera y combina música, amor, ambición y secretos, aunque su argumento se centra en el ascenso artístico de una cantante. Delirios también recurre a un universo fantástico reconocible, pero traslada el conflicto al País de las Maravillas y a sus criaturas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788417525606",
         "isbn-9791388204258"
       ]
     }
@@ -43,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ee5963e6300760f6",
-  "origen": "gemini-web"
+  "fuente_hash": "d588520369dfff39",
+  "origen": "chatgpt-web"
 }

@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Catorce puertas en la casa nueva convienen a lectores de 10 a 16 años que buscan fantasía y terror. Trece se abren con normalidad y la decimocuarta, cerrada y tapiada, lleva a Coraline a otra casa escalofriante.",
+      "texto": "Entre los 10 y los 16 años, seduce a lectores jóvenes que toleran la fantasía sombría sin perder el pulso de aventura. Neil Gaiman condensa en 160 páginas el desafío de Coraline frente a su réplica doméstica.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 160 páginas encajan de 10 a 16 años, con otra madre y otro padre que quieren que Coraline no se marche nunca. Los niños atrapados tras los espejos piden lectores cómodos con el terror.",
-      "evidencias": [
-        "edad_recomendada",
+        "autores",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 10 a 16 años encaja con sus 160 páginas en tapa blanda de Salamandra, ágiles de sostener y terminar en pocas sesiones. También dispone de ediciones en Kindle y audiolibro.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Neverwhere baja a un mundo desconocido en el subsuelo de Londres, entre portales y extraños seres. Coraline se queda en casa: un pasadizo secreto, comida más rica y otros padres tras la puerta tapiada.",
+      "texto": "Con El oceano al final del camin comparte la inquietud por la infancia frente a lo extraño, pero aquí el peligro adopta la forma de una casa duplicada. Frente a Neverwhere, reduce el mapa a un pasadizo doméstico de tensión más recogida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788499187976",
         "isbn-9788416240883"
       ]
     }
@@ -34,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3f3afcc0566bd312",
-  "origen": "meta-web"
+  "fuente_hash": "45f7a3d3a376467c",
+  "origen": "gemini-web"
 }

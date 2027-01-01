@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788432239939",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Marie Curie escribió un diario tras morir su esposo y Rosa Montero lo incluye al final. Interesa a quien busca una narración entre recuerdo personal, memoria colectiva y análisis de nuestra época.",
+      "texto": "El duelo de Marie Curie sirve a Rosa Montero para explorar la pérdida desde la memoria personal y la biografía. Interesa a lectores de literatura autobiográfica y reflexión sobre la muerte. Incluye el diario que Curie escribió tras fallecer su marido y relaciona esa experiencia con las relaciones humanas y la creación literaria.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La trayectoria de Curie, en sus aspectos menos conocidos, sirve de hilo para hablar del dolor y de las relaciones entre hombres y mujeres. También aparecen la ciencia, la ignorancia y la fuerza salvadora de la literatura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La ridícula idea de no volver a verte entrelaza la trayectoria científica de Marie Curie con reflexiones íntimas de Rosa Montero. La pérdida de la pareja abre cuestiones sobre la memoria, la sexualidad y las diferencias entre hombres y mujeres. El texto alterna evocación biográfica y observaciones sobre la sociedad contemporánea.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La función Delta y Amado amo son ficción de Rosa Montero, sin el diario de Curie como eje. Crónica del desamor fue su primera obra, anterior a esta mezcla de duelo y evocación íntima.",
+      "texto": "El peligro de estar cuerda comparte la mezcla de experiencia personal y reflexión de Rosa Montero, aunque se concentra en la diferencia y la identidad. Cuentos verdaderos también transforma hechos reales en literatura. La ridícula idea de no volver a verte toma el diario de Marie Curie como punto de partida para pensar el duelo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387975524",
-        "isbn-9791387975548",
-        "isbn-9788490629178"
+        "isbn-9788432240645",
+        "isbn-9788432251252",
+        "isbn-9788466378437"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "edc4547e7e764ed8",
-  "origen": "meta-web"
+  "fuente_hash": "8a4d8de1fa1cf922",
+  "origen": "copilot-web"
 }

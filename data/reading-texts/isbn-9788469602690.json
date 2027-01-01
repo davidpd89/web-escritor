@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La gran travesía interesa a lectores infantiles que disfrutan de las aventuras de Astérix y Obélix fuera de su aldea. Una expedición para conseguir pescado termina alejándolos de su territorio conocido. El encuentro con habitantes y animales desconocidos introduce situaciones de exploración y humor.",
+      "texto": "La gran travesía está recomendada desde los 14 años y ofrece una aventura marítima de Astérix y Obélix. La falta de pescado para la poción de Panorámix los lleva a embarcarse, pero una tormenta cambia su destino. El encuentro con un territorio desconocido permite desarrollar situaciones de humor basadas en las diferencias culturales.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 48 páginas y una recomendación desde los 14 años, este álbum presenta una historia independiente de Astérix. Las ilustraciones de Albert Uderzo acompañan la travesía marítima que lleva a Astérix y Obélix hasta una tierra desconocida. El conflicto nace de la necesidad de conseguir pescado para la poción de Panorámix y se complica con una tormenta.",
+      "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
+        "otros_papeles",
         "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix en Bretaña y Astérix en Helvecia pertenecen a las aventuras del mismo personaje y comparten su formato de álbum. La gran travesía se distingue por un desplazamiento marítimo provocado por una tormenta y por el encuentro con un territorio desconocido para los protagonistas.",
+      "texto": "Astérix en Bretaña también lleva a los protagonistas fuera de su territorio habitual y utiliza el encuentro con otra comunidad como fuente de humor. Astérix en Helvecia desarrolla otro desplazamiento a tierras extranjeras. La gran travesía introduce una tormenta marítima que conduce a los galos hasta un lugar que desconocen.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788469602553",
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c06dfc516d0cf053",
+  "fuente_hash": "15b6f3c28d55bb73",
   "origen": "copilot-web"
 }

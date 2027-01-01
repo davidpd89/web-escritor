@@ -1,37 +1,39 @@
 {
   "id": "isbn-9788426721006",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los profesionales de la informática y los desarrolladores web que necesitan consultar bases de datos pueden aprender el lenguaje SQL con este libro. Pere Chardi García aporta su experiencia en el diseño y en la programación de bases de datos relacionales.",
+      "texto": "El lenguaje SQL y las bases de datos relacionales son el contenido de este manual para estudiantes y profesionales de informática. Pere Chardi García combina explicaciones con ejercicios que pueden realizarse en una consola interactiva. También resulta útil para docentes y desarrolladores web que necesiten practicar consultas y modificar ejemplos.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La consola SQL de www.sqlfacil.com permite cargar las consultas de ejemplo, modificarlas y practicar con ellas. Así la teoría del libro se consolida haciendo los ejercicios propuestos en cada parte.",
+      "modulo": "contenido_y_uso",
+      "texto": "SQL Fácil incluye explicaciones sobre bases de datos relacionales y ejercicios para aplicar los conceptos. Su principal complemento es una consola SQL accesible desde www.sqlfacil.com, donde se pueden ejecutar y modificar consultas de ejemplo. La combinación permite pasar de la teoría a la práctica y comprobar cómo funcionan las instrucciones.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "500.000 seguidores en 5 meses cuenta cómo Víctor Heras creció en redes sociales sin experiencia ni inversión. SQL Fácil va a otra práctica: consultar bases de datos relacionales y ensayar las consultas en una consola.",
+      "texto": "Curso de PHP 8 y MySQL 8 comparte con SQL Fácil el aprendizaje de tecnologías utilizadas para trabajar con datos y aplicaciones informáticas. El primero incorpora PHP y MySQL en el contexto del desarrollo web; el manual de Pere Chardi García se concentra en SQL y las bases relacionales, con una consola para practicar consultas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788413442198"
+        "isbn-9788441543720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "38a088f8b317498d",
-  "origen": "meta-web"
+  "fuente_hash": "0a2d1dbcd5974110",
+  "origen": "copilot-web"
 }

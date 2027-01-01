@@ -4,31 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela romántica de Elena García, indicada para lectores adultos que buscan un vínculo desigual marcado por el conflicto moral y el choque de caracteres. Sigue a Amelia y al señor Aguirre.",
+      "texto": "Dirigida a lectores adultos, presenta un romance entre una universitaria y su profesor, marcado por una atracción que entra en conflicto con los límites de su relación académica. La enfermedad de la madre de Amelia y los traumas del pasado de Héctor añaden dificultades personales a una historia sobre el deseo y sus consecuencias.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 18 años, combina atracción entre alumna y profesor, enfermedad materna y heridas emocionales previas. El dilema entre impulso y límites puede resultar intenso.",
+      "texto": "Recomendada a partir de 18 años. Incluye una relación de atracción entre una estudiante universitaria y su profesor, referencias a la enfermedad de un familiar y a experiencias traumáticas del pasado, además de contenido romántico y erótico.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un altercado inicial deriva en una tensión sostenida que choca con las secuelas de Héctor y con el entorno de Amelia. La premisa pivota sobre el pulso entre deseo y prudencia.",
+      "texto": "Propone un romance contemporáneo de conflicto ético y emocional. La atracción entre Amelia y su profesor se desarrolla bajo una relación académica desigual, mientras la enfermedad familiar y los recuerdos dolorosos de Héctor ponen a prueba la continuidad de la pareja.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La Marca de Sara, aquí el peso dramático se concentra en la asimetría con un docente más que en la precariedad económica. Con Con S de Secretos comparte el pulso íntimo, con mayor carga de secreto.",
+      "texto": "La Marca de Sara también presenta a una joven cuya trayectoria cambia por una crisis familiar y económica, pero se centra en la pérdida de su padre y la interrupción de sus estudios. Con S de Secretos comparte el interés por las dificultades sentimentales y personales de una protagonista, aunque su conflicto gira alrededor de la autoestima y de una relación marcada por interrogantes sobre Derek.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "37e82210b8424ba8",
-  "origen": "gemini-web"
+  "fuente_hash": "3e72c91e2004a2ba",
+  "origen": "chatgpt-web"
 }

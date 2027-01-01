@@ -4,37 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los pequeños lectores que disfrutan levantando solapas y escuchando versos rimados son los destinatarios de este libro. El recorrido de un oso y sus amigos por las estaciones del año combina la exploración visual del bosque con la lectura compartida en voz alta.",
+      "texto": "Los lectores de álbumes con ventanas tienen 16 páginas de todo cartoné en tapa dura. Oso y sus amigos exploran la magia de las estaciones durante un año. Más de 60 ventanas se levantan entre poemas con rima.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Freya Hartas acompañan los poemas en un volumen de cartoné con dieciséis páginas. El diseño incorpora más de sesenta ventanas que pueden levantarse durante la lectura, añadiendo una dimensión manipulativa al recorrido por las estaciones.",
-      "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
+        "sinopsis_editorial",
         "edicion"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Freya Hartas ilustra el viaje de Rachel Piercey por el bosque en todo cartoné. Sus poemas con rima están pensados para leer en voz alta. Las más de 60 ventanas convierten las estaciones en juego.",
+      "evidencias": [
+        "otros_papeles",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Estrellita, ¿dónde estás? comparte el escenario del bosque y el protagonismo de sus habitantes en una experiencia de lectura infantil. Su historia gira alrededor de la espera navideña, mientras Un año paseando por el bosque recorre todas las estaciones mediante poemas rimados y ventanas manipulables.",
+      "texto": "Estrellita, ¿dónde estás? espera con amigos del bosque la estrellita de Navidad. Humpty Dumpty y otras rimas colecciona rimas ilustradas, mientras que este bosque cambia con las estaciones y sus ventanas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370344153"
+        "isbn-9791370344153",
+        "isbn-9791370342159"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "36605643d8ca2449",
-  "origen": "chatgpt-web"
+  "fuente_hash": "ab5c42d55fac720a",
+  "origen": "meta-web"
 }

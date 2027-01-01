@@ -1,42 +1,50 @@
 {
   "id": "isbn-9788415866497",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y niñas desde 9 años que siguen la política ninja asisten al consejo de los cinco Kage. El Raikage lo convoca contra Akatsuki y Naruto se opone a que la Villa de las Nubes asesine a Sasuke.",
+      "texto": "Para lectores de manga shōnen a partir de 9 años interesados en los conflictos entre aldeas y las decisiones de sus protagonistas. Naruto se enfrenta a quienes quieren acabar con Sasuke y trata de impedir que la rivalidad desemboque en una nueva cadena de violencia.",
       "evidencias": [
         "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El consejo de los cinco Kage en el país del Hierro se lee desde los 9 años, en tapa blanda y en Kindle. Sus 192 páginas alternan la llegada de los representantes de las Villas con el cara a cara de Naruto ante la Villa de las Nubes y ante el Raikage, así que pesa más la negociación sobre Sasuke que un combate largo.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 9 años. Incluye amenazas de asesinato, enfrentamientos entre grupos de ninjas y conflictos relacionados con el odio y la violencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La trama combina una reunión política entre representantes de distintas aldeas con un conflicto personal que amenaza con extender la violencia. La oposición de Naruto a las represalias introduce el propósito de frenar una sucesión de enfrentamientos.",
       "evidencias": [
         "sinopsis_editorial",
-        "edad_recomendada",
-        "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 44/72 deja a Sasuke siguiendo su camino tras saber la verdad de su hermano. Naruto nº 21/72 lo muestra huyendo de la Villa Oculta de la Hoja, frente al debate sobre asesinarlo.",
+      "texto": "Naruto nº 50/72 continúa este tramo de la historia y mantiene el seguimiento de las aventuras del protagonista. Naruto nº 48/72 corresponde al volumen anterior, por lo que permite recorrer los acontecimientos que preceden a la confrontación política y personal de esta entrega.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788415866442",
-        "isbn-9788415866213"
+        "isbn-9788415866503",
+        "isbn-9788415866480"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "77b955599c5a7e05",
-  "origen": "meta-web"
+  "fuente_hash": "f84fc6c868c9f13a",
+  "origen": "chatgpt-web"
 }

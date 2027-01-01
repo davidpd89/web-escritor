@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, conviene a lectores que prefieren un hilo continuo de episodios suavizados antes que el texto íntegro. Sigue al hidalgo desde su salida hasta su regreso de Barcelona en 320 páginas.",
+      "texto": "Pensada para quienes buscan una entrada abreviada y modernizada a las andanzas del hidalgo. Comprime el arco desde la salida del pueblo hasta Barcelona en 320 páginas, conservando el humor y la ironía de Cervantes. Funciona si prefieres una selección coherente en tapa blanda o audiolibro.",
       "evidencias": [
-        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 16 años, el tono conserva la ironía y los juegos de perspectiva sin caer en crudeza explícita. La modernización aligera el choque lingüístico para una lectura seguida.",
+      "texto": "Recomendada a partir de 16 años, conserva la ironía y el desenlace triste de la derrota sin exigir el volumen completo. La lengua suavizada reduce parte del escollo sintáctico original.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,29 +21,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Organiza las aventuras más conocidas como un arco cerrado en tapa blanda de Editorial Bruño. Sacrifica la digresión enciclopédica para mantener la unidad del viaje.",
+      "texto": "Selecciona episodios nucleares para sostener una curva cerrada de principio a fin. El interés descansa en el juego de puntos de vista y en la distancia afectiva hacia el protagonista.",
       "evidencias": [
-        "sinopsis_editorial",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La española inglesa comparte el gusto por las peripecias y los encuentros, pero aquí el motor es la parodia caballeresca de un solo protagonista. Entremeses reduce el humor a escenas breves sin viaje continuo.",
+      "texto": "Frente a Los cuentos del Quijote, privilegia un hilo continuo de aventuras antes que piezas sueltas. Con La española inglesa comparte el pulso narrativo de la prosa cervantina, pero sustituye la intriga marítima por la sátira caballeresca.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788483437544",
-        "isbn-9788483432952"
+        "isbn-9788467585995",
+        "isbn-9788478446216"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1cc2d2996701057c",
+  "fuente_hash": "8ad8f66557791a99",
   "origen": "gemini-web"
 }

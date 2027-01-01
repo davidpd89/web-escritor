@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Abre la serie Empíreo para lectores juveniles de fantasía competitiva con pruebas mortales. Violet Sorrengail pasa de los libros al Colegio de Guerra Basgiath en 800 páginas. Sirve como puerta de entrada si se acepta un ritmo exigente.",
+      "texto": "El primer Empíreo en edición especial conviene a lectoras de fantasía juvenil con dragones desde los 14 años. Violet Sorrengail, a sus veinte, deja el Cuadrante de Escribas por orden de su madre comandante.",
       "evidencias": [
         "saga_amazon",
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Marcada a partir de 14 años por su violencia letal, amenazas de ejecución y rivalidad sin cuartel. Los dragones incineran a aspirantes débiles y el entorno castiga cualquier fragilidad física.",
+      "texto": "Catorce años marcan el mínimo para un colegio donde graduarse o morir son las dos posibilidades. Los dragones incineran a humanos débiles y candidatos matarían a Violet por mejorar sus probabilidades.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,37 +21,38 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La premisa enfrenta a una aspirante menuda contra compañeros dispuestos a eliminarla y contra Xaden Riorson. A la lucha por graduarse se suma una guerra exterior y sospechas sobre los mandos de Navarre.",
+      "texto": "Más pequeña y frágil que los demás, Violet usa su ingenio entre jinetes que la matarían, como Xaden Riorson. Fuera, la guerra se torna letal y los líderes de Navarre esconden un secreto terrible.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Tirada limitada de bolsillo en Booket con cantos decorados y un capítulo inédito, en traducción de Graciela Romero Saldaña. Frente a otras impresiones, reúne el gancho coleccionable con un extra narrativo.",
+      "texto": "Booket la reedita en bolsillo como edición especial limitada con cantos decorados y un nuevo capítulo inédito. Son 800 páginas en Colección Especial para el primer volumen de la serie Empíreo.",
       "evidencias": [
         "edicion",
-        "traduccion",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Alas de Hierro, este primer volumen concentra el ingreso y la criba inicial en Basgiath. Con Alas de Hierro. Edición especial limitada con cantos decorados comparte el acabado de colección, aunque cambia el tramo de la saga.",
+      "texto": "Alas de Hierro continúa Empíreo tras Alas de sangre, también con cantos decorados en su edición especial. Esta Alas de sangre especial añade capítulo inédito al ingreso de Violet en Basgiath.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408284550",
-        "isbn-9788408326472",
-        "isbn-9786073950664"
+        "isbn-9788408284550"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ed9bb723ee1d07d5",
-  "origen": "gemini-web"
+  "fuente_hash": "64e3c731ab20f075",
+  "origen": "meta-web"
 }

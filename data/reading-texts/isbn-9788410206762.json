@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores del teatro clásico español que quieran acercarse a La Celestina mediante una edición ilustrada y anotada. El conflicto entre el deseo de Calisto, el rechazo de Melibea y la intervención de una alcahueta permite explorar la manipulación amorosa y sus consecuencias trágicas.",
+      "texto": "La Celestina en su edición de Clásicos ilustrados se recomienda a lectores juveniles y adultos que buscan una aproximación visual y anotada al texto de Fernando de Rojas. La combinación de ilustraciones y explicaciones facilita el acercamiento a una obra de relaciones amorosas, engaños y consecuencias trágicas.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "otros_papeles"
+        "otros_papeles",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Clásico dialogado de finales del siglo XV que combina elementos cómicos y consecuencias trágicas. La intervención de Celestina en el amor no correspondido de Calisto permite examinar las pasiones humanas y la distancia entre la intención moralizante y la complejidad de los personajes.",
+      "texto": "La tragicomedia presenta un amor no correspondido que desencadena la intervención interesada de una alcahueta. Los personajes actúan movidos por deseos, cálculos personales y contradicciones morales. La obra combina una intención moralizante con una representación compleja de las relaciones humanas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Carla Fuentes y las anotaciones del texto distinguen esta presentación de La Celestina. Publicada por Editorial Alma en tapa dura, cuenta también con Peter E. Russell como redactor. Combina el atractivo visual de la colección Clásicos ilustrados con explicaciones que facilitan la lectura de la obra.",
+      "texto": "Las ilustraciones de Carla Fuentes y las anotaciones anunciadas para el texto distinguen esta presentación de La Celestina. Editorial Alma la publicó en tapa dura, dentro de Clásicos ilustrados, con 400 páginas. Peter E. Russell figura entre los responsables de la edición como redactor.",
       "evidencias": [
         "titulo",
         "edicion",
         "editorial",
-        "sinopsis_editorial",
+        "numero_paginas",
         "otros_papeles",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Celestina RÚSTICA permite abordar el mismo conflicto amoroso desde otra presentación editorial. Celestina, de Cuadernos pedagógicos, se vincula a una representación teatral de 2016, mientras esta edición de Alma ofrece el texto anotado y acompañado de ilustraciones.",
+      "texto": "La Celestina Rústica comparte la historia de Calisto y Melibea, pero esta edición de Clásicos ilustrados incorpora dibujos y anotaciones. La versión teatral de Luis García Montero también moderniza el acercamiento a la obra, aunque lo hace mediante una adaptación escénica.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "otros_papeles"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788490411964",
         "isbn-9788483432761",
         "isbn-9788483106426",
-        "isbn-9788467779608",
         "isbn-9788416827961"
       ]
     }
@@ -50,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "44f1916180d808ad",
+  "fuente_hash": "b648cde0cd947f17",
   "origen": "copilot-web"
 }

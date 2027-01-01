@@ -4,15 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, interesa a los lectores de Percy Jackson ante una misión distinta a salvar el mundo. La Universidad de Nueva Roma le exige cartas de recomendación de tres dioses.",
+      "texto": "Desde los 9 años, la sexta entrega de Percy Jackson y los dioses del Olimpo interesa a lectores que buscan aventuras mitológicas con humor y misiones menos centradas en grandes guerras. El cáliz de los dioses combina una búsqueda de objeto mágico con las dificultades de Percy para conseguir recomendaciones universitarias.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Percy, Annabeth y Grover buscan el cáliz de Ganimedes dentro del tramo desde los 9 años. El peligro es que un mortal beba de él y obtenga la inmortalidad, sin un tono especialmente oscuro.",
+      "texto": "Recomendada a partir de los 9 años, la novela presenta peligros derivados de objetos divinos y misiones que pueden tener consecuencias graves. La posibilidad de que un mortal alcance la inmortalidad introduce tensión fantástica. El humor y la colaboración entre amigos acompañan estos riesgos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,26 +23,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Ganimedes, copero de los dioses, ha perdido el objeto que puede volver inmortal a quien beba. Recuperarlo antes de que se sepa es la primera misión para conseguir las cartas universitarias.",
+      "texto": "Percy necesita obtener recomendaciones de tres dioses para acceder a la universidad. La pérdida de un cáliz capaz de conceder inmortalidad convierte una de esas tareas en una misión urgente. La novela combina una preocupación cotidiana con un problema sobrenatural que requiere la ayuda de Annabeth y Grover.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La diosa de tres cabezas sigue con Percy intentando entrar en la universidad, ahora con Hécate. Aquí el encargo concreto es devolver el cáliz a Ganimedes y evitar un desastre por inmortalidad.",
+      "texto": "La diosa de tres cabezas continúa las dificultades de Percy para entrar en la universidad y presenta otra misión impuesta por una divinidad. El cáliz de los dioses centra la aventura en recuperar un objeto peligroso. El último héroe del Olimpo ofrece un conflicto de escala mayor, con una batalla contra los titanes.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788419868107"
+        "isbn-9788419868107",
+        "isbn-9788419868930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c45f13df52b73207",
-  "origen": "meta-web"
+  "fuente_hash": "2f8da02d568f3064",
+  "origen": "copilot-web"
 }

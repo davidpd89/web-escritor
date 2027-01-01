@@ -3,33 +3,40 @@
   "familia": "practico",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En Tapa dura, sus 448 páginas de Vintage Espanol resisten mejor el uso continuado y funciona como regalo; al ser edición de regalo se presta a tener a mano y releer capítulos sueltos. En esta ficha solo aparece disponible en Tapa dura.",
+      "modulo": "para_quien",
+      "texto": "Sirve a quienes ya conocen el esquema de Charles Duhigg o quieren regalarlo en un soporte físico duradero para revisar rutinas. La traducción de Wendolín Perla Torres mantiene el tono divulgativo.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
+        "autores",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta presentación en tapa dura de Vintage Español añade cuatro apéndices inéditos a las 448 páginas del ensayo. Refuerza el componente práctico sobre la edición corriente.",
+      "evidencias": [
+        "edicion",
         "editorial",
-        "titulo"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Coincide con El poder de los hábitos (Crecimiento personal), de Charles Duhigg, en autor y tema central sobre por qué hacemos lo que hacemos; ambos pertenecen al mismo proyecto editorial de Charles Duhigg. Esta edición se presenta como Edición de Regalo / Gift Edition en Tapa dura, mientras la otra circula en colección de crecimiento personal.",
+      "texto": "Con Más agudo, más rápido y mejor comparte la aplicación del método a la eficacia diaria, pero aquí se explica el bucle base de la conducta. Frente a Supercomunicadores, desplaza el centro de la conversación hacia la automatización personal.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788479538163",
-        "isbn-9791388038501",
-        "isbn-9791387871215"
+        "isbn-9788416029402",
+        "isbn-9788419820181"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ba6c0ab0a30e39f3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "97ef83dbbaf1a798",
+  "origen": "gemini-web"
 }

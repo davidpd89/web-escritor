@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788415448488",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Crónica deportiva para aficionados al baloncesto que quieren seguir los altibajos de Kobe Bryant en sus 256 páginas. Javier Bógalo reúne momentos de su vida y carrera como piezas de un puzle, sin limitarse a una trayectoria lineal de éxitos.",
+      "texto": "Javier Bógalo recorre la vida y la carrera de Kobe Bryant para quien lee baloncesto más allá del ascenso. Su trayectoria es caer para volver a levantarse, como piezas de un puzzle.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La comprensión de Kobe Bryant se plantea como el estudio de un cuadro lleno de sus detalles y de sus momentos más diversos. El libro recorre su vida y su carrera como las piezas de su puzzle, con sus caídas y sus regresos, para entender mejor quién fue.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Secretos a contraluz comparte el enfoque de crónica deportiva centrada en figuras del baloncesto. Cambia el alcance: este volumen se detiene en un solo jugador y sus caídas, mientras el otro reúne estampas de varios protagonistas.",
+      "texto": "El libro Maestros de la NBA recorre la historia del baloncesto a través de sus 75 jugadores legendarios con Phil Jackson y con Sam Smith. El libro Kobe se concentra, en cambio, en la vida y en la carrera de Kobe Bryant como las piezas de su puzzle, entre sus caídas y sus regresos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788415448174"
+        "isbn-9791370094386"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5b0bd778027bda6a",
-  "origen": "gemini-web"
+  "fuente_hash": "edd0e8a8c87101e7",
+  "origen": "meta-web"
 }

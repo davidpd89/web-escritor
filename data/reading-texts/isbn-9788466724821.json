@@ -4,20 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, conviene a lectores que busquen un clásico gótico de 320 páginas con dibujos de Enrique Flores. La edición de Anaya Infantil y Juvenil en tapa dura acerca el debate estético de Oscar Wilde a un público joven.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "otros_papeles",
-        "editorial",
-        "formatos_disponibles",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años resulta asumible por su planteamiento filosófico, aunque el deterioro moral y el desasosiego piden cierta madurez lectora. No es un relato de acción rápida, sino de desgaste interior.",
+      "texto": "Desde los 14 años, El retrato de Dorian Gray interesa a lectores de clásicos que exploran la belleza y sus consecuencias morales. Oscar Wilde transforma el deseo de juventud eterna en una historia de degradación interior. La novela también plantea preguntas sobre la relación entre arte y ética.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -25,32 +12,39 @@
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta novela de atmósfera melancólica y perturbadora. El conflicto gira alrededor de entregar el alma para conservar la juventud y de las consecuencias éticas de ese deseo. La degradación moral y la inquietud sobrenatural pueden resultar intensas para lectores sensibles.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Retoma el pacto en torno a la juventud perpetua con una discusión constante sobre belleza y culpa. El interés reside en la tensión entre el discurso artístico y las consecuencias de los actos.",
+      "texto": "El deseo de conservar la juventud a cambio del alma permite a Wilde explorar la distancia entre apariencia y conciencia. La novela retoma un motivo literario relacionado con Fausto, pero lo desarrolla desde la melancolía y el desasosiego. La recepción inicial, marcada por acusaciones de inmoralidad, forma parte de su reflexión sobre el arte.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Incorpora el acompañamiento gráfico de Enrique Flores dentro del sello Tus Libros-Selección de Anaya Infantil y Juvenil. En el catálogo de la obra destaca por ese cruce entre encuadernación dura y vocación escolar o juvenil.",
+      "texto": "El retrato de Dorian Gray se presenta en tapa dura con ilustraciones de Enrique Flores. La edición tiene 320 páginas y está recomendada desde los 14 años. El componente gráfico acompaña una novela clásica sobre juventud, conciencia y responsabilidad moral.",
       "evidencias": [
+        "edicion",
         "otros_papeles",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El fantasma de Canterville y otros cuentos, sustituye la sátira breve por una novela de consecuencias acumulativas. Con El crimen de Lord Arthur Savile y otros relatos comparte la mirada irónica sobre la sociedad, pero amplía el alcance ético.",
+      "texto": "El fantasma de Canterville también utiliza lo sobrenatural para cuestionar convenciones sociales, pero lo hace mediante una sátira humorística. El retrato de Dorian Gray desarrolla un conflicto más oscuro sobre belleza y moralidad. 1984 comparte la reflexión sobre la conducta humana, aunque desde una distopía política.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420654928",
-        "isbn-9788483432853",
         "isbn-9788420712307"
       ]
     }
@@ -58,6 +52,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "64e9997e091e9097",
-  "origen": "gemini-web"
+  "fuente_hash": "4fd811804da2dbfd",
+  "origen": "copilot-web"
 }

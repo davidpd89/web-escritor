@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788439733386",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una selección breve de Walt Whitman conviene a quien quiere conocer su verso libre sin afrontar su obra completa. En 72 páginas de Poesía portátil aparecen su yo íntimo y colectivo, la naturaleza, la democracia y la libertad.",
+      "texto": "A los lectores que quieren probar a Walt Whitman en 72 páginas se les ofrece esta selección de Poesía portátil. Su verso libre recorre la sexualidad, la naturaleza, la democracia y la libertad.",
       "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La sexualidad, el deísmo, la naturaleza, la democracia y la libertad recorren estos poemas de mirada vitalista. Whitman se mueve entre la filosofía, la mística y la reflexión personal al cantar la belleza del mundo que nos rodea.",
+      "modulo": "encaje_documentado",
+      "texto": "El yo íntimo y colectivo canta al mundo entre la filosofía, la mística y la reflexión personal. La nave que salva los escollos y llega al puerto entre campanas da imagen a esa mirada vitalista.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hojas de hierba ofrece la antología bilingüe y amplia del cantor del Yo, del cuerpo y del alma. Canto a mí mismo se concentra en el poema publicado en 1855, mientras esta selección portátil recorre varios de sus grandes temas.",
+      "texto": "Hojas de hierba en antología bilingüe presenta a Walt Whitman como cantor del Yo y de la naturaleza. ¡Oh, capitán!, ¡mi capitán! lo reduce a una selección portátil, frente a Canto a mí mismo de 1855.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788420669878",
@@ -35,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1949cf54453ab9ab",
+  "fuente_hash": "1970869aec0ae651",
   "origen": "meta-web"
 }

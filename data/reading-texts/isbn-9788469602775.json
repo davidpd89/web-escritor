@@ -4,16 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para quienes disfrutan del lado más disparatado de Astérix: Obélix bebe poción a escondidas, vuelve a la infancia y arrastra al druida y a esclavos rumbo a la Atlántida. Traduce Mireia Porta.",
+      "texto": "Para los lectores de Astérix que quieren ver a Obélix convertido en niño por la poción mágica. Desoye la prohibición de Panorámix y se embarca con Astérix y el druida hacia la Atlántida.",
       "evidencias": [
         "saga_amazon",
-        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El viaje a la Atlántida se cuenta en un álbum de 48 páginas en tapa dura. La edad indicada parte de los 14 años, aunque el formato breve y la tripulación de esclavos que huyen de Roma lo hacen accesible antes.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con La odisea de Astérix el impulso de expedición lejana, pero aquí el motor es revertir el estado de Obélix. Frente a La gran zanja, abandona la disputa territorial para centrarse en una huida por mar.",
+      "texto": "La odisea de Astérix y La gran zanja comparten las aventuras del galo de Albert Uderzo. El mal trago de Obélix se distingue porque Obélix bebe la poción prohibida y se convierte en un niño.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -27,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88116978f97ef9fd",
-  "origen": "gemini-web"
+  "fuente_hash": "47bd232e7654c9d4",
+  "origen": "meta-web"
 }

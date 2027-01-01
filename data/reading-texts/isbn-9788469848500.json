@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, esta edición interesa a estudiantes y jóvenes lectores que se acercan al realismo literario. El enamoramiento de una muchacha pobre y el cambio que experimenta su relación cuando el joven recupera la vista permiten reflexionar sobre los prejuicios físicos y sociales.",
+      "texto": "Clásico anotado para lectores a partir de 14 años que necesitan apoyo didáctico para abordar el realismo de Benito Pérez Galdós. Esta edición de 352 páginas incorpora notas, apéndice y actividades.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación de lectura se establece a partir de los 14 años. Conviene tener presente el tratamiento de la pobreza, la dependencia personal, el rechazo asociado a la apariencia física y el sufrimiento sentimental que conduce a un desenlace trágico.",
+      "texto": "A partir de 14 años, el desenlace trágico y la humillación ligada al aspecto físico pueden resultar duros. El aparato crítico ayuda a contextualizar la denuncia social de la época.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,30 +21,31 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La relación afectiva entre una joven lazarillo y el muchacho al que acompaña cambia cuando los avances médicos permiten que él recupere la visión. El conflicto contrapone la percepción de la bondad personal con los criterios estéticos y sociales que condicionan el reconocimiento de los demás.",
+      "texto": "La dependencia afectiva de un joven ciego hacia su guía se quiebra cuando la medicina le devuelve la vista y choca con el ideal que había proyectado. El conflicto expone la distancia entre virtud y mirada social.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Lourdes Yagüe Olmos prepara una edición que incorpora aclaraciones de vocabulario, anotaciones explicativas, materiales introductorios y actividades de lectura. Las ilustraciones de Óscar T. Pérez completan este volumen de 352 páginas orientado al público juvenil.",
+      "texto": "Publicada en tapa blanda por Anaya Infantil y Juvenil al cuidado de Lourdes Yagüe Olmos, suma ilustraciones de Óscar T. Pérez. Su valor diferencial frente a ediciones limpias está en la guía de lectura.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edicion",
+        "editorial",
         "otros_papeles",
-        "numero_paginas",
-        "edad_recomendada"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fortunata y Jacinta comparte la importancia narrativa de los vínculos amorosos, aunque su planteamiento gira alrededor de un triángulo sentimental. Marianela concentra el conflicto en la transformación de una relación marcada por la discapacidad visual y los prejuicios relacionados con la belleza.",
+      "texto": "Frente a Fortunata y Jacinta, aquí el relato se concentra en una pareja desigual y en un giro trágico más recogido. Con Tres sombreros de copa cambia el humor escénico de vanguardia por el drama decimonónico.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788424624750",
         "isbn-9788413185163"
       ]
     }
@@ -52,6 +53,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dfed1ce6281429e9",
-  "origen": "chatgpt-web"
+  "fuente_hash": "41f717521a309629",
+  "origen": "gemini-web"
 }

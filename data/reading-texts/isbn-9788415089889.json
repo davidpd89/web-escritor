@@ -4,37 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que quieran acercarse a Poe mediante una edición bilingüe y ejercicios de comprensión lectora. El formato permite trabajar con el texto en dos lenguas y acompañar la lectura con actividades, lo que también puede resultar útil en contextos de aprendizaje lingüístico.",
+      "texto": "Sirve a quien lee a Edgar Allan Poe mientras practica la comprensión lectora en edición bilingüe. La Máscara de la Muerte Roja y otros relatos ocupa 160 páginas, con ejercicios incluidos y traducción de Benjamin Briggent.",
       "evidencias": [
         "sinopsis_editorial",
+        "numero_paginas",
         "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La presentación bilingüe y los ejercicios de comprensión lectora convierten el volumen en una propuesta que combina la lectura literaria con el trabajo sobre el texto. Su selección pertenece al universo narrativo de Poe y se ofrece en un formato pensado para facilitar el seguimiento de la lectura.",
+      "texto": "El relato que da título al volumen encabeza una selección pensada para leer en dos lenguas. Los ejercicios de comprensión lectora convierten el terror sobrenatural de Poe en material de estudio, no solo en lectura seguida.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición presenta los textos en dos lenguas e incorpora ejercicios de comprensión lectora. La traducción de Benjamin Briggent acompaña esta propuesta didáctica, publicada en un volumen de formato compacto.",
+      "texto": "Plutón Ediciones la publica dentro de la Colección Clásicos Bilingües, con ejercicios de comprensión lectora. Benjamin Briggent firma la traducción de esta selección de 160 páginas, distinta de los cuentos completos del mismo autor.",
       "evidencias": [
+        "titulo",
         "sinopsis_editorial",
-        "traduccion"
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos imprescindibles reúne una selección de relatos de Poe centrada en el misterio, el terror y la literatura fantástica, mientras que Edgar Allan Poe Cuentos Completos ofrece una recopilación de gran extensión. Esta edición se diferencia por su formato bilingüe y sus ejercicios de comprensión lectora.",
+      "texto": "Edgar Allan Poe Cuentos Completos reúne toda su narrativa en un volumen mucho más extenso. Cuentos de misterio y terror selecciona trece relatos de suspense y lo sobrenatural, sin el apoyo bilingüe ni los ejercicios de esta edición.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788417477684",
-        "isbn-9788413626222",
+        "isbn-9788491058458",
         "isbn-9788467052527"
       ]
     }
@@ -42,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d1a0f67fa1beb16e",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d1fc11744d4345e0",
+  "origen": "meta-web"
 }

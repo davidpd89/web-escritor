@@ -4,19 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, conviene a lectores que prefieren el relato clásico ilustrado con atmósfera sombría antes que una novela extensa. Washington Irving condensa 94 páginas en tapa dura para Editorial Luis Vives.",
+      "texto": "Desde los 14 años, La leyenda de Sleepy Hollow interesa a lectores de relatos góticos con fantasmas y rivalidades personales. Ichabod Crane llega a un valle donde circula la historia del Jinete sin Cabeza. Su competencia amorosa con Brom Bones convierte las supersticiones locales en parte de un desenlace inquietante.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendado desde los 14 años, con presencia de persecución espectral, tensión por el ascenso social y un desenlace escalofriante. El tono prioriza el clima gótico sobre el gore explícito.",
+      "texto": "Los 14 años son la edad recomendada para esta historia de atmósfera sobrenatural. La leyenda del Jinete sin Cabeza, sus apariciones nocturnas y la rivalidad entre pretendientes generan miedo y tensión. El relato utiliza un desenlace misterioso que puede inquietar a quienes sean sensibles a los fantasmas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -24,38 +21,39 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Enfrenta al maestro Ichabod Crane y a Abraham Van Brunt por el cortejo de Katrina Van Tassel en un valle aislado. El conflicto combina celos rurales con el rumor nocturno del Jinete sin Cabeza.",
+      "texto": "Ichabod Crane trabaja como maestro en Sleepy Hollow y pretende mejorar su posición social mediante su relación con Katrina Van Tassel. Abraham Van Brunt, otro pretendiente, intenta impedirlo. Las historias sobre el Jinete sin Cabeza convierten esa rivalidad en un misterio donde las creencias sobrenaturales condicionan la interpretación de los hechos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Luis Vives lo presenta en cartoné ilustrado por Antonio Lorente, con colaboración de Máximo Huerta. Ese aparato gráfico refuerza el registro sombrío frente a ediciones de texto corrido.",
+      "texto": "La leyenda de Sleepy Hollow se presenta como un álbum ilustrado en tapa dura, con imágenes de Antonio Lorente. Sus 94 páginas combinan el relato de Washington Irving con una interpretación visual de tono oscuro. La ilustración aporta presencia al valle y a la figura del Jinete sin Cabeza.",
       "evidencias": [
-        "editorial",
         "edicion",
         "otros_papeles",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Sleepy Hollow: La leyenda del Jinete sin Cabeza, apuesta por el álbum ilustrado de 94 páginas frente a una edición clásica estándar. Con Cuentos góticos comparte el aire fantasmagórico, pero concentra la lectura en un solo episodio.",
+      "texto": "Sleepy Hollow: La leyenda del Jinete sin Cabeza cuenta el mismo conflicto de Ichabod Crane en un valle marcado por fantasmas y supersticiones. Esta edición de La leyenda de Sleepy Hollow incorpora las ilustraciones de Antonio Lorente. Cuentos góticos reúne relatos de distintos autores y permite ampliar la lectura hacia otras formas de terror sobrenatural.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles"
       ],
       "enlaces": [
         "isbn-9788494812408",
-        "isbn-9788414073575"
+        "isbn-9788414073575",
+        "isbn-9788477029908"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a5cbc94c9a0059ad",
-  "origen": "gemini-web"
+  "fuente_hash": "564a617bba96dc94",
+  "origen": "copilot-web"
 }

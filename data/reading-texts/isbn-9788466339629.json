@@ -4,32 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conecta con lectores de narrativa bélica: recrea la retirada de Tenochtitlán durante la noche del 30 de junio de 1520. Arturo Pérez-Reverte concentra el relato en un soldado de mirada añil.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El barro, la lluvia y el peso del oro enfrentan al combatiente entre salvar el botín o escapar con vida. Esa disyuntiva sostiene una narración breve de 72 páginas.",
+      "texto": "Basta una noche a quien lee relatos breves de la conquista de México. Un soldado de ojos azules huye de Tenochtitlán en la Noche Triste cargando un talego de oro.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La retirada del 30 de junio de 1520 obliga a las huestes de Hernán Cortés a elegir entre botín y vida entre lluvia y barro. El soldado sueña su porvenir mientras pelea sin soltar el oro.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Penguin Bolsillo edita este relato en formato de bolsillo e incorpora el prólogo de Pere Gimferrer. El texto conserva la dimensión de pieza breve centrada en el desastre de la conquista.",
+      "texto": "El bolsillo de Penguin Bolsillo reduce la narración a 72 páginas e incluye el prólogo de Pere Gimferrer. Consta también en Kindle y audiolibro, como pieza breve frente a sus novelas históricas largas.",
       "evidencias": [
         "edicion",
-        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Cabo Trafalgar, volcada en el combate naval de 1805, aquí el cerco ocurre en calzadas inundadas. Con Línea de fuego comparte la mirada sobre el desgaste del soldado, pero cambia el escenario a otro conflicto.",
+      "texto": "Cabo Trafalgar concentra otra jornada trágica en un combate naval de 1805, con rigor histórico y acción. Línea de fuego se anuncia como la Ilíada del siglo XX, una escala bélica mayor que esta huida nocturna.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -43,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "32e3ebd66e9af778",
-  "origen": "gemini-web"
+  "fuente_hash": "f3b52d36f20358c0",
+  "origen": "meta-web"
 }

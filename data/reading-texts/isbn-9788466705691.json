@@ -4,15 +4,17 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, esta recopilación ofrece una entrada a las investigaciones clásicas de Sherlock Holmes. Sus doce cuentos permiten descubrir al personaje mediante casos separados, en lugar de comenzar por una novela extensa protagonizada por el detective.",
+      "texto": "Desde los 12 años, quien entra en Holmes por relatos cortos empieza por los publicados en Strand en julio de 1891. Son doce historias ilustradas por Enrique Flores, después de que Estudio en escarlata y El signo de los cuatro apenas revelaran su genialidad.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 12 años, las investigaciones del detective permiten familiarizarse con la literatura de misterio. Las 400 páginas se distribuyen en doce relatos, una estructura que ayuda a dosificar la lectura según la soltura y los hábitos de cada adolescente.",
+      "texto": "Los 12 años marcan la recomendación para las 400 páginas de estos relatos de Holmes. El contexto incluye la presión del público lector y la idea de Doyle de acabar con su criatura antes de terminar de escribirlos.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -21,28 +23,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El libro recupera la etapa en la que las aventuras del detective comenzaron a publicarse como cuentos en la revista Strand. Esta estructura episódica permite seguir sus investigaciones mediante historias separadas y conocer una faceta distinta de sus primeras novelas.",
+      "texto": "Pasear al detective por relatos cortos hizo visible la genialidad que las dos novelas anteriores no habían mostrado a los lectores. En octubre de 1891, con solo tres historias publicadas, los editores pedían más aventuras, el público agotaba las ediciones y Doyle subía sus tarifas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Historias de detectives propone siete aventuras de diferentes investigadores literarios y permite ampliar el repertorio de personajes. Sherlock Holmes. Las aventuras mantiene el protagonismo del detective inglés, al igual que esta recopilación juvenil de doce relatos.",
+      "texto": "Estudio en escarlata presenta a Holmes y a Watson en una novela antes de estos doce relatos de Strand. El valle del terror concentra en cambio un solo asesinato en una mansión de Sussex y traslada su explicación a las minas de Pensilvania.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414334485",
-        "isbn-9788490742839"
+        "isbn-9788420712659",
+        "isbn-9788467861563"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9212991105c9f455",
-  "origen": "chatgpt-web"
+  "fuente_hash": "28c5d5b3facc3115",
+  "origen": "meta-web"
 }

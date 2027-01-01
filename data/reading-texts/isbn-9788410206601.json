@@ -4,35 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de Stefan Zweig en formato breve tienen a Roland, profesor con treinta años de carrera. A los sesenta recibe un libro homenaje incompleto, porque falta la persona que cambió su modo de ver la vida.",
+      "texto": "Desde los 16 años, los lectores de clásicos ilustrados tienen el secreto mejor guardado de Roland. El profesor cumple sesenta años, recibe un libro homenaje y nota que falta la persona que inspiró sus estudios.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es a partir de 16 años para este relato de 160 páginas ilustrado por Susa Monteiro. El centro es una pasión secreta y las contradicciones que Roland ocultó durante treinta años de carrera.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El homenaje por el sesenta cumpleaños de Roland deja fuera su secreto mejor guardado. Desde esa ausencia, el relato reconstruye la inspiración de sus estudios y las contradicciones de su pasión.",
+      "texto": "El homenaje incompleto obliga a contar quién cambió su modo de ver la vida. Zweig explora así las pasiones humanas desde el recuerdo de un discípulo ya maduro.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Carta de una desconocida parte de la carta que recibe un escritor de éxito en su cumpleaños. Confusión de sentimientos arranca también con un cumpleaños, el de Roland, pero el secreto es suyo y mira a sus años de estudiante.",
+      "texto": "Carta de una desconocida también arranca con un cumpleaños y una carta extraña para un escritor. Mendel, el de los libros sigue a un librero en los cafés de Viena, mientras que aquí el enigma es el maestro de Roland.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788418933554",
-        "isbn-9788415689973"
+        "isbn-9788418933547"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd642572eb83ae0b",
+  "fuente_hash": "ef01b319a4371d0c",
   "origen": "meta-web"
 }

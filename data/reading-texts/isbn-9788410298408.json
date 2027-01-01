@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 16 años, busca a las lectoras de romantasy que empiezan A Fire in the Sky. Tamsyn, entre princesa y sirvienta en la corte, es obligada a casarse con Fell, la Bestia de las Tierras Fronterizas.",
+      "texto": "Quienes leen romantasy desde los 16 años encontrarán en Fuego en el cielo el inicio de una saga de dos libros. La relación entre Tamsyn y Fell nace de un matrimonio impuesto, dentro de una corte marcada por las diferencias de poder. La magia aparentemente extinguida y los secretos de identidad amplían el conflicto sentimental.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -13,24 +13,27 @@
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "El matrimonio forzado con un guerrero cruel que la considera enemiga marca el tramo desde los 16 años. Tamsyn deja atrás a Stig, capitán de la guardia y único amigo, y participa en el engaño.",
+      "texto": "Los 16 años marcan la edad recomendada para esta fantasía romántica de Sophie Jordan. La historia incluye un matrimonio forzado con un guerrero descrito como cruel, engaños familiares y una relación marcada por la desconfianza. También aparecen tensiones de poder y amenazas contra la estabilidad del reino.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Los dragones se extinguieron, las brujas fueron desterradas y la magia está muriendo, pero dormida. Los secretos de Tamsyn pueden prender una llama que haga arder el reino hasta sus cimientos.",
+      "texto": "Tamsyn ocupa una posición ambigua dentro de la familia real y debe casarse con Fell, conocido como la Bestia de las Tierras Fronterizas. La unión se basa en un engaño que la obliga a abandonar su vida en la corte. Sus secretos y el regreso de una magia relacionada con dragones y brujas amenazan el orden del reino.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición especial limitada en tapa dura presenta el primer volumen de dos con 400 páginas. Se distingue por ese formato de coleccionista para una historia de falsa esposa y magia dormida.",
+      "texto": "Fuego en el cielo se presenta como una edición especial limitada en tapa dura, con traducción de Elena Macian Masip. Corresponde al primer volumen de A Fire in the Sky, una serie de dos entregas. Sus 400 páginas contienen el inicio de la relación entre Tamsyn y Fell y el despertar de la magia.",
       "evidencias": [
+        "titulo",
         "edicion",
+        "traduccion",
         "saga_amazon",
         "numero_paginas",
         "sinopsis_editorial"
@@ -38,20 +41,21 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Una corte de rosas y espinas llega en edición especial con sobrecubierta reversible a todo color. Fuego en el cielo también apuesta por la edición limitada, con Tamsyn casada a la fuerza con Fell y los dragones extinguidos.",
+      "texto": "La cicatriz en el hueso continúa la historia de Tamsyn y Fell después de los acontecimientos iniciales y desarrolla las consecuencias de su relación. Fuego en el cielo presenta el matrimonio impuesto y los secretos que rodean a ambos. Hija de ningún mundo comparte el interés por la libertad personal dentro de una historia de fantasía.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073853699"
+        "isbn-9786073853699",
+        "isbn-9791387724160",
+        "isbn-9788408322177"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0da1e2dd71037715",
-  "origen": "meta-web"
+  "fuente_hash": "116cfee60053c149",
+  "origen": "copilot-web"
 }

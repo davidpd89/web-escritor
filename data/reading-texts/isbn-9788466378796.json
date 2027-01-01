@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores de Elena Blanco que llegan a su cuarta entrega en edición limitada de bolsillo. Un cadáver en una furgoneta de Madrid lleva un feto colocado tras arrancarle algunos órganos.",
+      "texto": "El cuarto volumen de Inspectora Elena Blanco interesa a lectores adultos de novela negra que toleran descripciones criminales especialmente perturbadoras. Las madres plantea una investigación sobre cadáveres mutilados, vínculos biológicos y una organización clandestina, mientras se complican las relaciones del equipo policial.",
       "evidencias": [
-        "sinopsis_editorial",
         "saga_amazon",
-        "edicion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La autopsia del hombre hallado en la furgoneta de Madrid revela órganos arrancados y un feto que era su hijo biológico. Días después, un asesor fiscal aparece asesinado en la zona portuaria de A Coruña con el mismo procedimiento, y la BAC debe encontrar a las madres mientras Elena y Zárate se complican.",
+      "texto": "Dos asesinatos cometidos en Madrid y A Coruña presentan una misma alteración de los cuerpos: la extracción de órganos y la introducción de fetos vinculados biológicamente a las víctimas. La Brigada de Análisis de Casos investiga la conexión entre ambos crímenes. Los indicios conducen hacia una organización difícil de penetrar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición limitada de bolsillo, en Debolsillo y con 464 páginas, es la cuarta entrega de Elena Blanco para quienes ya siguen la saga. Llega después de La novia gitana, con más de un millón de lectores y el aval de Luis Alemany en El Mundo.",
+      "texto": "La presentación limitada de Las madres pertenece a la colección de bolsillo de Debolsillo. Publicada el 29 de agosto de 2024, reúne 464 páginas y corresponde a la cuarta entrega de Inspectora Elena Blanco. El volumen también está disponible en formato digital y audiolibro.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
         "edicion",
+        "editorial",
+        "fecha_publicacion",
         "numero_paginas",
-        "saga_amazon"
+        "saga_amazon",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Nena (Inspectora Elena Blanco 3): La novia gitana 3 precede a este caso de los fetos. La novia gitana (Inspectora Elena Blanco 1) abre la saga con el ritual repetido contra las hermanas Macaya.",
+      "texto": "La Nena precede a Las madres dentro de la serie y comparte su enfoque de novela negra violenta, mientras el cuarto volumen investiga asesinatos relacionados con fetos y una organización clandestina. El Clan continúa la historia de Elena Blanco y ofrece el desenlace de la serie.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408317685",
+        "isbn-9788408333074",
+        "isbn-9788466358026",
         "isbn-9788408333197"
       ]
     }
@@ -44,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "768a83011812793e",
-  "origen": "meta-web"
+  "fuente_hash": "ee3d4f1fc5766467",
+  "origen": "copilot-web"
 }

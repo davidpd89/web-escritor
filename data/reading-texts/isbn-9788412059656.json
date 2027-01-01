@@ -4,26 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mikel, vendedor de zapatos que quiere ser escritor, gustará a quien busca fantasía urbana con humor. El día de su cita con un agente literario deja la zapatería y recibe una visita inesperada.",
+      "texto": "Comedia fantástica de ritmo caótico para quienes buscan mezclas de humor, viajes en el tiempo y giro urbano. Eba Martín Muñoz arma en 246 páginas el descalabro de un librero frustrado de zapatos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un viaje tridimensional mezcla viajes temporales, novela gótica, ciencia ficción y amor. Las desgracias se acumulan tras la visita inesperada y Mikel persigue recuperar la felicidad.",
+      "texto": "En la mañana de una cita con su agente literario, Mikel pierde su empleo y recibe una visita que dispara un recorrido inesperado. El conflicto mezcla torpeza diaria con guiños de ciencia ficción y gótico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Los muertos sí hablan cambia el humor por un thriller entre dos hermanas y un accidente. Todo el mundo es gilipollas sigue a Mikel desde la zapatería hacia una aventura fantástica con viajes temporales.",
+      "texto": "A diferencia de Seres malditos. El origen, aquí no hay infancia en un orfanato sino un adulto en crisis que salta entre registros. Con Los muertos sí hablan comparte la voz de Eba Martín Muñoz, pero cambia el vínculo fraternal por la sátira fantástica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412046496",
         "isbn-9788412059632"
       ]
     }
@@ -31,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0a74ba04024d822f",
-  "origen": "meta-web"
+  "fuente_hash": "5a3096a120676657",
+  "origen": "gemini-web"
 }

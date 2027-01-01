@@ -4,37 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, esta versión de Las aventuras de Sherlock Holmes acerca el misterio deductivo mediante una extensión de 72 páginas. Interesa a jóvenes que quieran conocer las investigaciones breves del detective antes de pasar a recopilaciones más extensas. La observación de detalles y el razonamiento son los elementos centrales de los casos.",
+      "texto": "Con 12 años, quien prefiere casos cortos a una novela larga entra por estas 72 páginas ilustradas por Fernando Aznar. Las doce aventuras nacieron por entregas en la revista Strand desde 1891 y se reunieron como libro en 1892, con la observación deductiva de Holmes como hilo común.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los misterios de Sherlock Holmes están recomendados desde los 12 años. Sus investigaciones giran en torno a casos criminales y situaciones que pueden resultar inquietantes, aunque el interés principal reside en descubrir las pistas y comprender las deducciones del detective. Los relatos breves permiten seguir cada enigma de forma independiente.",
+      "texto": "La recomendación se sitúa en los 12 años y el volumen es muy breve, con ilustraciones de Fernando Aznar. El peso está en la observación y el razonamiento deductivo, no en escenas descritas con detalle.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sherlock Holmes resuelve enigmas mediante una combinación de atención a los detalles y razonamiento lógico. Arthur Conan Doyle desarrolló este modelo en relatos publicados inicialmente por entregas desde 1891. La colección original apareció reunida en 1892 con doce aventuras, una estructura que permite abordar cada investigación como una historia diferenciada.",
+      "texto": "El relato corto deja ver el método de Holmes sin alargar un único misterio durante cientos de páginas. En cada aventura observa un detalle, razona a partir de él y cierra el caso, en el formato breve que Conan Doyle publicó por entregas en Strand desde 1891.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Estudio en escarlata presenta el origen literario de Holmes y Watson mediante una novela, mientras que Las aventuras de Sherlock Holmes utiliza investigaciones breves. El regreso de Sherlock Holmes corresponde a una etapa posterior, cuando el detective reaparece después de su desaparición. Esta edición de 72 páginas ofrece una aproximación más corta al personaje.",
+      "texto": "El regreso de Sherlock Holmes suma trece historias posteriores a la desaparición con Moriarty. Estudio en escarlata vuelve al origen de Holmes y Watson en novela, frente a estos casos breves.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788491047957",
@@ -45,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "305040a301bc0cfc",
-  "origen": "copilot-web"
+  "fuente_hash": "e5ea9797d28f6217",
+  "origen": "meta-web"
 }

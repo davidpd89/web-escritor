@@ -1,30 +1,36 @@
 {
   "id": "isbn-9788491873587",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien le atraen las rutas largas a pie sin ser excursionista le espera Bill Bryson en los Apalaches. Recorre la Costa Este estadounidense con una mochila de cosas inútiles y su tosco amigo Katz.",
+      "texto": "Bill Bryson recorre el sendero de los Apalaches sin apenas experiencia como excursionista para los lectores del viaje a pie. Su mochila de cosas inútiles y su tosco amigo Katz acompañan su odisea por la Costa Este estadounidense.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Ponerse en forma, conocer mejor su país y adentrarse en su entorno natural único motivan su reto pese a sus trabas y a sus peligros. Su ruta serpentea por casi toda la Costa Este como una de las más largas del mundo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cuerpo humano también es de Bill Bryson, pero recorre el organismo en lugar de un sendero. El sendero litoral de la costa de Barcelona va del monumento a Cristóbal Colón a Blanes, una ruta litoral concreta.",
+      "texto": "El libro 1927: Un verano que cambió el mundo recorre los acontecimientos de Estados Unidos que anunciaban su nueva época. El libro Un paseo por el bosque sigue, en cambio, a Bill Bryson y a Katz por el sendero de los Apalaches.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491874805",
-        "isbn-9788482169552"
+        "isbn-9788490565209"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4628aec7fe00e51f",
+  "fuente_hash": "58a039d675df8420",
   "origen": "meta-web"
 }

@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 7 a 12 años, quien ya leyó los dos volúmenes anteriores llega al tercero de Cuentos Para Entender El Mundo. La pregunta que lo guía es si la felicidad está en lo que ya se tiene.",
+      "texto": "De 7 a 12 años, tercer volumen de Cuentos Para Entender El Mundo para compartir lecturas breves con mensaje. Reúne piezas ilustradas en 176 páginas orientadas a valorar lo cercano.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 12 años, su tapa dura de 176 páginas con ilustraciones admite tanto la lectura autónoma como el repaso en voz alta. El formato de colección favorece hojearlo por piezas sin exigir continuidad rígida.",
+      "evidencias": [
+        "edad_recomendada",
+        "edicion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Cuentos e ilustraciones inéditos distinguen este tercer volumen en tapa dura de Eloy Moreno. El formato de coleccionista acompaña relatos breves sobre seguir siendo niño aunque los adultos obliguen a disimularlo.",
+      "texto": "Tirada ilustrada en tapa dura de Nube de Tinta que incorpora relatos y dibujos inéditos respecto a entregas previas. Resulta útil para quien busca el volumen de estantería sobre el ebook o el audiolibro.",
       "evidencias": [
+        "edicion",
+        "editorial",
         "sinopsis_editorial",
-        "saga_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 176 páginas ilustradas se reparten en cuentos para el tramo de 7 a 12 años. Al ser el volumen 3 de 3, funciona como cierre de la colección y también como lectura por piezas sueltas.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para entender el mundo 2 pregunta por columpiarse en la luna, con el mismo formato ilustrado. Invisible baja esa historia juvenil a álbum para pequeños, mientras aquí son cuentos nuevos para 7 a 12 años.",
+      "texto": "Con Cuentos para entender el mundo 2 mantiene el formato de estampas breves y moraleja suave, pero aquí cambia el repertorio de historias. Frente a Invisible, abandona el álbum de 48 páginas para ofrecer un volumen más extenso.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "edad_recomendada"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788417605926",
-        "isbn-9788413142128",
+        "isbn-9788417605728",
         "isbn-9788418050022"
       ]
     }
@@ -47,6 +49,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6edb4b79f78fc244",
-  "origen": "meta-web"
+  "fuente_hash": "9f7f513fbd41362e",
+  "origen": "gemini-web"
 }

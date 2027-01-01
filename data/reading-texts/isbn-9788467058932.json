@@ -1,39 +1,41 @@
 {
   "id": "isbn-9788467058932",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Machado de Soledades interesa a lectores de poesía intimista y a quienes estudian la evolución del modernismo español. Sus poemas desarrollan una sensibilidad melancólica vinculada a la tradición romántica. El volumen permite conocer una vertiente de su escritura centrada en la interioridad y en una expresión alejada de los excesos ornamentales.",
+      "texto": "El Machado misterioso y silencioso de su modernismo íntimo interesa a los lectores de la poesía moderna en castellano. Sus 112 páginas reúnen unos poemas teñidos de melancolía que mantienen su veta de romanticismo frente a las modas de su época.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su libro teñido de melancolía descubre su veta de romanticismo y su búsqueda de lo que Bécquer significaba. Manuel Alvar lo explica fuera de la tradición vieja y de lo que la moderna poesía postulaba.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Soledades, galerías y otros poemas incorpora un prólogo de Ben Clark y una edición preparada por Manuel Alvar. Esta combinación ofrece una presentación contemporánea del poemario y un trabajo editorial sobre sus textos. El comentario de Alvar relaciona la singularidad de Machado con la herencia de Bécquer y su posición respecto al modernismo.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La melancolía y la exploración de la intimidad articulan esta etapa poética de Antonio Machado. Su escritura recupera elementos del romanticismo de Bécquer y los incorpora a una expresión modernista personal. El resultado combina una sensibilidad hacia el pasado con una búsqueda formal que se distancia de las convenciones poéticas anteriores.",
+      "texto": "El prólogo de Ben Clark y la edición de Manuel Alvar presentan esta edición en tapa dura de Austral Poesía. Sus 112 páginas reúnen al padre de la poesía moderna en castellano para generaciones de poetas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "edicion",
+        "numero_paginas",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Campos de Castilla permite continuar la lectura de Antonio Machado desde otra zona de su producción poética. Soledades se caracteriza por una expresión interior y melancólica, mientras que Antología Poetica-Machado ofrece un recorrido más amplio por sus preocupaciones sobre el paso del tiempo. La antología sirve para situar esta vertiente intimista dentro del conjunto de su escritura.",
+      "texto": "El libro Campos de Castilla nace de su estancia en Soria y de su contacto diario con la tierra y con el alma castellanos. El libro Soledades, galerías y otros poemas muestra, en cambio, a su Machado íntimo y melancólico.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788476401552",
+        "isbn-9788437608662",
         "isbn-9788420675763",
         "isbn-9798690591373"
       ]
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4d41e84d4aa39fc9",
-  "origen": "copilot-web"
+  "fuente_hash": "e3bffcb43f4c0591",
+  "origen": "meta-web"
 }

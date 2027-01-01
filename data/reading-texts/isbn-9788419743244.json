@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, este primer volumen interesa a lectores de narrativa juvenil centrada en la reconstrucción emocional. Amber Smith aborda las dificultades de Eden para recuperar su identidad después de una experiencia traumática que mantiene oculta ante quienes la rodean.",
+      "texto": "Juvenil desde 12 años para entrar en Tal Como Era con traducción de Rosa Sanz. En 352 páginas muestra el repliegue de Eden tras fingir que no necesita amigos, amor ni justicia. Sirve para abordar la primera entrega de la serie desde su pulso más introspectivo.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "autores"
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Aunque la recomendación editorial comienza a los 12 años, el contenido requiere tener presente la sensibilidad individual. El aislamiento afectivo, los recuerdos dolorosos, la ocultación de una experiencia traumática y el deterioro emocional de la protagonista ocupan un lugar central.",
+      "texto": "Desde 12 años conviene tener en cuenta la autorreprochabilidad de la protagonista y el impacto de una agresión. El relato evita el morbo explícito pero no disimula el desgaste psicológico.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La imposibilidad de modificar el pasado lleva a Eden a distanciarse de sus necesidades afectivas y de la persona que era antes. El conflicto narrativo se desarrolla alrededor de esa renuncia a la intimidad y de su esfuerzo por recuperar la capacidad de decidir sobre su propia existencia.",
+      "texto": "El deseo imposible de volver atrás frente a la necesidad de defenderse por sí misma mueve la historia. Es una novela juvenil centrada en la supervivencia emocional y el ocultamiento de la verdad. A medida que el entorno se agrieta, la trama insiste en la propia agencia de Eden.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Eleanor & Park presenta la soledad de una adolescente que encuentra una nueva posibilidad de conexión afectiva al conocer a otro joven. Tal como era examina el aislamiento desde una experiencia traumática previa, dando mayor protagonismo a la recuperación de la identidad personal.",
+      "texto": "Con Tal como soy comparte la voz de Eden, pero este arranque se centra en el aislamiento tras el suceso. Frente a Eleanor & Park, cambia el descubrimiento compartido por una soledad defensiva.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788419743756",
         "isbn-9786073881876"
       ]
     }
@@ -42,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6857060b88e26660",
-  "origen": "chatgpt-web"
+  "fuente_hash": "53522aa975f57a1f",
+  "origen": "gemini-web"
 }

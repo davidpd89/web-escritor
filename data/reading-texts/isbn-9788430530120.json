@@ -4,28 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 4 años, Blancanieves permite participar en la lectura antes de dominar completamente las palabras escritas. Los pictogramas incorporados al cuento ayudan a reconocer elementos de la narración y a intervenir activamente mientras se sigue la historia.",
+      "texto": "Versión ilustrada de 32 páginas dirigida a pequeños desde 4 años que ganan confianza leyendo mediante sustituciones visuales. Eva María Gey firma las ilustraciones de esta edición de Tikal-Susaeta.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
+        "numero_paginas",
+        "otros_papeles",
+        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La tipografía adaptada a quienes empiezan a leer facilita el reconocimiento de las palabras del cuento. Las ilustraciones y la extensión de 32 páginas permiten alternar la lectura acompañada con pequeños intentos de lectura autónoma durante el aprendizaje inicial.",
+      "texto": "Recomendado a partir de 4 años, el tomo suma 32 páginas con tipografía adaptada, pictogramas y dibujos de Eva María Gey para acompañar el reconocimiento de palabras. Tikal-Susaeta lo comercializa en tapa dura, tapa blanda y audiolibro. Resulta práctico para lectura guiada en casa o aula sin exigir tramos largos.",
       "evidencias": [
-        "sinopsis_editorial",
+        "edad_recomendada",
         "numero_paginas",
-        "edad_recomendada"
+        "otros_papeles",
+        "editorial",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Patito Feo y Los tres cerditos utilizan el mismo sistema de apoyo visual para facilitar la participación de los pequeños lectores. Los tres cuentos permiten practicar el reconocimiento de palabras e imágenes mediante historias tradicionales diferentes, sin cambiar el método de aprendizaje.",
+      "texto": "Frente a Patito Feo, con idéntico sistema de pictogramas para primeros lectores, cambia el conflicto de exclusión por el relato de refugio y engaño. Con Susaeta - Los tres cerditos comparte el andamiaje visual sin variar la dinámica.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788430530144"
@@ -35,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "807aaca3ca89f155",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cc29497ebb1658a8",
+  "origen": "gemini-web"
 }

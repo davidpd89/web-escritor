@@ -1,41 +1,43 @@
 {
   "id": "isbn-9788491748373",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer tomo de Kaiju 8, dirigido a quienes quieren conocer la premisa de Kafka Hibino antes de entrar en la serie. Combina el oficio de recoger restos monstruosos con una transformación inesperada.",
+      "texto": "Lectores juveniles desde los 16 años que buscan manga de monstruos tienen aquí el primer tomo de Kaiju 8. Kafka Hibino limpia cadáveres de kaijus y acaba convertido en uno de ellos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 208 páginas en tapa blanda están pensadas para una lectura ágil de arranque, aunque su etiqueta marca desde los 16 años. El formato facilita releer las escenas de presentación del protagonista.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Con MM Kaiju 8 nº 01 1,95 comparte exactamente el punto de partida y el conflicto de identidad, cambiando solo la edición. Frente a Kaiju 8 nº 02, funciona como presentación del universo antes del asalto en las pruebas.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Japón sufre ataques constantes de kaijus y Kafka trabaja retirando sus cadáveres. La edad indicada es desde los 16 años, acorde con monstruos que irrumpen sin piedad en la vida cotidiana.",
       "evidencias": [
-        "afines_catalogo",
+        "edad_recomendada",
         "sinopsis_editorial"
-      ],
-      "enlaces": [
-        "isbn-9788411616171",
-        "isbn-9788411128544"
       ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Kafka Hibino quiso entrar en las Fuerzas de Defensa y termina identificado como Kaiju N.8. Esa transformación lo coloca entre los humanos que combaten monstruos y la criatura que ahora es.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Kaiju 8 continúa en su segundo volumen con el misterio de Kafka ya transformado. Este primer tomo presenta Japón, las Fuerzas de Defensa y el origen del nombre Kaiju N.8.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c38e8c6b80417f6e",
-  "origen": "gemini-web"
+  "fuente_hash": "08eadabc30bf2c5f",
+  "origen": "meta-web"
 }

@@ -4,32 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Carmen da título a esta segunda parte de Relatos de un Maltratador, identificada en el título con el número 2. Jota Camacho la publica en Cui Bono Editorial con 283 páginas y Amazon la coloca en Novela, Misterio y thriller.",
+      "texto": "Como segunda entrega de Relatos de un Maltratador, El Diario de Carmen interesa a lectores adultos de thrillers psicológicos con narradores poco fiables. La confrontación entre dos testimonios sobre los mismos acontecimientos cuestiona las certezas de la primera novela y exige una lectura atenta a las contradicciones.",
       "evidencias": [
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "genero_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El diario secreto de Carmen ofrece una interpretación incompatible con el relato anterior de Alfredo Quijano. La novela utiliza acontecimientos compartidos y versiones contradictorias para examinar la manipulación y el cálculo psicológico. El conflicto reside en determinar qué puede considerarse verdadero cuando ambos testimonios alteran la percepción del lector.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "ESCOMBROS: Relatos de un Maltratador: 3 continúa la numeración de Jota Camacho tras esta segunda parte centrada en Carmen. Relatos de un maltratador: No nací sabiendo hacer daño, lo aprendí por el camino: 0 se sitúa antes, con el 0 en su título.",
+      "modulo": "esta_edicion",
+      "texto": "El epílogo de Jesús Muñoz acompaña esta segunda entrega de la trilogía Relatos de un Maltratador. Cui Bono Editorial publicó el volumen el 11 de diciembre de 2026, con 227 páginas en tapa blanda. La historia recupera los acontecimientos del primer libro desde una perspectiva diferente.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Relatos de un maltratador presenta la versión de Alfredo Quijano, mientras El Diario de Carmen revisa los mismos hechos desde una perspectiva incompatible. ESCOMBROS continúa la trilogía y desplaza el protagonismo hacia los hijos y los abuelos, ampliando las consecuencias familiares de las versiones anteriores.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791399335200",
-        "isbn-9791399335224"
+        "isbn-9791399335224",
+        "isbn-9791399335200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1cca228b95d7c0c3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "e4c62aadc147685d",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788418797279",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera entrega de Crónicas de la Prehistoria para lectores de 9 a 14 años que empiezan la serie desde el principio. Torak, con doce años, debe viajar al Norte tras el ataque del oso a su padre, acompañado por un lobezno y luego por Renn.",
+      "texto": "Lectores de 9 a 14 años que quieren empezar Crónicas de la Prehistoria tienen aquí su primera entrega. Torak, de doce años, viaja al Norte con un lobezno mientras lo persigue un oso gigante.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "saga_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Torak presencia cómo un oso hiere mortalmente a su padre y debe partir solo hacia el Norte. La franja indicada va de los 9 a los 14 años, con peligro constante y caza para sobrevivir.",
+      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Las 256 páginas en tapa blanda o Kindle se ajustan a la franja de 9 a 14 años indicada. Es una novela de capítulos de aventura continua, pensada para quien ya lee libros enteros y quiere entrar en una serie larga.",
+      "modulo": "encaje_documentado",
+      "texto": "La Montaña del Espíritu del Mundo marca el destino antes de la Luna del Sauce Rojo. Renn, del Clan del Cuervo, se une a Torak y al lobezno en una prueba de valor y amistad.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Magnífica Miss Malone sitúa a una niña y su familia en los días de la Gran Depresión, con un conflicto histórico y familiar. Hermano lobo traslada la prueba a la prehistoria: cazar, orientarse y sobrevivir lejos de los adultos.",
+      "texto": "El clan de la foca continúa Crónicas de la Prehistoria tras este inicio con Torak. Hermano lobo presenta, en cambio, la muerte del padre, el lobezno y la búsqueda del Norte.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9798890987693"
+        "isbn-9788418797255"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a09f34b24025842f",
+  "fuente_hash": "e0afa87ef37d5055",
   "origen": "meta-web"
 }

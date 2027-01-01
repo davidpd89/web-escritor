@@ -4,32 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con seguidores de ciencia ficción lúdica y referencias retro: Ernest Cline abre Ready Player One en 480 páginas con la caza de enigmas en OASIS. Nova edita el título en tapa blanda y Kindle.",
+      "texto": "La búsqueda de un premio dentro de OASIS ofrece ciencia ficción para lectores de videojuegos y cultura popular. Wade Watts compite en un mundo virtual donde los acertijos se basan en referencias de finales del siglo XX. La novela combina competición digital y dificultades para relacionarse con la realidad exterior.",
       "evidencias": [
-        "autores",
-        "saga_amazon",
-        "numero_paginas",
         "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Enfrenta a Wade Watts contra miles de jugadores tras resolver la primera prueba de un legado millonario. El conflicto obliga a contraponer el refugio digital con el compromiso en el mundo de 2044.",
+      "texto": "Ready Player One sitúa la acción en 2044, cuando millones de personas prefieren OASIS a sus condiciones de vida reales. Wade resuelve la primera prueba de una competición que conduce a una fortuna. El conflicto combina enigmas culturales, rivalidad entre jugadores y la necesidad de abandonar la protección del entorno virtual.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se enlaza con Ready Player Two y Pack Ready Player en la continuidad del universo de OASIS, pero aquí se establece la búsqueda inaugural. Frente a Armada, concentra la aventura en rompecabezas culturales más que en combate espacial.",
+      "texto": "Ready Player Two continúa la historia y debe leerse después de Ready Player One. Armada también utiliza referencias a videojuegos y cultura popular, pero desarrolla otra aventura independiente. Ready Player One inicia la serie mediante una competición de acertijos dentro de OASIS y el conflicto entre vida virtual y realidad.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9791387652227",
         "isbn-9788413144665"
       ]
     }
@@ -37,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "74bd10d7e2859e43",
-  "origen": "gemini-web"
+  "fuente_hash": "739736677e71be63",
+  "origen": "copilot-web"
 }

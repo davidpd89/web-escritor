@@ -4,32 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, es un buen punto de partida para jóvenes interesados en los enigmas y la deducción detectivesca. Presenta por primera vez a Sherlock Holmes y al doctor Watson, cuya narración permite seguir el desarrollo de la investigación.",
+      "texto": "Desde los 12 años, quien conoce a Holmes por primera vez empieza por este cadáver en extrañas circunstancias. Watson narra mientras la policía oficial arresta a inocentes y se pierde en divagaciones.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Los asesinatos sucesivos y la detención de personas inocentes introducen situaciones de violencia y tensión. La orientación desde los 12 años resulta coherente con una historia que exige relacionar acontecimientos criminales separados por un largo periodo.",
+      "texto": "Un lector de 12 años encuentra aquí, con ilustraciones de Enrique Flores, un cadáver en extrañas circunstancias y un segundo asesinato. Detrás laten otros crímenes ocurridos treinta años atrás, mientras la policía oficial arresta a ciudadanos inocentes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
+        "edad_recomendada",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La distancia entre las conclusiones de Holmes y las equivocaciones de la policía sostiene el interés de la investigación inicial. La narración incorpora después una historia anterior que permite comprender las motivaciones del responsable y reinterpretar los crímenes.",
+      "texto": "El segundo asesinato aclara a Holmes lo que complica la investigación de la policía oficial, perdida en divagaciones equivocadas. Detrás aparece la historia turbulenta de unos asesinatos de hace treinta años, que funciona como una segunda novela dentro de la primera.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Sherlock Holmes continúa desarrollando las capacidades deductivas que el personaje muestra en esta primera novela. El valle del terror comparte el planteamiento de un asesinato desconcertante, aunque sitúa la investigación alrededor de una mansión fortificada.",
+      "texto": "Las aventuras de Sherlock Holmes pasa, tras esta presentación en novela, a los doce relatos cortos publicados en Strand desde 1891. El valle del terror traslada en cambio un asesinato en Sussex hasta una sociedad secreta de las minas de Pensilvania.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -41,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a393a7ee3c709a52",
-  "origen": "chatgpt-web"
+  "fuente_hash": "c215c88c83d0d01b",
+  "origen": "meta-web"
 }

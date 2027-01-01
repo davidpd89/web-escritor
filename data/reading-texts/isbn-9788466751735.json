@@ -1,40 +1,51 @@
 {
   "id": "isbn-9788466751735",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pre adolescentes de 11 a 14 años que se acerquen por primera vez a la enemistad entre Montesco y Capuleto tienen aquí una versión adaptada de William Shakespeare. El encuentro enmascarado desencadena la trama.",
+      "texto": "De 11 a 14 años, los lectores que se acercan a William Shakespeare por primera vez tienen aquí Romeo y Julieta en versión adaptada, con ilustraciones de Álex Kirschner. El conflicto entre los Montesco y los Capuleto, grandes enemigos desde hace años, sostiene la tragedia de amor juvenil en 128 páginas.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
+        "sinopsis_editorial",
+        "otros_papeles",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada va de los 11 a los 14 años, para una tragedia de amor juvenil, apasionado y sin límites entre Romeo Montesco y Julieta Capuleto. El conflicto entre las dos familias rivales tiene consecuencias fatales para los amantes, un desenlace a tener en cuenta con los lectores más jóvenes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Centra el conflicto en la fidelidad a dos bandos enfrentados y en el choque entre deseo y represalia. El trabajo de Lourdes Íñiguez Barrena y las ilustraciones de Álex Kirschner acompañan la lectura.",
+      "modulo": "encaje_documentado",
+      "texto": "Romeo acude enmascarado a una fiesta organizada por los Capuleto y allí se acerca a Julieta, pese a que los Montesco y los Capuleto son grandes enemigos. Lourdes Íñiguez Barrena adapta el texto de William Shakespeare y Álex Kirschner lo ilustra, de modo que el amor entre los jóvenes de las familias rivales se lee en 128 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "otros_papeles"
+        "otros_papeles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Macbeth, cambia la conspiración regia y la brujería por un romance en medio de una vendetta. Con Sueño de una noche de verano comparte el origen isabelino, pero con desenlace trágico.",
+      "texto": "La tragedia de Romeo y Julieta ofrece la obra de William Shakespeare para disfrute directo, sin el marco adaptado juvenil. La edición bilingüe añade inglés y español con introducción universitaria de Cambridge.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788437629636",
-        "isbn-9788417244750"
+        "isbn-9788490743720",
+        "isbn-9788491051701",
+        "isbn-9788491420217"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e27fda0ce42e09c",
-  "origen": "gemini-web"
+  "fuente_hash": "e4cec4fa29538d30",
+  "origen": "meta-web"
 }
