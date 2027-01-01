@@ -925,7 +925,7 @@ def render_footer(nav: dict, by_id: dict[str, Entry], extras: dict, rel_path: st
         + "\n".join(navs)
         + '\n    </div>\n'
         '    <div class="ft__bottom">\n'
-        '      <p class="ft__legal">© 2026 David Porto Díaz. Todos los derechos reservados.</p>\n'
+        '      <p class="ft__legal">© David Porto Díaz. Todos los derechos reservados.</p>\n'
         + render_support_nudge(current_path, has_note)
         + '    </div>\n'
         '  </div>\n'
