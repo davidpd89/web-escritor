@@ -57,6 +57,16 @@ def _git(*args: str, data: bytes | None = None) -> bytes:
     return subprocess.run(["git", *args], cwd=ROOT, input=data, capture_output=True, check=True).stdout
 
 
+def citan_en_indice(texto: bytes) -> set[str]:
+    """Ficheros versionados que contienen `texto`, en una sola llamada. Abrir con git cada fichero ausente del disco
+    (1.480 el 01/01/2027, varios procesos por fichero) llevaba más de 20 minutos para cambiar un centenar."""
+    hecho = subprocess.run(["git", "grep", "--cached", "-z", "-l", "-F", "-e", texto.decode()], cwd=ROOT,
+                           capture_output=True)
+    if hecho.returncode > 1:  # 1 = ninguna coincidencia
+        raise subprocess.CalledProcessError(hecho.returncode, hecho.args, hecho.stdout, hecho.stderr)
+    return {rel for rel in hecho.stdout.decode("utf-8", "surrogateescape").split("\0") if rel}
+
+
 def patch_index_only(rel: str, pattern: re.Pattern, new_ref: bytes) -> int:
     """Versionado pero fuera del sparse checkout (p. ej. las páginas A_MANO de recomendaciones/ en un worktree
     ligero): no está en disco, así que se reescribe su blob en el índice. Saltárselas tumbó «Comprobaciones del
@@ -103,7 +113,7 @@ def main() -> int:
     pattern = re.compile(re.escape(old_ref) + rb"(?![0-9A-Za-z._-])")
 
     ligero = not generados_presentes()
-    versionado = set(arbol_publicado.versionados(ROOT))
+    citan = citan_en_indice(old_ref)
     changed: list[str] = []
     total = 0
     for path in tracked_files(ligero):
@@ -115,7 +125,7 @@ def main() -> int:
             patched, hits = pattern.subn(new_ref, path.read_bytes())
             if hits:
                 path.write_bytes(patched)
-        elif rel in versionado:
+        elif rel in citan:
             hits = patch_index_only(rel, pattern, new_ref)
         else:
             continue
