@@ -19,6 +19,8 @@ spec.loader.exec_module(puerta)
 
 # Recorren libros de fixtures o de un repo temporal, no el catálogo publicado: un fallo es de código, no de un libro.
 CODIGO = {
+    # Cinco libros inventados: el 301 de una saga que cambia de nombre.
+    'test_generos_retirados.AutoresRetiradosTest.test_la_saga_que_cambia_de_nombre_lleva_a_la_que_tiene_sus_libros',
     # Repositorio temporal con tres libros rotos a propósito, y rutas de ejemplo: prueban la guardia, no el catálogo.
     'test_guardia_paginas.PuertaPrevia.test_los_libros_rotos_se_ven_antes_de_construir_y_solo_se_aplaza_lo_que_lee_paginas',
     'test_guardia_paginas.QueEsUnaPagina.test_los_datos_las_plantillas_y_lo_de_fuera_no',
