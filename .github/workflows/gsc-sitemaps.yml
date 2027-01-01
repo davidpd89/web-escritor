@@ -64,7 +64,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = schedule ] || [ "$ENVIAR" = true ]; then python3 scripts/gsc_sitemaps.py; else python3 scripts/gsc_sitemaps.py --sin-enviar; fi
           altas="$RUNNER_TEMP/altas.json"  # el checkout solo trae scripts/: se lee de git
           timeout 120 git show HEAD:data/reading-intake-state.json > "$altas" 2>/dev/null || { rm -f "$altas"; echo "::warning::sin registro de altas"; }
-          python3 scripts/gsc_rendimiento.py --altas "$altas" --salida gsc-rendimiento.json || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
+          python3 scripts/gsc_rendimiento.py --altas "$altas" --salida gsc-rendimiento.json --perdidas paginas-perdidas.md || echo "::warning::gsc_rendimiento.py falló (rc=$?)"
           python3 scripts/visibilidad.py recoger --fuentes gsc --semanas "$SEMANAS" --gsc-json gsc-rendimiento.json --parcial visibilidad-gsc.json || echo "::warning::visibilidad.py falló (rc=$?)"
 
       - name: Grupos de medición SEO (D4)
@@ -91,6 +91,7 @@ jobs:
             gsc-rendimiento.json
             crux-campo.json
             seo-grupos.md
+            paginas-perdidas.md
             visibilidad-gsc.json
           if-no-files-found: ignore
           retention-days: 90
@@ -131,6 +132,7 @@ jobs:
           informe=visibilidad.md
           acceso=ok
           python3 scripts/visibilidad.py informe --salida "$informe"
+          if [ -f medido/paginas-perdidas.md ]; then cat medido/paginas-perdidas.md >> "$informe"; fi
           { echo; echo '## Acceso de los rastreadores'; echo; echo 'robots.txt servido y respuesta HTTP con el user-agent de cada bot (no son los bots reales):'; echo; echo '```'; } >> "$informe"
           python3 scripts/robots_politica.py --produccion >> "$informe" 2>&1 || { acceso=fallo; echo 'FALLO: hay rastreadores sin acceso' >> "$informe"; echo "::warning::robots_politica.py --produccion encontró fallos"; }
           echo '```' >> "$informe"
