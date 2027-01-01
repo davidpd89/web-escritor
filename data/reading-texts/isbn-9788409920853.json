@@ -1,41 +1,36 @@
 {
   "id": "isbn-9788409920853",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El pozo oculto se dirige a lectores interesados en la literatura romántica que buscan una obra de extensión considerable. Sus 518 páginas requieren una dedicación mayor que una lectura breve y encajan menos con quienes prefieren relatos sentimentales de pocas páginas.",
+      "texto": "La transición de Miguel a la vida independiente interesará a lectores de novelas de formación con conflictos morales. Sus primeros años de autonomía combinan cambios profesionales, amistades y experiencias dolorosas. La aparición de una figura que lo orienta y del llamado pozo oculto introduce una dimensión de misterio.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición Kindle permite llevar las 518 páginas en un dispositivo electrónico sin transportar el volumen físico. La tapa blanda ofrece la posibilidad de conservar el libro en una biblioteca personal, prestarlo o regalarlo.",
+      "modulo": "encaje_documentado",
+      "texto": "La salida de Miguel del entorno familiar desencadena un aprendizaje sobre las responsabilidades adultas y las relaciones humanas. El afecto y el compañerismo conviven con experiencias que revelan la crueldad de algunas personas. El pozo oculto aparece vinculado a alguien que se convierte en su guía y añade incertidumbre a su evolución.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El pozo oculto y 24 historias para enamorarte en navidad: Relatos navideños comparten el interés por la temática amorosa. La obra de Ric John tiene 518 páginas, mientras que la de Patricia Bonet plantea una lectura dividida en historias de ambientación navideña.",
+      "texto": "Los demonios de Paola también combina heridas personales, relaciones afectivas y una lucha interior. El pozo oculto desarrolla esos conflictos mediante el paso de Miguel a la independencia y sus experiencias laborales. La amistad y el descubrimiento de la maldad humana adquieren más importancia que una relación romántica concreta.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409929177"
+        "isbn-9788412418798"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "137ecbbbac8bc2d4",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "3b8295adc9abb276",
+  "origen": "copilot-web"
 }

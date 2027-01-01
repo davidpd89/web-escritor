@@ -1,43 +1,28 @@
 {
   "id": "isbn-9781470900328",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esgrima, de Manuel F. Creus, encaja con aficionados a la esgrima y al tiempo libre que quieren conocer este deporte. No encaja con quien busque una novela o un tratado de historia general.",
+      "texto": "La esgrima española de 1917 interesará a practicantes e investigadores de la historia de este deporte. Manuel F. Creus escribe en una época de transición entre el duelo y la competición deportiva. Su texto conserva terminología y conceptos de la Destreza, útiles para comprender la evolución de la disciplina.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Esgrima, de Manuel F. Creus, solo está en tapa blanda, sin Kindle ni audiolibro en los formatos disponibles. La edición de Lulu Press tiene 90 páginas sobre ocio y tiempo libre, así que se lee en una o dos sesiones y se consulta antes o después de entrenar. Su brevedad lo hace manejable para llevarlo en la mochila deportiva y repasar un punto concreto.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Esgrima: 9 (Minor), de Manuel F. Creus, comparte con Esgrima, de Manuel F. Creus, el autor y el tema de la esgrima. La edición Minor sitúa la esgrima a principios del siglo XX, cuando se consolidaba como deporte, mientras que Esgrima se presenta como una aproximación general al tema.",
+      "texto": "Esgrima comparte con este volumen el texto de Manuel F. Creus sobre la transformación de la esgrima en deporte a principios del siglo XX. La obra escrita en 1917 permite examinar la convivencia entre el duelo y la competición. Ambas versiones conservan el interés histórico de la terminología y los conceptos de Destreza que seguían utilizándose entonces.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9791388465055"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ca06c63068c8e3ab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7d1e840e6e422adf",
+  "origen": "copilot-web"
 }

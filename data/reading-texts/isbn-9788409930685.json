@@ -4,27 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Becados de la LUHS da nombre a la serie de Nazaret Rodríguez, y el título lo identifica como el n.º 2. Aunque nunca lo sepas es una novela de romance, por lo que conviene seguir el orden de la serie.",
+      "texto": "Es el segundo volumen de Becados de la LUHS, para lectoras de romance universitario. Claudia y Nico comparten piso, son mejores amigos y llevan dos años enamorados en silencio el uno del otro.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un acuerdo con fecha de caducidad les obliga a fingir delante de los demás lo que desean. Las prácticas en el hospital y un residente de pediatría insistente complican sus besos y sus abrazos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Donde aún late el verano: Cuando el amor deja de esconderse: 2 (Un amor de verano) también es una segunda entrega romántica. Aunque nunca lo sepas se sitúa en Becados de la LUHS, mientras aquel título se anuncia dentro de Un amor de verano.",
+      "texto": "Lágrimas de Tinta encierra a Noa y a Alan en un silencio de instituto, con odio y con culpa. Aunque nunca lo sepas pone a Claudia y a Nico a fingir amor en la universidad y en el hospital.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409928682"
+        "isbn-9788409935062"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "dcf9ace6a93b37b7",
+  "encargo": 2,
+  "fuente_hash": "39e48edfee59cf94",
   "origen": "meta-web"
 }

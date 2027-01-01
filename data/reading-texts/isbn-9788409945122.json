@@ -4,27 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños y niñas de hasta 12 años interesados en comprender la ciencia relacionada con el baloncesto. Sus 145 curiosidades, preguntas y retos responden a una inquietud divulgativa, distinta de la búsqueda de una novela deportiva o una historia de ficción.",
+      "texto": "De 8 a 12 años, para niños y niñas que juegan al baloncesto y preguntan por su balón. Es el volumen 2 de La ciencia del deporte para niños, con 145 porqués y con retos para la cancha.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda facilita el manejo de sus 100 páginas durante las consultas individuales o las actividades compartidas. El contenido organizado mediante preguntas y retos permite alternar sesiones breves de lectura con momentos dedicados a resolver las cuestiones planteadas.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 100 páginas permiten abrir por cualquier sitio o leer de principio a fin. Las medidas y las reglas se comprobaron con el reglamento oficial FIBA, y cierra con test de 20 preguntas y con diploma.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciencia del fútbol para niños: El libro de los porqués del fútbol: 145 curiosidades, preguntas y retos para niños y niñas futboleros de 8 a 12 años (La ciencia del deporte para niños), de Angel Manuel Montero Anaya, comparte autor, planteamiento divulgativo y estructura de preguntas con el volumen dedicado al baloncesto. La elección entre ambos depende del deporte sobre el que el pequeño lector quiera ampliar sus conocimientos.",
+      "texto": "La ciencia del fútbol para niños pregunta por qué el balón hace curvas en el campo. La ciencia del baloncesto para niños se centra en el bote, en el arco del tiro y en los 24 segundos para tirar.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
@@ -34,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "3d0149eacbbe3f84",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "e23909e8f23ef3ae",
+  "origen": "meta-web"
 }

@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La vertiente poética de Gilraen Eärfalas tiene en Llámame cuando no te encuentres una lectura vinculada al público juvenil. Publicado por la propia autora en 2024, el volumen comprende 160 páginas.",
+      "texto": "Entre 15 y 18 años, lectores atraídos por la poesía amorosa breve encuentran un cuaderno de afectos persistentes. El volumen se dirige a ese vínculo que permanece incluso cuando se declara superado. Sus 160 páginas permiten una lectura fragmentada.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Juvenil a partir de 15 años, el poemario gira en torno a la huella emocional de un amor difícil de cerrar. La insistencia en la memoria y la nostalgia puede pesar en lecturas sensibles a la ruptura.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una dedicatoria sostenida articula el poemario como carta dirigida a quien no se ha ido del todo. El conflicto no reside en una trama externa, sino en la tensión entre olvidar y seguir nombrando. Encaja mejor en lecturas pausadas de versos breves.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Desfibrilador (Poesia) ofrece un punto de comparación por la continuidad de la escritura poética de Gilraen Eärfalas. Llámame cuando no te encuentres presenta una vinculación editorial adicional con la narrativa juvenil.",
+      "texto": "Comparte voz y registro íntimo con Desfibrilador, centrado en el pulso emocional de cada poema. Cambia el recorrido frente a Punto umbrío, que explora el tránsito por las sombras desde una mirada más amplia sobre el deseo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387761981"
+        "isbn-9791387761981",
+        "isbn-9788494880018"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7570edb61e164038",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "efc1162ec35a570b",
+  "origen": "gemini-web"
 }

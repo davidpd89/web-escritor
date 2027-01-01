@@ -1,48 +1,37 @@
 {
   "id": "isbn-9788409936960",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Óscar Revuelta sitúa ya en el título Morir en Madrid la ciudad donde se anuncia el misterio. Son 240 páginas en castellano, publicadas por Unai Goikoetxea Blanco con fecha 2026-10-27. Quien elige por escenario urbano encuentra Madrid nombrada antes de abrir el libro.",
+      "texto": "Es el primer volumen de su serie, para sus lectores de misterio madrileño con detective aficionado. Óscar Revuelta, aspirante a escritor de veinticinco años, sobrevive con sus trabajos precarios y su bloqueo creativo.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "idioma",
-        "editorial",
-        "fecha_publicacion"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda o Kindle: esas son las dos opciones de Morir en Madrid. La impresa, de Unai Goikoetxea Blanco, tiene 240 páginas e ISBN 9788409936960. Kindle queda como vía digital frente a ese volumen fechado el 2026-10-27.",
+      "modulo": "encaje_documentado",
+      "texto": "Su desconocido le deja una pequeña caja y días después aparece muerto sin reclamar su paquete. Al abrirla, Óscar entra en su mundo de corrupción, de intereses ocultos y de traición que amenaza a los suyos.",
       "evidencias": [
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "isbn13",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Un verano para morir comparte con Morir en Madrid el verbo morir, pero cambia el marco: un verano frente a Madrid. También MalaEspera (Saga Inspector Ander Crespo 3) se acerca por el misterio, aunque ese título anuncia saga e inspector. Morir en Madrid, de Óscar Revuelta, se presenta sin número de saga en el título.",
+      "texto": "Asesinato en la librería presenta a Jen Dawson, escritora de misterio y detective aficionada. Morir en Madrid pone a su aspirante a escritor a investigar su caja enigmática entre el poder de la capital.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387512996",
-        "isbn-9788414065921"
+        "isbn-9788491399766"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e360df3491c611a3",
+  "encargo": 2,
+  "fuente_hash": "d21390af248101dc",
   "origen": "meta-web"
 }

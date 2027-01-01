@@ -1,47 +1,36 @@
 {
   "id": "isbn-9788409923434",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esteban Vilches firma La mirada verde, novela de misterio de 322 páginas editada por Esteban Vilches Lozano. La mirada teñida de verde da título a una intriga de extensión media, clasificada solo en misterio y thriller.",
+      "texto": "Florencia y Barcelona dividen a sus lectores de thriller de historias entrelazadas. Toni abandona Madrid por un trabajo nuevo y Dana aterriza en Barcelona decidida a dejar atrás su pasado.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "322 páginas en tapa blanda, en castellano, forman la edición de Esteban Vilches Lozano de La mirada verde, de Esteban Vilches, con fecha editorial de 2026-11-07. No hay Kindle ni tapa dura para esta novela clasificada en misterio y thriller, así que la lectura queda en ese único volumen impreso de extensión media.",
+      "modulo": "encaje_documentado",
+      "texto": "Dos vidas que empiezan de nuevo quedan unidas por un secreto capaz de cambiarlo todo. El amor, el odio, la venganza y la intriga sostienen una trama donde las apariencias engañan a sus protagonistas.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "editorial",
-        "titulo",
-        "autores",
-        "fecha_publicacion",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La mirada indiscreta, de Ángel Burgas, comparte la mirada como palabra central con La mirada verde. Esteban Vilches la tiñe de verde, mientras Ángel Burgas la califica de indiscreta.",
+      "texto": "El silencio de la sombra encierra sus secretos en un pueblo y despierta fantasmas del pasado. La mirada verde reparte su intriga entre Florencia y Barcelona, con Toni y con Dana empezando otra vida.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410860094"
+        "isbn-9788409965069"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0f892a36ffe36cc1",
+  "encargo": 2,
+  "fuente_hash": "bade4970e71ef9cc",
   "origen": "meta-web"
 }

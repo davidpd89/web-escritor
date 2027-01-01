@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Información personal para una emergencia en España es el objeto de Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. Libretas Por si acaso la presenta en 72 páginas.",
+      "texto": "Registro individual orientado a quien quiere dejar localizables sus datos médicos, seguros y gestiones ante un ingreso o imprevisto. Se completa a mano en 72 páginas con referencias adaptadas a España.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. tiene 72 páginas en castellano y fecha 2026-10-27. Libretas Por Si Acaso la encuaderna en tapa blanda, sin otra presentación para los datos personales.",
+      "modulo": "contenido_y_uso",
+      "texto": "Agrupa las secciones independientes sobre las decisiones delegadas, la cobertura sanitaria, la ubicación de los papeles y las llaves de acceso, sin anotar las claves completas. Funciona como una carpeta de respaldo para tus personas de confianza.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia. mantiene serie y uso de emergencia, pero registra mascotas. Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. desplaza el contenido hacia la casa.",
+      "texto": "Comparte el sistema modular y la ausencia de contraseñas con Por si acaso: Libreta de la casa, pero traslada el inventario del domicilio a la propia persona. Frente a Por si acaso: Libreta de las mascotas, incorpora seguros y gestiones administrativas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409938124",
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "c6165f163145f6b3",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d7d30bd2688f80a5",
+  "origen": "gemini-web"
 }

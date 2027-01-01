@@ -4,45 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un manuscrito y el nombre de Belisario Belesar articulan la propuesta de David López Vizcaíno en El manuscrito de Belisario Belesar. Exlibric lo sitúa en narrativa contemporánea, con 140 páginas en castellano. Es una lectura breve de ficción actual para quien busca un volumen corto centrado en ese manuscrito.",
+      "texto": "Atrae a quienes prefieren relatos breves de reconciliación afectiva frente a la intriga compleja. David López Vizcaíno articula en ciento cuarenta páginas un itinerario por tierras gallegas a partir de un texto póstumo. Sirve para una lectura pausada y cercana.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un escrito dejado antes de morir actúa como detonante para visitar personas y recomponer lazos antiguos. El conflicto no reside en un enigma policial sino en la distancia acumulada entre quienes se reencuentran. Avanza como crónica de afectos.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Exlibric imprime El manuscrito de Belisario Belesar en tapa blanda y no registra Kindle ni audiolibro. David López Vizcaíno firma 140 páginas en castellano bajo el ISBN 9791388445453. La fecha editorial es 2026-10-08.",
-      "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "isbn13",
-        "fecha_publicacion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "David y el hombre que no existe, de Braulio Calle, juega con un hombre inexistente, mientras El manuscrito de Belisario Belesar gira en torno a un manuscrito. El campo se despierta, de Víctor David López Díez, sitúa en cambio su título en el campo.",
+      "texto": "Frente a Biografía de lo que no importa, abre el foco hacia una red de encuentros y reconciliaciones en lugar de centrarse en un solo retrato. Con Doce etapas comparte el balance vital, pero sustituye la retrospectiva individual por un viaje coral.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412245592",
-        "isbn-9788410909168"
+        "isbn-9791388206740",
+        "isbn-9791388391026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "affae9e0e26e8539",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7a23a49ecf1f7da5",
+  "origen": "gemini-web"
 }

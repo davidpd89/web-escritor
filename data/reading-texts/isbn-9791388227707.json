@@ -4,42 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Un puente y el río Arnoia fijan el escenario que nombra Fernando Pérez en El puente sobre el río Arnoia. Libros Indie lo clasifica entre narrativa contemporánea y novela juvenil, y sus 358 páginas lo sitúan como novela extensa dentro de esa doble ubicación.",
+      "texto": "Desde los 16 años, esta novela interesa a lectores de ficción psicológica sobre el duelo y la depresión. Miguel, un notario que pierde a Paloma, regresa a Allariz con la intención de suicidarse. La narración se concentra en su sufrimiento emocional, la soledad y los recuerdos de una relación que transformó su vida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "358 páginas ocupa la novela de Fernando Pérez en el volumen de Libros Indie con cubierta blanda. Al constar solo ese formato, la lectura del puente sobre el río Arnoia no tiene alternativa registrada en Kindle ni en audiolibro.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y el contenido exige cierta madurez emocional. La muerte de Paloma provoca en Miguel una depresión profunda y pensamientos suicidas que lo llevan a planear su propia muerte en Allariz. El tratamiento es psicológico y reflexivo, con especial atención al aislamiento y al dolor de la pérdida.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "titulo"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El regreso de Miguel a Allariz convierte un lugar vinculado a sus comienzos profesionales en escenario de una crisis personal. La muerte de Paloma ha quebrado su proyecto vital y lo enfrenta a la posibilidad del suicidio. La novela desarrolla el conflicto desde su estado psicológico, con los recuerdos amorosos como parte esencial del sufrimiento.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aunque caminen por el valle de la muerte comparte un paisaje nombrado en el título, un valle frente al puente sobre el río Arnoia. Sobresaturación reduce su título a una sola palabra abstracta, sin el lugar concreto que destaca Fernando Pérez.",
+      "texto": "El niño que fuimos también examina las consecuencias duraderas de una pérdida afectiva, aunque se centra en la orfandad y los recuerdos infantiles. El puente sobre el río Arnoia aborda el duelo desde la edad adulta y la muerte de la pareja. La depresión de Miguel y su regreso a Allariz convierten el sufrimiento psicológico en el centro del relato.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388227479",
-        "isbn-9788439732150"
+        "isbn-9786073869799"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "378c8530dd0a9b39",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b5a3bce59d1db7ca",
+  "origen": "copilot-web"
 }

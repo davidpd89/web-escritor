@@ -4,46 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para personas mayores que disfrutan de los cuentos clásicos y prefieren leer con caracteres de mayor tamaño. Su estructura de relatos independientes responde a una necesidad distinta de la de quienes buscan una novela extensa con una trama continuada.",
+      "texto": "Personas mayores o con discapacidad visual leen cuentos clásicos en letra de tamaño 16. Antonio Machado, Emilia Pardo Bazán y Rubén Darío figuran entre los autores de su selección.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Propone una lectura de narrativa breve que permite alternar entre diferentes autores clásicos. La selección reúne textos de escritores como Antonio Machado, Emilia Pardo Bazán y Juan Valera, con una presentación tipográfica adaptada a lectores mayores.",
+      "texto": "La tierra de Alvargonzález y La venta de los gatos conviven con otros relatos breves en español. El amplio interlineado y la maquetación clara buscan una lectura sin fatiga para sus destinatarios.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda tiene 128 páginas y utiliza letra grande. Combina una extensión contenida con una tipografía que facilita la lectura a quienes encuentran incómodos los caracteres pequeños de otras ediciones impresas.",
-      "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos góticos (Álbumes ilustrados) comparte con este libro la narrativa breve y la presencia de Gustavo Adolfo Bécquer. Frente a la temática gótica de aquella recopilación, este volumen reúne cuentos de autores clásicos y los presenta en letra grande para personas mayores.",
+      "texto": "El libro La cita reúne cuentos de terror de Emilia Pardo Bazán para una lectura de género. Cuentos de grandes autores mezcla a varios clásicos y adapta su presentación a la vista cansada.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414073575"
+        "isbn-9788418451812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "985825ac1b686386",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "f47fc1147581701f",
+  "origen": "meta-web"
 }

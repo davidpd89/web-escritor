@@ -4,35 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La riqueza de las naciones (Ampliada) se dirige al lector interesado en la obra económica de Adam Smith. La edición de Independently Published reúne 386 páginas en castellano y lleva la indicación Ampliada en el título, aunque esa denominación por sí sola no permite determinar qué contenido se ha añadido.",
+      "texto": "Quien estudia economía política puede leer a Adam Smith con anexos sobre su biografía y precedentes históricos. La versión reúne completos los tres primeros libros y una selección de los dos últimos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Independently Published ofrece La riqueza de las naciones (Ampliada) en tapa blanda y Kindle. La edición impresa tiene 386 páginas y se publicó el 22 de junio de 2020. Ambos formatos corresponden al título identificado como Ampliada, sin que esa palabra permita atribuirle capítulos adicionales concretos.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La crítica al mercantilismo convive con discusiones sobre demografía, educación, asuntos coloniales e historia eclesiástica. El crecimiento se vincula a la división del trabajo, la extensión de mercados y la libre competencia.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La riqueza de las naciones: Libros I-II-III y selección de los Libros IV y V (El libro de bolsillo - Ciencias sociales) comparte con La riqueza de las naciones (Ampliada) la autoría de Adam Smith y la materia económica. La primera identifica expresamente su selección de libros; la segunda utiliza la denominación Ampliada, sin detallar en su título esa distribución.",
+      "texto": "La riqueza de las naciones de Libros I-II-III y selección de los Libros IV y V recorta de forma parecida la obra de Smith. Esta versión ampliada añade anexos biográficos e históricos y usa la traducción de Jose Domingo Alonso Ortiz.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "traduccion",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9798174107830",
@@ -42,6 +32,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b0cb04ba86468737",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "d26b4ab72910c8fc",
+  "origen": "meta-web"
 }

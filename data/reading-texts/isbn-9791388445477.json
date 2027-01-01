@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Margarita Hans subtitula Las capacidades como Una historia susurrada, en solo 124 páginas. Esa brevedad y el susurro del subtítulo marcan una lectura corta frente a una novela extensa.",
+      "texto": "Interesa a los lectores de piezas híbridas que aceptan una voz prestada para acercarse a la discapacidad desde el afecto. Margarita Hans reúne en ciento veinticuatro páginas las breves estampas narrativas y la reflexión en torno a Álex. Encaja mejor con quien busca una cercanía íntima que con una trama cerrada.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Exlibric ofrece Las capacidades. Una historia susurrada en tapa blanda de 124 páginas y en Kindle. Son los dos formatos indicados para esta obra de Margarita Hans.",
+      "modulo": "encaje_documentado",
+      "texto": "Construye el relato desde un narrador con síndrome incapacitante que recurre a un susurro ajeno para hacerse oír. La tensión nace de la distancia entre la lucidez interior y las limitaciones del habla. Mezcla ficción breve, apólogo y ensayo mínimo.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta publicación en tapa blanda bajo el sello Exlibric fija el texto en un formato breve de ciento veinticuatro páginas. Agrupa las viñetas y el apunte ensayístico bajo un único hilo de voz. No incorpora aparato crítico ni notas externas.",
+      "evidencias": [
+        "edicion",
         "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las chicas de ayer (Runas), de Inés Galiano, remite a unas chicas y a un ayer. Las capacidades. Una historia susurrada, de Margarita Hans, remite a unas capacidades contadas en voz baja, según su subtítulo.",
+      "texto": "Frente a Cuentos de Eva Luna, abandona el despliegue fabulador y coral para concentrarse en una sola conciencia en miniatura. Con Mientras estamos muertos comparte el cruce entre memoria y voz narrativa, pero reduce el marco a una reivindicación íntima.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370092610"
+        "isbn-9788401352904",
+        "isbn-9788483933176"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01e4a23c242fb1cf",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "de30b28c08015dc0",
+  "origen": "gemini-web"
 }

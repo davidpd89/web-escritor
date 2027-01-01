@@ -650,13 +650,13 @@
     "motivo": "",
     "temporadas_gpt": [],
     "tono": [
-      "informativo",
-      "reflexivo"
+      "informativo"
     ],
     "temas": [
       "historia bíblica",
       "arqueología y mapas",
-      "fuentes del cristianismo"
+      "Antiguo y Nuevo Testamento",
+      "cronologías"
     ]
   },
   "isbn-9780241837849": {
@@ -1816,12 +1816,22 @@
     "genero_gpt": "Economía y empresa",
     "publico_gpt": "adultos",
     "genero_nuestro": [
-      "Desarrollo personal"
+      "Desarrollo personal",
+      "Economía y empresa"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La guía trata de ganar, conservar y construir riqueza, un asunto económico antes que de desarrollo personal general.",
-    "temporadas_gpt": []
+    "motivo": "Es una guía práctica de ingresos, ahorro e inversión.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "inspirador"
+    ],
+    "temas": [
+      "múltiples ingresos",
+      "ahorro e inversión",
+      "fondo de emergencia"
+    ]
   },
   "isbn-9780557491889": {
     "temporadas_gpt": []
@@ -10923,6 +10933,28 @@
     "coincide": false,
     "motivo": "El título lo identifica como manual III de una trilogía espiritual, no solo como desarrollo personal."
   },
+  "isbn-9781291995312": {
+    "genero_gpt": "Filosofía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Ensayo",
+      "Filosofía",
+      "Arte y diseño"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El núcleo del texto discute fenomenología, tiempo y escucha como arquitectura conceptual más allá del comentario musical.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "escucha consciente",
+      "percepción del tiempo",
+      "estética musical"
+    ]
+  },
   "isbn-9781300027539": {
     "genero_gpt": "Poesía",
     "publico_gpt": "adultos",
@@ -11447,7 +11479,7 @@
     "motivo": ""
   },
   "isbn-9781304798510": {
-    "genero_gpt": "Ensayo",
+    "genero_gpt": "Arte y diseño",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Ensayo",
@@ -11455,7 +11487,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La obra relaciona el sonido, el ser y el proceso creativo desde una perspectiva ensayística vinculada al arte."
+    "motivo": "El ensayo examina las posibilidades del sonido como material de creación artística contemporánea.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "arte sonoro",
+      "escucha creativa",
+      "silencio",
+      "experiencia estética"
+    ]
   },
   "isbn-9781304877925": {
     "genero_gpt": "Economía y empresa",
@@ -11503,15 +11546,25 @@
     "motivo": "El enfoque en las señales del liderazgo de servicio sitúa la obra en el desarrollo personal aplicado a la dirección de personas."
   },
   "isbn-9781312129139": {
-    "genero_gpt": "Fantasía",
+    "genero_gpt": "Otro",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Fantasía"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La editorial lo incluye en aventuras, fantasía y relatos, sin tramo de edad juvenil ni infantil en las evidencias.",
-    "temporadas_gpt": []
+    "motivo": "La descripción presenta una obra de escritura experimental y estética postdigital, sin una trama fantástica convencional documentada.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "reflexivo"
+    ],
+    "temas": [
+      "lenguaje y poder",
+      "estética glitch",
+      "realidad consensuada",
+      "escritura experimental"
+    ]
   },
   "isbn-9781312152564": {
     "genero_gpt": "Cocina",
@@ -11860,14 +11913,45 @@
     "motivo": "Se clasifica para adultos porque consta como Novela histórica sin indicación infantil o juvenil."
   },
   "isbn-9781326867119": {
-    "genero_gpt": "Historia",
+    "genero_gpt": "Divulgación científica",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Historia"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título delimita un estudio histórico de los lenguajes de programación durante 1960-1969, mientras que la descripción editorial lo vincula con la ciencia."
+    "motivo": "Explica la evolución técnica de los lenguajes, no historia general.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "lenguajes de programación",
+      "años sesenta",
+      "BASIC y Lisp"
+    ]
+  },
+  "isbn-9781326896416": {
+    "genero_gpt": "Misterio y thriller",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Fantasía",
+      "Misterio y thriller",
+      "Ciencia ficción"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La propia sinopsis lo define como novela negra cercana al cómic.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "divertido"
+    ],
+    "temas": [
+      "antihéroe híbrido",
+      "Bueu",
+      "novela negra"
+    ]
   },
   "isbn-9781326921422": {
     "temporadas_gpt": [
@@ -14184,7 +14268,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "emotivo"
+    ],
+    "temas": [
+      "ciudad asediada",
+      "tropas nazis",
+      "amistad y heroísmo"
+    ]
   },
   "isbn-9781519398529": {
     "temporadas_gpt": []
@@ -15992,6 +16086,26 @@
       "decisiones personales",
       "incertidumbre del destino",
       "realidad desconocida"
+    ]
+  },
+  "isbn-9781654529154": {
+    "genero_gpt": "Ensayo",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Ensayo",
+      "Filosofía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Se mantiene Ensayo y se descarta Filosofía porque las evidencias solo respaldan el ensayo literario y la educación vinculada a Antonio Machado.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo"
+    ],
+    "temas": [
+      "generación del 98",
+      "compromiso político y social",
+      "exilio"
     ]
   },
   "isbn-9781664170728": {
@@ -32118,13 +32232,12 @@
     "temporadas_gpt": [],
     "tono": [
       "oscuro",
-      "romántico"
+      "trepidante"
     ],
     "temas": [
-      "rivalidades mágicas",
-      "acoso entre estudiantes",
-      "poderes elementales",
-      "atracción entre enemigos"
+      "academia mágica",
+      "herederos poderosos",
+      "enemies to lovers"
     ]
   },
   "isbn-9786073947749": {
@@ -32738,12 +32851,12 @@
     "temporadas_gpt": [],
     "tono": [
       "emotivo",
-      "romántico"
+      "reflexivo"
     ],
     "temas": [
       "fama televisiva",
       "rumores de relación",
-      "pasado de actor"
+      "amor no correspondido"
     ]
   },
   "isbn-9786073951173": {
@@ -33211,7 +33324,15 @@
     "publico_nuestro": "juvenil",
     "coincide": true,
     "motivo": "",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "romántico"
+    ],
+    "temas": [
+      "amor persistente",
+      "desamor y memoria"
+    ]
   },
   "isbn-9786075981734": {
     "genero_gpt": "Fantasía",
@@ -46953,22 +47074,21 @@
     "genero_gpt": "Cómic y novela gráfica",
     "publico_gpt": "infantil",
     "genero_nuestro": [
-      "Aventuras",
+      "Humor",
       "Cómic y novela gráfica",
       "Infantil y juvenil"
     ],
     "publico_nuestro": "infantil",
     "coincide": true,
-    "motivo": "El álbum desarrolla una comedia gráfica sobre los inventos de Bacteria y está recomendado para lectores infantiles desde los 7 años.",
+    "motivo": "",
     "temporadas_gpt": [],
     "tono": [
       "divertido"
     ],
     "temas": [
+      "enredos en la T.I.A",
       "inventos domésticos",
-      "enchufismo laboral",
-      "robots de limpieza",
-      "experimentos fallidos"
+      "humor de historieta"
     ]
   },
   "isbn-9788402424761": {
@@ -76578,7 +76698,25 @@
     ]
   },
   "isbn-9788408320524": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "La obra está concebida para niños desde 1 año y combina ilustraciones con botones musicales.",
+    "tono": [
+      "divertido",
+      "informativo"
+    ],
+    "temas": [
+      "música clásica",
+      "animales musicales",
+      "escucha activa",
+      "observación visual"
+    ]
   },
   "isbn-9788408320548": {
     "genero_gpt": "Divulgación científica",
@@ -81419,7 +81557,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El contenido se dedica al estudio del Barroco mediante aportaciones especializadas sobre distintas disciplinas artísticas, con un enfoque dirigido al lector adulto interesado en historia del arte."
+    "motivo": "El contenido se dedica al estudio del Barroco mediante aportaciones especializadas sobre distintas disciplinas artísticas, con un enfoque dirigido al lector adulto interesado en historia del arte.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "Barroco e ilusión",
+      "artes integradas",
+      "persuasión del espectador"
+    ]
   },
   "isbn-9788408327677": {
     "genero_gpt": "Religión y espiritualidad",
@@ -85188,7 +85336,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "cuidado de mascotas",
+      "amistad con animales",
+      "responsabilidad infantil",
+      "infancia en Pekín"
+    ]
   },
   "isbn-9788409671052": {
     "genero_gpt": "Ocio y aficiones",
@@ -85364,7 +85523,17 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "El enfoque aplicado de la psicología clínica, la preparación mental y la formación de equipos en el fútbol competitivo sitúa la obra en el ámbito de la formación especializada.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "psicología del fútbol",
+      "regulación emocional",
+      "cohesión de equipos",
+      "rendimiento competitivo"
+    ]
   },
   "isbn-9788409827008": {
     "genero_gpt": "Ensayo",
@@ -85423,7 +85592,17 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "La descripción editorial incluye la obra en novela juvenil y presenta su contenido como fragmentos amorosos escritos en prosa poética.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "emotivo"
+    ],
+    "temas": [
+      "amor contradictorio",
+      "despedidas",
+      "deseo",
+      "memoria sentimental"
+    ]
   },
   "isbn-9788409831845": {
     "genero_gpt": "Ensayo",
@@ -85448,7 +85627,7 @@
     "motivo": "Su temática económica y su planteamiento de ensayo y autoayuda apuntan a un público adulto."
   },
   "isbn-9788409836642": {
-    "genero_gpt": "Humor",
+    "genero_gpt": "Aventuras",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Aventuras",
@@ -85456,7 +85635,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La clasificación actual pone Aventuras primero y no indica público; PIZZA, TWITTER y 23 días en el INFIERNO se clasifica también en Humor para adultos."
+    "motivo": "La historia gira alrededor de un programador que acaba participando en un concurso de supervivencia y debe afrontar peligros reales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "trepidante"
+    ],
+    "temas": [
+      "supervivencia en desierto",
+      "reality televisivo",
+      "humor negro",
+      "viralidad en redes"
+    ]
   },
   "isbn-9788409837533": {
     "genero_gpt": "Narrativa contemporánea",
@@ -85746,9 +85936,9 @@
       "reflexivo"
     ],
     "temas": [
-      "memoria familiar",
-      "música de bolero",
-      "secretos domésticos"
+      "memoria y bolero",
+      "Coyoacán",
+      "herencia musical"
     ]
   },
   "isbn-9788409884339": {
@@ -86087,7 +86277,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es un testimonio autobiográfico sobre el duelo y la identificación de las altas capacidades intelectuales en la madurez."
+    "motivo": "Es un testimonio autobiográfico sobre el duelo y la identificación de las altas capacidades intelectuales en la madurez.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "emotivo"
+    ],
+    "temas": [
+      "altas capacidades intelectuales",
+      "duelo familiar",
+      "identidad personal",
+      "agotamiento mental"
+    ]
   },
   "isbn-9788409897094": {
     "genero_gpt": "Manuales y formación",
@@ -86098,7 +86299,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su título define la obra como un manual técnico destinado a profesionales de la compra y comercialización del jamón ibérico."
+    "motivo": "Su título define la obra como un manual técnico destinado a profesionales de la compra y comercialización del jamón ibérico.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "compra de jamón ibérico",
+      "selección de producto",
+      "gestión de márgenes",
+      "distribución alimentaria"
+    ]
   },
   "isbn-9788409897506": {
     "genero_gpt": "Cómic y novela gráfica",
@@ -86198,6 +86410,29 @@
       "brujería",
       "mundos oníricos",
       "identidad"
+    ]
+  },
+  "isbn-9788409901166": {
+    "genero_gpt": "Novela histórica",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Novela histórica",
+      "Misterio y thriller",
+      "Aventuras"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La tercera entrega de Saga Venenum combina una conspiración política con una ambientación histórica en Egipto y Roma.",
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "oscuro"
+    ],
+    "temas": [
+      "conspiración romana",
+      "Egipto antiguo",
+      "venenos",
+      "poder imperial"
     ]
   },
   "isbn-9788409901265": {
@@ -86325,7 +86560,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La combinación de psicología, ciencia ficción y ensayo apunta a un público adulto interesado en cuestiones psicológicas."
+    "motivo": "La combinación de psicología, ciencia ficción y ensayo apunta a un público adulto interesado en cuestiones psicológicas.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "reflexivo"
+    ],
+    "temas": [
+      "esquizofrenia",
+      "realidad distorsionada",
+      "conspiración",
+      "estigma psiquiátrico"
+    ]
   },
   "isbn-9788409906826": {
     "genero_gpt": "Biografías y memorias",
@@ -86479,6 +86725,28 @@
     "coincide": false,
     "motivo": "Su propósito es modificar hábitos de pensamiento asociados al perfeccionismo y al exceso de control mediante el desarrollo de la flexibilidad mental."
   },
+  "isbn-9788409909056": {
+    "genero_gpt": "Ensayo",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Ensayo",
+      "Ocio y aficiones"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El libro desarrolla una crítica argumentativa de diez problemas estructurales del boxeo, más que una guía de práctica deportiva.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "daño cerebral",
+      "corrupción deportiva",
+      "manipulación de combates",
+      "explotación de boxeadores"
+    ]
+  },
   "isbn-9788409909520": {
     "genero_gpt": "Desarrollo personal",
     "publico_gpt": "adultos",
@@ -86524,7 +86792,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "inquietante"
+    ],
+    "temas": [
+      "alquimia y profecías",
+      "gemelos en un cuerpo",
+      "exilio en Rhydovas"
+    ]
   },
   "isbn-9788409910397": {
     "genero_gpt": "Misterio y thriller",
@@ -86644,7 +86922,28 @@
     "motivo": "La combinación de fantasía y romance permite clasificarla provisionalmente como romantasy para adultos."
   },
   "isbn-9788409912780": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Fantasía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Fantasía",
+      "Romantasy",
+      "Romance",
+      "Misterio y thriller"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La primera entrega combina vampiros, misterio sobrenatural y atracción romántica dentro de una organización secreta.",
+    "tono": [
+      "oscuro",
+      "romántico"
+    ],
+    "temas": [
+      "identidad vampírica",
+      "secretos sobrenaturales",
+      "atracción prohibida",
+      "control de la sed"
+    ]
   },
   "isbn-9788409912865": {
     "genero_gpt": "Manuales y formación",
@@ -86687,7 +86986,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título plantea una relación entre el concepto espiritual de kundalini, el yoga y la física, con un enfoque temático orientado al público adulto."
+    "motivo": "El título plantea una relación entre el concepto espiritual de kundalini, el yoga y la física, con un enfoque temático orientado al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "energía Kundalini",
+      "yoga y física",
+      "chakras",
+      "despertar espiritual"
+    ]
   },
   "isbn-9788409913305": {
     "genero_gpt": "Narrativa contemporánea",
@@ -86718,7 +87028,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título y las categorías apuntan a una novela romántica histórica ambientada bajo el franquismo, por lo que encaja mejor en público adulto."
+    "motivo": "El romance prohibido entre un sacerdote y una mujer casada vertebra la novela, que incluye erotismo y recomienda lectores mayores de 18 años.",
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "oscuro"
+    ],
+    "temas": [
+      "amor prohibido",
+      "represión franquista",
+      "conflictos religiosos",
+      "secretos matrimoniales"
+    ]
   },
   "isbn-9788409913473": {
     "genero_gpt": "Desarrollo personal",
@@ -86732,12 +87053,14 @@
     "motivo": "El título relaciona la identidad personal con las acciones cotidianas y la orientación editorial corresponde a la autoayuda y el bienestar.",
     "temporadas_gpt": [],
     "tono": [
-      "reflexivo",
+      "reconfortante",
       "informativo"
     ],
     "temas": [
-      "autocuidado cotidiano",
-      "sistema nervioso"
+      "terapia ocupacional",
+      "micropausas diarias",
+      "regulación del estrés",
+      "rutinas de autocuidado"
     ]
   },
   "isbn-9788409913558": {
@@ -86751,7 +87074,47 @@
     "motivo": "Se asigna Arte y diseño y público adulto por tratarse de un catálogo de 145 páginas de Fundacion Thyssen incluido en arte y diseño y poder y política."
   },
   "isbn-9788409913749": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Fantasía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Fantasía",
+      "Aventuras"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La primera entrega de Gilraen desarrolla una fantasía épica sobre la caída de un reino y conflictos entre criaturas.",
+    "tono": [
+      "épico",
+      "oscuro"
+    ],
+    "temas": [
+      "usurpación del trono",
+      "identidad sobrenatural",
+      "alianzas entre especies",
+      "guerras antiguas"
+    ]
+  },
+  "isbn-9788409913824": {
+    "genero_gpt": "Romance",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Romance"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Amazon clasifica la novela como erótica y la trama desarrolla una atracción intensa que cuestiona una relación próxima al matrimonio.",
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "inquietante"
+    ],
+    "temas": [
+      "atracción prohibida",
+      "infidelidad emocional",
+      "dudas prematrimoniales",
+      "relaciones digitales"
+    ]
   },
   "isbn-9788409914326": {
     "genero_gpt": "Desarrollo personal",
@@ -86775,7 +87138,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La adscripción editorial respalda el género de aventuras; la orientación adulta es una estimación provisional, pues la descripción no permite determinar una franja de edad concreta."
+    "motivo": "La adscripción editorial respalda el género de aventuras; la orientación adulta es una estimación provisional, pues la descripción no permite determinar una franja de edad concreta.",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "emotivo"
+    ],
+    "temas": [
+      "viaje por mar",
+      "huida del pueblo",
+      "juventud e incertidumbre"
+    ]
   },
   "isbn-9788409914630": {
     "genero_gpt": "Poesía",
@@ -86786,7 +87159,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "animales en rimas",
+      "paseo al lago",
+      "acuarelas infantiles",
+      "lectura compartida"
+    ]
   },
   "isbn-9788409914999": {
     "genero_gpt": "Desarrollo personal",
@@ -86797,7 +87181,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su vinculación con la autoayuda permite clasificarlo como desarrollo personal, sin atribuirle un carácter autobiográfico que el contenido facilitado no confirma."
+    "motivo": "Su vinculación con la autoayuda permite clasificarlo como desarrollo personal, sin atribuirle un carácter autobiográfico que el contenido facilitado no confirma.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inspirador"
+    ],
+    "temas": [
+      "observación interior",
+      "identidad y ego",
+      "conciencia personal",
+      "miedo y juicio"
+    ]
   },
   "isbn-9788409915361": {
     "genero_gpt": "Manuales y formación",
@@ -86841,7 +87236,40 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su enfoque sobre el bienestar y el equilibrio personal, dentro de la autoayuda y la psicología, corresponde al desarrollo personal para adultos."
+    "motivo": "Su enfoque sobre el bienestar y el equilibrio personal, dentro de la autoayuda y la psicología, corresponde al desarrollo personal para adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "bienestar integral",
+      "equilibrio emocional",
+      "hábitos saludables",
+      "relaciones personales"
+    ]
+  },
+  "isbn-9788409915774": {
+    "genero_gpt": "Religión y espiritualidad",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Filosofía",
+      "Religión y espiritualidad"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La tercera entrega de la trilogía se centra expresamente en espiritualidad, conciencia, no dualidad y prácticas de interioridad.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "conciencia espiritual",
+      "no dualidad",
+      "identidad personal",
+      "tradiciones religiosas"
+    ]
   },
   "isbn-9788409915965": {
     "genero_gpt": "Ensayo",
@@ -86902,10 +87330,10 @@
       "inquietante"
     ],
     "temas": [
-      "identidad oculta",
+      "identidad perdida",
       "rescate de un amigo",
-      "guerra entre reinos",
-      "libros mágicos"
+      "magia y hechicería",
+      "guerra entre reinos"
     ]
   },
   "isbn-9788409916429": {
@@ -86927,10 +87355,23 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Se adopta provisionalmente el público adulto por su clasificación como fantasía general."
+    "motivo": "Se adopta provisionalmente el público adulto por su clasificación como fantasía general.",
+    "temporadas_gpt": [
+      "halloween"
+    ],
+    "tono": [
+      "inquietante",
+      "oscuro"
+    ],
+    "temas": [
+      "pesadillas recurrentes",
+      "presencias sobrenaturales",
+      "realidad y sueños",
+      "pérdida de control"
+    ]
   },
   "isbn-9788409916665": {
-    "genero_gpt": "Desarrollo personal",
+    "genero_gpt": "Psicología",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Desarrollo personal",
@@ -86938,7 +87379,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La clasificación actual no indica público; el planteamiento sobre intimidad y escucha se dirige a lectores adultos."
+    "motivo": "El libro reúne escenas inspiradas en consultas y reflexiones de un terapeuta sobre las relaciones emocionales y la escucha.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "reconfortante"
+    ],
+    "temas": [
+      "escucha terapéutica",
+      "límites personales",
+      "vergüenza emocional",
+      "necesidad de afecto"
+    ]
   },
   "isbn-9788409916917": {
     "genero_gpt": "Desarrollo personal",
@@ -86949,7 +87401,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El planteamiento sobre el valor del tiempo frente al dinero sitúa la obra en la reflexión personal sobre las prioridades económicas de la vida adulta."
+    "motivo": "El planteamiento sobre el valor del tiempo frente al dinero sitúa la obra en la reflexión personal sobre las prioridades económicas de la vida adulta.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "inflación monetaria",
+      "poder adquisitivo",
+      "protección del ahorro",
+      "valor del tiempo"
+    ]
   },
   "isbn-9788409916955": {
     "genero_gpt": "Ensayo",
@@ -86986,14 +87449,14 @@
     "motivo": "La obra se presenta expresamente como un romance gótico y combina el desarrollo afectivo con amenazas sobrenaturales y conflictos de confianza, sin una orientación específicamente juvenil.",
     "temporadas_gpt": [],
     "tono": [
-      "inquietante",
-      "romántico"
+      "romántico",
+      "oscuro"
     ],
     "temas": [
       "romance gótico",
-      "rumores de brujería",
-      "castillo y bosque",
-      "desconfianza"
+      "rechazo social",
+      "monstruos y leyendas",
+      "confianza y engaño"
     ]
   },
   "isbn-9788409917600": {
@@ -87014,7 +87477,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su pertenencia al romance general permite clasificarla provisionalmente como lectura adulta."
+    "motivo": "Su pertenencia al romance general permite clasificarla provisionalmente como lectura adulta.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "romántico"
+    ],
+    "temas": [
+      "secretos de pareja",
+      "romance gótico",
+      "relaciones entre mujeres",
+      "persecución nocturna"
+    ]
   },
   "isbn-9788409918270": {
     "genero_gpt": "Manuales y formación",
@@ -87182,7 +87656,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La adscripción editorial al romance permite asignarle provisionalmente un público adulto."
+    "motivo": "La adscripción editorial al romance permite asignarle provisionalmente un público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inquietante"
+    ],
+    "temas": [
+      "independencia personal",
+      "madurez emocional",
+      "amistad y compañerismo",
+      "maldad humana"
+    ]
   },
   "isbn-9788409921010": {
     "genero_gpt": "Romance",
@@ -87196,6 +87681,16 @@
     "motivo": "",
     "temporadas_gpt": [
       "navidad"
+    ],
+    "tono": [
+      "divertido",
+      "romántico"
+    ],
+    "temas": [
+      "voluntariado",
+      "amor navideño",
+      "relaciones intergeneracionales",
+      "segundas oportunidades"
     ]
   },
   "isbn-9788409921065": {
@@ -87207,6 +87702,26 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "Su enfoque de autoayuda está dirigido al cuidado personal durante el duelo por el fallecimiento de un ser querido."
+  },
+  "isbn-9788409921331": {
+    "genero_gpt": "Divulgación científica",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil",
+      "Divulgación científica"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": true,
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "informativo"
+    ],
+    "temas": [
+      "biodiversidad del suelo",
+      "metamorfosis"
+    ]
   },
   "isbn-9788409921782": {
     "genero_gpt": "Manuales y formación",
@@ -87331,6 +87846,28 @@
       "astronomía infantil"
     ]
   },
+  "isbn-9788409923175": {
+    "genero_gpt": "Filosofía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Filosofía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La obra aplica las ideas de pensadores estoicos a conflictos cotidianos y rechaza expresamente las fórmulas convencionales de autoayuda.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "divertido"
+    ],
+    "temas": [
+      "estoicismo práctico",
+      "aceptación de pérdidas",
+      "control personal",
+      "miedo al fracaso"
+    ]
+  },
   "isbn-9788409923205": {
     "genero_gpt": "Fantasía",
     "publico_gpt": "infantil",
@@ -87375,7 +87912,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "inspirador",
+      "emotivo"
+    ],
+    "temas": [
+      "banquillo en fútbol",
+      "frustración deportiva",
+      "constancia de Daniel"
+    ]
   },
   "isbn-9788409923762": {
     "genero_gpt": "Ciencia ficción",
@@ -87505,7 +88052,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "La orientación preadolescente y la combinación de experiencias entre hermanas, magia y superación respaldan su clasificación como lectura infantil."
+    "motivo": "La orientación preadolescente y la combinación de experiencias entre hermanas, magia y superación respaldan su clasificación como lectura infantil.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "emotivo"
+    ],
+    "temas": [
+      "ilusionismo",
+      "relación entre hermanas",
+      "miedo escénico",
+      "autoestima"
+    ]
   },
   "isbn-9788409924769": {
     "genero_gpt": "Economía y empresa",
@@ -87712,7 +88270,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "romántico"
+    ],
+    "temas": [
+      "atraco y deudas",
+      "secretos juveniles",
+      "tensión romántica"
+    ]
   },
   "isbn-9788409926657": {
     "genero_gpt": "Infantil",
@@ -87752,7 +88320,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "trepidante"
+    ],
+    "temas": [
+      "exilio y dinastías",
+      "recursos hídricos",
+      "alianza enemiga"
+    ]
   },
   "isbn-9788409926787": {
     "genero_gpt": "Fantasía",
@@ -87959,7 +88537,61 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su naturaleza ensayística y su aproximación a una figura religiosa desde un referente cultural concreto corresponden principalmente al público adulto."
+    "motivo": "Su naturaleza ensayística y su aproximación a una figura religiosa desde un referente cultural concreto corresponden principalmente al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "Cristo de Pasolini",
+      "crítica del cristianismo",
+      "cine y religión",
+      "pensamiento laico"
+    ]
+  },
+  "isbn-9788409928415": {
+    "genero_gpt": "Ciencia ficción",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Política y actualidad"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Aunque Amazon lo clasifica como política, la descripción identifica expresamente una novela sobre inteligencia artificial, poder y organización social.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inquietante"
+    ],
+    "temas": [
+      "inteligencia artificial",
+      "democracia",
+      "poder político",
+      "naturaleza humana"
+    ]
+  },
+  "isbn-9788409928491": {
+    "genero_gpt": "Desarrollo personal",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Economía y empresa"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El libro utiliza relatos, autoevaluaciones y planes personales para desarrollar capacidades de liderazgo.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "autoliderazgo",
+      "dirección de equipos",
+      "gestión del cambio",
+      "autoevaluación profesional"
+    ]
   },
   "isbn-9788409928682": {
     "genero_gpt": "Romance",
@@ -88041,7 +88673,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La búsqueda de serenidad mediante historias vinculadas al zen sitúa la espiritualidad como eje principal de una lectura orientada al público adulto."
+    "motivo": "La búsqueda de serenidad mediante historias vinculadas al zen sitúa la espiritualidad como eje principal de una lectura orientada al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reconfortante",
+      "reflexivo"
+    ],
+    "temas": [
+      "sabiduría zen",
+      "desapego emocional",
+      "soledad",
+      "atención al presente"
+    ]
   },
   "isbn-9788409929535": {
     "genero_gpt": "Economía y empresa",
@@ -88069,7 +88712,7 @@
   },
   "isbn-9788409929757": {
     "genero_gpt": "Fantasía",
-    "publico_gpt": "juvenil",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
       "Fantasía",
       "Romantasy",
@@ -88077,7 +88720,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título como Primera Parte y su inclusión en romance y fantasía indican romantasy juvenil dentro del universo LUNÁTICO, no solo romance adulto."
+    "motivo": "La primera entrega combina fantasía militar y romance entre hombres, sin una recomendación de edad juvenil documentada.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "romántico"
+    ],
+    "temas": [
+      "amor y venganza",
+      "traición",
+      "guerra inminente",
+      "conflicto religioso"
+    ]
   },
   "isbn-9788409929764": {
     "genero_gpt": "Ciencia ficción",
@@ -88195,7 +88849,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La referencia histórica del título y su combinación con el misterio apuntan a una novela destinada al público adulto."
+    "motivo": "La referencia histórica del título y su combinación con el misterio apuntan a una novela destinada al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "trepidante"
+    ],
+    "temas": [
+      "conspiración histórica",
+      "fuga de Hitler",
+      "espionaje internacional",
+      "secretos de guerra"
+    ]
   },
   "isbn-9788409930685": {
     "genero_gpt": "Romance",
@@ -88247,7 +88912,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Se asigna público adulto por defecto ante la ausencia de franja juvenil o infantil en los datos de la obra."
+    "motivo": "La premisa gira alrededor de un tratamiento experimental, una realidad paralela y descubrimientos que cuestionan la existencia humana.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "reflexivo"
+    ],
+    "temas": [
+      "medicina experimental",
+      "realidades paralelas",
+      "existencia después de morir",
+      "secretos científicos"
+    ]
   },
   "isbn-9788409931651": {
     "temporadas_gpt": [
@@ -88592,6 +89268,27 @@
     "coincide": false,
     "motivo": "La colección desarrolla una reflexión lírica sobre los recuerdos, los sentimientos y las experiencias cotidianas."
   },
+  "isbn-9788409934553": {
+    "genero_gpt": "Biografías y memorias",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La autora presenta su testimonio como hermana de un desaparecido y relata su exilio y posterior trayectoria personal.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "reflexivo"
+    ],
+    "temas": [
+      "desapariciones políticas",
+      "dictadura argentina",
+      "exilio en Barcelona",
+      "memoria traumática"
+    ]
+  },
   "isbn-9788409934560": {
     "genero_gpt": "Romance",
     "publico_gpt": "juvenil",
@@ -88669,7 +89366,18 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "oscuro"
+    ],
+    "temas": [
+      "sociedad distópica",
+      "revolución política",
+      "supervivencia",
+      "desigualdad social"
+    ]
   },
   "isbn-9788409934928": {
     "genero_gpt": "Manuales y formación",
@@ -88734,7 +89442,18 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "oscuro"
+    ],
+    "temas": [
+      "identidad personal",
+      "consecuencias de decisiones",
+      "pistas ocultas",
+      "cultura quinqui"
+    ]
   },
   "isbn-9788409935420": {
     "genero_gpt": "Familia y crianza",
@@ -88766,7 +89485,19 @@
     "publico_nuestro": "infantil",
     "coincide": true,
     "motivo": "",
-    "temporadas_gpt": []
+    "temporadas_gpt": [
+      "verano"
+    ],
+    "tono": [
+      "inquietante",
+      "trepidante"
+    ],
+    "temas": [
+      "misterio sin resolver",
+      "desaparición",
+      "amistad",
+      "secretos del pasado"
+    ]
   },
   "isbn-9788409935536": {
     "genero_gpt": "Manuales y formación",
@@ -88894,7 +89625,19 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "El subtítulo lo presenta como cuento infantil para dormir en sus camas, no como fantasía general."
+    "motivo": "Es un cuento ilustrado de 44 páginas pensado para la autonomía nocturna en la infancia más que una fantasía épica.",
+    "temporadas_gpt": [
+      "vuelta-cole"
+    ],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "rutina de sueño",
+      "autonomía nocturna",
+      "hábitos infantiles"
+    ]
   },
   "isbn-9788409936885": {
     "genero_gpt": "Manuales y formación",
@@ -88927,7 +89670,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su estructura enciclopédica permite consultar técnicas futbolísticas de manera independiente y está dirigida a un público general, sin limitarse a lectores infantiles o juveniles."
+    "motivo": "Su estructura enciclopédica permite consultar técnicas futbolísticas de manera independiente y está dirigida a un público general, sin limitarse a lectores infantiles o juveniles.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "inspirador"
+    ],
+    "temas": [
+      "técnica futbolística",
+      "entrenamiento por posiciones",
+      "ejercicios de balón",
+      "análisis de jugadas"
+    ]
   },
   "isbn-9788409937271": {
     "genero_gpt": "Derecho",
@@ -88996,6 +89750,27 @@
     "coincide": false,
     "motivo": "La combinación de fantasía, aventuras y ciencia ficción permite clasificarla como narrativa fantástica de público general, con una asignación provisional a lectores adultos."
   },
+  "isbn-9788409937493": {
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "Es un cuento para niños de 4 a 7 años, protagonizado por Cocoliso y dos castores.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "amistad entre animales",
+      "aventuras en el bosque",
+      "recuerdos felices",
+      "descubrimiento de la naturaleza"
+    ]
+  },
   "isbn-9788409937707": {
     "genero_gpt": "Poesía",
     "publico_gpt": "adultos",
@@ -89056,7 +89831,16 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es una libreta de la casa con información para emergencias, no una obra de ocio."
+    "motivo": "Su función principal es documentar instalaciones, contratos y emergencias de una vivienda, no el entretenimiento.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "mantenimiento del hogar",
+      "suministros y alarmas",
+      "Protección Civil"
+    ]
   },
   "isbn-9788409938193": {
     "genero_gpt": "Desarrollo personal",
@@ -89108,7 +89892,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La descripción sitúa la obra entre el misterio y las aventuras, por lo que se adopta provisionalmente la clasificación de público adulto."
+    "motivo": "La descripción sitúa la obra entre el misterio y las aventuras, por lo que se adopta provisionalmente la clasificación de público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "reflexivo"
+    ],
+    "temas": [
+      "revolución rumana",
+      "espionaje político",
+      "culpa personal",
+      "lealtades traicionadas"
+    ]
   },
   "isbn-9788409938490": {
     "genero_gpt": "Guías y referencia",
@@ -89420,7 +90215,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La sinopsis lo sitúa en misterio y romance con 439 páginas en tapa blanda, trama propia de público adulto."
+    "motivo": "La investigación de asesinatos que reproducen una novela constituye el conflicto principal; la clasificación romántica no se desarrolla en la sinopsis.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "trepidante"
+    ],
+    "temas": [
+      "asesinatos imitativos",
+      "investigación policial",
+      "ficción y realidad",
+      "colaboración entre mujeres"
+    ]
   },
   "isbn-9788409939855": {
     "genero_gpt": "Ciencia ficción",
@@ -89454,7 +90260,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "La sinopsis lo incluye en infantil y son 35 páginas, frente a Fantasía como género principal."
+    "motivo": "Es un cuento ilustrado recomendado de 4 a 8 años, protagonizado por una hormiga y una lechuza.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "inspirador"
+    ],
+    "temas": [
+      "amistad entre animales",
+      "empatía",
+      "cooperación",
+      "respeto a la naturaleza"
+    ]
   },
   "isbn-9788409940073": {
     "genero_gpt": "Romance",
@@ -89654,7 +90471,16 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su finalidad es facilitar la consulta de información personal ante una emergencia, una función práctica dirigida principalmente a adultos."
+    "motivo": "Su finalidad es facilitar la consulta de información personal ante una emergencia, una función práctica dirigida principalmente a adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "trámites y seguros",
+      "imprevistos médicos",
+      "vida digital"
+    ]
   },
   "isbn-9788409941179": {
     "genero_gpt": "Fantasía",
@@ -89682,13 +90508,14 @@
     "motivo": "",
     "temporadas_gpt": [],
     "tono": [
-      "romántico"
+      "romántico",
+      "divertido"
     ],
     "temas": [
-      "amor secreto",
-      "atracción entre hombres",
-      "seducción",
-      "transformación de vínculos afectivos"
+      "amor no confesado",
+      "diferencia de edad",
+      "amistad y deseo",
+      "atracción entre hombres"
     ]
   },
   "isbn-9788409941537": {
@@ -89714,7 +90541,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Se trata de una recopilación colectiva de relatos fantásticos de público general, clasificada provisionalmente para adultos al carecer de una orientación infantil o juvenil expresa."
+    "motivo": "Se trata de una recopilación colectiva de relatos fantásticos de público general, clasificada provisionalmente para adultos al carecer de una orientación infantil o juvenil expresa.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "épico"
+    ],
+    "temas": [
+      "criaturas mitológicas",
+      "maldiciones",
+      "destinos enfrentados",
+      "libertad y castigo"
+    ]
   },
   "isbn-9788409941735": {
     "genero_gpt": "Fantasía",
@@ -89735,7 +90573,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El planteamiento basado en hábitos, productividad y bienestar personal corresponde a la autoayuda orientada principalmente a adultos."
+    "motivo": "El planteamiento basado en hábitos, productividad y bienestar personal corresponde a la autoayuda orientada principalmente a adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "inspirador"
+    ],
+    "temas": [
+      "hábitos sostenibles",
+      "gestión del tiempo",
+      "atención y concentración",
+      "productividad personal"
+    ]
   },
   "isbn-9788409941902": {
     "genero_gpt": "Fantasía",
@@ -89794,9 +90643,9 @@
       "reflexivo"
     ],
     "temas": [
-      "conciencia artificial y alma",
-      "discapacidad y cuidados",
-      "frontera humano-máquina"
+      "robótica y conciencia",
+      "discapacidad y duelo",
+      "espiritualidad"
     ]
   },
   "isbn-9788409942176": {
@@ -89981,6 +90830,28 @@
     "coincide": false,
     "motivo": "Es una libreta destinada a organizar información sobre mascotas para situaciones de emergencia, con una finalidad práctica de consulta."
   },
+  "isbn-9788409943760": {
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil",
+      "Relatos"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "Es una recopilación de cuentos infantiles concebida para la lectura en voz alta entre abuelos y nietos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "reconfortante"
+    ],
+    "temas": [
+      "relación entre generaciones",
+      "valores familiares",
+      "aprendizaje infantil",
+      "lectura compartida"
+    ]
+  },
   "isbn-9788409943807": {
     "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
@@ -90033,7 +90904,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El universo granota y sus héroes y leyendas apuntan a historia deportiva, no a historia general."
+    "motivo": "El núcleo del volumen es la afición y el relato deportivo sobre el Levante UD más que la historiografía académica.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "emotivo"
+    ],
+    "temas": [
+      "Levante UD",
+      "fútbol y memoria",
+      "cultura popular"
+    ]
   },
   "isbn-9788409944040": {
     "genero_gpt": "Ocio y aficiones",
@@ -90174,7 +91055,26 @@
     ]
   },
   "isbn-9788409944859": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Misterio y thriller",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Romance",
+      "Misterio y thriller"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La trama combina una investigación criminal con relaciones sexuales explícitas, obsesión y dinámicas de control, por lo que corresponde al público adulto.",
+    "tono": [
+      "oscuro",
+      "inquietante"
+    ],
+    "temas": [
+      "asesinato en serie",
+      "memoria traumática",
+      "obsesión",
+      "triángulo amoroso"
+    ]
   },
   "isbn-9788409944897": {
     "genero_gpt": "Desarrollo personal",
@@ -90295,6 +91195,24 @@
   "isbn-9788409945290": {
     "temporadas_gpt": [
       "navidad"
+    ],
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "La historia gira alrededor de llevar la ilusión navideña a un barrio de familias romaníes e incorpora villancicos y actividades relacionadas.",
+    "tono": [
+      "tierno",
+      "inspirador"
+    ],
+    "temas": [
+      "solidaridad navideña",
+      "inclusión comunitaria",
+      "familias romaníes",
+      "creatividad infantil"
     ]
   },
   "isbn-9788409945597": {
@@ -90393,11 +91311,22 @@
     "genero_gpt": "Infantil",
     "publico_gpt": "infantil",
     "genero_nuestro": [
-      "Infantil y juvenil"
+      "Infantil y juvenil",
+      "Relatos"
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "El título reúne tres cuentos protagonizados por Gusanete, y la editorial sitúa la obra en literatura infantil."
+    "motivo": "Son cuentos para niños de 2 a 5 años protagonizados por un gusano y sus amigos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "Gusanete y amigos",
+      "amistad en el jardín",
+      "valores infantiles"
+    ]
   },
   "isbn-9788409946372": {
     "genero_gpt": "Aventuras",
@@ -90621,6 +91550,28 @@
     "coincide": false,
     "motivo": "La orientación hacia la autoayuda y la reflexión personal permite situar provisionalmente la obra entre las lecturas para adultos."
   },
+  "isbn-9788409947775": {
+    "genero_gpt": "Desarrollo personal",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Nutrición y bienestar"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El texto propone reconocer el desgaste emocional y recuperar la conexión personal mediante reflexiones, sin presentar técnicas clínicas ni nutricionales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "reconfortante"
+    ],
+    "temas": [
+      "renuncias personales",
+      "desconexión corporal",
+      "sobrecarga emocional",
+      "recuperación de identidad"
+    ]
+  },
   "isbn-9788409947997": {
     "genero_gpt": "Romance",
     "publico_gpt": "adultos",
@@ -90676,7 +91627,26 @@
     "motivo": "La novela aborda el abuso de autoridad en el ámbito profesional, las responsabilidades familiares y las consecuencias psicológicas de la complicidad."
   },
   "isbn-9788409948345": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Misterio y thriller",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Terror",
+      "Misterio y thriller"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La violencia inexplicable, la pérdida de memoria y sus consecuencias sociales sostienen un thriller psicológico con elementos de terror.",
+    "tono": [
+      "oscuro",
+      "inquietante"
+    ],
+    "temas": [
+      "violencia colectiva",
+      "amnesia",
+      "control político",
+      "desconfianza social"
+    ]
   },
   "isbn-9788409948444": {
     "temporadas_gpt": []
@@ -90695,9 +91665,9 @@
       "divertido"
     ],
     "temas": [
-      "tres huevos sin pagar",
-      "emigración gallega a Cuba",
-      "pleito con diablo"
+      "emigración gallega",
+      "deuda absurda",
+      "picaresca"
     ]
   },
   "isbn-9788409948628": {
@@ -90773,15 +91743,24 @@
     "motivo": "Su adscripción editorial al ensayo permite situarlo provisionalmente entre las lecturas de no ficción para adultos."
   },
   "isbn-9788409949205": {
-    "genero_gpt": "Narrativa juvenil",
+    "genero_gpt": "Fantasía",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Amazon lo sitúa en juvenil desde 12 años y sus protagonistas Raúl, María e Ignacio actúan desde el colegio en Jaén.",
-    "temporadas_gpt": []
+    "motivo": "Raúl, María e Ignacio descubren el secreto en el recreo del colegio, en clave juvenil.",
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "divertido"
+    ],
+    "temas": [
+      "manantial de Jaén",
+      "medallón del agua",
+      "planos andalusíes"
+    ]
   },
   "isbn-9788409949236": {
     "genero_gpt": "Romance",
@@ -90867,7 +91846,15 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "Su adscripción conjunta al ensayo, la filosofía y la historia apunta a una obra de reflexión intelectual para adultos, aunque la descripción editorial no permite precisar su enfoque dominante.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo"
+    ],
+    "temas": [
+      "lago de Nemi",
+      "Roma antigua y presente",
+      "juicio moral invertido"
+    ]
   },
   "isbn-9788409949557": {
     "genero_gpt": "Misterio y thriller",
@@ -90922,12 +91909,14 @@
     "motivo": "La reflexión fragmentaria sobre el pensamiento crítico, el poder y las convenciones sociales se dirige a un público adulto.",
     "temporadas_gpt": [],
     "tono": [
-      "reflexivo"
+      "reflexivo",
+      "inquietante"
     ],
     "temas": [
       "pensamiento crítico",
-      "aforismos",
-      "Tiresias"
+      "conformismo social",
+      "manipulación cultural",
+      "búsqueda de verdad"
     ]
   },
   "isbn-9788409950089": {
@@ -90954,7 +91943,7 @@
   },
   "isbn-9788409950157": {
     "genero_gpt": "Fantasía",
-    "publico_gpt": "adultos",
+    "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
       "Romantasy",
@@ -90962,7 +91951,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título plantea una relación amorosa prohibida entre reinos enfrentados, dentro de una fantasía épica con magia élfica. La clasificación para adultos es provisional, ya que no hay datos sobre la edad de los personajes ni el contenido explícito."
+    "motivo": "Aunque encaja en fantasía épica y romance, la propia obra se presenta como romantasy de reinos enfrentados.",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "romántico"
+    ],
+    "temas": [
+      "amor prohibido",
+      "guerra entre reinos",
+      "magia élfica"
+    ]
   },
   "isbn-9788409950294": {
     "genero_gpt": "Romance",
@@ -90994,17 +91993,15 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su finalidad principal es facilitar la reflexión autobiográfica y la toma de decisiones mediante ejercicios de escritura personal.",
+    "motivo": "Propone un ejercicio de escritura y balance personal más que una obra devocional o de ocio.",
     "temporadas_gpt": [],
     "tono": [
-      "reflexivo",
-      "reconfortante"
+      "reflexivo"
     ],
     "temas": [
       "escritura autobiográfica",
-      "autoconocimiento",
-      "memoria personal",
-      "proyecto vital"
+      "memoria de infancia",
+      "balance vital"
     ]
   },
   "isbn-9788409950416": {
@@ -91050,14 +92047,14 @@
     "motivo": "Es un cuaderno de reflexión autobiográfica que propone preguntas y espacios de escritura al lector, en lugar de narrar una vida real.",
     "temporadas_gpt": [],
     "tono": [
-      "reflexivo",
-      "emotivo"
+      "emotivo",
+      "reflexivo"
     ],
     "temas": [
       "memoria autobiográfica",
       "legado familiar",
-      "escritura personal",
-      "reflexión sobre mortalidad"
+      "recuerdos de infancia",
+      "mensajes personales"
     ]
   },
   "isbn-9788409950645": {
@@ -91165,20 +92162,40 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "La combinación de fantasía y misterio permite una clasificación provisional para adultos, sin elementos argumentales que justifiquen específicamente su adscripción a la literatura juvenil.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [
+      "halloween"
+    ],
+    "tono": [
+      "oscuro",
+      "inquietante"
+    ],
+    "temas": [
+      "rituales ocultistas",
+      "crímenes simbólicos",
+      "traumas del pasado",
+      "presencias sobrenaturales"
+    ]
   },
   "isbn-9788409951697": {
     "genero_gpt": "Fantasía",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
-      "Fantasía",
-      "Aventuras",
-      "Narrativa juvenil"
+      "Fantasía"
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
     "motivo": "",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "trepidante"
+    ],
+    "temas": [
+      "poderes sobrenaturales",
+      "juicio de almas",
+      "responsabilidad personal",
+      "secretos familiares"
+    ]
   },
   "isbn-9788409951734": {
     "genero_gpt": "Desarrollo personal",
@@ -91308,13 +92325,22 @@
     "genero_gpt": "Infantil",
     "publico_gpt": "infantil",
     "genero_nuestro": [
-      "Aventuras",
-      "Infantil y juvenil"
+      "Infantil y juvenil",
+      "Economía y empresa"
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "Es un cuento infantil interactivo sobre dinero, no una novela de aventuras general.",
-    "temporadas_gpt": []
+    "motivo": "Es un cuento infantil interactivo de 5 a 8 años, no un libro de economía para adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "informativo"
+    ],
+    "temas": [
+      "valor del dinero",
+      "elegir en la feria",
+      "decidir sin castigo"
+    ]
   },
   "isbn-9788409953202": {
     "genero_gpt": "Romance",
@@ -91518,7 +92544,7 @@
     "temporadas_gpt": []
   },
   "isbn-9788409954803": {
-    "genero_gpt": "Narrativa juvenil",
+    "genero_gpt": "Fantasía",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
@@ -91527,16 +92553,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": "",
+    "motivo": "La historia gira alrededor de poderes sobrenaturales capaces de destruir el mundo, con una edad recomendada de 14 a 17 años.",
     "temporadas_gpt": [],
     "tono": [
-      "inquietante",
-      "reflexivo"
+      "oscuro",
+      "inquietante"
     ],
     "temas": [
-      "poderes con inhibidores",
-      "Instituto Científico de Neobiología",
-      "atención de los padres"
+      "control de poderes",
+      "conflictos familiares",
+      "terrorismo",
+      "identidad personal"
     ]
   },
   "isbn-9788409954834": {
@@ -91585,6 +92612,27 @@
       "desconfianza"
     ]
   },
+  "isbn-9788409954988": {
+    "genero_gpt": "Narrativa contemporánea",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Poesía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La descripción presenta expresamente una novela sobre una relación amorosa que atraviesa distintas edades hasta la muerte, no una colección de poemas.",
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "reflexivo"
+    ],
+    "temas": [
+      "amor duradero",
+      "envejecimiento",
+      "aceptación de la muerte",
+      "plenitud afectiva"
+    ]
+  },
   "isbn-9788409955039": {
     "genero_gpt": "Infantil",
     "publico_gpt": "infantil",
@@ -91601,9 +92649,9 @@
     ],
     "temas": [
       "hipoacusia infantil",
-      "audífonos",
-      "diferencia corporal",
-      "amistad"
+      "diversidad en clase",
+      "autoaceptación",
+      "amistad inclusiva"
     ]
   },
   "isbn-9788409955060": {
@@ -91627,7 +92675,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La adscripción editorial al romance permite clasificar provisionalmente la obra como narrativa romántica para adultos."
+    "motivo": "La adscripción editorial al romance permite clasificar provisionalmente la obra como narrativa romántica para adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "emotivo"
+    ],
+    "temas": [
+      "amor a distancia",
+      "estudios universitarios",
+      "encuentros casuales",
+      "relaciones a distancia"
+    ]
   },
   "isbn-9788409955312": {
     "genero_gpt": "Biografías y memorias",
@@ -91657,8 +92716,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es el segundo volumen de Cuadernos de Historia Ficción, una colección de ensayos ucrónicos sobre 1936.",
-    "temporadas_gpt": []
+    "motivo": "Es el segundo volumen de ensayos ucrónicos de Cuadernos de Historia Ficción.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "ucronía de 1936",
+      "revolución obrera",
+      "PSOE y UGT"
+    ]
   },
   "isbn-9788409955602": {
     "genero_gpt": "Novela histórica",
@@ -91750,9 +92818,9 @@
       "romántico"
     ],
     "temas": [
-      "pastel prometido",
-      "abuelo",
-      "pueblo frío"
+      "duelo familiar",
+      "repostería",
+      "romance a fuego lento"
     ]
   },
   "isbn-9788409955831": {
@@ -91784,7 +92852,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título identifica la obra como dark romance ambientado en el ámbito de la mafia, una modalidad romántica orientada habitualmente al público adulto."
+    "motivo": "El título identifica la obra como dark romance ambientado en el ámbito de la mafia, una modalidad romántica orientada habitualmente al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "trepidante"
+    ],
+    "temas": [
+      "romance de mafia",
+      "deudas de sangre",
+      "secretos familiares"
+    ]
   },
   "isbn-9788409956081": {
     "genero_gpt": "Infantil",
@@ -91794,7 +92872,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "Es una novela infantil protagonizada por un niño de diez años cuyo conflicto deportivo aborda la amistad, la cooperación y la rivalidad."
+    "motivo": "Es una novela infantil protagonizada por un niño de diez años cuyo conflicto deportivo aborda la amistad, la cooperación y la rivalidad.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "inspirador"
+    ],
+    "temas": [
+      "fútbol infantil",
+      "juego en equipo",
+      "rivalidad deportiva",
+      "legado familiar"
+    ]
   },
   "isbn-9788409956258": {
     "genero_gpt": "Manuales y formación",
@@ -92004,13 +93093,23 @@
     "genero_gpt": "Viajes",
     "publico_gpt": "adultos",
     "genero_nuestro": [
-      "Desarrollo personal",
-      "Psicología"
+      "Psicología",
+      "Viajes"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El eje es elegir destino según personalidad y momento vital, con literatura de viaje.",
-    "temporadas_gpt": []
+    "motivo": "Aunque utiliza herramientas de autoconocimiento, su finalidad principal es comprender las motivaciones personales al elegir viajes.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inspirador"
+    ],
+    "temas": [
+      "motivaciones para viajar",
+      "autoconocimiento",
+      "elección de destinos",
+      "personalidad viajera"
+    ]
   },
   "isbn-9788409957811": {
     "genero_gpt": "Familia y crianza",
@@ -92036,12 +93135,12 @@
     "temporadas_gpt": [],
     "tono": [
       "trepidante",
-      "épico"
+      "inquietante"
     ],
     "temas": [
-      "portales y líneas temporales",
-      "amistad infantil",
-      "madrid subterráneo"
+      "portales dimensionales",
+      "búsqueda paterna",
+      "pandilla juvenil"
     ]
   },
   "isbn-9788409957927": {
@@ -92128,16 +93227,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Combina fantasía épica con romance adulto en Leuksna, más cerca de Fantasía que de un sello comercial de romantasy.",
+    "motivo": "La fantasía épica organiza el mundo y el conflicto principal, mientras el romance entre Akasha y Airón aporta otra línea narrativa.",
     "temporadas_gpt": [],
     "tono": [
-      "romántico",
-      "trepidante"
+      "épico",
+      "romántico"
     ],
     "temas": [
-      "profecías y dioses",
-      "intriga política",
-      "alianza forzada"
+      "profecías divinas",
+      "intrigas políticas",
+      "magia elemental",
+      "romance entre opuestos"
     ]
   },
   "isbn-9788409958795": {
@@ -92294,9 +93394,9 @@
       "informativo"
     ],
     "temas": [
-      "individualización escolar",
-      "participación familiar",
-      "ritmos de aprendizaje"
+      "ritmos de aprendizaje",
+      "diversidad en el aula",
+      "preguntas a la escuela"
     ]
   },
   "isbn-9788409960057": {
@@ -92438,9 +93538,9 @@
       "emotivo"
     ],
     "temas": [
-      "fin de primaria",
+      "final de primaria",
       "hermana adolescente",
-      "amistad cambiante"
+      "amistad que cambia"
     ]
   },
   "isbn-9788409961320": {
@@ -92471,9 +93571,9 @@
     ],
     "temas": [
       "conspiraciones internacionales",
-      "espionaje clandestino",
+      "espionaje militar",
       "sociedades secretas",
-      "memoria traumática"
+      "conocimiento prohibido"
     ]
   },
   "isbn-9788409961627": {
@@ -92487,7 +93587,27 @@
     "motivo": "El tratamiento de la guerra, la separación sentimental y la supervivencia sitúa la obra en la narrativa histórica para adultos."
   },
   "isbn-9788409961733": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Fantasía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Fantasía",
+      "Romantasy",
+      "Romance"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La fantasía sobrenatural y el romance predestinado estructuran la historia, sin una edad juvenil documentada.",
+    "tono": [
+      "oscuro",
+      "romántico"
+    ],
+    "temas": [
+      "amor predestinado",
+      "secretos ancestrales",
+      "convivencia entre especies",
+      "manipulación del pasado"
+    ]
   },
   "isbn-9788409961795": {
     "genero_gpt": "Ensayo",
@@ -92540,14 +93660,22 @@
     "genero_gpt": "Aventuras",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
-      "Narrativa contemporánea",
       "Aventuras",
       "Narrativa juvenil"
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": "La aventura juvenil de Arthur y William y la ruta desde los 12 años pesan más que la narrativa contemporánea general.",
-    "temporadas_gpt": []
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "divertido"
+    ],
+    "temas": [
+      "Tesoro de Moctezuma",
+      "fotografía en moto",
+      "viaje por España"
+    ]
   },
   "isbn-9788409962297": {
     "genero_gpt": "Desarrollo personal",
@@ -92558,7 +93686,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su adscripción editorial a la autoayuda y al ámbito familiar sitúa la obra dentro del desarrollo personal para lectores adultos."
+    "motivo": "Su adscripción editorial a la autoayuda y al ámbito familiar sitúa la obra dentro del desarrollo personal para lectores adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reconfortante",
+      "reflexivo"
+    ],
+    "temas": [
+      "cansancio emocional",
+      "soledad",
+      "salud mental",
+      "petición de ayuda"
+    ]
   },
   "isbn-9788409962365": {
     "genero_gpt": "Novela histórica",
@@ -92670,6 +93809,28 @@
       "rimas infantiles"
     ]
   },
+  "isbn-9788409963089": {
+    "genero_gpt": "Romance",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Romance",
+      "Ciencia ficción"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La relación de deseo y violencia entre Camille y Thomas ocupa el centro de la premisa; la ambientación militar no confirma por sí sola un desarrollo de ciencia ficción.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "inquietante"
+    ],
+    "temas": [
+      "romance destructivo",
+      "violencia militar",
+      "traumas del pasado",
+      "lealtad y supervivencia"
+    ]
+  },
   "isbn-9788409963249": {
     "genero_gpt": "Relatos",
     "publico_gpt": "adultos",
@@ -92765,6 +93926,27 @@
       "oficio cotidiano"
     ]
   },
+  "isbn-9788409963911": {
+    "genero_gpt": "Biografías y memorias",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Biografías y memorias"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La autora relata experiencias de su propia vida, acompañadas de fotografías e ilustraciones.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "emotivo"
+    ],
+    "temas": [
+      "recuerdos de infancia",
+      "memoria familiar",
+      "amistades personales",
+      "humor autobiográfico"
+    ]
+  },
   "isbn-9788409963928": {
     "genero_gpt": "Ensayo",
     "publico_gpt": "adultos",
@@ -92827,7 +94009,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La combinación de fantasía y romance permite una clasificación provisional como narrativa para adultos, aunque no determina por sí sola el público."
+    "motivo": "La combinación de fantasía y romance permite una clasificación provisional como narrativa para adultos, aunque no determina por sí sola el público.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "romántico"
+    ],
+    "temas": [
+      "brujas de Highcairn",
+      "sueños que marcan",
+      "herencia en Morthwick"
+    ]
   },
   "isbn-9788409964291": {
     "genero_gpt": "Narrativa juvenil",
@@ -92908,7 +94100,7 @@
     "temporadas_gpt": []
   },
   "isbn-9788409964970": {
-    "genero_gpt": "Desarrollo personal",
+    "genero_gpt": "Biografías y memorias",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Biografías y memorias",
@@ -92916,7 +94108,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La presentación editorial incluye expresamente la autoayuda, mientras que el título El Tiempo Robado plantea una reflexión sobre el tiempo; no se identifica un relato autobiográfico concreto que permita priorizar biografías y memorias."
+    "motivo": "El núcleo del libro es la experiencia autobiográfica de la autora y su investigación sobre la madre fallecida.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "pérdida de la madre",
+      "memoria familiar",
+      "duelo infantil",
+      "herencias emocionales"
+    ]
   },
   "isbn-9788409965007": {
     "genero_gpt": "Romance",
@@ -92948,7 +94151,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su enfoque de autoayuda orientado a la salud emocional mediante el qigong corresponde al desarrollo personal para adultos."
+    "motivo": "Su enfoque de autoayuda orientado a la salud emocional mediante el qigong corresponde al desarrollo personal para adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "Qigong",
+      "respiración consciente",
+      "energía de los órganos",
+      "equilibrio emocional"
+    ]
   },
   "isbn-9788409965328": {
     "genero_gpt": "Narrativa juvenil",
@@ -92981,10 +94195,21 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El subtítulo plantea objetivos de aplicación profesional relacionados con la delegación de tareas, la medición de resultados y la supervisión de agentes de inteligencia artificial."
+    "motivo": "El subtítulo plantea objetivos de aplicación profesional relacionados con la delegación de tareas, la medición de resultados y la supervisión de agentes de inteligencia artificial.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "agentes de IA",
+      "delegación de tareas",
+      "control de resultados",
+      "gestión empresarial"
+    ]
   },
   "isbn-9788409965977": {
-    "genero_gpt": "Narrativa juvenil",
+    "genero_gpt": "Misterio y thriller",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Misterio y thriller",
@@ -92999,9 +94224,9 @@
       "reflexivo"
     ],
     "temas": [
-      "memoria dudosa",
+      "memoria y confianza",
       "secretos familiares",
-      "desconfianza"
+      "recuerdos que no encajan"
     ]
   },
   "isbn-9788409966097": {
@@ -93042,7 +94267,7 @@
     "temporadas_gpt": []
   },
   "isbn-9788409966851": {
-    "genero_gpt": "Economía y empresa",
+    "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Manuales y formación",
@@ -93050,8 +94275,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es el segundo volumen de gestión de la oficina de farmacia, sobre equipo y organización.",
-    "temporadas_gpt": []
+    "motivo": "Es un manual profesional para organizar personas, servicios y procesos en una oficina de farmacia.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "gestión de farmacias",
+      "liderazgo farmacéutico",
+      "organización de equipos",
+      "planificación anual"
+    ]
   },
   "isbn-9788409966875": {
     "temporadas_gpt": [
@@ -93329,6 +94563,28 @@
       "origen de Colón",
       "secretos históricos",
       "patrimonio mallorquín"
+    ]
+  },
+  "isbn-9788409969401": {
+    "genero_gpt": "Biografías y memorias",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Biografías y memorias",
+      "Familia y crianza"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La autora reconstruye experiencias reales de infancia, emigración y conflictos familiares, incluidos el abuso y los pensamientos suicidas.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "reflexivo"
+    ],
+    "temas": [
+      "abuso familiar",
+      "emigración",
+      "recuerdos traumáticos",
+      "pensamientos suicidas"
     ]
   },
   "isbn-9788409969494": {
@@ -94738,6 +95994,28 @@
     "coincide": false,
     "motivo": "La adscripción editorial al cómic y la novela gráfica determina el género principal, mientras que su temática histórica y militar apunta a un público adulto."
   },
+  "isbn-9788410059870": {
+    "genero_gpt": "Filosofía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Historia",
+      "Filosofía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El tratado desarrolla principios de estrategia y dominio personal que trascienden la práctica de las artes marciales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "estrategia samurái",
+      "autocontrol",
+      "artes marciales",
+      "filosofía del combate"
+    ]
+  },
   "isbn-9788410059979": {
     "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
@@ -95529,9 +96807,10 @@
       "informativo"
     ],
     "temas": [
-      "historia de la distopía",
-      "imaginario político",
-      "futuros posibles"
+      "imaginarios distópicos",
+      "miedos colectivos",
+      "desigualdad social",
+      "futuros alternativos"
     ]
   },
   "isbn-9788410090217": {
@@ -126884,7 +128163,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Aunque combina divulgación y reflexión, su finalidad principal es desarrollar las capacidades intelectuales mediante estrategias de aprendizaje y herramientas de pensamiento crítico."
+    "motivo": "Aunque combina divulgación y reflexión, su finalidad principal es desarrollar las capacidades intelectuales mediante estrategias de aprendizaje y herramientas de pensamiento crítico.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "aprendizaje autodidacta",
+      "pensamiento crítico",
+      "neurociencia",
+      "inteligencia artificial"
+    ]
   },
   "isbn-9788410928572": {
     "genero_gpt": "Desarrollo personal",
@@ -127088,10 +128378,20 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Son 140 preguntas para que mamá y papá las rellenen, un libro familiar para completar.",
+    "motivo": "El libro está concebido para que madre y padre escriban sus recuerdos y se ofrece expresamente como regalo navideño y del Día de la Madre.",
     "temporadas_gpt": [
-      "dia-padre",
+      "navidad",
       "dia-madre"
+    ],
+    "tono": [
+      "emotivo",
+      "tierno"
+    ],
+    "temas": [
+      "recuerdos de los padres",
+      "memoria familiar",
+      "historias compartidas",
+      "legado personal"
     ]
   },
   "isbn-9788410929661": {
@@ -127102,8 +128402,21 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "No es una biografía narrada sino un libro de 116 páginas con preguntas para que abuela y abuelo rellenen, incluido por la editorial en familia y crianza.",
-    "temporadas_gpt": []
+    "motivo": "Es un libro de preguntas para completar por los abuelos y se presenta expresamente como regalo para Navidad y el Día de la Madre.",
+    "temporadas_gpt": [
+      "navidad",
+      "dia-madre"
+    ],
+    "tono": [
+      "emotivo",
+      "tierno"
+    ],
+    "temas": [
+      "memoria de los abuelos",
+      "historias familiares",
+      "legado intergeneracional",
+      "recuerdos compartidos"
+    ]
   },
   "isbn-9788410929821": {
     "genero_gpt": "Narrativa contemporánea",
@@ -127127,12 +128440,13 @@
     "motivo": "El formato de viñetas determina el género principal, mientras que el humor constituye el enfoque de las situaciones representadas.",
     "temporadas_gpt": [],
     "tono": [
-      "divertido"
+      "divertido",
+      "reflexivo"
     ],
     "temas": [
-      "robots RAM y ROM",
+      "robótica",
       "emociones humanas",
-      "viñetas"
+      "vida cotidiana"
     ]
   },
   "isbn-9788410929869": {
@@ -141103,6 +142417,28 @@
       "Papá Noel",
       "piezas móviles",
       "preparativos de Navidad"
+    ]
+  },
+  "isbn-9788411583824": {
+    "genero_gpt": "Humor",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Humor",
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": true,
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "tierno"
+    ],
+    "temas": [
+      "rutina de sueño",
+      "animales en un edificio",
+      "álbum cómico",
+      "lectura en voz alta"
     ]
   },
   "isbn-9788411583961": {
@@ -159518,17 +160854,16 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es un compendio de relatos sobre personajes inadaptados.",
+    "motivo": "Su compendio de personajes lo acerca más al relato que a la fantasía.",
     "temporadas_gpt": [],
     "tono": [
       "divertido",
-      "reflexivo"
+      "oscuro"
     ],
     "temas": [
-      "inadaptados sociales",
-      "antihéroe despechado",
-      "artista provocadora",
-      "suegra incómoda"
+      "inadaptados",
+      "presión social",
+      "humor mordaz"
     ]
   },
   "isbn-9788412924022": {
@@ -167767,6 +169102,28 @@
   },
   "isbn-9788413410944": {
     "temporadas_gpt": []
+  },
+  "isbn-9788413410975": {
+    "genero_gpt": "Cómic y novela gráfica",
+    "publico_gpt": "juvenil",
+    "genero_nuestro": [
+      "Novela histórica",
+      "Cómic y novela gráfica"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Es una recopilación de cómics históricos recomendada a partir de 16 años.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "épico"
+    ],
+    "temas": [
+      "Roma de Nerón",
+      "poder imperial",
+      "intrigas políticas",
+      "historia romana"
+    ]
   },
   "isbn-9788413410982": {
     "genero_gpt": "Narrativa juvenil",
@@ -189117,7 +190474,7 @@
     ]
   },
   "isbn-9788416281787": {
-    "genero_gpt": "Fantasía",
+    "genero_gpt": "Narrativa juvenil",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
@@ -189140,7 +190497,7 @@
     ]
   },
   "isbn-9788416281800": {
-    "genero_gpt": "Fantasía",
+    "genero_gpt": "Narrativa juvenil",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
@@ -189150,16 +190507,16 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": "Coincide con la clasificación actual en fantasía juvenil y romance.",
+    "motivo": "",
     "temporadas_gpt": [],
     "tono": [
-      "emotivo",
-      "oscuro"
+      "romántico",
+      "inquietante"
     ],
     "temas": [
-      "memoria perdida",
-      "fantasía romántica",
-      "misión compartida"
+      "recuerdos ajenos",
+      "mundo humano",
+      "misión de Alejandra"
     ]
   },
   "isbn-9788416281923": {
@@ -209358,7 +210715,7 @@
   },
   "isbn-9788417854317": {
     "genero_gpt": "Fantasía",
-    "publico_gpt": "juvenil",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
       "Fantasía",
       "Romantasy",
@@ -209366,16 +210723,17 @@
       "Narrativa juvenil"
     ],
     "publico_nuestro": "juvenil",
-    "coincide": true,
-    "motivo": "",
+    "coincide": false,
+    "motivo": "El deseo y el placer prohibido lo sitúan en adultos.",
     "temporadas_gpt": [],
     "tono": [
-      "oscuro"
+      "romántico",
+      "trepidante"
     ],
     "temas": [
-      "deber y reclusión",
-      "reino en ruinas",
-      "deseo prohibido"
+      "Doncella Poppy",
+      "guardia Hawke",
+      "Ascensión prohibida"
     ]
   },
   "isbn-9788417854324": {
@@ -209588,17 +210946,16 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Aunque la recomendación editorial indica de 13 a 17 años, la premisa presenta seducción sexual, asesinato y violencia como elementos centrales.",
+    "motivo": "El deseo y las caricias seductoras lo sitúan en adultos pese a la edad indicada.",
     "temporadas_gpt": [],
     "tono": [
       "romántico",
       "oscuro"
     ],
     "temas": [
-      "seducción como arma",
-      "destino impuesto",
-      "asesinato político",
-      "poder sobrenatural"
+      "Doncella asesina",
+      "Primigenio de la Muerte",
+      "Podredumbre en Lasania"
     ]
   },
   "isbn-9788417854522": {
@@ -219577,7 +220934,7 @@
     ]
   },
   "isbn-9788418285837": {
-    "genero_gpt": "Fantasía",
+    "genero_gpt": "Narrativa juvenil",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
@@ -219592,9 +220949,9 @@
       "romántico"
     ],
     "temas": [
-      "fantasía urbana",
-      "romance prohibido",
-      "conspiración sobrenatural"
+      "Trinity y Zayne",
+      "Heraldo en Washington",
+      "demonio Roth"
     ]
   },
   "isbn-9788418292590": {
@@ -222932,7 +224289,7 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "Misterio infantil desde 7 años en el instituto.",
+    "motivo": "La historia comienza con la llegada de Daniela a un nuevo instituto y los sucesos extraños de su primer día.",
     "temporadas_gpt": [
       "vuelta-cole"
     ],
@@ -222942,8 +224299,9 @@
     ],
     "temas": [
       "primer día de instituto",
-      "secreto mágico",
-      "pócimas y conjuros"
+      "secretos mágicos",
+      "amistad escolar",
+      "misterios"
     ]
   },
   "isbn-9788418483226": {
@@ -225557,17 +226915,17 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "Recopilación de relatos breves ilustrados dirigida a partir de tres años.",
+    "motivo": "El libro reúne historias infantiles ilustradas de Marvel recomendadas a partir de 3 años.",
     "temporadas_gpt": [],
     "tono": [
-      "tierno",
-      "divertido"
+      "divertido",
+      "épico"
     ],
     "temas": [
-      "superhéroes",
-      "lectura nocturna",
-      "aventuras breves",
-      "ilustración"
+      "superhéroes Marvel",
+      "aventuras ilustradas",
+      "lectura antes de dormir",
+      "historias breves"
     ]
   },
   "isbn-9788418610097": {
@@ -239627,22 +240985,46 @@
   },
   "isbn-9788419237798": {
     "genero_gpt": "Teatro",
-    "publico_gpt": "juvenil",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
+      "Teatro",
       "Arte y diseño"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Edición para ESO y Bachillerato con notas y prólogo.",
+    "motivo": "Es una obra teatral de Lope de Vega sobre la rebelión de un pueblo contra los abusos de su comendador.",
     "temporadas_gpt": [],
     "tono": [
-      "épico",
-      "oscuro"
+      "reflexivo",
+      "trepidante"
     ],
     "temas": [
-      "pueblo del siglo XV",
-      "abusos del Comendador",
-      "rebelión popular"
+      "abuso de poder",
+      "rebelión popular",
+      "dignidad colectiva",
+      "justicia y autoridad"
+    ]
+  },
+  "isbn-9788419237804": {
+    "genero_gpt": "Filosofía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Ensayo",
+      "Filosofía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El tratado de Sun Tzu se presenta como una reflexión estratégica aplicable a decisiones personales y profesionales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "estrategia militar",
+      "liderazgo",
+      "pensamiento táctico",
+      "toma de decisiones"
     ]
   },
   "isbn-9788419240323": {
@@ -240251,9 +241633,9 @@
       "romántico"
     ],
     "temas": [
-      "castas sobrenaturales",
-      "academia de caza",
-      "amor prohibido"
+      "academia Covenant",
+      "puros y mestizos",
+      "caza de daimons"
     ]
   },
   "isbn-9788419252371": {
@@ -273960,14 +275342,13 @@
       "halloween"
     ],
     "tono": [
-      "oscuro",
-      "inquietante"
+      "inquietante",
+      "reflexivo"
     ],
     "temas": [
-      "creación artificial",
-      "rechazo social",
-      "identidad monstruosa",
-      "lenguaje y humanidad"
+      "monstruo y lenguaje",
+      "Mary Shelley",
+      "creador y criatura"
     ]
   },
   "isbn-9788420712307": {
@@ -274772,21 +276153,22 @@
     "genero_gpt": "Cómic y novela gráfica",
     "publico_gpt": "infantil",
     "genero_nuestro": [
+      "Aventuras",
       "Cómic y novela gráfica",
       "Infantil y juvenil"
     ],
     "publico_nuestro": "infantil",
     "coincide": true,
-    "motivo": "",
+    "motivo": "Es un álbum de Astérix en cómic, no solo aventuras.",
     "temporadas_gpt": [],
     "tono": [
       "divertido",
-      "trepidante"
+      "épico"
     ],
     "temas": [
-      "enredo galo",
-      "robo de dinero",
-      "cómic de aventuras"
+      "caldero robado",
+      "Astérix y Obélix",
+      "ingenio galo"
     ]
   },
   "isbn-9788421689707": {
@@ -297503,6 +298885,16 @@
     "motivo": "",
     "temporadas_gpt": [
       "verano"
+    ],
+    "tono": [
+      "divertido",
+      "trepidante"
+    ],
+    "temas": [
+      "naufragio en isla",
+      "supervivencia de grupo",
+      "humor infantil",
+      "amistad"
     ]
   },
   "isbn-9788427055582": {
@@ -337135,16 +338527,14 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El libro establece principios prácticos de enfermería y prevención sanitaria, por lo que corresponde a un manual profesional.",
+    "motivo": "Se ajusta a Manuales y formación en lugar de Nutrición y bienestar porque su eje es la práctica de enfermería y el cuidado del paciente.",
     "temporadas_gpt": [],
     "tono": [
-      "informativo",
-      "reflexivo"
+      "informativo"
     ],
     "temas": [
-      "cuidados de enfermería",
-      "higiene del paciente",
-      "observación clínica",
+      "enfermería moderna",
+      "higiene hospitalaria",
       "prevención de enfermedades"
     ]
   },
@@ -340679,6 +342069,27 @@
   },
   "isbn-9788448850739": {
     "temporadas_gpt": []
+  },
+  "isbn-9788448850982": {
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "Es una adaptación abreviada en cartón para niños de 1 a 2 años.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "divertido"
+    ],
+    "temas": [
+      "diversidad",
+      "amistad",
+      "respeto a las diferencias",
+      "animales de la selva"
+    ]
   },
   "isbn-9788448851026": {
     "genero_gpt": "Infantil",
@@ -346699,6 +348110,26 @@
       "autoayuda en novela"
     ]
   },
+  "isbn-9788461725564": {
+    "genero_gpt": "Manuales y formación",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Ocio y aficiones"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El contenido está diseñado para preparar el examen de Patrón de Embarcaciones de Recreo mediante explicaciones y ejercicios autocorregibles.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "examen PER",
+      "navegación recreativa",
+      "preguntas de examen",
+      "formación náutica"
+    ]
+  },
   "isbn-9788461725571": {
     "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
@@ -346722,11 +348153,12 @@
     "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
     "genero_nuestro": [
+      "Manuales y formación",
       "Ocio y aficiones"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es un manual didáctico para preparar una titulación náutica, con contenidos adaptados a cambios normativos.",
+    "motivo": "El libro está concebido expresamente para preparar el título náutico de Patrón de Yate.",
     "temporadas_gpt": [],
     "tono": [
       "informativo"
@@ -380315,6 +381747,27 @@
       "maestro chocolatero secretos"
     ]
   },
+  "isbn-9788467924558": {
+    "genero_gpt": "Cómic y novela gráfica",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Terror",
+      "Cómic y novela gráfica"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La adaptación gráfica manda sobre el terror.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "oscuro"
+    ],
+    "temas": [
+      "Charles Dexter Ward",
+      "Providence 1928",
+      "manicomio"
+    ]
+  },
   "isbn-9788467927160": {
     "genero_gpt": "Cómic y novela gráfica",
     "publico_gpt": "adultos",
@@ -393703,15 +395156,25 @@
   },
   "isbn-9788468598956": {
     "genero_gpt": "Fantasía",
-    "publico_gpt": "juvenil",
+    "publico_gpt": "infantil",
     "genero_nuestro": [
       "Fantasía",
       "Aventuras"
     ],
     "publico_nuestro": "juvenil",
-    "coincide": true,
-    "motivo": "",
-    "temporadas_gpt": []
+    "coincide": false,
+    "motivo": "La recomendación comienza a los 9 años y Amazon sitúa la obra entre las lecturas infantiles de fantasía.",
+    "temporadas_gpt": [],
+    "tono": [
+      "épico",
+      "inquietante"
+    ],
+    "temas": [
+      "criaturas mágicas",
+      "protección del mundo",
+      "viajes temporales",
+      "hechizos y venenos"
+    ]
   },
   "isbn-9788468598987": {
     "genero_gpt": "Manuales y formación",
@@ -398701,7 +400164,7 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es un manual doctrinal católico sobre el ministerio del exorcismo y la liberación espiritual, no una novela de suspense.",
+    "motivo": "Es un manual católico de exorcística, no una novela de misterio.",
     "temporadas_gpt": [],
     "tono": [
       "informativo",
@@ -398709,9 +400172,8 @@
     ],
     "temas": [
       "exorcismo católico",
-      "liberación espiritual",
-      "demonología religiosa",
-      "prevención de recaídas"
+      "seis puertas",
+      "liberación"
     ]
   },
   "isbn-9788469757420": {
@@ -409944,15 +411406,16 @@
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Poesía",
-      "Ensayo"
+      "Ensayo",
+      "Manuales y formación"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Es una guía con ejercicios para psicólogos, profesores y escritores.",
+    "motivo": "Es una guía práctica de escritura.",
     "temporadas_gpt": [],
     "tono": [
-      "informativo",
-      "reflexivo"
+      "reflexivo",
+      "informativo"
     ],
     "temas": [
       "escritura terapéutica",
@@ -420946,12 +422409,12 @@
     "temporadas_gpt": [],
     "tono": [
       "divertido",
-      "emotivo"
+      "trepidante"
     ],
     "temas": [
-      "casa del abuelo",
       "tesoro del bisabuelo",
-      "derribo de la casa"
+      "casa del abuelo",
+      "monstruos"
     ]
   },
   "isbn-9788491014294": {
@@ -440559,7 +442022,7 @@
     ]
   },
   "isbn-9788492918539": {
-    "genero_gpt": "Romance",
+    "genero_gpt": "Narrativa juvenil",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Romance",
@@ -440571,12 +442034,12 @@
     "temporadas_gpt": [],
     "tono": [
       "emotivo",
-      "oscuro"
+      "reflexivo"
     ],
     "temas": [
-      "culpa y perdón",
-      "amistad rota",
-      "último año de instituto"
+      "culpa tras un momento",
+      "último año de instituto",
+      "amistad con Sebastian"
     ]
   },
   "isbn-9788492918560": {
@@ -468176,6 +469639,28 @@
     "motivo": "Resume biografías de reyes de España durante más de quinientos años, como recorrido histórico.",
     "temporadas_gpt": []
   },
+  "isbn-9789403909455": {
+    "genero_gpt": "Ciencia ficción",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Fantasía",
+      "Romantasy",
+      "Romance"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La propia propuesta se define como ciencia ficción espiritual y misterio sobre consciencia y realidad, más que romantasy.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "reflexivo"
+    ],
+    "temas": [
+      "memoria y consciencia",
+      "vínculos inexplicables",
+      "crisis vital"
+    ]
+  },
   "isbn-9789403939698": {
     "genero_gpt": "Ensayo",
     "publico_gpt": "adultos",
@@ -486719,8 +488204,8 @@
     ],
     "temas": [
       "evolución humana",
-      "alteración genética",
-      "sociedades secretas",
+      "manipulación genética",
+      "sociedades esotéricas",
       "identidad biológica"
     ]
   },
@@ -488188,17 +489673,40 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La clasificación actual no indica público y el diario extenso apunta a lectores adultos."
+    "motivo": "El libro presenta un diario real de veintiocho días en Zimbabue, centrado en la experiencia personal del autor.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "inspirador"
+    ],
+    "temas": [
+      "expedición africana",
+      "riesgo personal",
+      "amistad",
+      "contacto con naturaleza"
+    ]
   },
   "isbn-9791370293635": {
     "genero_gpt": "Biografías y memorias",
     "publico_gpt": "adultos",
     "genero_nuestro": [
-      "Biografías y memorias"
+      "Biografías y memorias",
+      "Viajes"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Se clasifica en biografías y memorias, viajes y tiempo libre, con 598 páginas y sin indicación infantil ni juvenil."
+    "motivo": "El segundo tomo continúa el diario autobiográfico de una expedición por Zimbabue.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "reflexivo"
+    ],
+    "temas": [
+      "expedición en Zimbabue",
+      "supervivencia",
+      "soledad",
+      "riesgos naturales"
+    ]
   },
   "isbn-9791370294311": {
     "genero_gpt": "Historia",
@@ -488219,7 +489727,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título presenta la obra como una biografía novelada, modalidad narrativa orientada principalmente al público adulto."
+    "motivo": "El título presenta la obra como una biografía novelada, modalidad narrativa orientada principalmente al público adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "genealogía familiar",
+      "emigración",
+      "memoria de Jaén",
+      "historia de los Ozáez"
+    ]
   },
   "isbn-9791370295004": {
     "genero_gpt": "Cocina",
@@ -497170,6 +498689,28 @@
     "coincide": false,
     "motivo": "La editorial lo incluye en autoayuda y el título lo presenta como Autoayuda, por lo que el género principal es desarrollo personal para lectores adultos."
   },
+  "isbn-9791370545345": {
+    "genero_gpt": "Desarrollo personal",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Religión y espiritualidad"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El testimonio de enfermedad se utiliza para desarrollar una reflexión sobre crecimiento personal y espiritualidad.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inspirador"
+    ],
+    "temas": [
+      "diagnóstico de linfoma",
+      "transformación interior",
+      "espiritualidad ante enfermedad",
+      "autoconocimiento"
+    ]
+  },
   "isbn-9791370545871": {
     "genero_gpt": "Ciencia ficción",
     "publico_gpt": "adultos",
@@ -499403,7 +500944,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La adscripción de la obra a la poesía y la narrativa contemporánea permite orientarla hacia un público literario adulto."
+    "motivo": "La adscripción de la obra a la poesía y la narrativa contemporánea permite orientarla hacia un público literario adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "reconstrucción personal",
+      "ausencias afectivas",
+      "memoria emocional",
+      "transformación interior"
+    ]
   },
   "isbn-9791370604974": {
     "genero_gpt": "Ensayo",
@@ -499625,7 +501177,17 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "La referencia titular a un reino y un rescate mágico sugiere una aventura fantástica de orientación juvenil, aunque la clasificación es provisional por el carácter bibliográfico de la descripción editorial.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "trepidante",
+      "inquietante"
+    ],
+    "temas": [
+      "rescate de un hermano",
+      "rivalidad entre reinas",
+      "criaturas mágicas",
+      "secretos familiares"
+    ]
   },
   "isbn-9791370607630": {
     "genero_gpt": "Ciencia ficción",
@@ -500777,8 +502339,16 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "La adscripción explícita a la autoayuda y el tratamiento del narcisismo orientan el libro hacia lectores adultos interesados en el desarrollo personal.",
-    "temporadas_gpt": [
-      "halloween"
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inquietante"
+    ],
+    "temas": [
+      "manipulación emocional",
+      "narcisismo",
+      "dependencia afectiva",
+      "relaciones de control"
     ]
   },
   "isbn-9791370631673": {
@@ -500890,10 +502460,40 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La reflexión filosófica, la experiencia personal y el análisis de la sociedad económica orientan el poemario hacia lectores adultos."
+    "motivo": "La reflexión filosófica, la experiencia personal y el análisis de la sociedad económica orientan el poemario hacia lectores adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "emotivo"
+    ],
+    "temas": [
+      "amor solidario",
+      "condición humana",
+      "espacio y tiempo",
+      "ciencia y filosofía"
+    ]
   },
   "isbn-9791370631970": {
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "genero_gpt": "Novela histórica",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Novela histórica",
+      "Misterio y thriller"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La intriga de espionaje está construida alrededor de San Sebastián en 1917 y de las tensiones internacionales de la Gran Guerra.",
+    "tono": [
+      "inquietante",
+      "trepidante"
+    ],
+    "temas": [
+      "espionaje internacional",
+      "Primera Guerra Mundial",
+      "neutralidad española",
+      "conspiraciones políticas"
+    ]
   },
   "isbn-9791370632168": {
     "genero_gpt": "Religión y espiritualidad",
@@ -500903,7 +502503,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La reflexión personal sobre el sufrimiento, la soledad y el sentido de la existencia se articula mediante una perspectiva espiritual cristiana dirigida a lectores adultos."
+    "motivo": "La reflexión personal sobre el sufrimiento, la soledad y el sentido de la existencia se articula mediante una perspectiva espiritual cristiana dirigida a lectores adultos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "inspirador"
+    ],
+    "temas": [
+      "búsqueda de Dios",
+      "sentido de la vida",
+      "fe cristiana",
+      "transformación interior"
+    ]
   },
   "isbn-9791370632175": {
     "genero_gpt": "Religión y espiritualidad",
@@ -501064,7 +502675,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El tratamiento histórico de los fármacos y sus curiosidades sitúa la obra en la divulgación científica dirigida a lectores interesados en la medicina."
+    "motivo": "El tratamiento histórico de los fármacos y sus curiosidades sitúa la obra en la divulgación científica dirigida a lectores interesados en la medicina.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "divertido"
+    ],
+    "temas": [
+      "historia farmacológica",
+      "descubrimiento de medicamentos",
+      "metformina",
+      "tratamientos contra el cáncer"
+    ]
   },
   "isbn-9791370633127": {
     "genero_gpt": "Desarrollo personal",
@@ -501155,8 +502777,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Amazon lo clasifica en romántica contemporánea y Triana Reyes se acerca a Alejandro Medina.",
-    "temporadas_gpt": []
+    "motivo": "La rivalidad entre Triana Reyes y Alejandro Medina y la Semana Santa de Sevilla lo sitúan en romance contemporáneo.",
+    "temporadas_gpt": [],
+    "tono": [
+      "romántico",
+      "emotivo"
+    ],
+    "temas": [
+      "familias enfrentadas",
+      "secreto familiar",
+      "Semana Santa sevillana"
+    ]
   },
   "isbn-9791370633400": {
     "genero_gpt": "Nutrición y bienestar",
@@ -501187,7 +502818,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La narración aborda distintas etapas vitales de su protagonista mediante recuerdos, adversidades y experiencias sociales en el entorno rural de posguerra."
+    "motivo": "La narración aborda distintas etapas vitales de su protagonista mediante recuerdos, adversidades y experiencias sociales en el entorno rural de posguerra.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "Extremadura rural",
+      "posguerra española",
+      "tradiciones populares",
+      "resiliencia cotidiana"
+    ]
   },
   "isbn-9791370633455": {
     "genero_gpt": "Poesía",
@@ -501208,7 +502850,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Recoge experiencias personales de la autora desde su infancia hasta su actividad profesional, con reflexiones sobre las pérdidas y las decisiones vitales."
+    "motivo": "Recoge experiencias personales de la autora desde su infancia hasta su actividad profesional, con reflexiones sobre las pérdidas y las decisiones vitales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "emotivo"
+    ],
+    "temas": [
+      "experiencias con el tarot",
+      "intuición personal",
+      "libre albedrío",
+      "pérdidas afectivas"
+    ]
   },
   "isbn-9791370633530": {
     "genero_gpt": "Narrativa contemporánea",
@@ -501327,7 +502980,17 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "El subtítulo presenta historias de un periodista vinculadas a una competición deportiva, con un enfoque dirigido al público adulto aficionado al deporte.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "trepidante"
+    ],
+    "temas": [
+      "Rally Dakar",
+      "periodismo deportivo",
+      "desgaste profesional",
+      "anécdotas de competición"
+    ]
   },
   "isbn-9791370633936": {
     "genero_gpt": "Viajes",
@@ -502497,7 +504160,18 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "inquietante"
+    ],
+    "temas": [
+      "ecos del pasado",
+      "memoria y neurociencia",
+      "amor intergeneracional",
+      "Guerra Civil"
+    ]
   },
   "isbn-9791370671068": {
     "genero_gpt": "Biografías y memorias",
@@ -502548,8 +504222,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Confesiones de una medica paciente indica un relato en primera persona de su experiencia como médica y paciente.",
-    "temporadas_gpt": []
+    "motivo": "Martina Prada Peña narra en primera persona su experiencia real como médica con párkinson.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "vivir con párkinson",
+      "médica y paciente",
+      "medicina preventiva"
+    ]
   },
   "isbn-9791370671525": {
     "genero_gpt": "Economía y empresa",
@@ -502662,7 +504345,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La adscripción editorial a la ciencia ficción permite una clasificación provisional como narrativa para adultos, sin una orientación infantil o juvenil expresa."
+    "motivo": "La adscripción editorial a la ciencia ficción permite una clasificación provisional como narrativa para adultos, sin una orientación infantil o juvenil expresa.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "trepidante"
+    ],
+    "temas": [
+      "calle y marginalidad",
+      "lealtades rotas",
+      "madurez forzosa",
+      "delito juvenil"
+    ]
   },
   "isbn-9791370673734": {
     "genero_gpt": "Biografías y memorias",
@@ -502835,13 +504529,12 @@
     "temporadas_gpt": [],
     "tono": [
       "épico",
-      "reflexivo"
+      "trepidante"
     ],
     "temas": [
-      "equilibrio energético",
-      "transformación física",
-      "impacto medioambiental",
-      "reencuentro familiar"
+      "planeta de dos anillos",
+      "razas adaptadas",
+      "equilibrio energético"
     ]
   },
   "isbn-9791370678562": {
@@ -507938,7 +509631,17 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "Por su extensión y temática especializada, el ensayo histórico sobre manuscritos medievales se orienta principalmente al público adulto.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "manuscritos iluminados",
+      "cultura medieval",
+      "transmisión del conocimiento",
+      "coleccionismo histórico"
+    ]
   },
   "isbn-9791387593087": {
     "genero_gpt": "Cómic y novela gráfica",
@@ -516630,21 +518333,21 @@
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Fantasía",
-      "Narrativa contemporánea",
-      "Narrativa juvenil"
+      "Misterio y thriller"
     ],
-    "publico_nuestro": "juvenil",
-    "coincide": true,
-    "motivo": "",
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "La segunda entrega está recomendada a partir de 14 años y combina fantasía oscura con una investigación criminal.",
     "temporadas_gpt": [],
     "tono": [
       "oscuro",
-      "trepidante"
+      "inquietante"
     ],
     "temas": [
-      "brujería",
-      "fantasía urbana",
-      "investigación"
+      "magia de brujas",
+      "asesinatos rituales",
+      "contrabando de monstruos",
+      "equilibrio entre mundos"
     ]
   },
   "isbn-9791387711573": {
@@ -516992,10 +518695,43 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La clasificación actual no indica público y la búsqueda espiritual biográfica se dirige a adultos."
+    "motivo": "El libro reconstruye la vida intelectual de una filósofa real e incorpora una antología comentada de sus escritos.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "filosofía francesa",
+      "espiritualidad laica",
+      "interioridad",
+      "rescate documental"
+    ]
   },
   "isbn-9791387715625": {
     "temporadas_gpt": []
+  },
+  "isbn-9791387715694": {
+    "genero_gpt": "Biografías y memorias",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Religión y espiritualidad"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Es un relato autobiográfico de superación y fragilidad emocional más que un manual de desarrollo personal.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "depresión y confinamiento",
+      "trastornos alimenticios",
+      "filología clásica",
+      "resiliencia"
+    ]
   },
   "isbn-9791387717339": {
     "genero_gpt": "Economía y empresa",
@@ -517007,6 +518743,29 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "El subtítulo lo define como guía para emprender, frente a desarrollo personal como primera clasificación."
+  },
+  "isbn-9791387717452": {
+    "genero_gpt": "Filosofía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Filosofía",
+      "Manuales y formación",
+      "Religión y espiritualidad"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "El texto desarrolla una argumentación filosófica y teológica sobre la compatibilidad entre evolución científica y creación divina.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "creación evolutiva",
+      "metafísica cristiana",
+      "evolución cósmica",
+      "conciencia y libertad"
+    ]
   },
   "isbn-9791387718206": {
     "genero_gpt": "Infantil",
@@ -543116,16 +544875,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": "",
+    "motivo": "La obra combina espionaje, amenazas violentas y relaciones románticas, con recomendación expresa a partir de 16 años.",
     "temporadas_gpt": [],
     "tono": [
-      "trepidante",
-      "oscuro"
+      "oscuro",
+      "romántico"
     ],
     "temas": [
-      "espionaje y tapadera",
-      "triángulo afectivo",
-      "amenaza anónima"
+      "espionaje estatal",
+      "identidad encubierta",
+      "amenazas criminales",
+      "conflicto amoroso"
     ]
   },
   "isbn-9791387973148": {
@@ -545102,9 +546862,8 @@
     ],
     "temas": [
       "ciencia ficción EC",
-      "Yo, robot",
       "crítica social",
-      "futuro humano"
+      "futuro de la humanidad"
     ]
   },
   "isbn-9791387995454": {
@@ -555109,7 +556868,7 @@
   },
   "isbn-9791388101748": {
     "genero_gpt": "Cómic y novela gráfica",
-    "publico_gpt": "adultos",
+    "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Biografías y memorias",
       "Historia",
@@ -555117,7 +556876,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título alude a Corleone y a la crónica histórica en formato de novela gráfica, por lo que encaja mejor en público adulto que en juvenil."
+    "motivo": "Es novela gráfica, aunque trate una vida real.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "informativo"
+    ],
+    "temas": [
+      "Salvatore Riina",
+      "mafia siciliana",
+      "atentado contra Falcone"
+    ]
   },
   "isbn-9791388101762": {
     "genero_gpt": "Cómic y novela gráfica",
@@ -556038,12 +557807,12 @@
     "temporadas_gpt": [],
     "tono": [
       "trepidante",
-      "divertido"
+      "épico"
     ],
     "temas": [
-      "realidad virtual",
-      "progresión de jugador",
-      "oficio de herrero"
+      "MMORPG Satisfy",
+      "herrero legendario",
+      "fama en el juego"
     ]
   },
   "isbn-9791388102585": {
@@ -562729,13 +564498,24 @@
   },
   "isbn-9791388177071": {
     "genero_gpt": "Filosofía",
-    "publico_gpt": "adultos",
+    "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Filosofía"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La clasificacion actual deja el publico sin indicar y es una introduccion de 128 paginas a etica de Peter Salmon, propia de lectores adultos interesados en filosofia."
+    "motivo": "Está catalogado como introducción breve a la ética para lectores desde dieciséis años.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "teoría ética",
+      "consecuencialismo",
+      "deontología",
+      "toma de decisiones"
+    ]
   },
   "isbn-9791388177101": {
     "genero_gpt": "Biografías y memorias",
@@ -567240,7 +569020,17 @@
     "publico_nuestro": "juvenil",
     "coincide": true,
     "motivo": "",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "romántico"
+    ],
+    "temas": [
+      "amigos a pareja",
+      "fútbol y ambición",
+      "distancia vital",
+      "crecimiento juvenil"
+    ]
   },
   "isbn-9791388227608": {
     "genero_gpt": "Ensayo",
@@ -567251,7 +569041,40 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Su orientación hacia el ensayo y la psicología permite situarlo provisionalmente entre las lecturas de reflexión para adultos, aunque también presenta una adscripción editorial juvenil."
+    "motivo": "Su orientación hacia el ensayo y la psicología permite situarlo provisionalmente entre las lecturas de reflexión para adultos, aunque también presenta una adscripción editorial juvenil.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo"
+    ],
+    "temas": [
+      "inconsciente y síntoma",
+      "psicoanálisis y símbolo",
+      "conflicto psíquico",
+      "transformación interior"
+    ]
+  },
+  "isbn-9791388227639": {
+    "genero_gpt": "Historia",
+    "publico_gpt": "juvenil",
+    "genero_nuestro": [
+      "Historia",
+      "Manuales y formación",
+      "Derecho"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Es un estudio histórico-jurídico de largo recorrido (1844-2026) accesible desde quince años.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reflexivo"
+    ],
+    "temas": [
+      "Guardia Civil",
+      "historia jurídico-política",
+      "franquismo y Transición",
+      "seguridad pública"
+    ]
   },
   "isbn-9791388227653": {
     "genero_gpt": "Misterio y thriller",
@@ -567271,7 +569094,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La descripción editorial vincula la obra con la poesía y la literatura juvenil, lo que respalda su orientación hacia adolescentes."
+    "motivo": "La descripción editorial vincula la obra con la poesía y la literatura juvenil, lo que respalda su orientación hacia adolescentes.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "duelo amoroso",
+      "memoria de los ausentes",
+      "simbolismo de las aves",
+      "consuelo espiritual"
+    ]
   },
   "isbn-9791388227707": {
     "genero_gpt": "Narrativa juvenil",
@@ -568063,9 +569897,13 @@
     "temporadas_gpt": [],
     "temas": [
       "motivación personal",
-      "diálogo interno",
-      "gratitud",
-      "espiritualidad energética"
+      "energía espiritual",
+      "gratitud diaria",
+      "diálogo interno"
+    ],
+    "tono": [
+      "inspirador",
+      "reflexivo"
     ]
   },
   "isbn-9791388243189": {
@@ -568099,7 +569937,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El subtítulo Teoría e historia de los cuidados infantiles identifica una reflexión sobre la crianza desde perspectivas teóricas e históricas."
+    "motivo": "El libro analiza los cuidados infantiles desde la filosofía, la historia cultural y la sociología, combinando ensayo con experiencia parental.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "crianza contemporánea",
+      "historia de los cuidados",
+      "modelos familiares",
+      "pedagogía crítica"
+    ]
   },
   "isbn-9791388243530": {
     "genero_gpt": "Política y actualidad",
@@ -568146,12 +569995,12 @@
     "temporadas_gpt": [],
     "tono": [
       "reflexivo",
-      "romántico"
+      "emotivo"
     ],
     "temas": [
-      "amor y poesía",
-      "humanismo",
-      "crisis de valores"
+      "poética del amor",
+      "humanismo y lírica",
+      "función social del poeta"
     ]
   },
   "isbn-9791388243820": {
@@ -568165,7 +570014,7 @@
     "motivo": "Su adscripción a la novela histórica y su dimensión familiar apuntan a un público adulto interesado en la ficción de temática histórica y personal."
   },
   "isbn-9791388243943": {
-    "genero_gpt": "Desarrollo personal",
+    "genero_gpt": "Psicología",
     "publico_gpt": "juvenil",
     "genero_nuestro": [
       "Desarrollo personal",
@@ -568173,17 +570022,16 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": "Los casos de jóvenes futbolistas sirven para desarrollar recursos prácticos de gestión emocional aplicables también fuera del deporte.",
+    "motivo": "",
     "temporadas_gpt": [],
     "tono": [
-      "reflexivo",
-      "inspirador"
+      "emotivo",
+      "informativo"
     ],
     "temas": [
-      "presión deportiva",
-      "gestión emocional",
-      "lesiones deportivas",
-      "resiliencia"
+      "jóvenes futbolistas",
+      "banquillo y lesiones",
+      "presión"
     ]
   },
   "isbn-9791388244001": {
@@ -568636,15 +570484,25 @@
     "motivo": "La trama combina una serie de crímenes, una obsesión por recuperar lo perdido y conflictos relacionados con la vida y la muerte, con un tratamiento de la violencia y la responsabilidad humana propio de una novela para adultos."
   },
   "isbn-9791388255571": {
-    "genero_gpt": "Divulgación científica",
+    "genero_gpt": "Manuales y formación",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Divulgación científica"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La descripción editorial sitúa la obra en ciencia y el título presenta 42 actividades tecnológicas para realizar en familia, con un enfoque divulgativo.",
-    "temporadas_gpt": []
+    "motivo": "El libro contiene 42 actividades prácticas con instrucciones y prompts para aprender a utilizar IA generativa en familia o en el aula.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "informativo"
+    ],
+    "temas": [
+      "inteligencia artificial generativa",
+      "actividades familiares",
+      "prompts educativos",
+      "uso responsable de IA"
+    ]
   },
   "isbn-9791388256028": {
     "genero_gpt": "Humor",
@@ -569072,6 +570930,27 @@
     "coincide": false,
     "motivo": "La investigación criminal protagonizada por profesionales veteranos aborda el retiro laboral, el duelo y la soledad desde las convenciones de la novela negra adulta.",
     "temporadas_gpt": []
+  },
+  "isbn-9791388269141": {
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "Reúne ochenta relatos breves ilustrados desde seis años con moralejas sobre emociones y entorno natural.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "reconfortante"
+    ],
+    "temas": [
+      "fábulas de naturaleza",
+      "emociones y límites",
+      "observación del bosque",
+      "lectura en familia"
+    ]
   },
   "isbn-9791388269165": {
     "genero_gpt": "Divulgación científica",
@@ -580588,8 +582467,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La editorial lo incluye en narrativa contemporánea, no en misterio y thriller, con Jane Thomas y siete huéspedes en un retiro.",
-    "temporadas_gpt": []
+    "motivo": "El argumento gira en torno a un retiro y testimonios íntimos de resiliencia, sin intriga criminal ni misterio policial.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "resiliencia humana",
+      "relatos entrelazados",
+      "retiro introspectivo"
+    ]
   },
   "isbn-9791388422393": {
     "genero_gpt": "Misterio y thriller",
@@ -580633,7 +582521,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La autora reconstruye experiencias personales y familiares relacionadas con la enfermedad de su padre, la infancia y la pérdida desde una perspectiva autobiográfica adulta."
+    "motivo": "La autora reconstruye experiencias personales y familiares relacionadas con la enfermedad de su padre, la infancia y la pérdida desde una perspectiva autobiográfica adulta.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "cáncer del padre",
+      "duelo anticipado",
+      "memoria familiar",
+      "dignidad ante la muerte"
+    ]
   },
   "isbn-9791388424168": {
     "genero_gpt": "Novela histórica",
@@ -580690,7 +582589,7 @@
     ]
   },
   "isbn-9791388424236": {
-    "genero_gpt": "Desarrollo personal",
+    "genero_gpt": "Religión y espiritualidad",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Desarrollo personal",
@@ -580698,7 +582597,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La obra está clasificada en desarrollo personal y espiritualidad, y la presentación editorial la relaciona con la autoayuda y la familia."
+    "motivo": "El libro aborda las pérdidas personales mediante meditaciones, mensajes canalizados y un método de orientación espiritual.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reconfortante",
+      "emotivo"
+    ],
+    "temas": [
+      "duelo",
+      "meditación guiada",
+      "sanación espiritual",
+      "aceptación de la muerte"
+    ]
   },
   "isbn-9791388424267": {
     "genero_gpt": "Filosofía",
@@ -580724,7 +582634,7 @@
     "temporadas_gpt": []
   },
   "isbn-9791388424373": {
-    "genero_gpt": "Desarrollo personal",
+    "genero_gpt": "Poesía",
     "publico_gpt": "adultos",
     "genero_nuestro": [
       "Biografías y memorias",
@@ -580732,7 +582642,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Aprender a quererse se plantea como autoayuda para adultos, no como relato de una vida."
+    "motivo": "La prosa poética de cincuenta días tras una ruptura lo sitúa en poesía.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "tierno"
+    ],
+    "temas": [
+      "ruptura amorosa",
+      "amor propio",
+      "reconstrucción personal"
+    ]
   },
   "isbn-9791388424427": {
     "genero_gpt": "Narrativa contemporánea",
@@ -582850,7 +584770,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "El título presenta una aventura mediante cuentos ortográficos, una propuesta narrativa vinculada al aprendizaje infantil de la escritura."
+    "motivo": "El título presenta una aventura mediante cuentos ortográficos, una propuesta narrativa vinculada al aprendizaje infantil de la escritura.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "informativo"
+    ],
+    "temas": [
+      "ortografía",
+      "acentuación",
+      "sílabas",
+      "aventuras de letras"
+    ]
   },
   "isbn-9791388445385": {
     "genero_gpt": "Relatos",
@@ -582977,7 +584908,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Aborda la escasez de agua, la competitividad agrícola y la responsabilidad institucional desde la experiencia profesional del autor."
+    "motivo": "Aborda la escasez de agua, la competitividad agrícola y la responsabilidad institucional desde la experiencia profesional del autor.",
+    "temporadas_gpt": [],
+    "tono": [
+      "reflexivo",
+      "informativo"
+    ],
+    "temas": [
+      "escasez de agua",
+      "agricultura andaluza",
+      "política hidráulica",
+      "competitividad agrícola"
+    ]
   },
   "isbn-9791388445583": {
     "genero_gpt": "Poesía",
@@ -585296,12 +587238,11 @@
     "temporadas_gpt": [],
     "tono": [
       "trepidante",
-      "oscuro"
+      "épico"
     ],
     "temas": [
-      "venganza en el clan",
-      "identidad oculta",
-      "regreso de la muerte",
+      "caza de rivales",
+      "secretos familiares",
       "relevo creativo"
     ]
   },
@@ -617949,7 +619890,16 @@
     "publico_nuestro": "sin indicar",
     "coincide": false,
     "motivo": "El título plantea un cambio de forma de vida vinculado a la búsqueda de libertad y la descripción editorial sitúa la obra en el ensayo y los viajes.",
-    "temporadas_gpt": []
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "inspirador"
+    ],
+    "temas": [
+      "ruptura y desapego",
+      "reinicio vital",
+      "hostelería y libertad"
+    ]
   },
   "isbn-9798141740961": {
     "genero_gpt": "Ciencia ficción",
@@ -618098,13 +620048,24 @@
   },
   "isbn-9798167667099": {
     "genero_gpt": "Poesía",
-    "publico_gpt": "juvenil",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
       "Poesía"
     ],
     "publico_nuestro": "juvenil",
-    "coincide": true,
-    "motivo": ""
+    "coincide": false,
+    "motivo": "La obra se define expresamente como poesía narrativa y aborda el duelo amoroso desde el deterioro psicológico de un adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "emotivo"
+    ],
+    "temas": [
+      "pérdida amorosa",
+      "duelo sentimental",
+      "obsesión",
+      "relaciones pasajeras"
+    ]
   },
   "isbn-9798168239264": {
     "genero_gpt": "Infantil",
@@ -618307,7 +620268,18 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "reconfortante"
+    ],
+    "temas": [
+      "adolescencia femenina",
+      "autoestima y límites",
+      "educación sexual",
+      "acoso escolar"
+    ]
   },
   "isbn-9798171264468": {
     "genero_gpt": "Viajes",
@@ -618732,7 +620704,20 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Brian Edlin reconstruye recuerdos personales reales de su relación materna, incluidos episodios de recuperación hospitalaria y duelo familiar."
+    "motivo": "Brian Edlin reconstruye recuerdos personales reales de su relación materna, incluidos episodios de recuperación hospitalaria y duelo familiar.",
+    "temporadas_gpt": [
+      "dia-madre"
+    ],
+    "tono": [
+      "tierno",
+      "emotivo"
+    ],
+    "temas": [
+      "amor materno",
+      "recuerdos de infancia",
+      "pérdidas familiares",
+      "gratitud filial"
+    ]
   },
   "isbn-9798182963473": {
     "genero_gpt": "Manuales y formación",
@@ -619017,16 +621002,25 @@
     "motivo": "es una edición adaptada de Baltasar Gracián sobre prudencia, para lectores adultos."
   },
   "isbn-9798195713263": {
-    "genero_gpt": "Narrativa contemporánea",
+    "genero_gpt": "Misterio y thriller",
     "publico_gpt": "adultos",
     "genero_nuestro": [
-      "Misterio y thriller",
-      "Aventuras"
+      "Narrativa contemporánea"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Las evidencias no recogen categorías de Amazon ni sinopsis argumental, y la obra se cataloga en la lista disponible como narrativa breve de Stefan Zweig.",
-    "temporadas_gpt": []
+    "motivo": "La confrontación ajedrecística se articula como un thriller psicológico sobre el aislamiento y sus consecuencias.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "oscuro"
+    ],
+    "temas": [
+      "aislamiento psicológico",
+      "obsesión ajedrecística",
+      "tortura mental",
+      "resistencia intelectual"
+    ]
   },
   "isbn-9798195956448": {
     "genero_gpt": "Desarrollo personal",
@@ -619037,7 +621031,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "Aborda las dificultades de concentración y memoria desde la perspectiva de la autoayuda, con una orientación hacia el bienestar personal adulto."
+    "motivo": "Aborda las dificultades de concentración y memoria desde la perspectiva de la autoayuda, con una orientación hacia el bienestar personal adulto.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo",
+      "inspirador"
+    ],
+    "temas": [
+      "niebla mental",
+      "problemas de concentración",
+      "hábitos de memoria",
+      "estrés y alimentación"
+    ]
   },
   "isbn-9798198612891": {
     "temporadas_gpt": [
@@ -619095,7 +621100,17 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El sexo como cultura en África es un tema para adultos."
+    "motivo": "La obra presenta la perspectiva del autor angoleño sobre la satisfacción sexual masculina y su relación con la cultura africana.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "sexualidad masculina",
+      "satisfacción sexual",
+      "cultura africana",
+      "relaciones íntimas"
+    ]
   },
   "isbn-9798210334909": {
     "genero_gpt": "Biografías y memorias",
@@ -620982,6 +622997,28 @@
     "coincide": false,
     "motivo": "Es una guía práctica para docentes y familias sobre bullying escolar."
   },
+  "isbn-9798251451894": {
+    "genero_gpt": "Poesía",
+    "publico_gpt": "adultos",
+    "genero_nuestro": [
+      "Desarrollo personal",
+      "Poesía"
+    ],
+    "publico_nuestro": "sin indicar",
+    "coincide": false,
+    "motivo": "Amazon clasifica la obra como poesía motivacional y la descripción se centra en la permanencia emocional de las despedidas.",
+    "temporadas_gpt": [],
+    "tono": [
+      "emotivo",
+      "reflexivo"
+    ],
+    "temas": [
+      "duelo",
+      "despedidas",
+      "memoria afectiva",
+      "ausencia"
+    ]
+  },
   "isbn-9798255119790": {
     "genero_gpt": "Teatro",
     "publico_gpt": "adultos",
@@ -620992,6 +623029,27 @@
     "coincide": false,
     "motivo": "Es un texto dramático de Federico García Lorca cuya edición contempla expresamente el ámbito escolar y universitario.",
     "temporadas_gpt": []
+  },
+  "isbn-9798255307197": {
+    "genero_gpt": "Infantil",
+    "publico_gpt": "infantil",
+    "genero_nuestro": [
+      "Infantil y juvenil"
+    ],
+    "publico_nuestro": "infantil",
+    "coincide": false,
+    "motivo": "El cuento está recomendado de 2 a 6 años y aborda el miedo desde la crianza respetuosa.",
+    "temporadas_gpt": [],
+    "tono": [
+      "tierno",
+      "reconfortante"
+    ],
+    "temas": [
+      "miedo infantil",
+      "acompañamiento emocional",
+      "seguridad afectiva",
+      "señales corporales"
+    ]
   },
   "isbn-9798256026899": {
     "genero_gpt": "Religión y espiritualidad",
@@ -621088,7 +623146,18 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "La editorial lo incluye en economía, psicología, ensayo, sin edad juvenil ni infantil, y trata la psicología del éxito para lectores adultos."
+    "motivo": "Aunque Amazon lo sitúa en gestión empresarial, el contenido se centra en el desarrollo de capacidades y actitudes personales.",
+    "temporadas_gpt": [],
+    "tono": [
+      "inspirador",
+      "informativo"
+    ],
+    "temas": [
+      "mentalidad de éxito",
+      "claridad de objetivos",
+      "hábitos limitantes",
+      "autoconocimiento"
+    ]
   },
   "isbn-9798261976479": {
     "genero_gpt": "Misterio y thriller",
@@ -621098,7 +623167,18 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "inquietante",
+      "oscuro"
+    ],
+    "temas": [
+      "secretos de pueblo",
+      "thriller sobrenatural",
+      "obsesión juvenil",
+      "regreso inquietante"
+    ]
   },
   "isbn-9798266342651": {
     "genero_gpt": "Desarrollo personal",
@@ -621392,8 +623472,16 @@
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título estudia el origen y la pervivencia del Patronato de protección a la mujer, un tema histórico institucional.",
-    "temporadas_gpt": []
+    "motivo": "La investigación sobre una institución entre 1902 y 1985 pesa más que la memoria personal.",
+    "temporadas_gpt": [],
+    "tono": [
+      "oscuro",
+      "emotivo"
+    ],
+    "temas": [
+      "encierro de jóvenes",
+      "memoria histórica"
+    ]
   },
   "isbn-9798306151540": {
     "genero_gpt": "Religión y espiritualidad",
@@ -621404,7 +623492,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "reconfortante",
+      "inspirador"
+    ],
+    "temas": [
+      "fe cristiana",
+      "consuelo",
+      "esperanza"
+    ]
   },
   "isbn-9798309343126": {
     "genero_gpt": "Poesía",
@@ -621545,15 +623643,24 @@
     ]
   },
   "isbn-9798346906094": {
-    "genero_gpt": "Desarrollo personal",
-    "publico_gpt": "juvenil",
+    "genero_gpt": "Familia y crianza",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
       "Desarrollo personal",
       "Psicología"
     ],
     "publico_nuestro": "juvenil",
-    "coincide": true,
-    "motivo": ""
+    "coincide": false,
+    "motivo": "La guía se dirige a padres y maestros, no directamente a los jóvenes.",
+    "temporadas_gpt": [],
+    "tono": [
+      "informativo"
+    ],
+    "temas": [
+      "adicción al móvil",
+      "límites digitales",
+      "programa de 30 días"
+    ]
   },
   "isbn-9798347119837": {
     "genero_gpt": "Infantil",
@@ -621769,7 +623876,18 @@
     ],
     "publico_nuestro": "infantil",
     "coincide": false,
-    "motivo": "La clasificación actual pone Fantasía primero, pero es el cuento ilustrado de Pinocho para público infantil."
+    "motivo": "Es el cuento clásico de Pinocho presentado como lectura infantil ilustrada, aunque Amazon lo sitúa en juvenil.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "reflexivo"
+    ],
+    "temas": [
+      "desobediencia",
+      "aprendizaje de errores",
+      "deseo de ser humano",
+      "relación paterna"
+    ]
   },
   "isbn-9798384509509": {
     "genero_gpt": "Religión y espiritualidad",
@@ -622181,14 +624299,25 @@
     "temporadas_gpt": []
   },
   "isbn-9798722226549": {
-    "genero_gpt": "Divulgación científica",
-    "publico_gpt": "juvenil",
+    "genero_gpt": "Ocio y aficiones",
+    "publico_gpt": "adultos",
     "genero_nuestro": [
-      "Ensayo"
+      "Divulgación científica",
+      "Ocio y aficiones"
     ],
     "publico_nuestro": "sin indicar",
     "coincide": false,
-    "motivo": "El título Matemagia, descubre la magia de las matemáticas indica divulgación de matemáticas, no ensayo general, y su enfoque introductorio encaja con público juvenil."
+    "motivo": "El grueso del volumen es un repertorio práctico de rutinas y recursos descargables para actuar o dar clase.",
+    "temporadas_gpt": [],
+    "tono": [
+      "divertido",
+      "informativo"
+    ],
+    "temas": [
+      "matemagia",
+      "juegos con números",
+      "cartomagia"
+    ]
   },
   "isbn-9798724515283": {
     "genero_gpt": "Desarrollo personal",
@@ -622461,7 +624590,17 @@
     ],
     "publico_nuestro": "juvenil",
     "coincide": true,
-    "motivo": ""
+    "motivo": "",
+    "temporadas_gpt": [],
+    "tono": [
+      "inspirador",
+      "informativo"
+    ],
+    "temas": [
+      "adolescencia y autonomía",
+      "hábitos y metas",
+      "escritura reflexiva"
+    ]
   },
   "isbn-9798874345143": {
     "genero_gpt": "Infantil",
@@ -623810,9 +625949,9 @@
       "trepidante"
     ],
     "temas": [
-      "espionaje humorístico",
-      "misterio infantil",
-      "inicio de serie"
+      "detectives animales",
+      "chef desaparecido",
+      "científicos locos"
     ]
   },
   "isbn-9798890988478": {

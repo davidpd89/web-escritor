@@ -4,34 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El alumnado de colegios y universidades constituye el destinatario expreso de este volumen de Federico García Lorca. Con 76 páginas, la publicación presenta el clásico teatral en una edición concebida para el ámbito educativo.",
+      "texto": "Su aula de secundaria, bachillerato y universidad define a sus lectoras y a sus lectores estudiantes. Bernarda impone a sus hijas su riguroso luto tras la muerte de su segundo marido.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La casa de Bernarda Alba (CLÁSICOS - Clásicos Hispánicos) presenta el mismo texto dramático dentro de una colección de clásicos. Yerma: Federico García Lorca (Con biografía, contexto histórico y guía) permite continuar con el teatro del autor mediante otra obra acompañada de materiales de contextualización y estudio.",
+      "modulo": "encaje_documentado",
+      "texto": "Su encierro, su silencio y su conflicto retratan su represión en la España rural. Su libertad, su deseo, su honra y el papel de su mujer sostienen su simbolismo en sus 76 páginas.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Trilogía rural reúne Bodas de sangre, Yerma y La casa de Bernarda Alba en su edición coleccionista. Esta edición suelta se queda en su casa cerrada, pensada para su análisis literario y su lectura guiada.",
+      "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788469833704",
-        "isbn-9781676235804",
         "isbn-9788421825488",
-        "isbn-9788437622453",
+        "isbn-9788427257467",
         "isbn-9788420671765"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f55242fd15a75b36",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "5d4c9bae7424d288",
+  "origen": "meta-web"
 }

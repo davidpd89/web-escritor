@@ -4,20 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Coloristas que trabajen el color encuentran en Mario A. Sánchez un manual de colorimetría de 178 páginas. El subtítulo habla del universo del color y de convertirse en expert@ colorist@.",
+      "texto": "Su color capilar sin fórmulas copiadas define a sus lectoras y a sus lectores técnicos de peluquería. Mario A. Sánchez busca su criterio técnico para no depender de su marca ni de su intuición.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Su 2ª Edición revisada y ampliada suma sus más de 20 años de investigación y de salón. Su tapa dura y su tapa blanda recogen su colorimetría desde su base, con sus mitos del sector desmontados.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "formatos_disponibles",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Metamorfosis peluqueros empresarios: En quién tienes que convertirte para construir una peluquería rentable comparte autor, Mario A. Sánchez, y sector. La diferencia es gestión de peluquería frente a colorimetría.",
+      "texto": "Metamorfosis peluqueros empresarios pregunta en quién convertirse para su peluquería rentable. La biblia de la colorimetría se queda en su fórmula de color y en su confianza en cada servicio.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788409930814"
@@ -26,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "774347d44ffef257",
+  "encargo": 2,
+  "fuente_hash": "3a45f24395af86f6",
   "origen": "meta-web"
 }

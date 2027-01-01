@@ -4,38 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Faty Salinas titula El dolor de decir adiós un libro de 172 páginas vinculado a la poesía y al romance. Atrae a quien lee textos breves sobre despedidas; quien busque una novela juvenil con trama continua encontrará otro tipo de lectura.",
+      "texto": "De quince a dieciocho años, resulta afín a quienes buscan versos breves sobre rupturas y ausencias en ciento setenta y dos páginas. Faty Salinas concentra el libro en la imposibilidad de cerrar un vínculo. Conviene en lectura solitaria y rápida.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores",
-        "titulo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "172 páginas en tapa blanda permiten guardar El dolor de decir adiós y volver a páginas concretas. Kindle conviene para llevar los textos de Faty Salinas en el móvil y leerlos en ratos cortos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre quince y dieciocho años, su tema central es el desamor y el desgaste emocional sin referencias explícitas ni violencia gráfica. Los formatos en papel, digital y audiolibro facilitan el acceso juvenil. No exige experiencia previa.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Xodó / Xodo, de Faty Salinas, Jairo Guerrero, comparte firma con El dolor de decir adiós. La diferencia es la coautoría con Jairo Guerrero frente a la autoría única de Faty Salinas en este título.",
+      "texto": "Frente a Xodó / Xodo, abandona el tono celebratorio y el juego interactivo para fijarse en el agotamiento de las despedidas. Con Dije Luz comparte la brevedad lírica, pero acota el espectro a la ruptura sentimental.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9786073951067"
+        "isbn-9786073951067",
+        "isbn-9788412001549"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f7aecf843ab34459",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "72f93b9e3978fb1e",
+  "origen": "gemini-web"
 }

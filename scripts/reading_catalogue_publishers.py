@@ -97,7 +97,10 @@ _GROUP_LABEL = re.compile(r'(?:nombre(?: de la empresa)?|raz[oó]n social|empres
 
 
 # Rótulos del bloque «Datos del fabricante» que el lector toma por la empresa (25/12: 5 de 1.195 sellos nuevos).
-_NO_ES_GRUPO = re.compile(r'(?:contacto|informaci[oó]n) de (?:contacto|seguridad)|aviso legal|atenci[oó]n al|datos de la editorial', re.I)
+_NO_ES_GRUPO = re.compile(r'(?:contacto|informaci[oó]n) de (?:contacto|seguridad)|aviso legal|atenci[oó]n al|datos de la editorial'
+                          # 01/01: títulos del aviso legal, no empresas («Pertenece a Datos de contacto GPSR»).
+                          r'|^contact[oe]\b|^(?:datos|documento) de contacto|reglamento sobre|declaraci[oó]n de conformidad'
+                          r'|^seguridad de los productos|^desconocido$|^la empresa$|^infocont$', re.I)
 
 
 # Rótulos pegados a la empresa en «Datos del fabricante» (27/12, medido en data/reading-publishers.json): el contacto
@@ -105,7 +108,7 @@ _NO_ES_GRUPO = re.compile(r'(?:contacto|informaci[oó]n) de (?:contacto|segurida
 # ya lo quita ttl_publisher), «Normativa de seguridad - Ediciones Morata», «Seguridad del producto - Antonio Ramos
 # Alves», «Contacta Con La Editorial Betagarri Liburuak», «GRUPO EDITORIAL LUIS VIVES, Experiencia del cliente.».
 _ROTULO_DELANTE = re.compile(r'^(?:mi\s?editorial\b(?:\s*\(at(?:enci[oó]n)?\.?\s+al\s+(?:usuario|cliente)\))?'
-                             r'|(?:normativa de seguridad|seguridad (?:del|de) producto|contacta con la editorial)\b\s*[-:–]?)\s*', re.I)
+                             r'|(?:GPSR|seguridad a efectos GPSR|normativa de seguridad|seguridad (?:del|de) producto|contacta con la editorial)\b\s*[-:–]?)\s*', re.I)
 _ROTULO_DETRAS = re.compile(r'[,\-–]\s*(?:experiencia|atenci[oó]n|servicio) (?:del|al) cliente\.?$', re.I)
 
 
@@ -114,6 +117,7 @@ def clean_group(text: str) -> str:
     solo oficio («Editorial», «MiEditorial»)."""
     # UTF-8 leído como Windows-1252 («KÃ³kinos», 24/12): así llegaba el grupo a la ficha y al listado de sellos.
     text = re.sub(r'[﻿​-‍⁠]', '', fix_mojibake(text or '')).strip()
+    text = re.sub(r'^(?:þÿ|ÿþ)', '', text)  # marca de orden de bytes de un PDF, leída como letras
     text = _GROUP_LABEL.sub('', text, count=1).strip().rstrip('.').strip() if _GROUP_LABEL.match(text) else text
     text = _ROTULO_DETRAS.sub('', _ROTULO_DELANTE.sub('', text, count=1)).strip()
     return text if _VALID_GROUP.fullmatch(text) and not _NO_ES_GRUPO.search(text) and publisher_key(text) else ''

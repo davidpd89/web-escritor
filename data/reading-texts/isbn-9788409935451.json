@@ -4,29 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Victoria protagoniza Los misterios de Victoria: La casa abandonada, misterio infantil de Ester G. Cuadra con 209 páginas. La casa abandonada del subtítulo sitúa el caso y marca una lectura infantil extensa, no un cuento breve. Quien siga misterios con protagonista nombrada en el título tiene aquí a Victoria como centro.",
+      "texto": "De 11 a 15 años, interesa a lectores que disfrutan de investigaciones juveniles protagonizadas por grupos de amigos. Victoria y su pandilla siguen las pistas de una desaparición ocurrida años atrás, después de observar una luz en una vivienda abandonada. El misterio se desarrolla durante unas vacaciones de verano con actividades y aventuras al aire libre.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de 11 a 15 años sitúa la novela entre las lecturas infantiles y juveniles, con una extensión de 209 páginas. El misterio de una desaparición antigua y la vigilancia de una casa abandonada aportan suspense, mientras la amistad y las actividades veraniegas equilibran la investigación. Está disponible en tapa dura y tapa blanda.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermanas Coscorrón. Agencia de investigación. El misterio de la caca de perro abandonada también pone una investigación infantil en el título, como Los misterios de Victoria. Los cazamisterios 11 - El caso de la fiesta de disfraces (Jóvenes lectores) sitúa su caso en una fiesta de disfraces, no en una casa abandonada.",
+      "texto": "Detectives de barrio 1 - ¿Quién es el loro Culo? comparte el protagonismo de jóvenes investigadores que resuelven misterios mediante pistas y trabajo en equipo. Los misterios de Victoria: La casa abandonada desarrolla una intriga más ligada a una desaparición antigua y a secretos familiares, con un ambiente de vacaciones de verano y suspense.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788483432013",
-        "isbn-9791387949754"
+        "isbn-9791387809508"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "01ff02c1e7e3c536",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "b97a3708ddb1e0fa",
+  "origen": "chatgpt-web"
 }

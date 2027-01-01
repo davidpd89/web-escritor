@@ -1,43 +1,47 @@
 {
   "id": "isbn-9788409930821",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca fantasía breve en castellano firmada por Juan José Berenguer. No encaja con quien quiere saga extensa o ensayo, porque Leira es una obra de 143 páginas incluida por su editorial en fantasía.",
+      "texto": "De 7 a 17 años, para lectoras y lectores de fantasía de mitos y leyendas. Estela entra en un entorno desconocido de colores y sonidos nuevos, guiada hacia un lugar de paz y de felicidad.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo en Tapa blanda, con 143 páginas que caben en mochila y se leen en un par de tardes. Es la edición de Juan José Berenguer para lectura directa, sin versión Kindle ni audiolibro listados.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Su franja de 7 a 17 años es amplia para sus 143 páginas, así que el encaje depende de la madurez lectora. El contenido delicado es emocional: miedos profundos, obstáculos y amor por quienes Estela dejó atrás.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de guías orienta a Estela hacia su destino anhelado, pero el camino exige corazón valiente. Su brújula es el amor por los suyos y la valentía que descubre al enfrentar lo desconocido.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A Buentiempo Mala Cara: 9 (Enseñanza Mágica Obligatoria) de Sergio Sánchez Morán, que es entrega numerada de escuela mágica, Leira se presenta como título único de fantasía. Con A bailar 6: Coppélia y el brujo de María Menéndez-Ponte comparte la raíz de fantasía, pero con danza como eje en lugar de mundo propio.",
+      "texto": "Ellah y la lluvia infinita sigue a un hada que busca su lugar en el mundo mágico. Leira acompaña a Estela, humana en entorno desconocido, hacia una paz que también exige mirar hacia dentro.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788410558595",
-        "isbn-9791399305517"
+        "isbn-9791388436147"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ec5a57eb5ab123ce",
+  "encargo": 2,
+  "fuente_hash": "adb22166418e35ab",
   "origen": "meta-web"
 }

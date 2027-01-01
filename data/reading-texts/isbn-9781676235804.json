@@ -1,43 +1,37 @@
 {
   "id": "isbn-9781676235804",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Federico García Lorca y Literatura Pública firman esta Yerma con biografía, contexto histórico y guía. Independently Published la edita en 99 páginas, formato breve frente a ediciones sin esos apoyos.",
+      "texto": "Quien llega a Yerma por primera vez y necesita apoyo encontrará biografía breve y contexto histórico junto al texto. La guía de lectura y de estudio sobre Federico García Lorca hace esta edición distinta de una simple reimpresión del drama.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Literatura Pública plantea una lectura acompañada de una obra considerada entre las mejores de Lorca. El aparato breve busca facilitar la comprensión sin convertir las 99 páginas en un volumen académico extenso.",
+      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Yerma: Federico García Lorca (Con biografía, contexto histórico y guía) ocupa 99 páginas en tapa blanda de Independently Published. Salió el 17 de diciembre de 2019 en castellano, sin tapa dura, Kindle ni audiolibro.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "edicion",
-        "fecha_publicacion",
-        "idioma",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La zapatera prodigiosa: 1 (Contemporánea), de Federico García Lorca, ofrece otra pieza lorquiana sin los apoyos anunciados aquí. Yerma: Federico García Lorca (Con biografía, contexto histórico y guía) añade biografía, contexto histórico y guía.",
+      "texto": "Bodas de sangre también es un drama lorquiano, pero su edición se prepara expresamente para ESO y Bachillerato. El público, en cambio, se presenta como la pieza más transgresora y vanguardista, centrada en el deseo, frente al acompañamiento escolar y biográfico de Yerma.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467034042"
+        "isbn-9788419237767"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1e95dd31a01f214a",
+  "encargo": 2,
+  "fuente_hash": "1603125cf50a7152",
   "origen": "meta-web"
 }

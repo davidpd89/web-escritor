@@ -4,22 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El terror sobrenatural con investigación policial atraerá a lectores que disfrutan de los misterios con criaturas monstruosas. La extensión de 112 páginas concentra el conflicto alrededor de una matanza en El Sacro y de las explicaciones enfrentadas sobre su origen.",
+      "texto": "Relato largo de 112 páginas para aficionados al terror sobrenatural que prefieren un caso cerrado y directo. Miguel G. Bernal enfrenta al inspector Hugo Méndez con una matanza en El Sacro.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
+        "autores",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Hugo Méndez debe investigar unos crímenes cuya explicación desborda la lógica policial. La intervención de un especialista en fenómenos paranormales desplaza el conflicto hacia la supervivencia y las consecuencias de una ambición humana capaz de desencadenar amenazas desconocidas.",
+      "texto": "Cruza pesquisa policial y amenaza monstruosa en un enclave tranquilo donde la lógica deja de bastar. El conflicto crece cuando un especialista en fenómenos paranormales vincula el crimen con una puerta abierta por la codicia.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Frente a Río maldito, reduce el despliegue forense a un escenario local teñido de criaturas y ocultismo. Con La última dinastía comparte el choque entre crimen y lo sobrenatural, pero cambia el hotel maldito por el pueblo.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788410305465",
+        "isbn-9788401026430"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "ddd6a04516ed9e94",
-  "origen": "chatgpt-web"
+  "origen": "gemini-web"
 }
