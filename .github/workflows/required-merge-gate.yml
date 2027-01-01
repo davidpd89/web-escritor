@@ -78,7 +78,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           # El commit de fusión y su primer padre: el diff de la PR sin descargar la historia (toca_catalogo.py).
           fetch-depth: 2
           sparse-checkout-cone-mode: false
@@ -91,7 +91,7 @@ jobs:
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           # El commit de fusión y su primer padre: el diff de la PR sin descargar la historia (toca_catalogo.py).
           fetch-depth: 2
           sparse-checkout-cone-mode: false
@@ -192,24 +192,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -264,24 +268,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -334,24 +342,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -407,24 +419,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       # A [skip ci] marker in any PR commit ends up in the squash commit and
       # silently prevents Deploy Pages on push to main.
@@ -559,24 +575,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -634,24 +654,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -724,24 +748,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -793,7 +821,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
@@ -804,7 +832,7 @@ jobs:
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
@@ -888,7 +916,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
@@ -899,7 +927,7 @@ jobs:
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*

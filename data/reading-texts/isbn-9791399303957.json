@@ -1,46 +1,40 @@
 {
   "id": "isbn-9791399303957",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aga López firma La memoria de las cosas en 114 páginas, una extensión breve para leer relatos sin entrar en una novela larga. Lula Editorial lo sitúa entre los relatos, así que el interés está en piezas cortas y no en una trama única continuada.",
+      "texto": "Quien prefiere leer ficción a ratos, sin seguir una sola trama, encuentra aquí piezas que se cierran por sí mismas. Son 114 páginas de relatos contemporáneos de Aga López, pensados para avanzar historia a historia.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial",
-        "categorias"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Aga López aparece en tapa blanda y en tapa dura con La memoria de las cosas, sin Kindle ni audiolibro. La edición de Lula Editorial citada suma 114 páginas en castellano, así que la elección queda entre las dos encuadernaciones impresas.",
+      "modulo": "encaje_documentado",
+      "texto": "La lectura avanza por acumulación de historias breves, no por el desenlace de un conflicto único. Cada relato plantea su propio recorrido y permite detenerse entre uno y otro sin perder el hilo de una novela continuada.",
       "evidencias": [
-        "autores",
-        "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El coleccionista de posibilidades: Relatos de memoria, azar y destino comparte con La memoria de las cosas la memoria como palabra central del título y la forma de relatos. Frente a Sr Carlos Buhigas Schubert, aquí la firma es Aga López y el volumen se queda en 114 páginas.",
+      "texto": "Frente a Antología del cuento chileno, que reúne a muchos autores desde la década del 90, aquí la sucesión procede de una sola voz, la de Aga López. Al otro lado también agrupa relatos, pero los firma Can Xue desde la literatura china contemporánea.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788409948093"
+        "isbn-9789563172874",
+        "isbn-9788419550132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be8c5f6f55fe69d6",
+  "encargo": 2,
+  "fuente_hash": "3a029f8f0f9f585c",
   "origen": "meta-web"
 }

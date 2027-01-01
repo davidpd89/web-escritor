@@ -56,7 +56,7 @@ jobs:
       - name: Checkout del commit de la mejora
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*

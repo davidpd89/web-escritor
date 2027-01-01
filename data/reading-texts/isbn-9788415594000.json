@@ -4,44 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los amigos imaginarios son el punto de partida de esta novela juvenil recomendada desde los 12 años. Memorias de un amigo imaginario puede interesar a lectores que disfrutan de la fantasía integrada en historias de ficción literaria. Sus 432 páginas requieren cierta continuidad lectora.",
+      "texto": "Juvenil desde los 12 años para quienes buscan ficción literaria con traducción de Victoria Alonso Blanco. Publicada por Nube de Tinta en 2012, la obra de Matthew Dicks reúne 432 páginas en tapa blanda y Kindle.",
       "evidencias": [
-        "titulo",
         "edad_recomendada",
-        "genero_amazon",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Los lectores de 12 años en adelante son el público recomendado para Memorias de un amigo imaginario. La combinación de fantasía y misterio puede generar cierta inquietud, especialmente entre quienes son sensibles a las situaciones de suspense. Su clasificación juvenil también incluye ficción literaria y elementos románticos.",
-      "evidencias": [
-        "titulo",
-        "edad_recomendada",
+        "traduccion",
+        "editorial",
+        "fecha_publicacion",
+        "autores",
+        "numero_paginas",
+        "formatos_disponibles",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años encuadra esta novela de 432 páginas de Matthew Dicks, con un público juvenil cercano a relatos de misterio, romance y fantasía. La edición de Nube de Tinta ofrece portadas variables según la tirada, en la línea de lecturas juveniles de tono variado.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "autores",
+        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Un amigo imaginario da nombre a esta novela de Matthew Dicks, cuya propuesta combina ficción juvenil, fantasía y misterio. Su planteamiento se diferencia del juego peligroso de Nerve y del romance vampírico de Crepúsculo. La traducción de Victoria Alonso Blanco permite leerla en castellano.",
+      "texto": "Memorias de un amigo imaginario llega con la etiqueta de ficción literaria juvenil de Matthew Dicks. La nota editorial adjunta solo advierte de variaciones de portada al comprar, sin anticipar el conflicto ni el desarrollo de la historia.",
       "evidencias": [
         "titulo",
-        "autores",
         "genero_amazon",
-        "afines_catalogo",
-        "traduccion"
+        "autores",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nerve comparte con Memorias de un amigo imaginario el público juvenil y la presencia de misterio, pero desarrolla su conflicto alrededor de un juego peligroso. Crepúsculo también introduce elementos fantásticos, aunque centra su historia en el romance entre Bella y Edward y la presencia de vampiros. Las tres lecturas combinan situaciones imaginativas con conflictos juveniles.",
+      "texto": "Crepúsculo comparte el espacio juvenil de Nube de Tinta con el giro hacia el romance vampírico de Stephenie Meyer. El chico de las mil almas, de María Herrejón, acerca el cruce con el misterio que no aparece documentado en la nota de Memorias de un amigo imaginario.",
       "evidencias": [
-        "titulo",
-        "genero_amazon",
-        "afines_catalogo"
+        "afines_catalogo",
+        "editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410489356"
+        "isbn-9788410489356",
+        "isbn-9788420433929"
       ]
     }
   ],
@@ -49,5 +55,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "440c93d7dab2b446",
-  "origen": "copilot-web"
+  "origen": "gemini-web"
 }

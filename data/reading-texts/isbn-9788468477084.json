@@ -1,51 +1,41 @@
 {
   "id": "isbn-9788468477084",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, encaja con lectores de enigmas cerrados y personajes excéntricos reunidos bajo un mismo techo. Gosho Aoyama sitúa este tomo de Detective Conan en 368 páginas en tapa blanda.",
+      "texto": "A partir de 9 años, interesa a los lectores de Detective Conan que siguen sus casos en mansiones llenas de sospechosos. Gosho Aoyama lleva a Kogoro Mouri, Ran y Conan a pasar la noche en casa del Sr. Dosan Nagato.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
         "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad recomendada parte de los 9 años, aunque sus 368 páginas piden seguir bien a los personajes variopintos de la mansión. El encargo inicial es encontrar a Kotomi Akagi, el primer amor del Presidente del Grupo Nagato.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 9 años, el suspense se apoya en coartadas y secretos familiares sin violencia gráfica desmedida. La traducción de Daruma Serveis Lingüistics S.L. mantiene el tono ágil.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La visita de Kogoro Mouri, Ran y Conan a la residencia de Dosan Nagato gira en torno a un antiguo amor y un elenco variopinto. Planeta Cómic ofrece un episodio autoconclusivo dentro de la serie.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Detective Conan nº 08 comparte el escenario de finca y sospechosos, pero aquí el encargo parte de una búsqueda sentimental y no de un testamento. Detective Conan nº 01 abre el misterio fundacional de la serie.",
+      "texto": "Detective Conan nº 07 enfrenta a Conan con Heiji Hattori tras el asesinato del experto holmesiano Hiroyuki Kanaya. Detective Conan nº 22 parte del asesinato del señor Dejima y de unas cintas de Akemi; aquí el misterio arranca con un primer amor perdido.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468477060",
-        "isbn-9788468475684"
+        "isbn-9788491531142",
+        "isbn-9788468477053"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1cf6fca0034cabd9",
-  "origen": "gemini-web"
+  "fuente_hash": "76b7361053ab963c",
+  "origen": "meta-web"
 }
