@@ -940,5 +940,34 @@ class PatronTextos(unittest.TestCase):
         self.assertEqual(len(re.findall(pulso.PATRONES['textos'], log, re.M)), 2)
 
 
+class PlazosDeWorkflowsProgramados(unittest.TestCase):
+    """GitHub descarta ejecuciones de cron con la cola llena: el smoke de producción (cada 6 h) corrió solo
+    2 veces al día del 28 al 31/12 (huecos de 13,5 y 16 h) y un plazo de 13 h avisaba sin nada que hacer."""
+
+    def test_el_plazo_aguanta_dos_ejecuciones_perdidas_del_cron_por_horas(self):
+        conf = json.loads((ROOT / 'config/pulso.json').read_text(encoding='utf-8'))
+        entradas = []
+
+        def recorrer(o):
+            if isinstance(o, dict):
+                if 'workflow' in o and 'max_horas' in o:
+                    entradas.append(o)
+                for v in o.values():
+                    recorrer(v)
+            elif isinstance(o, list):
+                for v in o:
+                    recorrer(v)
+
+        recorrer(conf)
+        revisadas = 0
+        for e in entradas:
+            wf = ROOT / '.github/workflows' / e['workflow']
+            crones = re.findall(r"cron:\s*['\"][^'\"]*?\*/(\d+) \* \* \*['\"]", wf.read_text(encoding='utf-8')) if wf.exists() else []
+            for cada in crones:
+                revisadas += 1
+                self.assertGreater(e['max_horas'], 3 * int(cada), f"{e['nombre']}: plazo corto para un cron cada {cada} h")
+        self.assertGreater(revisadas, 0)
+
+
 if __name__ == '__main__':
     unittest.main()
