@@ -452,10 +452,37 @@ def sagas(libros, autores, textos):
     return [[ediciones for _, ediciones in entregas] for _, entregas in con_nombre(libros, autores, textos)]
 
 
+def _une_coautores(grupos, nombres, numero_de, clave_obra):
+    """La serie de dos autores, entera aunque unos tomos firmen primero con el guionista y otros con el dibujante: «Blue
+    Lock» salía dos veces en la ficha de sus dos autores, con 14 y 13 tomos. Se unen dos grupos de la misma serie si
+    todos los libros de uno llevan al primer autor del otro y ningún número es de dos obras distintas: esas son dos
+    ediciones con su propia numeración («Murena», 4)."""
+    por_serie = {}
+    for clave in grupos:
+        por_serie.setdefault(clave[1], []).append(clave)
+    firman = lambda clave, autor: all(autor in x['autores'] for e in grupos[clave].values() for x in e)
+    obras = lambda clave, numero: {clave_obra(x['titulo']) for x in grupos[clave][numero]}
+    for serie, claves in por_serie.items():
+        claves.sort(key=lambda c: (-len(grupos[c]), c))  # la que más tomos tiene recibe a las demás
+        for i, destino in enumerate(claves):
+            for otra in claves[i + 1:]:
+                if destino not in grupos or otra not in grupos or not (firman(otra, destino[0]) or firman(destino, otra[0])):
+                    continue
+                if any(obras(destino, n) != obras(otra, n) for n in grupos[destino].keys() & grupos[otra].keys()):
+                    continue
+                for numero, ediciones in grupos.pop(otra).items():
+                    grupos[destino].setdefault(numero, []).extend(ediciones)
+                for nombre, peso in nombres.pop(otra, {}).items():
+                    votos = nombres.setdefault(destino, {})
+                    votos[nombre] = votos.get(nombre, 0) + peso
+                for numero, dado in numero_de.get(otra, {}).items():
+                    numero_de.setdefault(destino, {}).setdefault(numero, dado)
+
+
 def con_nombre(libros, autores, textos, b=None):
     """[(nombre de la saga, [(número o None, ediciones)])]: listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
 
-    Una saga es del mismo primer autor y tiene al menos dos entregas distintas. El primer libro, que casi nunca lleva
+    Una saga es del mismo primer autor (o de los mismos dos, los firme quien los firme primero) y tiene al menos dos entregas distintas. El primer libro, que casi nunca lleva
     número («La asistenta»), entra como el 1 si se titula como la serie. Un mismo número es una sola entrega: sus
     ediciones («Rey de la gula (Pecados 6)» y «Pecados 6. Rey de la gula. Edición especial») comparten vecinos, en vez
     de que «Siguiente» lleve de una edición a la otra. Los estuches y packs no son entregas.
@@ -506,6 +533,7 @@ def con_nombre(libros, autores, textos, b=None):
                     votos[nombre] = votos.get(nombre, 0) + peso
         else:
             sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append(libro)
+    _une_coautores(grupos, nombres, numero_de, b.edition_key)
     salida = []
     for clave, entregas in sorted(grupos.items()):
         primera = min(entregas)  # (n, 0) numerada; (0, k) k-ésima del texto antes de cualquier número
