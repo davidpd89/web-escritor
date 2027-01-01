@@ -1092,7 +1092,7 @@ def _en_minusculas(name: str) -> bool:
 # Siglas que pueden ir dentro de una firma («Lee A. Grant MB ChB FRCR», «Comisión Permanente HOAC»): no son apellidos.
 _SIGLAS_EN_FIRMA = frozenset({'PHD', 'MBBS', 'FRCR', 'MRCS', 'FACS', 'FAAAS', 'FAAA', 'ACVM', 'DSC', 'FRCP', 'FRCS',
                               'MBCHB', 'MSC', 'HOAC', 'CEOE', 'AECA', 'SAGO', 'CERMI', 'AAVV', 'VVAA', 'UNED', 'CSIC',
-                              'UNESCO', 'ONCE', 'OTAN', 'UNICEF', 'AEPD', 'IESE', 'ESADE'})
+                              'UNESCO', 'ONCE', 'OTAN', 'UNICEF', 'AEPD', 'IESE', 'ESADE', 'CAAM'})
 _VOCALES = frozenset('AEIOUÁÉÍÓÚÜÀÈÌÒÙÏ')
 _ROMANO = re.compile(r'[IVXLCDM]+')
 # Entidades que `may_have_card` deja pasar y que llevan siglas («SEPG - Sociedad Española de Psicogeriatría»).
@@ -1151,6 +1151,64 @@ def display_author_page(value: str) -> str:
     de autor (`author_index`, contrato «una persona por autor»): meter ahí esta regla obligaba a reescribir libros y
     retirar fichas. El constructor pasa libros y fichas por esta misma función, así siguen unidos por el nombre."""
     return _orden_religiosa(_apellidos_gritados(display_author(value)))
+
+
+def credit_key(name: str) -> str:
+    """Nombre sin tildes, mayúsculas ni signos, para reconocer a la misma persona."""
+    plain = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode().lower()
+    return ' '.join(re.findall(r'[a-z0-9]+', plain))
+
+
+def _del_reves(name: str) -> str:
+    """«Pessarrodona Artigas, Marta» → «Marta Pessarrodona Artigas»."""
+    return ' '.join(x.strip() for x in reversed(name.split(',')))
+
+
+def _partir_firma(name: str) -> list[str]:
+    """Una firma de oficio con punto y coma, persona a persona. La ficha de Amazon la trae de tres maneras (01/01/2027,
+    48 firmas): «YOLANDA; FONTAL RUEDA» es una sola persona; «Ana Ruiz;Luis Gil» son dos; y en «HORACIO; PESSARRODONA
+    ARTIGAS, MARTA;VAZQUEZ RIAL» el primer nombre y el último apellido son de la misma, con «Apellido, Nombre» en medio."""
+    partes = [x.strip(' ,') for x in name.split(';') if x.strip(' ,.')]
+    if any(x.count(',') > 1 for x in partes):
+        return [name]
+    sueltas = [i for i, x in enumerate(partes) if ',' not in x]
+    if len(sueltas) == len(partes):
+        una = len(partes) == 2 and (name.isupper() or ' ' not in partes[0])
+        return [' '.join(partes)] if una else partes
+    vueltas = [_del_reves(x) for x in partes if ',' in x]
+    if sueltas == [0, len(partes) - 1]:
+        return [*vueltas, f'{partes[0]} {partes[-1]}']
+    # El último apellido sin nombre es un recorte de la fuente («…;Orensztajn,»): no se sabe de quién es.
+    if sueltas == [len(partes) - 1] and len(vueltas) > 1:
+        return vueltas
+    return [name] if sueltas else vueltas
+
+
+def display_credits(names, conocidas=None) -> list[str]:
+    """Quien traduce, ilustra o narra, tal como se pinta: «SARAH JENNINGS» → «Sarah Jennings», «YOLANDA; FONTAL RUEDA» →
+    «Yolanda Fontal Rueda», «Ulla Ulla Ljungström» → «Ulla Ljungström». `conocidas` ({credit_key: grafía bien escrita})
+    devuelve las tildes que las mayúsculas pierden. Sin repetidos e idempotente."""
+    conocidas, salida = conocidas or {}, []
+    for original in names:
+        raw = ' '.join(original.split())
+        cortada = raw.startswith(',')  # «, MERLO, AURORA», «, S»: resto de una lista cortada
+        raw = raw.strip(' ,')
+        if cortada and raw.count(',') == 1:
+            raw = _del_reves(raw)
+        if not raw or (cortada and len(raw) <= 3):
+            continue
+        for name in _partir_firma(raw) if ';' in raw else [raw]:
+            words = name.split()
+            sin_repetir = ' '.join(words[1:])
+            # Solo el nombre de pila («López López» es un apellido) y solo si esa persona ya consta sin repetir.
+            if len(words) >= 3 and len(words[0]) > 2 and credit_key(words[0]) == credit_key(words[1]) and credit_key(sin_repetir) in conocidas:
+                name = sin_repetir
+            shown = display_author_page(name)
+            if shown != original:
+                shown = conocidas.get(credit_key(shown), shown)
+            if shown not in salida:
+                salida.append(shown)
+    return salida
 
 
 # Un mismo sello escrito de varias formas (medido el 24/12 sobre el catálogo publicado): cada grafía, normalizada con
