@@ -15,12 +15,9 @@
 #contenido.solapa .pk-tabla tbody th{color:var(--azul)}
 #contenido.solapa .pk-destacado{margin:var(--space-5) 0;padding:var(--space-5);background:var(--cielo)}
 #contenido.solapa .pk-destacado>:last-child{margin-bottom:0}
-#contenido.solapa .pk-videos{list-style:none;padding:0;display:grid;gap:var(--space-3)}
-#contenido.solapa .pk-videos details{border:1px solid color-mix(in srgb,var(--color-accent) 30%,transparent);padding:var(--space-3) var(--space-4)}
-#contenido.solapa .pk-videos summary,#contenido.solapa .pk-faq summary{cursor:pointer;min-height:2.75rem;display:flex;align-items:center;font-family:var(--font-ui);font-weight:700;font-size:1rem;color:var(--azul)}
+#contenido.solapa .pk-final{margin-top:var(--space-6)}
+#contenido.solapa .pk-videos{margin-bottom:var(--space-5)}
 #contenido.solapa .pk-videos iframe{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;margin-top:var(--space-3)}
-#contenido.solapa .pk-faq details{border-bottom:1px solid var(--petroleo);padding:var(--space-2) 0}
-#contenido.solapa .pk-faq details p{margin:var(--space-2) 0 var(--space-3)}
 #contenido.solapa .solapa-lado__sigue a{font-size:1.15rem;gap:var(--space-3)}
 #contenido.solapa section[id]{scroll-margin-top:8rem}
 @media (max-width:62rem){

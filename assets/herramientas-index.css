@@ -218,3 +218,8 @@ html.v1[data-editorial-context="herramientas"][data-herramientas-page]:is(html) 
   html.v1[data-editorial-context="herramientas"][data-herramientas-page]:is(html) .v1-masthead h1{font-size:clamp(2.55rem,12vw,3.4rem)}
   html.v1[data-editorial-context="herramientas"][data-herramientas-page]:is(html) .tool-filters{grid-template-columns:minmax(0,1fr)}
 }
+.tools-featured{display:flex;gap:clamp(1rem,3vw,2rem);align-items:center;margin:1.5rem 0 2rem;padding:clamp(1rem,3vw,2rem);background:#eef4fc;border-left:4px solid #1c4f97}
+.tools-featured img{width:clamp(6rem,18vw,11rem);height:auto;flex:none;box-shadow:0 10px 30px -14px rgba(23,20,18,.45)}
+.tools-featured h2{margin:.25rem 0 .5rem;color:#1c4f97}
+.tools-featured__boton{display:inline-flex;align-items:center;min-height:2.75rem;padding:0 1.25rem;border-radius:999px;background:#1c4f97;color:#fff!important;font-weight:700;text-decoration:none}
+@media (max-width:30rem){.tools-featured{flex-direction:column;align-items:flex-start}}

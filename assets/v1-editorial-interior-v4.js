@@ -97,6 +97,7 @@
         ['/herramientas/dialogo/', 'Diálogo'],
         ['/herramientas/repeticiones/', 'Repeticiones'],
         ['/herramientas/metadatos-libro/', 'Publicar y promocionar'],
+        ['/herramientas/piktochart/', 'Piktochart'],
         ['/convocatorias-escritores/', 'Concursos']
       ]
     },

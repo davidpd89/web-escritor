@@ -97,6 +97,22 @@ def directory_card(entry):
         </article>'''
 
 
+def featured_section(entry):
+    """Bloque destacado encima de las categorías (data/tools-hub.json, clave «featured»)."""
+    if not entry:
+        return ''
+    href = validate_internal_href(entry['href'])
+    return f'''    <section class="tools-featured" id="destacada" aria-labelledby="destacada-titulo">
+      <img src="{html.escape(entry['image'])}" width="800" height="1131" alt="">
+      <div>
+        <p class="eyebrow">{html.escape(entry['eyebrow'])}</p>
+        <h2 id="destacada-titulo">{html.escape(entry['name'])}</h2>
+        <p>{html.escape(entry['summary'])}</p>
+        <a class="tools-featured__boton" href="{html.escape(href)}">{html.escape(entry['action'])}</a>
+      </div>
+    </section>'''
+
+
 def noscript_item(i, tool):
     return f'''<li><span>{i:02d}</span><div><strong><a href="{html.escape(tool['href'])}">{html.escape(tool['name'])}</a></strong></div></li>'''
 
@@ -147,6 +163,7 @@ def render(data, tools, directories):
     # pie -- ver scripts/site_shell.py.
     # data-herramientas-page: marca fija que usa herramientas-index.css en lugar
     # de html:has(main[data-family="tools-hub"]) (21 ms por escritura del DOM).
+    destacada = featured_section(data.get('featured'))
     return f'''<!DOCTYPE html>
 <html lang="es" class="v1" data-herramientas-page>
 <head>
@@ -201,7 +218,7 @@ def render(data, tools, directories):
   <link rel="stylesheet" href="/assets/v1-shell.css?v=23" />
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-families.css?v=2" />
-  <link rel="stylesheet" href="/assets/herramientas-index.css?v=1" />
+  <link rel="stylesheet" href="/assets/herramientas-index.css?v=2" />
 
   <script type="application/ld+json">{{"@context":"https://schema.org","@type":"CollectionPage","name":"Herramientas gratuitas para escritores","url":"https://davidportodiaz.com/herramientas/","inLanguage":"es","breadcrumb":{{"@type":"BreadcrumbList","itemListElement":[{{"@type":"ListItem","position":1,"name":"Inicio","item":"https://davidportodiaz.com/"}},{{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://davidportodiaz.com/herramientas/"}}]}},"mainEntity":{{"@type":"ItemList","numberOfItems":{len(tools)},"itemListElement":[{item_list_json}]}}}}</script>
 </head>
@@ -226,6 +243,8 @@ def render(data, tools, directories):
         <p class="v1-masthead__lead">Sin cuenta y sin convertir cada decisión en un «score». Si una herramienta recibe texto privado, la página indica de forma explícita si se procesa solo en tu navegador.</p>
       </div>
     </header>
+
+{destacada}
 
     <section class="tool-finder" aria-labelledby="finder-title">
       <h2 id="finder-title">¿Qué necesitas hacer?</h2>
