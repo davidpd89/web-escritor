@@ -5422,7 +5422,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
              '<div class="bk-firma"><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+'</div>'+saga_link(data,b)
              +(amazon_tags(b, limit=HEAD_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=HEAD_TAGS)))
     charlas=entrevistas.de_libro(b.get('isbn13'))
-    text=synopsis_section(b)+sample_link(b)+''.join(entrevistas.enlace_desde_ficha(e,'Entrevista a '+e['nombre']+' sobre este libro') for e in charlas)
+    text=synopsis_section(b)+sample_link(b)+''.join(entrevistas.enlace_desde_ficha(e,'Entrevista a '+e['nombre']+' sobre este libro')+entrevistas.en_la_ficha_del_libro(e) for e in charlas)
     if b.get('avisos_contenido'):
         text+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     if b.get('autoria_propia'):
@@ -10131,13 +10131,13 @@ def render_photo_credits(authors, template):
     shown = sorted((a for a in authors if a.get('foto') and not foto_de_amazon(a)), key=lambda a: a['nombre'].casefold())
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Autores', AUTHORS_BASE), ('Créditos de las fotos', PHOTO_CREDITS_URL)]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Créditos de las fotos</li>'
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
-            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor proceden de Wikimedia Commons, con licencia libre, o de la página del autor en Amazon. Aquí figuran su autor, su licencia o procedencia y la página de origen.</p>'
+    contenido = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue" data-family="recomendaciones"><nav class="book-breadcrumb" aria-label="Ruta de navegación"><ol>' + crumbs + '</ol></nav>'
+            '<h1>Créditos de las fotos de autores</h1><p>Las fotos de las fichas de autor proceden de Wikimedia Commons, con licencia libre, de la página del autor en Amazon o las ha cedido la propia persona. Aquí figuran su autor, su licencia o procedencia y la página de origen.</p>'
             '<ul class="catalogue-photo-credits">' + ''.join(photo_credit(a) for a in shown) + '</ul>'
             '<div class="catalogue-end"><a class="text-action" href="' + AUTHORS_BASE + '">Ver todos los autores</a></div></main>')
     canonical = SITE + PHOTO_CREDITS_URL
     schema = {'@context': 'https://schema.org', '@graph': [{'@type': 'WebPage', '@id': canonical, 'url': canonical, 'name': 'Créditos de las fotos de autores', 'dateModified': max((a.get('fecha_verificacion') or '' for a in shown), default='') or '2026-10-20'}, _breadcrumb_schema(trail)]}
-    return render_detail_page(template, main, canonical, 'Créditos de las fotos de autores | David Porto Díaz',
+    return render_detail_page(template, contenido, canonical, 'Créditos de las fotos de autores | David Porto Díaz',
                               'Autor, licencia y origen de cada foto de las fichas de autor de los libros recomendados.', schema)
 
 

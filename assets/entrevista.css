@@ -17,11 +17,13 @@
 #contenido.solapa .solapa-retrato::before{content:"";position:absolute;inset:var(--space-4) calc(var(--space-4)*-1) calc(var(--space-4)*-1) var(--space-4);background:var(--azul);z-index:-1}
 #contenido.solapa .solapa-retrato img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
 #contenido.solapa .solapa-compartir span{display:block;margin-bottom:var(--space-2);font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--petroleo)}
-#contenido.solapa .solapa-compartir>div{display:flex;flex-wrap:wrap;gap:.6rem}
+#contenido.solapa .solapa-compartir>div{display:flex;flex-wrap:wrap;gap:.45rem}
 #contenido.solapa .solapa-compartir a,#contenido.solapa .solapa-compartir button{display:grid;place-items:center;width:2.75rem;height:2.75rem;min-height:0;padding:0;border:1px solid var(--azul);border-radius:50%;background:#fff;color:var(--azul);cursor:pointer}
 #contenido.solapa .solapa-compartir a:hover,#contenido.solapa .solapa-compartir button:hover{background:var(--azul);color:#fff}
+#contenido.solapa .solapa-cabecera .solapa-compartir>div{max-width:19.5rem}
 #contenido.solapa .solapa-compartir svg{fill:currentColor}
-#contenido.solapa .solapa-compartir button svg{fill:none}
+#contenido.solapa .solapa-compartir button svg,#contenido.solapa .solapa-compartir a[aria-label^="Compartir en Correo"] svg{fill:none}
+@media (min-width:48rem){#contenido.solapa .solapa-estante:has(>li:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr))}}
 #contenido.solapa .solapa-columnas{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:var(--space-7);margin-top:var(--space-8);align-items:start}
 #contenido.solapa article{min-width:0;font-family:var(--font-reading);font-size:var(--text-lg);line-height:1.7}
 #contenido.solapa article p{margin:0 0 var(--space-4)}
