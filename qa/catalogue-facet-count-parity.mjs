@@ -1,7 +1,7 @@
 /* global catalogueRules -- const del bloque <reglas-catalogo> de assets/reading-catalogue.js, visible en page.evaluate */
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
-import {fillSearch} from './lib/catalogue-panel.mjs';
+import {fillSearch,hashDeOpcion} from './lib/catalogue-panel.mjs';
 import {enteroEs} from './lib/numero-es.mjs';
 import {despertarCatalogo} from './lib/catalogo-listo.mjs';
 
@@ -24,7 +24,7 @@ try {
     .map(b=>({facet:b.dataset.facet,value:b.value,count:Number(b.closest('label').dataset.count)})));
   assert.ok(options.length>=20,`${route}: solo ${options.length} opciones de filtro con libros`);
   for (const option of options) {
-    await page.goto(BASE+route+'#'+option.facet+'='+encodeURIComponent(option.value),{waitUntil:'networkidle'});
+    await page.goto(BASE+route+'#'+hashDeOpcion(option),{waitUntil:'networkidle'});
     // Cambiar solo el hash es navegación en el mismo documento: el hashchange (restore) llega después de goto.
     // Se espera a que el catálogo esté listo y la casilla aplicada; si nunca se marca, el assert de abajo falla igual.
     await page.waitForFunction(({facet,value})=>{const root=document.querySelector('[data-reading-catalogue]');return root?.dataset.catalogueReady&&!root.dataset.facetsPending&&document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`)?.checked;},option,{timeout:5000,polling:100}).catch(()=>{});

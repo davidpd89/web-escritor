@@ -22,7 +22,9 @@ export async function assertRadarLiveClock(browser, origin) {
           // La primera ficha puede ser una caducada (radar sin convocatorias vigentes): se convierte en abierta.
           .replace(/ radar-card--(expired|watch)/, '')
           .replace(/ data-radar-kind="[^"]*"/, '')
-          .replace(/data-cierre="[^"]*"/, `data-cierre="${day}"`)),
+          .replace(/data-cierre="[^"]*"/, `data-cierre="${day}"`))
+          // Ni «Sin confirmar» (Convoca): esas fichas conservan su etiqueta aunque cierren hoy (01/01).
+          .replace(/ data-abierto="[^"]*"/g, ''),
       }));
       await page.goto(`${origin}/convocatorias-escritores/`);
       await page.waitForFunction(() => { const s = document.querySelector('[data-radar-search]'); return s && !s.disabled; });
