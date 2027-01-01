@@ -98,6 +98,16 @@ def run() -> None:
         result = run_checker(tmp)
         check(result.returncode == 0, "ficha con portada existente pasa", result.stdout)
 
+        # El enlace interno a la ficha lleva el nombre del libro: «Ver la ficha» a secas es genérico (#3610).
+        plain = '<li class="rec-item" data-isbn="1111111111"><a class="text-action" href="/recomendaciones/libros/x/">Ver la ficha{}</a></li>'
+        make_repo(tmp, plain.format(""), evidence_with(BASE_WORK))
+        result = run_checker(tmp)
+        check("solo como «Ver la ficha»" in result.stdout, "ficha enlazada solo como «Ver la ficha» falla", result.stdout)
+
+        make_repo(tmp, plain.format('<span class="sr-only"> de Libro</span>'), evidence_with(BASE_WORK))
+        result = run_checker(tmp)
+        check(result.returncode == 0, "«Ver la ficha» con el titulo en sr-only pasa", result.stdout)
+
         # La autoria no acredita lectura.
         own = dict(BASE_WORK, author="David Porto Díaz", relationship="obra-propia")
         make_repo(tmp, '<li class="rec-item rec-item--self" data-isbn="1111111111">Obra propia · ISBN 1111111111</li>', evidence_with(own))
