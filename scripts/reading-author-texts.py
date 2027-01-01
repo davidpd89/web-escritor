@@ -206,7 +206,7 @@ def payload(a, data, books, authors):
         rows.append({k2: v for k2, v in (('titulo', title), ('editorial', b.get('editorial')),
                                           ('edicion', (b.get('fecha_publicacion') or '')[:4] or None)) if v}
                     | dict(zip(('saga', 'numero_en_la_saga'), de_saga(b['titulo']) or ())))
-    similar = catalogue.similar_authors(a, data, books, authors, limit=CANDIDATES)
+    similar = catalogue.similar_authors(a, data, catalogue.published_books(data), authors, limit=CANDIDATES)  # solo autores con página
     p = {'slug': a['slug'], 'nombre': a['nombre'], 'libros_en_la_web': rows[:MAX_BOOKS_IN_PROMPT],
          'candidatos_parecidos': [o['nombre'] for o in similar]}
     for k in ('nacimiento', 'fallecimiento', 'wikidata'):
@@ -838,12 +838,16 @@ def copy_valid(tree, out=OUT):
         return 0
     data, books, authors = context(tree)
     by_slug = {a['slug']: a for a in authors if eligible(a, books)}
+    con_ficha = {a['nombre'] for a in by_slug.values()}
     target = tree / PUBLISHED
     copied = 0
     for path in textos_ya_publicados.por_revisar(out, target, out.parent / 'ya-publicados.json'):
         a = by_slug.get(path.stem)
         record = read_json(path)
-        text = publishable(payload(a, data, books, authors), record) if a else None
+        # Los parecidos se eligieron entre los candidatos del día del encargo (validate lo comprobó al guardar): aquí basta
+        # con que sigan teniendo ficha. Exigir los candidatos de hoy los borraba cada vez que cambiaba la lista.
+        text = publishable(payload(a, data, books, authors)
+                           | {'candidatos_parecidos': [x['nombre'] for x in record.get('parecidos') or [] if x.get('nombre') in con_ficha]}, record) if a and record else None
         if text:
             target.mkdir(parents=True, exist_ok=True)
             write_json(target / path.name, {**text, 'fecha_revision': record['fecha_revision'], 'origen': record.get('origen')})
