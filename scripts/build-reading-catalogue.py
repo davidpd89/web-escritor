@@ -10727,6 +10727,8 @@ def preparar_estado(root, data, books):
     """Textos, obras, categorías y sagas que usan las plantillas. Una sola función para el builder y sus pruebas: a mano,
     la prueba del catálogo se quedó sin las sagas (#3141) y dejó en rojo los contratos de main."""
     global OFFERS_SWEEP  # skipcq: PYL-W0603 - el barrido se fecha con las ofertas que quedan
+    # El rótulo «Autopublicado» va aquí, solo al pintar: validate() lo usan también los que guardan el catálogo.
+    reading_autopublicado.rotular(books)
     sin_audiolibros_de_otra_lengua(data['libros'])
     OFFERS_SWEEP = offers_sweep(books)
     load_texts(root, data)
@@ -10802,8 +10804,7 @@ class Salidas(MutableMapping):
 def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
     """Every file this builder owns, as {relative path: text}; the publisher allowlist must admit them all."""
     fases = _Fases('render_outputs')
-    # validate() lo usan también los que guardan el catálogo: el rótulo «Autopublicado» se pone aquí, solo al pintar.
-    books = reading_autopublicado.rotular(validate(data, root))  # fija OFFERS_SWEEP y ROUTE_AGES
+    books = validate(data, root)  # fija OFFERS_SWEEP y ROUTE_AGES
     fases.marca('validar')
     preparar_estado(root, data, books)
     authors = author_records(root)

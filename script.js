@@ -651,6 +651,15 @@ function _readerReviewOutboundCategory(href, platform, book) {
   return expected[2];
 }
 
+// Nombre propio de un enlace marcado con data-gc (pruebas de Audible, Prime y
+// Kindle, música, vídeo, Viator, Telegram, vistas...). Manda sobre la categoría
+// general. Los que venden el propio libro siguen en la serie comprar-amazon.
+function _markedLinkEvent(link) {
+  const name = link.dataset.gc || "";
+  if (!/^[a-z0-9-]{1,64}$/.test(name)) return null;
+  return /-compra-vista$|^(?:audiolibro-castellano|traduccion)-ficha$/.test(name) ? null : name;
+}
+
 // Enlaces de compra, no navegación general por Amazon (p. ej. Author Follow).
 // Función pura para poder verificar destinos/categorías sin tráfico a Amazon.
 // Conserva amzn.to del CTA global; no sigue redirecciones ni identifica compras.
@@ -694,13 +703,13 @@ document.addEventListener("click", (event) => {
   const reviewPlatform = link.dataset.readerReview;
   const category = reviewPlatform
     ? _readerReviewOutboundCategory(link.href, reviewPlatform, link.dataset.book)
-    : _amazonOutboundCategory(
+    : _markedLinkEvent(link) || _amazonOutboundCategory(
         link.href,
         window.location.pathname,
         Boolean(link.closest(".header-buy")),
         _catalogueClickPosition(link) || false
       );
-  if (category) _gcEvent(category, "Clic saliente de lector (no implica compra ni reseña)");
+  if (category) _gcEvent(category, "Clic de lector (no implica compra, alta ni reseña)");
   // «Ver ficha» de tarjetas y listas: se compara con los clics a Amazon de esa misma tarjeta.
   if (link.matches("a.catalogue-card__ficha")) _gcEvent("ver-ficha-tarjeta", "Clic interno: Ver ficha en una tarjeta");
   else if (link.matches("a.catalogue-list-ficha")) _gcEvent("ver-ficha-lista", "Clic interno: Ver ficha en una lista");

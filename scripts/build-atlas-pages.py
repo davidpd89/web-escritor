@@ -261,7 +261,7 @@ def jsonld(canonical: str, name: str, description: str, modified: str, crumbs: l
 
 
 CSP_COLECCIONES = re.compile(r'<meta http-equiv="Content-Security-Policy" content="[^"]*">')
-MEDICION = '<script defer src="/script.js?v=202610-launch-37"></script>'
+MEDICION = '<script defer src="/script.js?v=202610-launch-38"></script>'
 
 
 # La letra es `font-display: optional`: si no llega con la página, la primera visita se queda en Arial (28/12). El catálogo
