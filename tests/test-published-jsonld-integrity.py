@@ -1,5 +1,6 @@
 import json
 import os
+import unicodedata
 import unittest
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -42,7 +43,9 @@ def nodes(value):
             yield from nodes(value['@graph'])
 
 def _clave(nombre):
-    return ' '.join(str(nombre or '').casefold().split())
+    """Sin mayúsculas ni tildes: Amazon firma «DANIEL CASADO RODRIGUEZ» y la ficha escribe «Daniel Casado Rodríguez»."""
+    letras = unicodedata.normalize('NFKD', str(nombre or '').casefold())
+    return ' '.join(''.join(c for c in letras if not unicodedata.combining(c)).split())
 
 
 def personas_incumplen(node, libro):
@@ -102,6 +105,9 @@ class PersonasConFuente(unittest.TestCase):
         node = self.book(translator=[{'@type': 'Person', 'name': 'Tra Duce'}])
         self.assertEqual(personas_incumplen(node, self.libro(traductores=['Tra Duce'])), ['translator sin fuente guardada: Tra Duce'])
         self.assertEqual(personas_incumplen(node, None), ['translator sin fuente guardada: Tra Duce'])
+        # 01/01/2027 (run 53101384760): la ficha pone las tildes que la firma de Amazon no lleva.
+        con_tilde = {'@type': 'Book', 'translator': {'@type': 'Person', 'name': 'Daniel Casado Rodríguez'}}
+        self.assertEqual(personas_incumplen(con_tilde, self.libro(traductores=['DANIEL CASADO RODRIGUEZ'], traductores_fuente=self.FUENTE)), [])
 
     def test_vacio_o_autor_falla(self):
         libro = self.libro(ilustradores=['Autora Uno'], ilustradores_fuente=self.FUENTE)
