@@ -29,6 +29,8 @@ CASOS = [
     {'estado': 'publicado', 'autopublicado': True, 'portada_sustituida': True},
     {'estado': 'publicado', 'autopublicado': False},
     {'estado': 'publicado', 'autopublicado': True, 'isbn13': '9788400000004'},
+    *({'estado': 'publicado', 'autopublicado': True, 'isbn13': i}
+      for i in sorted(portada_provisional.AUTOPUBLICADOS_CON_PAGINA)),
     {'estado': 'publicado', 'titulo': 'Untitledja4687'},
     {'estado': 'publicado', 'titulo': ' Untitled Sl6101 '},
     {'estado': 'publicado', 'titulo': 'Untitled'},

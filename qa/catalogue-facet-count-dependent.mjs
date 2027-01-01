@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {chromium} from 'playwright';
+import {hashDeOpcion} from './lib/catalogue-panel.mjs';
 
 // Facetas dependientes: en cada estado base (ofertas, precio, extensión…) toda opción activa promete un número de
 // libros; al añadirla sola a ese estado, el contador tiene que cumplir la promesa. Antes, con «Ofertas 5 %» el
@@ -41,7 +42,7 @@ try {
       // Mismo documento: el cambio de hash restaura el estado sin recargar (rápido y es lo que hace el enlace compartido).
       // Un paso con un solo formato con vista propia (formato=ebook|audiolibro) deja la URL en /recomendaciones/kindle/ o
       // /audiolibros/, y ahí la ruta manda sobre el formato del hash: se vuelve a /recomendaciones/ antes de cambiar solo el hash.
-      await page.evaluate(h=>{if(location.pathname!=='/recomendaciones/')history.replaceState(history.state,'','/recomendaciones/'+location.hash);location.hash=h;},`${state}&${o.facet}=${encodeURIComponent(o.value)}`);
+      await page.evaluate(h=>{if(location.pathname!=='/recomendaciones/')history.replaceState(history.state,'','/recomendaciones/'+location.hash);location.hash=h;},hashDeOpcion(o,state));
       // Se espera a que el motor termine (hash aplicado, casilla marcada, recuentos al día) y a que el contador llegue a la
       // promesa: con 26.000 libros, 60 ms fijos leían el contador de la opción anterior (31 en vez de 1.318, 23/12).
       await page.waitForFunction(({facet,value,n})=>{const r=document.querySelector('[data-reading-catalogue]');const box=document.querySelector(`input[data-facet="${facet}"][value="${CSS.escape(value)}"]`);

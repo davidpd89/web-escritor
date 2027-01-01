@@ -33,6 +33,17 @@ export function readCatalogue(root = process.cwd()) {
   return data;
 }
 
+// Autopublicados con página por decisión de David: la lista vive en scripts/portada_provisional.py y aquí solo se lee.
+let conPagina;
+function autopublicadosConPagina() {
+  if (conPagina) return conPagina;
+  const src = fs.readFileSync(fileURLToPath(new URL('../../scripts/portada_provisional.py', import.meta.url)), 'utf8');
+  const lista = src.match(/^AUTOPUBLICADOS_CON_PAGINA = frozenset\(\{([\s\S]*?)^\}\)/m);
+  if (!lista) throw new Error('AUTOPUBLICADOS_CON_PAGINA no encontrado en scripts/portada_provisional.py');
+  conPagina = new Set([...lista[1].matchAll(/'(\d{13})'/g)].map(m => m[1]));
+  return conPagina;
+}
+
 // ¿Tiene el libro página en la web? Misma regla que scripts/portada_provisional.py (en_la_web / es_provisional):
 // publicado y con portada real. Contar «estado === 'publicado'» esperaba las 2.124 fichas de portada provisional
 // que ya no se generan (#2703, 23/12). tests/test_portada_provisional_paridad_js.py vigila que no se separen.
@@ -62,7 +73,7 @@ export function enLaWeb(book) {
   // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
   // Salvo los de alguien entrevistado (David, 30/12), por ISBN.
   return book.estado === 'publicado' && !esProvisional(book)
-    && (book.autopublicado !== true || isbnEntrevistados().has(book.isbn13))
+    && (book.autopublicado !== true || autopublicadosConPagina().has(book.isbn13) || isbnEntrevistados().has(book.isbn13))
     && !TITULO_PROVISIONAL.test(String(book.titulo || '').trim());
 }
 

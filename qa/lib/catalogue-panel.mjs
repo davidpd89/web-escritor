@@ -93,3 +93,11 @@ export async function setOrden(page, value) {
   await page.locator('[data-catalogue-mobile-sort]').click();
   await page.locator('.catalogue-sort-sheet select').selectOption(value);
 }
+
+// Lo que deja en la dirección marcar una casilla de filtro sobre un estado. «Sagas» pasa la vista a publicados y próximos
+// (#3575: su número cuenta también los tomos por salir), así que su enlace lleva estado=todos.
+export function hashDeOpcion({ facet, value }, state = '') {
+  const partes = [state, `${facet}=${encodeURIComponent(value)}`];
+  if (facet === 'saga' && !new URLSearchParams(state).has('estado')) partes.push('estado=todos');
+  return partes.filter(Boolean).join('&');
+}

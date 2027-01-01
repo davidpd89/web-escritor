@@ -185,7 +185,7 @@ async function runManuscriptFiles(browser, report) {
   });
   await submit.click();
   await result.waitFor({ state: 'visible', timeout: 8000 });
-  assert.match(await status.textContent(), /capítulos analizados/i);
+  assert.match(await status.textContent(), /^1 capítulo analizado\b/i);
   report.manuscript.valid = { pass: true, status: (await status.textContent())?.trim() };
 
   await clear.click();
