@@ -38,7 +38,7 @@ class WeekPageTest(unittest.TestCase):
         today = date.fromisoformat(anchor)
         monday = today - timedelta(days=today.weekday())
         html = self.render(anchor)
-        week = [b for b in self.books if b.get('fecha_publicacion') and monday.isoformat() <= b['fecha_publicacion'] <= (monday + timedelta(days=6)).isoformat()]
+        week = [b for b in self.books if b.get('fecha_publicacion') and monday.isoformat() <= b['fecha_publicacion'] <= (monday + timedelta(days=6)).isoformat() and builder.en_espana(b)]
         self.assertIn(builder.week_range_label(monday), html)
         nodes = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)[1])['@graph']
         self.assertEqual([n['@type'] for n in nodes], ['CollectionPage', 'ItemList', 'BreadcrumbList'])

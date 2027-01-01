@@ -86,14 +86,15 @@ def tarjeta(item: dict, foto: Image.Image, portada: Image.Image | None = None, f
     lienzo = Image.new('RGB', (ancho, alto), AZUL)
     d = ImageDraw.Draw(lienzo)
     nombre, frase, titulo = item['nombre'], f'«{item["frase"]}»', item['libro']
+    encuadre = (.5, item.get('encuadre', .3))  # 0 = conserva la parte de arriba de la foto
     if forma == 'enlace':
-        lienzo.paste(ImageOps.fit(foto.convert('RGB'), (470, 630), centering=(.5, .3)), (730, 0))
+        lienzo.paste(ImageOps.fit(foto.convert('RGB'), (470, 630), centering=encuadre), (730, 0))
         d.rectangle((712, 0, 730, 630), fill=CIELO)
         rotulo(d, 56, 40, 78)
         d.line((56, 158, 660, 158), fill=CIELO, width=2)
         d.text((56, 184), f'{AUTOR} entrevista a', font=fuente('sans', 27), fill=CIELO)
         y = escribe(d, 56, 220, nombre, 'serif', 82, 610, 1)
-        y = escribe(d, 56, y + 14, frase, 'cursiva', 36, 610, 3, CIELO)
+        y = escribe(d, 56, y + 14, frase, 'cursiva', 36, 530 if portada else 610, 3, CIELO)
         escribe(d, 56, 520, titulo, 'negrita', 25, 500, 2)
         d.text((56, 584), 'davidportodiaz.com', font=fuente('sans', 24), fill=CIELO)
         libro(lienzo, portada, 598, 372, 230)
@@ -102,7 +103,7 @@ def tarjeta(item: dict, foto: Image.Image, portada: Image.Image | None = None, f
     medio, arriba = ancho // 2, 150 if historia else 44
     rotulo(d, medio, arriba, 110 if historia else 96, centro=True)
     y_foto, alto_foto = (arriba + 200, 850) if historia else (arriba + 160, 640)
-    lienzo.paste(ImageOps.fit(foto.convert('RGB'), (ancho - 120, alto_foto), centering=(.5, .3)), (60, y_foto))
+    lienzo.paste(ImageOps.fit(foto.convert('RGB'), (ancho - 120, alto_foto), centering=encuadre), (60, y_foto))
     d.rectangle((60, y_foto + alto_foto, ancho - 60, y_foto + alto_foto + 10), fill=CIELO)
     libro(lienzo, portada, 780 if portada else 0, y_foto + alto_foto - 250, 330)
     y = y_foto + alto_foto + (70 if historia else 36)
