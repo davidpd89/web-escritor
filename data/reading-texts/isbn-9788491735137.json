@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788491735137",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 8 años, para quien llega al quinto tomo de Boruto tras la descalificación del examen. La organización Cascarón busca el receptáculo perdido mientras él entrena en combate con Naruto.",
+      "texto": "El quinto tomo de Boruto interesa a lectores desde los 8 años que siguen las misiones del hijo de Naruto. La aparición de una organización que busca un receptáculo perdido introduce una amenaza nueva. El entrenamiento entre Boruto y Naruto también plantea un conflicto sobre el uso de herramientas científicas en las técnicas ninja.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 8 años, la historia combina prácticas de combate, misiones ninja y una amenaza que puede afectar a todo su mundo. Boruto discute con Naruto por utilizar tecnología durante el entrenamiento, antes de recibir un nuevo encargo. El peligro procede de una organización misteriosa y de los enfrentamientos propios de la aventura fantástica.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 8 años, sus 184 páginas incluyen la indignación de Boruto al ver una herramienta científica en la mano derecha de su padre. Una nueva misión llega justo después, con otra catástrofe en ciernes.",
+      "modulo": "encaje_documentado",
+      "texto": "La organización cascarón busca recuperar un objeto o ser denominado receptáculo, mientras Boruto continúa su preparación con Naruto. El uso de una herramienta científica provoca un desacuerdo entre ambos y precede a una nueva misión. El volumen combina el conflicto familiar y generacional con una amenaza organizada que amplía la trama principal.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boruto nº 07/20: Naruto Next Generations: 7 (Manga Shonen) presenta a Kawaki, con la misma marca karma que Boruto. Boruto nº 01/20: Naruto Next Generations: 1 (Manga Shonen) vuelve al arranque de la nueva generación.",
+      "texto": "Boruto nº 04 precede directamente a esta entrega y sitúa a Boruto en tareas de protección junto a Tentô. Boruto nº 06 continúa la serie después de los acontecimientos del quinto volumen. Aquí la atención pasa al entrenamiento con Naruto, la controversia sobre la tecnología ninja y los movimientos de la organización cascarón.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9788491730439",
-        "isbn-9788413410517"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1923287bc3ca8beb",
-  "origen": "meta-web"
+  "fuente_hash": "1cbaf22472088c12",
+  "origen": "copilot-web"
 }

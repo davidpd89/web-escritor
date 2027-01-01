@@ -1,41 +1,45 @@
 {
   "id": "isbn-9788415866572",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para los lectores desde los 9 años que siguen el tomo 57 en plena guerra iniciada por Madara para capturar a Naruto. Él desoye los consejos de Iruka y decide ir en persona al campo de batalla.",
+      "texto": "El tomo 57 de Naruto está pensado para seguidores desde los 9 años que conocen el conflicto bélico de la serie. Naruto decide intervenir directamente después de enterarse de los planes de Madara, pese a la oposición de Iruka. La entrega desarrolla una fase avanzada de la guerra, con maniobras enemigas y operaciones nocturnas.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años, este manga presenta una guerra ninja con enfrentamientos prolongados y personajes expuestos a ataques. Madara intenta capturar a Naruto y las operaciones continúan durante la noche. La violencia se desarrolla en un contexto fantástico de combate, con una tensión sostenida por el peligro y las decisiones militares.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, sus 192 páginas caen en la noche del frente tras duras batallas. Ninjas que se escudan en las tinieblas se ponen en marcha mientras Naruto quiere zanjarlo él solo.",
+      "modulo": "encaje_documentado",
+      "texto": "La decisión de Naruto de acudir al frente pese a las advertencias de Iruka marca el conflicto central de esta entrega. Madara ha provocado una guerra para conseguir capturarlo, y las fuerzas enfrentadas recurren a nuevas maniobras cuando oscurece. El relato se concentra en la responsabilidad personal del protagonista dentro de una confrontación colectiva.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 61/72 (Manga Shonen) muestra a Madara Uchiha superando incluso a los cinco Kage. Naruto nº 46/72 (Manga Shonen) recuerda a los seis Pain convirtiendo la Hoja en campo de batalla.",
+      "texto": "Naruto nº 56 pertenece a la fase inmediatamente anterior de la guerra, mientras Naruto nº 58 continúa sus consecuencias. El volumen 57 destaca por la decisión del protagonista de incorporarse personalmente al combate y por las operaciones que comienzan al anochecer. La lectura forma parte de una secuencia de acontecimientos que se desarrolla entre varios tomos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9788415480600",
-        "isbn-9788415866466"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2d8644fe36c08016",
-  "origen": "meta-web"
+  "fuente_hash": "c750485aa045adbf",
+  "origen": "copilot-web"
 }
