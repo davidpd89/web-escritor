@@ -46,7 +46,7 @@ publica. Se ejecuta al empezar y antes de subir. El orden completo al recibir re
 
 Sus textos no se editan: solo erratas.
 
-Al dar de alta (`entrevista_libro.py`): una orden por cada edición con ISBN propio (otro idioma es otro libro), con `--kindle`, `--foto`, `--web` y `--amazon-autor`. Sus imágenes pasan por `entrevista_imagen.py` (el fondo transparente va sobre el azul). Antes de aprobar, comprobar que cada título que nombra como suyo favorito es el de la portada que se enseña.
+Al dar de alta (`entrevista_libro.py`): una orden por cada edición con ISBN propio (otro idioma es otro libro), con `--kindle`, `--foto`, `--web` y `--amazon-autor`. Sus imágenes pasan por `entrevista_imagen.py` (el fondo transparente va sobre el azul). Lo que pida ver en la página de su libro (pregunta de «qué añadir») va en `redes` con `"en_libro": true`. Antes de aprobar, comprobar que cada título que nombra como suyo favorito es el de la portada que se enseña.
 
 ## Quién es y qué enlazamos
 

@@ -32,6 +32,12 @@ class Repaso(unittest.TestCase):
         self.assertIn('data-copiar', html)
         self.assertIn('Más opciones para compartir', html)
 
+    def test_la_lista_sale_en_la_ficha_del_libro(self):
+        item = {'redes': [{'nombre': 'Lista', 'url': 'https://open.spotify.com/p', 'en_libro': True}, {'nombre': 'Web', 'url': 'https://x.es'}]}
+        html = entrevistas.en_la_ficha_del_libro(item)
+        self.assertIn('open.spotify.com', html)
+        self.assertNotIn('x.es', html)
+
 
 if __name__ == '__main__':
     unittest.main()

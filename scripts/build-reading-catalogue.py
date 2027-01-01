@@ -5416,7 +5416,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
              '<div class="bk-firma"><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+'</div>'+saga_link(data,b)
              +(amazon_tags(b, limit=HEAD_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=HEAD_TAGS)))
     charlas=entrevistas.de_libro(b.get('isbn13'))
-    text=synopsis_section(b)+sample_link(b)+''.join(entrevistas.enlace_desde_ficha(e,'Entrevista a '+e['nombre']+' sobre este libro') for e in charlas)
+    text=synopsis_section(b)+sample_link(b)+''.join(entrevistas.enlace_desde_ficha(e,'Entrevista a '+e['nombre']+' sobre este libro')+entrevistas.en_la_ficha_del_libro(e) for e in charlas)
     if b.get('avisos_contenido'):
         text+='<p><strong>Sobre el contenido:</strong> '+esc(b['avisos_contenido'])+'</p>'
     if b.get('autoria_propia'):

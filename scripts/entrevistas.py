@@ -96,6 +96,12 @@ def enlace_desde_ficha(item, texto):
     return f'<p><a class="text-action" href="{url(item)}">{escape(texto)}</a></p><div class="mt-28"></div>'
 
 
+def en_la_ficha_del_libro(item):
+    """Lo que pide ver en la página de su libro (la lista de canciones): las `redes` marcadas con `en_libro`."""
+    return ''.join(f'<p><a class="text-action" href="{escape(r["url"])}" target="_blank" rel="noopener noreferrer">{escape(r["nombre"])}{NUEVA_PESTANA}</a></p>'
+                   '<div class="mt-28"></div>' for r in item.get('redes', []) if r.get('en_libro'))
+
+
 def load(root: Path) -> list[dict]:
     """Entrevistas aprobadas, de la más reciente a la más antigua. Una mal formada para la generación."""
     out = []
