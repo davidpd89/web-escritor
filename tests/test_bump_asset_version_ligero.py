@@ -66,6 +66,12 @@ class LigeroTest(unittest.TestCase):
         git(self.repo, 'add', '-A')
         self.assertIn('x.js?v=2', git(self.repo, 'show', ':fuera.html'))
 
+    def test_localiza_de_una_vez_los_que_citan_el_recurso(self):
+        (self.repo / 'otro.html').write_text('<p>sin recurso</p>\n', encoding='utf-8')
+        git(self.repo, 'add', 'otro.html')
+        self.assertEqual(bump.citan_en_indice(b'x.js?v=1'), {'fuera.html', 'dentro.html'})
+        self.assertEqual(bump.citan_en_indice(b'x.js?v=9'), set())
+
     def test_sin_coincidencias_no_toca_el_indice(self):
         self.assertEqual(bump.patch_index_only('fuera.html', re.compile(rb'y\.js\?v=1'), b'y.js?v=2'), 0)
         self.assertEqual(git(self.repo, 'diff', '--cached', '--name-only'), '')
