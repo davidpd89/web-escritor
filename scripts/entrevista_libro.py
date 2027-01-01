@@ -2,7 +2,10 @@
 """Da de alta a quien se ha autopublicado: su libro (desde su ficha de Amazon) y su ficha de autor, sin tocar la carga.
 
 Uso: python scripts/entrevista_libro.py <asin> --autor "Nombre" --biografia "texto nuestro" --fuente "Título=url" …
-         --categoria adultos --categoria narrativa [--puerto 9297]
+         --categoria adultos --categoria narrativa [--kindle <asin>] [--foto <su retrato> --entrevista <slug>]
+         [--web <su web>] [--amazon-autor <id>] [--puerto 9297]
+
+Cada edición con ISBN propio (otro idioma) es otro libro: se repite la orden con su ASIN.
 
 Lee la ficha en un Edge abierto con puerto de depuración. La portada va al almacén (exportar READING_COVERS_STORE_DIR y
 READING_COVERS_STORE_URL). Con editorial de verdad no hace falta: ese libro entra por el catálogo como los demás.
@@ -10,6 +13,7 @@ READING_COVERS_STORE_URL). Con editorial de verdad no hace falta: ese libro entr
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import re
 import urllib.request
@@ -31,7 +35,8 @@ LEER = r"""() => {
     sinopsis: uno('#bookDescription_feature_div').replace(/\n?Leer (más|menos)\s*$/, ''),
     detalles: [...document.querySelectorAll('#detailBulletsWrapper_feature_div li')].map(e => e.innerText),
     portada: document.querySelector('#landingImage, #imgBlkFront')?.getAttribute('data-old-hires') ?? '',
-    precio: uno('#corePriceDisplay_desktop_feature_div .a-offscreen') || uno('.priceToPay') || uno('#tmm-grid-swatch-PAPERBACK .slot-price')};
+    precio: uno('#corePriceDisplay_desktop_feature_div .a-offscreen') || uno('.priceToPay') || uno('#tmm-grid-swatch-PAPERBACK .slot-price'),
+    kindle: [...document.querySelectorAll('a, span.a-button')].map(e => e.innerText).find(t => /Versión Kindle/.test(t) && /€/.test(t)) ?? ''};
 }"""
 
 
@@ -53,7 +58,18 @@ def ficha_amazon(asin: str, puerto: int) -> dict:
     return leido
 
 
-def libro_de(asin: str, autor: str, leido: dict, hoy: str) -> dict:
+def centimos(texto: str) -> int | None:
+    """Amazon parte el precio en varias líneas («29\n,\n95€»): se lee sin espacios (01/01, la ficha salió sin precio)."""
+    precio = re.search(r'(\d+),(\d\d)€', re.sub(r'\s', '', texto or ''))
+    return int(precio[1]) * 100 + int(precio[2]) if precio else None
+
+
+def oferta(asin: str, formato: str, precio: int, hoy: str) -> dict:
+    url = f'https://www.amazon.es/dp/{asin}'
+    return {'fecha_verificacion': hoy, 'formato': formato, 'fuente_url': url, 'url': f'{url}?tag=davidporto-21', 'precio_centimos': precio}
+
+
+def libro_de(asin: str, autor: str, leido: dict, hoy: str, kindle: str = '') -> dict:
     d = leido['detalles']
     isbn = re.sub(r'\D', '', d.get('ISBN-13', ''))
     if len(isbn) != 13 or not leido['titulo'] or not leido['portada']:
@@ -78,10 +94,17 @@ def libro_de(asin: str, autor: str, leido: dict, hoy: str) -> dict:
     }
     frase = re.split(r'(?<=[.!?])\s', libro['sinopsis_completa'])
     libro['sinopsis_breve'] = ' '.join(frase[:2])[:220].rsplit(' ', 1)[0] + '…'
-    precio = re.search(r'(\d+),(\d\d)', leido['precio'] or '')
-    if precio:
-        libro['formatos_compra'] = [{'fecha_verificacion': hoy, 'formato': formato, 'fuente_url': url, 'url': f'{url}?tag=davidporto-21',
-                                     'precio_centimos': int(precio[1]) * 100 + int(precio[2])}]
+    precio = centimos(leido['precio'])
+    if not precio:
+        raise SystemExit(f'No se ha podido leer el precio en la ficha de Amazon: {leido["precio"]!r}. Sin precio no se da de alta.')
+    libro['formatos_compra'] = [oferta(asin, formato, precio, hoy)]
+    de_kindle = centimos(leido.get('kindle', ''))
+    if de_kindle and not kindle:
+        raise SystemExit('La ficha vende también la versión Kindle: repite con --kindle <asin del ebook>')
+    if kindle:
+        if not de_kindle:
+            raise SystemExit('Has dado --kindle pero la ficha no enseña el precio de la versión Kindle')
+        libro['formatos_compra'].append(oferta(kindle, 'ebook', de_kindle, hoy))
     libro['url_amazon_afiliada'] = f'{url}?tag=davidporto-21'
     if reading_autopublicado.motivo(libro) is None:
         raise SystemExit('No parece autopublicado: ese libro no se da de alta a mano')
@@ -96,6 +119,22 @@ def portada(libro: dict, fuente: str, hoy: str, root: Path) -> None:
     portadas.put(root, ruta.replace('.webp', '-320.webp'), pequena)
     libro.update(portada_local=ruta, portada_fuente_url=fuente, portada_ancho=ancho, portada_alto=alto, portada_fecha_revision=hoy,
                  portada_edicion_verificada=True)
+
+
+def foto_de_autor(ruta: Path, slug: str, credito: str, pagina: str, root: Path = ROOT) -> dict:
+    """La foto que manda quien firma, en cuadrado (la ficha la pinta redonda), subida al almacén. El recorte toma la parte
+    de arriba de un retrato vertical, donde está la cara."""
+    from PIL import Image, ImageOps
+    imagen = ImageOps.exif_transpose(Image.open(ruta)).convert('RGB')
+    lado = min(imagen.size)
+    izquierda, arriba = (imagen.width - lado) // 2, int((imagen.height - lado) * 0.2)
+    imagen = imagen.crop((izquierda, arriba, izquierda + lado, arriba + lado)).resize((min(lado, 320),) * 2, Image.LANCZOS)
+    salida = io.BytesIO()
+    imagen.save(salida, 'WEBP', quality=82, method=6)
+    url = portadas.fresh_name(f'{portadas.LOGICAL_PREFIX}autor-{slug}.webp', salida.getvalue())
+    portadas.put(root, url, salida.getvalue())
+    return {'url': url, 'ancho': imagen.width, 'alto': imagen.height, 'autor': credito,
+            'licencia': 'Cedida para su entrevista', 'fuente_url': pagina}
 
 
 def registrar_ingesta(libro: dict, hoy: str, root: Path = ROOT) -> None:
@@ -116,10 +155,17 @@ def main() -> None:
     p.add_argument('--fuente', action='append', required=True, help='Título=url de donde sale la biografía')
     p.add_argument('--categoria', action='append', required=True)
     p.add_argument('--puerto', type=int, default=9297)
+    p.add_argument('--kindle', default='', help='ASIN de la versión Kindle de este mismo libro')
+    p.add_argument('--foto', type=Path, help='su retrato, para la ficha de autor (con su permiso)')
+    p.add_argument('--web', default='', help='su web oficial')
+    p.add_argument('--amazon-autor', default='', help='identificador de su página de autor en Amazon (B0…)')
+    p.add_argument('--entrevista', default='', help='slug de su entrevista: es la procedencia de la foto')
     a = p.parse_args()
+    if a.foto and not (a.entrevista and a.foto.is_file()):      # antes de guardar nada: un fallo a medias no se puede repetir
+        p.error('--foto necesita un fichero que exista y --entrevista (de dónde sale la foto)')
     hoy = datetime.now().date().isoformat()
     leido = ficha_amazon(a.asin, a.puerto)
-    libro = libro_de(a.asin, a.autor, leido, hoy)
+    libro = libro_de(a.asin, a.autor, leido, hoy, a.kindle)
     catalogo = ROOT / 'data/reading-catalogue.json'
     datos = almacen.load(catalogo)
     if any(x.get('isbn13') == libro['isbn13'] for x in datos['libros']):
@@ -134,10 +180,18 @@ def main() -> None:
     registrar_ingesta(libro, hoy)
     autores = ROOT / 'data/reading-authors.json'
     registro = json.loads(autores.read_text(encoding='utf-8'))
-    if not any(x['nombre'] == a.autor for x in registro['autores']):
-        registro['autores'].append({'nombre': a.autor, 'slug': slug_de(a.autor), 'tipo': 'bibliografico', 'descripcion': a.biografia,
-                                    'fecha_verificacion': hoy, 'fuentes': [dict(zip(('titulo', 'url'), f.split('=', 1))) for f in a.fuente]})
-        autores.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    ficha = next((x for x in registro['autores'] if x['nombre'] == a.autor), None)
+    if ficha is None:
+        ficha = {'nombre': a.autor, 'slug': slug_de(a.autor), 'tipo': 'bibliografico', 'descripcion': a.biografia,
+                 'fecha_verificacion': hoy, 'fuentes': [dict(zip(('titulo', 'url'), f.split('=', 1))) for f in a.fuente]}
+        registro['autores'].append(ficha)
+    if a.foto:
+        ficha['foto'] = foto_de_autor(a.foto, ficha['slug'], a.autor, f'https://davidportodiaz.com/recomendaciones/entrevistas/{a.entrevista}/')
+    if a.web:
+        ficha.setdefault('identificadores', {})['web'] = a.web
+    if a.amazon_autor:
+        ficha['amazon_autor_id'] = a.amazon_autor
+    autores.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(libro['id'], libro['slug'], 'subidas al almacén:', portadas.flush(f'Portada de {libro["titulo"]} (entrevista)', ROOT))
 
 

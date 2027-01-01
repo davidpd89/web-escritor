@@ -9,7 +9,7 @@ import functools
 import json
 import re
 from html import escape
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -96,6 +96,12 @@ def enlace_desde_ficha(item, texto):
     return f'<p><a class="text-action" href="{url(item)}">{escape(texto)}</a></p><div class="mt-28"></div>'
 
 
+def en_la_ficha_del_libro(item):
+    """Lo que pide ver en la página de su libro (la lista de canciones): las `redes` marcadas con `en_libro`."""
+    return ''.join(f'<p><a class="text-action" href="{escape(r["url"])}" target="_blank" rel="noopener noreferrer">{escape(r["nombre"])}{NUEVA_PESTANA}</a></p>'
+                   '<div class="mt-28"></div>' for r in item.get('redes', []) if r.get('en_libro'))
+
+
 def load(root: Path) -> list[dict]:
     """Entrevistas aprobadas, de la más reciente a la más antigua. Una mal formada para la generación."""
     out = []
@@ -138,7 +144,8 @@ def _parrafos(texto):
 
 
 # Símbolos de assets/iconos.svg (los mismos que el pie de la web).
-ICONOS = {'WhatsApp': 'iba28e3', 'Telegram': 'ibac027', 'X': 'i4c77a7', 'Facebook': 'i534ff7', 'LinkedIn': 'i1ef5fe', 'Discord': 'i128b39'}
+ICONOS = {'WhatsApp': 'iba28e3', 'Telegram': 'ibac027', 'X': 'i4c77a7', 'Facebook': 'i534ff7', 'LinkedIn': 'i1ef5fe', 'Discord': 'i128b39',
+          'Threads': 'i5800af', 'Bluesky': 'if06356', 'Pinterest': 'i055dbc'}
 
 
 def _icono(nombre):
@@ -164,20 +171,27 @@ def _qa(preguntas, clase=''):
     return ''.join(out)
 
 
-def compartir(url, nombre):
-    """Enlaces de compartir sin JS de terceros; el último botón usa reading-catalogue.js (compartir o copiar)."""
+def compartir(url, nombre, imagen=''):
+    """Enlaces de compartir sin JS de terceros, con todas las redes que admiten un enlace por dirección. Instagram y TikTok no
+    la admiten: salen en «Más opciones» (el menú del móvil). Los dos últimos botones usan reading-catalogue.js."""
     texto = quote(f'{SECCION}: entrevista a {nombre}')
     u = quote(url, safe='')
     redes = (('WhatsApp', f'https://wa.me/?text={texto}%20{u}'), ('Telegram', f'https://t.me/share/url?url={u}&text={texto}'),
              ('X', f'https://x.com/intent/post?text={texto}&url={u}'), ('Facebook', f'https://www.facebook.com/sharer/sharer.php?u={u}'),
-             ('LinkedIn', f'https://www.linkedin.com/sharing/share-offsite/?url={u}'))
-    enlaces = ''.join(f'<a href="{escape(h)}" target="_blank" rel="nofollow noopener noreferrer" aria-label="Compartir en {t} (otra pestaña)" title="{t}">{_icono(t)}</a>'
+             ('LinkedIn', f'https://www.linkedin.com/sharing/share-offsite/?url={u}'),
+             ('Threads', f'https://www.threads.net/intent/post?text={texto}%20{u}'), ('Bluesky', f'https://bsky.app/intent/compose?text={texto}%20{u}'),
+             ('Pinterest', f'https://www.pinterest.com/pin/create/button/?url={u}&media={quote(imagen, safe="")}&description={texto}'),
+             ('Correo', f'mailto:?subject={texto}&body={texto}%20{u}'))
+    trazo = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" '
+             'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="{}"/></svg>')
+    sobre = trazo.format('M3 6h18v12H3zM3 7l9 6 9-6')
+    enlaces = ''.join(f'<a href="{escape(h)}" target="_blank" rel="nofollow noopener noreferrer" aria-label="Compartir en {t} (otra pestaña)" title="{t}">{_icono(t) if t in ICONOS else sobre}</a>'
                       for t, h in redes)
-    cadena = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" '
-              'stroke-linecap="round" d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg>')
-    return ('<div class="solapa-compartir"><span>Comparte esta conversación</span><div>' + enlaces
-            + f'<button type="button" class="catalogue-share" data-share-url="{escape(url)}" data-share-title="{escape(nombre)}" '
-            f'aria-label="Copiar enlace" title="Copiar enlace">{cadena}</button></div></div>')
+    botones = ''.join(f'<button type="button" class="catalogue-share"{extra} data-share-url="{escape(url)}" data-share-title="{escape(nombre)}" '
+                      f'aria-label="{t}" title="{t}">{trazo.format(d)}</button>'
+                      for t, extra, d in (('Copiar enlace', ' data-copiar', 'M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1'),
+                                          ('Más opciones para compartir', '', 'M12 15V3M8 7l4-4 4 4M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7')))
+    return ('<div class="solapa-compartir"><span>Comparte esta conversación</span><div>' + enlaces + botones + '</div></div>')
 
 
 def cabecera_seccion(etiqueta):
@@ -272,6 +286,7 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
 
     `ficha_autor` y `libros` (título, dirección) son sus páginas en el catálogo, si las tiene."""
     nombre = item['nombre']
+    botonera = compartir(url, nombre, urljoin(url, item.get('compartir') or item['foto']))
     aviso = ('<p class="solapa-aviso"><strong>Ejemplo de formato.</strong> La persona, su libro y las respuestas son inventados y las fotos son '
              'de archivo (Pexels); sirve para ver cómo quedará tu entrevista.</p>') if item.get('ejemplo') else ''
     portada = (f'<img src="{escape(item["libro_portada"])}" alt="Portada de {escape(item["libro"])}" width="400" height="600" decoding="async">'
@@ -280,7 +295,7 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
     comprar = _enlace(destino, item.get('libro_boton', 'Ver el libro'), 'solapa-boton') if destino else ''
     cabecera = (f'<header class="solapa-portada">{cabecera_seccion("p")}<div class="solapa-cabecera"><div class="solapa-cabecera__texto">'
                 f'<p class="solapa-etiqueta">Entrevista · {escape(item["profesion"])}</p><h1><span class="solapa-nombre">{escape(nombre)}</span></h1>'
-                f'<p class="solapa-frase">«{escape(item["frase"])}»</p>{compartir(url, nombre)}</div>'
+                f'<p class="solapa-frase">«{escape(item["frase"])}»</p>{botonera}</div>'
                 f'<figure class="solapa-retrato"><img src="{escape(item["foto"])}" alt="{escape(nombre)}" width="800" height="1000" decoding="async" '
                 'fetchpriority="high"></figure></div></header>')
     libro = (f'<div class="solapa-libro">{portada}<div><p class="solapa-etiqueta">De qué hablamos</p><p class="solapa-libro__titulo">{escape(item["libro"])}</p>'
@@ -321,4 +336,4 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
             f'<li><a href="/recomendaciones/">Catálogo de libros</a></li><li><a href="/recomendaciones/autores/">Autores</a></li>'
             f'<li><a href="{BASE}">Más entrevistas</a></li><li><a href="/comunidad/">Comunidad</a></li></ul></div></aside>')
     return (f'<main id="contenido" tabindex="-1" class="v1-main reading-catalogue solapa" data-family="recomendaciones">{aviso}{cabecera}'
-            f'<div class="solapa-columnas"><article>{libro}{entradilla}{secciones}{compartir(url, nombre)}</article>{lado}</div></main>')
+            f'<div class="solapa-columnas"><article>{libro}{entradilla}{secciones}{botonera}</article>{lado}</div></main>')
