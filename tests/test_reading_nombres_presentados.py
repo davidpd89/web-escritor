@@ -14,11 +14,43 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from reading_intake_core import display_author, display_author_page, display_publisher  # noqa: E402
+from reading_intake_core import credit_key, display_author, display_author_page, display_credits, display_publisher  # noqa: E402
 
 spec = importlib.util.spec_from_file_location("builder_nombres", ROOT / "scripts/build-reading-catalogue.py")
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
+
+
+class NombreDeOficioTests(unittest.TestCase):
+    """01/01/2027: 453 firmas de quien traduce, ilustra o narra salían a gritos o partidas en la ficha y en su página."""
+
+    def test_una_persona_partida_por_punto_y_coma(self):
+        self.assertEqual(display_credits(["YOLANDA; FONTAL RUEDA"]), ["Yolanda Fontal Rueda"])
+        self.assertEqual(display_credits(["JOSE LUIS; LOPEZ MUÑOZ"], {credit_key("José Luis López Muñoz"): "José Luis López Muñoz"}),
+                         ["José Luis López Muñoz"])
+
+    def test_varias_personas_en_la_misma_firma(self):
+        self.assertEqual(display_credits(["Mauricio Espinoza; Victor Vimos"]), ["Mauricio Espinoza", "Victor Vimos"])
+        self.assertEqual(display_credits(["HORACIO; PESSARRODONA ARTIGAS, MARTA;VAZQUEZ RIAL"]),
+                         ["Marta Pessarrodona Artigas", "Horacio Vazquez Rial"])
+        self.assertEqual(display_credits(["Karageorgiou, Alejandra;Keselman, Adriana;Orensztajn,"]),
+                         ["Alejandra Karageorgiou", "Adriana Keselman"])
+
+    def test_restos_de_una_lista_cortada(self):
+        self.assertEqual(display_credits([", MERLO, AURORA", ", S", "Magoz,"]), ["Aurora Merlo", "Magoz"])
+
+    def test_nombre_de_pila_repetido_solo_si_la_persona_ya_consta(self):
+        conocidas = {credit_key("Ulla Ljungström"): "Ulla Ljungström"}
+        self.assertEqual(display_credits(["Ulla Ulla Ljungström", "Ulla Ljungström"], conocidas), ["Ulla Ljungström"])
+        self.assertEqual(display_credits(["García García Ana", "Ana López López"]), ["García García Ana", "Ana López López"])
+
+    def test_el_libro_entero(self):
+        libro = {"autores": ["Ana Ruiz"], "traductores": [", S"], "traductores_fuente": "amazon", "ilustradores": ["SARAH JENNINGS", "Sarah Jennings"],
+                 "otros_papeles": [{"nombre": "ELIA BARCELÓ", "papel": "Redactor"}]}
+        for _ in range(2):  # la cuarentena vuelve a validar el mismo lote
+            builder.presentar_nombres([libro])
+            self.assertEqual(libro, {"autores": ["Ana Ruiz"], "ilustradores": ["Sarah Jennings"],
+                                     "otros_papeles": [{"nombre": "Elia Barceló", "papel": "Redactor"}]})
 
 
 class NombreDeAutorTests(unittest.TestCase):

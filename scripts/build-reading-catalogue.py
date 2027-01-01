@@ -35,7 +35,7 @@ from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
 from reading_grupo_sello import grupo_en_texto
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
-from reading_intake_core import strip_shouting, decode_text_entities, display_author_page, display_publisher
+from reading_intake_core import strip_shouting, decode_text_entities, credit_key, display_author_page, display_credits, display_publisher
 from reading_titles import display_title, etiqueta_paginas
 from miles_es import miles
 from reparto import repartir  # las páginas, entre los núcleos de la máquina
@@ -418,6 +418,9 @@ def valid_isbn(value):
     return isinstance(value, str) and bool(re.fullmatch(r"97[89][0-9]{10}", value)) and sum(int(n) * (1 if i % 2 == 0 else 3) for i, n in enumerate(value)) % 10 == 0
 
 
+OFICIOS_DE_FICHA = ('traductores', 'ilustradores', 'narradores')
+
+
 def presentar_nombres(libros):
     """Autor y sello de cada libro con el nombre que se muestra («osvaldo cibils» → «Osvaldo Cibils», «DOBBS.» → «DOBBS»).
     Las fichas de autor y de sello pasan por las mismas funciones al leerse, así el nombre sigue uniendo libro y ficha.
@@ -426,6 +429,21 @@ def presentar_nombres(libros):
         b['autores'] = [display_author_page(n) for n in b['autores']]
         if b.get('editorial'):
             b['editorial'] = display_publisher(b['editorial'])
+    # Quien traduce, ilustra o narra, igual: el 01/01/2027, 300 salían «SARAH JENNINGS» o partidos, «YOLANDA, FONTAL RUEDA».
+    formas = Counter(n for b in libros for campo in ('autores', *OFICIOS_DE_FICHA) for n in b.get(campo) or ()
+                     if ' ' in n and ';' not in n and not n.isupper())
+    conocidas = {}
+    for n, _ in formas.most_common():
+        conocidas.setdefault(credit_key(n), n)
+    for b in libros:
+        for campo in OFICIOS_DE_FICHA:
+            if b.get(campo) and not (limpios := display_credits(b[campo], conocidas)):
+                del b[campo]  # solo quedaba un resto («, S»): mejor no nombrar a nadie
+                b.pop(campo + '_fuente', None)
+            elif b.get(campo):
+                b[campo] = limpios
+        if b.get('otros_papeles'):
+            b['otros_papeles'] = [{**p, 'nombre': display_author_page(p['nombre'])} for p in b['otros_papeles']]
     return libros
 
 
