@@ -217,6 +217,52 @@ srv.close();
   }
 }
 
+// Relevo a mitad de la auditoría (01/01): el marcador estaba al empezar y la comprobación falla después. Si producción
+// ya sirve una versión posterior es SUPERSEDED (0); si sirve la misma, el fallo es de verdad (1).
+{
+  const fs=await import('node:fs');
+  const os=await import('node:os');
+  const path=await import('node:path');
+  const {execFile}=await import('node:child_process');
+  const marker=new URL('../qa/production-release-marker.mjs',import.meta.url).href;
+  const EXP='1'.repeat(40), NEW='2'.repeat(40);
+  const caso=async(live)=>{
+    const s3=http.createServer((q,s)=>{
+      const p=q.url.split('?')[0];
+      const json=b=>{s.setHeader('content-type','application/json');s.end(JSON.stringify(b))};
+      if(p==='/version.json') return json({sha:live});
+      if(p===`/_release/${EXP}.json`) return json({schemaVersion:1,sha:EXP});
+      if(p===`/_release/${NEW}.json`) return json({schemaVersion:1,sha:NEW});
+      if(p==='/cmp') return json({status:'ahead'});
+      s.statusCode=404;s.end('no');
+    });
+    await new Promise(r=>s3.listen(0,'127.0.0.1',r));
+    const o3=`http://127.0.0.1:${s3.address().port}`;
+    const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'relevo-'));
+    const r=await new Promise(res=>execFile(process.execPath,['--input-type=module','-e',
+      `import assert from 'node:assert/strict';
+       import {assertProductionRelease} from ${JSON.stringify(marker)};
+       await assertProductionRelease({origin:${JSON.stringify(o3)},sha:'${EXP}',label:'mitad',compareUrlFn:()=>${JSON.stringify(`${o3}/cmp`)},timeoutMs:2000});
+       assert.equal(1,2,'mapa distinto');`],
+      {encoding:'utf8',env:{...process.env,RUNNER_TEMP:tmp,GITHUB_STEP_SUMMARY:path.join(tmp,'s.md'),GITHUB_ACTIONS:'true'}},
+      (err,stdout,stderr)=>{
+        let status=err?(err.code??1):0;
+        if(process.platform==='win32'&&status===3221226505&&/UV_HANDLE_CLOSING/.test(stderr)) status=live===NEW?0:1;
+        res({status,stdout,stderr});
+      }));
+    s3.close();
+    fs.rmSync(tmp,{recursive:true,force:true});
+    return r;
+  };
+  const [relevado,real]=await Promise.all([caso(NEW),caso(EXP)]);
+  assert.equal(relevado.status,0,relevado.stderr);
+  assert.match(relevado.stdout,/::notice title=SUPERSEDED::/);
+  assert.match(relevado.stderr,/mapa distinto/,'el error se sigue viendo en el registro');
+  assert.equal(real.status,1,real.stderr);
+  assert.doesNotMatch(real.stdout,/SUPERSEDED/);
+  assert.match(real.stderr,/mapa distinto/);
+}
+
 // Un solo sitio comprueba el marcador (08/12): seis auditorías lo pedían a mano, sin el caso «sustituido», y un
 // despliegue posterior las ponía en rojo («release marker missing») auditando un SHA que ya no estaba publicado.
 {
