@@ -25,14 +25,33 @@ html.v1 .bk-perfil .bk-texto>div>p+p{margin-top:.6rem;}
 html.v1 .bk-perfil .bk-texto p{font-size:.97rem;line-height:1.6;}
 html.v1 .bk-perfil .bk-texto .catalogue-source{margin-top:.5rem;color:var(--bk-gris);font-size:.82rem;}
 
-/* Caja de la derecha: último y próximo libro, Amazon y «Empieza aquí». */
-html.v1 .bk-perfil .bk-compra>a.catalogue-buy-link:first-child{margin-top:0;}
-html.v1 .bk-perfil .bk-compra .catalogue-milestones{margin:0;font-size:.88rem;}
-html.v1 .bk-perfil .bk-compra .catalogue-start-card{flex-wrap:nowrap;gap:.8rem;max-width:none;margin:1rem 0 0;padding:1rem 0 0;border:0;border-top:1px solid var(--bk-linea);border-radius:0;}
-html.v1 .bk-perfil .bk-compra .catalogue-start-card__cover,html.v1 .bk-perfil .bk-compra .catalogue-start-card__img{width:64px;}
-html.v1 .bk-perfil .bk-compra .catalogue-start-card p{margin:0 0 .4rem;font-size:.84rem;line-height:1.45;}
-html.v1 .bk-perfil .bk-compra .catalogue-start-card .catalogue-start-card__title{margin:.2rem 0;font-size:.95rem;}
-html.v1 .bk-perfil .bk-compra .catalogue-start-card a.catalogue-buy-link{width:fit-content;min-height:40px;margin:.3rem 0 0;padding:.4rem .9rem;border:1px solid var(--catalogue-blue);background:#fff;color:var(--catalogue-blue);font-size:.86rem;}
+/* Caja de la derecha (01/01, p17): qué libro comprar primero, con su portada y su botón; lo último y lo próximo, en filas
+   con miniatura; y, al final y más discreto, todos sus libros en Amazon. */
+html.v1 .bk-perfil .bk-compra>:first-child{margin-top:0;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card{display:grid;grid-template-rows:auto auto 1fr;grid-template-columns:96px minmax(0,1fr);gap:0 .9rem;max-width:none;margin:0;padding:0;border:0;border-radius:0;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card>div{display:contents;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card__cover{grid-row:1/4;width:96px;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card__img{width:96px;box-shadow:0 4px 12px rgba(21,28,41,.18);}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card>div>*{grid-column:2;min-width:0;overflow-wrap:anywhere;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-badge{margin:0;align-self:start;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card .catalogue-start-card__title{margin:.45rem 0 .25rem;font-size:1.02rem;line-height:1.3;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card p{margin:0;font-size:.84rem;line-height:1.45;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card :is(a.catalogue-buy-link,.catalogue-start-card__more){grid-column:1/-1;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card .catalogue-start-card__more{margin:.35rem 0 0;text-align:center;font-size:.86rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card__more a{display:inline-block;padding:.35rem .5rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones{gap:.7rem;margin:0;font-size:.9rem;line-height:1.35;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones>li{display:grid;grid-template-columns:48px minmax(0,1fr);grid-auto-rows:min-content;align-content:center;gap:.1rem .8rem;min-height:72px;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones>li:not(:has(.catalogue-milestone__cover)){display:block;min-height:0;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones>li>*{grid-column:2;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones .catalogue-milestone__cover{grid-column:1;grid-row:1/5;}
+html.v1 .bk-perfil .catalogue-milestone__img{display:block;width:48px;height:72px;object-fit:cover;border-radius:4px;box-shadow:0 2px 6px rgba(21,28,41,.18);}
+html.v1 .bk-perfil .bk-compra .catalogue-milestone__label{color:var(--bk-gris);font-size:.76rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestones>li>a:not(.catalogue-milestone__cover){display:-webkit-box;overflow:hidden;padding-bottom:3px;font-weight:700;-webkit-box-orient:vertical;-webkit-line-clamp:3;}
+html.v1 .bk-perfil .bk-ver-todo{margin-top:.3rem;font:700 .9rem/1.5 var(--font-ui);}
+html.v1 .bk-perfil .catalogue-related .bk-ver-todo a{font:inherit;}
+html.v1 .bk-perfil .bk-compra .catalogue-milestone-date{color:var(--bk-gris);font-size:.8rem;}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card+.catalogue-milestones{margin-top:.8rem;padding-top:1rem;border-top:1px solid var(--bk-linea);}
+html.v1 .bk-perfil .bk-compra .catalogue-start-card~a.catalogue-buy-link{min-height:44px;margin-top:1rem;border:1px solid var(--catalogue-blue);background:#fff;color:var(--catalogue-blue);font-size:.9rem;}
 
 /* Bloques a la vista y cajas plegadas. */
 html.v1 .bk-perfil .bk-bloque{margin:0 0 2.2rem;}
@@ -54,8 +73,9 @@ html.v1 .bk-perfil :is(.bk-plegada__cuerpo li,.bk-ranking li,.bk-ranking li>span
 /* Premios: la obra ganadora va en letra menor (17 px de alto). */
 html.v1 .bk-perfil .bk-ranking small>a{padding-block:4px;}
 html.v1 .bk-perfil .bk-plegada .catalogue-details{margin-top:.8rem;}
-/* La biografía, bajo la cabecera y distinta de las preguntas. */
-html.v1 .bk-perfil .bk-biografia{margin:1.4rem 0 1.6rem;border:1px solid var(--bk-linea);border-inline-start:4px solid var(--catalogue-blue);background:#fff;}
+/* Preguntas a dos columnas sin huecos (01/01, p18): la larga, al final y a lo ancho; si las cortas son impares, la última
+   también ocupa la fila entera. */
+html.v1 .bk-perfil .bk-preguntas>details:nth-child(odd):is(:last-child,:has(+.bk-larga)){grid-column:1/-1;}
 html.v1 .bk-perfil .bk-preguntas .bk-larga{grid-column:1/-1;}
 html.v1 .bk-perfil .bk-preguntas .bk-ranking{padding-left:1rem;list-style:none;}
 
@@ -77,6 +97,22 @@ html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:
 html.v1 .bk-perfil .bk-ranking li>small{flex:0 1 auto;margin-left:0;}
 html.v1 .bk-perfil .bk-ranking li>span{min-width:0;overflow-wrap:anywhere;}
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
+/* Tarjetas de enlace (01/01, p2, p4 y p7): géneros, semanas y categorías con las portadas de sus más vendidos. Cuatro por
+   fila, dos en el móvil; el enlace es el nombre y ocupa toda la tarjeta. */
+html.v1 .bk-perfil .bk-fichas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:0;padding:0;list-style:none;font:400 .92rem/1.4 var(--font-ui);}
+html.v1 .bk-perfil .bk-fichas>li{position:relative;display:flex;flex-direction:column;min-width:0;padding:.9rem;border:1px solid var(--bk-linea);border-radius:10px;background:#fff;transition:border-color .15s,box-shadow .15s;}
+html.v1 .bk-perfil .bk-fichas>li[hidden]{display:none;}
+html.v1 .bk-perfil .bk-fichas__portadas{display:grid;grid-template:minmax(0,1fr)/repeat(3,minmax(0,1fr));gap:.45rem;aspect-ratio:2/1;min-height:0;margin-bottom:.75rem;}
+html.v1 .bk-perfil .bk-fichas__img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;object-position:bottom;border-radius:3px;}
+html.v1 .bk-perfil .bk-fichas>li>a{color:var(--catalogue-blue);font-weight:700;text-decoration:none;overflow-wrap:break-word;}
+html.v1 .bk-perfil .bk-fichas>li>a::after{content:"";position:absolute;inset:0;border-radius:10px;}
+html.v1 .bk-perfil .bk-fichas>li>a:focus-visible{outline:none;}
+html.v1 .bk-perfil .bk-fichas>li>a:focus-visible::after{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
+html.v1 .bk-perfil .bk-fichas+.bk-ver-todo{margin-top:1rem;}
+html.v1 .bk-perfil .bk-fichas>li>small{margin-top:.25rem;color:var(--bk-gris);font-size:.8rem;}
+@media(hover:hover){html.v1 .bk-perfil .bk-fichas>li:hover{border-color:var(--catalogue-blue);box-shadow:0 4px 14px rgba(23,20,18,.1);}}
+@media(max-width:1000px){html.v1 .bk-perfil .bk-fichas{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){html.v1 .bk-perfil .bk-fichas{gap:.7rem;}html.v1 .bk-perfil .bk-fichas>li{padding:.7rem;}html.v1 .bk-perfil .bk-fichas__portadas{gap:.3rem;}}
 /* Buscador de los índices que son una lista de enlaces (30/12): el campo del catálogo, con el recuento debajo. */
 html.v1 .bk-perfil .bk-busca{max-width:34rem;margin:0 0 1.4rem;}
 html.v1 .bk-perfil .bk-busca__estado{min-height:1.4em;margin:.35rem 0 0;color:var(--bk-gris);font:400 .85rem/1.4 var(--font-ui);}

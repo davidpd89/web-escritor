@@ -341,7 +341,7 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('tag=davidporto-21', before)  # «El río» no está: búsqueda de Amazon con el tag
         self.assertIn('rel="sponsored nofollow noopener noreferrer"', before)
         self.assertIn('/autores/luis-gomez/', after)
-        self.assertIn('Revisado el 23 de noviembre de 2026', after)
+        self.assertNotIn('Revisado', after)  # 01/01: ni fuentes ni fecha de revisión a la vista
 
     def test_catalogue_work_drops_amazon_collection_number(self):
         """t22 (24/12): «Una historia romántica: 694» en «Por dónde empezar» de Scurati; la tarjeta no lleva el 694."""

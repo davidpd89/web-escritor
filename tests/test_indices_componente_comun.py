@@ -66,6 +66,33 @@ class IndicesComponenteComunTests(unittest.TestCase):
         self.assertEqual(set(spec) ^ set(BRC.author_hub_spec()), set(), 'los dos spec describen lo mismo')
         self.assertEqual(rows[0]['name'], 'Sello')
 
+    def tarjeta(self, **autor):
+        libros = [{'id': f'b{i}', 'slug': f'libro-{i}', 'titulo': t, 'isbn13': f'978000000000{i}', 'autores': ['Ana Autora'], 'editorial': 'Sello',
+                   'fecha_publicacion': f'20{i}0-01-01', 'descripcion_breve': 'Una casa junto al mar.'} for i, t in enumerate(('Uno', 'Dos'), 1)]
+        fila = {'name': 'Ana Autora', 'books': libros, 'groups': ['novela'], 'categories': ['novela'], 'pairs': [], 'imprint': 'Sello', 'owners': [],
+                'genres': [{'id': x, 'nombre': x.title(), 'tipo': 'genero'} for x in ('romance', 'historica', 'terror')], 'dates': ['2020-01-01'],
+                'latest': '2020-01-01', 'upcoming': [], 'latest_label': '2020', 'upcoming_label': '', 'score': 10,
+                'a': {'slug': 'ana-autora', 'nombre': 'Ana Autora', **autor}}
+        return BRC.author_card(fila)
+
+    def test_la_tarjeta_de_autor_sigue_el_orden_de_la_de_libro(self):
+        # David, 01/01: cada tarjeta empezaba sus bloques a una altura; los huecos se pintan aunque falte el dato.
+        orden = ['catalogue-when', '<h3>', 'catalogue-author"', 'catalogue-byline', 'catalogue-tags', 'catalogue-card__description',
+                 'catalogue-hub-books', 'catalogue-card__actions']
+        for autor in ({}, {'nacimiento': '1842-01-11', 'fallecimiento': '1910-08-26', 'biografia_breve': 'Filósofo y psicólogo.'}):
+            html = self.tarjeta(**autor)
+            sitios = [html.find(x) for x in orden]
+            self.assertNotIn(-1, sitios)
+            self.assertEqual(sitios, sorted(sitios))
+        self.assertIn('1842–1910 · 2 libros', html)
+        self.assertEqual(html.count('#genero='), 2)
+
+    def test_cada_libro_de_la_tarjeta_enlaza_con_su_ficha(self):
+        html = self.tarjeta()
+        caja = html[html.index('catalogue-hub-books'):html.index('</ul>', html.index('catalogue-hub-books'))]
+        self.assertEqual(len(re.findall(r'<li><a href="/recomendaciones/[^"]+">', caja)), 2)
+        self.assertIn('Una casa junto al mar.', html)  # sin biografía ni texto propio, la sinopsis de su libro
+
     def test_los_dos_indices_comparten_filtro_y_recuentos(self):
         rows = [{'categories': ['editorial-a', 'editorial-b'], 'groups': ['novela'], 'owners': ['A', 'B'], 'dates': ['2020-01-01'], 'latest': '2020-01-01',
                  'pairs': [('editorial', 'editorial-a'), ('editorial', 'editorial-b')], 'genres': []}] * 6
@@ -100,7 +127,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
 
     def test_la_portada_de_la_tarjeta_es_un_enlace_con_alt(self):
         # Clase de fallo (pa11y de #2262, H30.2): una imagen que es lo único del enlace con alt vacío. 77 errores en el índice.
-        libro = {'id': 'b1', 'titulo': 'Libro de prueba', 'edicion': 'Rústica', 'isbn13': '9780000000002', 'portada_local': '/assets/reading-covers/isbn-9780000000002.webp',
+        libro = {'id': 'b1', 'slug': 'libro-de-prueba', 'titulo': 'Libro de prueba', 'descripcion_breve': '', 'edicion': 'Rústica', 'isbn13': '9780000000002', 'portada_local': '/assets/reading-covers/isbn-9780000000002.webp',
                  'portada_ancho': 360, 'portada_alto': 545}
         fila = {'p': {'slug': 'sello', 'nombre': 'Sello', 'grupo': 'Sello'}, 'books': [libro], 'groups': ['novela'], 'categories': ['novela'], 'genres': [], 'dates': [],
                 'latest': '', 'upcoming': [], 'latest_label': '', 'upcoming_label': '', 'score': 1, 'owner': 'Sellos independientes', 'authors': 1}
