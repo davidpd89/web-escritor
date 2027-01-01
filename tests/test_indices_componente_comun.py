@@ -25,15 +25,14 @@ def body(name):
 
 class IndicesComponenteComunTests(unittest.TestCase):
     def test_los_dos_indices_delegan_en_el_constructor_comun(self):
-        for name in ('render_authors_index', 'render_publishers_index'):
+        for name in ('render_authors_index', 'render_publishers_index', 'render_sagas_index'):
             self.assertIn('render_hub_index(', body(name), name)
             self.assertLess(len(body(name).splitlines()), 12, f'{name} debe ser una envoltura fina, no otro constructor')
 
     def test_solo_hay_un_constructor_de_indice(self):
         constructores = re.findall(r'^def (render_\w*index\w*)\(', SOURCE, re.M)
         # categorías es un árbol de secciones como géneros (#2796), no un directorio filtrable.
-        permitidos = {'render_hub_index', 'render_authors_index', 'render_publishers_index', 'render_categories_index', 'render_llms_index',
-                      'render_sagas_index'}  # filas de carruseles y árbol de secciones, como el de categorías
+        permitidos = {'render_hub_index', 'render_authors_index', 'render_publishers_index', 'render_sagas_index', 'render_categories_index', 'render_llms_index'}
         self.assertLessEqual(set(constructores), permitidos, 'un índice nuevo debe usar render_hub_index, no su propio constructor')
 
     def test_el_indice_de_editoriales_no_vuelve_a_su_formulario_ni_js_propios(self):
@@ -57,7 +56,7 @@ class IndicesComponenteComunTests(unittest.TestCase):
         # 26/12: las dos tarjetas delegan en hub_card, que pinta la caja común.
         self.assertIn('catalogue-card', body('hub_card'))
         self.assertIn('data-catalogue-book', body('hub_card'))
-        for name in ('author_card', 'publisher_card'):
+        for name in ('author_card', 'publisher_card', 'saga_card'):
             self.assertIn('hub_card(', body(name), name)
         for key in ('base', 'noun_one', 'noun_many', 'card', 'sorts', 'schema_item', 'search_label', 'min_owners'):
             self.assertIn(key, spec)
@@ -113,7 +112,9 @@ class IndicesComponenteComunTests(unittest.TestCase):
         spec.loader.exec_module(pub)
         for base in ('recomendaciones/autores/', 'recomendaciones/editoriales/', 'recomendaciones/'):
             self.assertTrue(pub.allowed_path(base + 'pagina/2/index.html'), base)
-        for hub in (BRC.author_hub_spec(), BRC.publisher_hub_spec()):
+        for hub in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec()):
+            self.assertTrue(pub.allowed_path(BRC.hub_index_path(hub)), hub['key'])
+            self.assertTrue(pub.allowed_path(f"{BRC.CATALOGUE_CARDS_DIR}/{hub['key']}-0.json"), hub['key'])
             self.assertTrue(pub.allowed_path(BRC.catalogue_page_url(3, hub['base']).lstrip('/') + 'index.html'), hub['key'])
 
     def test_un_sello_con_nombre_de_autor_se_distingue_en_el_indice(self):
@@ -173,7 +174,7 @@ class PiezasComunesConElCatalogoTests(unittest.TestCase):
             self.assertNotIn('<select name="orden"', body(name), f'{name}: el orden es sort_select, no una copia')
 
     def test_la_tarjeta_base_de_autores_y_sellos_es_una(self):
-        for name in ('author_card', 'publisher_card'):
+        for name in ('author_card', 'publisher_card', 'saga_card'):
             self.assertIn('hub_card(', body(name), name)
             self.assertNotIn('catalogue-card__ficha', body(name), f'{name}: «Ver ficha» lo pinta hub_card')
             self.assertNotIn('rel="sponsored', body(name), f'{name}: el enlace de Amazon lo pinta hub_card')
@@ -193,6 +194,34 @@ class PiezasComunesConElCatalogoTests(unittest.TestCase):
             # Cada sección visible tiene su icono en el riel plegado.
             for key in re.findall(r'data-facet-group="([a-z]+)"', html):
                 self.assertIn(f'data-catalogue-unfold="{key}"', html, f'{spec["key"]}: sin icono para {key}')
+
+    def test_el_js_reconoce_cada_indice(self):
+        # Sin su clave en HUB, el JS trata el índice como el catálogo de libros y pide los ficheros que no son.
+        js = (ROOT / 'assets' / 'reading-catalogue.js').read_text(encoding='utf-8')
+        claves = re.search(r'const HUB = /\^\(([a-z|]+)\)\$/', js).group(1).split('|')
+        self.assertEqual(set(claves), {s['key'] for s in (BRC.author_hub_spec(), BRC.publisher_hub_spec(), BRC.saga_hub_spec())})
+
+    def test_las_sagas_van_sin_fechas_y_en_femenino(self):
+        html = BRC.render_hub_filters({'categorias': []}, self.ROWS, BRC.hub_facet_counts(self.ROWS), BRC.saga_hub_spec())
+        self.assertIn('data-filter="q"', html)
+        self.assertNotIn('data-filter="desde"', html)  # David, 01/01: «unos filtros más sencillos»
+        self.assertEqual(BRC.saga_hub_spec()['todos'], 'todas las')
+
+    def test_la_tarjeta_de_saga_lleva_al_primer_libro(self):
+        libros = [{'id': f'b{i}', 'slug': f'libro-{i}', 'titulo': t, 'isbn13': f'978000000000{i}', 'autores': ['Ana Autora'], 'editorial': 'Sello',
+                   'fecha_publicacion': f'20{i}0-01-01', 'descripcion_breve': 'Una casa junto al mar.', 'portada_local': '/assets/reading-covers/x.webp',
+                   'portada_ancho': 360, 'portada_alto': 545,
+                   'url_amazon_afiliada': f'https://www.amazon.es/dp/840830530{i}?tag=davidporto-21'} for i, t in enumerate(('Uno', 'Dos'), 1)]
+        fila = {'name': 'La casa', 'books': libros[::-1], 'groups': ['novela'], 'categories': [], 'pairs': [], 'owners': [], 'genres': [], 'dates': ['2020-01-01'],
+                'latest': '2020-01-01', 'upcoming': [], 'latest_label': '2020', 'upcoming_label': '', 'score': 1,
+                's': {'slug': 'la-casa', 'nombre': 'La casa', 'autores': ['Ana Autora'], 'entregas': [{'numero': n, 'libro': b, 'ediciones': [b]} for n, b in enumerate(libros, 1)]}}
+        html = BRC.saga_card(fila)
+        self.assertIn('Primer libro en Amazon <span', html)
+        self.assertIn('aria-label="Primer libro en Amazon: Uno (otra pestaña)"', html)
+        self.assertLess(html.index('<small>n.º 1</small>'), html.index('<small>n.º 2</small>'))
+        self.assertIn('/recomendaciones/sagas/la-casa/', html)
+        fila['s']['entregas'][0]['numero'] = None
+        self.assertIn('Ver en Amazon <span', BRC.saga_card(fila))
 
     def test_orden_por_tamano_lo_entiende_el_js(self):
         js = (ROOT / 'assets' / 'reading-catalogue.js').read_text(encoding='utf-8')

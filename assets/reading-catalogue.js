@@ -256,7 +256,7 @@ const readingOffers = (() => {
   const formatPage = MODE_KEYS.includes(root.dataset.catalogueFormatPage) ? root.dataset.catalogueFormatPage : '';
   // Índices de autores y sellos (26/12): sus datos llegan en indice-<hub>.json (build-reading-catalogue.py, hub_index_files)
   // y no en las 80 páginas del índice; si el JSON falla, se leen las páginas como antes.
-  const HUB = /^(autores|editoriales)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
+  const HUB = /^(autores|editoriales|sagas)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
   const hubFetch = part => fetch(`/recomendaciones/indice-${HUB}${part}.json?v=${encodeURIComponent(root.dataset.catalogueVersion || '')}`, { signal: AbortSignal.timeout(30000) })
     .then(response => { if (!response.ok) throw new Error('Hub index unavailable'); return response.json(); });
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
