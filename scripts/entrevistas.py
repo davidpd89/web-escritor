@@ -293,17 +293,18 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
     lectores = ''.join(f'<div><h3>{t}</h3>{_parrafos(item[k])}</div>' for k, t in (('lectores', 'Lo disfrutará…'), ('se_parece', 'Si te gustó…'),
                        ('empezar', 'Por dónde empezar')) if item.get(k))
     estante = ''.join(
-        '<li>' + (f'<img src="{escape(x["portada"])}" alt="Portada de {escape(x["titulo"])}" width="300" height="450" loading="lazy" decoding="async">'
+        '<li>' + (f'<img src="{escape(x["portada"])}" alt="{escape(x.get("alt") or "Portada de " + x["titulo"])}" width="300" height="450" loading="lazy" decoding="async">'
                   if x.get('portada') else '')
-        + f'<h3>{escape(x["titulo"])}</h3><p class="solapa-estante__autor">{escape(x["autor"])}</p><p>{escape(x["motivo"])}</p>'
-        + (_enlace(x['enlace'], 'Ver el libro') if x.get('enlace') else '') + '</li>' for x in item.get('estanteria', []))
+        + f'<h3>{escape(x["titulo"])}</h3><p class="solapa-estante__autor">{escape(x["autor"])}</p>' + (f'<p>{escape(x["motivo"])}</p>' if x.get('motivo') else '')
+        + (_enlace(x['enlace'], x.get('boton', 'Ver el libro')) if x.get('enlace') else '') + '</li>' for x in item.get('estanteria', []))
     bloques = (('la-chispa', 'El origen', 'La chispa', _parrafos(item.get('chispa', ''))),
                ('trozo-favorito', 'Página marcada', 'Mi trozo favorito', favorito),
                ('conversacion', 'Cara a cara', 'La conversación', _qa(item.get('preguntas', []))),
                ('en-una-linea', 'Sin pensarlo', 'En una línea', f'<dl class="solapa-rapidas">{rapidas}</dl>' if rapidas else ''),
                ('para-quien', 'Para lectores', 'Para quién es', f'<div class="solapa-lectores">{lectores}</div>' if lectores else ''),
                ('cosecha-propia', 'Solo para ti', 'De cosecha propia', _qa(item.get('propias', []), ' solapa-qa--propia')),
-               ('estanteria', 'Lee y recomienda', 'Su estantería', f'<ul class="solapa-estante">{estante}</ul>' if estante else ''))
+               ('estanteria', escape(item.get('estanteria_sobre', 'Lee y recomienda')), escape(item.get('estanteria_titulo', 'Su estantería')),
+                f'<ul class="solapa-estante">{estante}</ul>' if estante else ''))
     secciones = ''.join(
         f'<section class="solapa-bloque" id="{ident}"><header><p class="solapa-etiqueta">{n:02d} · {sobre}</p><h2>{titulo}</h2></header>{dentro}</section>'
         for n, (ident, sobre, titulo, dentro) in enumerate((x for x in bloques if x[3]), 1))

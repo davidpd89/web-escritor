@@ -153,6 +153,20 @@ class Lectura(unittest.TestCase):
                  'fecha': '2027-01-15', 'aprobada': True, **ficha}), encoding='utf-8')
             self.assertEqual(len(entrevistas.load(root)), 1)
 
+    def test_pregunta_copiada_con_algo_detras_y_cabecera_de_cita(self):
+        enviado = [('La entrevista', [(1, 'presentacion', '¿Está bien así?', ''), (2, 'chispa', '¿De dónde salió?', 'La imagen con la que empezó.'),
+                                      (3, 'cajon', '¿Se me ha olvidado algo?', '')])]
+        texto = ('1. ¿Está bien así? (presentación)\nSí.\n\n2. ¿De dónde salió? La imagen con la que empezó.\nDe un café.\n\n'
+                 '3. ¿Se me ha olvidado algo? No, nada.\nOn Fri, 1 Jan 2027 09:52:34 +0100, Ana <ana@ejemplo.es> wrote:')
+        r, _, _ = cuestionario.leer(texto, {'enviado': enviado})
+        self.assertEqual(r, {'presentacion': 'Sí.', 'chispa': 'De un café.', 'cajon': 'No, nada.'})
+
+    def test_recomendacion_contada_de_corrido_va_como_respuesta(self):
+        prosa = 'No suelo recomendar libros a casi nadie porque leo de todo y casi nunca novela, pero mi favorito es uno de terror.'
+        ficha = cuestionario.a_ficha({'estanteria': prosa})
+        self.assertEqual(ficha['estanteria'], [])
+        self.assertEqual([x['r'] for x in ficha['preguntas']], [prosa])
+
 
 class Correos(unittest.TestCase):
     def test_el_primero_lleva_todas_y_cabe_en_gmail(self):

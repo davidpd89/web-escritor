@@ -148,7 +148,7 @@ def correo(dato, partes=NECESARIO + OPCIONAL):
 
 NUMERO = re.compile(r'\s*\*?\s*(\d{1,2})\s*[.):-]+\s*\*?\s*(.*)$')
 CITA = re.compile(r'^\s*(?:>\s?)+')
-CABECERA_CITA = re.compile(r'^\s*(?:El .{5,200}escribió:|De: .+|-{3,} ?Mensaje original.*)\s*$')
+CABECERA_CITA = re.compile(r'^\s*(?:El .{5,200}escribió:|On .{5,200}wrote:|Missatge de .{5,200}:|De: .+|-{3,} ?Mensaje original.*)\s*$')
 
 
 def recordar(ruta, dato):
@@ -185,7 +185,7 @@ def leer(texto, dato=None):
 
     # Contestó arriba con números y dejó el correo original debajo: solo cuenta lo de arriba.
     corte = next((i for i, x in enumerate(lineas) if CABECERA_CITA.match(x) or CITA.match(x)), len(lineas))
-    es_pregunta = lambda x: (m := NUMERO.match(x)) and _llave(m[2]) in por_texto
+    es_pregunta = lambda x: (m := NUMERO.match(x)) and (_llave(m[2]) in por_texto or any(m[2].startswith(p) for _, _, p, _ in mandadas))
     arriba = [x for x in lineas[:corte] if NUMERO.match(x)]
     solo_numeros = len(arriba) >= 2 and not any(map(es_pregunta, arriba))
     if solo_numeros:
@@ -211,6 +211,16 @@ def leer(texto, dato=None):
                 entera += ' ' + CITA.sub('', lineas[i + extra])
             if encontrada:
                 continue
+            # Copió la pregunta y dejó algo pegado detrás (la ayuda, «(presentación)»…) o contestó en la misma línea.
+            texto_de = next((p for n, _, p, _ in mandadas if numero and n == int(numero[1]) and numero[2].startswith(p)), '')
+            if texto_de:
+                actual, resto = por_numero[int(numero[1])], numero[2][len(texto_de):].strip()
+                if resto and _llave(resto) not in ayudas and not re.fullmatch(r'\(.*\)', resto):
+                    respuestas.setdefault(actual, []).append(resto)
+                continue
+        if CABECERA_CITA.match(cruda):  # «El … escribió:», «On … wrote:»: no es parte de la respuesta
+            actual = None
+            continue
         if _llave(re.sub(r'^\s*\*?[01]\d\s+', '', cruda)) in cortes:
             previas = respuestas.get(actual, [])
             while previas and re.fullmatch(r'\s*([01]\d)?\s*', previas[-1]):  # el número suelto que va encima del título
@@ -279,7 +289,11 @@ def a_ficha(respuestas, propias=(), ya=''):
         if destino == 'preguntas':
             ficha['preguntas'].append({'p': c['p'], 'r': r})
         elif destino == 'estanteria':
-            ficha['estanteria'] = [_recomendado(x) for x in r.split('\n') if x.strip()][:3]
+            lineas = [x for x in r.split('\n') if x.strip()]
+            if all(len(x.partition(':')[0].split()) <= 12 for x in lineas):
+                ficha['estanteria'] = [_recomendado(x) for x in lineas][:3]
+            else:  # lo contó de corrido: es una respuesta, no una lista de libros
+                ficha['preguntas'].append({'p': c['p'], 'r': r})
         else:
             ficha[destino] = r
     enlaces = direcciones(f"{web(respuestas, ya)[1]}\n{respuestas.get('web', '')}\n{respuestas.get('redes', '')}")
