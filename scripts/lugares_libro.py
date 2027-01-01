@@ -31,6 +31,7 @@ def cargar(root, limpia=lambda texto: texto):
             if not que or not ciudad or que in vistas:
                 continue
             vistas.add(que)
+            que = que if que[-1] in '.!?…»)' else que + '.'
             sitio = x.get('sitio') or ''
             nombre = f'{sitio}, {ciudad}' if sitio and ciudad.casefold() not in sitio.casefold() else sitio or ciudad
             filas.append({'nombre': nombre, 'pais': '' if pais == nombre else pais, 'que': que, 'url': paginas.get((ciudad, pais), '')})

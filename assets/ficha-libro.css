@@ -132,7 +132,7 @@ html.v1 .bk .bk-caja>h2{margin-bottom:.8rem;}
 /* Escenarios y lugares del libro: nombre del sitio y debajo su frase, en dos columnas si caben. */
 html.v1 .bk .bk-lugares{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr));gap:1rem 2rem;padding:0;list-style:none;font:400 .95rem/1.5 var(--font-ui);}
 html.v1 .bk .bk-lugares li{padding:0;margin:0;}
-html.v1 .bk .bk-lugares a{display:inline-block;padding:.2rem 0;font-weight:600;}
+html.v1 .bk .bk-lugares a,html.v1 .bk .bk-lugares strong{display:inline-block;padding:.2rem 0;font-weight:600;}
 html.v1 .bk .catalogue-edition-data dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 2rem;font:400 .88rem/1.5 var(--font-ui);}
 html.v1 .bk .catalogue-edition-data dl>div{display:grid;grid-template-columns:min(7.5rem,42%) minmax(0,1fr);gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--bk-linea);}
 html.v1 .bk .catalogue-edition-data dt{font-weight:700;}

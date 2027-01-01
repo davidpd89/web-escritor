@@ -49,3 +49,10 @@ def test_la_ficha_de_libro_los_pinta():
     codigo = (ROOT / 'scripts/build-reading-catalogue.py').read_text(encoding='utf-8')
     assert 'BOOK_PLACES.update(lugares_libro.cargar(root, publishable_prose))' in codigo
     assert '+screen+review+places+near+' in codigo
+
+
+def test_la_frase_acaba_siempre_en_punto(tmp_path):
+    (tmp_path / 'data/atlas').mkdir(parents=True)
+    lugares = [{'ciudad': 'Lyon', 'pais': 'Francia', 'que': 'Aquí empieza la trama'}, {'ciudad': 'Roma', 'pais': 'Italia', 'que': 'Aquí acaba.'}]
+    (tmp_path / lugares_libro.DATOS).write_text(json.dumps({'libros': {'x': {'lugares': lugares}}}), encoding='utf-8')
+    assert [x['que'] for x in lugares_libro.cargar(tmp_path)['x']] == ['Aquí empieza la trama.', 'Aquí acaba.']
