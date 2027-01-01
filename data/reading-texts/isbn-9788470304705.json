@@ -1,38 +1,39 @@
 {
   "id": "isbn-9788470304705",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La reunión de dos comedias contrapuestas resulta especialmente pertinente para estudiantes y aficionados al teatro clásico español. El contraste entre Don Juan y Marta permite examinar diferentes formas de construir personajes masculinos y femeninos dentro de la dramaturgia barroca.",
+      "texto": "Interesa a los lectores del teatro clásico que quieren contrastar dos comedias de Tirso de Molina en un solo volumen. Antonio Prieto subraya su oposición entre la posición masculina de Don Juan y el carácter femenino de Marta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su lectura funciona por contraste barroco: El burlador de Sevilla presenta a Don Juan como símbolo viril negativo. Marta la piadosa exterioriza positivamente la condición de su protagonista y muestra la predilección del autor por ella.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La caracterización negativa de Don Juan contrasta con el protagonismo femenino desarrollado en Marta la piadosa. Antonio Prieto examina estas diferencias y su relación con las convenciones del teatro barroco, incluyendo las dudas que han rodeado la atribución de la primera pieza.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El burlador de Sevilla permite estudiar por separado la construcción dramática del seductor Don Juan. Este volumen incorpora también Marta la piadosa y ofrece una perspectiva comparativa sobre la representación de personajes femeninos y masculinos que no proporciona la lectura aislada de la primera obra.",
+      "texto": "Habladme en entrando es una comedia cortesana de Tirso de Molina escrita en 1625. Bellaco sois, Gómez es una comedia de enredo de autoría discutida; aquí la discusión sobre si El burlador es ajeno a Tirso acompaña a Marta.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788411262798"
+        "isbn-9788498165050",
+        "isbn-9791370842307",
+        "isbn-9788498972955"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d01e416355ed936b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa7de858b27a404e",
+  "origen": "meta-web"
 }

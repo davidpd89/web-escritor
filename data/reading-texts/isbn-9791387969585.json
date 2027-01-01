@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Globo de helio interesa a lectores que siguen los libros ilustrados surgidos de escuelas de arte y diseño. Georgina Palazón Gray, de Tarragona, recibió el premio Eva Toldrà por esta obra. Sus 32 páginas corresponden a un proyecto gráfico reconocido en un certamen dedicado a nuevas propuestas de ilustración.",
+      "texto": "Globo de helio interesa a lectores de libros ilustrados y creación gráfica contemporánea. Georgina Palazón Gray recibió por esta obra el premio Eva Toldrà al mejor libro ilustrado surgido de las escuelas de arte y diseño de Catalunya.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El reconocimiento de Globo de helio con el premio Eva Toldrà sitúa el proyecto en el ámbito de la ilustración desarrollada en escuelas de arte y diseño de Catalunya. Su propuesta se presenta como libro ilustrado, con la creación gráfica como componente fundamental.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alice desde el espacio núm. 01 comparte con Globo de helio su pertenencia al ámbito de las publicaciones gráficas. Kiko Urino firma una obra presentada como primera entrega de una serie, mientras Georgina Palazón Gray recibió el premio Eva Toldrà por su libro ilustrado. Globo de helio procede del entorno de las escuelas de arte y diseño.",
+      "texto": "La metamorfosis comparte con Globo de helio el uso del lenguaje gráfico como forma de lectura. El primero adapta una narración literaria clásica al manga; Globo de helio pertenece al ámbito del libro ilustrado y ha recibido el premio Eva Toldrà.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9791387885755"
+        "isbn-9788416540396"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "83363f4db44d1189",
+  "fuente_hash": "8f76d31f6562282a",
   "origen": "copilot-web"
 }

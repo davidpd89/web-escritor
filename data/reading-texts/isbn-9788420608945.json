@@ -1,29 +1,39 @@
 {
   "id": "isbn-9788420608945",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La rivalidad entre Benedicto de Padua y Beatriz interesa a quien lee la comedia de ingenio de William Shakespeare. Los dos son adversarios irreconciliables y ambos muestran su mordacidad, su sarcasmo y su desdén por el amor.",
+      "texto": "Interesa a los lectores de comedias de William Shakespeare que disfrutan con los duelos verbales entre adversarios. Benedicto de Padua y Beatriz se enfrentan con su ingenio mordaz y su desdén del amor entre jardines y fiestas cortesanas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su conflicto avanza a lomos de los equívocos, las traiciones y los imprevistos de su trama. Los enemigos jurados acaban, para su propia sorpresa, en la compañía que menos esperaban y en el lugar al que prometieron no ir.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Romeo y Julieta convierte la rivalidad de dos familias en tragedia del amor. Mucho ruido y pocas nueces, compuesta en 1598, lleva la enemistad de Benedicto y Beatriz a los equívocos.",
+      "texto": "Romeo y Julieta concentra la historia de amor más célebre de William Shakespeare en clave trágica. La tempestad funde lo real con lo mágico; Mucho ruido y pocas nueces, compuesta en 1598, apuesta por la burla mutua de Benedicto y Beatriz.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420651408"
+        "isbn-9791370311384",
+        "isbn-9791399252316",
+        "isbn-9788491044123"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0f93b70226fa869a",
+  "fuente_hash": "fba8c8ebfbd74a1b",
   "origen": "meta-web"
 }

@@ -1,37 +1,39 @@
 {
   "id": "isbn-9788426728289",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a las programadoras y a los programadores que quieren entrar en el Deep Learning con Python. Jordi Torres Viñals combina los principios teóricos con la codificación práctica en Keras y TensorFlow.",
+      "texto": "Se lo recomendaría a los programadores con poca experiencia y a los profesionales experimentados que quieren entrar en el Deep Learning con sus propios proyectos. Jordi Torres Viñals combina los principios teóricos con la codificación práctica en Python y con la API Keras de TensorFlow.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "titulo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las redes neuronales convolucionales, las recurrentes y las Generative Adversarial Network se conocen desde la práctica. El código de acceso de la primera página permite descargar los códigos del libro en Marcombo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Redes convolucionales, recurrentes y Generative Adversarial Network se presentan con código accesible desde la primera página. El uso es trazar una ruta de entrada y entender qué puede y qué no puede hacer esta tecnología.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Inteligencia artificial y física pregunta qué comparten las leyes del universo y los algoritmos que aprenden, de Jorge Bravo Abad. Python Deep Learning cambia esa pregunta por la codificación con Keras y TensorFlow 2.",
+      "texto": "Python Machine Learning abarca el aprendizaje automático en sentido amplio. Inteligencia artificial con Python recorre machine learning y deep learning paso a paso; aquí el centro es Keras sobre TensorFlow y las redes neuronales actuales.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410675353"
+        "isbn-9788426742803",
+        "isbn-9788426727206"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c0c98673f6924059",
+  "fuente_hash": "9a2b0025eb02d2ef",
   "origen": "meta-web"
 }

@@ -1,31 +1,26 @@
 {
   "id": "isbn-9788416636518",
-  "familia": "infantil",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para los lectores desde los 6 años que ya coleccionan los databooks y quieren el segundo, el Libro de batalla. No trae un capítulo nuevo: describe más personajes del universo Naruto y recoge las nuevas técnicas de combate, para consultar datos mientras se sigue la serie principal.",
+      "texto": "A partir de 6 años, interesa a los lectores de Naruto que consultan sus personajes y sus técnicas fuera del manga. Masashi Kishimoto firma este segundo databook, centrado en describir a más personajes de su universo.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 6 años, sus 320 páginas en tapa blanda se leen por consultas, con traducción de Daruma Serveis Lingüistics S.L. Es el Libro de batalla dentro de las guías oficiales.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Su contenido es de consulta: quiénes pueblan el universo Naruto y qué nuevas técnicas de combate utilizan. No avanza una historia, sino que ordena la información del manga shônen para volver a ella cuando aparece un personaje.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto Guía nº 03 Libro de personajes: Guía oficial de personajes: 3 (Manga Artbooks) amplía a 143 personajes y 115 técnicas. Naruto Guía nº 01 Formación de combate: Guía oficial de personajes: 1 (Manga Artbooks) abre la colección.",
+      "texto": "Naruto Guía nº 03 Libro de personajes amplía el universo con un total de 143 personajes del mundo ninja. Naruto Guía nº 01 Formación de combate fue la primera guía oficial; esta segunda añade personajes y técnicas nuevas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -39,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "573a7f8b6bff33a0",
+  "fuente_hash": "ff8311c797b807fa",
   "origen": "meta-web"
 }

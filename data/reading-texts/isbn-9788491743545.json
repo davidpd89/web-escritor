@@ -1,40 +1,46 @@
 {
   "id": "isbn-9788491743545",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El festival del tomo 20 de My Hero Academia interesa desde los 9 años a lectores que disfrutan con momentos escolares entre conflictos de superhéroes. La celebración busca recuperar la alegría, aunque persisten amenazas oscuras. El volumen relaciona la diversión con la responsabilidad de proteger a los demás.",
+      "texto": "A partir de 9 años, el tomo 20 cambia el combate por el festival anual de My Hero Academia. Kohei Horikoshi pone a los héroes a buscar diversión y a hacer sonreír a quien vive en la oscuridad.",
+      "evidencias": [
+        "edad_recomendada",
+        "titulo",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años recomendados encuentran aquí un respiro festivo dentro de un shônen de héroes. La parte delicada es esa oscuridad que define a algunos personajes, más emocional que violenta en este volumen.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Los 9 años son la edad recomendada para este manga de 200 páginas. La historia gira alrededor de un festival escolar y combina actividades festivas con una amenaza vinculada a personajes oscuros. La primera edición incorpora un tarjetero, un complemento relacionado con la publicación.",
+      "modulo": "encaje_documentado",
+      "texto": "Una fiesta de ensueño una vez al año obliga a pensar qué significa ser héroe fuera de la pelea. Hacer sonreír se vuelve la tarea, y el contraste con quienes cargan oscuridad da el conflicto.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 19 también desarrolla la preparación de un festival escolar, con música y un ambiente de descanso. My Hero Academia nº 03 se sitúa en una etapa anterior de las clases. El tomo 20 continúa la celebración y contrapone la alegría del festival con la presencia de una amenaza.",
+      "texto": "My Hero Academia continúa en el tomo siguiente con los nômu otra vez en plena ciudad. Este volumen 20 baja la amenaza al festival, así que funciona como pausa luminosa antes de volver al peligro urbano.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
-      "enlaces": [
-        "isbn-9788491735342",
-        "isbn-9788416816613"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f16a4af754b752cf",
-  "origen": "copilot-web"
+  "fuente_hash": "43296ebf13cc9201",
+  "origen": "meta-web"
 }
