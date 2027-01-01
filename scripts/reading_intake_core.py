@@ -199,6 +199,7 @@ def _collective(name: str) -> str:
 AUTORES_UNIFICADOS = {
     # 30/12: mismo identificador de Amazon o de Wikidata, comprobado libro a libro.
     'Sun Tzu': ('Sunzi',),
+    'Constantinos Cavafis': ('Konstantínos P. Kaváfis',),
     'Aristóteles': ('Aristotle',),
     'Yevgueni Zamiatin': ('Evgueni Zamiatin',),
     'Disney': ('Disney Disney',),
@@ -483,16 +484,30 @@ def _surname_first(name: str) -> str:
     return " ".join(first + last)
 
 
+# Firmas de una sola palabra que Amazon escribe como nombre y apellido a la vez («Stendhal Stendhal»). Van en lista porque
+# «Asato Asato» o «Yi Yi» son seudónimos reales que se escriben así.
+_UNA_PALABRA = frozenset((
+    "atolonia", "babycatface", "buho", "charlyokei", "clodett", "collins", "cristinini", "daruma", "edumaterial", "flavio",
+    "hubert", "jota", "manucraft", "raf", "rulo", "samantha", "stendhal", "troll", "zarola"))
+# Nombre de pila y primer apellido iguales de verdad: Hossein Hossein-Mohand firma así.
+_PILA_COMO_APELLIDO = frozenset(("hossein",))
+
+
 def _drop_repeated(name: str) -> str:
-    """«Vvaa Vvaa», «Anonimo Anonimo»: la fuente escribe dos veces seguidas una firma colectiva. Se queda una.
-    «Asato Asato» o «Yi Yi» son seudónimos reales que se escriben repetidos y no se tocan."""
+    """La fuente escribe dos veces seguidas la firma («Vvaa Vvaa», «Lady Pecas Lady Pecas») o el nombre de pila («Gemma
+    Gemma Lienas»). Se queda una. No se tocan los apellidos iguales («Luis Pérez Pérez», «Pérez Pérez Luis»), las
+    iniciales («J. J. Benítez») ni los seudónimos reales («Asato Asato»). 01/01/2027: 50 firmas del catálogo."""
     words = name.split(" ")
     half = len(words) // 2
     if len(words) % 2 == 0 and half and _fold(" ".join(words[:half])) == _fold(" ".join(words[half:])):
         once = " ".join(words[:half])
-        # Tres palabras o más escritas dos veces enteras («Karina & Marina Karina & Marina») ya no son un seudónimo.
-        if _collective(once) != once or half >= 3:
+        if _collective(once) != once or _fold(once) in _UNA_PALABRA or (half >= 2 and len(_fold(once)) > 3):
             return once
+        return name
+    first = _fold(words[0])
+    if (len(words) >= 3 and words[1][0].isalpha() and first == _fold(words[1]) and len(first) >= 4
+            and not first.endswith("ez") and first not in _PILA_COMO_APELLIDO | {"garcia"}):
+        return " ".join(words[1:])
     return name
 
 
