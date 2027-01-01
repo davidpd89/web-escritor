@@ -3537,9 +3537,10 @@ def format_box(b, compact=False, anchor=None, trial=True):
             # Rebajado y además en Kindle+: las dos cosas (28/12; la rebaja escondía que se puede leer gratis).
             if compact and f == 'ebook' and f in trials:
                 cells.append(card_trial_cell(f, trials[f], included(b, f), compra=False))
-    # La película, la serie o la banda sonora del libro (David, 27/12): una fila, solo donde la hay.
+    # La película, la serie o la banda sonora del libro (David, 27/12): una fila, solo donde la hay. Sin slug no hay ficha
+    # a la que llevar «Reparto y datos» (tarjetas sueltas de las pruebas: KeyError desde #3649).
     if compact:
-        cells.append(extras_amazon.fila_tarjeta(b, book_tag(b, by_format), HOY or site_clock.site_today().isoformat(), url(b)))
+        cells.append(extras_amazon.fila_tarjeta(b, book_tag(b, by_format), HOY or site_clock.site_today().isoformat(), url(b) if b.get('slug') else ''))
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
