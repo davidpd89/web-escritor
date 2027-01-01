@@ -32,6 +32,23 @@ class NombreYNumero(unittest.TestCase):
         self.assertEqual(self.saga(libro('La asistenta'), libro('El secreto (La asistenta 2)'), libro('La jefa (La asistenta 3)')),
                          [('La asistenta', [(1, 'La asistenta'), (2, 'El secreto (La asistenta 2)'), (3, 'La jefa (La asistenta 3)')])])
 
+    def test_la_serie_de_dos_autores_sale_entera_la_firme_quien_la_firme_primero(self):
+        """01/01/2027: «Blue Lock» salía dos veces en la ficha de Muneyuki Kaneshiro, con 14 y 13 tomos."""
+        def tomo(n, *autores, serie='Blue Lock'):
+            return libro(f'{serie} nº {n:02d}', saga_amazon={'nombre': serie, 'numero': n}) | {'autores': list(autores)}
+        juntos = self.saga(tomo(1, 'Nomura', 'Kaneshiro'), tomo(2, 'Kaneshiro', 'Nomura'), tomo(3, 'Nomura', 'Kaneshiro'), tomo(4, 'Kaneshiro', 'Nomura'))
+        self.assertEqual([[n for n, _ in entregas] for _, entregas in juntos], [[1, 2, 3, 4]])
+        # Un tomo suelto de cada firma también forma serie.
+        self.assertEqual(len(self.saga(tomo(1, 'Nomura', 'Kaneshiro'), tomo(2, 'Kaneshiro', 'Nomura'))), 1)
+        # Dos series que solo comparten el nombre siguen siendo dos.
+        self.assertEqual(len(self.saga(tomo(1, 'Nomura'), tomo(2, 'Nomura'), tomo(3, 'Otra'), tomo(4, 'Otra'))), 2)
+
+    def test_dos_numeraciones_de_la_misma_serie_no_se_mezclan(self):
+        def tomo(n, titulo, *autores):
+            return libro(titulo, saga_amazon={'nombre': 'Murena', 'numero': n}) | {'autores': list(autores)}
+        self.assertEqual(len(self.saga(tomo(1, 'El púrpura', 'Dufaux', 'Delaby'), tomo(4, 'Las espinas', 'Dufaux', 'Delaby'),
+                                       tomo(2, 'Arena', 'Delaby', 'Dufaux'), tomo(4, 'Los que van a morir', 'Delaby', 'Dufaux'))), 2)
+
     def test_serie_de_del_texto_del_autor_conserva_las_tildes(self):
         """30/12 (run 52796291660): «Serie de divulgación histórica» (Jesús Barranco Reyes) salía «Divulgacion historica»:
         la clave quita «Serie de» y ningún nombre escrito casaba, así que se enseñaba la clave sin tildes."""
