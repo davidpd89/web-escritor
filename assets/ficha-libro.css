@@ -192,6 +192,8 @@ html.v1 .bk .bk-motivos>li>div{flex:1;min-width:0;}
 html.v1 .bk .bk-motivos strong{font:700 1rem/1.35 var(--font-ui);}
 html.v1 .bk .bk-motivos strong a{line-height:inherit;}
 html.v1 .bk .bk-motivos strong a::after{content:"";position:absolute;inset:0;border-radius:12px;}
+html.v1 .bk .bk-motivos :is(p a,strong a+a){position:relative;z-index:1;}
+html.v1 .bk .bk-motivos strong a+a::after{content:none;}
 html.v1 .bk .bk-motivos p{margin:.35rem 0 0;color:#384250;font:400 .88rem/1.55 var(--font-ui);}
 html.v1 .bk .bk-motivos__portada{flex:none;width:76px;}
 html.v1 .bk .bk-motivos__portada img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 3px 8px rgba(23,20,18,.18);}

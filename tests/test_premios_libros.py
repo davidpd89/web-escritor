@@ -281,7 +281,7 @@ class Paginas(unittest.TestCase):
     def test_ganadores_del_mas_reciente_al_mas_antiguo_con_enlace_a_autor_y_a_la_obra(self):
         html = build.render_premio(self.paginas[0], self.data, self.plantilla)
         lista = re.search(r'id="premio-ganadores".*?</ul>', html, re.S).group(0)
-        self.assertEqual(re.findall(r'<small>(\d{4})', lista), ['2003', '2002', '2001'])
+        self.assertEqual(re.findall(r'<p>(\d{4})', lista), ['2003', '2002', '2001'])
         for a in self.gente:
             self.assertIn(build.author_url(a), lista)
         self.assertIn('libro-1-0/', lista)
@@ -291,6 +291,17 @@ class Paginas(unittest.TestCase):
         self.assertEqual(html.count('<h1'), 1)
         for bloque in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             json.loads(bloque)
+
+    def test_las_fichas_con_portada_no_pierden_enlaces_ni_repiten_libro(self):
+        libro = self.data['libros'][0]
+        html = build.fichas_con_portada('x', 'Autores', 'de autores', [('/a/', 'Ana', '2 libros', [libro]), ('/b/', 'Blas', '1 libro', [libro]), (None, 'Coro', '1 libro', [])])
+        self.assertEqual([html.count(f'<strong><a href="{u}">') + html.count(f'<li><a href="{u}">') for u in ('/a/', '/b/')], [1, 1])
+        self.assertIn('<span>Coro</span>', html)
+        self.assertIn('Otros 2', html)
+
+    def test_el_indice_por_letras_agrupa_y_cuenta(self):
+        html = build.por_letras('x', 'Todos', [('bea', '<li>Bea</li>'), ('ana', '<li>Ana</li>'), ('1984', '<li>1984</li>'), ('ada', '<li>Ada</li>')])
+        self.assertEqual(re.findall(r'<h3>(.+?) <small>\((\d+)\)', html), [('0-9', '1'), ('A', '2'), ('B', '1')])
 
     def test_el_indice_lleva_a_cada_premio_con_pagina(self):
         conf = {**CONF, 'grupos': CONF['grupos']}
