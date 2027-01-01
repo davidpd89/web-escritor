@@ -247,7 +247,7 @@ def genre_channel_cta(group, source="book", config=None):
     )
 
 
-FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=5">'
+FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=6">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
 PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=4">'

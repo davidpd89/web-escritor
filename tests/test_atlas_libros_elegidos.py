@@ -22,6 +22,13 @@ class LibrosElegidos(unittest.TestCase):
         self.assertIn(PAGES["oxford"]["books_title"], html)
         self.assertIsNotNone(re.search(r'href="#atlas-libros"', html))
 
+    def test_la_cabecera_no_cuenta_ceros_ni_deja_el_hueco_sin_portadas(self):
+        """Oxford decía «0 libros» junto a un recuadro gris sin una sola portada."""
+        for path in sorted((ROOT / "atlas-literario").glob("*/index.html")):
+            with self.subTest(slug=path.parent.name):
+                self.assertNotRegex(path.read_text(encoding="utf-8"), r"\b0 (?:libros|autores|lugares)\b")
+        self.assertIn("atlas-abanico__img", (ROOT / "atlas-literario/oxford/index.html").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()
