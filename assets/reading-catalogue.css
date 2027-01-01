@@ -77,25 +77,21 @@ html.v1 .catalogue-details li>a:not(.catalogue-buy-link){padding-block:3px;}
 html.v1 .catalogue-details dl,html.v1 .catalogue-edition-data dl{display:grid;grid-template-columns:minmax(0,.5fr) minmax(0,1fr);gap:.65rem 1rem;font-size:.9rem;}
 html.v1 .catalogue-details dt{font-weight:600;}
 html.v1 .catalogue-details dd{margin:0;min-width:0;overflow-wrap:anywhere;}
-html.v1 .catalogue-buy{padding:.6rem 1rem;border:1px solid var(--catalogue-rule);background:var(--catalogue-pale);box-shadow:inset 3px 0 0 var(--catalogue-gold);}
-html.v1 .catalogue-buy summary span{display:block;padding-left:1.1rem;font-size:.75rem;font-weight:400;}
-html.v1 .catalogue-buy ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;padding:0;list-style:none;}
+
 html.v1 .catalogue-buy-link{width:100%;}
-html.v1 .catalogue-price a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.3em;min-height:44px;max-width:100%;}
-html.v1 .catalogue-price{color:var(--catalogue-blue);font:600 .95rem/1.5 var(--font-ui);}
+
 html.v1 .catalogue-empty{padding:2rem 0;border-bottom:1px solid var(--catalogue-rule);max-width:65ch;}
 html.v1 .catalogue-end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding:1.5rem 0;border-top:1px solid var(--catalogue-blue);}
 html.v1 .catalogue-end a{color:var(--catalogue-blue);}
-html.v1 .catalogue-author-page section{padding-block:2rem;}
-html.v1 .catalogue-author-page h2{color:var(--catalogue-blue);font:400 clamp(1.8rem,3vw,3rem)/1.15 var(--font-display);overflow-wrap:anywhere;}
+
 html.v1 .catalogue-author-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:1.25rem;list-style:none;padding:0;}
 html.v1 .catalogue-author-books li{display:flex;flex-direction:column;gap:.5rem;padding:1rem;border:1px solid var(--catalogue-rule);border-top:2px solid var(--catalogue-blue);}
 html.v1 .catalogue-author-books a{overflow-wrap:anywhere;color:var(--catalogue-blue);}
 html.v1 .catalogue-author-books li>a:not(.catalogue-buy-link){font-family:var(--font-display);font-weight:400;line-height:1.2;}
-html.v1 .catalogue-author-books img,html.v1 .catalogue-index__image{width:auto;max-width:120px;max-height:180px;object-fit:contain;margin:0;}
+html.v1 .catalogue-author-books img{width:auto;max-width:120px;max-height:180px;object-fit:contain;margin:0;}
 @media(max-width:1000px){html.v1 .catalogue-grid{grid-template-columns:repeat(auto-fill,minmax(min(180px,100%),1fr));}}
 @media(max-width:700px){ html.v1 .catalogue-book-heading h1{font-size:clamp(1.35rem,6vw,1.9rem);line-height:1.15;}}
-@media(max-width:450px){html.v1 .catalogue-filter-grid,html.v1 .catalogue-results-head{grid-template-columns:minmax(0,1fr);}  html.v1 .catalogue-buy ul{grid-template-columns:minmax(0,1fr);} html.v1 .catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;} html.v1 .catalogue-card{gap:.4rem;padding:.5rem;} html.v1 .catalogue-card__cover{max-height:190px;} html.v1 .catalogue-author-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}}
+@media(max-width:450px){html.v1 .catalogue-filter-grid,html.v1 .catalogue-results-head{grid-template-columns:minmax(0,1fr);}  html.v1 .catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;} html.v1 .catalogue-card{gap:.4rem;padding:.5rem;} html.v1 .catalogue-card__cover{max-height:190px;} html.v1 .catalogue-author-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;}}
 @media print{html.v1 .catalogue-filters,html.v1 .catalogue-results-head label{display:none!important;} html.v1 .catalogue-grid{display:block;} html.v1 .catalogue-card{break-inside:avoid;}}
 html.v1 .catalogue-results-controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;}
 html.v1 .catalogue-results-controls label,html.v1 .catalogue-results-controls select{min-width:0;max-width:100%;}
@@ -143,7 +139,7 @@ html.v1 .catalogue-refine-toggle{display:none!important;}
   html.v1 .reading-catalogue .catalogue-refine-toggle[aria-expanded="true"]{background:var(--catalogue-blue);color:#fff;}
   html.v1 .catalogue-refine-toggle>span[aria-hidden]{margin-left:auto;font-size:1.4rem;line-height:1;}
   html.v1 .catalogue-refine-toggle[aria-expanded="true"]>span[aria-hidden]{transform:rotate(45deg);}
-  html.v1 .catalogue-refine-count:empty{display:none;}
+
   html.v1 .catalogue-refine:not([data-open]){display:none;}
 
 }
@@ -240,7 +236,6 @@ html.v1 .catalogue-related__controls button:disabled{border-color:var(--catalogu
 /* Fichas de autor y sello: rejilla densa y homogénea,con portada también en los índices. */
 html.v1 .catalogue-author-books li>a{display:flex;flex-direction:column;gap:.75rem;font-size:1.25rem;}
 
-html.v1 .reading-catalogue .catalogue-index__bio{color:var(--catalogue-ink);opacity:.82;}
 /* Tarjeta estrecha: novedad encima y fecha debajo, sin separador. */
 html.v1 .catalogue-card .catalogue-when{flex-direction:column;align-items:flex-start;gap:0;}
 html.v1 .catalogue-card .catalogue-novelty{font-size:1.15rem;line-height:1.3;}
@@ -254,8 +249,6 @@ html.v1 .catalogue-format.is-trial strong{font-size:.9rem;white-space:normal;ove
 html.v1 a.catalogue-format:focus-visible{background:var(--catalogue-gold);color:var(--catalogue-deep,var(--color-accent));}
 @media(hover:hover){html.v1 a.catalogue-format:hover{background:var(--catalogue-gold);color:var(--catalogue-deep,var(--color-accent));}}
 html.v1 .catalogue-format.is-primary{border-color:#c7861a;background:#fff1cc;box-shadow:inset 0 0 0 1px #c7861a;}
-html.v1 .catalogue-format.is-missing{border:1px dashed var(--catalogue-rule);background:#f4f4f2;color:#67635e;}
-html.v1 .catalogue-format.is-missing strong{color:#67635e;font-weight:600;}
 
 html.v1 .catalogue-format strong:has(.catalogue-format__off,.catalogue-format__papel){display:flex;flex-wrap:wrap;align-items:center;gap:.1em .3em;}
 html.v1 .catalogue-format__off{padding:0 .3em;border-radius:4px;background:#b3261e;color:#fff;font:700 .72em/1.5 var(--font-ui);font-style:normal;vertical-align:.1em;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
@@ -276,7 +269,7 @@ html.v1 .reading-catalogue .catalogue-facet__search{min-height:40px;margin:.2rem
 /* Índice de autores: mismo motor y rejilla que el catálogo; retrato en lugar de portada. */
 html.v1 .catalogue-authors-hub .catalogue-card__cover{max-width:100%;min-width:0;align-items:center;}
 html.v1 .catalogue-authors-hub .catalogue-author-photo{max-width:100%;}
-html.v1 .catalogue-author-page{overflow-wrap:anywhere;} html.v1 .reading-catalogue h2{overflow-wrap:anywhere;}
+ html.v1 .reading-catalogue h2{overflow-wrap:anywhere;}
 html.v1 .catalogue-author-photo{display:block;width:min(100%,180px);aspect-ratio:1;height:auto;border-radius:50%;object-fit:cover;object-position:50% 25%;}
 html.v1 .catalogue-author-photo--initials{display:grid;place-items:center;background:var(--catalogue-blue);color:#fff;font:400 clamp(2rem,4vw,3.2rem)/1 var(--font-display);letter-spacing:.02em;box-shadow:inset 0 0 0 4px var(--catalogue-gold);}
 html.v1 .catalogue-photo-credits{columns:2 18rem;padding-left:1.1rem;font:400 .9rem/1.5 var(--font-ui);overflow-wrap:anywhere;}
@@ -293,8 +286,6 @@ html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-car
 @media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{max-height:140px;}html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover .catalogue-author-photo{width:140px;height:140px;max-width:100%;margin-inline:auto;}}
 /* Ficha de autor: retrato a la izquierda, datos a la derecha; en móvil, apilado. */
 
-html.v1 .catalogue-author-figure{margin:0;}
-html.v1 .catalogue-author-figure figcaption{margin-top:.5rem;}
 html.v1 .catalogue-author-hero .catalogue-author-life{font-size:1rem;}
 html.v1 .catalogue-author-hero div>p:not([class]){max-width:65ch;line-height:1.65;}
 
@@ -311,7 +302,6 @@ html.v1 .catalogue-author-books .catalogue-buy-link{margin-top:auto;gap:.4rem;ju
 @media(max-width:450px){html.v1 .catalogue-author-books .catalogue-buy-link{gap:.25rem;padding:.55rem .4rem;font-size:.74rem;}}
 html.v1 .catalogue-author-books p a{font:inherit;}
 html.v1 .catalogue-faq details{margin:.5rem 0;}
-@media(max-width:600px){html.v1 .catalogue-author-figure .catalogue-author-photo{width:5.5rem;} }
 
 html.v1 .catalogue-author-start a,html.v1 .catalogue-author-works a{display:inline-block;min-height:24px;line-height:24px;vertical-align:top;}
 /* Un enlace inline-block/inline-flex mide lo que su palabra más larga: */
@@ -542,7 +532,6 @@ html.v1 .reading-catalogue .catalogue-results-controls .catalogue-sort select{wi
 }
 html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
 
-@media(max-width:820px){html.v1 .catalogue-views__long{display:none;}}
 /* ---------- Tarjeta de libro sin caja (maqueta aprobada el 11/12/2026) ---------- */
 html.v1 .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:2.75rem 1.25rem;}
 html.v1 .catalogue-card[data-card="libro"]{position:relative;display:flex;flex-direction:column;gap:0;padding:.4rem .6rem .75rem;border:0;border-top:0;background:none;box-shadow:none;contain-intrinsic-size:auto 800px;}
@@ -592,7 +581,7 @@ html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-f
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card [data-cell-format="pantalla"] .catalogue-format,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format.is-trial{grid-template-columns:fit-content(47%) minmax(0,1fr);}html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card [data-cell-format="pantalla"] .catalogue-format>span:first-child,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format.is-trial>span:first-child{overflow-wrap:normal;}html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card [data-cell-format="pantalla"] .catalogue-format strong,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format.is-trial strong{text-align:right;white-space:normal;overflow-wrap:normal;line-height:1.15;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:hover,html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:focus-visible{background:none;color:var(--color-text);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card a.catalogue-format:hover strong{color:var(--color-accent);}
-html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format.is-missing strong{color:var(--color-muted);font-size:var(--text-xs);font-weight:500;}
+
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__off{line-height:1;border-radius:0;padding:0;background:none;}
 /* Pie: ficha contorneada y compra con más peso; ambos mantienen sus enlaces. */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__actions{display:grid;align-items:stretch;gap:.5rem;margin-top:0;padding-top:.8rem;font-size:var(--text-sm);}
@@ -654,7 +643,7 @@ html.v1 .catalogue-author-books li>a>span:last-child{display:block;margin-top:.5
 html.v1 .catalogue-author-books li>a:hover>span:last-child{color:var(--color-accent-hover);text-underline-offset:.2em;}
 html.v1 .catalogue-author-books .catalogue-when{margin:.45rem 0 0;font-size:.68rem;letter-spacing:.06em;color:#6b4a00;}
 html.v1 .catalogue-author-books li>p:not(.catalogue-when):not(.catalogue-index__bio){margin:.3rem 0 0;color:#171412;font:600 .8125rem/1.4 var(--font-ui);}
-html.v1 .catalogue-author-books .catalogue-index__bio{margin:.4rem 0 0;color:#4a5056;opacity:1;font:400 .78rem/1.5 var(--font-ui)}
+
 html.v1 .catalogue-author-books li>a{text-decoration:none!important;background-image:none!important;}
 html.v1 .catalogue-author-books li>a:hover>span:last-child{text-decoration:underline!important;}
 

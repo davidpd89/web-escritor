@@ -4755,6 +4755,12 @@ def catalogue_first_tap_files(ctx, hubs):
         files[f'{CATALOGUE_CARDS_DIR}/inicio-{slug}.json'] = json.dumps(
             {'version': ctx['version'], 'total': len(mine[slug]), 'nivel': level, 'hijos': dict(sorted(kids.items())),
              'tarjetas': [f'{_CARD_START}{attrs}>{inner}</li>' for attrs, inner in shown]}, ensure_ascii=False, separators=(',', ':')) + '\n'
+    # La casilla Kindle+ de la vista Kindle (David, 01/01): mismas tarjetas del catálogo, el JS les pone la vista.
+    plus = [b for b in ctx['books'] if in_default_view(b, ctx['anchor'], ctx['group_of'][b['id']]) and 'ebook' in book_formats(b) and included(b, 'ebook')]
+    if plus:
+        files[f'{CATALOGUE_CARDS_DIR}/inicio-{KINDLE_UNLIMITED}.json'] = json.dumps(
+            {'version': ctx['version'], 'total': len(plus), 'tarjetas': [f'{_CARD_START}{attrs}>{inner}</li>' for attrs, inner in (cards[b['id']] for b in plus[:CATALOGUE_PAGE_SIZE])]},
+            ensure_ascii=False, separators=(',', ':')) + '\n'
     return files
 
 

@@ -95,7 +95,7 @@ class CatalogueIndexTest(unittest.TestCase):
         chips = re.findall(r'<input type="checkbox" value="([^"]+)" data-show-only data-facet-for="grande"', self.pages[0])
         prefix = f'{builder.CATALOGUE_CARDS_DIR}/inicio-'
         self.assertTrue(chips)
-        self.assertEqual({f'{prefix}{c}.json' for c in chips}, set(self.tap))
+        self.assertEqual({f'{prefix}{c}.json' for c in chips}, set(self.tap) - {f'{prefix}{builder.KINDLE_UNLIMITED}.json'})
         visible = [b for b in self.ctx['books'] if builder.in_default_view(b, self.ctx['anchor'], None)]
         for chip in chips:
             data = json.loads(self.tap[f'{prefix}{chip}.json'])
@@ -116,6 +116,23 @@ class CatalogueIndexTest(unittest.TestCase):
             self.assertEqual(shown, ids[:builder.CATALOGUE_PAGE_SIZE])
             for li in data['tarjetas']:
                 self.assertTrue(any(li in page for page in self.pages), li[:200])
+
+    def test_kindle_plus_file_is_the_kindle_view_with_its_box_ticked(self):
+        """La casilla Kindle+ de la vista Kindle se pinta con su fichero: los libros con Kindle incluido, en su orden."""
+        books = [dict(b) for b in self.ctx['books']]
+        kindle = [b for b in books if builder.in_default_view(b, self.ctx['anchor'], None) and 'ebook' in builder.book_formats(b)]
+        self.assertGreater(len(kindle), 2)
+        today = builder.HOY or builder.site_clock.site_today().isoformat()
+        for b in books:
+            b.pop('formatos_en_suscripcion', None)
+        name = f'{builder.CATALOGUE_CARDS_DIR}/inicio-{builder.KINDLE_UNLIMITED}.json'
+        self.assertNotIn(name, builder.catalogue_first_tap_files({**self.ctx, 'books': books}, self.pages))
+        for b in kindle[::2]:
+            b['formatos_en_suscripcion'] = {'ebook': today}
+        data = json.loads(builder.catalogue_first_tap_files({**self.ctx, 'books': books}, self.pages)[name])
+        self.assertEqual((data['version'], data['total']), (self.ctx['version'], len(kindle[::2])))
+        shown = [re.search(r' data-book-id="([^"]*)"', li)[1] for li in data['tarjetas']]
+        self.assertEqual(shown, [b['id'] for b in kindle[::2]][:builder.CATALOGUE_PAGE_SIZE])
 
     def test_search_files_hold_every_book_under_each_word_of_its_title_and_author(self):
         """La primera búsqueda se pinta con estos ficheros: ningún libro puede faltar en el de una palabra suya."""
