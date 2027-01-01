@@ -179,6 +179,12 @@ def main() -> int:
                 errors.append(f"{rel}: ISBN {isbn} listado pero sin entrada en data/recommendations-evidence.json")
                 continue
 
+            # Una ficha completa lleva su portada: sin ella la lista queda en texto plano.
+            if "rec-book-title" in body:
+                cover = re.search(r'class="rec-cover" src="/([^"?]+)', body)
+                if cover is None or not (root / cover.group(1)).is_file():
+                    errors.append(f"{rel}: ISBN {isbn} sin portada (rec-cover con fichero existente)")
+
             visible_isbn = ISBN_TEXT_RE.search(body)
             if visible_isbn and visible_isbn.group(1) != isbn:
                 errors.append(f"{rel}: ISBN visible {visible_isbn.group(1)!r} no coincide con data-isbn={isbn!r}")

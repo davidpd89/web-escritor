@@ -54,6 +54,16 @@ test('el artículo o el «don» del título no lo deja detrás de los libros que
   assert.equal(filtrar(sombras, { q: 'la sombra' }, { today: '2026-12-31' }).ids[0], 'con');
 });
 
+test('en una serie o marca, el subtítulo no gana a los libros principales', () => {
+  // «harry potter» daba primero «Harry Potter: Artefactos del Mundo Mágico» y, detrás, las novelas (01/01).
+  const novelas = Array.from({ length: 9 }, (_, i) => ({ ...libro('novela' + i, `Harry Potter y la aventura ${i}`, 'J. K. Rowling'), published: `2025-01-0${9 - i}` }));
+  const objetos = { ...libro('objetos', 'Harry Potter: Artefactos del Mundo Mágico', 'Jody Revenson'), published: '2020-01-01' };
+  const entero = { ...libro('entero', 'Harry Potter', 'Ana Ruiz'), published: '2010-01-01' };
+  assert.deepEqual(filtrar([objetos, entero, ...novelas], { q: 'harry potter' }, { today: '2027-01-01' }).ids, ['entero', ...novelas.map(b => b.bookId), 'objetos']);
+  // Con pocos títulos no es una serie: el título sin subtítulo sigue siendo el más exacto.
+  assert.equal(filtrar([objetos, ...novelas.slice(0, 3)], { q: 'harry potter' }, { today: '2027-01-01' }).ids[0], 'objetos');
+});
+
 test('sin palabra parecida, lo pegado se conserva', () => {
   const sinAlana = LIBROS.filter(b => b.bookId !== 'alana');
   assert.deepEqual(filtrar(sinAlana, { q: 'alanna' }, { today: '2026-12-20' }).ids, ['pegada']);
