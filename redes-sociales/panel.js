@@ -7,7 +7,8 @@ const updatedEl = document.getElementById('social-updated');
 const number = new Intl.NumberFormat('es-ES', {useGrouping: 'always'});
 
 // The HTML ships the last published figures; live JSON refines them. A value that is
-// not fresh (expired JSON or the shipped figure) is still shown, marked approximate.
+// not fresh (expired JSON or the shipped figure) is still shown, marked approximate
+// once it is more than 15 days old.
 // Cards marked data-static (networks outside the JSON) keep their printed figure.
 // Pinterest's card leads with views, so only the total includes its followers.
 function render(fresh, known) {
@@ -17,14 +18,16 @@ function render(fresh, known) {
     // An expired JSON value never replaces a newer figure already printed in the page.
     const older = last && shipped.observed_at && String(last.observed_at).slice(0, 10) < shipped.observed_at;
     const pick = live?.followers != null ? live : last?.followers != null && !older ? last : shipped;
-    return {followers: pick.followers, approx: pick !== live};
+    const recent = Date.now() - Date.parse(pick.observed_at || '') < 15 * 864e5;
+    return {followers: pick.followers, approx: pick !== live && !recent};
   };
   const rows = [];
   for (const value of grid.querySelectorAll('[data-followers-of][data-value]')) {
     const id = value.dataset.followersOf;
     const shipped = {followers: Number(value.dataset.value), observed_at: value.dataset.observed || null};
     const pick = value.dataset.static ? {followers: shipped.followers, approx: false} : pickOf(id, shipped);
-    rows.push({id, ...pick});
+    // data-extra: a second account of the same network that the snapshot does not cover.
+    rows.push({id, ...pick, followers: pick.followers + Number(value.dataset.extra || 0)});
   }
   const pinterest = pickOf('pinterest', {followers: Number(totalEl.dataset.pinterest), observed_at: null});
   rows.push({id: 'pinterest', ...pinterest, approx: false, hidden: true});

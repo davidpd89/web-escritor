@@ -123,3 +123,5 @@ html.v1 [data-family="redes-sociales"] .social-cta img{display:inline-block;widt
   html.v1 [data-family="redes-sociales"] .social-card__cta,html.v1 [data-family="redes-sociales"] .social-cta__button,html.v1 [data-family="redes-sociales"] .social-hero__cta,html.v1 [data-family="redes-sociales"] .social-bubble,html.v1 [data-family="redes-sociales"] .social-more__ico,html.v1 [data-family="redes-sociales"] .social-reach__ico{max-width:100%;overflow-wrap:anywhere;border:1px solid ButtonText}
   html.v1 [data-family="redes-sociales"] .social-reach__bar span{border:1px solid CanvasText}
 }
+/* Enlace secundario dentro de una tarjeta (perfil personal de Facebook): por encima de la tarjeta, que es clicable. */
+html.v1 [data-family="redes-sociales"] .social-card__blurb a{position:relative;z-index:2;color:inherit;text-decoration:underline;text-underline-offset:.15em}
