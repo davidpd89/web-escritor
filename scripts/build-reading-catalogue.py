@@ -33,7 +33,7 @@ from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_shell import inject_shell_auto
 from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre worktrees
-from reading_grupo_sello import grupo_en_texto
+from reading_grupo_sello import grupo_para_mostrar
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
 from reading_intake_core import strip_shouting, decode_text_entities, credit_key, display_author_page, display_credits, display_publisher
 from reading_titles import display_title, etiqueta_paginas
@@ -2525,9 +2525,10 @@ def all_publisher_records(root=ROOT):
 
 
 def con_grupo_del_texto(p):
-    """El registro con el grupo que nombra su presentación, solo si el catálogo no lo conoce (copia: no toca la caché)."""
-    grupo = publisher_is_independent(p) and grupo_en_texto(p['nombre'], (PUBLISHER_TEXTS.get(p['slug']) or {}).get('intro'))
-    return {**p, 'grupo': grupo} if grupo else p
+    """El registro con el grupo que se enseña: el del catálogo ya limpio o, si no lo hay, el de su presentación (copia: no
+    toca la caché). Sin grupo queda el propio nombre, que es como el catálogo guarda los independientes."""
+    intro = (PUBLISHER_TEXTS.get(p['slug']) or {}).get('intro')
+    return {**p, 'grupo': grupo_para_mostrar(p['nombre'], p.get('grupo'), intro) or p['nombre']}
 
 
 def book_publisher_slug(b):
