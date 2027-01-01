@@ -398,7 +398,8 @@ try {
     const context = await browser.newContext({ viewport: { width: 390, height: 900 } });
     const page = await context.newPage();
     await page.goto(`${BASE}/recomendaciones/libros/coraline-edicion-ilustrada-coleccion-salamandra-middle-grade-9788418637032/`);
-    assert.match(await page.locator('main h1').innerText(), /^Coraline( · .+)?$/); // homónimo: el H1 añade el autor
+    // Homónimo: el H1 añade el autor en su propia línea; textContent lee el texto, no la maquetación.
+    assert.match((await page.locator('main h1').textContent()).trim(), /^Coraline( · .+)?$/);
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
     const coverLink = page.locator('.catalogue-cover-panel > a');
     assert((await page.locator('a[data-purchase-format]').evaluateAll(as => as.map(a => a.getAttribute('href')))).includes(await coverLink.getAttribute('href')), 'la portada lleva a uno de los formatos de compra');

@@ -39,7 +39,7 @@ try {
     await page.goto(base + '/recomendaciones/libros/' + b.slug + '/');
     // El H1 es el título limpio (display_title): un prefijo no vacío del original, sin el paréntesis de colección. Si otra
     // ficha comparte título, book_headings le añade « · autor/editorial/formato» para distinguirlas (H1 único).
-    const h1 = await page.locator('main h1').innerText();
+    const h1 = (await page.locator('main h1').textContent()).trim(); // innerText parte la línea de la edición
     const clean = h1.split(' · ')[0];
     assert.ok(clean && b.titulo.startsWith(clean), `${b.slug}: «${clean}» (H1 «${h1}») no es prefijo de «${b.titulo}»`);
     await page.locator('.catalogue-book-cover, .pcover').first().evaluate(el => (el.decode ? el.decode() : null));
