@@ -24,6 +24,8 @@ GUIA = RAIZ / 'assets' / 'guia-web.js'
 
 # (zona, selector) → motivo por el que puede no estar en la muestra de páginas.
 OPCIONALES = {
+    ('catalogo', '#section-menu-0'): 'lo monta v1-editorial-interior-v4.js con menu.json',
+    ('catalogo', '#section-menu-1'): 'lo monta v1-editorial-interior-v4.js con menu.json',
     ('autor', '#sagas'): 'solo los autores con series',
     ('autor', '#empezar'): 'solo los autores con libros destacados',
     ('autor', '#parecidos'): 'solo los autores con parecidos',
