@@ -256,7 +256,7 @@ const readingOffers = (() => {
   const formatPage = MODE_KEYS.includes(root.dataset.catalogueFormatPage) ? root.dataset.catalogueFormatPage : '';
   // Índices de autores y sellos (26/12): sus datos llegan en indice-<hub>.json (build-reading-catalogue.py, hub_index_files)
   // y no en las 80 páginas del índice; si el JSON falla, se leen las páginas como antes.
-  const HUB = /^(autores|editoriales|sagas)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
+  const HUB = /^(autores|editoriales|sagas|traductores|ilustradores|narradores|actores|directores|musicos)$/.test(root.dataset.catalogueHub || '') ? root.dataset.catalogueHub : '';
   const hubFetch = part => fetch(`/recomendaciones/indice-${HUB}${part}.json?v=${encodeURIComponent(root.dataset.catalogueVersion || '')}`, { signal: AbortSignal.timeout(30000) })
     .then(response => { if (!response.ok) throw new Error('Hub index unavailable'); return response.json(); });
   const pageCount = Number.parseInt(staticNav?.dataset.cataloguePageCount || (formatPage && root.dataset.cataloguePageCount) || '', 10);
@@ -2054,6 +2054,8 @@ const readingOffers = (() => {
       // «Sagas» marcada: cada saga junta y sus libros en orden de lectura.
       if (v.orden === 'editorial' && v.saga?.length) { const s = c => c.dataset.saga || '\uffff'; return s(a).localeCompare(s(b), 'es') || nullable(dateOf(a), dateOf(b)); }
       if (v.orden === 'editorial' && v.estado === 'proximos') return nullable(dateOf(a), dateOf(b));
+      // Reparto, dirección y música: por defecto, quien más películas y series tiene.
+      if (v.orden === 'editorial' && root.dataset.catalogueOrden === 'score') return (Number(b.dataset.score) || 0) - (Number(a.dataset.score) || 0) || nullable(dateOf(a), dateOf(b), true);
       switch (v.orden) {
         case 'editorial': case 'fecha_desc': case 'fecha_asc': return nullable(dateOf(a), dateOf(b), v.orden !== 'fecha_asc');
         case 'paginas_asc': case 'paginas_desc': return nullable(Number(a.dataset.pages) || null, Number(b.dataset.pages) || null, v.orden === 'paginas_desc');

@@ -198,7 +198,7 @@ TRACKED_ASSETS = {
     "lista-busca.js": "3",
     "reading-list.css": "2",
     "reading-catalogue.css": "122",
-    "reading-catalogue.js": "122", "entrevista.css": "3",
+    "reading-catalogue.js": "123", "entrevista.css": "3",
     "entrevista.js": "1",
     "catalogue-authors.css": "2",
     "catalogue-authors.js": "4",

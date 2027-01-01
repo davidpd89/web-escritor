@@ -649,6 +649,9 @@ def retired_pages(data, root):
     last_sagas = max(1, -(-len(build.amazon_sagas(data)) // build.CATALOGUE_PAGE_SIZE))
     pages += [p.relative_to(root).as_posix() for p in (root / 'recomendaciones/sagas/pagina').glob('*/index.html')
               if p.parent.name.isdigit() and int(p.parent.name) > last_sagas]
+    for oficio, gente in {**build.oficios(data), **build.gente_pantalla(data)}.items():
+        pages += [p.relative_to(root).as_posix() for p in (root / build.persona_hub_spec(oficio)['base'].strip('/') / 'pagina').glob('*/index.html')
+                  if p.parent.name.isdigit() and int(p.parent.name) > build.personas_page_count(gente)]
     # Continuaciones de sello (issue #1828): sobran las que pasan del último número con los libros publicados.
     for p in (root / 'recomendaciones/editoriales').glob('*/pagina/*/index.html'):
         n = sum(build.book_publisher_slug(b) == p.parents[2].name for b in published)
