@@ -61,6 +61,12 @@ class SignosDeFuenteTest(unittest.TestCase):
         self.assertEqual(libro['otros_papeles'], [{'papel': 'Ilustrador', 'nombre': "Alejandro O'Keeffe"}])
         self.assertEqual(reading_normalizar.normalizar([libro]), 0)
 
+    def test_la_firma_escrita_dos_veces_se_queda_en_una(self):
+        libro = {'ilustradores': ['Ana Ana Ruiz'], 'traductores': ['Daruma Daruma', 'Celestial Connection Celestial Connection']}
+        self.assertGreater(reading_normalizar.normalizar([libro]), 0)
+        self.assertEqual(libro['traductores'], ['Daruma', 'Celestial Connection'])
+        self.assertEqual(reading_normalizar.normalizar([libro]), 0)
+
     def test_la_ficha_de_amazon_se_compara_con_los_nombres_ya_arreglados(self):
         """Si no, el mismo narrador parecería otro y el audiolibro perdería su duración."""
         spec = importlib.util.spec_from_file_location('auditoria', Path(reading_normalizar.__file__).with_name('reading-amazon-audit.py'))

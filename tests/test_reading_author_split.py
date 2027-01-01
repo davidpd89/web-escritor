@@ -321,6 +321,18 @@ class AuthorSplitTest(unittest.TestCase):
         self.assertEqual(split_authors(split_authors([entidad])), [entidad])
         self.assertEqual(split_authors(["Lucía Ruiz Lafita, Delirium"]), ["Lucía Ruiz Lafita", "Delirium"])
 
+    def test_firma_o_nombre_de_pila_escritos_dos_veces(self):
+        for raw, limpio in (('Lady Pecas Lady Pecas', 'Lady Pecas'), ('Ram V Ram V', 'Ram V'), ('Yi Yi Yi Yi', 'Yi Yi'),
+                            ('Stendhal Stendhal', 'Stendhal'), ('Gemma Gemma Lienas', 'Gemma Lienas'),
+                            ('Emilia Emilia Pardo Bazán', 'Emilia Pardo Bazán')):
+            with self.subTest(raw=raw):
+                self.assertEqual(split_authors([raw]), [limpio])
+                self.assertEqual(split_authors([limpio]), [limpio])
+        for real in ('Asato Asato', 'Yi Yi', 'Luis David Pérez Pérez', 'Pérez Pérez Luis', 'J. J. Benítez', 'C. C. Hunter',
+                     'Hossein Hossein Mohand', 'Marina Tena Tena', 'Mexico (Mexico State)'):
+            with self.subTest(real=real):
+                self.assertEqual(split_authors([real]), [real])
+
     def test_handles_and_repeated_names(self):
         self.assertEqual(split_authors(["Úrsula Perona @ursulaperonapsicologa"]), ["Úrsula Perona"])
         self.assertEqual(split_authors(["Pablo R. Coca (@occimorons)"]), ["Pablo R. Coca"])

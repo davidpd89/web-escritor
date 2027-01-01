@@ -13,7 +13,7 @@ import re
 import unicodedata
 from datetime import date
 
-from reading_intake_core import Y_EN_NOMBRE, clean_author, clean_title, split_authors, strip_shouting
+from reading_intake_core import Y_EN_NOMBRE, _drop_repeated, clean_author, clean_title, split_authors, strip_shouting
 from reading_signos import reparar_signos, tildes_sueltas
 from reading_titles import fix_mojibake
 
@@ -342,17 +342,22 @@ def normalizar_textos_de_ficha(book):
     return cambios
 
 
+def _persona(nombre):
+    return _drop_repeated(tildes_sueltas(nombre))
+
+
 def normalizar_personas(book):
-    """«Alejandro O´Keeffe» -> «Alejandro O'Keeffe» en quien traduce, ilustra o narra, y en los demás papeles."""
+    """«Alejandro O´Keeffe» -> «Alejandro O'Keeffe» en quien traduce, ilustra o narra, y en los demás papeles.
+    También la firma escrita dos veces: «Daruma Daruma» -> «Daruma»."""
     cambios = 0
     for key in ('traductores', 'ilustradores', 'narradores'):
         nombres = book.get(key)
         if isinstance(nombres, list):
-            cambios += _set(book, key, [tildes_sueltas(n) if isinstance(n, str) else n for n in nombres])
+            cambios += _set(book, key, [_persona(n) if isinstance(n, str) else n for n in nombres])
     papeles = book.get('otros_papeles')
     if isinstance(papeles, list):
         cambios += _set(book, 'otros_papeles', [
-            {**p, 'nombre': tildes_sueltas(p['nombre'])} if isinstance(p, dict) and isinstance(p.get('nombre'), str) else p
+            {**p, 'nombre': _persona(p['nombre'])} if isinstance(p, dict) and isinstance(p.get('nombre'), str) else p
             for p in papeles])
     return cambios
 
