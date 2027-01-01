@@ -763,8 +763,13 @@ PENDING_CODE = ('scripts/reading-texts.py', 'scripts/build-reading-catalogue.py'
 TRAMO_CARRIL = re.compile(rb'^# <carril>.*?^# </carril>', re.S | re.M)
 
 
+# 01/01: las páginas de saga (#3600) no tocaban ningún libro y aun así obligaron a validar otra vez 49.000 textos: más de
+# una hora con las IA gastando el turno en fichas de poco valor. De este fichero cuenta solo lo que usa la cola.
+USOS_DE_LA_COLA = {'pending', 'payload', 'saved_summary', 'source_hash', 'vigente', 'validate_block'}
+
+
 def codigo_de_payload(codigo):
-    return TRAMO_CARRIL.sub(b'', codigo)
+    return parte_usada(TRAMO_CARRIL.sub(b'', codigo), USOS_DE_LA_COLA)
 
 
 def codigo_del_catalogo(codigo, propio):
@@ -777,7 +782,8 @@ def _codigo_al_arrancar():
     propio, generador = leido['scripts/reading-texts.py'], 'scripts/build-reading-catalogue.py'
     if (ROOT / generador).exists():
         leido[generador] = codigo_del_catalogo(leido[generador], propio)
-    return [codigo_de_payload(codigo) for codigo in leido.values()]
+    leido['scripts/reading-texts.py'] = codigo_de_payload(propio)
+    return list(leido.values())
 
 
 CODIGO_AL_ARRANCAR = _codigo_al_arrancar()
