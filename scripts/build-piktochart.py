@@ -261,8 +261,7 @@ def cabeza() -> str:
             {'@type': 'ListItem', 'position': n, 'name': nombre, 'item': u} for n, (nombre, u) in enumerate((
                 ('Inicio', 'https://davidportodiaz.com/'), ('Herramientas', 'https://davidportodiaz.com/herramientas/'),
                 ('Piktochart', URL)), 1)]},
-        {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
-            {'@type': 'Question', 'name': p, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for p, r in PREGUNTAS]},
+        # Sin FAQPage: el sitio lo retiró (A.7, tests/test-faq-schema-retirement.py); las preguntas siguen visibles.
     ]
     return ''.join(f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>\n' for d in datos)
 
