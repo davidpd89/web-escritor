@@ -16,6 +16,7 @@ class Repaso(unittest.TestCase):
         self.assertEqual(entrevista_libro.centimos('29\n,\n95€'), 2995)
         self.assertEqual(entrevista_libro.centimos('Versión Kindle 5,99\xa0€ con un ahorro'), 599)
         self.assertIsNone(entrevista_libro.centimos(''))
+        self.assertEqual(entrevista_libro.centimos('Versión Kindle 0,00€ 0,00€ o 0,89 € para comprar'), 89)
 
     def test_fondo_transparente_va_en_azul(self):
         with tempfile.TemporaryDirectory() as carpeta:
