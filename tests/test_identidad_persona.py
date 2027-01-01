@@ -20,7 +20,7 @@ tildes = m.copy_tildes
 
 
 def persona(nombre, oficio):
-    return {'nombre': nombre, 'url': f'/recomendaciones/{oficio}/{m.slugify(nombre)}/', 'oficio': oficio}
+    return {'nombre': nombre, 'slug': m.slugify(nombre), 'url': f'/recomendaciones/{oficio}/{m.slugify(nombre)}/', 'oficio': oficio}
 
 
 def nodos(nombre, *oficios_suyos, autores=()):
@@ -39,8 +39,9 @@ def test_la_misma_identidad_en_todos_sus_oficios():
 
 
 def test_con_ficha_de_autor_manda_la_suya():
-    autor = {'nombre': 'Ana Norte', 'slug': 'ana-norte'}
-    ids = {n['@id'] for n in nodos('Ana Norte', 'ilustradores', 'actores', autores={'Ana Norte': autor})}
+    autor = {'nombre': 'Ana Norte', 'slug': 'ana-norte', 'wikidata': 'Q5'}
+    with mock.patch.object(m, 'personas_fotos', lambda data: {'ana-norte': {'qid': 'Q5', 'foto': None}}):
+        ids = {n['@id'] for n in nodos('Ana Norte', 'ilustradores', 'actores', autores={'Ana Norte': autor})}
     assert ids == {m.SITE + m.author_url(autor) + '#person'}
 
 

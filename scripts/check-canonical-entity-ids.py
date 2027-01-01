@@ -90,7 +90,10 @@ def walk(node, found):
         # checker exists to catch, so it's excluded from the collision check
         # below entirely (its own @id is never itself required to be the
         # canonical one).
-        if types_of(node) & WATCHED_TYPES and "exampleOfWork" not in node:
+        # A person who only shares the name of an author says so (persona_jsonld in
+        # build-reading-catalogue.py): the John Williams of the film scores is not
+        # the one who wrote Stoner.
+        if types_of(node) & WATCHED_TYPES and not {"exampleOfWork", "disambiguatingDescription"} & node.keys():
             name, entity_id = node.get("name"), node.get("@id")
             if isinstance(name, str) and isinstance(entity_id, str) and not THIRD_PARTY_ID.search(entity_id.strip()):
                 found.append((name.strip(), entity_id.strip()))

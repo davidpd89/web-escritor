@@ -77,6 +77,7 @@ CONTENT_GLOBS = (
     'data/reading-texts/*.json',
     'data/reading-audiolibros.json',
     'data/reading-pantalla.json',
+    'data/reading-personas-fotos.json',
     'data/reading-author-texts/*.json',
     'data/reading-publisher-texts/*.json',
     'data/reading-screen-texts/*.json',
