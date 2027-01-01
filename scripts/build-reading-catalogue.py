@@ -3538,7 +3538,7 @@ def format_box(b, compact=False, anchor=None, trial=True):
                 cells.append(card_trial_cell(f, trials[f], included(b, f), compra=False))
     # La película, la serie o la banda sonora del libro (David, 27/12): una fila, solo donde la hay.
     if compact:
-        cells.append(extras_amazon.fila_tarjeta(b, book_tag(b, by_format), HOY or site_clock.site_today().isoformat()))
+        cells.append(extras_amazon.fila_tarjeta(b, book_tag(b, by_format), HOY or site_clock.site_today().isoformat(), url(b)))
     if compact:
         # The enclosing region already names Amazon; retain format, price and new-tab hint.
         cells = [cell.replace(' en Amazon (otra pestaña)', ' (otra pestaña)').replace(' comprobado en Amazon</span>', ' comprobado</span>') for cell in cells]
@@ -6034,16 +6034,6 @@ def fichas_con_portada(ident, titulo, cuales, fichas, resto='Otros', unidad=''):
     if len(fila) < 4:
         return ficha_seccion(ident, esc(titulo), motivos((b, f'<strong><a href="{destinos[b["id"]][0]}">{esc(destinos[b["id"]][1])}</a></strong>', dato) for b, dato in fila) + mas)
     return carousel(ident, titulo, titulo, cuales, fila, authors=False, destinos=destinos, more=mas)
-
-
-def por_letras(ident, titulo, fichas, papel=True):
-    """Índice completo de la A a la Z, una letra por pliegue, como el de sagas. `fichas`: [(slug, <li> ya en HTML)]."""
-    letras = {}
-    for slug, item in sorted(fichas, key=lambda x: x[0]):
-        letras.setdefault(slug[0].upper() if slug[0].isalpha() else '0-9', []).append(item)
-    return ficha_seccion(ident, titulo, ''.join(
-        '<details class="bk-caja bk-plegada"><summary><h3>' + l + ' <small>(' + miles(len(items)) + ')</small></h3></summary><ul class="bk-ranking'
-        + (' bk-ranking--papel' if papel else '') + '">' + ''.join(items) + '</ul></details>' for l, items in sorted(letras.items())))
 
 
 AUTHOR_CAROUSEL = (3, 12)  # con menos de 3 obras más, el autor ya sale en «También te puede interesar»
@@ -8632,6 +8622,7 @@ def render_parecidos(b, picks, data, template):
 # Páginas «del libro a la pantalla» (David, 27/12: contenido propio de las películas y de la música para quien busca la
 # película). Una por obra con texto propio (scripts/reading-screen-texts.py): sin él no hay página, solo la caja de la ficha.
 PANTALLA_BASE = '/recomendaciones/en-pantalla/'
+PANTALLA_NOMBRE = 'Qué cambia del libro a la pantalla'
 PANTALLA_LIBROS = 24  # libros de la obra o de su saga que enseña la página
 PANTALLA_VISTA = 9  # adaptaciones antes del desplegable
 
@@ -8717,7 +8708,7 @@ def render_pantalla(g, data, template):
     faq = pantalla_continuacion(g, mejores[0], data) + ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
     fuentes = ('<ul>' + ''.join('<li>' + (fuente_enlazada(f['url'], f['titulo']) if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in t['fuentes'])
                + '</ul><p class="catalogue-source">Texto revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) + '. Las fechas, el reparto y la dirección son de Wikidata.</p>')
-    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Del libro a la pantalla', PANTALLA_BASE), (g['nombre'], g['url'])]
+    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), (PANTALLA_NOMBRE, PANTALLA_BASE), (g['nombre'], g['url'])]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + nombre + '</li>'
     body = (ficha_pestanas([(i, x) for i, x, on in (('pantalla-versiones', 'Versiones', True), ('pantalla-diferencias', 'Libro y pantalla', True), ('pantalla-musica', 'Música', musica),
                                                     ('pantalla-libros', 'Libros', True), ('pantalla-faq', 'Preguntas', faq)) if on])
@@ -8744,34 +8735,58 @@ def render_pantalla(g, data, template):
     return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
 
 
-def render_pantalla_indice(paginas, data, template):
-    """Índice de las obras con página, de la A a la Z, con lo que se ha hecho de cada una."""
-    canonical, n = SITE + PANTALLA_BASE, len(paginas)
-    trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Del libro a la pantalla', PANTALLA_BASE)]
-    crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">Del libro a la pantalla</li>'
-    orden = sorted(paginas, key=lambda g: obras_pantalla.plano(g['nombre']))
-    summary = f'{miles(n)} obras con película o serie: qué cambia respecto al libro, qué leer antes y su banda sonora.'
-    firma = lambda g: ', '.join(a for a in g['libros'][0][1]['autores'][:1] if a not in COLLECTIVE_AUTHORS)  # noqa: E731
-    anios = lambda g: sorted({p['anio'] for p in g['piezas']})  # noqa: E731
-    dato = lambda g: ' · '.join(x for x in (firma(g), ', '.join(map(str, anios(g)[-3:]))) if x)  # noqa: E731
-    leidos = audit_ratings()
+def obra_rows(paginas, data, anchor):
+    """Una fila por obra con película o serie. Las más leídas primero; su fecha es la de su última película o serie."""
+    index, leidos, rows = category_index(data), audit_ratings(), []
     opiniones = lambda b: (leidos.get(b['id']) or (0, 0))[1]  # noqa: E731
-    ficha = lambda g: (g['url'], g['nombre'], dato(g), sorted((b for _, b in g['libros']), key=opiniones, reverse=True))  # noqa: E731
-    leida = lambda g: max(opiniones(b) for _, b in g['libros'])  # noqa: E731
-    filas = ''.join(fichas_con_portada('pantalla-' + i, titulo, 'de ' + titulo.lower(), [ficha(g) for g in sorted(orden, key=clave, reverse=True)[:FILA_FICHAS]])
-                    for i, titulo, clave in (('leidas', 'Las más leídas', leida), ('recientes', 'Llevadas hace menos a la pantalla', lambda g: anios(g)[-1])))
-    # «La asistenta» va en la A: con el artículo, media lista caía en la E y en la L.
-    items = [(re.sub(r'^(?:el|la|los|las|un|una) (?=.)', '', obras_pantalla.plano(g['nombre']).strip()) or g['slug'], '<li><a href="' + g['url'] + '">' + esc(g['nombre']) + '</a> <small>' + esc(dato(g)) + '</small></li>') for g in orden]
-    main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + '<header class="bk-continuacion"><h1>Del libro a la pantalla</h1><p>' + esc(summary) + ' <a class="text-action" href="/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA
-            + '">Ver todos los libros con película o serie</a></p></header>' + busca_en_lista('Busca una obra o su autor') + filas + por_letras('pantalla-obras', 'Todas, de la A a la Z', items) + '</main>')
-    schema = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': 'Libros llevados al cine y a series', 'description': summary, 'inLanguage': 'es',
-         'dateModified': max(g['texto']['fecha_revision'] for g in paginas), 'mainEntity': {'@id': canonical + '#lista'}},
-        {'@type': 'ItemList', '@id': canonical + '#lista', 'numberOfItems': n, 'itemListElement': [
-            {'@type': 'ListItem', 'position': i + 1, 'url': SITE + g['url'], 'name': g['nombre']} for i, g in enumerate(orden)]}, _breadcrumb_schema(trail)]}
-    page = render_detail_page(template, main, canonical, 'Libros llevados al cine y a series | David Porto Díaz', summary, schema, orden[0]['libros'][0][1])
-    return page.replace('</head>', FICHA_CSS + PERFIL_CSS + '</head>', 1)
+    for g in paginas:
+        libros = sorted((b for _, b in g['libros']), key=opiniones, reverse=True)
+        anio = max(int(p['anio']) for p in g['piezas'])
+        latest = min(f'{anio}-01-01', anchor)
+        rows.append({**entity_stats(libros, data, index, anchor), 'g': g, 'leidos': libros, 'name': g['nombre'], 'owners': [], 'score': opiniones(libros[0]),
+                     'latest': latest, 'dates': [latest], 'upcoming': [], 'upcoming_label': '', 'cuando': f'Lo último · {anio}'})
+    return sorted(rows, key=lambda r: (-r['score'], [-ord(c) for c in r['latest']], r['name'].casefold()))
+
+
+def obra_card(r, lazy=True):
+    """La tarjeta de una obra llevada a la pantalla: la portada y la compra de su libro más leído, y sus películas y series."""
+    g, libros = r['g'], r['leidos']
+    piezas = sorted(g['piezas'], key=lambda p: int(p['anio']), reverse=True)
+    star = next((b for b in libros if amazon_destination(b)), libros[0])
+    autores = [a for a in star['autores'] if a not in COLLECTIVE_AUTHORS][:2]
+    enlace = amazon_destination(star) or amazon_author_destination({'nombre': autores[0] if autores else g['nombre']}, libros)
+    cover = '<span class="catalogue-cover-box">' + image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"])) + '</span>'
+    filas = ''.join(f'<li><a href="{g["url"]}"><span>{esc(p["titulo"])}</span><small>{esc(str(p["anio"]))}</small></a></li>' for p in piezas[:HUB_CARD_BOOKS])
+    buscable = ' '.join([g['nombre'], *dict.fromkeys(x for b in libros for x in (*b['autores'], b['titulo'])), *dict.fromkeys(p['titulo'] for p in piezas)])
+    return hub_card(r, g, PANTALLA_BASE, cover, buscable, g['url'], enlace, ', '.join(autores), (f'{len(piezas)} {extras_amazon.que_son(piezas)}',), hub_text(libros, g['texto']),
+                    books_html=f'<ul class="catalogue-hub-books" aria-label="Películas y series de {esc(g["nombre"])}">{filas}</ul>', buy_text='Libro en Amazon',
+                    amazon_label='Libro en Amazon: ' + display_title(star['titulo']))
+
+
+OBRA_HUB_SORTS = (('editorial', 'Las más leídas'), ('fecha_desc', 'Llevadas hace menos a la pantalla'), ('nombre', 'Nombre · A–Z'))
+
+
+def obra_hub_spec():
+    return {'key': 'pantalla', 'hub_class': 'catalogue-sagas-hub', 'base': PANTALLA_BASE, 'noun_one': 'obra', 'noun_many': 'obras', 'todos': 'todas las', 'crumb': PANTALLA_NOMBRE,
+            'h1': PANTALLA_NOMBRE, 'h2': 'Las obras', 'lead': 'En la página de cada obra están las diferencias entre el libro y su película o su serie, qué conviene leer antes y su banda sonora.',
+            'quiz': '', 'min_owners': 2, 'fechas': False, 'search_label': 'Buscar por obra, autor, película o serie', 'search_placeholder': 'Obra, autor o película',
+            'title': 'Del libro a la película o la serie: qué cambia | David Porto Díaz',
+            'description': '{n} obras con película o serie: qué cambia respecto al libro, qué leer antes y su banda sonora.',
+            'other_link': f'<a class="text-action" href="{FORMAT_PAGES["pantalla:" + extras_amazon.EN_PANTALLA]["url"]}">Todos los libros con película o serie</a>',
+            'card': obra_card, 'sorts': lambda rows: OBRA_HUB_SORTS, 'orden': 'score',
+            'schema_item': lambda r: {'@type': 'WebPage', 'name': r['name'], 'url': SITE + r['g']['url']}}
+
+
+def render_pantalla_indice(paginas, data, template, page_number=1):
+    """Las obras con página, con el mismo componente que los autores y las sagas (David, 01/01: «tiene un formato diferente»)."""
+    rows = una_vez('filas-pantalla', (paginas, data), lambda: obra_rows(paginas, data, data_anchor(published_books(data))))
+    return render_hub_index(obra_hub_spec(), rows, published_books(data), template, data, page_number)
+
+
+def pantalla_index_files(paginas, data, template):
+    rows = una_vez('filas-pantalla', (paginas, data), lambda: obra_rows(paginas, data, data_anchor(published_books(data))))
+    return {**{catalogue_page_url(n, PANTALLA_BASE).lstrip('/') + 'index.html': render_pantalla_indice(paginas, data, template, n) for n in range(1, personas_page_count(paginas) + 1)},
+            **hub_index_files(obra_hub_spec(), rows)}
 
 
 def pantalla_registry_entries(paginas):
@@ -8779,8 +8794,11 @@ def pantalla_registry_entries(paginas):
         return []
     comun = {'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary',
              'audience': ['reader'], 'jobs': ['buscar-lecturas']}
-    return [{'id': 'reading-index-en-pantalla', 'url': PANTALLA_BASE, 'label': 'Libros llevados al cine y a series', 'shortLabel': 'Del libro a la pantalla', **comun,
+    return [{'id': 'reading-index-en-pantalla', 'url': PANTALLA_BASE, 'label': PANTALLA_NOMBRE, 'shortLabel': PANTALLA_NOMBRE, **comun,
              'sourceFile': PANTALLA_BASE.lstrip('/') + 'index.html'}] + [
+        {'id': f'reading-page-en-pantalla-{n}', 'url': catalogue_page_url(n, PANTALLA_BASE), 'label': f'{PANTALLA_NOMBRE}: página {n}', 'shortLabel': f'{PANTALLA_NOMBRE} · página {n}',
+         **{k: v for k, v in comun.items() if k not in ('audience', 'jobs')}, 'searchIndex': False, 'sourceFile': catalogue_page_url(n, PANTALLA_BASE).lstrip('/') + 'index.html'}
+        for n in range(2, personas_page_count(paginas) + 1)] + [
         {'id': 'reading-pantalla-' + g['slug'], 'url': g['url'], 'label': g['nombre'] + ': del libro a la pantalla', 'shortLabel': g['nombre'], **comun,
          'sourceFile': g['url'].lstrip('/') + 'index.html'} for g in sorted(paginas, key=lambda g: g['url'])]
 
@@ -9778,8 +9796,7 @@ def menu_libros(data, books, launches, en_pantalla):
     formatos = [[FORMAT_PAGES[f]['title'], FORMAT_PAGES[f]['url']] for f in FORMAT_PAGES if format_page_books(books, f)]
     formatos += [[ACCENT_PAGES[k][1], ACCENT_BASE + ACCENT_PAGES[k][0] + '/'] for k in accent_slugs(books)]
     if en_pantalla:
-        formatos.append(['Del libro a la pantalla', PANTALLA_BASE])
-    formatos.append(['Con película o serie', '/recomendaciones/#pantalla=' + extras_amazon.EN_PANTALLA])
+        formatos.append([PANTALLA_NOMBRE, PANTALLA_BASE])
     grupo = lambda titulo, enlaces: {'titulo': titulo, 'enlaces': enlaces}  # noqa: E731
     menus = {'/recomendaciones/': [grupo('Novedades y lanzamientos', novedades),
                                    grupo('Categorías', [['Todas las categorías', CATEGORIES_BASE], *([[SAGAS_NOMBRE, SAGAS_BASE]] if amazon_sagas(data) else []), *([t['nombre'], t['link']] for t in tipos)]),
@@ -9804,10 +9821,10 @@ FORMAT_PAGES = {
                    'resumen': 'libros en audiolibro con precio en Amazon: novedades y próximos lanzamientos. Prueba Audible gratis o compra cada audiolibro directamente.',
                    'slug': 'audiolibros', 'boton': 'Comprar el audiolibro'},
     # Vistas que no son un formato (28/12, David): clave «faceta:valor». Solo entra lo que se puede ver u oír desde aquí.
-    f'pantalla:{extras_amazon.EN_PRIME}': {
+    f'pantalla:{extras_amazon.EN_PANTALLA}': {
         'url': '/recomendaciones/peliculas/', 'name': 'Películas', 'title': 'Películas y series basadas en libros',
-        'h1': 'Películas y series basadas en libros para ver en Prime Video', 'heading': 'Películas y series de libros',
-        'resumen': 'libros con su película o su serie en Prime Video: mira cuáles van incluidas con Prime, cuáles se alquilan o se compran y ve directamente a cada una.',
+        'h1': 'Películas y series basadas en libros', 'heading': 'Películas y series de libros',
+        'resumen': 'libros con película o serie: mira cuáles van incluidas con Prime, cuáles se alquilan o se compran en Prime Video y el reparto de cada una.',
         'slug': 'peliculas', 'boton': 'Ver en Prime Video'},
     f'pantalla:{extras_amazon.CON_MUSICA}': {
         'url': '/recomendaciones/musica/', 'name': 'Música', 'title': 'Bandas sonoras de libros llevados al cine',
@@ -9894,7 +9911,9 @@ def tarjeta_en_vista(tarjeta, f):
         return tarjeta
     celda = re.search(rf'data-cell-view="{re.escape(f)}"[^>]*><a ([^>]*)>' if ':' in f else rf'<a ([^>]*data-purchase-format="{re.escape(f)}"[^>]*)>', tarjeta)
     datos = dict(re.findall(r'([a-z-]+)="([^"]*)"', celda[1])) if celda else {}
-    destino, boton, obra = datos.get('data-ver-href') or datos.get('data-buy-href') or datos.get('href'), FORMAT_PAGES[f]['boton'], datos.get('data-obra')
+    # Una película que no está en Prime Video solo tiene enlace a su ficha: portada, título y botón siguen vendiendo el libro.
+    destino = datos.get('data-ver-href') or ('' if ':' in f else datos.get('data-buy-href') or datos.get('href'))
+    boton, obra = FORMAT_PAGES[f]['boton'], datos.get('data-obra')
     if not destino:
         return tarjeta
     con_destino = lambda m: f'{m[1]}href="{destino}" data-base-href="{m[2]}"'  # noqa: E731
@@ -11029,8 +11048,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     outputs[PHOTO_CREDITS_URL.lstrip('/') + 'index.html'] = render_photo_credits(active_authors, template)
     map_path = root / 'mapa-del-sitio/index.html'
     if map_path.exists():
-        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), saga_pages=saga_index_pages, paginas_personas=[(rotulo, base, personas_page_count({**oficios(data), **gente_pantalla(data)}[oficio])) for oficio, rotulo, base in oficios_con_lista(data)], premiados=premiados,
-                                                           listas=[*([('Del libro a la pantalla', PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data)), ('Entrevistas', entrevistas.BASE), ('Guía para quienes hacen libros', entrevista_paginas.GUIA)])
+        outputs['mapa-del-sitio/index.html'] = render_map(map_path.read_text(encoding='utf-8'), books, [a for a in authors if a['slug'] not in thin_authors], catalogue_publishers, author_pages, publisher_index_pages, amazon_sagas(data), category_pages(data, books), [(a, author_pages_of[a['slug']]) for a in active_authors if author_pages_of[a['slug']] > 1], launches=launch_slugs(data, books), saga_pages=saga_index_pages, paginas_personas=[(PANTALLA_NOMBRE, PANTALLA_BASE, personas_page_count(paginas_pantalla(data, root))), *((rotulo, base, personas_page_count({**oficios(data), **gente_pantalla(data)}[oficio])) for oficio, rotulo, base in oficios_con_lista(data))], premiados=premiados,
+                                                           listas=[*([(PANTALLA_NOMBRE, PANTALLA_BASE)] if paginas_pantalla(data, root) else []), *((rotulo, base) for _, rotulo, base in oficios_con_lista(data)), ('Entrevistas', entrevistas.BASE), ('Guía para quienes hacen libros', entrevista_paginas.GUIA)])
     fases.marca('créditos y mapa')
     slugs_with_books = {book_publisher_slug(b) for b in books}
     require('pagina' not in slugs_with_books, 'Un sello con slug «pagina» chocaría con /recomendaciones/editoriales/pagina/N/')
@@ -11076,10 +11095,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     for g in en_pantalla:
         outputs[g['url'].lstrip('/') + 'index.html'] = render_pantalla(g, data, template)
     if en_pantalla:
-        outputs[PANTALLA_BASE.lstrip('/') + 'index.html'] = render_pantalla_indice(en_pantalla, data, template)
+        outputs.update(pantalla_index_files(en_pantalla, data, template))
     for stale in (root / PANTALLA_BASE.strip('/')).glob('*/index.html'):
         if stale.relative_to(root).as_posix() not in outputs:
-            outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(PANTALLA_BASE if en_pantalla else '/recomendaciones/', 'Del libro a la pantalla', 'Ver las demás obras')
+            outputs[stale.relative_to(root).as_posix()] = pagina_de_paso(PANTALLA_BASE if en_pantalla else '/recomendaciones/', PANTALLA_NOMBRE, 'Ver las demás obras')
     fases.marca(f'del libro a la pantalla ({len(en_pantalla)})')
     gente, autores_con_pagina = oficios(data), {a['nombre']: a for a in active_authors}
     for oficio, personas in gente.items():

@@ -116,6 +116,8 @@ class PaginasPantalla(unittest.TestCase):
         paginas = m.paginas_pantalla(self.data)
         indice = m.render_pantalla_indice(paginas, self.data, PLANTILLA)
         self.assertTrue(all(f'href="{g["url"]}"' in indice for g in paginas))
+        self.assertIn('data-catalogue-hub="pantalla"', indice)
+        self.assertIn('Libro en Amazon', indice)
         self.assertEqual(m.pantalla_de(self.data)['dos']['url'], paginas[0]['url'])
 
 

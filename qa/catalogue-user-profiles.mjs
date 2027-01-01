@@ -218,7 +218,7 @@ for (const mobile of [false, true]) {
 
   if (!ONLY || ONLY === 'botones') {
     // 3) Botón de vista (Kindle, Audiolibros, Películas, Música) = casilla, y combinado con género da lo mismo por los dos caminos.
-    for (const [faceta, f, btn] of [['formato', 'ebook', 'ebook'], ['formato', 'audiolibro', 'audiolibro'], ['pantalla', 'en-prime-video', 'pantalla:en-prime-video'], ['pantalla', 'con-banda-sonora', 'pantalla:con-banda-sonora']]) {
+    for (const [faceta, f, btn] of [['formato', 'ebook', 'ebook'], ['formato', 'audiolibro', 'audiolibro'], ['pantalla', 'con-adaptacion', 'pantalla:con-adaptacion'], ['pantalla', 'con-banda-sonora', 'pantalla:con-banda-sonora']]) {
       let { browser, page } = await open(mobile, '/recomendaciones/');
       await box(page, mobile, faceta, f); await box(page, mobile, TYPE, 'misterio-y-thriller'); const a = await snap(page); await browser.close();
       ({ browser, page } = await open(mobile, '/recomendaciones/'));

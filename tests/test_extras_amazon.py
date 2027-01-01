@@ -120,9 +120,19 @@ class Extras(unittest.TestCase):
         self.assertIsNone(extras.pregunta(libro(clave='isbn-2'), 'Otro', HOY))
 
     def test_filtros_y_avisos_van_a_la_par(self):
-        self.assertEqual(extras.tokens(libro()), [('pantalla', v) for v in (extras.EN_PANTALLA, extras.EN_PRIME, extras.CON_MUSICA)])
+        self.assertEqual(extras.tokens(libro()), [('pantalla', v) for v in (extras.EN_PANTALLA, extras.CON_MUSICA)])
         casillas = {f'{grupo}={v}' for grupo, _t, valores in extras.GRUPOS for v, _n in valores}
         self.assertEqual(casillas, {a[0] for a in extras.AVISOS} - {'tipo=universitarios'})
+
+    def test_pelicula_fuera_de_prime_solo_en_su_vista_y_sin_vender(self):
+        fila = extras.fila_tarjeta(libro(clave='isbn-3', saga='Canción'), TAG, HOY, '/recomendaciones/juego/')
+        self.assertIn('<li hidden data-cell-format="pantalla" data-cell-view="pantalla:con-adaptacion">', fila)
+        self.assertIn('href="/recomendaciones/juego/#en-la-pantalla"', fila)
+        self.assertNotIn('amazon.es', fila)
+        self.assertNotIn('data-ver-href', fila)
+        con_prime = extras.fila_tarjeta(libro(), TAG, HOY, '/x/')
+        self.assertIn('data-ver-href', con_prime)
+        self.assertNotIn('/x/#en-la-pantalla', con_prime)
 
     def test_nacimiento_en_guias_y_primeros_libros(self):
         for uno in (libro('Mi agenda de embarazo', FAMILIA), libro('MI MANZANITA. Libro de tela. (LIBROS PARA BEBÉS)', ['Infantil']),

@@ -33,7 +33,7 @@ VIGENCIA_DIAS = 60  # «Incluida con Prime» caduca: sin volver a verla en este 
 MAX_VIDEOS = 2
 A_LA_VISTA = 3  # adaptaciones antes del desplegable
 MAX_MUSICA = 3  # bandas sonoras con botón en la página de la obra
-EN_PANTALLA, EN_PRIME, CON_MUSICA, BEBES = 'con-adaptacion', 'en-prime-video', 'con-banda-sonora', 'embarazo-y-bebes'
+EN_PANTALLA, CON_MUSICA, BEBES = 'con-adaptacion', 'con-banda-sonora', 'embarazo-y-bebes'
 SERIES = {'Serie', 'Miniserie', 'Serie de animación', 'Anime'}
 MASCULINO = {'Telefilme', 'Documental', 'Cortometraje', 'Anime'}
 
@@ -111,24 +111,22 @@ def es_universitario(libro):
 def tokens(libro):
     """[(grupo, valor)] para los filtros del catálogo."""
     hay = en_pantalla(libro)
-    return ([('pantalla', v) for v, si in ((EN_PANTALLA, hay['piezas']), (EN_PRIME, any(p.get('asin') for p in hay['piezas'])),
+    return ([('pantalla', v) for v, si in ((EN_PANTALLA, hay['piezas']),
                                            (CON_MUSICA, hay['musica'])) if si]
             + ([('tema', BEBES)] if lista_nacimiento(libro) else []))
 
 
-GRUPOS = [('pantalla', 'Película, serie o música', [(EN_PANTALLA, 'Con película o serie'), (EN_PRIME, 'Con película o serie en Prime Video'),
+GRUPOS = [('pantalla', 'Película, serie o música', [(EN_PANTALLA, 'Con película o serie'),
                                                    (CON_MUSICA, 'Con banda sonora en Amazon Music')]),
           ('tema', 'Embarazo y bebés', [(BEBES, 'Embarazo, crianza y primeros libros')])]
 
 
 # (faceta=valor, icono, título, texto, botón, página, medición, servicio, se renueva de pago)
 AVISOS = [
-    (f'pantalla={EN_PRIME}', 'video', '¿Aún no tienes Prime?', 'Las marcadas «Gratis con Prime» van incluidas. Las demás se alquilan o se compran.',
+    (f'pantalla={EN_PANTALLA}', 'video', '¿Aún no tienes Prime?', 'Muchas están en Prime Video: unas van incluidas con Prime y otras se alquilan o se compran.',
      'Pruébalo gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime', True),
     (f'pantalla={CON_MUSICA}', 'music', '¿Lees con música?', 'Cada uno de estos libros tiene la banda sonora de su película o su serie.',
      'Prueba Amazon Music gratis', MUSICA_PRUEBA, 'amazon-music-prueba-vista', 'Amazon Music Unlimited', True),
-    (f'pantalla={EN_PANTALLA}', 'video', 'Del libro a la pantalla', 'En la ficha de cada libro está su película o su serie, y si puedes verla en Prime Video.',
-     'Prueba Prime gratis', PRIME, 'prime-prueba-vista', 'Amazon Prime', True),
     (f'tema={BEBES}', 'bebe', '¿Esperáis un bebé?', 'Haced una lista con lo que os falta, libros incluidos, y compartidla con la familia.',
      'Crea tu lista de nacimiento', LISTA_BEBE, 'lista-nacimiento-vista', 'Amazon, gratis', False),
     ('tipo=universitarios', 'student', '¿Estudias en la universidad?', 'Envíos rápidos y Prime Video a precio de estudiante.',
@@ -165,9 +163,10 @@ def _celda(vista, nombre, texto, url, gc, titulo, mas, tag, ver='', oculta=False
             f'<span>{nombre}</span> <strong>{texto}</strong><span class="sr-only"> ({escape(titulo)}, {mas}; otra pestaña)</span></a></li>')
 
 
-def fila_tarjeta(libro, tag, hoy):
+def fila_tarjeta(libro, tag, hoy, ficha=''):
     """Una fila de la tarjeta del catálogo: su película o serie en Prime Video o, si no la hay, su banda sonora. Con las dos,
-    la banda sonora va oculta y solo sale en la vista Música."""
+    la banda sonora va oculta y solo sale en la vista Música. Si su película no está en Prime Video, la fila va oculta, solo
+    sale en la vista Películas y lleva a la sección de su ficha (`ficha`): no hay nada que vender."""
     if not tag:
         return ''
     hay, filas = en_pantalla(libro), ''
@@ -176,7 +175,12 @@ def fila_tarjeta(libro, tag, hoy):
         nombre, ver = ('Serie' if video['tipo'] in SERIES else 'Película') + (' de la saga' if hay['saga'] else ''), f'{AMAZON}/dp/{video["asin"]}'
         texto, url, gc, mas = (('Gratis con Prime', PRIME, 'prime-prueba-tarjeta', 'prueba de Amazon Prime que se renueva de pago') if _con_prime(video, hoy)
                                else ('Prime Video', ver, 'prime-video-tarjeta', 'para alquilar o comprar'))
-        filas = _celda(f'pantalla:{EN_PRIME}', nombre, texto, url, gc, titulo_y_anio(video), mas, tag, ver)
+        filas = _celda(f'pantalla:{EN_PANTALLA}', nombre, texto, url, gc, titulo_y_anio(video), mas, tag, ver)
+    elif hay['piezas'] and ficha:
+        pieza = hay['piezas'][0]
+        obra, nombre = escape(titulo_y_anio(pieza)), ('Serie' if pieza['tipo'] in SERIES else 'Película') + (' de la saga' if hay['saga'] else '')
+        filas = (f'<li hidden data-cell-format="pantalla" data-cell-view="pantalla:{EN_PANTALLA}"><a class="catalogue-format" href="{ficha}#en-la-pantalla" data-obra="{obra}">'
+                 f'<span>{nombre}</span> <strong>Reparto y datos</strong><span class="sr-only"> ({obra})</span></a></li>')
     if hay['musica']:
         disco = hay['musica'][0]
         filas += _celda(f'pantalla:{CON_MUSICA}', 'Banda sonora', 'Amazon Music', f'{AMAZON}/dp/{disco["asin"]}', 'amazon-music-tarjeta',
