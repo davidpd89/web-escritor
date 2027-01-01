@@ -240,7 +240,7 @@ def pagina() -> str:
     texto = texto.replace(politica[0], politica[1].replace("frame-src 'self'", "frame-src 'self' https://www.youtube-nocookie.com"))
     texto = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', texto, flags=re.S)
     estilos = ('<link rel="stylesheet" href="/assets/entrevista.css?v=3" />\n'
-               '<link rel="stylesheet" href="/assets/piktochart.css?v=1" />\n')
+               '<link rel="stylesheet" href="/assets/piktochart.css?v=2" />\n')
     texto = texto.replace('</head>', estilos + cabeza() + '</head>', 1)
     texto = re.sub(r'<main\b.*?</main>', lambda _: principal(), texto, count=1, flags=re.S)
     return re.sub(r'\s*<script src="/assets/herramientas-hub\.js[^>]*></script>', '', texto)

@@ -27,3 +27,7 @@
 #contenido.solapa .pk-indice{order:-1}
 #contenido.solapa .solapa-retrato{justify-self:center}
 }
+@media (max-width:40rem){
+#contenido.solapa .pk-tabla table{min-width:0;font-size:.8rem}
+#contenido.solapa .pk-tabla th,#contenido.solapa .pk-tabla td{padding:var(--space-2) .3rem;overflow-wrap:break-word;hyphens:auto}
+}
