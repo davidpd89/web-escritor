@@ -4,43 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Al Faro: 81 (NUEVA FONTANA), de Virginia Woolf, se orienta a lectores adultos de narrativa literaria interesados en una historia familiar situada junto al mar. La presencia de una excursión al faro cuya realización resulta incierta introduce una expectativa concreta en torno a la familia y sus planes.",
+      "texto": "Al Faro, de Virginia Woolf, interesa a lectores de narrativa centrada en la conciencia y las relaciones familiares. La historia de una familia junto al mar y una excursión pendiente sirve de marco para explorar sentimientos, pensamientos y expectativas personales.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "autores",
-        "categorias",
-        "afines_catalogo"
+        "titulo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Al Faro: 81 (NUEVA FONTANA) tiene 256 páginas en tapa blanda. Olmak Trade figura como editorial de esta publicación en castellano, fechada el 2026-10-31. El número 81 y la denominación NUEVA FONTANA permiten identificar esta versión de la obra de Virginia Woolf.",
+      "modulo": "encaje_documentado",
+      "texto": "La excursión al faro que una familia espera realizar introduce una tensión entre los deseos y su cumplimiento. Virginia Woolf desarrolla esa situación mediante la exploración de la conciencia, donde los pensamientos y sentimientos adquieren tanta importancia como los acontecimientos.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "idioma",
+        "afines_catalogo",
         "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Al faro: Nueva traducción al español: 82 (Clásicos en español) permite comparar otra versión de la misma historia familiar junto al mar con Al Faro: 81 (NUEVA FONTANA). La primera anuncia expresamente una nueva traducción al español y pertenece a Clásicos en español; la segunda figura bajo NUEVA FONTANA y está publicada por Olmak Trade.",
+      "texto": "Al faro: Nueva traducción al español presenta la misma historia familiar junto al mar y destaca expresamente su nueva traducción. Al Faro, publicado por Olmak Trade, ofrece la novela en castellano; ambos títulos corresponden a la misma obra de Virginia Woolf.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
+        "sinopsis_editorial",
         "autores",
-        "editorial",
-        "afines_catalogo"
+        "editorial"
       ],
       "enlaces": [
-        "isbn-9781836472568"
+        "isbn-9781836472568",
+        "isbn-9788420609300"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "41889b5b85a43bed",
+  "encargo": 2,
+  "fuente_hash": "5bab93014732f1f5",
   "origen": "copilot-web"
 }

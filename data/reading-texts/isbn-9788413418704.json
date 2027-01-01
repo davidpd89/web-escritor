@@ -1,45 +1,48 @@
 {
   "id": "isbn-9788413418704",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Vigesimosegundo tomo para seguidores desde nueve años atraídos por los enfrentamientos límite: Akira Toriyama concentra en doscientas cuarenta y cuatro páginas el choque entre Son Goku y Freezer. Traduce Daruma Serveis Lingüistics S.L.",
+      "texto": "A partir de 9 años, el tomo 22 de 34 pone a Son Goku frente a Freezer en pleno clímax. Akira Toriyama deja a los demás héroes apartándose para que los dos luchadores liberen una energía sin precedente.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "autores",
-        "numero_paginas",
-        "traduccion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años recomendados conviven con un combate a vida o muerte y un villano de instinto asesino. La violencia puede crecer sin límites si Goku resulta ser el legendario Supersaiyano, pese a su corazón pacífico.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con doscientas cuarenta y cuatro páginas en tapa blanda o Kindle, mantiene un bloque sólido para la franja desde nueve años. Su lectura gana peso tras conocer el antecedente del antagonista.",
+      "modulo": "encaje_documentado",
+      "texto": "Freezer encuentra por primera vez a alguien capaz de frenar su poder, y esa igualdad sostiene todo el tomo. El resto de héroes debe escapar y dejar espacio, así que la lectura es duelo concentrado más que aventura de grupo.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se enlaza con Dragon Ball Ultimate nº 23/34 por la estela de Freezer, aunque aquí el conflicto se reduce a un pulso directo. Respecto a Dragon Ball Ultimate nº 20/34, sube la escala destructiva hacia un clímax de supervivencia.",
+      "texto": "Dragon Ball Ultimate es la misma edición seriada y el tomo anterior prepara este choque con Freezer. Dragon Ball Super salta a otra etapa con Toppo y Jiren en el undécimo universo, lejos de este duelo fundacional.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788413418681",
-        "isbn-9788413418711"
+        "isbn-9788413416175"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d4cc8e5e8cbba021",
-  "origen": "gemini-web"
+  "fuente_hash": "3eae3ec975afb376",
+  "origen": "meta-web"
 }

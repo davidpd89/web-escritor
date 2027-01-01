@@ -4,29 +4,33 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Luis Gustavo Parra Noriega encabeza un equipo amplio sobre Inteligencia Artificial y protección de datos personales en Tirant 4.0 -México-. Es derecho aplicado a ese cruce, en 324 páginas.",
+      "texto": "La protección jurídica de los datos personales ante la inteligencia artificial es el asunto central de este volumen. Interesa a juristas y especialistas en cumplimiento normativo que estudien la regulación mexicana, los riesgos algorítmicos y la ciberseguridad.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Tirant Lo Blanch ofrece 324 páginas en tapa blanda. Kindle también consta para Impacto de la Inteligencia Artificial en la protección de datos personales (Tirant 4.0 -México-), sin tapa dura registrada.",
-      "evidencias": [
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "titulo"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "La Ley Federal de Protección de Datos Personales en Posesión de Particulares de 2025 ocupa un lugar destacado en esta publicación de 2026. Los capítulos incorporan el análisis del caso Meta, los principios de la OCDE y propuestas sobre gobernanza de sistemas de inteligencia artificial.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "fecha_publicacion"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El análisis del caso Meta abre un conjunto de estudios sobre privacidad, ciberseguridad e inteligencia artificial. Los capítulos examinan filtraciones, ataques a modelos, inferencias algorítmicas, neurodatos y evaluaciones de impacto, con propuestas para mejorar la protección jurídica y la gestión de riesgos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Perspectivas transversales del derecho a la protección de datos personales: desafíos en la era digital (monografico) coincide en protección de datos personales y era digital. Impacto de la Inteligencia Artificial en la protección de datos personales (Tirant 4.0 -México-) se diferencia por poner la Inteligencia Artificial en primer plano.",
+      "texto": "Perspectivas transversales del derecho a la protección de datos personales comparte el análisis de los desafíos jurídicos de la privacidad digital. Impacto de la Inteligencia Artificial en la protección de datos personales concreta ese debate mediante la normativa mexicana, el caso Meta y los riesgos de los sistemas algorítmicos.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
@@ -36,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "917615c94da51851",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "3e390074cf714316",
+  "origen": "copilot-web"
 }

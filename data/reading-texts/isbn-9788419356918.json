@@ -1,42 +1,30 @@
 {
   "id": "isbn-9788419356918",
-  "familia": "residual",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cirugia toracica es el ámbito del manual de RAMOS, planteado desde la rotación por esa especialidad. Su lectura presupone interés profesional por ese servicio concreto, no por cirugía general.",
+      "texto": "La rotación por Cirugía Torácica es el contexto para el que se ha preparado este manual de residentes. También sirve a estudiantes de Medicina y profesionales de otras especialidades que necesiten revisar los conocimientos básicos utilizados en el servicio hospitalario.",
       "evidencias": [
-        "titulo",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Rotando en cirugia toracica manual, de RAMOS, sale con Marbán en tapa blanda y 200 páginas en castellano. Los formatos disponibles se limitan a esa encuadernación, fechada el 2026-11-01, sin Kindle ni audiolibro para este manual de cirugia toracica.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Emergencias en cirugia de la mano flexilibro también es un manual quirúrgico por especialidad, centrado en la mano. Rotando en cirugia toracica manual se limita en cambio al tórax y a la experiencia de rotar por ese servicio.",
+      "texto": "Manual de Cirugía Pediátrica comparte la orientación hacia la formación quirúrgica y los procedimientos básicos. Rotando en cirugía toracica manual se concentra en una rotación hospitalaria concreta y organiza sus contenidos en teoría, práctica y preguntas de autoevaluación.",
       "evidencias": [
         "afines_catalogo",
+        "sinopsis_editorial",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788419356888"
+        "isbn-9789996413438"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "7af673682df5d7a8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "200cef447a9df81e",
+  "origen": "copilot-web"
 }
