@@ -113,8 +113,7 @@ def datos(g: dict) -> str:
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': f'{SITIO}/'},
             {'@type': 'ListItem', 'position': 2, 'name': g['miga'], 'item': url}]},
-        {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
-            {'@type': 'Question', 'name': p, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for p, r in g['preguntas']]},
+        # Sin FAQPage: el sitio lo retiró (tests/test-faq-schema-retirement.py); las preguntas siguen visibles.
     ]
     return ''.join(f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>\n' for d in bloques)
 
