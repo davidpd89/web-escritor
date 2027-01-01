@@ -2234,22 +2234,21 @@
         "novela",
         "narrativa adulta"
       ],
-      "status": "open",
-      "direct_submission": true,
-      "submission_channel": "Formulario específico de selección de obras",
+      "status": "unknown",
+      "direct_submission": false,
+      "submission_channel": "Canal oficial no disponible en la última comprobación",
       "submission_email": null,
       "submission_url": "https://www.odeliaeditora.com/contacto",
       "website_url": "https://www.odeliaeditora.com/",
       "requirements": [
-        "Acepta originales de cuento y novela adulta en castellano.",
-        "Completar un formulario por cada obra que se quiera presentar.",
-        "La editorial contacta únicamente cuando la decisión de avanzar con la publicación es positiva."
+        "La recepción de originales queda pendiente de una nueva comprobación oficial.",
+        "Las instrucciones de la revisión anterior se conservan únicamente en el historial."
       ],
       "response_time": null,
-      "summary": "Odelia editora recibe mediante formulario obras originales de cuento y novela adulta en castellano y declara un modelo editorial sin cobro al autor.",
-      "public_note": "La editorial indica expresamente que paga derechos de autor y no cobra por publicar. No emite informes de lectura para las propuestas descartadas.",
-      "verified_at": "2026-10-03",
-      "page_updated_at": "2026-10-03",
+      "summary": "Odelia editora publica cuento y novela adulta en castellano. En la revisión anterior recibía originales mediante formulario; su web no está disponible y la recepción actual queda por verificar.",
+      "public_note": "La web oficial y su página de contacto no están disponibles en la comprobación del 2 de enero de 2027. En octubre de 2026 la editorial indicaba que pagaba derechos de autor y no cobraba por publicar.",
+      "verified_at": "2027-01-02",
+      "page_updated_at": "2027-01-02",
       "sources": [
         {
           "label": "Odelia editora — recepción o contacto oficial",
@@ -2267,7 +2266,16 @@
           "date": "2026-10-03",
           "event": "Revisados el estado público de recepción, el canal y las condiciones visibles en la fuente oficial.",
           "source_url": "https://www.odeliaeditora.com/contacto"
+        },
+        {
+          "date": "2027-01-02",
+          "event": "La web oficial y el formulario dejan de cargar (el dominio responde con un error de conexión). La recepción pasa a «Por verificar» y se conservan las fuentes sin enlaces activos.",
+          "source_url": "https://www.odeliaeditora.com/contacto"
         }
+      ],
+      "unavailable_urls": [
+        "https://www.odeliaeditora.com/",
+        "https://www.odeliaeditora.com/contacto"
       ]
     },
     {

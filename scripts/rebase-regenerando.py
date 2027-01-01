@@ -109,6 +109,19 @@ def solo_versiones(base: str | None, main: str | None, rama: str | None) -> str 
 # gana la `fecha` más reciente (la comprobación más nueva).
 # 30/12 (#3508): lo mismo con las fichas de Wikidata de los autores, {slug: {fecha, qid…}}.
 CACHES_POR_CLAVE = frozenset({'data/reading-author-links.json', 'data/reading-authors-wikidata.json'})
+CACHES_POR_PARTES = frozenset({'data/reading-personas-fotos.json', 'data/reading-publisher-logos.json'})
+
+
+def unir_cache_por_partes(base: str | None, main: str | None, rama: str | None) -> str | None:
+    """Como `unir_cache`, para las que llevan dentro varios mapas ({'logos': {…}, 'sin_logo': {…}}): cada uno por su clave."""
+    try:
+        lados = [json.loads(x) if x is not None else {} for x in (base, main, rama)]
+    except ValueError:
+        return None
+    if main is None or rama is None or not all(isinstance(x, dict) and all(isinstance(v, dict) for v in x.values()) for x in lados):
+        return None
+    partes = {k: unir_cache(*(json.dumps(x.get(k, {})) for x in lados)) for k in {*lados[1], *lados[2]}}
+    return json.dumps({k: json.loads(v) for k, v in partes.items()}, ensure_ascii=False, indent=1, sort_keys=True) + '\n'
 
 
 def unir_cache(base: str | None, main: str | None, rama: str | None) -> str | None:
@@ -502,6 +515,8 @@ def resolver_versiones(rutas: list[str], main_n: int = 2, rama_n: int = 3) -> li
         lados = etapa(ruta, 1), etapa(ruta, main_n), etapa(ruta, rama_n)
         if ruta in CACHES_POR_CLAVE and (texto := unir_cache(*lados)) is not None:
             como = 'caché unida por clave (la fecha más reciente si chocan)'
+        elif ruta in CACHES_POR_PARTES and (texto := unir_cache_por_partes(*lados)) is not None:
+            como = 'caché unida por clave en cada una de sus partes'
         elif ruta in RELACIONES and (texto := unir_relaciones(*lados)) is not None:
             como = 'relaciones unidas como conjunto (altas de los dos lados, bajas de cada uno)'
         elif es_trozo_de_libros(ruta) and (texto := unir_libros(*lados)) is not None:
