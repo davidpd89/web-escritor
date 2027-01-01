@@ -124,11 +124,16 @@ def hoy():
 # --- cola --------------------------------------------------------------------------------------------------------
 
 BUSCA_OPINIONES = re.compile(r'opini[oó]n|rese[ñn]a|cr[ií]tica|resumen|sinopsis|de qu[eé] trata|merece la pena')
+CASI_ARRIBA = 4, 15                # puestos desde los que una ficha mejor gana clics
+CASI_IMPRESIONES = 100
 DEMANDA_DIAS = 7                    # Search Console se descarga una vez por semana (gsc-sitemaps.yml, los lunes)
 
 
 def demanda_de(informe):
-    """{id: impresiones} de las fichas que Google enseña a quien busca opiniones, reseñas o de qué trata un libro."""
+    """{id: impresiones} de las fichas que Google enseña a quien busca opiniones, reseñas o de qué trata un libro.
+
+    Detrás de todas ellas (peso menor que 1) van las que salen a menudo entre los puestos 4 y 15: el 01/01 eran 474 libros con
+    152.878 impresiones y solo 87 tenían reseñas."""
     suma = {}
     for fila in informe.get('consultas_paginas') or []:
         url = next((k for k in fila['keys'] if k.startswith('http')), '')
@@ -136,6 +141,11 @@ def demanda_de(informe):
         if isbn and any(BUSCA_OPINIONES.search(k) for k in fila['keys'] if k != url):
             clave = 'isbn-' + isbn.group(1)
             suma[clave] = suma.get(clave, 0) + int(fila.get('impressions') or 0)
+    for fila in informe.get('todas_las_paginas') or []:
+        isbn = re.search(r'/recomendaciones/libros/.*(97[89]\d{10})/?$', fila['keys'][0])
+        veces = int(fila.get('impressions') or 0)
+        if isbn and veces >= CASI_IMPRESIONES and CASI_ARRIBA[0] <= (fila.get('position') or 0) <= CASI_ARRIBA[1]:
+            suma.setdefault('isbn-' + isbn.group(1), veces / 10 ** 9)
     return suma
 
 

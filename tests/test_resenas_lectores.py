@@ -374,6 +374,14 @@ class Demanda(unittest.TestCase):
                  {'keys': ['el faro', ficha], 'impressions': 900}, {'keys': ['ana opiniones', self.BASE + 'autores/ana/'], 'impressions': 70}]
         self.assertEqual(rl.demanda_de({'consultas_paginas': filas}), {'isbn-9780000000001': 35})
 
+    def test_detras_van_las_fichas_que_casi_salen_arriba(self):
+        def fila(n, puesto, veces):
+            return {'keys': [f'{self.BASE}libros/uno-978000000000{n}/'], 'position': puesto, 'impressions': veces}
+        opina = {'keys': ['uno opiniones', f'{self.BASE}libros/uno-9780000000001/'], 'impressions': 1}
+        pesos = rl.demanda_de({'consultas_paginas': [opina], 'todas_las_paginas': [
+            fila(1, 8, 9000), fila(2, 8, 300), fila(3, 5, 5000), fila(4, 2, 5000), fila(5, 30, 5000), fila(6, 8, 99)]})
+        self.assertEqual(sorted(pesos, key=pesos.get, reverse=True), [f'isbn-978000000000{n}' for n in (1, 3, 2)])
+
     def test_lo_buscado_va_primero_aunque_no_conste_su_numero_de_valoraciones(self):
         def libro(i, fecha='2026-11-01', **extra):
             return {'id': i, 'titulo': f'Libro {i}', 'autores': [f'Autora {i}'], 'estado': 'publicado', 'fecha_publicacion': fecha,
