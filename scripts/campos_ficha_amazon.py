@@ -58,7 +58,10 @@ def _texto(v):
 
 
 def _clave(nombre):
-    return ' '.join(str(nombre or '').casefold().split())
+    """Sin mayúsculas ni tildes: la firma dice «Antonio Juárez Chicote» y el autor guardado «Antonio Juarez Chicote»
+    (01/01/2027: salía de ilustrador de su propio libro en el JSON-LD)."""
+    letras = unicodedata.normalize('NFKD', str(nombre or '').casefold())
+    return ' '.join(''.join(c for c in letras if not unicodedata.combining(c)).split())
 
 
 def fuente_valida(f):

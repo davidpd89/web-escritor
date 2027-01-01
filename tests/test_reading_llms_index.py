@@ -10,6 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 INDEX = ROOT / 'recomendaciones/llms.txt'
@@ -29,7 +30,8 @@ class ReadingLlmsIndexTest(unittest.TestCase):
         self.parts = {link: (ROOT / link.removeprefix(SITE + '/')).read_text(encoding='utf-8') for link in part_links}
         self.text = self.index_text + ''.join(self.parts.values())
         self.data = data = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        self.books = brc.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)])  # como la web
+        # Como la web: nombre presentado y «Autopublicado» en lugar del sello (#3625).
+        self.books = reading_autopublicado.rotular(brc.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)]))
         self.entries = dict(re.findall(r'^- \[(?:\\.|[^\]\\])+\]\((' + re.escape(SITE) + r'/recomendaciones/libros/[^)]+/)\): (.+)$', self.text, re.M))
 
     def test_every_published_book_has_one_entry_with_its_edition_data(self):
