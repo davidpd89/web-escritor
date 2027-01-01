@@ -31,6 +31,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -297,6 +298,43 @@ def reglas_oficios(todos, registro=None):
     return reglas
 
 
+def reglas_sagas(todos, pagina, registro=None, libros=None):
+    """301 de la saga que perdió su página a la que tiene ahora sus libros y, si ninguna los tiene, a la lista de sagas.
+
+    El nombre de una saga cambia al unir «Doctora Kay Scarpetta» con «Kay Scarpetta» (01/01/2027) y su dirección vieja daba
+    404. Heredera: la página que enlaza más de la mitad de los libros que Amazon pone en la serie de la dirección vieja.
+    `pagina`: función que da el HTML de una ruta publicada."""
+    from reading_catalogue_publishers import slugify
+    todos, base = set(todos), '/recomendaciones/sagas/'
+    if registro is None:
+        registro = json.loads(REGISTRO.read_text(encoding='utf-8'))['entries']
+    perdidas = {e['url'].removeprefix(base).strip('/') for e in registro if e['url'].startswith(base)}
+    perdidas = {s for s in perdidas if s and f'{base[1:]}{s}/index.html' not in todos}
+    if not perdidas:
+        return []
+    if libros is None:
+        import reading_catalogue_store
+        libros = reading_catalogue_store.load(CATALOGO)['libros']
+    suyos = {}
+    for b in libros:
+        saga = b.get('saga_amazon')
+        viejo = slugify(saga.get('nombre') or '') if isinstance(saga, dict) else ''
+        if viejo in perdidas and b.get('estado') == 'publicado' and b.get('slug'):
+            suyos.setdefault(viejo, set()).add(b['slug'])
+    estan = {}  # libro -> páginas de saga que lo enlazan
+    for rel in sorted(todos) if suyos else ():
+        if rel.startswith(base[1:]) and rel.endswith('/index.html') and rel.count('/') == 3:
+            for slug in set(re.findall(r'/recomendaciones/libros/([a-z0-9-]+)/', pagina(rel))):
+                estan.setdefault(slug, []).append('/' + rel.removesuffix('index.html'))
+    retiradas = []
+    for viejo in perdidas:
+        veces = Counter(u for slug in suyos.get(viejo, ()) for u in estan.get(slug, ()))
+        mejor = min(veces, key=lambda u: (-veces[u], u), default=None)
+        retiradas.append({'url': f'{base}{viejo}/',
+                          'sustituidaPor': [mejor] if mejor and 2 * veces[mejor] > len(suyos[viejo]) else []})
+    return reglas_retiradas(todos, retiradas, 'sagas')
+
+
 def reglas_por_worker(reglas, plan):
     """{worker: [regla]}: cada redirección va en el Worker que recibe su URL de origen. Escritas siempre en el núcleo,
     las de una carpeta que pasa a un fragmento nunca se aplicarían y la URL retirada daría 404."""
@@ -527,6 +565,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     todos = {r for rs in asignacion.values() for r in rs}
     unidas = reglas_autores(todos) + reglas_sellos(todos)
     retiradas = reglas_por_worker(reglas_generos(todos) + unidas + reglas_oficios(todos) + reglas_ediciones(todos)
+                                  + reglas_sagas(todos, lambda rel: (dist / rel).read_text(encoding='utf-8'))
                                   + reglas_otra_grafia(todos, apuntadas={r.split()[0] for r in unidas}), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
