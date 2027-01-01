@@ -386,7 +386,7 @@ def publicada(dato):
     url, nombre, libro, ya = f'{SITIO}{BASE}{dato["slug"]}/', dato['nombre'], dato['libro'], dato['en_la_web']
     de, sobre = ('mi trabajo', '') if dato['sin_libro'] else (f'«{libro}»', f' sobre «{libro}»')
     fichas_ya = [(a, f'[Ver la página]({ya[k]})') for a, k in (('Un libro en el que has trabajado' if dato['sin_libro'] else 'Tu libro', 'libro'), ('Tu ficha', 'autor'), ('Tu editorial', 'editorial')) if ya[k]]
-    piezas = [p(f'Hola, {_pila(dato)}:'), p('Tu entrevista ya está publicada. Léela con calma y, si quieres cambiar algo, dímelo.'), boton('Leer mi entrevista', url)]
+    piezas = [p(f'Hola, {_pila(dato)}:'), p('Tu entrevista ya está publicada. Léela con calma y, si quieres cambiar algo, dímelo.'), boton('Leer mi entrevista', url), *map(p, dato['contesto'])]  # lo que quedó por decirle
     if fichas_ya:
         piezas += [p('También puedes ver:'), fichas(fichas_ya)]
     piezas += [titulo(1, 'Para compartirla'), p('Te adjunto la imagen con tu foto y tu frase. En WhatsApp, X o Facebook sale sola al pegar el enlace. Este texto te vale para cualquier red:'),
