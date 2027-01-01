@@ -192,13 +192,15 @@ def test_intercala_autor_y_editorial_con_el_catalogo_ya_cargado(monkeypatch, tmp
 
     def falso(nombre):
         return types.SimpleNamespace(una_ficha=lambda *a, datos=None, **k: vistos.append((nombre, datos)) or True)
-    monkeypatch.setattr(rt, '_AUTORES', {'reading-author-texts': falso('autor'), 'reading-publisher-texts': falso('editorial')})
+    monkeypatch.setattr(rt, '_AUTORES', {script: falso(tipo) for tipo, script in rt.FICHAS.items()})
+    monkeypatch.setattr(rt, '_PREPARADAS', {})
     monkeypatch.setattr(rt, '_INTERCALADAS', {'n': 0})
     datos = {'libros': []}
     args = types.SimpleNamespace(send=None, port=1)
-    for _ in range(3):
+    for _ in range(len(rt.CICLO) + 1):
         assert rt.ficha_intercalada(args, tmp_path / 'reading-texts/out', datos)
-    assert [v[0] for v in vistos] == ['autor', 'editorial', 'autor'] and all(v[1] is datos for v in vistos)
+    assert [v[0] for v in vistos] == [*rt.CICLO, rt.CICLO[0]] and all(v[1] is datos for v in vistos)
+    assert set(rt.CICLO) == set(rt.FICHAS)  # ninguna clase de ficha se queda sin turno
 
 
 class FalsoProceso:

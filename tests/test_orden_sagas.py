@@ -289,6 +289,56 @@ class Colecciones(unittest.TestCase):
             self.assertFalse(orden_sagas.es_pack(titulo), titulo)
 
 
+def de(titulo, nombre, numero, **extra):
+    return libro(titulo, saga_amazon={'nombre': nombre, 'numero': numero}, **extra)
+
+
+class UnaSagaConVariosNombres(unittest.TestCase):
+    """01/01/2027: la misma saga salía partida en dos porque Amazon escribe su nombre de varias formas."""
+    def sagas(self, libros, textos=None):
+        return {nombre: [(n, e[0]['titulo']) for n, e in lista] for nombre, lista in
+                orden_sagas.con_nombre(libros, [{'nombre': 'Autora Uno', 'slug': 'autora-uno'}],
+                                       {'autora-uno': {'sagas': textos}} if textos else {})}
+
+    def test_el_tratamiento_no_hace_otra_saga(self):
+        sagas = self.sagas([de('Post mortem', 'Kay Scarpetta', 1), de('El cuerpo del delito', 'Doctora Kay Scarpetta', 2),
+                            de('La jota de corazones', 'Kay Scarpetta', 3), de('Cruel y extraño', 'Doctora Kay Scarpetta', 4)])
+        self.assertEqual([[n for n, _ in x] for x in sagas.values()], [[1, 2, 3, 4]])
+
+    def test_dos_ediciones_del_mismo_libro_no_cuentan_dos_veces(self):
+        sagas = self.sagas([de('La mujer que arañaba las paredes', 'Departamento Q', 1), de('Los chicos que cayeron en la trampa', 'Departamento Q', 2),
+                            de('La víctima 2117', 'Departamento Q', 8),
+                            de('La víctima 2117. Un caso que sigue abierto', 'Los casos del Departamento Q', 8),
+                            de('Los chicos que cayeron en la trampa', 'Los casos del Departamento Q', 2, slug='otra'),
+                            de('Sal', 'Los casos del Departamento Q', 9)])
+        self.assertEqual([[n for n, _ in x] for x in sagas.values()], [[1, 2, 8, 9]])
+
+    def test_la_serie_de_otro_autor_no_se_cree(self):
+        sagas = self.sagas([de(f'{t} (Los héroes del Olimpo {n})', 'Mile High', n) for n, t in
+                            enumerate(('El héroe perdido', 'El hijo de Neptuno', 'La marca de Atenea'), 1)])
+        self.assertEqual(list(sagas), ['Los héroes del Olimpo'])
+
+    def test_otra_serie_con_los_mismos_numeros_sigue_aparte(self):
+        sagas = self.sagas([de(f'Kakegurui {n}', 'Kakegurui', n) for n in (1, 2, 3)]
+                           + [de(f'Kakegurui Twin {n}', 'Kakegurui Twin', n) for n in (1, 2, 3)])
+        self.assertEqual(len(sagas), 2)
+
+    def test_el_numero_de_una_coleccion_no_entra(self):
+        sagas = self.sagas([de('Ojos de agua', 'Leo Caldas', 1), de('La playa de los ahogados', 'Leo Caldas', 2),
+                            de('El último barco', 'Inspector Leo Caldas', 547)])
+        self.assertNotIn(547, [n for x in sagas.values() for n, _ in x])
+
+
+class SagasDeLaFichaDeAutor(unittest.TestCase):
+    def test_la_misma_saga_con_otro_nombre_sale_una_vez(self):
+        b = orden_sagas.catalogo()
+        libros = [{'id': str(i), 'titulo': t} for i, t in enumerate(('La casa de los espíritus', 'Hija de la fortuna', 'Retrato en sepia'))]
+        filas = [('Familia del Valle', [(x, f'Libro {n}') for n, x in enumerate(libros, 1)])]
+        texto = {'sagas': [{'nombre': 'De la familia del Valle', 'libros': [x['titulo'] for x in libros] + ['Violeta']}]}
+        salen = b.author_saga_rows({'nombre': 'Isabel Allende'}, texto, {b.edition_key(x['titulo']): x for x in libros}, filas)
+        self.assertEqual([(nombre, len(fila)) for nombre, fila, _ in salen], [('Familia del Valle', 4)])
+
+
 class PieDeLaFicha(unittest.TestCase):
     def test_siguiente_sigue_la_saga_y_la_otra_edicion_comparte_vecinos(self):
         ranked = ['/l/a/', '/l/casa/', '/l/m/', '/l/secreto/', '/l/secreto-bolsillo/', '/l/vigila/', '/l/z/']
