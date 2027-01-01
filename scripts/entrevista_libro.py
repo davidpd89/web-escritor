@@ -161,6 +161,8 @@ def main() -> None:
     p.add_argument('--amazon-autor', default='', help='identificador de su página de autor en Amazon (B0…)')
     p.add_argument('--entrevista', default='', help='slug de su entrevista: es la procedencia de la foto')
     a = p.parse_args()
+    if a.foto and not (a.entrevista and a.foto.is_file()):      # antes de guardar nada: un fallo a medias no se puede repetir
+        p.error('--foto necesita un fichero que exista y --entrevista (de dónde sale la foto)')
     hoy = datetime.now().date().isoformat()
     leido = ficha_amazon(a.asin, a.puerto)
     libro = libro_de(a.asin, a.autor, leido, hoy, a.kindle)
@@ -184,8 +186,6 @@ def main() -> None:
                  'fecha_verificacion': hoy, 'fuentes': [dict(zip(('titulo', 'url'), f.split('=', 1))) for f in a.fuente]}
         registro['autores'].append(ficha)
     if a.foto:
-        if not a.entrevista:
-            raise SystemExit('--foto necesita --entrevista (de dónde sale la foto)')
         ficha['foto'] = foto_de_autor(a.foto, ficha['slug'], a.autor, f'https://davidportodiaz.com/recomendaciones/entrevistas/{a.entrevista}/')
     if a.web:
         ficha.setdefault('identificadores', {})['web'] = a.web
