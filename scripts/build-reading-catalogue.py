@@ -5385,6 +5385,18 @@ def bestseller_line(b):
     return f'<span class="bk-puesto"><strong>Nº {best["puesto"]} más vendido</strong> en {esc(best["categoria"])}</span>'
 
 
+# Quien lee estos mundos tiene su apartado en la guía de regalos (afiliados, 02/01/2027).
+REGALOS_DE_MUNDO = (('Rowling', 'harry-potter', 'Regalos de Harry Potter para la estantería'),
+                    ('Tolkien', 'tierra-media', 'Regalos de la Tierra Media para quien lee a Tolkien'))
+
+
+def regalos_de_mundo(autores):
+    for autor, ancla, texto in REGALOS_DE_MUNDO:
+        if any(autor in nombre for nombre in autores):
+            return f'<p class="catalogue-end"><a class="text-action" href="/recursos/regalos-para-lectores/#{ancla}">{texto}</a></p>'
+    return ''
+
+
 @con_dueno(1)
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
@@ -5445,7 +5457,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     main+=ficha_pestanas(tabs)
     main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+places+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
-    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
+    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
@@ -8352,6 +8364,7 @@ def render_saga(saga, data, template):
             + ficha_seccion('saga-libros', 'Los libros de ' + esc(name), card_grid(shown, data, anchor))
             + (ficha_seccion('saga-estuche', 'Estuche o tomos sueltos', comparados) if estuches else '')
             + ficha_preguntas('saga-faq', 'Preguntas sobre ' + esc(name), ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + regalos_de_mundo(saga['autores'])
             + '<div class="catalogue-end"><a class="text-action" href="' + SAGAS_BASE + '">Todas las sagas</a></div></main>')
     item_list = {'@type': 'ItemList', '@id': canonical + '#orden', 'name': 'Orden de lectura de ' + name, 'itemListOrder': 'https://schema.org/ItemListOrderAscending',
                  'numberOfItems': count,
