@@ -270,7 +270,7 @@ def pagina() -> str:
     base = (RAIZ / 'herramientas' / 'index.html').read_text(encoding='utf-8')
     texto = base.replace(' data-herramientas-page', '')
     texto = texto.replace('https://davidportodiaz.com/herramientas/" />', f'{URL}" />')
-    texto = re.sub(r'<title>.*?</title>', f'<title>{TITULO}</title>', texto, count=1)
+    texto = re.sub(r'<title>.*?</title>', lambda _m: f'<title>{TITULO}</title>', texto, count=1)
     for clave, valor in (('name="description"', DESCRIPCION), ('property="og:title"', TITULO),
                          ('property="og:description"', DESCRIPCION), ('name="twitter:title"', TITULO),
                          ('name="twitter:description"', DESCRIPCION)):
