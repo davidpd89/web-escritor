@@ -82,6 +82,22 @@ def run() -> None:
         result = run_checker(tmp)
         check(result.returncode == 0 and "0 incumplimiento" in result.stdout, "bibliografia verificada con URL reproducible pasa", result.stdout)
 
+        # Una ficha con título lleva portada, y el fichero tiene que existir.
+        full = '<li class="rec-item" data-isbn="1111111111">{}<p class="rec-book-title">Libro</p></li>'
+        cover = '<img class="rec-cover" src="/portadas-test/libro.webp?v=1" alt="">'
+        make_repo(tmp, full.format(""), evidence_with(BASE_WORK))
+        result = run_checker(tmp)
+        check("sin portada" in result.stdout, "ficha con titulo y sin portada falla", result.stdout)
+
+        make_repo(tmp, full.format(cover), evidence_with(BASE_WORK))
+        result = run_checker(tmp)
+        check("sin portada" in result.stdout, "portada que apunta a un fichero inexistente falla", result.stdout)
+
+        (tmp / "portadas-test").mkdir()
+        (tmp / "portadas-test" / "libro.webp").write_bytes(b"x")
+        result = run_checker(tmp)
+        check(result.returncode == 0, "ficha con portada existente pasa", result.stdout)
+
         # La autoria no acredita lectura.
         own = dict(BASE_WORK, author="David Porto Díaz", relationship="obra-propia")
         make_repo(tmp, '<li class="rec-item rec-item--self" data-isbn="1111111111">Obra propia · ISBN 1111111111</li>', evidence_with(own))
