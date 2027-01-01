@@ -150,3 +150,21 @@ html.v1 .bk-perfil .bk-continuacion h1{margin:0 0 .4rem;color:var(--catalogue-bl
 html.v1 .bk-perfil .bk-bloque.bk-caja>p+p{margin-top:.85rem;}
 html.v1 .bk-perfil .bk-bloque.bk-caja>p{max-width:75ch;}
 html.v1 .bk-perfil section[aria-labelledby="lanzamientos-generos"]{margin:0 0 1.5rem;}
+/* «Del libro a la pantalla»: los cambios en recuadros, el consejo con el libro al lado y la música junto a sus discos. */
+html.v1 .bk-perfil .bk-cambios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(19rem,100%),1fr));gap:.9rem;margin:0;padding:0;list-style:none;}
+html.v1 .bk-perfil :is(.bk-cambios>li,.bk-antes){min-width:0;padding:1rem 1.1rem;border:1px solid var(--bk-linea);border-radius:10px;background:#fff;overflow-wrap:anywhere;}
+html.v1 .bk-perfil :is(.bk-cambios,.bk-antes,.bk-musica) p{margin:0;max-width:75ch;color:var(--color-text);font:400 .95rem/1.6 var(--font-ui);}
+html.v1 .bk-perfil .bk-antes{display:grid;grid-template-columns:84px minmax(0,1fr);gap:1.1rem;align-items:start;margin-top:.9rem;}
+html.v1 .bk-perfil .bk-antes__libro img{display:block;width:100%;height:auto;border-radius:4px;}
+html.v1 .bk-perfil .bk-antes h3{margin:0 0 .4rem;color:var(--color-text);font:700 1.05rem/1.35 var(--font-ui);letter-spacing:0;text-transform:none;}
+html.v1 .bk-perfil .bk-antes .text-action{margin-top:.6rem;}
+html.v1 .bk-perfil .bk-musica{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(22rem,100%),1fr));gap:1rem 2rem;align-items:start;}
+html.v1 .bk-perfil .bk-musica .bk-pruebas{display:grid;grid-template-columns:minmax(0,1fr);gap:.45rem;margin:0;padding:0;border:0;}
+/* Una sola adaptación no deja dos tercios de la caja en blanco: el cartel a un lado y los datos al otro. */
+html.v1 .bk-perfil .bk-pantalla>ul>li:only-child{grid-column:1/-1;}
+html.v1 .bk-perfil .bk-pantalla>ul>li:only-child p{max-width:75ch;}
+@media(min-width:701px){
+  html.v1 .bk-perfil .bk-pantalla>ul>li:only-child:has(>.bk-pantalla__cartel){position:relative;min-height:22rem;padding-left:calc(19rem + 1.4rem);}
+  html.v1 .bk-perfil .bk-pantalla>ul>li:only-child>.bk-pantalla__cartel{position:absolute;inset:0 auto 0 0;width:19rem;height:100%;margin:0;border-radius:9px 0 0 9px;}
+  html.v1 .bk-perfil .bk-pantalla>ul>li:only-child>.bk-pantalla__ver{margin-top:.5rem;}
+}

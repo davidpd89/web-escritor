@@ -44,6 +44,8 @@ class Extras(unittest.TestCase):
         self.assertIn('https://www.amazon.es/dp/B0CBLFGBBW?tag=davidporto-21', html)
         self.assertIn('Película incluida con Prime', html)
         self.assertIn('/pruebaprime?tag=davidporto-21', html)
+        # Primero el alta y debajo la película (David, 01/01/2027).
+        self.assertLess(html.index('/pruebaprime?'), html.index('/dp/B0CBLFGBBW'))
 
     def test_todo_enlace_lleva_la_etiqueta_y_va_marcado_como_publicidad(self):
         rutas = [extras.UNIVERSIDAD + ' > Derecho']
