@@ -33,6 +33,38 @@ PROPIEDAD = {'reparto': 'P161', 'direccion': 'P57', 'musica': 'P86'}
 # Wikidata enlazó a la música de una serie a un futbolista de su mismo nombre (01/01): su oficio tiene que ser de esto.
 OFICIO = 'actor|actress|direct|compos|music|film|sing|screen|conduct|comed|danc|perform|theat|televis|animat'
 NO_ES_SU_CARA = re.compile(r'poster|cartel|busto', re.I)  # además de lo que tampoco vale para un autor
+LADO_MINIMO = 120  # por debajo, ampliada en la ficha, es una mancha
+# Miradas una a una (01/01): salen varias personas, otra distinta, un objeto o una caricatura, o no se ve la cara. Va el
+# fichero y no la persona: si Wikidata le pone otra foto, se vuelve a probar.
+DESCARTADAS = frozenset((
+    'Bundesarchiv B 145 Bild-P097042, Verleihung der Berliner Kunstpreise.jpg',
+    'Bundesarchiv Bild 183-N1215-0008, Berlin, Solidaritätskonzert im "Berliner Ensemble".jpg',
+    'Busto de Manuel Esperón G. (2024).jpg',
+    'Carlo Savina, Gianni Ravera, Bruno Rosettani, Vittorio Tognarelli, Nella Colombo.jpg',
+    'Dictator charlie4.jpg',
+    'El mentir de los demás.jpg',
+    'F. Martin Thornton (cropped).jpg',
+    'Ford Escort (Demon Tweeks).jpg',
+    'Freaks (1932 film poster).jpg',
+    'Geoff Collins 1950.jpg',
+    'Geoffrey Burgon at Hales Grove.jpg',
+    'Graeme revell.jpg',
+    'InBleakMidWPicCen151223 (19 of 26) (53400670974).jpg',
+    'Ingrid Pitt in Beyond the Rave.jpg',
+    'Little Lord Fauntleroy (1936) 4.jpg',
+    'Malcolm Arnold.jpg',
+    'Mike Todd Frank Sinatra Around the World in 80 Days 1956.JPG',
+    'Minoru Chiaki - from, Making of Throne of Blood Scan10020-1 (cropped).jpg',
+    'Nicole Garcia, Jeanne Moreau, Cyrille Thouvenin et Josée Dayan sur le tournage des "Parents Terribles" (2003).jpg',
+    'Omar the Tentmaker (1922) 1.jpg',
+    'Ongaku kigeki horoyoi jinsei.jpg',
+    'Paco-Sagarzazu-zinemira.jpg',
+    'Suds Mary Pickford Jack Dillon 03 Harold Goodwin.png',
+    'Tangerine Dream 1980something (12882520393).jpg',
+    'Theo-Lingen.jpg',
+    'Wuthering Heights 1920.jpg',
+    'Байкове кладовище (діячі кіно) 08.jpg',
+))
 REPASO_DIAS = 90  # quien no tenía foto se vuelve a mirar
 
 
@@ -79,7 +111,7 @@ def preguntar(piezas):
 
 
 def es_retrato(fichero):
-    return not (autores.NOT_PORTRAIT.search(fichero) or NO_ES_SU_CARA.search(fichero))
+    return not (fichero in DESCARTADAS or autores.NOT_PORTRAIT.search(fichero) or NO_ES_SU_CARA.search(fichero))
 
 
 def pendientes(gente, datos, hoy):
@@ -114,7 +146,7 @@ def run(root=ROOT, *, hoy=None, maximo=None, stop=lambda: False, log=print, fila
                 cuenta['errores'] += 1
                 log(f'Foto de {slug}: {type(exc).__name__}: {exc}')
                 continue
-            if foto:
+            if foto and min(foto['ancho'], foto['alto']) >= LADO_MINIMO:
                 datos['fotos'][slug] = {'nombre': p['nombre'], 'qid': qid, 'foto': foto}
                 datos['sin_foto'].pop(slug, None)
                 cuenta['fotos'] += 1

@@ -78,11 +78,16 @@ def test_la_pasada_guarda_persona_y_foto_y_no_la_repite(raiz):
 @pytest.mark.parametrize('fichero, vale', [
     ('Байкове кладовище (діячі кіно) 08.jpg', False), ('Freaks (1932 film poster).jpg', False),
     ('Busto de Manuel Esperón G. (2024).jpg', False), ('Cmentarz Powązkowski.jpg', False),
-    ('Rachel McAdams - Walk of Fame.jpg', True)])
+    (sorted(fp.DESCARTADAS)[0], False), ('Rachel McAdams - Walk of Fame.jpg', True)])
 def test_una_tumba_un_cartel_o_un_busto_no_son_su_cara(raiz, fichero, vale):
     filas = [{**f, 'img': 'http://x/' + fp.urllib.parse.quote(fichero)} for f in FILAS]
     fp.run(raiz, hoy=HOY, filas=filas, bajar=lambda *_: FOTO)
     assert bool(fp.leer(raiz)['fotos']) is vale
+
+
+def test_una_foto_diminuta_no_se_publica(raiz):
+    fp.run(raiz, hoy=HOY, filas=FILAS, bajar=lambda *_: {**FOTO, 'ancho': 72, 'alto': 96})
+    assert fp.leer(raiz) == {'fotos': {}, 'sin_foto': {'john-williams': HOY.isoformat()}}
 
 
 def test_solo_se_pregunta_por_quien_tiene_un_oficio_de_cine_o_musica(monkeypatch):
