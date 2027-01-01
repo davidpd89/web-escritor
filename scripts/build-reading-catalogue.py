@@ -6647,51 +6647,98 @@ def similar_model(data, books):
     return model
 
 
-SIMILAR_GUARDADOS = 12
+SIMILAR_GUARDADOS = 40
+
+
+def autores_conocidos(books):
+    """{autor: valoraciones de su libro más valorado en Amazon}: cuánta gente lo ha leído."""
+    def compute():
+        votos, out = audit_ratings(), {}
+        for b in books:
+            n = votos.get(b['id'], (0, 0))[1]
+            for nombre in b['autores']:
+                out[nombre] = max(out.get(nombre, 0), n)
+        return out
+    return una_vez('autores-conocidos', (books,), compute)
+
+
+def autores_vecinos(books):
+    """{autor: [autores cuyos libros miran o compran en Amazon las mismas personas]}, los de más coincidencias primero."""
+    def compute():
+        por_id, cuenta = {b['id']: b for b in books}, {}
+        for b in books:
+            for otro in {*(b.get('tambien_vieron') or ()), *(b.get('tambien_compraron') or ())}:
+                o = por_id.get(otro)
+                # Dos libros con un autor en común no dicen nada de los demás que los firman.
+                if not o or set(o['autores']) & set(b['autores']):
+                    continue
+                for x in b['autores']:
+                    for y in o['autores']:
+                        if x not in COLLECTIVE_AUTHORS and y not in COLLECTIVE_AUTHORS:
+                            cuenta.setdefault(x, Counter())[y] += 1
+                            cuenta.setdefault(y, Counter())[x] += 1
+        conocidos = autores_conocidos(books)
+        return {x: sorted(c, key=lambda y: (-c[y], -conocidos.get(y, 0), y)) for x, c in cuenta.items()}
+    return una_vez('autores-vecinos', (books,), compute)
 
 
 def similar_authors(a, data, books, all_authors, limit=6):
-    """Autores con los mismos géneros, pesando más los géneros poco frecuentes (un género que escriben
-    todos no acerca a nadie) y normalizando por la amplitud de cada autor (coseno)."""
+    """Autores parecidos: primero los que comparten lectores en Amazon; después, los de los mismos géneros, pesando más los
+    géneros poco frecuentes (un género que escriben todos no acerca a nadie) y normalizando por la amplitud (coseno).
+
+    Entre géneros igual de cercanos, los más leídos, repartidos de forma estable según quién pregunta. Desempatar por
+    nombre hacía que el 80 % de los autores enlazados empezara por «A» (01/01/2027)."""
     by_author, weight, norms = similar_model(data, books)
-    mine = by_author.get(a['nombre'], set())
-    if not mine:
-        return []
-    norm_mine = norms[a['nombre']] or 1
-    # Los mismos géneros dan la misma lista: con una página por cada uno de los 26.000 autores, compararlos todos con
-    # todos no acaba. Se guarda la lista sin quitar al propio autor, con hueco de sobra para el límite.
+    propio = a['nombre']
+    registro = una_vez('autores-por-nombre', (all_authors,), lambda: {o['nombre']: o for o in all_authors})
+    elegidos = [registro[n] for n in autores_vecinos(books).get(propio, ()) if n in registro][:limit]
+    mine = by_author.get(propio, set())
+    if not mine or len(elegidos) >= limit:
+        return elegidos
+    norm_mine = norms[propio] or 1
+    # Los mismos géneros dan los mismos candidatos: con una página por cada uno de los 26.000 autores, compararlos todos
+    # con todos no acaba. Se guardan por niveles de cercanía y cada autor ordena los suyos.
     if _SIMILAR_MODEL.get('listas_de') is not all_authors:
-        _SIMILAR_MODEL.update(listas={}, listas_de=all_authors, grupos=_grupos_por_genero(all_authors, by_author))
+        _SIMILAR_MODEL.update(listas={}, listas_de=all_authors, grupos=_grupos_por_genero(all_authors, by_author, autores_conocidos(books)))
     hechas, clave = _SIMILAR_MODEL['listas'], frozenset(mine)
-    if limit < SIMILAR_GUARDADOS and clave in hechas:
-        return [o for o in hechas[clave] if o['nombre'] != a['nombre']][:limit]
-    # Se puntúa cada combinación de géneros, no cada autor, y solo las que comparten alguno (31/12/2026: autor por autor,
-    # preparar la cola de textos y publicarlos pasaba de una hora).
+    if clave not in hechas:
+        hechas[clave] = _niveles_parecidos(mine, weight, norms, norm_mine, autores_conocidos(books))
+    vistos = {propio, *(o['nombre'] for o in elegidos)}
+    for nivel in hechas[clave]:
+        for o in sorted(nivel, key=lambda o: hashlib.md5((propio + '|' + o['nombre']).encode(), usedforsecurity=False).digest()):
+            if o['nombre'] not in vistos:
+                elegidos.append(o)
+                if len(elegidos) == limit:
+                    return elegidos
+    return elegidos
+
+
+def _niveles_parecidos(mine, weight, norms, norm_mine, conocidos):
+    """Candidatos por niveles de cercanía de géneros (de décima en décima), cada uno con sus autores más leídos.
+
+    Se puntúa cada combinación de géneros, no cada autor, y solo las que comparten alguno (31/12/2026: autor por autor,
+    preparar la cola de textos y publicarlos pasaba de una hora)."""
     grupos, con_genero = _SIMILAR_MODEL['grupos']
     suma = {}
     for g in sorted(mine):
-        peso = weight[g] ** 2
         for i in con_genero.get(g, ()):
-            suma[i] = suma.get(i, 0) + peso
+            suma[i] = suma.get(i, 0) + weight[g] ** 2
     puntuados = {}
     for i, total in suma.items():
-        norma, autores = grupos[i][0], grupos[i][1]
-        score = round(total / (norm_mine * (norms[norma] or 1)), 9)
+        score = round(total / (norm_mine * (norms[grupos[i][0]] or 1)), 9)
         if score >= 0.35:
-            puntuados.setdefault(score, []).append(autores)
-    cuantos, ordenados = max(limit + 1, SIMILAR_GUARDADOS), []
+            puntuados.setdefault(round(score, 1), []).extend(grupos[i][1][:SIMILAR_GUARDADOS])
+    niveles, cuantos = [], 0
     for score in sorted(puntuados, reverse=True):
-        empatados = [o for autores in puntuados[score] for o in autores[:cuantos]]
-        ordenados += sorted(empatados, key=lambda o: o['nombre'])
-        if len(ordenados) >= cuantos:
+        niveles.append(sorted(puntuados[score], key=lambda o: (-conocidos.get(o['nombre'], 0), o['nombre']))[:SIMILAR_GUARDADOS])
+        cuantos += len(niveles[-1])
+        if cuantos >= SIMILAR_GUARDADOS:
             break
-    ordenados = ordenados[:cuantos]
-    hechas[clave] = ordenados
-    return [o for o in ordenados if o['nombre'] != a['nombre']][:limit]
+    return niveles
 
 
-def _grupos_por_genero(all_authors, by_author):
-    """Autores que comparten exactamente los mismos géneros, y qué grupos tiene cada género."""
+def _grupos_por_genero(all_authors, by_author, conocidos):
+    """Autores que comparten exactamente los mismos géneros (los más leídos primero), y qué grupos tiene cada género."""
     por_clave = {}
     for o in all_authors:
         generos = by_author.get(o['nombre'])
@@ -6701,7 +6748,7 @@ def _grupos_por_genero(all_authors, by_author):
     for generos, autores in por_clave.items():
         for g in generos:
             con_genero.setdefault(g, []).append(len(grupos))
-        grupos.append((autores[0]['nombre'], sorted(autores, key=lambda o: o['nombre'])))
+        grupos.append((autores[0]['nombre'], sorted(autores, key=lambda o: (-conocidos.get(o['nombre'], 0), o['nombre']))))
     return grupos, con_genero
 
 
@@ -6879,6 +6926,33 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
     if similar:
         parts['parecidos'] = similar_section(a, similar, portadas or {})
     return parts
+
+
+PARECIDOS_A_LA_VISTA = 6
+
+
+def parecidos_de_la_ficha(a, own, related, con_ficha, data, books, topics):
+    """[(autor, motivo)] de «Si te gusta X»: los de su texto que comparten lectores, los demás que los comparten, el resto
+    de su texto y, si faltan, los de sus géneros. Cada uno, una vez."""
+    vecinos = autores_vecinos(books).get(a['nombre'], ())
+    texto = {x['nombre']: x['motivo'] for x in (own or {}).get('parecidos') or [] if x.get('nombre') in con_ficha}
+    suyos, comun = similar_model(data, books)[0], {c['id']: c['nombre'].lower() for c in topics}
+
+    def motivo(nombre):
+        if nombre in texto:
+            return texto[nombre]
+        libro = libro_de_autor(nombre, books)
+        if nombre in vecinos:
+            base = 'En Amazon, quienes miran sus libros también se interesan por los de ' + a['nombre'] + '.'
+        else:
+            en_comun = [comun[g] for g in comun if g in suyos.get(nombre, ())][:2]
+            base = 'Géneros en común: ' + _join_titles(en_comun) + '.' if en_comun else 'Escribe géneros parecidos.'
+        return base + (' En la portada, «' + faq_title(libro) + '».' if libro else '')
+    calculados = [o['nombre'] for o in related]
+    orden = [*(n for n in vecinos if n in texto), *(n for n in calculados if n in vecinos)][:PARECIDOS_A_LA_VISTA - 2]
+    orden = list(dict.fromkeys([*orden, *texto, *calculados]))[:PARECIDOS_A_LA_VISTA]
+    por_nombre = {**{o['nombre']: o for o in related}, **{n: con_ficha[n] for n in texto}}
+    return [(por_nombre[n], motivo(n)) for n in orden if n != a['nombre']]
 
 
 def saga_gaps_note(saga):
@@ -7232,15 +7306,11 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     faq=(author_saga_faq(data,selected,own) if person_like and first else [])+faq
     parts={}
     if own:
-        parts=author_text_parts(a,own,selected,con_ficha,filas,start_shown=bool(author_start_card(own,selected,anchor)),portadas={n:libro_de_autor(n,books) for n in (x.get('nombre') for x in own.get('parecidos') or []) if n in con_ficha})
+        parts=author_text_parts(a,own,selected,con_ficha,filas,start_shown=bool(author_start_card(own,selected,anchor)))
         # Las del catálogo que el texto propio ya responde (nacimiento, géneros) ceden su sitio a las suyas.
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
-    if first and related and 'parecidos' not in parts:
-        suyos,comun=similar_model(data,books)[0],{c['id']:c['nombre'].lower() for c in topics.values()}
-        def parecido(o):
-            en_comun,libro=[comun[g] for g in comun if g in suyos.get(o['nombre'],())][:2],libro_de_autor(o['nombre'],books)
-            return ('Géneros en común: '+_join_titles(en_comun)+'.' if en_comun else 'Escribe géneros parecidos.')+(' En la portada, «'+faq_title(libro)+'».' if libro else '')
-        parts['parecidos']=similar_section(a,[(o,parecido(o)) for o in related],{o['nombre']:libro_de_autor(o['nombre'],books) for o in related})
+    if first and (parecidos:=parecidos_de_la_ficha(a,own,related,con_ficha,data,books,topics.values())):
+        parts['parecidos']=similar_section(a,parecidos,{o['nombre']:libro_de_autor(o['nombre'],books) for o,_ in parecidos})
     shown_ids=[(AUTHOR_ID_LABELS[k],a['identificadores'][k]) for k in ('web','wikipedia') if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
     links=('<p class="catalogue-source">Más sobre '+esc(a['nombre'])+': '+' · '.join('<a href="'+esc(h)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+NEW_TAB+'</a>' for t,h in shown_ids)+'</p>') if shown_ids else ''
     charla=entrevistas.de_autor(a['slug'])

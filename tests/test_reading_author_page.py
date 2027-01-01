@@ -4,6 +4,7 @@ import re
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -88,6 +89,51 @@ class SimilarAuthorsTest(unittest.TestCase):
         self.assertIn('Straub', [o['nombre'] for o in builder.similar_authors({'nombre': 'King'}, self.data, self.books, self.authors)])
         fewer = [b for b in self.books if b['id'] != 'b']
         self.assertNotIn('Straub', [o['nombre'] for o in builder.similar_authors({'nombre': 'King'}, self.data, fewer, self.authors)])
+
+
+class ParecidosPorLectoresTest(unittest.TestCase):
+    """01/01/2027: el 80 % de los autores de «Si te gusta X» empezaba por «A»: a igual género se cogían por orden alfabético."""
+    def setUp(self):
+        self.nombres = [f'{letra}{n} Autor' for letra in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ' for n in range(10)]
+        self.books = [{'id': n, 'autores': [n]} for n in self.nombres]
+        self.data = {'categorias': [cat('terror'), cat('romance')],
+                     'libro_categorias': [{'libro_id': n, 'categoria_id': 'terror'} for n in self.nombres[:-1]]
+                     + [{'libro_id': self.nombres[-1], 'categoria_id': 'romance'}]}
+        self.authors = [{'nombre': n} for n in self.nombres]
+
+    def parecidos(self, nombre, votos=None, **k):
+        with mock.patch.object(builder, 'audit_ratings', lambda *a: votos or {}):
+            return [o['nombre'] for o in builder.similar_authors({'nombre': nombre}, self.data, self.books, self.authors, **k)]
+
+    def test_a_igual_genero_van_los_mas_leidos_y_no_los_primeros_del_abecedario(self):
+        votos = {n: (4.0, 1000) for n in self.nombres[:-1] if n[0] in 'MNPQRSTU'}
+        citados = [n for a in self.nombres[:30] for n in self.parecidos(a, votos)]
+        self.assertEqual({n[0] for n in citados} & set('ABC'), set())
+        self.assertGreater(len(set(citados)), 25)  # repartidos: no los mismos seis en todas las fichas
+        self.assertEqual(self.parecidos('A1 Autor', votos), self.parecidos('A1 Autor', votos))
+
+    def test_primero_los_que_comparten_lectores_aunque_sean_de_otro_genero(self):
+        otro = self.nombres[-1]
+        self.books[3]['tambien_vieron'] = [otro, 'no-esta']
+        self.assertEqual(self.parecidos(self.nombres[3])[0], otro)
+        self.assertEqual(self.parecidos(otro), [self.nombres[3]])  # y en el otro sentido
+
+    def test_dos_libros_con_un_autor_en_comun_no_cuentan(self):
+        self.books.append({'id': 'x', 'autores': ['A0 Autor', self.nombres[-1]], 'tambien_vieron': ['A0 Autor']})
+        self.assertNotIn(self.nombres[-1], builder.autores_vecinos(self.books))
+
+    def test_la_ficha_conserva_los_de_su_texto_y_no_repite(self):
+        propio, otro, lector = self.nombres[0], self.nombres[50], self.nombres[-1]
+        self.books[0]['tambien_vieron'] = [lector]
+        own = {'parecidos': [{'nombre': otro, 'motivo': 'Comparten el miedo.'}, {'nombre': 'Sin ficha', 'motivo': 'x'}]}
+        con_ficha = {a['nombre']: a for a in self.authors}
+        related = builder.similar_authors({'nombre': propio}, self.data, self.books, self.authors)
+        with mock.patch.object(builder, 'libro_de_autor', lambda *a: None):
+            filas = builder.parecidos_de_la_ficha({'nombre': propio}, own, related, con_ficha, self.data, self.books, self.data['categorias'])
+        nombres = [o['nombre'] for o, _ in filas]
+        self.assertEqual(nombres[:2], [lector, otro])
+        self.assertEqual(len(nombres), len(set(nombres)))
+        self.assertEqual((len(nombres), dict((o['nombre'], m) for o, m in filas)[otro]), (6, 'Comparten el miedo.'))
 
 
 class PublicationBoundsTest(unittest.TestCase):
