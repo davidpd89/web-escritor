@@ -43,7 +43,7 @@ GRUPOS = (
 )
 # El mismo sello con otro nombre en la web de su grupo.
 ALIAS = {'random house': 'literatura random house', 'suma': 'suma de letras', 'austral': 'austral editorial',
-         'alfaguara ijc': 'alfaguara infantil y juvenil'}
+         'alfaguara ijc': 'alfaguara infantil'}
 # Logos de otra cosa que también hay en una cabecera o un pie.
 AJENO = re.compile(r'(?i)facebook|instagram|twitter|youtube|tiktok|whatsapp|linkedin|pinterest|visa|mastercard|paypal|bizum|redsys|'
                    r'ministerio|next-?generation|uni[oó]n-?europea|feder|kit-?digital|gobierno|generalitat|ayuntamiento|diputaci|'
