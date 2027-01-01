@@ -174,7 +174,7 @@ def principal() -> str:
                 ['Piezas para redes a diario', 'Canva'],
             ]) + '''<p>No hay que casarse con ninguna: las dos tienen plan gratuito. Otras opciones parecidas son Visme, Genially (para contenidos interactivos) y Adobe Express.</p>'''),
         bloque('opiniones', 'Qué dicen quienes lo usan', f'''
-<p>A {REVISADO_TEXTO}, en <a href="https://www.capterra.es/software/174022/piktochart" rel="nofollow noopener" target="_blank">Capterra</a> tenía 4,7 sobre 5 con 198 opiniones y en <a href="https://www.trustpilot.com/review/piktochart.com" rel="nofollow noopener" target="_blank">Trustpilot</a> 4,4 con 230.</p>
+<p>A {REVISADO_TEXTO}, en <a href="https://www.capterra.es/software/174022/piktochart" rel="nofollow noopener noreferrer" target="_blank">Capterra</a> tenía 4,7 sobre 5 con 198 opiniones y en <a href="https://www.trustpilot.com/review/piktochart.com" rel="nofollow noopener noreferrer" target="_blank">Trustpilot</a> 4,4 con 230.</p>
 <ul>
 <li><strong>Lo que más se elogia:</strong> es fácil, las plantillas están cuidadas y el soporte responde.</li>
 <li><strong>Lo que más se critica:</strong> los límites del plan gratuito, que faltan opciones de tipografía y que no hay aplicación para el móvil.</li>
@@ -239,7 +239,7 @@ def pagina() -> str:
     politica = re.search(r'<!-- site-shell:csp:start[^\n]*\n(<meta[^\n]*)\n<!-- site-shell:csp:end -->', texto)
     texto = texto.replace(politica[0], politica[1].replace("frame-src 'self'", "frame-src 'self' https://www.youtube-nocookie.com"))
     texto = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', texto, flags=re.S)
-    estilos = ('<link rel="stylesheet" href="/assets/entrevista.css?v=1" />\n'
+    estilos = ('<link rel="stylesheet" href="/assets/entrevista.css?v=3" />\n'
                '<link rel="stylesheet" href="/assets/piktochart.css?v=1" />\n')
     texto = texto.replace('</head>', estilos + cabeza() + '</head>', 1)
     texto = re.sub(r'<main\b.*?</main>', lambda _: principal(), texto, count=1, flags=re.S)
