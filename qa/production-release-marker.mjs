@@ -103,6 +103,7 @@ export async function assertProductionRelease({origin, sha, label='release', att
         assert.deepEqual(body,{schemaVersion:1,sha:expected},'release marker mismatch');
         // Medición (16/12): el log no distinguía un 200 al primer intento de uno tras reintentos.
         if(attempt>1) console.warn(`WARN release marker [${String(label).replace(/[^\w.-]/g,'_')}] disponible en el intento ${attempt}${Number.isFinite(attempts)?`/${attempts}`:''} tras ${nowFn()-startedAt} ms`);
+        if(compare&&exitOnSuperseded) vigilarRelevo({base,expected,label,compare,timeoutMs,fetchFn});
         return {superseded:false};
       }
       lastError=new Error(`release marker HTTP ${response.status} (attempt ${attempt})`);
@@ -125,6 +126,26 @@ export async function assertProductionRelease({origin, sha, label='release', att
     if(tip) return superseded({label,expected,tip,exitOnSuperseded});
   }
   return unavailable({label,expected,detail:`${attempt} intentos en ${Math.round(waited/1000)} s, último: ${lastError?.message||lastError}`,strict,exitOnUnavailable});
+}
+
+// El relevo también llega A MITAD de la auditoría (01/01, run 53134277266: 22 min comparando páginas, otro despliegue
+// entretanto, y el mapa del sitio nuevo contra el build viejo salió como rojo con la web bien). Las auditorías terminan
+// en rojo con una excepción sin capturar: antes de darla por buena se mira si producción ya sirve una versión posterior.
+// Si no consta (misma versión o sin respuesta), el error se muestra y sale con 1 como siempre.
+let vigilando=false;
+function vigilarRelevo({base,expected,label,compare,timeoutMs,fetchFn}){
+  if(vigilando) return;
+  vigilando=true;
+  process.once('uncaughtException',async error=>{
+    console.error(error);
+    const seen=new Map();
+    for(let i=0;i<3;i++){
+      if(i) await new Promise(resolve=>setTimeout(resolve,2000));
+      const live=await liveSuperseded({base,expected,compareUrlFn:compare,timeoutMs,fetchFn,seen});
+      if(live) return superseded({label,expected,tip:live,exitOnSuperseded:true});
+    }
+    process.exit(1);
+  });
 }
 
 // Marcador ausente tras el plazo y sin otro SHA live: propagación lenta o deploy sin publicar. No es un rojo de
