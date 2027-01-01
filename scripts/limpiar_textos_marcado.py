@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CARPETAS = ('reading-texts', 'reading-author-texts', 'reading-publisher-texts', 'reading-screen-texts')
+CARPETAS = ('reading-texts', 'reading-author-texts', 'reading-publisher-texts', 'reading-screen-texts', 'reading-saga-texts')
 _tildes = None
 
 

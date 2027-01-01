@@ -54,6 +54,7 @@ def allowed_path(path):
         r'data/reading-author-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'sitemap-[a-z0-9]+(?:-[a-z0-9]+)*\.xml|'  # hijos del índice sitemap.xml (sitemap_urls.CHILD_NAME)
         r'data/reading-publisher-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
+        r'data/reading-saga-texts/[a-z0-9]+(?:-[a-z0-9]+)*\.json|'
         r'data/reading-screen-texts/(?:de-)?q[0-9]+\.json|'
         # El Atlas enlaza libros: regenerar-pr.yml rehace sus páginas y la tanda de textos caía aquí (#3509, 30/12).
         r'atlas-literario/(?:[a-z0-9-]+/)?index\.html|'

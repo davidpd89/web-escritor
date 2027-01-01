@@ -168,7 +168,7 @@ RECUENTOS_ATLAS = frozenset({'data/atlas/ciudades-libros.json', 'data/atlas/ciud
 # otra vez sobre main ya pone la de la tanda: en una rama de textos gana la suya. En cualquier otra rama, chocar con
 # una ficha sigue siendo cosa de una persona.
 RAMA_DE_TEXTOS = 'automation/reading-catalogue-textos-'
-FICHAS_DE_TEXTO = ('data/reading-texts/', 'data/reading-author-texts/', 'data/reading-publisher-texts/', 'data/reading-screen-texts/')
+FICHAS_DE_TEXTO = ('data/reading-texts/', 'data/reading-author-texts/', 'data/reading-publisher-texts/', 'data/reading-screen-texts/', 'data/reading-saga-texts/')
 OPINIONES = 'data/reading-classification-gpt.json'
 
 

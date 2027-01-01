@@ -10,6 +10,7 @@ import argparse
 import functools
 import hashlib
 import html
+import itertools
 import importlib.util
 import json
 import heapq
@@ -838,36 +839,46 @@ HEADING_FORMATS = {'tapa-dura': 'tapa dura', 'tapa-blanda': 'tapa blanda', 'bols
 
 
 def book_headings(data):
-    """{id: H1}. El título limpio de siempre; si otra ficha publicada lo comparte (ediciones, homónimos de otro autor),
-    se le añade lo que las distingue y solo lo que varía dentro del grupo: autor, editorial, formato y, si no
-    basta, el ISBN. El <title> y la meta ya eran únicos; el H1 repetía el título en 255 grupos (577 fichas)."""
+    """{id: (título limpio, lo que lo distingue)} de las fichas que comparten título con otra publicada (ediciones u homónimos).
+    Cada una lleva solo lo mínimo que la separa del resto: autor, editorial, formato y año, y el ISBN si nada de eso basta.
+    El <title> y la meta ya eran únicos; el H1 repetía el título en 255 grupos. Hasta el 01/01/2027 bastaba con que dos
+    ediciones del grupo empataran para que las demás enseñaran también su ISBN."""
     def compute():
         groups = {}
         for x in published_books(data):
             groups.setdefault(display_title(x['titulo']).casefold(), []).append(x)
+        attrs = (lambda x: ', '.join(x['autores']),
+                 lambda x: x.get('editorial') or '',
+                 lambda x: HEADING_FORMATS.get(x.get('formato_edicion'), ''),
+                 lambda x: 'edición de ' + edition_date(x)[:4] if edition_date(x) else '')
+        combos = [c for n in range(1, len(attrs) + 1) for c in itertools.combinations(range(len(attrs)), n)]
         out = {}
         for group in groups.values():
             if len(group) < 2:
                 continue
-            attrs = (lambda x: ', '.join(x['autores']),
-                     lambda x: x.get('editorial') or '',
-                     lambda x: HEADING_FORMATS.get(x.get('formato_edicion'), ''),
-                     lambda x: x.get('isbn13') or x['id'])
-            varying = [f for f in attrs if len({f(x) for x in group}) > 1]
-            labels = {}
-            for k in range(1, len(varying) + 1):
-                labels = {x['id']: ' · '.join([display_title(x['titulo'])] + [v for f in varying[:k] if (v := f(x))]) for x in group}
-                if len(set(labels.values())) == len(group):
-                    break
-            else:
-                labels = {x['id']: display_title(x['titulo']) + ' · ' + (x.get('isbn13') or x['id']) for x in group}
-            out.update(labels)
+            values = {x['id']: tuple(f(x) for f in attrs) for x in group}
+            veces = {c: Counter(tuple(v[i] for i in c) for v in values.values()) for c in combos}
+            usados = set()
+            for x in group:
+                v = values[x['id']]
+                elegido = next((c for c in combos if all(v[i] for i in c) and veces[c][tuple(v[i] for i in c)] == 1), None)
+                rasgo = ' · '.join(v[i] for i in elegido) if elegido else ''
+                if not rasgo or rasgo in usados:
+                    rasgo = x.get('isbn13') or x['id']
+                usados.add(rasgo)
+                out[x['id']] = display_title(x['titulo']), rasgo
         return out
     return cached(data, 'book_headings', compute)
 
 
 def book_heading(data, b):
-    return book_headings(data).get(b['id']) or display_title(b['titulo'])
+    return ' · '.join(book_headings(data).get(b['id']) or (display_title(b['titulo']),))
+
+
+def book_heading_html(data, b):
+    """El H1 de la ficha: el título, y en pequeño lo que distingue a esta edición."""
+    titulo, rasgo = book_headings(data).get(b['id']) or (display_title(b['titulo']), '')
+    return esc(titulo) + ('<span class="bk-edicion"><span class="sr-only"> · </span>' + esc(rasgo) + '</span>' if rasgo else '')
 
 
 def category_index(data):
@@ -1385,8 +1396,10 @@ def edition_subtitle(e, editions):
     if len(common) < 3:
         return ''
     rest = e['titulo'].strip()[len(common):]
-    parts = [re.sub(r'\s+', ' ', p).strip(' .:,;-–—[]') for p in re.split(r'[()]', rest)]
-    text = ' · '.join(p for p in parts if p)
+    parts = [re.sub(r'\s+', ' ', p).strip(' .:,;-–—') for p in re.split(r'[()\[\]]', rest)]
+    # Un número suelto es el del tomo («… ilustrada por Jonny Duddle] 2)»), y el título de Amazon repite a veces la coletilla.
+    parts = {p.casefold(): p for p in reversed(parts) if p and not (p.isdigit() and len(p) < 4)}
+    text = ' · '.join(reversed(parts.values()))
     return (text[:1].upper() + text[1:])[:90]
 
 
@@ -1683,7 +1696,8 @@ def load_author_texts(root):
 
 # Campos de las fichas de autor y de sello que son prosa propia (los títulos y URL se publican como vienen). El nombre
 # entra desde el 26/12: una línea «INGLES» dejó en rojo los índices de main (run 51968988277).
-PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta', 'nombre')
+PROSE_KEYS = ('intro', 'biografia', 'historia', 'motivo', 'descripcion', 'pregunta', 'respuesta', 'nombre',
+              'argumento', 'orden_lectura', 'para_quien', 'texto')
 
 
 def publishable_prose(text, titles=()):
@@ -1790,6 +1804,55 @@ def load_publisher_texts(root):
             f['titulo'] = publishable_prose(f['titulo'], ()) or urlparse(f['url']).netloc.removeprefix('www.')
         texts[t['slug']] = t
     return texts
+
+
+SAGA_TEXTS_DIR = 'data/reading-saga-texts'
+SAGA_TEXTS = {}
+SAGA_TEXT_KEYS = ('intro', 'argumento', 'orden_lectura', 'para_quien')
+SAGA_ORDEN_VISIBLES = 12  # con más entregas, el resto se pliega: un manga de cien tomos era una página interminable
+
+
+def load_saga_texts(root):
+    """Textos de saga validados por scripts/reading-saga-texts.py, uno por slug. Un fichero roto se ignora con aviso y la
+    página sigue con los datos del catálogo."""
+    texts = {}
+    for path in sorted((root / SAGA_TEXTS_DIR).glob('*.json')):
+        try:
+            t = json.loads(path.read_text(encoding='utf-8'))
+        except ValueError:
+            t = None
+        ok = isinstance(t, dict) and t.get('slug') == path.stem and t.get('identificado') is True \
+            and all(isinstance(t.get(k), str) and t[k].strip() for k in SAGA_TEXT_KEYS) and t.get('fuentes') and _entradas_completas(t) \
+            and all(isinstance(x, dict) and isinstance(x.get('id'), str) and isinstance(x.get('texto'), str) for x in t.get('entregas', [])) \
+            and all(re.fullmatch(r'https://[^\s<>"]+', x['url']) for x in t['fuentes'])
+        if ok:
+            t.update({k: texto_fuentes.sin_ausencias(t[k]) for k in SAGA_TEXT_KEYS})
+            prosa = ' '.join([t[k] for k in SAGA_TEXT_KEYS] + [x['texto'] for x in t.get('entregas', [])])
+            t = None if copy_tildes.unaccented_prose(prosa) else repair_text_record(t)
+        if not ok or t is None:
+            print(f'::warning::{path.name}: texto de saga ignorado (slug distinto, incompleto, marcado o tildes sin arreglo)', flush=True)
+            continue
+        for f in t['fuentes']:
+            f['titulo'] = publishable_prose(f['titulo'], ()) or urlparse(f['url']).netloc.removeprefix('www.')
+        texts[t['slug']] = t
+    return texts
+
+
+def saga_claves(saga):
+    """Una clave por entrega, sacada del título: el texto sigue en su libro aunque cambie la edición elegida o el número."""
+    usadas, claves = Counter(), []
+    for x in saga['entregas']:
+        clave = slugify(edition_key(x['libro']['titulo'])) or 'libro'
+        usadas[clave] += 1
+        claves.append(clave if usadas[clave] == 1 else f'{clave}-{usadas[clave]}')
+    return claves
+
+
+def fuentes_enlazadas(fuentes):
+    """Las páginas consultadas para un texto propio, separadas por puntos; sin enlace si ya no se puede enlazar."""
+    titulo = lambda f: re.sub(r'[\s.,·—–-]*\(?\bconsulta(?:d[oa])?\b[^()]*\d{4}\)?\.?$', '', f.get('titulo') or '', flags=re.I) or f['url']  # noqa: E731
+    return ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(titulo(f)) + NEW_TAB + '</a>')
+                      if source_linkable(f['url']) else esc(titulo(f)) for f in fuentes)
 
 
 def publisher_text_parts(p, t):
@@ -5289,7 +5352,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     shown=display_title(b['titulo'])
     crumbs=''.join('<li><a href="'+esc(href)+'">'+esc(label)+'</a></li>' for label,href in [('Libros recomendados','/recomendaciones/'),*trail])
     pills=novelty(b,'')+bestseller_line(b)
-    heading=(('<p class="bk-insignias">'+pills+'</p>' if pills else '')+'<h1>'+esc(book_heading(data,b))+'</h1>'
+    heading=(('<p class="bk-insignias">'+pills+'</p>' if pills else '')+'<h1>'+book_heading_html(data,b)+'</h1>'
              '<div class="bk-firma"><p class="catalogue-author">'+author_links(b)+'</p>'+amazon_rating_line(b)+'</div>'+saga_link(data,b)
              +(amazon_tags(b, limit=HEAD_TAGS, links=category_links(data, published_books(data))) or tags(cats, limit=HEAD_TAGS)))
     charlas=entrevistas.de_libro(b.get('isbn13'))
@@ -7984,6 +8047,14 @@ def estuche_pregunta(b, data):
     return detail_question(f'¿Hay un estuche con {faq_title(b)}?', '<p>Sí: <a href="' + url(estuche) + '">' + esc(faq_title(estuche)) + '</a>. ' + esc(estuche_frase(*datos)) + '</p>')
 
 
+SAGA_TEMAS_PREGUNTA = (r'cu[aá]ntos (?:libros|tomos|novelas)', r'(?:por (?:qu[eé]|cu[aá]l)[^?]*empez|primer libro)', r'cu[aá]ndo sale', r'estuche')
+
+
+def saga_misma_pregunta(a, b):
+    """Dos preguntas de una saga que piden lo mismo con otras palabras."""
+    return any(re.search(p, a, re.I) and re.search(p, b, re.I) for p in SAGA_TEMAS_PREGUNTA)
+
+
 def render_saga(saga, data, template):
     """Página de una saga: orden de lectura con la tarjeta de las listas del catálogo (list_book) y una nota «Libro N»
     por entrega; el ItemList repite la lista del HTML en el mismo orden, con posiciones 1..N sin huecos."""
@@ -8017,9 +8088,17 @@ def render_saga(saga, data, template):
     numerado = lambda x: f' (libro {x["numero"]})' if x['numero'] else ''  # noqa: E731
     facts += ('<p>Para empezar por el principio: «' + esc(corto(first['libro'])) + '» (libro 1).</p>' if first['numero'] == 1
               else '<p>La primera entrega de la saga que está en el catálogo es «' + esc(corto(first['libro'])) + '»' + numerado(first) + '.</p>')
-    orden = ''.join('<li><a href="' + url(x['libro']) + '">' + esc(corto(x['libro'])) + '</a> <small>' + esc(' · '.join(v for v in (
+    propio = SAGA_TEXTS.get(saga['slug'])
+    de_entrega = {x['id']: x['texto'] for x in (propio or {}).get('entregas', [])}
+    tarjetas = [(x['libro'], '<strong><a href="' + url(x['libro']) + '">' + esc(corto(x['libro'])) + '</a></strong><br><small>' + esc(' · '.join(v for v in (
         f'Libro {x["numero"]} de la saga' if x['numero'] else 'Número sin confirmar', publication_date_label(x['libro']),
-        f'{len(x["ediciones"])} ediciones en el catálogo' if len(x['ediciones']) > 1 else '') if v)) + '</small></li>' for x in saga['entregas'])
+        f'{len(x["ediciones"])} ediciones en el catálogo' if len(x['ediciones']) > 1 else '') if v)) + '</small>', de_entrega.get(clave, ''))
+        for clave, x in zip(saga_claves(saga), saga['entregas'])]
+    resto = tarjetas[SAGA_ORDEN_VISIBLES:]
+    if len(resto) < 4:  # plegar uno o dos no ahorra nada
+        resto = []
+    orden = motivos(tarjetas[:len(tarjetas) - len(resto)], 'ol') + (
+        '<details class="bk-caja bk-plegada"><summary><h3>Los otros ' + str(len(resto)) + ' libros, en orden</h3></summary>' + motivos(resto, 'ol') + '</details>' if resto else '')
     faq = [(f'¿Por qué libro se empieza {name}?', f'Por «{corto(first["libro"])}», que es el número {first["numero"]}.')] if first['numero'] == 1 else []
     faq.append((f'¿Cuántos libros tiene {name}?', f'En este catálogo hay {count} en castellano' + (f', numerados hasta el {max(x["numero"] for x in saga["entregas"])}.' if missing else '.')))
     precios = saga_precios(saga)
@@ -8030,13 +8109,19 @@ def render_saga(saga, data, template):
     if pendientes:
         faq.append((f'¿Cuándo sale el siguiente de {name}?', '; '.join(f'«{corto(x["libro"])}»{numerado(x)}: {publication_date_label(x["libro"])}' for x in pendientes[:3]) + '.'))
     faq += saga_suscripcion(saga)
+    # La escrita sabe más que la calculada («tres novelas y un relato» frente a «hay 4»): si preguntan lo mismo, queda la escrita.
+    escritas = [(x['pregunta'], x['respuesta']) for x in (propio or {}).get('faq', [])]
+    faq = [x for x in faq if not any(saga_misma_pregunta(x[0], q) for q, _ in escritas)] + escritas
     estuches = saga_estuches(saga, data)
     en_estuche = list({x[0]['id']: x[0] for x in estuches}.values())[:4]
     estuches = [x for x in estuches if x[0] in en_estuche]
     if estuches:
         faq.append((f'¿Sale a cuenta el estuche de {name}?', estuche_frase(*estuches[0][1:])))
-    comparados = ('<ul class="bk-ranking bk-ranking--papel">' + ''.join('<li><a href="' + url(b) + '">' + esc(faq_title(b)) + '</a> <small>' + esc(estuche_frase(*x)) + '</small></li>' for b, *x in estuches)
-                  + '</ul><p class="catalogue-source">Precios de Amazon; de cada tomo suelto, su edición más barata.</p>' + card_grid(en_estuche, data, anchor)) if estuches else ''
+    comparados = (motivos(((None, '<strong><a href="' + url(b) + '">' + esc(faq_title(b)) + '</a></strong>', estuche_frase(*x)) for b, *x in estuches), 'ul')
+                  + '<p class="catalogue-source">Precios de Amazon; de cada tomo suelto, su edición más barata.</p>' + card_grid(en_estuche, data, anchor)) if estuches else ''
+    argumento = ficha_seccion('saga-argumento', 'De qué trata ' + esc(name), ''.join('<p>' + esc(x.strip()) + '</p>' for x in propio['argumento'].split('\n\n') if x.strip())
+                              + '<h3>Para quién es</h3><p>' + esc(propio['para_quien']) + '</p><p class="catalogue-source">Fuentes: ' + fuentes_enlazadas(propio['fuentes']) + '.</p>',
+                              'bk-caja') if propio else ''
     chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, shown)[:3])
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Primeros libros de ' + name) + '">'
              + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in shown[:3]) + '</ul>')
@@ -8046,9 +8131,10 @@ def render_saga(saga, data, template):
     buy = '<div class="bk-compra" data-barra="' + esc('Saga ' + name) + '"><a class="catalogue-buy-link" href="' + url(shown[0]) + '">' + ('Empezar por ' if first['numero'] == 1 else 'Ver ') + esc('«' + corto(shown[0]) + '»') + '</a></div>'
     crumbs = '<li><a href="/">Inicio</a></li><li><a href="/recomendaciones/">Libros recomendados</a></li><li><a href="/recomendaciones/sagas/">Sagas</a></li><li aria-current="page">' + esc(name) + '</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
-            + ficha_cabecera(cover, cabecera, buy, '<p>' + esc(summary) + '</p>' + facts)
-            + ficha_pestanas([(i, t) for i, t, on in (('saga-orden', 'Orden de lectura', True), ('saga-libros', 'Libros', True), ('saga-estuche', 'Estuche', estuches), ('saga-faq', 'Preguntas', True)) if on])
-            + ficha_seccion('saga-orden', 'Orden de lectura de ' + esc(name), '<ol class="bk-ranking bk-ranking--papel">' + orden + '</ol>', 'bk-caja')
+            + ficha_cabecera(cover, cabecera, buy, '<p>' + esc(propio['intro'] if propio else summary) + '</p>')
+            + ficha_pestanas([(i, t) for i, t, on in (('saga-orden', 'Orden de lectura', True), ('saga-argumento', 'De qué trata', propio), ('saga-libros', 'Libros', True), ('saga-estuche', 'Estuche', estuches), ('saga-faq', 'Preguntas', True)) if on])
+            + ficha_seccion('saga-orden', 'Orden de lectura de ' + esc(name), '<p>' + esc(propio['orden_lectura']) + '</p>' + orden + facts.replace('<p>', '<p class="catalogue-source">', 1).split('<p>')[0] if propio else facts + orden)
+            + argumento
             + ficha_seccion('saga-libros', 'Los libros de ' + esc(name), card_grid(shown, data, anchor))
             + (ficha_seccion('saga-estuche', 'Estuche o tomos sueltos', comparados) if estuches else '')
             + ficha_preguntas('saga-faq', 'Preguntas sobre ' + esc(name), ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
@@ -10434,6 +10520,8 @@ def load_texts(root, data=None):
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
     PUBLISHER_TEXTS.update(load_publisher_texts(root))
+    SAGA_TEXTS.clear()
+    SAGA_TEXTS.update(load_saga_texts(root))
 
 
 def preparar_estado(root, data, books):

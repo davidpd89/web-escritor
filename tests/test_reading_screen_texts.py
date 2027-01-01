@@ -112,10 +112,10 @@ class TextosDePantalla(unittest.TestCase):
             ficha.write_text(json.dumps({**mala, 'intro': respuesta()['intro']}), encoding='utf-8')
             self.assertEqual(st.pendientes([self.obra], {}, out), [])
 
-    def test_el_ciclo_da_la_mitad_de_los_turnos_a_los_autores(self):
+    def test_el_ciclo_da_la_mitad_de_los_turnos_a_las_sagas(self):
         rt = st.rt
-        self.assertEqual([rt.tipo_de_turno(n) for n in range(1, 8)],
-                         ['autor', 'editorial', 'autor', 'pantalla', 'autor', 'lugares', 'autor'])
+        self.assertEqual([rt.tipo_de_turno(n) for n in range(1, 10)],
+                         ['saga', 'autor', 'saga', 'editorial', 'saga', 'pantalla', 'saga', 'lugares', 'saga'])
 
     def test_una_lista_corta_gastada_no_pide_otro_relevo(self):
         """27/12: con 260 sellos por escribir, la lista sale corta siempre; pedir otro relevo al gastarla sería no parar de prepararlos."""

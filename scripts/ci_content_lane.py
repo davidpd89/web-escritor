@@ -80,6 +80,7 @@ CONTENT_GLOBS = (
     'data/reading-author-texts/*.json',
     'data/reading-publisher-texts/*.json',
     'data/reading-screen-texts/*.json',
+    'data/reading-saga-texts/*.json',
     'data/atlas/libros-lugares.json', 'data/atlas/ciudades-libros.json', 'data/atlas/ciudades-wikidata.json', 'data/atlas/ciudades.json',
     'data/atlas-routes-manifest.json', 'atlas-literario/index.html', 'atlas-literario/*/index.html',
     'data/content-registry.json',
