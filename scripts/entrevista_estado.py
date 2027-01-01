@@ -50,7 +50,9 @@ def revisa(slug: str, root: Path = ROOT, casa: Path = Path.home() / 'Entrevistas
     if item.get('oficio') == 'Escritura':
         pasos += [(any(a['slug'] == item.get('autor') for a in autores), 'ficha de autor enlazada (`autor`)'),
                   (bool(suyos), 'libro en el catálogo y enlazado (`isbn`)')]
+        pasos.append((any(a['slug'] == item.get('autor') and a.get('foto') for a in autores), 'su foto en la ficha de autor (entrevista_libro.py --foto)'))
         for b in suyos:
+            pasos.append((any(o.get('precio_centimos') for o in b.get('formatos_compra') or []), f'precio de Amazon en «{b.get("titulo")}»'))
             if not b.get('autopublicado'):
                 pasos.append((bool(b.get('editorial_catalogo_slug')), f'ficha de la editorial ({b.get("editorial")})'))
     pasos += [(existe(item.get('compartir')), 'imagen para compartir (tarjeta_entrevista.py)'), (item.get('aprobada') is True, 'aprobada: true (publicar)'),

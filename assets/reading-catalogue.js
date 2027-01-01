@@ -2745,7 +2745,7 @@ const readingOffers = (() => {
   else if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300)).catch(() => {});
 })();
 
-// Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado).
+// Compartir ficha: hoja nativa del móvil o, sin ella, copia el enlace (delegado). Con data-copiar, siempre copia.
 (() => {
   let toast = null, timer = 0;
   const say = text => {
@@ -2761,7 +2761,7 @@ const readingOffers = (() => {
     if (link.origin !== location.origin) return;
     const data = {title: button.dataset.shareTitle, url: link.href};
     try {
-      if (navigator.share) { await navigator.share(data); return; }
+      if (navigator.share && !('copiar' in button.dataset)) { await navigator.share(data); return; }
       await navigator.clipboard.writeText(link.href); say('Enlace copiado');
     } catch (error) {
       if (error?.name === 'AbortError') return;
