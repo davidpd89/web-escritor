@@ -56,6 +56,7 @@ import canales_comunidad
 import coherencia_clasificacion
 import generos_jerarquia
 import idiomas_libro
+import lugares_libro
 import extras_amazon
 import obras_pantalla
 import oficios_libro
@@ -247,7 +248,7 @@ def genre_channel_cta(group, source="book", config=None):
     )
 
 
-FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=6">'
+FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=7">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
 PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=4">'
@@ -1974,6 +1975,15 @@ def reader_review_section(b):
     return ('<section class="bk-caja catalogue-reader-review" id="resena"><h2>Qué destacan los lectores</h2>' + amazon_rating_line(b)
             + clamped('resena-entera', 5, paragraphs, ''.join('<p>' + esc(p) + '</p>' for p in paragraphs))
             + '<p class="bk-nota"><small>' + READER_REVIEW_NOTE + '</small></p></section>')
+
+
+BOOK_PLACES = {}
+
+
+def places_section(b):
+    """«Escenarios y lugares del libro» (scripts/lugares_libro.py); vacía si no consta ninguno."""
+    rows = BOOK_PLACES.get(b['id'])
+    return ficha_seccion('lugares', 'Escenarios y lugares del libro', lugares_libro.lista(rows), 'bk-caja') if rows else ''
 
 
 def age_phrase(age):
@@ -5367,20 +5377,22 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     channel=genre_channel(cats,rutas=canales_comunidad.claves_de(ordered_routes(b)) if amazon_routes() else (),libro=b)
     compare,compare_faq,faq=edition_compare(b,anchor)
     ediciones='' if compare else editions_carousel(b)
-    saga_row,review=saga_carousel(data,b),reader_review_section(b)
+    saga_row,review,places=saga_carousel(data,b),reader_review_section(b),places_section(b)
     viewed,related,sold=book_carousels(data,b)
     near=viewed or related
     screen=extras_amazon.seccion(b,faq_title(b),tag,today,(pantalla_de(data).get(b['id']) or {}).get('url'), gente_pantalla_enlaces(data))
-    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('otras-ediciones','Ediciones',ediciones),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),
+    tabs=[(i,t) for i,t,on in (('saga-libros','La saga',saga_row),('compara-ediciones','Ediciones',compare),('otras-ediciones','Ediciones',ediciones),('ficha-tecnica','Ficha técnica',True),('en-la-pantalla',extras_amazon.titulo_seccion(b),screen),('resena','Reseña',review),('lugares','Lugares',places),
                                ('vieron' if viewed else 'related-books','Libros parecidos',near),('book-faq','Preguntas',True)) if on]
     main+=ficha_pestanas(tabs)
-    main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
+    main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+places+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
     main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
     schema={'@context':'https://schema.org','@graph':[{'@type':'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':nombre_de_lugar(a['pais'])}} if a.get('pais') and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if b.get('editorial') else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
+    if places:
+        schema['@graph'][0]['contentLocation']=lugares_libro.esquema(BOOK_PLACES[b['id']])
     if charlas:
         schema['@graph'][0]['subjectOf']=[{'@id':SITE+entrevistas.url(e)} for e in charlas]
     # La serie de Amazon con página propia (render_saga): el BookSeries de la ficha apunta a ella.
@@ -10572,6 +10584,8 @@ def load_texts(root, data=None):
         RETIRADOS.update(retirar_sin_evidencia(OWN_TEXTS, data, root))
     READER_REVIEWS.clear()
     READER_REVIEWS.update(load_reader_reviews(root))
+    BOOK_PLACES.clear()
+    BOOK_PLACES.update(lugares_libro.cargar(root, publishable_prose))
     AUTHOR_TEXTS.clear()
     AUTHOR_TEXTS.update(load_author_texts(root))
     PUBLISHER_TEXTS.clear()
