@@ -10503,9 +10503,10 @@ def interview_seo(item):
     titulos = (f'{quien}: «{item["libro"]}» | David Porto Díaz', f'{quien}: «{item["libro"]}»', f'{quien} | David Porto Díaz', quien,
                f'{corto}: «{item["libro"]}»', f'{corto} | David Porto Díaz')
     base = f'{quien}, sobre «{item["libro"]}»'
-    metas = (f'{base}: cómo nació, su parte favorita, para quién es y qué libros recomienda.', f'{base}: cómo nació, para quién es y qué lee.', f'{base}.',
-             f'{corto}, sobre «{item["libro"]}».', f'{corto}: su historia, sus libros y lo que lee.')
-    return next((t for t in titulos if len(t) <= 75), corto), next((d for d in metas if len(d) <= 160), metas[-1])
+    # No promete apartados que quizá no haya: cada persona contesta lo que quiere. `descripcion_seo` la escribimos a mano.
+    metas = (item.get('descripcion_seo') or '', f'{base}: cómo nació el libro y lo que cuenta de él.', f'{base}.',
+             f'{corto}, sobre «{item["libro"]}».', f'{corto}: su historia y sus libros.')
+    return next((t for t in titulos if len(t) <= 75), corto), next((d for d in metas if d and len(d) <= 160), metas[-1])
 
 
 def interview_links(item, authors, books, data=None):

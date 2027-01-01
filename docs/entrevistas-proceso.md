@@ -26,6 +26,26 @@ Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositori
 
 El repositorio es público: el fichero no se sube hasta tener el permiso, y su correo o teléfono no se suben nunca.
 
+## Lista de control (no fiarse de la memoria)
+
+python scripts/entrevista_estado.py <slug> dice qué está hecho, qué falta, qué apartados quedan vacíos y qué contestó que no se
+publica. Se ejecuta al empezar y antes de subir. El orden completo al recibir respuestas:
+
+1. Guardar el texto de su correo en respuestas.txt y sus imágenes en adjuntos/ (carpeta de la persona).
+2. entrevista_duplicados.py <slug>: sus propias webs y Google, con frases entrecomilladas.
+3. Autopublicado: entrevista_libro.py <asin> … (libro, portada y ficha de autor). Con editorial entra por el catálogo: comprobar
+   autor, libro y ficha de la editorial.
+4. entrevista_alta.py <slug> … y completar a mano: autor, isbn, entradilla (la presentación que aprobó), descripcion_seo
+   (150 caracteres, sin prometer apartados que no haya), libro_enlace con la etiqueta, imagen en alguna pregunta si mandó más fotos.
+5. Leer lo que no se publica: en el cajón desastre suele haber una noticia para lectores (se publica tal cual, sin la despedida);
+   lo demás puede traer una condición, una colaboración o una idea de herramienta.
+6. Libros o autores que nombra: estanteria con estanteria_titulo «Autores de los que habla», enlazando sus fichas. No se le atribuyen
+   títulos que no haya dicho.
+7. tarjeta_entrevista.py <slug> --carpeta …: la del enlace, la de publicación y la de historia.
+8. aprobada: true, PR, fusión, revisar la página y dejar en borrador el correo publicada.
+
+Sus textos no se editan: solo erratas.
+
 ## Quién es y qué enlazamos
 
 | Caso | Qué se hace |
