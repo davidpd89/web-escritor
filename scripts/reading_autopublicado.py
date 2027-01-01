@@ -3,8 +3,8 @@
 Desde que el catálogo entra por los listados de Amazon (#2686) llegan ediciones sin editorial que las respalde:
 «Independently Published» (KDP), Lulu, CreateSpace, servicios de autoedición de pago (Círculo Rojo, Letrame…), ISBN
 de autor-editor de la Agencia española (978-84-09) o el propio autor como sello. No se retiran: el campo
-`autopublicado: true` lo calcula cada carga (reading_quarantine.repair_autopublicado, sobre todo el catálogo) y el
-panel del catálogo lo ofrece como casilla dentro del grupo «Edición».
+`autopublicado: true` lo calcula cada carga (reading_quarantine.repair_autopublicado, sobre todo el catálogo). Solo
+tienen página los de portada_provisional.en_la_web, y en ella su editorial se lee «Autopublicado», sin ficha de sello.
 
 Medido el 23/12/2026 sobre 28.156 publicados: 1.466 con sello de plataforma, 794 con ISBN 978-84-09, 679 con el
 autor como sello (ver .ci/kdp-idiomas-2026-12-23.md).
@@ -52,6 +52,10 @@ _EMPRESA = re.compile(r'\b(editorial|editoriales|ediciones|edicions|edicion|edit
                       r'publishing|publishers|publications|books|libros|libretas|coleccionables|grupo|group|sl|sa|'
                       r'inc|llc|ltd)\b')
 _PLATAFORMA = re.compile(r'\b(' + '|'.join(re.escape(p) for p in sorted(PLATAFORMAS, key=len, reverse=True)) + r')\b')
+# Editoriales de verdad con un ISBN 978-84-09 o que firman como autor («Guía Macarfi», «D&D Ravenloft», 01/01/2027).
+EDITORIALES_RECONOCIDAS = frozenset({'rba libros', 'harpercollins uk ltd', 'wizards of the coast', 'casa nazarena de publicaciones'})
+# Lo que se lee como editorial en la web (David, 01/01/2027). El dato guardado conserva el sello real.
+ROTULO = 'Autopublicado'
 _ASIN_KDP = re.compile(r'B0[A-Z0-9]{8}\Z')
 
 
@@ -60,6 +64,8 @@ def motivo(book) -> str | None:
     if not isinstance(book, dict):
         return None
     editorial = normalize_text(book.get('editorial') or '') if isinstance(book.get('editorial'), str) else ''
+    if editorial in EDITORIALES_RECONOCIDAS:
+        return None
     isbn = str(book.get('isbn13') or '')
     if not isbn and _ASIN_KDP.match(str(book.get('asin') or '')):
         return 'ASIN de Kindle sin ISBN'
@@ -87,3 +93,23 @@ def marca(book) -> bool:
         book[CAMPO] = True
         return True
     return book.pop(CAMPO, None) is not None
+
+
+def sin_sello(book) -> bool:
+    """¿Se presenta como «Autopublicado», sin ficha de editorial? Marcado y con motivo: la marca sola puede ser vieja."""
+    return isinstance(book, dict) and book.get(CAMPO) is True and motivo(book) is not None
+
+
+def editorial_visible(book) -> str:
+    """La editorial que se lee en la web y en los canales."""
+    return ROTULO if sin_sello(book) else str(book.get('editorial') or '')
+
+
+def rotular(books):
+    """Solo al pintar: cambia la editorial por el rótulo y quita el enlace a su ficha. Nunca antes de guardar el catálogo."""
+    for book in books:
+        if sin_sello(book):
+            book['editorial'] = ROTULO
+            book.pop('editorial_slug', None)
+            book.pop('editorial_catalogo_slug', None)
+    return books

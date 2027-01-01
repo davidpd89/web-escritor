@@ -18,6 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 from reading_catalogue_publishers import LEGAL_FORM, publisher_key  # noqa: E402
 
 DOMINIO = re.compile(r'(?:^\s*www\.)|(?:\w\.(?:com|es|net|org|eu|cat|info)\b)', re.I)
@@ -49,7 +50,7 @@ def auditar(root):
     fichas = {p['slug']: p for p in json.loads((root / 'data/reading-publishers.json').read_text(encoding='utf-8'))['editoriales']}
     visibles = collections.defaultdict(list)
     for b in libros:
-        if portada_provisional.en_la_web(b):
+        if portada_provisional.en_la_web(b) and not reading_autopublicado.sin_sello(b):
             visibles[b.get('editorial_catalogo_slug') or b.get('editorial_slug') or 'texto:' + (b.get('editorial') or '')].append(b)
     con_ficha, sin_ficha = [], []
     for clave, bs in visibles.items():

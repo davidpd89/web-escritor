@@ -1,4 +1,5 @@
-"""Un libro autopublicado no sale en la web (David, 23/12: la web es solo de libros con editorial).
+"""Un libro autopublicado no sale en la web (David, 23/12), salvo los de la lista de los que traen tráfico (01/01/2027):
+esos tienen ficha, con «Autopublicado» como editorial y sin enlace ni página de sello.
 
 Regla única: portada_provisional.en_la_web (la misma que deja fuera los de portada provisional, #2703). El dato se
 conserva en data/ con `autopublicado: true`; solo no se publica. Sin libros reales fijos: se toman dos libros
@@ -17,6 +18,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -63,6 +65,11 @@ class AutopublicadoFueraDeLaWeb(unittest.TestCase):
         cls.auto, cls.control = libros[0], libros[1]
         cls.auto['autopublicado'] = True
         cls.control.pop('autopublicado', None)
+        # Tercer libro: autopublicado de la lista, con un sello que solo tiene él.
+        cls.de_la_lista = next(b for b in libros[2:] if not b.get('autopublicado') and len(b['autores']) == 1)
+        cls.de_la_lista.update(autopublicado=True, editorial='Editorial Letra Minúscula')
+        cls.enterClassContext(mock.patch.object(portada_provisional, 'AUTOPUBLICADOS_CON_PAGINA',
+                                                frozenset({cls.de_la_lista['isbn13']})))
         cls.outputs = rutas_del_builder(builder, ROOT, catalogo)
 
     def url(self, book):
@@ -87,6 +94,13 @@ class AutopublicadoFueraDeLaWeb(unittest.TestCase):
             for marca in marcas:
                 self.assertNotIn(marca, texto, f'{path} enseña el autopublicado ({marca})')
         self.assertTrue(any(self.url(self.control) in str(c) for p, c in self.outputs.items() if p != 'data/content-registry.json'))
+
+    def test_el_de_la_lista_tiene_ficha_y_dice_autopublicado(self):
+        ficha = str(self.outputs[self.url(self.de_la_lista).lstrip('/') + 'index.html'])
+        self.assertIn('Autopublicado', ficha)
+        self.assertNotIn('Letra Minúscula', ficha)
+        self.assertNotIn('"name":"Autopublicado"', ficha.replace('": "', '":"'), 'no es una empresa para los buscadores')
+        self.assertFalse([p for p in self.outputs if p.startswith('recomendaciones/editoriales/letra-minuscula')])
 
     def test_ni_registro_ni_sitemap(self):
         registro = json.loads(self.outputs['data/content-registry.json'])

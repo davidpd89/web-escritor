@@ -46,6 +46,7 @@ def load_module(name, rel):
 
 
 au = load_module('reading_author_texts_for_publishers', 'scripts/reading-author-texts.py')
+import reading_autopublicado  # noqa: E402 - scripts/ entra en sys.path con el módulo de autores
 rt, catalogue = au.rt, au.catalogue
 read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, au.clean_text
 textos_ya_publicados = au.textos_ya_publicados
@@ -151,7 +152,8 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
     rows = []
     for p in publishers:
-        n = sum(map(au.portada_provisional.en_la_web, publisher_books(p, books)))  # solo libros con página
+        n = sum(au.portada_provisional.en_la_web(b) and not reading_autopublicado.sin_sello(b)
+                for b in publisher_books(p, books))  # solo libros con página que enlazan al sello
         if not n:
             continue
         h = source_hash(p)  # solo mira la identidad: montar el payload de cada sello eran 36 minutos del relevo (27/12)

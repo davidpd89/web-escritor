@@ -52,16 +52,20 @@ class AuditarLectorEditorialDatos(unittest.TestCase):
     def test_clases_de_datos(self):
         pubs = [pub('planeta', 'Planeta'), pub('editorial-planeta', 'Editorial Planeta'), pub('ediciones', 'Ediciones'),
                 pub('autoedicion', 'Autoedición'), pub('dist', 'Distribuciones Norte'), pub('ana-perez', 'Ana Pérez'),
+                pub('bubok', 'Bubok'), pub('marca-vieja', 'Marca Vieja'),
                 pub('azul', 'Azul', fuentes=[{'titulo': 'Web de Azul', 'url': 'https://www.otraempresa.com/'}])]
         books = [book('planeta', 'Planeta'), book('editorial-planeta', 'Editorial Planeta'), book('ediciones', 'Ediciones'),
-                 book('autoedicion', 'Autoedición', autopublicado=True), book('dist', 'Distribuciones Norte'),
+                 book('autoedicion', 'Autoedición'), book('bubok', 'Bubok', autopublicado=True),
+                 book('marca-vieja', 'Marca Vieja', autopublicado=True), book('dist', 'Distribuciones Norte'),
                  book('ana-perez', 'Ana Pérez'), book('azul', 'Rojo'),
                  *[book('', 'Sello Sin Ficha') for _ in range(audit.SIN_PAGINA_MIN)]]
         got = audit.auditar_datos(pubs, books, {'Ana Pérez'}, {})
         self.assertEqual(got['grafia-duplicada'], ['editorial-planeta = planeta'])
         self.assertIn('ediciones', got['sello-generico'])
         self.assertIn('autoedicion', got['sello-plataforma-autoedicion'])
-        self.assertIn('autoedicion', got['sello-solo-autopublicados'])
+        self.assertIn('marca-vieja', got['sello-solo-autopublicados'])
+        # Marcado y con motivo: en la web pone «Autopublicado» y su sello no tiene ficha que auditar.
+        self.assertNotIn('bubok', got['sello-plataforma-autoedicion'] + got['sello-solo-autopublicados'])
         self.assertIn('dist', got['sello-distribuidor-o-tienda'])
         self.assertIn('ana-perez', got['sello-es-su-autor'])
         self.assertEqual(got['libros-de-otro-sello'], ['azul (1: Rojo)'])

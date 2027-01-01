@@ -5,6 +5,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 from reading_titles import display_title  # noqa: E402
 
 # build-editoriales.py pide los libros de 150 sellos: releer y parsear el catálogo entero en cada uno costaba
@@ -27,7 +28,7 @@ def _por_sello(path):
     if clave not in _INDICE:
         indice = {}
         for b in catalogue_store.load(path)['libros']:
-            if portada_provisional.en_la_web(b) and b.get('editorial_slug'):  # solo libros con ficha generada
+            if portada_provisional.en_la_web(b) and b.get('editorial_slug') and not reading_autopublicado.sin_sello(b):  # solo libros con ficha generada
                 indice.setdefault(b['editorial_slug'], []).append(b)
         _INDICE.clear()
         _INDICE[clave] = indice
