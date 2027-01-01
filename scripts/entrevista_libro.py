@@ -59,6 +59,20 @@ def ficha_amazon(asin: str, puerto: int) -> dict:
     return leido
 
 
+def titulo_limpio(titulo: str) -> str:
+    """Amazon añade «(Colección X) (Spanish edition)» y quien se autopublica suele escribirlo todo en mayúsculas.
+    Los nombres propios hay que repasarlos: de mayúsculas solo se recupera la inicial de la frase y la última palabra."""
+    titulo = re.sub(r'\s*\((?:[^()]*\bedition\b|Colecci[óo]n\b[^()]*|Serie\b[^()]*)\)', '', titulo, flags=re.I).strip()
+    principal, dos, resto = titulo.partition(':')
+    if principal.isupper() and len(principal) > 6:
+        palabras = principal.lower().split()
+        palabras[0] = palabras[0].capitalize()
+        if len(palabras) > 2:
+            palabras[-1] = palabras[-1].capitalize()
+        principal = ' '.join(palabras)
+    return principal + dos + resto
+
+
 def centimos(texto: str) -> int | None:
     """Amazon parte el precio en varias líneas («29\n,\n95€»): se lee sin espacios (01/01, la ficha salió sin precio)."""
     plano = re.sub(r'\s', '', texto or '')
@@ -77,6 +91,7 @@ def libro_de(asin: str, autor: str, leido: dict, hoy: str, kindle: str = '', tap
     isbn = re.sub(r'\D', '', d.get('ISBN-13', ''))
     if len(isbn) != 13 or not leido['titulo'] or not leido['portada']:
         raise SystemExit(f'La ficha de Amazon no trae ISBN, título o portada: {leido["titulo"]!r} {d}')
+    leido = {**leido, 'titulo': titulo_limpio(leido['titulo'])}
     dia, mes, anio = d['Fecha de publicación'].split()
     publicado = date(int(anio), MESES.index(mes) + 1, int(dia)).isoformat()
     idioma = IDIOMAS[d['Idioma']]
