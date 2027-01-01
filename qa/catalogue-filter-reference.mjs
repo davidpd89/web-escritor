@@ -66,6 +66,10 @@ export function filtrar(libros, consulta, ctx = {}) {
   const FIELD_WEIGHT = [3, 2, 1];
   const rawWords = (v.q || '').toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).filter(Boolean);
   const LEADING = /^(?:el|la|los|las|lo|un|una|unos|unas|don|dona) /;
+  // Serie o marca («harry potter»): diez títulos o más empiezan por lo buscado y solo cuenta el título entero (01/01).
+  const askedText = wordsOf(terms.join(' ')).join(' ');
+  const startsAsked = s => (s + ' ').startsWith(askedText + ' ') || (s.replace(LEADING, '') + ' ').startsWith(askedText + ' ');
+  let series = false;
   const relevance = b => {
     let score = 0;
     const fields = fieldWords(b), long = terms.some(term => term.length > 2);
@@ -77,9 +81,9 @@ export function filtrar(libros, consulta, ctx = {}) {
       fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
-    const asked = wordsOf(terms.join(' ')).join(' '), head = wordsOf((b.title || '').split(/[:(.|]/)[0]).join(' ');
+    const asked = askedText, full = wordsOf(b.title || '').join(' '), whole = full === asked || full.replace(LEADING, '') === asked, head = wordsOf((b.title || '').split(/[:(.|]/)[0]).join(' ');
     const bare = head.replace(LEADING, '');
-    if (asked) score += head === asked ? 6 : bare === asked ? 5 : head.startsWith(asked + ' ') || bare.startsWith(asked + ' ') ? 2 : 0;
+    if (asked && startsAsked(head)) score += series && !whole ? 2 : (head === asked ? 6 : bare === asked ? 5 : 2) + (whole ? 1 : 0);
     if (`${b.author || ''} ${b.title || ''}`.toLocaleLowerCase('es').split(/[^\p{L}\p{N}]+/u).some(w => rawWords.includes(w) && w.length >= 3)) score += 1;
     return score;
   };
@@ -168,6 +172,7 @@ export function filtrar(libros, consulta, ctx = {}) {
   // Orden por precio de un formato: solo los libros con precio en ese formato (#2617); las casillas cuentan sin este corte.
   if (reglas.priceSortFormat(v)) found = found.filter(b => reglas.pricedForSort(b, v));
   const byRelevance = Boolean(v.q) && orden === 'editorial';
+  series = Boolean(byRelevance && askedText) && found.filter(b => startsAsked(wordsOf(b.title || '').join(' '))).length >= 10;
   const score = byRelevance ? new Map(found.map(b => [b, relevance(b)])) : null;
   // Mismo desempate que el motor (assets/reading-catalogue.js, #2238): ante un empate, los libros con portada real antes que los de
   // portada provisional (data-no-cover), y después el orden de hidratación. tests/test_catalogue_oracle_desempate.py lo vigila.

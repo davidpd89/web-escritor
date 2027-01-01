@@ -688,7 +688,12 @@ const readingOffers = (() => {
   // El artículo o el «don» del principio no aleja el título: «quijote» es «Don Quijote de la Mancha» antes que «Cómo leer El Quijote» (31/12).
   const LEADING = /^(?:el|la|los|las|lo|un|una|unos|unas|don|dona) /;
   const askedOf = terms => wordsOf(terms.map(([term]) => term).join(' ')).join(' ');
-  const relevance = (card, terms, raw = [], fuzzy = false, asked = askedOf(terms)) => {
+  // «harry potter», «minecraft»: cuando muchos títulos empiezan por lo buscado es una serie o una marca, y «Harry Potter: Artefactos…»
+  // no es más exacto que «Harry Potter y la piedra filosofal». Ahí solo cuenta el título entero y decide el orden del catálogo (01/01).
+  const SERIES_MIN = 10;
+  const startsAsked = (title, asked) => (title + ' ').startsWith(asked + ' ') || (title.replace(LEADING, '') + ' ').startsWith(asked + ' ');
+  const isSeries = (cards, asked) => { let n = 0; return !!asked && cards.some(card => startsAsked(fieldWords(card)[1].join(' '), asked) && ++n >= SERIES_MIN); };
+  const relevance = (card, terms, raw = [], fuzzy = false, asked = askedOf(terms), series = false) => {
     let score = 0;
     const fieldsOfCard = fieldWords(card), long = terms.some(([term]) => term.length > 2);
     for (const [term, flat] of terms) {
@@ -700,8 +705,11 @@ const readingOffers = (() => {
       score += best;
     }
     // El título sin subtítulo solo se mira si el título entero, con o sin su artículo, ya empieza por lo buscado.
-    const begins = s => (s + ' ').startsWith(asked + ' '), title = asked && fieldsOfCard[1].join(' ');
-    if (title && (begins(title) || begins(title.replace(LEADING, '')))) { const head = titleHead(card), bare = head.replace(LEADING, ''); score += head === asked ? 6 : bare === asked ? 5 : begins(head) || begins(bare) ? 2 : 0; }
+    const title = asked && fieldsOfCard[1].join(' ');
+    if (title && startsAsked(title, asked)) {
+      const head = titleHead(card), whole = title === asked || title.replace(LEADING, '') === asked;
+      score += !startsAsked(head, asked) ? 0 : series && !whole ? 2 : (head === asked ? 6 : head.replace(LEADING, '') === asked ? 5 : 2) + (whole ? 1 : 0);
+    }
     // Desempate: la palabra escrita tal cual (con su ñ o su tilde) en el autor o el título va antes que la que solo casa al plegar acentos.
     const own = raw.length ? `${card.dataset.author || ''} ${card.dataset.title || ''}` : '', written = w => w.length >= 3 && raw.includes(w);
     if (own && (/^[\x00-\x7f]*$/.test(own) ? fieldsOfCard[0].some(written) || fieldsOfCard[1].some(written) : own.toLocaleLowerCase('es').split(NO_WORD).some(written))) score += 1;
@@ -1315,11 +1323,15 @@ const readingOffers = (() => {
   // Filas de ese fichero que encabezan la búsqueda, o null si por este camino pueden faltar libros.
   const searchLead = (data, word, terms, raw) => {
     if (data.comunes.some(w => w.startsWith(word))) return null;
-    const least = data.palabras.some(w => w.startsWith(word)) ? 4 : 0, asked = askedOf(terms), rows = [];
+    const least = data.palabras.some(w => w.startsWith(word)) ? 4 : 0, asked = askedOf(terms), found = [], rows = [];
     for (const [id, title, author, seal, file] of data.libros) {
       const card = new Card({title, author, publisher: data.sellos[seal]});
       if (!terms.every(([term, flat]) => searchOf(card).includes(term) || (flat && compactOf(card).includes(flat)))) continue;
-      const score = relevance(card, terms, raw, false, asked);
+      found.push([card, id, title, file]);
+    }
+    const series = isSeries(found.map(([card]) => card), asked);
+    for (const [card, id, title, file] of found) {
+      const score = relevance(card, terms, raw, false, asked, series);
       if (score > least) rows.push({id, title, file, score});
     }
     return rows.sort((a, b) => b.score - a.score).slice(0, pageSize);
@@ -2075,7 +2087,7 @@ const readingOffers = (() => {
     // Con texto buscado y el orden por defecto, primero lo más pertinente; el orden elegido a mano se respeta.
     const terms = v.q ? queryOf(v) : [], byRelevance = terms.length && (!v.orden || v.orden === sortField?.options[0]?.value);
     const rawWords = byRelevance ? v.q.toLocaleLowerCase('es').split(NO_WORD).filter(Boolean) : [];
-    const asked = askedOf(terms), score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q, asked)])) : null;
+    const asked = askedOf(terms), series = byRelevance && isSeries(hits, asked), score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q, asked, series)])) : null;
     const grid = gridBox(), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
     if (score) found.sort((a, b) => score.get(b) - score.get(a));
     // Y que el desplegable lo diga: al buscar, el orden por defecto no es «Más recientes».
