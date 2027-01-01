@@ -127,7 +127,10 @@ ANTES_DE_PUSH = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_da
                  'tests/test_salida_qa_js.py', 'tests/test_gpt_modo.py',
                  # 01/01: cuatro módulos que cargan los builders faltaban en FUENTES (clave de la caché de la web) desde
                  # el 31/12. El contrato no nombra el módulo nuevo y la selección no lo elegía: 7 s, se corre siempre.
-                 'tests/test_materializar_generados.py')
+                 'tests/test_materializar_generados.py',
+                 # 01/01: cuatro portadas sin AVIF (#3610, #3611) pusieron en rojo main con su PR en verde, porque el
+                 # comprobador completo solo corre tras fusionar.
+                 'tests/test_escalera_avif_html.py')
 GANCHO = r"""#!/bin/sh
 # Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
 # Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push

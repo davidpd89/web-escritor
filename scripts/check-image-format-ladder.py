@@ -87,6 +87,59 @@ def manifest_errors(manifest: dict) -> list[str]:
     return errors
 
 
+def html_errors(root: Path, paths: list[Path], source_by_basename: dict[str, dict]) -> list[str]:
+    """Cada WebP del manifiesto lleva justo antes su <source> AVIF. Aparte para que la puerta previa lo mire
+    en las páginas versionadas sin materializar las generadas (tests/test_escalera_avif_html.py)."""
+    errors: list[str] = []
+    tag_re = re.compile(r'<source\b[^>]*>|<img\b[^>]*>', re.I)
+    media_re = re.compile(r'media="([^"]*)"', re.I)
+    type_re = re.compile(r'type="([^"]*)"', re.I)
+
+    for path in paths:
+        html = path.read_text(encoding="utf-8", errors="replace")
+        rel = path.relative_to(root).as_posix()
+        tags = list(tag_re.finditer(html))
+        for index, match in enumerate(tags):
+            tag = match.group(0)
+            urls = src_urls(tag)
+            matching_name = next(
+                (Path(url.split("?", 1)[0]).name for url in urls if Path(url.split("?", 1)[0]).name in source_by_basename),
+                None,
+            )
+            if matching_name is None:
+                continue
+
+            entry = source_by_basename[matching_name]
+            expected_avif_name = Path(entry["derivative"]).name
+            own_media = media_re.search(tag)
+            own_media_value = own_media.group(1) if own_media else None
+            if index == 0:
+                errors.append(f"{rel}: {matching_name} referenciado sin ningun <source> AVIF precedente")
+                continue
+
+            previous = tags[index - 1].group(0)
+            previous_type = type_re.search(previous)
+            if not (previous_type and previous_type.group(1).lower() == "image/avif"):
+                errors.append(f"{rel}: {matching_name} no tiene un <source type=\"image/avif\"> inmediatamente antes")
+                continue
+
+            previous_urls = src_urls(previous)
+            previous_names = {Path(url.split("?", 1)[0]).name for url in previous_urls}
+            if expected_avif_name not in previous_names:
+                errors.append(
+                    f"{rel}: {matching_name} tiene un AVIF precedente que no corresponde; esperado {expected_avif_name}"
+                )
+
+            previous_media = media_re.search(previous)
+            previous_media_value = previous_media.group(1) if previous_media else None
+            if previous_media_value != own_media_value:
+                errors.append(
+                    f"{rel}: {matching_name} -- el <source> AVIF precedente tiene media='{previous_media_value}', "
+                    f"esperado '{own_media_value}'"
+                )
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", default=str(ROOT))
@@ -157,52 +210,7 @@ def main() -> int:
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{source_rel}: no se pudieron decodificar/comparar formatos ({exc})")
 
-    tag_re = re.compile(r'<source\b[^>]*>|<img\b[^>]*>', re.I)
-    media_re = re.compile(r'media="([^"]*)"', re.I)
-    type_re = re.compile(r'type="([^"]*)"', re.I)
-
-    for path in tracked_html(root):
-        html = path.read_text(encoding="utf-8", errors="replace")
-        rel = path.relative_to(root).as_posix()
-        tags = list(tag_re.finditer(html))
-        for index, match in enumerate(tags):
-            tag = match.group(0)
-            urls = src_urls(tag)
-            matching_name = next(
-                (Path(url.split("?", 1)[0]).name for url in urls if Path(url.split("?", 1)[0]).name in source_by_basename),
-                None,
-            )
-            if matching_name is None:
-                continue
-
-            entry = source_by_basename[matching_name]
-            expected_avif_name = Path(entry["derivative"]).name
-            own_media = media_re.search(tag)
-            own_media_value = own_media.group(1) if own_media else None
-            if index == 0:
-                errors.append(f"{rel}: {matching_name} referenciado sin ningun <source> AVIF precedente")
-                continue
-
-            previous = tags[index - 1].group(0)
-            previous_type = type_re.search(previous)
-            if not (previous_type and previous_type.group(1).lower() == "image/avif"):
-                errors.append(f"{rel}: {matching_name} no tiene un <source type=\"image/avif\"> inmediatamente antes")
-                continue
-
-            previous_urls = src_urls(previous)
-            previous_names = {Path(url.split("?", 1)[0]).name for url in previous_urls}
-            if expected_avif_name not in previous_names:
-                errors.append(
-                    f"{rel}: {matching_name} tiene un AVIF precedente que no corresponde; esperado {expected_avif_name}"
-                )
-
-            previous_media = media_re.search(previous)
-            previous_media_value = previous_media.group(1) if previous_media else None
-            if previous_media_value != own_media_value:
-                errors.append(
-                    f"{rel}: {matching_name} -- el <source> AVIF precedente tiene media='{previous_media_value}', "
-                    f"esperado '{own_media_value}'"
-                )
+    errors.extend(html_errors(root, tracked_html(root), source_by_basename))
 
     for error in errors:
         print(f"ERROR {error}")
