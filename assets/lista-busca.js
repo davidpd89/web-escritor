@@ -6,7 +6,7 @@
   const status = main.querySelector('[data-lista-estado]');
   const blocks = [...main.querySelectorAll('.bk-bloque')].map(el => ({
     el, title: norm(el.querySelector('h2')?.textContent),
-    rows: [...el.querySelectorAll('.bk-ranking > li, .bk-motivos > li')].map(li => ({li, text: norm(li.textContent), key: li.querySelector('a')?.getAttribute('href') || li.textContent})),
+    rows: [...el.querySelectorAll('.bk-ranking > li, .bk-motivos > li, .bk-fichas > li')].map(li => ({li, text: norm(li.textContent), key: li.querySelector('a')?.getAttribute('href') || li.textContent})),
     folds: [...el.querySelectorAll('details')].map(d => ({d, open: d.open}))
   }));
   const rest = main.querySelectorAll('.bk-pestanas, .catalogue-related, .bk-preguntas');

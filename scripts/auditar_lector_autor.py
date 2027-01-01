@@ -84,9 +84,10 @@ def page_data(page):
     if img:
         attrs = dict(re.findall(r'([\w-]+)="([^"]*)"', img.group(1)))
         out['foto'] = {'src': attrs.get('src', ''), 'w': attrs.get('width'), 'h': attrs.get('height'), 'alt': htmllib.unescape(attrs.get('alt', ''))}
-    out['bio_hero'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', hero, re.S)]
-    bio = re.search(r'<section class="catalogue-author-text" aria-labelledby="biografia">(.*?)</section>|<h2 id="biografia">[^<]*</h2></summary>(.*?)</details>', page, re.S)
-    out['bio_seccion'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', bio.group(1) or bio.group(2), re.S)] if bio else []
+    # 01/01: presentación y biografía van juntas en la columna de texto; el motivo de «Empieza aquí» no es biografía.
+    texto = hero.split('<div class="bk-texto">', 1)[-1]
+    out['bio_hero'] = [strip_tags(p) for p in re.findall(r'<p>(.*?)</p>', texto, re.S)]
+    out['bio_hero'], out['bio_seccion'] = out['bio_hero'][:1], out['bio_hero'][1:]
     faq = re.search(r'id="author-faq".*?</section>', page, re.S)
     out['faq'] = strip_tags(faq.group(0)) if faq else ''
     out['cards'] = []

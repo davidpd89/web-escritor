@@ -99,6 +99,7 @@ class FichaAutorSinListasPlanasTest(unittest.TestCase):
         self.books = [libro(1, '2024-03-01'), libro(2, '2025-06-01'), {**libro(3, '2025-01-01'), 'autores': ['Autor Norte']}]
         for patch in (mock.patch.dict(builder.AUTHOR_TEXTS, {'autora-sur': TEXTO}, clear=True),
                       mock.patch.object(builder, 'similar_authors', lambda *a, **k: []),
+                      mock.patch.object(builder, 'amazon_destination', lambda b: 'https://www.amazon.es/dp/' + b['id']),
                       mock.patch.object(builder, 'image', lambda b, *a, **k: f'<img data-portada="{b["titulo"]}">')):
             patch.start()
             self.addCleanup(patch.stop)
@@ -127,8 +128,25 @@ class FichaAutorSinListasPlanasTest(unittest.TestCase):
         self.assertEqual(self.page.count('id="obras"'), 1)
         self.assertLess(self.page.index('id="author-faq"'), self.page.index('id="obras"'))
 
-    def test_la_biografia_va_arriba_y_aparte(self):
-        self.assertLess(self.page.index('bk-biografia'), self.page.index('id="empezar"'))
+    def test_la_biografia_va_entera_en_la_cabecera(self):
+        """David, 01/01: ni caja plegada aparte, ni «Fuentes… Revisado», ni enlaces que se llevan al lector."""
+        texto = self.trozo('<div class="bk-texto">', '</article>')
+        self.assertIn('<h2 id="biografia" class="sr-only">Biografía de Autora Sur</h2>', texto)
+        self.assertIn('<p>Novelista de prueba.</p><p>Nació junto al mar.</p>', texto)
+        for fuera in ('bk-biografia', 'Fuentes:', 'Revisado', 'Más sobre Autora Sur'):
+            self.assertNotIn(fuera, self.page)
+
+    def test_caja_de_compra_primero_que_libro_comprar(self):
+        caja = self.trozo('<div class="bk-compra"', '<div class="bk-texto">')
+        orden = [caja.index(x) for x in ('catalogue-start-card', 'catalogue-milestones', 'Autora Sur (otra pestaña)')]
+        self.assertEqual(orden, sorted(orden))
+        self.assertIn('data-portada="Libro 2"', caja[orden[1]:])
+
+    def test_las_sagas_antes_que_las_tarjetas_y_la_pregunta_larga_al_final(self):
+        self.assertLess(self.page.index('<div id="sagas">'), self.page.index('id="author-books"'))
+        pestanas = self.trozo('<nav class="bk-pestanas"', '</nav>')
+        self.assertLess(pestanas.index('href="#sagas"'), pestanas.index('href="#author-books"'))
+        self.assertLess(self.page.index('id="author-context"'), self.page.index('bk-larga'))
 
 
 class ClavesDeTituloTest(unittest.TestCase):
