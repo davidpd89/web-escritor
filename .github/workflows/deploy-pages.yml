@@ -107,24 +107,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       # 18/12: el despliegue de b23d3a205 seguía en cola cuando el de e960f0809 (más nuevo) ya construía; al acabar
       # este, el viejo habría vuelto a publicar un commit anterior y ocupado el grupo otros 15 min. Un push que ya no
@@ -314,24 +318,28 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
 
       - name: Checkout (segundo intento)
         if: steps.descarga.outcome != 'success' && steps.descarga.outcome != 'skipped'
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       - name: Set up Python
         uses: actions/setup-python@v6
@@ -478,7 +486,7 @@ jobs:
         continue-on-error: true
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
@@ -489,7 +497,7 @@ jobs:
         timeout-minutes: 8
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*

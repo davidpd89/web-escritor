@@ -48,12 +48,17 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
         with:
-          filter: blob:none
+          filter: blob:limit=1g
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /*
             !/assets/no usadas/
-          fetch-depth: 0
+      - name: Historial de commits
+        timeout-minutes: 6
+        run: >-
+          for i in 1 2 3; do timeout 100 git fetch --quiet --unshallow --filter=blob:none origin "$(git rev-parse HEAD)"
+          '+refs/heads/*:refs/remotes/origin/*' '+refs/tags/*:refs/tags/*'
+          && git config remote.origin.partialclonefilter blob:none && exit 0; done; exit 1
 
       # arbol_publicado.listar materializa sin caché (~8 min) si falta lo generado: antes, la acción (con caché).
       - name: Materializar generados

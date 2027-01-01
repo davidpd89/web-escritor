@@ -35,8 +35,8 @@ for name in GATED:
     salta = ("steps.changes.outputs.relevant == 'true'" in text or "needs.plan.outputs.relevant == 'true'" in text)
     if 'id: changes' not in text or not salta:
         errors.append(f'{name}: falta el paso que salta la medición en PR sin cambios relevantes')
-    if 'fetch-depth: 0' not in text:
-        errors.append(f'{name}: el diff con la base necesita fetch-depth: 0')
+    if 'name: Historial de commits' not in text:
+        errors.append(f'{name}: el diff con la base necesita el paso «Historial de commits»')
 
 if errors:
     print('\n'.join(errors))
