@@ -92,7 +92,11 @@ NUMERO_REPETIDO = re.compile(r'(\d{1,4})\s*:\s*(\d{1,4})$')
 # títulos, H1 «En alas de la canción: 136», «Cimbra: 1318», «Los espacios perdidos: 538»). De 3-4 cifras tras una
 # palabra («Madrid, línea 6: 549»): un tomo de saga no llega a 100 y un año (1900-2099) se queda: «Berlín. La caída:
 # 1945». «ISO 9001:2015» tampoco, porque tras «:» no hay espacio.
-NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=\w)\s*:\s+(?!(?:19|20)\d\d$)\d{3,4}$')
+# 01/01/2027: también de 20 a 99 («Carta al padre: 34», «Romancero gitano: 53»). De los 299 libros con página que se
+# mostraban así, ninguno era un tomo. Por debajo de 20 sí lo suelen ser («El Capitán Calzoncillos…: 8») y se quedan.
+NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=[\w)\].?!»"”])\s*:\s+(?!(?:19|20)\d\d$)(?:[2-9]\d|\d{3,4})$')
+# Etiqueta de idioma que Amazon pega al final y que a menudo ni acierta: «Armada (Nova) [Idioma Inglés]».
+IDIOMA_FINAL = re.compile(r'\s*\[\s*(?:idioma\s+\w+|(?:versión en\s+)?(?:español|castellano))\s*\]$', re.I)
 
 
 # Amazon corta los títulos de unos 200 caracteres por el medio, con « ... » entre espacios: «Claves sobre este régimen
@@ -190,6 +194,9 @@ def display_title(title):
     sin_isbn = ISBN_FINAL.sub('', out)
     if sum(c.isalpha() for c in sin_isbn) >= 2:
         out = sin_isbn
+    sin_idioma = IDIOMA_FINAL.sub('', out)
+    if sum(c.isalpha() for c in sin_idioma) >= 2:
+        out = sin_idioma
     while (m := DISPLAY_GROUP.search(out)):
         inner = out[m.start():].strip()[1:-1].strip()
         rest = out[:m.start()].rstrip(' -–—:.,;')

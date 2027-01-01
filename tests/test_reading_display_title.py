@@ -131,6 +131,21 @@ class DisplayTitleTest(unittest.TestCase):
             with self.subTest(titulo=titulo):
                 self.assertEqual(display_title(titulo), titulo)
 
+    def test_quita_numero_de_coleccion_de_dos_cifras_y_la_etiqueta_de_idioma(self):
+        # 01/01/2027: 299 títulos con página acababan así, todos número de colección; por debajo de 20 es un tomo.
+        casos = {'Carta al padre: 34': 'Carta al padre', 'Romancero gitano: 53': 'Romancero gitano',
+                 'Frankenstein (kalafate): 26': 'Frankenstein (kalafate)',
+                 'Armada (Nova) [Idioma Inglés]': 'Armada',
+                 'Como dos extraños (Los Ravenel 4) [Idioma Inglés]': 'Como dos extraños (Los Ravenel 4)',
+                 'Cuentos de la selva [Español]': 'Cuentos de la selva'}
+        for original, esperado in casos.items():
+            with self.subTest(original=original):
+                self.assertEqual(display_title(original), esperado)
+        for titulo in ('El Capitán Calzoncillos y el ataque de los retretes parlantes: 2', 'La tumba del tirano: 19',
+                       'Escalofríos de Fazbear 3 - 1:35', 'El idioma de los gatos', 'Sermones [BPa. 139]'):
+            with self.subTest(titulo=titulo):
+                self.assertEqual(display_title(titulo), titulo)
+
     def test_quita_numero_de_coleccion_e_isbn_final(self):
         # 22/12: ~4 000 títulos mostrados acababan en «: N» (número dentro de la colección recortada) y 12 en el ISBN.
         casos = {
