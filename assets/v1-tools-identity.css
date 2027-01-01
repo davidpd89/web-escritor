@@ -141,6 +141,7 @@ html.v1 main[data-family="tool"] .tool-results .tool-note{margin-top:1.25rem}
 html.v1 main[data-family="tool"] .tool-actions+.tool-espera+.tool-results:not([hidden]){margin-top:1.5rem}
 html.v1 main[data-family="tool"] .tool-aside>legend+.tool-options{margin-top:0}
 html.v1 main[data-family="tool"] .article-faq{padding-bottom:1.75rem}
+html.v1 main[data-family="tool"] .tool-results:not([hidden])+.tool-caveat{margin-top:2.25rem}
 
 @media(max-width:700px){
   html.v1 main[data-family="tool"] .tool-hero{column-gap:.9rem;padding-top:.75rem}
@@ -149,8 +150,11 @@ html.v1 main[data-family="tool"] .article-faq{padding-bottom:1.75rem}
   html.v1 main[data-family="tool"] .tool-hero>:not(.tool-hero__icono,.eyebrow,h1){grid-column:1/-1}
   html.v1 main[data-family="tool"] .tool-actions>:is(.primary-action,.text-action){flex:1 1 auto}
   html.v1 main[data-family="tool"] .tool-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.v1 main[data-family="tool"] .tool-summary>div :is(strong,dd){font-size:clamp(1.05rem,5vw,1.35rem)}
+  html.v1 main[data-family="tool"] :is(fieldset.tool-options,fieldset .tool-options){row-gap:.75rem}
+  html.v1 main[data-family="tool"] :is(fieldset.tool-options,fieldset .tool-options) .tool-check{margin-top:.5rem}
 }
 @media print{
   html.v1 main[data-family="tool"]>.tool-panel:not(.tool-caveat){padding:0;border:0;box-shadow:none}
-  html.v1 main[data-family="tool"] .tool-hero__icono{display:none}
+  html.v1 main[data-family="tool"] :is(.tool-hero__icono,.tool-espera,.tool-espera:has(+[hidden])){display:none}
 }

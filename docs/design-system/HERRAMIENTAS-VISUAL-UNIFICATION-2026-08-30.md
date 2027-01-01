@@ -153,3 +153,12 @@ Resultado:
 La PR debe permanecer **Draft, abierta y sin merge** hasta completar la revisión humana/física y respetar el orden de la cadena de PRs.
 
 Este documento es el último commit documental de #270; el HEAD resultante debe volver a verificarse en CI antes de considerar definitivo el cierre técnico de la PR.
+## Rediseño del 02/01/2027
+
+Sustituye a lo anterior en lo visual. Lo pidió David: la sección se veía como cuadros de texto sin formato.
+
+- **Índice** (`assets/herramientas-index.css`, generado por `scripts/build-tools-hub.py`): grupos por tarea, un icono y un color por grupo, buscador y filtros.
+- **Páginas interiores** (`assets/v1-tools-identity.css`, última parte): cabecera con el icono de la herramienta (`data-grupo` elige el color), formulario en tarjeta, botones principal y secundario, resumen en tarjetas y explicaciones en dos columnas.
+- El hueco del resultado lleva una frase de espera (`.tool-espera`) hasta que hay algo que enseñar.
+- Los iconos salen de `scripts/iconos_herramientas.py`; los azules, de `--color-accent`.
+- `auditor-web` y `piktochart` conservan su diseño propio.
