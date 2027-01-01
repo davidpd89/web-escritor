@@ -178,6 +178,20 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertEqual(reglas, {f'/{base}dracula-2/': f'/{base}dracula-1/', f'/{base}dracula-2': f'/{base}dracula-1/'})
         self.assertEqual(rw.reglas_ediciones([], libros), [])
 
+    def test_la_firma_o_el_sello_con_otra_grafia_redirige_a_su_ficha(self):
+        """«Fiódor Dostoyevski» daba 404 con 379 impresiones al mes; sin heredera única no se inventa destino."""
+        b = 'recomendaciones/'
+        todos = [f'{b}{r}index.html' for r in (
+            'autores/', 'autores/fiodor-dostoievski/', 'autores/fiodor-dostoievski/pagina/2/', 'autores/ana-perez/',
+            'editoriales/', 'editoriales/maeva/')]
+        registro = [{'url': f'/{b}{r}'} for r in (
+            'autores/', 'autores/fiodor-dostoyevski/', 'autores/fiodor-dostoyevsky/', 'autores/ana-perez/',
+            'autores/ana-perea/', 'editoriales/maeva-ediciones/', 'editoriales/ediciones/')]
+        reglas = tabla(rw.reglas_otra_grafia(todos, registro, {f'/{b}autores/fiodor-dostoyevsky/'}))
+        self.assertEqual({o for o in reglas if o.endswith('/')},
+                         {f'/{b}autores/fiodor-dostoyevski/', f'/{b}editoriales/maeva-ediciones/'})
+        self.assertIn(f'/{b}autores/fiodor-dostoievski/', str(reglas[f'/{b}autores/fiodor-dostoyevski/']))
+
     def test_quien_traduce_va_a_la_pagina_de_su_nombre_completo(self):
         """La página del nombre corto se junta con la del completo y daría 404; sin heredera, va a la lista (30/12)."""
         base = 'recomendaciones/traductores/'
