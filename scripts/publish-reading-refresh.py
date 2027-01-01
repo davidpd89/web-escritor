@@ -26,6 +26,7 @@ EXACT = {'assets/page-order.generated.js', 'assets/reading-market.json', 'data/r
          'data/reading-pendientes.json',  # lo leve de cada libro publicado (scripts/gravedad_contratos.py)
          # normalize-reading-authors.RETIREMENTS: fichas de autor retiradas al unificar grafías (run 50567045622, 20/12).
          'data/reading-author-retirements.json',
+         'data/reading-publisher-logos.json',  # logos de las editoriales (scripts/editoriales_logos.py)
          'data/reading-personas-fotos.json',  # retratos de reparto, dirección y música (scripts/fotos_personas.py)
          'data/reading-pantalla.json',  # películas, series y bandas sonoras (scripts/libros_en_pantalla.py)
          'data/content-registry.json', 'recomendaciones/index.html', 'recomendaciones/autores/index.html',

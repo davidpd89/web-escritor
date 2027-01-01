@@ -26,3 +26,6 @@ hypothesis==6.170.27
 pytest==9.0.3
 # numpy: firmas MinHash + LSH de scripts/textos_casi_duplicados.py (textos intercambiables entre fichas, #2738).
 numpy==2.4.6
+# beautifulsoup4: editoriales_logos.py y editoriales_web.py leen la web de cada editorial; sus pruebas corren en la puerta.
+beautifulsoup4==4.13.4
+lxml==6.2.1
