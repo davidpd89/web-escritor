@@ -29,7 +29,7 @@ class AuthorFaqTest(unittest.TestCase):
         self.assertIn('8412345686', m.amazon_author_destination({'nombre': 'Ana Prueba'}, books))
 
     def test_latest_edition_is_scoped_to_the_catalogue(self):
-        books = [{'titulo': 'Nuevo', 'fecha_publicacion': '2025-05-05'}]
+        books = [{'titulo': 'Nuevo', 'fecha_publicacion': '2025-05-05', 'isbn13': '9788412345674'}]
         answer = self.faq(books)['¿Cuál es el último libro de Ana Prueba publicado en España?']
         self.assertTrue(answer.startswith('En este catálogo, la edición más reciente es «Nuevo»'), answer)
 

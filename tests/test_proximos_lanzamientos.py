@@ -12,7 +12,7 @@ GENERO = {'ruta': ('novela', 'misterio-y-thriller')}
 
 
 def libro(i, titulo, fecha, autor='Ana Mar', **extra):
-    return {'id': i, 'titulo': titulo, 'autores': [autor], 'estado': 'publicado', 'fecha_publicacion': fecha, 'idioma': 'es', **extra}
+    return {'id': i, 'titulo': titulo, 'autores': [autor], 'estado': 'publicado', 'fecha_publicacion': fecha, 'idioma': 'es', 'isbn13': '9788412345674', **extra}
 
 
 class LanzamientosTest(unittest.TestCase):
@@ -29,6 +29,10 @@ class LanzamientosTest(unittest.TestCase):
                   libro('limitada', 'Otro (edición limitada)', '2027-01-09'), libro('lejos', 'Verano', '2027-08-01'), libro('sin-dia', 'Mes', '2027-01'), libro('hoy', 'Hoy', '2026-12-27')]
         nuevos, _, otra = self.reparte(libros, votos={'conocido': (4.5, 9000), 'nuevo': (5.0, 1)})
         self.assertEqual((nuevos, sorted(otra)), (['nuevo'], ['bolsillo', 'clasico', 'conocido', 'limitada']))
+
+    def test_solo_ediciones_de_espana(self):
+        libros = [libro('aqui', 'El faro', '2027-01-20'), libro('mexico', 'El faro', '2027-01-08', isbn13='9786073912345'), libro('ingles', 'Otro', '2027-01-08', isbn13='9781234567897')]
+        self.assertEqual(self.reparte(libros)[0], ['aqui'])
 
     def test_la_saga_sigue_solo_si_la_entrega_es_nueva(self):
         uno, tres, dos = libro('uno', 'Uno', '2024-01-01'), libro('tres', 'Tres', '2027-01-08'), libro('dos', 'Dos, tapa dura', '2027-01-08')

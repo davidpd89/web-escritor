@@ -69,6 +69,7 @@ import coherencia_sagas  # el texto de autor, sin contradecir los números reale
 import orden_sagas  # clave de serie y número del título, compartidos con «Siguiente» de la ficha
 import reading_catalogue_store as catalogue_store  # noqa: E402
 from editoriales_wikidata import datos_publicos, web_oficial, wikidata_url  # noqa: E402
+from mercado_edicion import en_espana, extranjera  # noqa: E402
 
 _tildes_spec = importlib.util.spec_from_file_location('check_copy_tildes', Path(__file__).resolve().parent / 'check-copy-tildes.py')
 copy_tildes = importlib.util.module_from_spec(_tildes_spec)
@@ -6480,18 +6481,26 @@ def author_faq(a, selected, genres, anchor, own=None):
     released = [b for b in selected if (b.get('fecha_publicacion') or '') <= anchor]
     upcoming = sorted((b for b in selected if (b.get('fecha_publicacion') or '') > anchor), key=lambda b: b['fecha_publicacion'])
     if upcoming:
-        b, reedicion = proximo(released, upcoming, {name} if a.get('fallecimiento') else frozenset())
+        # «En España» solo si la edición lo es: Amazon.es vende también las de México o Estados Unidos.
+        aqui = [b for b in upcoming if en_espana(b)]
+        b, reedicion = proximo(released, aqui or upcoming, {name} if a.get('fallecimiento') else frozenset())
+        donde = ' en España' if aqui else f' (edición de {extranjera(b)})' if extranjera(b) else ''
         question = f'¿Hay nuevas ediciones de {name}?' if reedicion else f'¿Qué libros de {name} se publican próximamente?'
-        out.append((question, f'{"La próxima reedición" if reedicion else "Su próximo libro"} en España es «{b["titulo"]}», con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {b["editorial"].rstrip(".")}' if sello_real(b) else '') + '.'))
+        out.append((question, f'{"La próxima reedición" if reedicion else "Su próximo libro"}{donde} es «{b["titulo"]}», con salida prevista ' + _on_date(life_date_label(b['fecha_publicacion'])) + (f' en {b["editorial"].rstrip(".")}' if sello_real(b) else '') + '.'))
     if released:
-        b = released[0]
+        espanolas = [b for b in released if en_espana(b)]
+        b = (espanolas or released)[0]
         when = publication_date_label(b)
-        fechados = sorted(((x['fecha_publicacion'], x) for x in released if x.get('fecha_publicacion')), key=lambda x: (x[0], x[1]['titulo']), reverse=True)
+        fechados = sorted(((x['fecha_publicacion'], x) for x in espanolas or released if x.get('fecha_publicacion')), key=lambda x: (x[0], x[1]['titulo']), reverse=True)
         obra = ultima_obra(fechados, own)[0] if own and fechados else b
         antes = ''
         if edition_key(obra['titulo']) != edition_key(b['titulo']):  # misma regla que «Última publicación» en la cabecera
             antes = f'Su obra más reciente en este catálogo es «{obra["titulo"]}», publicada ' + _on_date(publication_date_label(obra)) + '. '
-        out.append((f'¿Cuál es el último libro de {name} publicado en España?', antes + f'En este catálogo, la edición más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if sello_real(b) else '') + '.'))
+        pregunta = f'¿Cuál es el último libro de {name}' + (' publicado en España?' if espanolas else '?')
+        nuevo, mas_nueva = released[0], ''
+        if nuevo is not b and edition_key(nuevo['titulo']) != edition_key(b['titulo']) and (nuevo.get('fecha_publicacion') or '') > (b.get('fecha_publicacion') or ''):
+            mas_nueva = f' Después ha salido «{nuevo["titulo"]}»' + (f', en edición de {extranjera(nuevo)}' if extranjera(nuevo) else '') + '.'
+        out.append((pregunta, antes + f'En este catálogo, la edición {"" if nuevo is b else "española "}más reciente es «{b["titulo"]}»' + (', publicada ' + _on_date(when) if when else '') + (f' por {b["editorial"].rstrip(".")}' if sello_real(b) else '') + (f' (edición de {extranjera(b)})' if extranjera(b) else '') + '.' + mas_nueva))
     if a.get('nacimiento'):
         answer = _on_date(life_date_label(a['nacimiento']))
         if a.get('fallecimiento'):
@@ -7174,7 +7183,7 @@ def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
         starts = [_short_title(x['titulo']) for x in own.get('por_donde_empezar', []) if not x.get('sin_ficha')]
         starts = [s for s in starts if s][:3]
         saga = own['sagas'][0]['nombre'] if own.get('sagas') else ''
-        rest = (' Sagas como ' + saga + ', biografía' if saga else ' Biografía') + ' y novedades en España.'
+        rest = (' Sagas como ' + saga + ', biografía' if saga else ' Biografía') + (' y novedades en España.' if any(map(en_espana, selected)) else ' y novedades.')
         meta = fit(['Libros de ' + name + ' en orden y por dónde empezar: ' + _join_titles(starts[:n], ' o ') + '.' + r
                     for n in (3, 2, 1) if len(starts) >= n for r in (rest, ' Orden de lectura y biografía.')]
                    + [name + ': libros en orden de publicación, por dónde empezar' + (', sagas' if saga else '') + ' y biografía.'], 158)
@@ -7581,12 +7590,13 @@ def release_milestones(selected, anchor, own=None):
     past = sorted(((k, b) for (k, s), b in dated if s > 0), key=lambda x: (x[0], x[1]['titulo']), reverse=True)
     future = sorted(((k, b) for (k, s), b in dated if s < 0), key=lambda x: (x[0], x[1]['titulo']))
     rows = []
-    viene, reedicion = proximo([b for _, b in past], [b for _, b in future])
+    # Lo que viene, antes en edición de España; si solo llega de fuera, se dice de dónde.
+    viene, reedicion = proximo([b for _, b in past], [b for _, b in future if en_espana(b)] or [b for _, b in future])
     for label, b in (('Última publicación', past[0][1] if past else None), ('Próxima reedición' if reedicion else 'Próximo libro', viene)):
         if b:
             if b is not viene and own:
                 b, label = ultima_obra(past, own)
-            day = publication_date_label(b)
+            day = ' · '.join(x for x in (publication_date_label(b), 'edición de ' + extranjera(b) if extranjera(b) else '') if x)
             titulo = display_title(b['titulo'])
             if label in ('Última publicación', 'Próximo libro'):  # anuncia la obra; la edición se dice en su ficha
                 titulo = edicion_especial.sin_nota_edicion(titulo)
@@ -9598,7 +9608,8 @@ def render_week_page(books, data, template):
     sunday = monday + timedelta(days=6)
     canonical = SITE + WEEK_URL
     pages = category_links(data, books) if amazon_routes() else {}
-    dated = sorted((b for b in books if b.get('fecha_publicacion')), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
+    # Solo ediciones de España: la página lo dice en el título, y el catálogo tiene también las de otros países.
+    dated = sorted((b for b in books if b.get('fecha_publicacion') and en_espana(b)), key=lambda b: (b['fecha_publicacion'], b['titulo'].casefold(), b['id']))
 
     def between(first, last):
         return [b for b in dated if first.isoformat() <= b['fecha_publicacion'] <= last.isoformat()]
@@ -9641,7 +9652,7 @@ def render_week_page(books, data, template):
         shown += visible
         name = DAYS_ES[offset].capitalize() + ' ' + str(day.day) + ' de ' + MONTHS_ES[day.month]
         state = 'hoy' if day == today else ('ya a la venta' if day < today else 'próximamente')
-        more = ('<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(day, day)) + '">Ver los ' + str(len(selected)) + ' libros del ' + esc(DAYS_ES[offset]) + '</a></p>') if len(selected) > len(visible) else ''
+        more = ('<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(day, day)) + '">Ver todos los libros del ' + esc(DAYS_ES[offset]) + ', también de otros países</a></p>') if len(selected) > len(visible) else ''
         days += carousel('week-' + day.isoformat(), name + ' · ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'), 'Libros del ' + DAYS_ES[offset], 'del ' + DAYS_ES[offset],
                          [(b, state.capitalize()) for b in visible], full=True, more=more)
         tabs.append(('week-' + day.isoformat(), DAYS_ES[offset].capitalize() + ' ' + str(day.day)))
@@ -9653,7 +9664,7 @@ def render_week_page(books, data, template):
     context = ''
     if genres:
         context = ficha_seccion('week-genres', 'Géneros de la semana', tarjetas_enlace([(pages.get(c['ruta'], c['href']), c['nombre'], str(n) + (' libro' if n == 1 else ' libros'), los_de(c['ruta'])) for c, n in genres])
-                                + '<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver los ' + str(len(week)) + ' libros de la semana con filtros</a></p>', 'bk-caja')
+                                + '<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver con filtros todos los libros de la semana, también de otros países</a></p>', 'bk-caja')
     ahead, ahead_facts = [], []
     for k in range(1, WEEK_AHEAD + 1):
         first = monday + timedelta(days=7 * k)
@@ -9722,7 +9733,7 @@ def launch_books(data, books, genre, anchor):
     nuevos, sagas, reediciones, vistos = [], [], [], set()
     for b in sorted(books, key=lambda b: (b.get('fecha_publicacion') or '', b['titulo'].casefold(), b['id'])):
         fecha = b.get('fecha_publicacion') or ''
-        if not (len(fecha) == 10 and anchor < fecha <= limite) or genre['ruta'] not in {c['ruta'] for c in amazon_genres(b)} or obra(b) in vistos:
+        if not (len(fecha) == 10 and anchor < fecha <= limite) or not en_espana(b) or genre['ruta'] not in {c['ruta'] for c in amazon_genres(b)} or obra(b) in vistos:
             continue
         vistos.add(obra(b))
         saga = saga_of(data, b)
