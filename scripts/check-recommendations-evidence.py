@@ -35,6 +35,7 @@ VALID_STATUSES = {"leido", "consultado", "verificado", "pendiente"}
 VALID_READING = {"leido", "pendiente"}
 REC_ITEM_RE = re.compile(r'<li class="rec-item([^"]*)"[^>]*data-isbn="(\d+)"[^>]*>(.*?)</li>', re.S)
 ISBN_TEXT_RE = re.compile(r'ISBN\s+(\d{10,13})')
+BARE_FICHA_RE = re.compile(r'<a\b[^>]*\bhref="/[^"]*"[^>]*>\s*Ver (?:la )?ficha\s*</a>', re.I)
 PLACEHOLDER_RE = re.compile(r'\b(todo|tbd|pendiente de fuente|example\.com|ejemplo\.com)\b', re.I)
 
 
@@ -184,6 +185,12 @@ def main() -> int:
                 cover = re.search(r'class="rec-cover" src="/([^"?]+)', body)
                 if cover is None or not (root / cover.group(1)).is_file():
                     errors.append(f"{rel}: ISBN {isbn} sin portada (rec-cover con fichero existente)")
+
+            # «Ver la ficha» a secas es un enlace genérico: el título abre Amazon y este es el único enlace interno
+            # a la ficha, así que lleva el nombre del libro dentro (sr-only). Si no, check-internal-graph.py lo da
+            # como [generic-anchor] en main (01/01/2027, #3610).
+            if BARE_FICHA_RE.search(body):
+                errors.append(f"{rel}: ISBN {isbn} enlaza su ficha solo como «Ver la ficha» (pon el título en un sr-only)")
 
             visible_isbn = ISBN_TEXT_RE.search(body)
             if visible_isbn and visible_isbn.group(1) != isbn:
