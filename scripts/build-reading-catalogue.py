@@ -6103,11 +6103,23 @@ def saga_rows(data, books):
     return sorted(filas, key=lambda f: (-len(f[1]), f[0]))
 
 
-def saga_carousels(filas, full=False):
+def saga_order_link(data, libros):
+    """Enlace a la página con el orden de lectura de la saga de estas portadas: la de la mayoría de sus libros. Sin él, la
+    ficha del autor, que es donde cae «orden de los libros de…», no llevaba a ninguna (01/01/2027)."""
+    paginas = Counter(saga['slug'] for b, _ in libros if b['id'] and (saga := saga_page_of(data, b)))
+    slug, cuantos = paginas.most_common(1)[0] if paginas else (None, 0)
+    if 2 * cuantos <= sum(1 for b, _ in libros if b['id']):
+        return ''
+    saga = next(s for s in amazon_sagas(data) if s['slug'] == slug)
+    return f'<p class="bk-ver-todo"><a href="{saga_url(saga)}">Orden de lectura de «{esc(saga["nombre"])}»</a></p>'
+
+
+def saga_carousels(filas, full=False, data=None):
     """Una fila de portadas por saga; cada una de `filas` es (nombre, libros) o (nombre, libros, nota al pie).
-    `full`: insignia, nota y precio, como en la ficha de libro."""
+    `full`: insignia, nota y precio, como en la ficha de libro; con `data`, enlace a la página de cada saga."""
     rotulo = lambda n: n if _SAGA_DICHA.match(n) else 'Saga ' + n
-    return ''.join(carousel(f'saga-{i}', rotulo(nombre), 'Libros de la saga ' + nombre, 'de la saga', libros, authors=False, full=full, more=''.join(nota))
+    return ''.join(carousel(f'saga-{i}', rotulo(nombre), 'Libros de la saga ' + nombre, 'de la saga', libros, authors=False, full=full,
+                            more=''.join(nota) + (saga_order_link(data, libros) if data else ''))
                    for i, (nombre, libros, *nota) in enumerate(filas, 1))
 
 
@@ -6116,7 +6128,7 @@ _SAGA_DICHA = re.compile(r'(?:saga|serie|trilog[ií]a|bilog[ií]a|duolog[ií]a|t
 
 def saga_shelves(data, books, tope=None, full=False):
     """Las sagas de `books` en filas de portadas (ficha de sello, y de autor sin sagas en su texto propio)."""
-    return saga_carousels(saga_rows(data, books)[:tope], full)
+    return saga_carousels(saga_rows(data, books)[:tope], full, data)
 
 
 def author_saga_rows(a, t, by_key, filas):
@@ -6931,7 +6943,7 @@ def libro_de_autor(nombre, books):
     return una_vez('libro-de-autor:' + nombre, (books,), compute)
 
 
-def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=False, portadas=None):
+def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=False, portadas=None, data=None):
     """Bloques del texto propio de un autor: {clave: (ancla, rótulo ya escapado, cuerpo en HTML)}, solo los que tienen algo.
 
     Claves: empezar, obras, sagas, biografia y parecidos. La ficha decide cuáles van a la vista y cuáles plegados.
@@ -6954,7 +6966,7 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
                                  + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
                                  + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in obras_en_orden(t)) + '</ol>')}
     if sagas := author_saga_rows(a, t, by_key, filas):
-        parts['sagas'] = ('sagas', 'Sagas', saga_carousels(sagas, full=True))
+        parts['sagas'] = ('sagas', 'Sagas', saga_carousels(sagas, full=True, data=data))
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
     parts['biografia'] = ('biografia', 'Biografía de ' + name, ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
                           + '<p class="catalogue-source">Fuentes: ' + ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f.get('titulo') or f['url']) + NEW_TAB + '</a>')
@@ -7344,7 +7356,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     faq=(author_saga_faq(data,selected,own) if person_like and first else [])+faq
     parts={}
     if own:
-        parts=author_text_parts(a,own,selected,con_ficha,filas,start_shown=bool(author_start_card(own,selected,anchor)))
+        parts=author_text_parts(a,own,selected,con_ficha,filas,start_shown=bool(author_start_card(own,selected,anchor)),data=data)
         # Las del catálogo que el texto propio ya responde (nacimiento, géneros) ceden su sitio a las suyas.
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     if first and (parecidos:=parecidos_de_la_ficha(a,own,related,con_ficha,data,books,topics.values())):
@@ -7376,7 +7388,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         label=amazon_author_label(a,selected)
         buy=release_milestones(selected,anchor,own)+(boton_amazon(amazon_author_destination(a,selected),label,label+': '+a['nombre']) if person_like else '')+author_start_card(own,selected,anchor)
         hero=ficha_cabecera(photo,heading,'<div class="bk-compra" data-barra="'+esc('Libros de '+a['nombre']+' en Amazon')+'">'+buy+'</div>' if buy else '',clamped('bio-entera',5,[bio],'<p>'+esc(bio)+'</p>')+biography_source+links)
-        sagas='<div id="sagas">'+(parts['sagas'][2] if 'sagas' in parts else saga_carousels(filas,full=True))+'</div>' if 'sagas' in parts or filas else ''
+        sagas='<div id="sagas">'+(parts['sagas'][2] if 'sagas' in parts else saga_carousels(filas,full=True,data=data))+'</div>' if 'sagas' in parts or filas else ''
         visible=[(i,t) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),
                                           ('sagas','Sagas',sagas),('parecidos','Si te gusta',parts.get('parecidos')),('author-faq','Preguntas',faq_html)) if on]
         tabs=ficha_pestanas(visible) if len(visible)>=3 else ''

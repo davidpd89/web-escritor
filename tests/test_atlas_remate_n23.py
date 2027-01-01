@@ -43,10 +43,12 @@ class PortadaDelCatalogoTest(unittest.TestCase):
             (root / "atlas").mkdir(parents=True)
             (root / "reading-catalogue" / "libros").mkdir(parents=True)
             book = {"slug": "camp-nou", "titulo": "Camp Nou", "estado": "publicado", "portada_sustituida": True,
-                    "portada_local": "/assets/reading-covers/isbn-1-v87d14a95.webp", "portada_ancho": 318, "portada_alto": 500}
+                    "portada_local": "/assets/reading-covers/isbn-1-v87d14a95.webp", "portada_ancho": 318, "portada_alto": 500,
+                    "autores": ["Miguel de Cervantes"]}
             gone = {"slug": "retirado", "titulo": "Retirado", "estado": "retirado"}
             (root / "reading-catalogue" / "libros" / "00.json").write_text(json.dumps([book, gone]), encoding="utf-8")
-            stale = {"slug": "camp-nou", "titulo": "Camp Nou", "portada": "/assets/reading-covers/isbn-1.webp"}
+            stale = {"slug": "camp-nou", "titulo": "Camp Nou", "portada": "/assets/reading-covers/isbn-1.webp",
+                     "autores": ["Miguel de Miguel de Cervantes"]}
             city = {"slug": "barcelona", "libros": [stale, {"slug": "retirado"}],
                     "lugares": [{"nombre": "Camp Nou", "libros": [stale]}]}
             (root / "atlas" / "ciudades.json").write_text(json.dumps({"ciudades": [city]}), encoding="utf-8")
@@ -54,6 +56,7 @@ class PortadaDelCatalogoTest(unittest.TestCase):
         self.assertEqual([b["slug"] for b in loaded["libros"]], ["camp-nou"])
         self.assertEqual(loaded["libros"][0]["portada"], book["portada_local"])
         self.assertEqual(loaded["lugares"][0]["libros"][0]["portada"], book["portada_local"])
+        self.assertEqual(loaded["libros"][0]["autores"], ["Miguel de Cervantes"], "la firma también es la de ahora")
 
     def test_autor_sin_libros_en_la_web_no_se_enlaza(self) -> None:
         """27/12 (#3331): Letra Minúscula pasó a autopublicado y Londres seguía enlazando a Chesterton sin ficha."""

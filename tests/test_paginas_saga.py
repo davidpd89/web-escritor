@@ -350,6 +350,7 @@ class PaginasSagaTest(unittest.TestCase):
         html = builder.saga_shelves(data, [b for b in books if 'Autora Sintética' in b['autores']])
         self.assertIn('Saga El faro', html)
         self.assertNotIn('Bosque', html)
+        self.assertIn('">Orden de lectura de «El faro»</a>', html)  # la ficha del autor lleva a la página de su saga
         self.assertEqual(builder.saga_shelves(data, []), '')
         self.assertLessEqual(builder.saga_shelves(data, books, 1).count('</h2>'), 1)
 

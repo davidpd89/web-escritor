@@ -697,7 +697,9 @@ def load_cities(data_path: Path) -> list[dict]:
                 now = published.get(b.get("slug"))
                 if now:
                     out.append({**b, "portada": now.get("portada_local"), "portada_ancho": now.get("portada_ancho"),
-                                "portada_alto": now.get("portada_alto")})
+                                "portada_alto": now.get("portada_alto"),
+                                # La firma también es la de ahora: una unificada después seguía mal en el Atlas (01/01).
+                                "autores": now.get("autores") or b.get("autores") or []})
             return out
         # Lo mismo con los autores: su ficha solo existe si le queda algún libro en la web (27/12, #3331: Londres enlazaba a
         # Chesterton sin ficha). El recuento sigue siendo el de ciudades.json.

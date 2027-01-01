@@ -324,12 +324,16 @@ class AuthorSplitTest(unittest.TestCase):
     def test_firma_o_nombre_de_pila_escritos_dos_veces(self):
         for raw, limpio in (('Lady Pecas Lady Pecas', 'Lady Pecas'), ('Ram V Ram V', 'Ram V'), ('Yi Yi Yi Yi', 'Yi Yi'),
                             ('Stendhal Stendhal', 'Stendhal'), ('Gemma Gemma Lienas', 'Gemma Lienas'),
-                            ('Emilia Emilia Pardo Bazán', 'Emilia Pardo Bazán')):
+                            ('Emilia Emilia Pardo Bazán', 'Emilia Pardo Bazán'),
+                            # 01/01/2027: el trozo repetido está dentro de la firma y tenía ficha de autor propia.
+                            ('Miguel de Miguel de Cervantes', 'Miguel de Cervantes'),
+                            ('Ananda K. Coomaraswamy K. Coomaraswamy', 'Ananda K. Coomaraswamy'),
+                            ('Ignacio Aguilar Jara Aguilar Jara', 'Ignacio Aguilar Jara')):
             with self.subTest(raw=raw):
                 self.assertEqual(split_authors([raw]), [limpio])
                 self.assertEqual(split_authors([limpio]), [limpio])
         for real in ('Asato Asato', 'Yi Yi', 'Luis David Pérez Pérez', 'Pérez Pérez Luis', 'J. J. Benítez', 'C. C. Hunter',
-                     'Hossein Hossein Mohand', 'Marina Tena Tena', 'Mexico (Mexico State)'):
+                     'Hossein Hossein Mohand', 'Marina Tena Tena', 'Marta García García', 'Raúl R. Allen', 'Raúl Allén', 'Mexico (Mexico State)'):
             with self.subTest(real=real):
                 self.assertEqual(split_authors([real]), [real])
 
