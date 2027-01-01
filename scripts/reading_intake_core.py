@@ -212,12 +212,12 @@ AUTORES_UNIFICADOS = {
     'Ibn Hazm de Córdoba': ('Abu Muhammad Alí Ibn Hazm',),
     'Antón Gómez-Escolar': ('Gómez Escolar',),
     'Ernesto Ariganello': ('Ariganello',),
-    'Mary Shelley': ('Mary Wollstonecraft Shelley',),
+    'Mary Shelley': ('Mary Wollstonecraft Shelley', 'Mary W. Shelley'),
     'L. Frank Baum': ('Lyman Frank Baum',),
     'Jiddu Krishnamurti': ('Krishnamurti',),
     'Francisco Delicado': ('F. Delicado',),
     'Diego de Landa': ('Diego Landa',),
-    'Pedro Calderón de la Barca': ('Calderón de la Barca',),
+    'Pedro Calderón de la Barca': ('Calderón de la Barca', 'Pedro CalderÛn de la Barca'),
     'Juan E. Piccoli': ('Juan E: Piccoli',),
     'Bonalletra Alcompàs': ('Bonalletra',),
     # 30/12: firmas rotas que ninguna regla puede recomponer, comprobadas con el libro.
@@ -291,7 +291,7 @@ AUTORES_UNIFICADOS = {
     'Angel O. Navarro Zayas': ('Angel Navarro Zayas',),
     'Anne Aband': ('Anne R. Aband',),
     'Arsenio Dacosta Martínez': ('Arsenio Dacosta',),
-    'Arthur Conan Doyle': ('Sir Arthur Conan Doyle',),
+    'Arthur Conan Doyle': ('Sir Arthur Conan Doyle', 'Arthur Conan Sir Doyle'),
     'Baltasar de Vitoria': ('Baltasar de Vitoria ((O F M ))', 'Baltasar de (O F M ) Vitoria'),
     'Bàbá Osvaldo Omotobàtálá': ('Bàbá Osvaldo Osvaldo Omotobàtálá', 'Bàbá Osvaldo Osvaldo Omobàtálá'),
     'Bibiana Collado Cabrera': ('Bibana Collado Cabrera',),
@@ -317,7 +317,7 @@ AUTORES_UNIFICADOS = {
     'Georgina Lázaro': ('Georgina Lázaro León',),
     'Gustavo Geirola': ('Gustavo O Geirola',),
     'H. G. Wells': ('H.G. Wells', 'Herbert George Wells', 'Herbert G. Wells'),
-    'H. P. Lovecraft': ('Howard Phillips Lovecraft',),
+    'H. P. Lovecraft': ('Howard Phillips Lovecraft', 'Howard Philips Lovecraft'),
     'Harold Foster': ('Harold R. Foster',),
     'Héctor García (Kirai)': ('Héctor García',),
     'Helena Petrovna Blavatsky': ('Helena Petovna Blavatsky',),
@@ -326,7 +326,7 @@ AUTORES_UNIFICADOS = {
     'Humberto Sprovieri Humby': ('Humberto i Sprovieri Humby',),
     'Humberto Villafuerte': ('Humberto Vilafuerte',),
     'Izaskun Sagastume': ('Izaskum Sagastume',),
-    'J. M. Barrie': ('James Matthew Barrie', 'James Matthew Barry'),
+    'J. M. Barrie': ('James Matthew Barrie', 'James Matthew Barry', 'J.M. Barrie Barrie'),
     'J. Nicolás Ferrando': ('Nicolás Ferrando',),
     'James Tynion IV': ('James Tynion',),
     'JC Deveney': ('Jc Deveney 84372',),
@@ -348,7 +348,7 @@ AUTORES_UNIFICADOS = {
     'León Tolstói': ('Lev Tolstói', 'Lev N. Tolstói', 'Liev N Tolstoi'),
     'Liudmila Ulítskaya': ('Ludmila Ulitskaya',),
     'Lope de Vega': ('Félix Lope de Vega y Carpio', 'Lope de Vega y Carpio', 'Félix Lope de Vega'),
-    'Lucy Maud Montgomery': ('Lucy M Montgomery',),
+    'Lucy Maud Montgomery': ('Lucy M Montgomery', 'L.M Montgomery'),
     'Luis de la Puente': ('Luis de la Puente ((S I ))',),
     'Mamen Bustamante': ('Mamen Bustamente',),
     'Manu Larcenet': ('Larcenet',),
@@ -360,7 +360,7 @@ AUTORES_UNIFICADOS = {
     'Mateo Alemán': ('Mateo Aleman',),
     'Matt Kindt': ('Matt Kind',),
     'Michel Fiffe': ('Michael Fiffe',),
-    'Miguel de Cervantes': ('Miguel de Cervantes Saavedra',),
+    'Miguel de Cervantes': ('Miguel de Cervantes Saavedra', 'Cervantes Saavedra Miguel de'),
     'Myriam M. Lejardi': ('Myriam L. Lejardi',),
     'Nicolás Maquiavelo': ('Nicolau Maquiavel', 'Niccolò Machiavelli'),
     # 28/12: el mismo Wikidata y el nombre en otra lengua; ninguna regla de grafía los casa.
@@ -371,18 +371,18 @@ AUTORES_UNIFICADOS = {
     'Sófocles': ('Sophocles',),
     'San Agustín': ('San Agustin', 'Agustín de Hipona'),
     'John Grisham': ('Grisham',),
-    'Nikolái Gógol': ('Nicolái Gógol',),
+    'Nikolái Gógol': ('Nicolái Gógol', 'Nikolái V. Gógol', 'Nikolaj Vasilevic Gogol'),
     'Osvaldo Torres Santiago': ('Osvalldo Torres Santiago',),
     'Pablo Nassarre': ('Pablo Nasarre',),
     'Paramahansa Yogananda': ('Paramhansa Yogananda',),
     'Rafael Salin-Pascual': ('Dr. Rafael Salin-Pascual',),
-    'Rainer Maria Rilke': ('R.M. Rilke',),
+    'Rainer Maria Rilke': ('R.M. Rilke', 'Rainer Mª Rilke'),
     'Ramiro Calle': ('Ramiro Calle Capilla',),
-    'Ramón María del Valle-Inclán': ('Ramón del Valle-Inclán',),
+    'Ramón María del Valle-Inclán': ('Ramón del Valle-Inclán', 'Ramón M.ª del Valle-Inclán', 'Ramón María del Valle-Inclán Peña'),
     'Raquel Touriñán Lemus': ('Raquel Touri??n Lemus',),
     'Real Academia Española': ('Real Academia Española (Madrid)',),
     'Robert E. Howard': ('Robert Ervin Howard',),
-    'Robert Louis Stevenson': ('RI Stevenson',),
+    'Robert Louis Stevenson': ('RI Stevenson', 'Robert L. Stevenson', 'Robert Stevenson'),
     'Ryan Parrott': ('Ryan Parrot',),
     'Scott Snyder': ('Scott Snyde',),
     'Séneca': ('Lucio Anneo Séneca', 'Lúcio Aneu Séneca'),
@@ -428,6 +428,49 @@ AUTORES_UNIFICADOS = {
     'Soledad Acosta de Samper': ('Soledad Acosta De Samper',),
     'Clorinda Matto de Turner': ('Clorinda Matto De Turner',),
     'Joan Ramis i Ramis': ('Joan Ramis I Ramis',),
+    # 01/01/2027: misma obra, saga o editorial firmada con y sin inicial, o nombre mal escrito por la fuente. No se unen
+    # los que solo se parecen: Raúl Allén (Ninjak) y Raúl R. Allen, Amador y Ángel de los Ríos.
+    'Patricia Cornwell': ('Patricia D. Cornwell',),
+    'Jennifer L. Armentrout': ('Jennifer Armentrout',),
+    'Philip Kerr': ('Philip B. Kerr',),
+    'Flor M. Salvador': ('Flor Salvador',),
+    'Inocencio F. Arias': ('Inocencio Arias',),
+    'Gary L. Friedman': ('Gary Friedman',),
+    'Donald J. Robertson': ('Donald Robertson',),
+    'David Bueno Torrens': ('David Bueno i Torrens',),
+    "Michael D. O'Brien": ("Michael O'brien",),
+    'Carmen V. Valiña': ('Carmen Valiña',),
+    'Alejandro J. Rodríguez Carrión': ('Alejandro Rodriguez Carrión',),
+    'David A. Carter': ('David Carter',),
+    'Giovanna G. Castrillo': ('Giovanna G. G. Castrillo',),
+    'Francisca Ferrando García': ('Francisca M.ª Ferrando García',),
+    'Emilia Pardo Bazán': ('Emilia Pardon Bazan', 'Condesa de Pardo Bazán Emilia'),
+    'Albert Uderzo': ('A. Uderzo',),
+    'Florence Nightingale': ('F. Nightingale',),
+    'Friedrich Wilhelm Joseph Schelling': ('F.W.J. Schelling',),
+    'Georg Wilhelm Friedrich Hegel': ('G.w.f. Hegel',),
+    'Héctor Germán Oesterheld': ('H.G. Oesterheld',),
+    'Jean-David Morvan': ('J.D. Morvan',),
+    'Luis E. Íñigo Fernández': ('Luis Enrique Íñigo Fernández',),
+    'Juan José Gómez Cadenas': ('J. J. Gómez Cadenas',),
+    'Silvia Adela Kohan': ('Silvia A. Kohan',),
+    'Alejandro Guillermo Roemmers': ('Alejandro G. Roemmers',),
+    'Natalia Hatt': ('Natalia Hatt Hatt',),
+    'Susana Martín Gijón': ('Susana Gijón',),
+    'Jorge Manrique': ('J. Manrique',),
+    'Liset Menéndez de la Prida': ('Liset Ménendez de la Prida', 'Liset Menédez de la Prida'),
+    'Maria de los Angeles De Leon Mesa': ('Maria de los Angelres De Leon Mesa',),
+    'Miguel Ángel Mirás Calvo': ('Miguel A. Mirás Calvo',),
+    'José Nicanor Alonso Álvarez': ('José N. Alonso Álvarez',),
+    'Ignacio Nicolás Ayago Trigo': ('Ignacio N. Ayago Trigo',),
+    'Ángel Ramón Maldonado Núñez': ('Ángel R. Maldonado Núñez',),
+    'William A. Douglass': ('William Anthony Douglass',),
+    'Agustín-Jesús Pérez-Cruz Martín': ('Agustín J. Pérez-Cruz Martín',),
+    'Jules Augustin Fleury': ('J.a. Fleury',),
+    'José Benito Fernández': ('J. Benito Fernández',),
+    'Laura S. Maquilón': ('Laura Soriano Maquilón',),
+    'Isabel María Sánchez Ramos': ('Isabel M. Sánchez Ramos',),
+    'Concepción Arenal': ('Concepción Arenal Arenal ponte',),
 }
 _AUTOR_UNIFICADO = {_fold(v): nombre for nombre, variantes in AUTORES_UNIFICADOS.items() for v in variantes}
 
@@ -449,6 +492,7 @@ FIRMAS_PEGADAS = {_fold(firma): personas for firma, personas in {
         ('Roger Stern', 'Keith Giffen', 'George Pérez', 'Kerry Gammill', 'Jerry Ordway', 'Curt Swan', 'Dan Jurgens'),
     'Cedenilla Carrasco, Miguel ÁngelYCedenilla Carrasco, Fernando':
         ('Miguel Ángel Cedenilla Carrasco', 'Fernando Cedenilla Carrasco'),
+    'N.J. Cullbard H.P. Lovecraft': ('I. N. J. Culbard', 'H. P. Lovecraft'),
     'The witcher 2: Hijas del zorro': ('Paul Tobin', 'Joe Querio'),
 }.items()}
 
@@ -504,6 +548,12 @@ def _drop_repeated(name: str) -> str:
         if _collective(once) != once or _fold(once) in _UNA_PALABRA or (half >= 2 and len(_fold(once)) > 3):
             return once
         return name
+    # Un tramo de dos o más palabras repetido dentro de la firma: «Miguel de Miguel de Cervantes», «Ananda K. Coomaraswamy
+    # K. Coomaraswamy». Una sola palabra repetida sí puede ser un apellido («Marta García García»).
+    for size in range((len(words) - 1) // 2, 1, -1):
+        for i in range(len(words) - 2 * size + 1):
+            if _fold(" ".join(words[i:i + size])) == _fold(" ".join(words[i + size:i + 2 * size])) != "":
+                return " ".join(words[:i + size] + words[i + 2 * size:])
     first = _fold(words[0])
     if (len(words) >= 3 and words[1][0].isalpha() and first == _fold(words[1]) and len(first) >= 4
             and not first.endswith("ez") and first not in _PILA_COMO_APELLIDO | {"garcia"}):
@@ -563,6 +613,8 @@ HOMONIMOS = {
     # 30/12: la fuente partió a una persona por la «y» de su apellido, Plácido Jove y Hevia, vizconde de Campo Grande.
     'isbn-9781021274403': {'Plácido de Jove': 'Plácido Jove y Hevia', 'Hevia': None},
     'isbn-9789464992793': {'VA': 'Varios autores'},
+    # 01/01/2027: el historiador de la Antigüedad tardía; «Robot salvaje» y «¡El hilo lo es todo!» son del ilustrador.
+    'isbn-9788430623402': {'Peter Brown': 'Peter Robert Lamont Brown'},
 }
 
 
