@@ -74,12 +74,20 @@ _LIBROS = None
 
 
 def libro_de(path):
-    """Libro del catálogo con esa ficha (/recomendaciones/libros/<slug>/), cargado solo si hace falta."""
+    """Libro del catálogo con esa ficha (/recomendaciones/libros/<slug>/), cargado solo si hace falta y con los nombres
+    como los pinta la web (`presentar_nombres`): desde #3619 la ficha dice «Javier Calvo Perales» aunque el dato guarde
+    «JAVIER; CALVO PERALES», y comparar con el dato crudo daba 117 «sin fuente guardada» falsos (01/01/2027)."""
     global _LIBROS
     if _LIBROS is None:
+        import importlib.util  # noqa: PLC0415
+        import portada_provisional  # noqa: PLC0415
         import reading_catalogue_store  # noqa: PLC0415
+        spec = importlib.util.spec_from_file_location('jsonld_integrity_builder', ROOT / 'scripts/build-reading-catalogue.py')
+        builder = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(builder)
         data = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')
-        _LIBROS = {f"/recomendaciones/libros/{b['slug']}/": b for b in data.get('libros') or [] if b.get('slug')}
+        libros = builder.presentar_nombres([b for b in data.get('libros') or [] if portada_provisional.en_la_web(b)])  # como la web
+        _LIBROS = {f"/recomendaciones/libros/{b['slug']}/": b for b in libros if b.get('slug')}
     return _LIBROS.get(path)
 
 
