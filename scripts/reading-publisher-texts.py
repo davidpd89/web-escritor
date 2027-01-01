@@ -143,6 +143,8 @@ def payload(p, data, books):
 def con_web(p, out=OUT, traer=None):
     """El encargo con lo que el sello cuenta en su propia web y, si ya tiene ficha, con ella: se completa, no se empieza de cero
     (01/01, David). Solo al escribir: `copy_valid` valida sin pedir nada a la red."""
+    if not p.get('nombre'):
+        return p
     web = editoriales_web.logos.web_de(p['slug'], p['nombre'], _webs())
     leido = editoriales_web.de(p['slug'], p['nombre'], web, out.parent / 'webs', **({'traer': traer} if traer else {})) if web else None
     if not leido or not leido['paginas']:
