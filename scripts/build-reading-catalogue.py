@@ -41,6 +41,7 @@ from miles_es import miles
 from reparto import repartir  # las páginas, entre los núcleos de la máquina
 from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
 from author_names import EDITION_NOISE as EDITION_NOISE_SHARED, nombre_de_lugar, photo_credit_name, work_key
+import editoriales_logos  # noqa: E402 - logos de su web
 import reading_cover_store as cover_store
 import reading_evidence
 from texto_sin_puestos import sin_puestos
@@ -252,7 +253,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=7">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=7">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=8">'
 
 
 def with_community_css(page):
@@ -1801,6 +1802,11 @@ def _entradas_completas(t):
                for k, campos in PUBLISHER_NESTED_KEYS.items())
 
 
+def _envio_valido(x):
+    return isinstance(x, dict) and isinstance(x.get('texto'), str) and bool(x['texto'].strip()) \
+        and bool(re.fullmatch(r'https?://[^\s<>"]+', str(x.get('url') or '')))
+
+
 def load_publisher_texts(root):
     """Fichas de sello validadas por scripts/reading-publisher-texts.py, una por slug. Un fichero roto se ignora con
     aviso y la ficha sigue con los datos del catálogo."""
@@ -1813,6 +1819,8 @@ def load_publisher_texts(root):
         ok = isinstance(t, dict) and t.get('slug') == path.stem and t.get('identificado') is True and all(t.get(k) for k in PUBLISHER_TEXT_KEYS) \
             and isinstance(t.get('intro'), str) and isinstance(t.get('historia'), str) and _entradas_completas(t) \
             and all(re.fullmatch(r'https://[^\s<>"]+', x['url']) for x in t['fuentes'])
+        if ok and not _envio_valido(t.get('manuscritos')):
+            t.pop('manuscritos', None)
         if not ok:
             print(f'::warning::{path.name}: texto de editorial ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
@@ -1890,6 +1898,11 @@ def publisher_text_parts(p, t):
     if t.get('colecciones'):
         parts['colecciones'] = ('publisher-collections', 'Colecciones de ' + name,
                                 motivos((None, '<strong>' + esc(x['nombre']) + '</strong>', x['descripcion']) for x in t['colecciones']))
+    if envio := t.get('manuscritos'):
+        leida = (t.get('web_leida') or {}).get('fecha')
+        parts['manuscritos'] = ('publisher-manuscripts', 'Enviar un manuscrito a ' + name, '<p>' + esc(envio['texto']) + '</p><p>'
+                                + fuente_enlazada(envio['url'], 'Instrucciones en la web de la editorial')
+                                + (' <span class="catalogue-source">Comprobado ' + esc(_on_date(life_date_label(leida))) + '.</span>' if leida else '') + '</p>')
     parts['faq'] = ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
     return parts
 
@@ -7665,7 +7678,9 @@ FOUNDED = re.compile(r'(?:fund|naci|cre[aó]|surg|arranc|abri)[^.]{0,60}?\b(1[5-
 def publisher_origin(facts, own):
     '''«Fundada en 1949, con sede en Barcelona. » (Wikidata, 27/12/2026). Si el texto propio ya cuenta la fundación no se
     repite, y si da otro año tampoco: la ficha no se contradice.'''
-    year, city = facts.get('fundacion'), facts.get('sede')
+    own = dict(own or {})
+    suya = own.pop('sede', None)
+    year, city = facts.get('fundacion'), facts.get('sede') or suya
     said = FOUNDED.search(' '.join(str(v) for v in own.values() if isinstance(v, (str, list, dict)))) if own else None
     if year and not said:
         return f'Fundada en {year}' + (f', con sede en {esc(city)}' if city else '') + '. '
@@ -7755,13 +7770,16 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
                          + catalogue_pager(page_number, pages, publisher_url(p)))
     if first:
         # Cabecera de la ficha de libro (bk-firma): portada de su libro más vendido, nombre, grupo, qué publica, recuento y Amazon.
-        # Remate 2 (27/12, David): sin logo, un abanico con sus tres libros más vendidos, cada uno con enlace a su ficha; el
+        # Remate 2 (27/12, David): a la izquierda, un abanico con sus tres libros más vendidos, cada uno con enlace a su ficha; el
         # más vendido delante. Una portada sola parecía su logo, y la inicial en un círculo no decía nada.
         fan = best_selling_works(every, 3)
         cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros más vendidos de ' + p['nombre']) + '">'
                  + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in fan) + '</ul>') if fan else ''
         genre_chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, every)[:3])
-        heading = ('<h1>' + esc(p['nombre']) + '</h1><div class="bk-firma"><p class="bk-grupo">' + ('Sello independiente' if publisher_is_independent(p) else esc(p['grupo'])) + '</p>'
+        # 01/01 (David): el logo de su web, al lado del nombre. Sin alt: el nombre ya se lee en el <h1>.
+        logo = publisher_logos(data).get(p['slug'])
+        marca = (f'<img class="bk-logo{" bk-logo--oscuro" if logo.get("fondo") else ""}" src="{esc(logo["url"])}" width="{logo["ancho"]}" height="{logo["alto"]}" alt="" decoding="async">') if logo else ''
+        heading = (('<div class="bk-marca">' + marca + '<h1>' + esc(p['nombre']) + '</h1></div>' if marca else '<h1>' + esc(p['nombre']) + '</h1>') + '<div class="bk-firma"><p class="bk-grupo">' + ('Sello independiente' if publisher_is_independent(p) else esc(p['grupo'])) + '</p>'
                    '<p class="catalogue-author-count"><a href="#publisher-books">' + str(count) + (' libro' if count == 1 else ' libros') + ' en el catálogo</a></p></div>'
                    + ('<ul class="catalogue-tags catalogue-tags--compact">' + genre_chips + '</ul>' if genre_chips else ''))
         buy = '<div class="bk-compra" data-barra="' + esc('Libros de ' + p['nombre'] + ' en Amazon') + '">' + release_milestones(every, anchor) + boton_amazon(publisher_amazon_destination(p), 'Sus libros en Amazon', 'Sus libros en Amazon: buscar libros de ' + p['nombre']) + '</div>'
@@ -7771,7 +7789,7 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
         context = ficha_seccion('publisher-context', 'Este sello en el catálogo', context) + autores_html
         visible = [(i, t) for i, t, on in (('publisher-upcoming' if coming else 'publisher-recent', 'Novedades', releases), ('publisher-context', 'El sello', True), ('publisher-books', 'Libros', True),
                                           ('saga-1', 'Sagas', sagas), ('publisher-history', 'Historia', parts), ('publisher-faq', 'Preguntas', parts.get('faq'))) if on]
-        folded = ''.join(ficha_plegada(*parts[k]) for k in ('historia', 'colecciones') if k in parts) + (ficha_plegada('publisher-sources', 'Fuentes', sources) if sources else '')
+        folded = ''.join(ficha_plegada(*parts[k]) for k in ('historia', 'colecciones', 'manuscritos') if k in parts) + (ficha_plegada('publisher-sources', 'Fuentes', sources) if sources else '')
         body = ficha_pestanas(visible) + releases + context + grid + sagas + folded + ficha_preguntas('publisher-faq', 'Preguntas frecuentes sobre ' + esc(p['nombre']), parts.get('faq', ''))
     else:
         hero = ('<header class="bk-continuacion"><h1>' + esc(p['nombre']) + ': página ' + str(page_number) + '</h1>'
@@ -7784,6 +7802,8 @@ def render_publisher(p, data, books, template, author_names=(), authors=(), page
     org = {'@type': 'Organization', '@id': base + '#org', 'name': org_name, 'url': base}
     if wikidata_url(p['slug']):
         org['sameAs'] = [wikidata_url(p['slug']), *([facts['articulo']] if facts.get('articulo') else [])]
+    if p['slug'] in publisher_logos(data):
+        org['logo'] = SITE + publisher_logos(data)[p['slug']]['url']
     if publisher_origin(facts, own).startswith('Fundada en'):
         org['foundingDate'] = str(facts['fundacion'])
     if facts.get('sede'):
@@ -9074,6 +9094,11 @@ def gente_pantalla(data):
 
 def gente_pantalla_enlaces(data):
     return cached(data, 'gente_pantalla_enlaces', lambda: {k: v for gente in gente_pantalla(data).values() for k, v in oficios_libro.enlaces_pantalla(gente).items()})
+
+
+def publisher_logos(data, root=ROOT):
+    """{slug: {url, ancho, alto, fuente[, fondo]}} (scripts/editoriales_logos.py), solo los que tienen su fichero en el almacén."""
+    return cached(data, 'publisher_logos', lambda: {s: x for s, x in editoriales_logos.leer(root)['logos'].items() if cover_store.exists(x['url'], root)})
 
 
 def personas_fotos(data, root=ROOT):

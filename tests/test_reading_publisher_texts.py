@@ -82,6 +82,45 @@ class ValidateTest(unittest.TestCase):
         self.assertIsNone(rpt.validate(PUB, answer(slug='otro'))[0])
 
 
+WEB = {'url': 'https://www.sellonorte.es/', 'fecha': '2027-01-01', 'paginas': [
+    {'url': 'https://www.sellonorte.es/manuscritos', 'titulo': 'Manuscritos', 'texto': 'Recibimos novelas inéditas en castellano por correo electrónico '
+     'durante todo el año y respondemos siempre antes de seis meses a cada autor'}]}
+ENVIO = {'texto': 'Acepta novelas inéditas en castellano durante todo el año y contesta en un máximo de seis meses.',
+         'url': 'https://www.sellonorte.es/manuscritos'}
+
+
+class WebDeLaEditorialTest(unittest.TestCase):
+    """01/01, David: la ficha se escribe con lo que la editorial cuenta en su web."""
+    con = {**PUB, 'web_oficial': WEB}
+
+    def test_manuscritos_y_sede_salen_de_su_web_y_sobreviven_a_la_copia(self):
+        text, errors = rpt.validate(self.con, answer(manuscritos=ENVIO, sede='Oviedo'), year=2027)
+        self.assertEqual((errors, text['manuscritos'], text['sede'], text['web_leida']),
+                         ([], ENVIO, 'Oviedo', {'url': WEB['url'], 'fecha': WEB['fecha']}))
+        self.assertEqual(rpt.validate(PUB, text, year=2027)[0]['manuscritos'], ENVIO)  # al publicar ya no está lo leído
+
+    def test_sin_web_leida_o_con_enlace_ajeno_no_hay_manuscritos(self):
+        self.assertNotIn('manuscritos', rpt.validate(PUB, answer(manuscritos=ENVIO, sede='Oviedo'), year=2027)[0])
+        self.assertNotIn('manuscritos', rpt.validate(self.con, answer(manuscritos={**ENVIO, 'url': 'https://otra.es/x'}), year=2027)[0])
+
+    def test_lo_copiado_de_su_web_se_devuelve(self):
+        _, errors = rpt.validate(self.con, answer(manuscritos={**ENVIO, 'texto': WEB['paginas'][0]['texto'] + '.'}), year=2027)
+        self.assertTrue(any('copiado' in e for e in errors), errors)
+
+    def test_una_revision_no_borra_la_ficha_ni_vuelve_sin_fin(self):
+        text, errors = rpt.validate(self.con, {'slug': 'sello-norte', 'identificado': False}, year=2027)
+        self.assertEqual((errors, text['web_leida']['url']), ([], WEB['url']))  # queda anotado que ya se leyó
+        self.assertTrue(rpt.validate({**self.con, 'ficha_actual': {'intro': INTRO}}, {'slug': 'sello-norte', 'identificado': False}, year=2027)[1])
+
+    def test_solo_toca_repasar_si_la_web_cuenta_algo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / 'out'
+            self.assertTrue(rpt.toca(PUB, out))
+            self.assertTrue(rpt.save(PUB, rpt.validate(PUB, answer(), year=2027)[0], [], {}, out))
+            self.assertFalse(rpt.toca(PUB, out))
+            self.assertTrue(rpt.toca(self.con, out))
+
+
 class BuilderTest(unittest.TestCase):
     def text(self):
         text, _ = rpt.validate(PUB, answer(), year=2026)
@@ -147,6 +186,14 @@ class BuilderTest(unittest.TestCase):
         self.assertEqual(page.count('<p>Sello Norte nació'), 1)
         self.assertIn('"foundingDate": "1978"', page)
         self.assertIn('"dateModified": "2026-12-02"', page)
+
+    def test_manuscritos_con_su_enlace_y_la_sede_de_su_web(self):
+        own = {**self.text(), 'sede': 'Oviedo', 'manuscritos': ENVIO, 'web_leida': {'url': WEB['url'], 'fecha': '2027-01-01'}}
+        key, titulo, cuerpo = builder.publisher_text_parts(PUB, own)['manuscritos']
+        self.assertEqual((key, titulo), ('publisher-manuscripts', 'Enviar un manuscrito a Sello Norte'))
+        self.assertIn(ENVIO['url'], cuerpo)
+        self.assertIn('Comprobado el 1 de enero de 2027', cuerpo)
+        self.assertIn('Oviedo', builder.publisher_origin({}, own))
 
     def test_publisher_without_text_is_unchanged(self):
         template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')

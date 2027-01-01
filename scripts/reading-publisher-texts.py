@@ -46,7 +46,8 @@ def load_module(name, rel):
 
 
 au = load_module('reading_author_texts_for_publishers', 'scripts/reading-author-texts.py')
-import reading_autopublicado  # noqa: E402 - scripts/ entra en sys.path con el módulo de autores
+import editoriales_web  # noqa: E402 - scripts/ entra en sys.path con el módulo de autores
+import reading_autopublicado  # noqa: E402
 rt, catalogue = au.rt, au.catalogue
 read_json, write_json, fold, clean_text = au.read_json, au.write_json, au.fold, au.clean_text
 textos_ya_publicados = au.textos_ya_publicados
@@ -139,6 +140,35 @@ def payload(p, data, books):
             **amazon_evidence(mine, data.get('mercado_amazon'))}
 
 
+def con_web(p, out=OUT, traer=None):
+    """El encargo con lo que el sello cuenta en su propia web y, si ya tiene ficha, con ella: se completa, no se empieza de cero
+    (01/01, David). Solo al escribir: `copy_valid` valida sin pedir nada a la red."""
+    web = editoriales_web.logos.web_de(p['slug'], p['nombre'], _webs())
+    leido = editoriales_web.de(p['slug'], p['nombre'], web, out.parent / 'webs', **({'traer': traer} if traer else {})) if web else None
+    if not leido or not leido['paginas']:
+        return p
+    saved = read_json(out / (p['slug'] + '.json'))
+    actual = {k: saved[k] for k in ('intro', 'fundacion', 'historia', 'colecciones', 'faq', 'fuentes') if saved.get(k)} if saved and saved.get('identificado') else None
+    return {**p, 'web_oficial': {k: leido[k] for k in ('url', 'fecha', 'paginas')}, **({'ficha_actual': actual} if actual else {})}
+
+
+_WEBS = {}
+
+
+def _webs():
+    if not _WEBS:
+        _WEBS.update(editoriales_web.directorio())
+    return _WEBS
+
+
+def por_completar(p, saved, out):
+    """¿Tiene una ficha escrita sin haber leído su web, y web que leer? La que no dijo nada útil no gasta otra consulta."""
+    if saved.get('web_leida') or not editoriales_web.logos.web_de(p['slug'], p['nombre'], _webs()):
+        return False
+    leido = editoriales_web.guardada(p['slug'], out.parent / 'webs')
+    return leido is None or bool(leido['paginas'])
+
+
 def source_hash(p):
     """Solo la identidad del sello: los libros nuevos no obligan a reescribir."""
     stable = {k: p.get(k) for k in ('slug', 'nombre', 'grupo')}
@@ -146,8 +176,18 @@ def source_hash(p):
     return hashlib.sha256(json.dumps(stable, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
 
 
+def vigente(p, saved, today=None):
+    """¿Su ficha está escrita para este mismo sello, con sus tildes y hace menos de REFRESH_DAYS?"""
+    if not saved or saved.get('fuente_hash') != source_hash(p) or au.rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('historia')):
+        return False
+    revised = saved.get('fecha_revision', '')[:10]
+    today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
+    return bool(revised) and today - datetime.fromisoformat(revised).date() < timedelta(days=REFRESH_DAYS)
+
+
 def pending(data, books, publishers, state=None, out=OUT, today=None):
-    """Sellos sin texto vigente, primero los que más libros tienen en la web."""
+    """Sellos sin texto vigente, primero los que más libros tienen en la web; detrás, los que lo tienen escrito sin haber
+    leído la web de la editorial."""
     state = state or {}
     today = today or datetime.now(ZoneInfo('Europe/Madrid')).date()
     rows = []
@@ -156,17 +196,18 @@ def pending(data, books, publishers, state=None, out=OUT, today=None):
                 for b in publisher_books(p, books))  # solo libros con página que enlazan al sello
         if not n:
             continue
+        repaso = False
         h = source_hash(p)  # solo mira la identidad: montar el payload de cada sello eran 36 minutos del relevo (27/12)
         saved = read_json(out / (p['slug'] + '.json'))
-        if saved and saved.get('fuente_hash') == h and not au.rt.tildes.algun_campo_sin_tildes(saved.get('intro'), saved.get('historia')):
-            revised = saved.get('fecha_revision', '')[:10]
-            if revised and (today - datetime.fromisoformat(revised).date()) < timedelta(days=REFRESH_DAYS):
+        if vigente(p, saved, today):
+            if not por_completar(p, saved, out):
                 continue
+            repaso = True
         entry = state.get(p['slug'], {})
         if entry.get('hash') == h and entry.get('intentos', 0) >= MAX_ATTEMPTS:
             continue
-        rows.append((-n, p['slug'], p))
-    return [r[-1] for r in sorted(rows, key=lambda r: r[:2])]
+        rows.append((repaso, -n, p['slug'], p))
+    return [r[-1] for r in sorted(rows, key=lambda r: r[:3])]
 
 
 def build_prompt(p):
@@ -182,7 +223,10 @@ def validate(p, t, year=None):
     if t.get('slug') != p['slug']:
         return None, [f'slug distinto: debe ser {p["slug"]}']
     if t.get('identificado') is False:
-        return {'slug': p['slug'], 'identificado': False}, []
+        leida = p.get('web_oficial') or t.get('web_leida') or {}
+        out = {'slug': p['slug'], 'identificado': False,
+               **({'web_leida': {'url': leida['url'], 'fecha': leida['fecha']}} if leida.get('url') and leida.get('fecha') else {})}
+        return out, ['la editorial ya estaba identificada: completa su ficha_actual'] if p.get('ficha_actual') else []
     year = year or datetime.now(ZoneInfo('Europe/Madrid')).year
     errors, out = [], {'slug': p['slug'], 'identificado': True}
     for field, lo, hi in (('intro', 40, 110), ('historia', 100, 320)):
@@ -211,6 +255,22 @@ def validate(p, t, year=None):
     out['faq'] = faq[:5]
     if len(out['faq']) < 2:
         errors.append('faq: de 3 a 5 preguntas concretas sobre este sello, respuesta de 1 a 3 frases sin valoraciones')
+    leida = p.get('web_oficial') or t.get('web_leida') or {}
+    casa = editoriales_web.logos.editoriales_wikidata.host(leida.get('url') or '')
+    envio = t.get('manuscritos') if isinstance(t.get('manuscritos'), dict) else {}
+    texto, donde = clean_text(envio.get('texto')), clean_text(envio.get('url'))
+    if texto and casa and re.fullmatch(r'https?://[^\s<>"]+', donde) and editoriales_web.logos.editoriales_wikidata.host(donde) == casa \
+            and not au._text_errors('', texto, 8, 90):
+        out['manuscritos'] = {'texto': texto, 'url': donde}
+    sede = clean_text(t.get('sede'))
+    if casa and 2 < len(sede) <= 60 and not re.search(r'[\d@:<>]', sede):
+        out['sede'] = sede
+    if p.get('web_oficial'):
+        todo = [out['intro'], out['historia'], texto, *(x['descripcion'] for x in out['colecciones']), *(x['respuesta'] for x in out['faq'])]
+        if calco := next(filter(None, (editoriales_web.copiado(x, p['web_oficial']['paginas']) for x in todo)), ''):
+            errors.append(f'texto copiado de la web de la editorial («{calco}»): cuenta lo mismo con otras palabras')
+    if leida.get('url') and leida.get('fecha'):
+        out['web_leida'] = {'url': leida['url'], 'fecha': leida['fecha']}
     sources, urls = [], set()
     for x in t.get('fuentes') or []:
         u = clean_text(x.get('url')) if isinstance(x, dict) else ''
@@ -302,7 +362,9 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
         try:
             if escrita_desde(out / (slug + '.json'), _PENDING['at']):  # ya reservada: nadie más la escribe ahora
                 continue
-            p = payload(by_slug[slug], data, books)
+            p = con_web(payload(by_slug[slug], data, books), out)
+            if not toca(p, out):
+                continue
             if solo_preparar:
                 entregada = True
                 return p
@@ -311,6 +373,12 @@ def una_ficha(send, port, wait_min, out=OUT, state_path=STATE, now=time.time, da
             if not entregada:
                 au.liberar(slug, out)
     return None
+
+
+def toca(p, out):
+    """Falta su ficha, caducó, o hay web de la editorial con que completarla. Si solo estaba en la lista por su web y esta no
+    cuenta nada, no gasta una consulta."""
+    return bool(p.get('web_oficial')) or not vigente(p, read_json(out / (p['slug'] + '.json')))
 
 
 def candidatas(n, out=OUT, state_path=STATE, datos=None):
@@ -322,7 +390,9 @@ def candidatas(n, out=OUT, state_path=STATE, datos=None):
         if len(elegidas) >= n:
             break
         if p['slug'] in by_slug and not au.reservada(p['slug'], out):
-            elegidas.append(payload(by_slug[p['slug']], data, books))
+            lista = con_web(payload(by_slug[p['slug']], data, books), out)
+            if toca(lista, out):
+                elegidas.append(lista)
     return elegidas
 
 
@@ -361,7 +431,9 @@ def loop(args):
         if not todo:
             print('Sin pendientes', flush=True)
             break
-        p = payload(todo[0], data, books)
+        p = con_web(payload(todo[0], data, books))
+        if not toca(p, OUT):
+            continue
         print(f'{p["slug"]} ({len(p["libros_en_la_web"])} obras en la web)', flush=True)
         try:
             text, errors = converse(p, args.port, args.wait_min)
@@ -427,7 +499,7 @@ def main(argv=None):
         for p in rows[:20]:
             print(p['slug'], len(publisher_books(p, books)))
     elif args.cmd == 'prompt':
-        print(build_prompt(payload(by_slug[args.slug], data, books)))
+        print(build_prompt(con_web(payload(by_slug[args.slug], data, books))))
     elif args.cmd == 'validate':
         bad = 0
         for path in args.files:

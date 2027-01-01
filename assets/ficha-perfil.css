@@ -18,6 +18,9 @@ html.v1 .bk-perfil .bk-abanico li:nth-child(3){right:12%;z-index:1;transform:rot
 html.v1 .bk-perfil .bk-abanico a{display:block;}
 html.v1 .bk-perfil .bk-abanico a:focus-visible{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
 html.v1 .bk-perfil .catalogue-cover-panel .bk-abanico .catalogue-book-cover{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px;box-shadow:0 6px 16px rgba(21,28,41,.22);}
+html.v1 .bk-perfil .bk-marca{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;}
+html.v1 .bk-perfil .bk-logo{box-sizing:border-box;width:auto;height:auto;max-width:min(200px,100%);max-height:72px;padding:8px 12px;border:1px solid var(--bk-linea);border-radius:8px;background:#fff;object-fit:contain;}
+html.v1 .bk-perfil .bk-logo--oscuro{background:#26292f;}
 html.v1 .bk-perfil .bk-firma{gap:.1rem .9rem;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
 html.v1 .bk-perfil .bk-firma :is(.catalogue-author-life,.catalogue-author-count){margin:0;color:var(--bk-gris);font:400 .92rem/1.5 var(--font-ui);}
 html.v1 .bk-perfil .bk-firma .catalogue-author-count a{color:var(--catalogue-blue);font-weight:700;}
