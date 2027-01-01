@@ -4,27 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Dormir en su propia cama es el asunto central para niños que escuchan cuentos antes de acostarse. Sra. Catalina Carrasco Álvarez-Ossorio pone a una princesa traviesa junto al hada de los sueños en una historia breve de fantasía.",
+      "texto": "De 4 a 8 años, pensado para familias que buscan un incentivo lúdico cuando el niño se resiste a dormir solo. Catalina Carrasco Álvarez-Ossorio plantea el cambio mediante la visita matinal del Hada de los Sueños.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
         "autores",
-        "categorias"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Encaja por su brevedad de 44 páginas y su encuadernación en tapa dura o blanda para la lectura compartida antes de acostarse. El planteamiento de recompensas diarias resulta directo para esa franja.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Rosa, la dragona Ramona y el gato Rosalino: Un cuento para dormir de Rosa y Rosalino: 11 comparte el cuento para dormir, con Rosa y Rosalino como protagonistas nombrados. Aquí el conflicto gira en torno a la princesa traviesa y el hada de los sueños, mientras aquel título se apoya en una dragona y un gato.",
+      "texto": "Con Rosa, el troll Pol y el gato Rosalino comparte el uso del cuento como antesala del descanso, pero añade un sistema de sorpresas por noche. Frente a Pinocho, prescinde del largo viaje moral para centrarse en la cama.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399320022"
+        "isbn-9791399320015"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5f58c0da71dec5a0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "5c62f1d4091021c9",
+  "origen": "gemini-web"
 }

@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los casos de Inés Robles en El último pase (Los casos de Inés Robles) orientan la lectura hacia una trama de misterio de 273 páginas firmada por Carlos Polo Araujo. Publicado el 2026-10-26 en castellano, responde a quienes buscan un caso cerrado dentro del catálogo sin edad mínima fijada por la editorial.",
+      "texto": "Es el primer caso de Inés Robles, para sus lectoras de misterio con detective aficionada. Inés trabajó casi cuarenta años como script y detecta sus errores de continuidad en sus rodajes cinematográficos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "categorias"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Dos opciones figuran para El último pase (Los casos de Inés Robles): Tapa blanda y Kindle. La edición impresa de Carlos Polo Araujo reúne 273 páginas en castellano con fecha del 2026-10-26, mientras que Kindle ofrece la misma obra en formato digital.",
+      "modulo": "encaje_documentado",
+      "texto": "Su Cine Imperial desaparece y, en su última proyección, su empresario aparece muerto en la butaca 17. Durante sus doce segundos de oscuridad algo cambió, y sus secretos llevan décadas entre sus paredes.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El juego de la muerte reúne sus motivos para matar en su caserón inglés de Nochevieja. El último pase encierra su crimen en su cine viejo y en su detalle de continuidad que solo Inés ve.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791387592615"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e62c693a07643c7d",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "5a6eb9bc66044401",
+  "origen": "meta-web"
 }

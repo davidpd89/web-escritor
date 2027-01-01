@@ -4,28 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jóvenes que leen viñetas de humor tienen a RAM y ROM, dos robotitos sin edad ni sexo. Salmarina les da emociones humanas en 220 páginas para que el lector se vea reflejado.",
+      "texto": "A partir de los 12 años, interesa a lectores de cómic que disfrutan del humor basado en situaciones cotidianas y personajes con comportamientos reconocibles. RAM y ROM son dos pequeños robots sin edad ni género definido que experimentan emociones humanas, lo que permite encontrar paralelismos entre sus vivencias y las propias experiencias del lector.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a partir de los 12 años. Sus 220 páginas ofrecen una lectura juvenil en formato de cómic, con humor y situaciones relacionadas con las emociones humanas. La descripción disponible no señala contenidos violentos, sexuales o especialmente delicados, por lo que su propuesta se centra en el reconocimiento de experiencias y sentimientos cotidianos.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El cómic utiliza a dos robots con emociones humanas para construir situaciones humorísticas en las que los lectores pueden reconocer comportamientos y sentimientos propios. Su planteamiento juega con el contraste entre la naturaleza artificial de los protagonistas y unas reacciones emocionales cercanas a las experiencias humanas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "COLS - La cara B comparte formato gráfico breve, de Clara Cábez y Olivia Cábez. Viñetas 10 pone en cambio a dos robots con emociones humanas en situaciones cotidianas contadas con humor.",
+      "texto": "Esa canción de mierda que crees que habla de ti comparte una aproximación humorística y una mirada afilada sobre comportamientos reconocibles, aunque su planteamiento se dirige a un público con intereses musicales y un humor más provocador. Viñetas 10: Robots RAM & ROM apuesta por personajes artificiales con emociones humanas y situaciones cotidianas, con una orientación juvenil más accesible.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399121605"
+        "isbn-9791399121674"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2940557521f57c56",
-  "origen": "meta-web"
+  "fuente_hash": "45dbb150bfd71e08",
+  "origen": "chatgpt-web"
 }

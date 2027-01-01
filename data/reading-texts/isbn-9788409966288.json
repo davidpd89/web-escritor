@@ -3,22 +3,29 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "El primer libro de HELION presenta siete mundos como murallas contra las máquinas Noone. Conviene a quien sigue space opera militar con casas rivales, persecución política y un trono vacío.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Sitúa la defensa de la Tierra en el último de siete mundos mientras los Noone presionan y las Casas se vigilan. Las pesquisas de Scott y la crianza en Duat tensan la memoria de la victoria.",
+      "texto": "La humanidad ganó la Ira contra la máquina gobernante, pero Helion desapareció y nadie ocupa su trono. La Hermandad Solar persigue a antiguos servidores mientras Scott, el Almirante, guarda una verdad incómoda.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte la escala bélica de 86 -eighty six- Vol. 1 frente a máquinas hostiles, pero amplía el tablero a intrigas cortesanas. Frente a La guerra de los mundos, no narra la invasión inicial sino la resaca imperial.",
+      "texto": "La guerra de los mundos narra una invasión que amenaza la civilización humana desde fuera. Séptimo Muro empieza después de vencer a las máquinas, con culpa, casas enfrentadas y Tierra como último muro.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9791387752613",
-        "isbn-9791399179637"
+        "isbn-9791387752613"
       ]
     }
   ],
@@ -26,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "311b9fc13b821536",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

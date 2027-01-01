@@ -4,43 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "618 páginas de misterio separan Matar a un jabalí de una novela breve de intriga. Juan Montojo Quadreny firma una obra extensa cuyo título anuncia una muerte, la del jabalí, como eje nominal.",
+      "texto": "Este thriller político de 618 páginas sirve a quienes disfrutan de las tramas largas sobre los servicios de inteligencia, la geopolítica y la desinformación. Juan Montojo Quadreny sigue a Julien Pastor tras la pista de Paula Panadero.",
       "evidencias": [
+        "autores",
         "numero_paginas",
-        "categorias",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "618 páginas hacen que la diferencia práctica en Matar a un jabalí sea entre tapa blanda y Kindle. Juan Montojo Quadreny figura también como editorial del impreso en castellano, y no hay tapa dura para esta novela de misterio.",
+      "modulo": "encaje_documentado",
+      "texto": "Enlaza una red clandestina ligada a la Transición española con terrorismo, inteligencia artificial y control de relatos. El conflicto radica en saber quién autoriza la versión oficial de los hechos.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "idioma",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Matar a un rico (Colomba y Dante 4) comparte con Matar a un jabalí el arranque verbal del título y el terreno del misterio. Sandrone Dazieri identifica además a Colomba y Dante y un número de serie, mientras Juan Montojo Quadreny no nombra serie en su título.",
+      "texto": "Comparte el tablero de intriga institucional y las cloacas del poder con Demonios bajo la cama, pero extiende su arco hacia la geopolítica y la vigilancia tecnológica. Frente a Mercancía Premium, cambia el drama de trata por un pulso de espionaje.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410496521"
+        "isbn-9788410645615",
+        "isbn-9788409926008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e554a6f31ab2cb11",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "4298c9e78019bb67",
+  "origen": "gemini-web"
 }

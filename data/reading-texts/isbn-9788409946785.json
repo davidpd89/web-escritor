@@ -1,45 +1,38 @@
 {
   "id": "isbn-9788409946785",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ciencia ficción en 142 páginas caracteriza a Kronos, de Rafael Godecasa, una opción directa para lectores que quieren especulación sin largos desarrollos. Su extensión corta favorece una lectura seguida centrada en el concepto del título.",
+      "texto": "Novela episódica de 142 páginas para lectores de ciencia ficción especulativa que disfrutan de estampas distópicas conectadas. Rafael Godecasa recorre seis hitos entre 2055 y 2105.",
       "evidencias": [
-        "titulo",
         "autores",
         "numero_paginas",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Kindle acompaña a la tapa blanda en Kronos, con 142 páginas en la edición en castellano de Rafael Godecasa. Quien decida entre ambas opciones de 2026-11-11 elige entre el soporte electrónico y el ejemplar impreso.",
+      "modulo": "encaje_documentado",
+      "texto": "Encadena escenarios de voto ocular, redes inmersivas, diseño embrionario y justicia algorítmica. El conflicto examina qué se pierde de lo humano cuando la técnica garantiza el orden.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "2.350, ¡El año del contacto!, de Carlos García Barbé, aparece como referencia afín a Kronos dentro del catálogo de ciencia ficción. La obra de Rafael Godecasa mantiene un formato de 142 páginas frente al planteamiento temporal explícito de Carlos García Barbé.",
+      "texto": "Comparte el recelo hacia las sociedades controladas con La última disidente, pero despliega un arco de medio siglo en lugar de un único enclave. Frente a Inanna, cambia el mito arcaico por dilemas de ingeniería.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789560809582"
+        "isbn-9791387911553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4a0897495b70eab",
+  "encargo": 2,
+  "fuente_hash": "326e86783afb7027",
   "origen": "gemini-web"
 }

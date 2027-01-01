@@ -1,34 +1,37 @@
 {
   "id": "isbn-9788409942541",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esther Ramirez Matos aborda el proceso de duelo en La piel del duelo, un volumen breve de 120 páginas pensado para quienes buscan acercarse a este tema desde la psicología. La extensión contenida facilita una lectura seguida sin desarrollo enciclopédico.",
+      "texto": "La muerte de su padre marca a sus lectoras y a sus lectores en duelo. Esther Ramirez Matos escribió al ritmo del sufrimiento y de la reconstrucción, etapa a etapa, sin prisas por salir del dolor.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Su enfoque permite habitar la ambivalencia y validar cada cicatriz del camino. La escritura sincrónica acompaña el duelo mientras ocurre, antes de retomar la vida con fuerza tras la pérdida paterna.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda es la única edición disponible de La piel del duelo, con 120 páginas bajo el sello de Esther Ramirez Matos. Publicada en castellano el 2026-11-06, no incluye variantes en tapa dura ni soporte digital en este catálogo.",
+      "modulo": "lecturas_afines",
+      "texto": "Resignificar para vivir lee el dolor como mensaje del inconsciente y como puerta al propósito. La piel del duelo se ciñe a la muerte del padre de la autora y a sus etapas vividas en tiempo real.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9789403967202"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5949cb4399124147",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "38aa8c818bc7ecf7",
+  "origen": "meta-web"
 }

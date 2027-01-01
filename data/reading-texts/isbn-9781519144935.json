@@ -4,40 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan aventuras y un asalto a un castillo como eje del título. Sus 452 páginas lo alejan de quien quiera una historia corta para leer en pocas sesiones.",
+      "texto": "A los lectores juveniles de aventura histórica les espera un grupo de niños y jóvenes en una ciudad asediada por tropas nazis. Arturo del Burgo sitúa al Club de los Supervivientes hace setenta y cinco años, en una historia de amistad y heroísmo. Sus 452 páginas piden un lector dispuesto a una novela larga.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo consta en tapa blanda, una opción ligera para las 452 páginas de esta aventura juvenil de Arturo del Burgo. Se puede meter en la mochila y leer fuera de casa sin cargar una edición rígida. A cambio, la cubierta flexible protege menos si se va a compartir o a releer muchas veces.",
-      "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias",
         "autores"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Comparte autor, Arturo del Burgo, con Malditos y con No mientas (KING). Frente a esos dos títulos, este se orienta al público juvenil y a la aventura del castillo anunciada en su título.",
+      "modulo": "encaje_documentado",
+      "texto": "El Club de los Supervivientes guardó su existencia en secreto durante décadas, y el relato saca a la luz la vida de aquellos chicos y chicas. Frente a la cara más amarga de la guerra, su unión se convierte en lucha por una paz arrebatada. La épica es juvenil y colectiva: sobrevivir juntos pesa más que un héroe solitario.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Un lugar al que volver sitúa su historia en Italia, en 1943, durante la misma guerra. El Club de los Supervivientes pone el foco en los jóvenes que resisten dentro de la ciudad asediada.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788467081428",
-        "isbn-9791387788490"
+        "isbn-9788411317191"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0278ad91537c3b01",
+  "encargo": 2,
+  "fuente_hash": "3f822f69683d3a79",
   "origen": "meta-web"
 }

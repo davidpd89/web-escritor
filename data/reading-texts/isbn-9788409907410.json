@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788409907410",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para estudiantes de tercero o cuarto del Grado en Matemáticas que buscan demostraciones rigurosas. Celso Martínez Carracedo lo plantea casi autocontenido en ese nivel, con esquemas y figuras.",
+      "texto": "Los grandes teoremas matemáticos se explican aquí para estudiantes de tercero o cuarto del Grado en Matemáticas. El nivel exige conocimientos universitarios previos, aunque las demostraciones se desarrollan con detalle. El contenido abarca álgebra, geometría, topología y ecuaciones diferenciales, con esquemas que facilitan el estudio.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "La cuadratura del círculo y el teorema de Jordan-Brouwer figuran entre los resultados examinados. Las demostraciones incorporan figuras y explicaciones rigurosas, mientras un diagrama inicial relaciona los capítulos. Esta estructura permite seleccionar temas y organizar sesiones de estudio, unidades didácticas o seminarios universitarios.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Teoría de la probabilidad introduce azar e incertidumbre como primer mapa matemático. Algunos TEOREMAS Grandes pide nivel de tercero o cuarto de Grado y demuestra con detalle cuadratura del círculo y separación de Jordan-Brouwer entre álgebra, geometría y topologías.",
+      "texto": "Geometría simpléctica y de contacto comparte el nivel universitario y el interés por las conexiones entre distintas ramas matemáticas. Algunos TEOREMAS Grandes ofrece un recorrido más amplio, desde el álgebra hasta la topología y las ecuaciones diferenciales. Sus demostraciones detalladas y el mapa de capítulos facilitan organizar un estudio selectivo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9783696729998"
+        "isbn-9783032294876"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8607bb07a8e16e07",
-  "origen": "meta-web"
+  "fuente_hash": "dc830791fe3d3a4c",
+  "origen": "copilot-web"
 }

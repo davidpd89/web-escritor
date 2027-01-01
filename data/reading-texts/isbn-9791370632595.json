@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jesús Gordo Batuecas firma una novela contemporánea de 192 páginas publicada por Letrame. Su extensión contenida la sitúa entre las lecturas literarias breves, sin saga ni continuación anunciada.",
+      "texto": "Conviene esperar antes de decidirse por este título. La obra de Jesús Gordo Batuecas figura en tapa blanda con 192 páginas, pero su texto promocional aún no ofrece un argumento verificable.",
       "evidencias": [
+        "sinopsis_editorial",
         "autores",
-        "genero_amazon",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Entre el olor de las páginas se presenta como narrativa contemporánea en la clasificación de Letrame Grupo Editorial. El 26 de noviembre de 2026 es su fecha de publicación editorial, con una extensión de 192 páginas.",
+      "texto": "La premisa concreta permanece sin aclarar en esta fase. Publicada por Letrame en noviembre de 2026 como novela contemporánea, solo deja constancia de un trámite editorial pendiente antes de su cierre.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
+        "editorial",
         "fecha_publicacion",
-        "numero_paginas",
         "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Bajo el agua, de Tara Menon, aparece junto a este título en el catálogo y comparte el terreno de la narrativa actual. Frente a esa vecindad, Entre el olor de las páginas queda identificado por la autoría de Jesús Gordo Batuecas y sus 192 páginas.",
+      "texto": "Comparte espacio de catálogo con Campeón gabacho / Gringo Champion y Deuda / Debt. Sin un argumento publicado para Entre el olor de las páginas, no es posible contrastar si su conflicto o su tono se acercan a esas novelas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387596590"
+        "isbn-9786073884518",
+        "isbn-9786073879811"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
+  "encargo": 2,
   "fuente_hash": "d2bcfc249e3a5e9f",
-  "origen": "meta-web"
+  "origen": "gemini-web"
 }

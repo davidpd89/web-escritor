@@ -4,27 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 4 a 8 años es la franja que indica Dani Paticas Chuecas: Un cuento infantil sobre la discapacidad, el esfuerzo y la aceptación. Para niños de 4 a 8 años., de Fran Aguilar. El cuento trata discapacidad, esfuerzo y aceptación en 28 páginas.",
+      "texto": "De 4 a 8 años, los niños conocen a Dani, el último de sus seis hermanos. Sus patitas torcidas lo dejan atrás en las cuestas, pero su familia lo espera sin prisa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 28 páginas en acuarela de Yaz CaFé se leen en voz alta en unos cinco o seis minutos. Al llegar al lago, las patitas de Dani resultan más fuertes que las de sus hermanos.",
+      "evidencias": [
+        "numero_paginas",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mara y el miedo: Un cuento para aprender a acompañar el miedo (Los niños del parque), de Armando Bastida, se centra en acompañar el miedo. Dani Paticas Chuecas aborda en cambio discapacidad, esfuerzo y aceptación, con edad indicada de 4 a 8 años.",
+      "texto": "El libro La idea más maravillosa trata la creatividad y los pasos de su proceso para los niños. Dani Paticas Chuecas habla de una diferencia visible que no se corrige y de encontrar la propia fuerza.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798255307197"
+        "isbn-9788448848804"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "afe58fc6191272cc",
+  "encargo": 2,
+  "fuente_hash": "d7d42189eaedc112",
   "origen": "meta-web"
 }

@@ -4,33 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para los chavales de 7 a 9 años que ya conocen la pareja de Astérix y Obélix, esta entrega gira en torno a recuperar el dinero sustraído de un caldero. René Goscinny y A. Uderzo sostienen la trama en el ingenio frente a la fuerza bruta.",
+      "texto": "Niños de 7 a 9 años que ya leen tebeos por su cuenta tienen aquí a Astérix y Obélix en un álbum breve. El problema es devolver el dinero robado de un caldero, y la gracia está en el ingenio de los dos galos para resolverlo.",
       "evidencias": [
         "edad_recomendada",
-        "saga_amazon",
-        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus 56 páginas en tapa dura, tapa blanda o Kindle encajan con el tramo de 6 a 8 años que marca el catálogo, algo por debajo de la recomendación de 7 a 9 años. Editorial Bruño mantiene un álbum ágil para lecturas cortas.",
+      "texto": "De 7 a 9 años encaja por las 56 páginas de La Gran Colección y por un conflicto único, el caldero vacío. Está en tapa dura, tapa blanda y Kindle, así que el formato se puede elegir sin cambiar de historia.",
       "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "formatos_disponibles",
-        "genero_amazon",
-        "edad_recomendada",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El regalo del César comparte el mismo formato de colección y humor galo, pero cambia el robo del caldero por una provocación política en la aldea. Astérix en Bretaña traslada la acción fuera de su entorno habitual.",
+      "texto": "Astérix en Helvecia y Astérix en Bretaña comparten galos y colección, pero cambian el escenario del viaje. En Astérix y el caldero el motor es más concreto y doméstico: recuperar un dinero robado y devolverlo, con Obélix como compañero inseparable.",
       "evidencias": [
-        "afines_catalogo",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788469602553"
@@ -40,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1a08674c382e2be0",
-  "origen": "gemini-web"
+  "fuente_hash": "c37572454cc75f9f",
+  "origen": "meta-web"
 }

@@ -1,44 +1,39 @@
 {
   "id": "isbn-9788409929627",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Maria Martinez Azorin firma Mapa de daños como libro de poesía breve. Sus 76 páginas lo sitúan entre los poemarios cortos de La Nube de Piedra, frente a volúmenes extensos.",
+      "texto": "Quienes leen poesía contemporánea centrada en el cuerpo, la filiación y el desarraigo hallan aquí 76 páginas de tono severo. Cartografía lo heredado y lo que exige desprenderse para reclamar voz propia. Pide atención a la imagen sostenida.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas",
-        "editorial"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Con 76 páginas, Mapa de daños se publica en tapa blanda por La Nube de Piedra. No consta otra encuadernación ni edición digital entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El cuerpo funciona como territorio donde chocan el tiempo, el mandato recibido y el intento de volver al árbol. El conflicto nace de habitarse cuando el mapa aprendido ya no orienta. Avanza como secuencia de poemas de corte introspectivo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A solas, de María Jesús Martínez Ramos, comparte con Mapa de daños la autoría única y el formato de poemario. Blanco y Grana, de María Nieves Martínez Gutiérrez, también es un título individual, mientras que Mapa de daños se presenta con 76 páginas.",
+      "texto": "Dialoga con El libro de familia por indagar en el legado, la pérdida y los lazos que preceden al yo. Se aparta de Aprendiendo a respirar al preferir una cartografía más áspera y desprendida frente al refugio lírico de pausa.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410907539",
-        "isbn-9791399145816"
+        "isbn-9788409953974",
+        "isbn-9791399228496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "9fadd7ddd22a12b8",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "1f24e30b415814a5",
+  "origen": "gemini-web"
 }

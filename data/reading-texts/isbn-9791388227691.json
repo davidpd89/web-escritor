@@ -4,43 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lágrimas al trasluz, de Rosa M Ríos López, aparece incluido por Libros Indie en novela juvenil y poesía. Esa doble clasificación y sus 52 páginas ayudan a situarlo: un volumen breve donde el título pone las lágrimas en primer plano.",
+      "texto": "A partir de 16 años, estos poemas interesarán a lectores que buscan una expresión íntima del duelo y la ausencia. Rosa M Ríos López dedica el libro a una persona fallecida cuya memoria permanece viva. Las aves adquieren un significado espiritual como posibles símbolos de consuelo y continuidad del vínculo afectivo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Indie reúne Lágrimas al trasluz en 52 páginas encuadernadas en tapa blanda. No consta otro formato disponible para el libro de Rosa M Ríos López, publicado en castellano con fecha editorial del 2026-11-01.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, Lágrimas al trasluz propone una lectura breve de 52 páginas sobre la muerte de alguien querido. Los poemas recorren emociones dolorosas relacionadas con el duelo y la necesidad de encontrar consuelo. La interpretación espiritual de las aves como mensajeras entre mundos puede resultar especialmente significativa para lectores en proceso de pérdida.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "numero_paginas",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La ausencia de una persona amada organiza un poemario que relaciona memoria, dolor y símbolos de la naturaleza. Las aves aparecen vinculadas a tradiciones celtas y cristianas que las consideran intermediarias espirituales. La obra también incorpora la idea psicológica de las apariciones de confort para explicar el alivio asociado a ciertos encuentros.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A los astros y a la luna. Poesía reunida (1965-2026) se presenta como poesía reunida y mira a los astros y a la luna. Lágrimas al trasluz, en cambio, concentra su título en las lágrimas de Rosa M Ríos López.",
+      "texto": "Amar en todas mis lenguas también convierte la memoria de personas importantes en materia poética. Lágrimas al trasluz se concentra en el duelo por alguien fallecido y utiliza el simbolismo de las aves para expresar consuelo. La calma del volcán comparte la exploración de la ausencia, aunque incorpora el deseo y las relaciones que no llegaron a realizarse.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498277463"
+        "isbn-9791388519062",
+        "isbn-9786287832510"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bbb25c6f20be0f0e",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "20a2f6de6ce43822",
+  "origen": "copilot-web"
 }

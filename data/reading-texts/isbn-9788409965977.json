@@ -3,23 +3,29 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "Lectores juveniles de thriller psicológico encuentran en Celia una duda constante sobre su propia historia. Los recuerdos que no encajan y los silencios cercanos alimentan la desconfianza hacia quienes la rodean.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Sigue a Celia cuando lagunas de memoria y silencios de su entorno vuelven incierta su propia biografía. El conflicto gira en torno a qué conviene callar cuando falla la certeza afectiva.",
+      "texto": "La memoria de Celia se vuelve el terreno del conflicto, entre lo creído, lo recordado y lo sucedido. Cada vínculo difícil de descifrar pone a prueba su confianza y las apariencias de su entorno.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se acerca a Donde el recuerdo aprende a mentir en la sospecha sobre la propia mente, pero evita el enigma patrimonial de El misterio Velázquez. Frente a Cuenta atrás para salvarte, reduce el componente romántico en favor del recelo.",
+      "texto": "Cuenta atrás para salvarte también parte de secretos guardados en un pueblo, con misterio romántico. Porqué Tú concentra la sospecha en la memoria de Celia y en verdades ocultas dentro de sus relaciones cercanas.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788427255876",
-        "isbn-9788409940370",
-        "isbn-9788414364246"
+        "isbn-9788427255876"
       ]
     }
   ],
@@ -27,5 +33,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6b1e3993ec5fbd64",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

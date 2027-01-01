@@ -1,47 +1,38 @@
 {
   "id": "isbn-9791388532344",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juan Pérez García firma Canto a mi tierra, un poemario de Editorial Autografía. Sus 130 páginas reúnen poesía en castellano en torno al canto y la tierra. Es una extensión amplia para leerlo por partes.",
+      "texto": "Las coplas y canciones de Canarias interesarán a lectores y aficionados al folclore musical de las islas. Juan Pérez García reúne composiciones que pueden adaptarse a isas, malagueñas, polkas y folías. La relación entre poesía y música tradicional constituye el principal interés de esta recopilación.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Editorial Autografía presenta Canto a mi tierra en encuadernación blanda con 130 páginas. No consta Kindle ni encuadernación dura. La edición en castellano de Juan Pérez García lleva fecha 2026-11-11.",
+      "modulo": "encaje_documentado",
+      "texto": "El repertorio de Canto a mi tierra reúne textos concebidos para distintas formas del folclore canario. Las coplas y canciones pueden utilizarse con ritmos como las isas, las folías o las malagueñas. La propuesta vincula la expresión poética con la interpretación musical y ofrece material relacionado con la tradición cultural de Canarias.",
       "evidencias": [
-        "editorial",
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma",
-        "autores",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Afectos en tierra herida, de José Escolano Gil, comparte la tierra como imagen central del título. Canto a mi tierra, de Juan Pérez García, la convierte en canto y suma 130 páginas de poesía. En Afectos en tierra herida el acento recae en los afectos y la herida.",
+      "texto": "Mudanza de Maleta también reúne poemas y canciones, aunque sus composiciones están fechadas en 2010. Canto a mi tierra se distingue por su vinculación con el folclore de Canarias y por la posibilidad de adaptar sus textos a diferentes palos musicales. Las isas, las polkas y las folías aportan una finalidad interpretativa concreta.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387806521"
+        "isbn-9781470921460"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4b4266891cab7533",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "a415dfbbe60e0588",
+  "origen": "copilot-web"
 }

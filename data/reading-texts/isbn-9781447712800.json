@@ -1,44 +1,38 @@
 {
   "id": "isbn-9781447712800",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca un ensayo breve sobre el cuerpo y la acción desde la filosofía. Filosofía de las manos, de Manuel Fernández Lorenzo, está en ensayo y con 143 páginas, y no encaja con quien espera autoayuda general o historia política.",
+      "texto": "Lectores de antropología y filosofía de la técnica hallan aquí un estudio breve sobre la mediación manual. Examina las manos como órgano fronterizo que transforma el mundo y al propio sujeto. Sus 143 páginas sostienen una tesis unitaria.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La conducta racional humana queda vinculada al uso de dispositivos y herramientas en esta propuesta. Discute la idea tradicional de las manos como meros instrumentos pasivos de la conciencia. El enfoque privilegia la retroalimentación entre cuerpo y entorno.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en Tapa blanda de Lulu.com con 143 páginas se lee en pocas sesiones y cabe en cualquier bolsa. Al constar únicamente Tapa blanda, no hay versión en tapa dura, Kindle o audiolibro para este título.",
-      "evidencias": [
-        "formato_edicion",
-        "numero_paginas",
-        "formatos_disponibles",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Del Yo al Cuerpo, de Manuel Fernández Lorenzo, comparte autor Manuel Fernández Lorenzo y continúa la reflexión sobre cuerpo y yo, con distinto recorte temático. Con Fronteras en el origen: Filosofía operatiológica de la racionalidad política, de Manuel Fernández Lorenzo, también del mismo autor, cambia el foco: de las manos a la racionalidad política.",
+      "texto": "Se enlaza con Fronteras en el origen por pensar la frontera como lugar de transformación activa, allí política y aquí corporal. Cambia de escala respecto a El animal que se pregunta, que aborda el origen cósmico de la curiosidad.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781446786468",
-        "isbn-9781445727875"
+        "isbn-9781445727875",
+        "isbn-9781064482339"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ad13cef0126c8855",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d6a58e37edbb6abc",
+  "origen": "gemini-web"
 }

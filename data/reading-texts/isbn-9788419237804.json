@@ -1,42 +1,52 @@
 {
   "id": "isbn-9788419237804",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta edición breve de 92 páginas es apropiada para los lectores que consultan a Sun Tzu en busca de sus máximas sobre cálculo, mando y conflicto. Incorpora su aparato introductorio para situar el tratado.",
+      "texto": "La estrategia de Sun Tzu interesará a adultos que estudian liderazgo, pensamiento táctico y toma de decisiones. El tratado utiliza principios de planificación y enfrentamiento para examinar cómo superar obstáculos. Esta versión incorpora materiales que facilitan relacionar sus enseñanzas con situaciones profesionales y personales.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Editorial Letra Minúscula publica este volumen con traducción actual, prólogo de orientación y notas explicativas. Facilita la lectura seguida del texto frente a compendios sin aparato crítico.",
+      "texto": "El arte de la guerra se presenta con una traducción nueva y actualizada, notas explicativas y un prólogo introductorio. Estos complementos permiten contextualizar los principios estratégicos de Sun Tzu y aclarar pasajes del tratado. La edición está concebida para facilitar su aplicación a decisiones y desafíos contemporáneos.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La planificación estratégica y el liderazgo constituyen el núcleo de las enseñanzas de Sun Tzu. El libro examina tácticas que pueden interpretarse fuera del ámbito militar, especialmente en negocios y decisiones personales. Su enfoque relaciona la anticipación de dificultades con la capacidad de actuar de forma deliberada.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Estrategia, acota la lectura a un único tratado clásico sin el contraste inmediato con Nicolás Maquiavelo. Con El arte de la guerra comparte el corpus táctico, distinguiéndose por su prólogo y notas.",
+      "texto": "El arte de la guerra, de la Serie Asia, también presenta el tratado estratégico atribuido a Sun Tzu y su tradición militar. Esta edición añade prólogo, notas y una traducción actualizada para facilitar la lectura. El arte de la guerra, en su versión sobre estrategia y liderazgo, comparte la aplicación del pensamiento táctico a situaciones actuales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791388115042",
-        "isbn-9788410121614",
-        "isbn-9788419467911"
+        "isbn-9788490742082",
+        "isbn-9788419467911",
+        "isbn-9788413628882",
+        "isbn-9788418933783"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0b72a69c01e43ba3",
-  "origen": "gemini-web"
+  "fuente_hash": "c4611843a00c0458",
+  "origen": "copilot-web"
 }

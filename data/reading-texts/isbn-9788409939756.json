@@ -1,45 +1,36 @@
 {
   "id": "isbn-9788409939756",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El plagio que anuncia el título marca el conflicto de Plagio, de Julia Muñoz Ramírez, publicado por Julia Muñoz Ramírez. Son 439 páginas en castellano, una novela larga sostenida por ese asunto de copia y autoría. Quien busque una historia breve o un relato suelto tiene aquí lo contrario: un solo volumen extenso.",
+      "texto": "Los asesinatos que imitan una novela interesarán a lectores de thriller policial con juegos entre ficción y realidad. Cloe Valdés descubre que sus escenas criminales están reproduciéndose fuera del libro. La inspectora Adriana Ríos debe colaborar con ella para identificar al responsable antes de que complete la secuencia.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "439 páginas tiene Plagio en tapa blanda, y también consta en Kindle, ambos en castellano. La elección es entre ese volumen impreso de Julia Muñoz Ramírez, con fecha editorial 2026-11-01, y la edición Kindle. No consta tapa dura ni audiolibro.",
+      "modulo": "encaje_documentado",
+      "texto": "La publicación de la novela de Cloe Valdés proporciona al asesino un patrón que reproduce en víctimas reales. Adriana Ríos investiga la conexión entre los crímenes y los capítulos del libro mientras la escritora participa en la búsqueda. El suspense depende de anticipar qué ocurrirá después y de descubrir quién conoce la historia con tanto detalle.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuenta atrás para salvarte: Un misterio romántico con páginas selladas (Ficción crossover) anuncia misterio romántico y páginas selladas. Plagio comparte el cruce de romance y misterio, sin ese recurso de páginas selladas en su título.",
+      "texto": "Cada tarde a las ocho también sitúa su historia en un contexto contemporáneo reconocible, aunque parte del confinamiento en Valladolid durante 2020. Plagio desarrolla un misterio distinto: los asesinatos reproducen escenas escritas por Cloe Valdés. La investigación conjunta con Adriana Ríos convierte la propia novela en una fuente de pistas.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427255876"
+        "isbn-9788412957297"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f9c0728905ebb4b1",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "09e0c3c080f944e2",
+  "origen": "copilot-web"
 }

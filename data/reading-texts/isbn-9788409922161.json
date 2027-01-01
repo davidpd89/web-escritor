@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Windows centra este manual de D. Jesús D. Angosto Iglesias sobre investigación forense digital. El subtítulo ordena el recorrido en fundamentos, metodología y práctica profesional, pensado para trabajo técnico especializado.",
+      "texto": "Orientado a analistas SOC, peritos, administradores y estudiantes que quieren consolidar su criterio técnico en entornos Windows. D. Jesús D. Angosto Iglesias recorre el ciclo DFIR con el apoyo de D. Kevin Gonzalvo Vicente y D. Omar Benbouazza Villa. Exige hábito de consulta técnica más que una lectura rápida.",
       "evidencias": [
-        "titulo",
-        "autores"
+        "sinopsis_editorial",
+        "autores",
+        "otros_papeles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "518 páginas forman el volumen en tapa blanda publicado por Jesús D. Angosto. Es el único formato disponible para Investigación Forense Digital en Entornos Windows: Fundamentos, metodología y práctica profesional.",
+      "modulo": "esta_edicion",
+      "texto": "Esta entrega en tapa blanda, con quinientas dieciocho páginas, incorpora un prólogo de Antonio Sanz y el caso práctico integrador Operación NEXUS. Reúne la firma de D. Jesús D. Angosto Iglesias junto a dos colaboradores en la documentación. Prioriza el respaldo metodológico sobre los atajos de herramienta.",
       "evidencias": [
+        "edicion",
         "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "titulo"
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "contenido_y_uso",
+      "texto": "El volumen detalla los sistemas NTFS y MFT, el Registro, los eventos EVTX, el análisis de memoria con Volatility, la correlación temporal y el informe pericial. Sirve para distinguir un indicio aislado de una evidencia defendible en sus auditorías o incidentes. Funciona como un manual de referencia en su mesa de trabajo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Fundamentos de investigación en ingeniería civil también parte de fundamentos de investigación, pero aplicados a la ingeniería civil y no a entornos Windows. Manual de tesis: Metodología especial de investigación aplicada a trabajos terminales en Arquitectura se orienta a trabajos terminales, frente a la práctica profesional forense de este título.",
+      "texto": "Frente a Inteligencia Artificial Explicable en el Análisis Testimonial Forense, baja del marco algorítmico judicial al rastreo de artefactos en discos y memoria. Con Bases de la ecografía comparte la vocación de explicar los fundamentos técnicos antes de operar, aunque aquí el terreno es el sistema operativo.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9789585035690",
-        "isbn-9786071728586"
+        "isbn-9791388084133"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f615f27620fb7ad4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "af45c0bf739b9026",
+  "origen": "gemini-web"
 }

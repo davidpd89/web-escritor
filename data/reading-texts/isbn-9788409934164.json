@@ -4,31 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Juvenil y fantasía definen Brujas de Aerthea: El secreto de Violet, escrito por Ángel Hache y publicado por Angel Piñar Trenado el 2026-10-26. Con 710 páginas en castellano, responde a quienes buscan un desarrollo extenso centrado en el secreto de Violet.",
+      "texto": "De 14 a 17 años, para sus lectoras juveniles de fantasía oscura con brujas. Es el primer libro de Brujas de Aerthea, con su protagonista sin recuerdos y con su ojo que brilla.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "categorias"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle componen la oferta de Brujas de Aerthea: El secreto de Violet. La edición impresa de Angel Piñar Trenado suma 710 páginas fechadas el 2026-10-26, mientras que Kindle aporta la versión electrónica.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Su franja de 14 a 17 años convive con sus 710 páginas y con su materia dura. Su chica es encerrada en su jaula, vendida como mercancía y buscada por sus inquisidores como demonio.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "fecha_publicacion"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nieth Noclira, su Bruja de la Torre, la compra y le enseña que su magia se paga. Sus nombres dan poder sobre quien los pronuncia, entre sus sigilos, sus pactos y sus nombres verdaderos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "El alma del brujo advierte de que su magia y su guerra nunca deberían mezclarse. Brujas de Aerthea pone a Violet en su reino medieval, con su mapa de Aerthea y su historia coral de traiciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9788417854522"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "d586c1658e27bfb6",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "2641597f5e8d0fb0",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El volumen 12 de Agus y los monstruos está recomendado de los 8 a los 12 años para seguidores de sus aventuras ilustradas. Una visita a casa del abuelo se transforma en una búsqueda relacionada con un tesoro familiar. La amenaza de derribo añade urgencia a la investigación.",
+      "texto": "De 8 a 12 años, los seguidores de Agus y los monstruos llegan a su volumen 12 de 28. Agus propone a Lidia pasar unos días en casa del abuelo, pero la encuentran patas arriba y a él triste porque quieren derribarla. La sospecha de un tesoro del bisabuelo convierte la visita en búsqueda.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
@@ -13,26 +13,23 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "La novela gráfica tiene 152 páginas en tapa blanda y está indicada para lectores de 8 a 12 años. Combina una investigación familiar con una amenaza sobre la vivienda del abuelo. También incorpora monstruos seleccionados mediante un concurso de dibujo.",
+      "texto": "Las 152 páginas ilustradas por Liliana Fortuny Arnella sostienen una novela gráfica infantil ágil. Incluye a los monstruos ganadores del concurso Dibuja tu monstruo.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Biblioteca Secreta también presenta una misión de Agus y Lidia para impedir una pérdida, pero se centra en salvar libros amenazados. El tesoro perdido desarrolla la búsqueda de un objeto familiar mientras peligra la casa del abuelo. ¡Feliz Navidad, queridos monstruos! plantea otro conflicto de la serie relacionado con los planes del Dr. Brot.",
+      "texto": "El Árbol de las Pesadillas es el volumen 11 de Agus y los Monstruos y precede directamente a esta entrega. El tesoro perdido, como volumen 12, traslada la aventura a la casa del abuelo, amenazada de derribo por la búsqueda del tesoro del bisabuelo. Mantiene a Agus y Lidia, pero el conflicto es familiar y de misterio doméstico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491012917",
-        "isbn-9788491015420"
+        "isbn-9788491013037"
       ]
     }
   ],
@@ -40,5 +37,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "6905829aa956be2f",
-  "origen": "copilot-web"
+  "origen": "meta-web"
 }

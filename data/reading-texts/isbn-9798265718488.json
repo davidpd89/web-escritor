@@ -4,31 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien busca misterio y ciencia ficción en una novela extensa, de 416 páginas. Anna C. Jaquet firma el libro; quien prefiera una lectura breve o realista encontrará una propuesta distinta.",
+      "texto": "Quien sigue los thrillers de vigilancia tecnológica encontrará en Nova Barcelona sus cámaras, sus robots humanoides y sus localizadores obligatorios. Roma Delmer vuelve a investigar como detective aficionada cuando la IA no resuelve el caso.",
       "evidencias": [
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Expediente 411: Extraños en la ciudad muerta solo está en tapa blanda, sin alternativa en Kindle entre los formatos disponibles, y suma 416 páginas de Anna C. Jaquet. Es un volumen grueso de misterio y ciencia ficción para leer por sesiones en casa, marcar capítulos y volver atrás si se interrumpe varios días. Para llevarlo fuera conviene mochila y ratos largos; quien lea sobre todo en el móvil tendrá que cargar con el ejemplar en papel.",
+      "modulo": "encaje_documentado",
+      "texto": "Valeria Álvarez desaparece tras borrarse las imágenes y apagarse su localizador. La IA que resuelve el 98 % de los crímenes en 24/48h no basta, y el caso obliga a Roma a revisar su pasado.",
       "evidencias": [
-        "titulo",
-        "formatos_disponibles",
-        "numero_paginas",
-        "autores",
-        "categorias"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Expediente 411 comparte título base y a Anna C. Jaquet, así que es la comparación más directa. Expediente 411: El juego de la revolución (Novela) también es de Anna C. Jaquet, pero cambia el subtítulo.",
+      "texto": "Expediente 411 comparte Nova Barcelona y a Roma Delmer, así que sirve para conocer ese mundo antes. Dan Diésel cambia la ciudad vigilada por Terra Prima, un universo paralelo con el agente Lizard.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9791387905446",
@@ -38,6 +31,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "53a7cf3b7d917003",
+  "encargo": 2,
+  "fuente_hash": "686eb448428195ea",
   "origen": "meta-web"
 }

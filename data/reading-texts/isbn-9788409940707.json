@@ -3,33 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Colores de mis memorias (Las estaciones de los McKee) figura en tapa dura, tapa blanda y Kindle. La edición de Hummingbird Stories identificada en la ficha tiene 159 páginas, está encuadernada en tapa blanda y se publica en castellano. La opción Kindle añade un formato digital a las dos presentaciones impresas.",
+      "modulo": "para_quien",
+      "texto": "Inicio de Las estaciones de los McKee, en 162 páginas, para lectores de comedia familiar navideña con roces entre hermanos. Joaquín Renero reúne a Jenny, Liam, Everest y Lynda en Austin.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
+        "saga_amazon",
+        "autores",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Convierte el cierre inminente del taller paterno en una contrarreloj de diez días fingiendo ser pintores antes de Nochebuena. El conflicto mezcla torpeza doméstica con secretos guardados bajo el mismo techo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de ayer: memorias de un europeo: 44 comparte con Colores de mis memorias (Las estaciones de los McKee) la referencia explícita a las memorias. La diferencia comprobable está en su presentación: Stefan Zweig identifica su obra como memorias de un europeo, mientras que el libro de Joaquín Renero se incluye en narrativa contemporánea y lleva Las estaciones de los McKee en el título. Esa distinción importa al buscar un relato autobiográfico o una obra narrativa.",
+      "texto": "Frente a Dímelo en secreto, cambia el romance juvenil de verano por la comedia coral de sobremesa navideña. Con Tiempos de Swing comparte la radiografía de vínculos, pero reduce el alcance a una crisis de hogar.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788495359490"
+        "isbn-9788413143514",
+        "isbn-9788418038914",
+        "isbn-9788498388220"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e2f8ecb0b9f2a0f6",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "99a5e0afb525ca57",
+  "origen": "gemini-web"
 }
