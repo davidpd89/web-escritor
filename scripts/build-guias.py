@@ -75,7 +75,11 @@ def principal(g: dict) -> str:
                   + ''.join(f'<li><a href="{u}">{t}</a></li>' for u, t in g['relacionados']) + '</ul></section>')
     indice = ''.join(f'<li><a href="#{a}">{c}</a></li>' for a, c, _t, _h in g['secciones'])
     indice += '<li><a href="#preguntas">Preguntas</a></li>'
-    imagen, alt = g['retrato']
+    figura = ''
+    if g['retrato']:
+        imagen, alt = g['retrato']
+        figura = (f'<figure class="solapa-retrato"><img src="/assets/guias/{imagen}.webp" width="800" height="800" '
+                  f'fetchpriority="high" alt="{escape(alt)}"></figure>')
     return f'''<main id="contenido" tabindex="-1" class="v1-main solapa">
 <nav class="breadcrumb" aria-label="Ruta"><a href="/">Inicio</a> / <span aria-current="page">{g['miga']}</span></nav>
 <div class="solapa-cabecera">
@@ -85,7 +89,7 @@ def principal(g: dict) -> str:
 <p class="solapa-frase">{g['frase']}</p>
 <p class="pk-acciones">{g['acciones']}</p>
 </div>
-<figure class="solapa-retrato"><img src="/assets/guias/{imagen}.webp" width="800" height="800" fetchpriority="high" alt="{escape(alt)}"></figure>
+{figura}
 </div>
 <div class="solapa-columnas">
 <article>
@@ -104,7 +108,7 @@ def datos(g: dict) -> str:
     bloques = [
         {'@context': 'https://schema.org', '@type': 'Article', 'headline': g['titulo'], 'description': g['descripcion'],
          'url': url, 'inLanguage': 'es', 'datePublished': PUBLICADO, 'dateModified': REVISADO,
-         'image': f'{SITIO}/assets/guias/{g["retrato"][0]}.webp',
+         **({'image': f'{SITIO}/assets/guias/{g["retrato"][0]}.webp'} if g['retrato'] else {}),
          'author': {'@type': 'Person', 'name': 'David Porto Díaz', 'url': f'{SITIO}/autor'}},
         {'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'Inicio', 'item': f'{SITIO}/'},

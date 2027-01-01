@@ -85,6 +85,7 @@ def guia(b) -> dict:
         'relacionados': [
             ('/recursos/regalos-para-lectores/', 'Regalos para lectores'),
             ('/recomendaciones/sagas/', 'Sagas en orden de lectura'),
+            ('/recursos/mudanza-erasmus-con-libros/', '¿Te mudas? Cómo enviar tus libros'),
             ('/recomendaciones/', 'Catálogo de libros recomendados'),
         ],
     }
