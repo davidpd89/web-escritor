@@ -3,6 +3,12 @@
   "provider": "goatcounter",
   "note": "Autoridad unica de nombres de evento (I.1, 2026-08-23). Todo nombre literal que _gcEvent()/data-gc/el bridge dp:analytics puedan emitir en las superficies auditadas debe estar aqui -- scripts/check-analytics-taxonomy.py falla si aparece uno que no lo esta. Convencion: {accion}-{contexto}, con contexto = identidad de libro/proveedor/fuente cuando aplica, en snake_case dentro del contexto de dp:analytics (ver 'article-{name}' mas abajo) y kebab-case en el resto (ya establecido por el runtime existente, no se reescribe todo el histórico sin motivo).",
   "events": [
+    { "name": "piktochart-cabecera", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (cabecera). No implica alta." },
+    { "name": "piktochart-cartel", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (cartel). No implica alta." },
+    { "name": "piktochart-infografia", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (infografia). No implica alta." },
+    { "name": "piktochart-precios", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (precios). No implica alta." },
+    { "name": "piktochart-lateral", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (lateral). No implica alta." },
+    { "name": "piktochart-final", "action": "affiliate_click", "context": "piktochart", "note": "Botón de afiliado de la guía de Piktochart (final). No implica alta." },
     { "name": "newsletter-home",       "action": "newsletter_submit", "context": "home",       "note": "El Worker acepto el alta. NO implica confirmacion DOI real -- Brevo no tiene automatizacion de doble opt-in verificada (ver PR #55)." },
     { "name": "newsletter-fragmento",  "action": "newsletter_submit", "context": "fragmento",  "note": "Igual que newsletter-home; fuente = formulario en /fragmento/." },
     { "name": "newsletter-manecillas", "action": "newsletter_submit", "context": "manecillas", "note": "Igual que newsletter-home; es el evento de conversion real de Manecillas mientras no exista retailer verificado (ver PR #61 H.2)." },
