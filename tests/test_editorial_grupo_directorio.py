@@ -63,6 +63,27 @@ class GrupoDelTexto(unittest.TestCase):
     def test_manda_el_dato_del_catalogo(self):
         self.assertEqual(self.grupo('DK', 'DK es un sello integrado en Penguin Random House.', 'Grupo Real'), 'Grupo Real')
 
+    def test_descarta_lo_que_no_es_un_grupo(self):
+        """01/01: la ficha de Síntesis decía «Pertenece a Datos de contacto GPSR»."""
+        for nombre, dato in (
+                ('Sintesis', 'Datos de contacto GPSR'), ('Ediciones Passer', 'Contacto'), ('Edice Ed.', 'Desconocido'),
+                ('Editorial Carbrame', 'Reglamento sobre seguridad general de los productos'), ('Codex', 'Iman Comunicacion Ag.hiperactiva'),
+                ('Editorial Camiño Do Faro', 'þÿEditorial Camiño do Faro'), ('Ediciones Jera', 'Ed. Jera'),
+                ('Museo del Prado', 'Museo Nacional del Prado'), ('Editorial Casals', 'Editorial Bambú')):
+            with self.subTest(nombre):
+                self.assertEqual(self.grupo(nombre, '', dato), nombre)
+
+    def test_si_el_dato_no_vale_lee_la_presentacion(self):
+        self.assertEqual(self.grupo('Bosch', 'Bosch es un sello jurídico integrado en Aranzadi LA LEY.', 'Contacto'), 'Aranzadi LA LEY')
+
+    def test_un_grupo_se_escribe_de_una_sola_forma(self):
+        for nombre, dato, grupo in (
+                ('Kepler', 'Urano World Spain', 'Urano World'), ('Integral', 'RBA Libros', 'Grupo RBA'),
+                ('HQÑ', 'Harlequin Ibérica', 'HarperCollins'), ('Anaya', 'Grupo Anaya', 'Grupo Anaya'),
+                ('Angels Fortune Editions', 'GPSR - Grupo Editorial Angels Fortune', 'Grupo Editorial Angels Fortune')):
+            with self.subTest(nombre):
+                self.assertEqual(self.grupo(nombre, '', dato), grupo)
+
 
 if __name__ == '__main__':
     unittest.main()
