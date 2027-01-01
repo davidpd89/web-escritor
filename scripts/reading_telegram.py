@@ -25,6 +25,7 @@ import reading_cover_store as cover_store
 from reading_taxonomy import REVIEWED_CATEGORY_EXCLUSIONS, load_verdicts
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import reading_catalogue_store as catalogue_store  # noqa: E402
+import reading_autopublicado  # noqa: E402
 from portada_provisional import en_la_web  # noqa: E402
 import canales_comunidad  # noqa: E402
 
@@ -219,7 +220,7 @@ def from_reading_catalogue(
                 "amazon_url": url,
                 "cover_url": cover_url(book, cover_root),
                 "generated_cover": bool(generated_cover(book)),
-                "publisher": str(book.get("editorial") or ""),
+                "publisher": reading_autopublicado.editorial_visible(book),
                 "price_cents": 0 if book.get("precio_caducado") else price_cents(book),
                 "pages": int(book["numero_paginas"]) if str(book.get("numero_paginas") or "").isdigit() else 0,
                 "synopsis": str(book.get("sinopsis_breve") or "")

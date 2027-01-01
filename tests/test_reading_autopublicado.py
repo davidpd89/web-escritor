@@ -70,6 +70,29 @@ class Detector(unittest.TestCase):
         self.assertIsNone(auto.motivo('no es un libro'))
         self.assertFalse(auto.marca(None))
 
+    def test_editoriales_reconocidas_aunque_el_isbn_sea_de_autor_editor(self):
+        self.assertIsNone(auto.motivo(libro(editorial='RBA Libros', isbn13='9788409805600')))
+        self.assertIsNone(auto.motivo(libro(editorial='Wizards of the Coast', autores=['Wizards of the Coast'])))
+
+    def test_rotulo_solo_con_marca_y_motivo(self):
+        suyo = libro(editorial='Editorial Letra Minúscula', autopublicado=True, editorial_catalogo_slug='letra-minuscula')
+        vieja = libro(editorial='RBA Libros', isbn13='9788409805600', autopublicado=True, editorial_slug='rba')
+        normal = libro(editorial_slug='anagrama')
+        self.assertEqual([auto.editorial_visible(b) for b in (suyo, vieja, normal)], ['Autopublicado', 'RBA Libros', 'Anagrama'])
+        self.assertEqual([builder.book_publisher_slug(b) for b in (suyo, vieja, normal)], ['', 'rba', 'anagrama'])
+        for _ in range(2):  # idempotente
+            auto.rotular([suyo, vieja, normal])
+            self.assertEqual([b['editorial'] for b in (suyo, vieja, normal)], ['Autopublicado', 'RBA Libros', 'Anagrama'])
+            self.assertNotIn('editorial_catalogo_slug', suyo)
+        self.assertEqual([builder.sello_real(b) for b in (suyo, vieja, {})], ['', 'RBA Libros', ''])
+
+    def test_los_textos_no_tratan_autopublicado_como_una_empresa(self):
+        book = {'editorial': auto.ROTULO, 'formato_edicion': 'tapa-blanda', 'fecha_publicacion': '2024-01-02'}
+        self.assertTrue(builder.edition_label(book).startswith('la autopublicada ('))
+        self.assertTrue(builder.edition_label({**book, 'editorial': ''}).startswith('la de otra editorial'))
+        self.assertIn('Edición autopublicada en castellano', builder.base_description(
+            'X, de Ana Pérez. Edición de Letra Minúscula en castellano, en tapa blanda.', 'X', auto.ROTULO))
+
     def test_marca_pone_y_quita_el_campo_y_es_idempotente(self):
         book = libro(editorial='Independently Published')
         self.assertTrue(auto.marca(book))

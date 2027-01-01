@@ -33,14 +33,10 @@ export function readCatalogue(root = process.cwd()) {
   return data;
 }
 
-// Autopublicados con página por decisión de David: la lista vive en scripts/portada_provisional.py y aquí solo se lee.
+// Autopublicados con página: la misma lista que lee scripts/portada_provisional.py.
 let conPagina;
 function autopublicadosConPagina() {
-  if (conPagina) return conPagina;
-  const src = fs.readFileSync(fileURLToPath(new URL('../../scripts/portada_provisional.py', import.meta.url)), 'utf8');
-  const lista = src.match(/^AUTOPUBLICADOS_CON_PAGINA = frozenset\(\{([\s\S]*?)^\}\)/m);
-  if (!lista) throw new Error('AUTOPUBLICADOS_CON_PAGINA no encontrado en scripts/portada_provisional.py');
-  conPagina = new Set([...lista[1].matchAll(/'(\d{13})'/g)].map(m => m[1]));
+  conPagina ||= new Set(JSON.parse(fs.readFileSync(fileURLToPath(new URL('../../scripts/autopublicados-con-pagina.json', import.meta.url)), 'utf8')));
   return conPagina;
 }
 
@@ -71,7 +67,7 @@ function isbnEntrevistados() {
 }
 export function enLaWeb(book) {
   // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
-  // Salvo los de alguien entrevistado (David, 30/12), por ISBN.
+  // Salvo los de alguien entrevistado (David, 30/12) y los que traen tráfico (01/01), por ISBN.
   return book.estado === 'publicado' && !esProvisional(book)
     && (book.autopublicado !== true || autopublicadosConPagina().has(book.isbn13) || isbnEntrevistados().has(book.isbn13))
     && !TITULO_PROVISIONAL.test(String(book.titulo || '').trim());

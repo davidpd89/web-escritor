@@ -73,7 +73,7 @@ def de_libro(isbn):
 
 @functools.lru_cache(maxsize=2)
 def isbn_entrevistados(root: Path = ROOT) -> frozenset[str]:
-    """Libros con entrevista publicada: los únicos autopublicados con página (portada_provisional.en_la_web).
+    """Libros con entrevista publicada: tienen página aunque sean autopublicados (portada_provisional.en_la_web).
 
     Lo consulta también la carga: un fichero mal escrito aquí se salta (lo rechaza load() en la PR), nunca la para."""
     out = set()

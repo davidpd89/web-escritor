@@ -45,10 +45,10 @@ class ParidadJs(unittest.TestCase):
 
     @unittest.skipUnless(shutil.which('node'), 'sin node')
     def test_misma_decision_en_js(self):
-        codigo = ("import {enLaWeb} from './qa/lib/reading-catalogue.mjs';"
-                  "const casos = JSON.parse(process.argv[1]);"
+        codigo = ("import fs from 'node:fs'; import {enLaWeb} from './qa/lib/reading-catalogue.mjs';"
+                  "const casos = JSON.parse(fs.readFileSync(0, 'utf8'));"
                   "console.log(JSON.stringify(casos.map(enLaWeb)));")
-        salida = subprocess.run(['node', '--input-type=module', '-e', codigo, json.dumps(CASOS)],
+        salida = subprocess.run(['node', '--input-type=module', '-e', codigo], input=json.dumps(CASOS),
                                 cwd=ROOT, capture_output=True, text=True, timeout=60, check=True).stdout
         self.assertEqual(json.loads(salida), [portada_provisional.en_la_web(c) for c in CASOS])
 
