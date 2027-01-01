@@ -157,7 +157,7 @@ TRACKED_ASSETS = {
     "entrevista-familiar.js": "1",
     "generador-evento-escritor.css": "1",
     "generador-evento-escritor.js": "1",
-    "herramientas-index.css": "1",
+    "herramientas-index.css": "2",
     "jsonld-escritores.css": "2",
     "jsonld-escritores.js": "2",
     "kit-prensa-escritor.css": "1",
@@ -189,7 +189,7 @@ TRACKED_ASSETS = {
     "v1-fragments.js": "2",
     "manecillas-funnel.js": "2",
     "manecillas-book.js": "1",
-    "v1-editorial-interior-v4.js": "19",
+    "v1-editorial-interior-v4.js": "20",
     # Guía por zonas: la carga v1-shell.js (GUIA_WEB_SRC) y ella carga Driver.js (DRIVER_JS/DRIVER_CSS).
     "guia-web.js": "15",
     "guia-web.css": "3",

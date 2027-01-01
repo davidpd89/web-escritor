@@ -19,16 +19,21 @@ from urllib.parse import quote
 RAIZ = Path(__file__).resolve().parents[1]
 SALIDA = RAIZ / 'herramientas' / 'piktochart' / 'index.html'
 URL = 'https://davidportodiaz.com/herramientas/piktochart/'
-TITULO = 'Piktochart para escritores: guía en español, precios y ejemplos'
-DESCRIPCION = ('Cómo hacer con Piktochart el cartel de la presentación de tu libro, una infografía, la portada o la hoja de '
-               'prensa: paso a paso con capturas, qué da gratis, precios y pegas.')
+TITULO = 'Piktochart en español: qué es, cómo usarlo, precios y ejemplos'
+DESCRIPCION = ('Guía de Piktochart en español: qué es, qué da gratis, precios, inteligencia artificial y cómo hacer paso a paso '
+               'carteles, infografías y portadas de libro.')
 PUBLICADO, REVISADO, REVISADO_TEXTO = '2027-01-01', '2027-01-01', '1 de enero de 2027'
+
+
+# Cada botón lleva a la página en español de lo que promete (las demás, a la portada).
+DESTINOS = {'cartel': 'formatos/carteles/', 'infografia': 'formatos/infografias/', 'precios': 'precios/'}
 
 
 def enlace(sitio: str) -> str:
     """Enlace de afiliado (Awin, programa 36542). clickref dice en el panel desde qué botón se pulsó."""
+    destino = quote('https://piktochart.com/es/' + DESTINOS.get(sitio, ''), safe='')
     return ('https://www.awin1.com/cread.php?awinmid=36542&awinaffid=3201722'
-            f'&clickref={sitio}&ued={quote("https://piktochart.com/es/", safe="")}')
+            f'&clickref={sitio}&ued={destino}')
 
 
 def boton(sitio: str, texto: str = 'Probar Piktochart gratis') -> str:
@@ -60,13 +65,23 @@ VIDEOS = [
 ]
 
 PREGUNTAS = [
+    ('¿Qué es Piktochart y para qué sirve?',
+     'Es un editor de diseño en el navegador para hacer infografías, carteles, folletos, presentaciones, informes y portadas a '
+     'partir de plantillas, sin saber diseñar.'),
     ('¿Piktochart está en español?',
      'A medias. La web comercial tiene versión en español, pero el editor está solo en inglés. Puedes escribir tus textos en '
      'español, con tildes y eñes, usar el traductor del navegador para los menús y pedirle a la inteligencia artificial que '
      'genere el diseño en español.'),
     ('¿Piktochart es gratis?',
      'Tiene un plan gratuito sin caducidad, con 2 descargas en PNG en total (no se renuevan), 100 MB, 1 carpeta, parte de las '
-     'plantillas y un cupo de créditos de inteligencia artificial. Para descargar sin límite hace falta pagar.'),
+     'plantillas y 10 generaciones con inteligencia artificial al mes. Para descargar sin límite hace falta pagar.'),
+    ('¿Hay que instalar algo?',
+     'No. Funciona en el navegador del ordenador con una cuenta gratuita. No tiene aplicación para el móvil.'),
+    ('¿Piktochart tiene inteligencia artificial?',
+     'Sí: genera un diseño a partir de una frase o de un documento, crea imágenes, quita fondos y mejora la resolución. El '
+     'plan gratuito incluye 10 generaciones al mes, el Pro 100 y el Business 300.'),
+    ('¿Hay descuento para profesores y estudiantes?',
+     'Sí, con un correo educativo: 39,99 $ al año. Las entidades sin ánimo de lucro tienen una tarifa de 60 $ al año.'),
     ('¿La descarga gratuita lleva marca de agua?',
      'En nuestra prueba, no: el PNG salió sin logotipo ni marca de agua, a 800 × 1131 píxeles en calidad normal.'),
     ('¿Puedo vender o publicar lo que diseñe?',
@@ -84,14 +99,14 @@ PREGUNTAS = [
 
 def principal() -> str:
     videos = ''.join(
-        f'<li><details><summary>{escape(t)} ({d}, en inglés)</summary><iframe src="https://www.youtube-nocookie.com/embed/{i}" '
+        f'<details class="solapa-fondo"><summary>{escape(t)} ({d}, en inglés)</summary><div><iframe src="https://www.youtube-nocookie.com/embed/{i}" '
         f'title="{escape(t)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" '
-        'referrerpolicy="strict-origin-when-cross-origin"></iframe></details></li>' for i, t, d in VIDEOS)
-    preguntas = ''.join(f'<details><summary>{escape(p)}</summary><p>{escape(r)}</p></details>' for p, r in PREGUNTAS)
+        'referrerpolicy="strict-origin-when-cross-origin"></iframe></div></details>' for i, t, d in VIDEOS)
+    preguntas = ''.join(f'<details class="solapa-fondo"><summary>{escape(p)}</summary><div><p>{escape(r)}</p></div></details>' for p, r in PREGUNTAS)
     indice = ''.join(f'<li><a href="#{a}">{t}</a></li>' for a, t in (
-        ('que-es', 'Qué es'), ('antes', 'Antes de empezar'), ('para-que', 'Para qué le sirve a un autor'),
+        ('que-es', 'Qué es'), ('antes', 'Antes de empezar'), ('ventajas', 'Ventajas y desventajas'), ('para-que', 'Para qué le sirve a un autor'),
         ('cartel', 'Cartel de presentación'), ('infografia', 'Infografía del libro'), ('portada', 'Portada'),
-        ('prensa', 'Hoja de prensa'), ('precios', 'Precios'), ('comparativa', 'Piktochart o Canva'),
+        ('ia', 'Inteligencia artificial'), ('prensa', 'Hoja de prensa'), ('precios', 'Precios'), ('comparativa', 'Piktochart o Canva'),
         ('opiniones', 'Opiniones'), ('videos', 'Vídeos'), ('preguntas', 'Preguntas')))
 
     secciones = [
@@ -106,6 +121,13 @@ def principal() -> str:
 <li><strong>No hay reembolsos</strong> de las suscripciones.</li>
 <li><strong>Al cancelar se pierde el acceso a los diseños guardados.</strong> Descárgalos antes de darte de baja.</li>
 </ul>'''),
+        bloque('ventajas', 'Ventajas y desventajas de Piktochart', tabla(
+            ['A favor', 'En contra'], [
+                ['Se aprende en una tarde', 'El editor está en inglés'],
+                ['Muy buenas plantillas de infografías', 'Gratis solo deja 2 descargas'],
+                ['Gráficos a partir de tus datos', 'El PDF solo está en el plan más caro'],
+                ['La prueba gratuita no pide tarjeta', 'No hay aplicación para el móvil'],
+            ])),
         bloque('para-que', 'Para qué le sirve a quien escribe', tabla(
             ['Necesitas', 'Qué plantilla usar', 'Para dónde'], [
                 ['Anunciar una presentación', 'Carteles de evento o folletos', 'Librería, biblioteca y redes'],
@@ -150,10 +172,19 @@ def principal() -> str:
             + captura('plantillas-portadas-libro', 1440, 900, 'Plantillas de portadas de libro en Piktochart',
                       'Portadas de libro. La corona y la etiqueta «Premium» marcan las de pago.')
             + '''<p>Le va bien a una guía, un cuaderno, un regalo para suscriptores o un libro electrónico sencillo. Para una novela que quieras vender, un diseñador de portadas sigue notándose. Y para tapa blanda necesitas PDF con lomo: eso es el plan Business.</p>'''),
+        bloque('ia', 'La inteligencia artificial de Piktochart', '''
+<p>Además del editor, Piktochart puede crear un primer borrador a partir de lo que le pidas. A quien escribe le sirve para salir del folio en blanco:</p>
+<ul>
+<li><strong>Diseño desde una frase:</strong> «cartel para la presentación de una novela de fantasía el sábado a las siete».</li>
+<li><strong>Infografía desde un documento:</strong> subes la sinopsis o un dosier y propone la estructura.</li>
+<li><strong>Imágenes:</strong> genera ilustraciones, quita el fondo de tu foto de autor o amplía una imagen pequeña.</li>
+</ul>
+<p>El plan gratuito da 10 generaciones al mes; el Pro, 100, y el Business, 300. Revisa siempre el texto que proponga: fechas, nombres y tildes.</p>'''
+            + f'<p>{boton("ia", "Probar la inteligencia artificial")}</p>'),
         bloque('prensa', 'La hoja de prensa', '''
 <p>Periodistas, libreros y bibliotecas agradecen una sola página con todo. Incluye portada, título, autor, editorial, ISBN, fecha de publicación, precio, sinopsis de cinco líneas, biografía de tres, una cita y tu contacto.</p>
 <p>Puedes reunir los textos con nuestro <a href="/herramientas/kit-prensa-escritores/">generador de kit de prensa</a>, que es gratuito y no sube tus archivos, y maquetar después la hoja en Piktochart.</p>'''),
-        bloque('precios', 'Precios y planes', tabla(
+        bloque('precios', 'Piktochart: precios y planes', tabla(
             ['', 'Free', 'Pro', 'Business'], [
                 ['Al mes', '0 $', '15 $', '20 $'],
                 ['Al mes pagando el año', '0 $', '10 $', '17 $'],
@@ -163,6 +194,7 @@ def principal() -> str:
                 ['Carpetas', '1', 'Sin límite', 'Sin límite'],
                 ['Fondo transparente', 'No', 'Sí', 'Sí'],
                 ['Tus colores, fuentes y logotipo', 'No', 'No', 'Sí'],
+                ['Generaciones con IA al mes', '10', '100', '300'],
             ]) + f'''<p>Precios por persona, revisados el {REVISADO_TEXTO}; pueden cambiar y sumar impuestos al pagar. Tiene tarifas aparte para estudiantes y docentes con correo educativo (39,99 $ al año) y para entidades sin ánimo de lucro (60 $ al año). Se paga con tarjeta, PayPal o transferencia, y admite euros.</p>
 <div class="pk-destacado"><p><strong>Cuál elegir:</strong> si presentas un libro al año, el gratuito puede bastarte. Si publicas en redes cada semana, el Pro pagado por meses permite concentrar el trabajo y darte de baja después, descargando antes todo. El Business solo compensa si necesitas PDF.</p><p>{boton("precios", "Ver planes en Piktochart")}</p></div>'''),
         bloque('comparativa', 'Piktochart o Canva', tabla(
@@ -179,8 +211,17 @@ def principal() -> str:
 <li><strong>Lo que más se elogia:</strong> es fácil, las plantillas están cuidadas y el soporte responde.</li>
 <li><strong>Lo que más se critica:</strong> los límites del plan gratuito, que faltan opciones de tipografía y que no hay aplicación para el móvil.</li>
 </ul>'''),
-        bloque('videos', 'Vídeos para aprender', f'''<p>Son del canal oficial de Piktochart. El vídeo se carga desde YouTube solo si lo abres.</p><ul class="pk-videos">{videos}</ul>'''),
-        bloque('preguntas', 'Preguntas frecuentes', f'<div class="pk-faq">{preguntas}</div><p>{boton("final")}</p>'),
+        bloque('videos', 'Vídeos para aprender', f'''<p>Son del canal oficial de Piktochart. El vídeo se carga desde YouTube solo si lo abres.</p><div class="pk-videos">{videos}</div>
+<div class="pk-destacado"><p><strong>¿Tienes dudas o necesitas ayuda?</strong> Si te atascas haciendo tu cartel o tu infografía, escríbeme y te echo una mano.</p>
+<p><a class="solapa-boton" href="/prensa#contacto" data-email-reveal data-email-label-after="Escríbeme" data-email-subject="Dudas sobre Piktochart">Escríbeme</a></p></div>'''),
+        bloque('preguntas', 'Preguntas frecuentes', f'<div class="pk-faq">{preguntas}</div><p class="pk-final">{boton("final")}</p>'),
+        bloque('sigue', 'Sigue preparando tu lanzamiento', '''
+<ul>
+<li><a href="/herramientas/kit-prensa-escritores/">Generador de kit de prensa</a>: biografía, sinopsis y ficha para medios.</li>
+<li><a href="/herramientas/eventos-ics/">Evento y calendario</a>: la presentación de tu libro, lista para compartir.</li>
+<li><a href="/herramientas/metadatos-libro/">Ficha del libro</a>: cómo se verá en buscadores y redes.</li>
+<li><a href="/convocatorias-escritores/">Concursos y convocatorias</a> con el plazo abierto.</li>
+</ul>'''),
     ]
 
     return f'''<main id="contenido" tabindex="-1" class="v1-main solapa">
@@ -188,10 +229,10 @@ def principal() -> str:
 <div class="solapa-cabecera">
 <div>
 <p class="solapa-etiqueta">Herramientas para escritores</p>
-<h1><span class="solapa-nombre">Piktochart para escritores</span></h1>
+<h1><span class="solapa-nombre">Piktochart en español para escritores</span></h1>
 <p class="solapa-frase">El cartel, la infografía y la hoja de prensa de tu libro, sin saber diseñar.</p>
 <p class="pk-acciones">{boton("cabecera")}<a class="solapa-boton pk-boton2" href="#precios">Ver precios</a></p>
-<p class="solapa-nota">Guía con capturas y una prueba propia de la versión gratuita. Revisada el {REVISADO_TEXTO}.</p>
+<p class="solapa-nota">Guía con capturas y una prueba propia de la versión gratuita.</p>
 </div>
 <figure class="solapa-retrato"><img src="/assets/piktochart/cartel-presentacion-libro.webp" width="800" height="1131" fetchpriority="high" alt="Ejemplo de cartel de presentación de un libro hecho con Piktochart"></figure>
 </div>
@@ -240,7 +281,7 @@ def pagina() -> str:
     texto = texto.replace(politica[0], politica[1].replace("frame-src 'self'", "frame-src 'self' https://www.youtube-nocookie.com"))
     texto = re.sub(r'<script type="application/ld\+json">.*?</script>\n?', '', texto, flags=re.S)
     estilos = ('<link rel="stylesheet" href="/assets/entrevista.css?v=3" />\n'
-               '<link rel="stylesheet" href="/assets/piktochart.css?v=2" />\n')
+               '<link rel="stylesheet" href="/assets/piktochart.css?v=3" />\n')
     texto = texto.replace('</head>', estilos + cabeza() + '</head>', 1)
     texto = re.sub(r'<main\b.*?</main>', lambda _: principal(), texto, count=1, flags=re.S)
     return re.sub(r'\s*<script src="/assets/herramientas-hub\.js[^>]*></script>', '', texto)
