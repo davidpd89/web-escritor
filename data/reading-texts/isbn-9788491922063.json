@@ -1,41 +1,38 @@
 {
   "id": "isbn-9788491922063",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a directores, actores y estudiosos que necesitan una edición extensa con aparato crítico. Sus 372 páginas en Iberoamericana Editorial Vervuert arman el texto junto a su historia escénica.",
+      "texto": "El Pintor de su Deshonra interesa a estudiosos del teatro de Calderón y a profesionales de la representación escénica. La edición crítica preparada por Liège Rinaldi de Assis Pacheco incluye anotaciones y un análisis de la construcción dramática. También estudia cómo se ha representado y recibido la pieza a lo largo del tiempo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "editorial",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El estudio preliminar desmenuza fuentes, motivos, reparto principal y recepción del drama. Liège Rinaldi de Assis Pacheco articula el volumen para unir filología y práctica sobre las tablas.",
+      "modulo": "encaje_documentado",
+      "texto": "El Pintor de su Deshonra permite estudiar la relación entre los personajes, los temas y la estructura de la acción teatral. Su edición crítica incorpora anotaciones para facilitar la lectura y un estudio preliminar sobre la composición dramática. El recorrido por sus representaciones y su recepción añade una perspectiva histórica útil para interpretar la pieza.",
       "evidencias": [
-        "sinopsis_editorial",
-        "otros_papeles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El mayor encanto, amor, prescinde del espectáculo cortesano para centrarse en un drama de mayor densidad crítica. Con Las manos blancas no ofenden comparte el catálogo de comedias completas, pero con otro registro.",
+      "texto": "Un castigo en tres venganzas y Nadie fíe su secreto comparten con este volumen el formato de edición crítica de Calderón. El mayor monstruo del mundo y El mayor monstruo los celos también permite estudiar variantes y transmisión textual. El Pintor de su Deshonra añade un recorrido específico por sus fuentes, personajes y representaciones.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788491921479",
-        "isbn-9788484897484"
+        "isbn-9788416922079"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e48041967610ca3c",
-  "origen": "gemini-web"
+  "fuente_hash": "4e072ae40a0ca865",
+  "origen": "copilot-web"
 }

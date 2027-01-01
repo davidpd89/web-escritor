@@ -4,22 +4,24 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores que quieren un relato cervantino breve y amargo en 44 páginas. Campuzano descubre que doña Estefanía, a quien pensaba burlar, se ha burlado de él y le ha contagiado una enfermedad venérea.",
+      "texto": "Apta para quien busca una pieza breve de 44 páginas centrada en el engaño mutuo y la convalecencia. Sirve como puerta directa hacia el Coloquio de los perros tras el tropiezo de Campuzano con doña Estefanía. Encaja en una lectura de una sentada en tapa blanda o audiolibro.",
+      "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Examina el desengaño de Campuzano tras el trato con doña Estefanía, con secuelas físicas y morales por una enfermedad venérea. El enfoque combina sátira amarga y marco fantástico en el hospital donde transcribe coloquios de perros. Son 44 páginas de ironía descarnada.",
       "evidencias": [
         "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La desesperación de Campuzano y su estancia en el hospital enmarcan la escucha de los coloquios de los perros. El relato remite así al Coloquio de los perros y convierte la burla matrimonial en reflexión sobre una vida de perros.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El cerco de Numancia pasa del relato en prosa a la tragedia teatral y a los sinsabores de Cervantes como dramaturgo. Teatro completo reúne toda su producción dramática, muy lejos de las 44 páginas de esta historia de engaño y enfermedad.",
+      "texto": "Frente a Teatro completo, acota la atención a un relato marco de 44 páginas en lugar de un panorama escénico. Con El cerco de Numancia comparte la gravedad del catálogo cervantino, pero abandona el drama colectivo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
@@ -34,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5c11c2aa7aa42396",
-  "origen": "meta-web"
+  "fuente_hash": "a12b75ffeddb2eb3",
+  "origen": "gemini-web"
 }

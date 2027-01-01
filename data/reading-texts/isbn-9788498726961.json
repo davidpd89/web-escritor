@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para quien empieza Crónicas Angélicas por su primera entrega de 336 páginas de bolsillo. Toby O'Dare, asesino a sueldo de los bajos fondos, recibe las órdenes del Hombre Justo.",
+      "texto": "Adecuada para lectores de suspense sobrenatural que buscan una historia donde la violencia y la posibilidad de redención conviven. Como primer volumen de Crónicas Angélicas, presenta a un asesino a sueldo que recibe una oportunidad inesperada: abandonar las misiones mortales y utilizar sus capacidades para salvar vidas.",
       "evidencias": [
-        "saga_amazon",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un serafín le ofrece salvar las vidas en lugar de destruirlas, tras soñar con ser monje. Viaja a la Inglaterra del siglo XIII, con las acusaciones de asesinato ritual contra los judíos y los niños desaparecidos.",
+      "texto": "Propone un thriller metafísico que combina asesinatos, intervención sobrenatural y viajes al pasado. La misión del protagonista lo conduce a una época marcada por acusaciones de asesinato ritual y desapariciones infantiles, mientras intenta encontrar una salida a su trayectoria violenta.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El libro Entrevista con el vampiro presenta la historia de los vampiros de Anne Rice. El libro La hora del Ángel cambia los vampiros por el serafín que recluta al asesino Toby.",
+      "texto": "La prueba del ángel continúa directamente la historia de las Crónicas Angélicas, por lo que es la continuación natural para quien quiera seguir las decisiones del protagonista. Entrevista con el vampiro también explora personajes sobrenaturales atravesados por conflictos humanos, pero utiliza una confesión personal en lugar de una misión de redención y suspense histórico.",
       "evidencias": [
+        "sinopsis_editorial",
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon"
       ],
       "enlaces": [
+        "isbn-9788490705223",
         "isbn-9788490707838"
       ]
     }
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9aaa78f63b462fdc",
-  "origen": "meta-web"
+  "fuente_hash": "d1c4bf5a0ed37681",
+  "origen": "chatgpt-web"
 }

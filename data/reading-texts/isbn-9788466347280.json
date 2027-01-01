@@ -4,45 +4,50 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición de referencia de 336 páginas para lectores que priorizan el texto fijado y el aparato crítico sobre el reclamo visual. George Orwell sitúa a Winston Smith en una Londres vigilada.",
+      "texto": "A partir de 12 años, esta edición de 1984 permite acercarse a la distopía de George Orwell y a su crítica de los regímenes totalitarios. Winston Smith trabaja modificando los registros históricos hasta que empieza a cuestionar el sistema que vigila y somete a la población.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 12 años, la novela presenta una sociedad opresiva donde la Policía del Pensamiento vigila a sus habitantes y el poder modifica la historia oficial. El sometimiento de Winston y la persecución de la libertad individual aportan una dimensión inquietante y una crítica política exigente.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un funcionario encargado de ajustar el registro oficial a las consignas del Partido empieza a dudar del sistema. El conflicto se agudiza cuando la revisión documental se vuelve un acto de desobediencia.",
+      "texto": "La Policía del Pensamiento controla Londres y el Partido obliga a Winston Smith a modificar los acontecimientos del pasado. La novela examina la relación entre propaganda, vigilancia y verdad mediante la rebelión interior de un funcionario que empieza a cuestionar las reglas de su sociedad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Esta edición, avalada por The Orwell Estate y fijada a partir del trabajo de Peter Davison, incorpora un epílogo de Thomas Pynchon y mantiene la traducción de Miguel Temprano García. El volumen se presenta en tapa dura dentro del catálogo de Debolsillo.",
+      "texto": "Esta edición reproduce el texto definitivo establecido por Peter Davison y cuenta con el aval de The Orwell Estate. La traducción de Miguel Temprano García se acompaña de un epílogo de Thomas Pynchon, que aborda los totalitarismos y la paranoia en el mundo moderno.",
       "evidencias": [
-        "edicion",
-        "editorial",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche 1984 + Rebelión en la granja, ofrece el volumen aislado con mayor respaldo textual y ensayo final. Con Rebelión en la granja comparte el diagnóstico autoritario, pero profundiza en la ingeniería lingüística del control.",
+      "texto": "La novela gráfica de 1984 adapta la misma distopía al lenguaje visual, mientras que Rebelión en la granja utiliza animales para construir una sátira sobre la corrupción del poder. Esta edición de 1984 desarrolla el conflicto desde la vigilancia cotidiana y la manipulación de los registros históricos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788414040805",
-        "isbn-9788445022917"
+        "isbn-9788414040805"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "30ddd3bbacda0f65",
-  "origen": "gemini-web"
+  "fuente_hash": "7fe8779fa6c43012",
+  "origen": "chatgpt-web"
 }

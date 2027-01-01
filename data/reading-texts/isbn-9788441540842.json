@@ -1,39 +1,38 @@
 {
   "id": "isbn-9788441540842",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los desarrolladores que busquen criterios de rigor, estimación y responsabilidad en equipos reales hallan en Robert C. Martin 232 páginas. Anaya Multimedia edita este código de conducta profesional.",
+      "texto": "Recomendado a programadores que quieren mejorar su práctica profesional más allá de escribir código funcional. El manual trata la estimación, el diseño, la refactorización y las pruebas, pero también aborda la responsabilidad, la comunicación y la honestidad necesarias para trabajar con criterios profesionales.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial"
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Aborda pruebas, refactorización y decisiones difíciles vinculando la técnica con la ética del oficio y la comunicación. El enfoque prioriza el criterio de carrera sobre el tutorial de sintaxis.",
+      "modulo": "contenido_y_uso",
+      "texto": "El libro reúne disciplinas, técnicas, herramientas y prácticas para desarrollar software con rigor profesional. Incluye consejos sobre la estimación de proyectos, el diseño del código, la refactorización y las pruebas. También ofrece pautas para mejorar la comunicación, calcular plazos con precisión y afrontar decisiones profesionales difíciles. Puede consultarse durante las distintas fases del desarrollo de software.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Código Limpio, desplaza el centro desde el estilo del código hacia la postura ética y organizativa del programador. En contraste con Curso intensivo de Python, no enseña un lenguaje sino hábitos de madurez profesional.",
+      "texto": "Código Limpio comparte la preocupación por la calidad del software, pero se concentra en los criterios y técnicas para escribir código mantenible. El limpiador de código amplía ese planteamiento hacia la conducta profesional, la responsabilidad y las decisiones que acompañan al trabajo técnico. La artesanía del código limpio también conecta calidad técnica y ética profesional, por lo que ofrece una lectura complementaria sobre los estándares y las disciplinas de trabajo.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788441532106"
+        "isbn-9788441532106",
+        "isbn-9788441544994"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4118f28d29734e18",
-  "origen": "gemini-web"
+  "fuente_hash": "18fd553f716e0f94",
+  "origen": "chatgpt-web"
 }

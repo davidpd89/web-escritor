@@ -4,38 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A los lectores de Henry James que buscan un nuevo ángulo visual. Esta edición de Editorial Planeta suma los dibujos de Ana Juan a la traducción de José Bianco, y el texto gana capas de duda en cada relectura.",
+      "texto": "Clásico gótico ilustrado, recomendable a partir de 14 años para quienes disfrutan de la duda sostenida más que del sobresalto fácil. En traducción de José Bianco, suma los dibujos de Ana Juan al relato de Henry James.",
       "evidencias": [
-        "autores",
-        "editorial",
+        "edad_recomendada",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El terror gótico se apoya aquí en el contraste entre lo escrito y lo dibujado. Lejos de resolver el enigma, los trazos de Ana Juan multiplican la sospecha sobre lo que ocurre en escena y obligan a revisar cada detalle.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años, la atmósfera opresiva y la sospecha sobre lo que ocurre alrededor de los menores exigen atención. Las ilustraciones refuerzan el clima ambiguo sin recurrir a escenas gráficas.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea una lectura de relectura constante donde cada frase y cada trazo siembran dudas sobre la fiabilidad de lo percibido. El conflicto gira en torno a lo que no se muestra del todo.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Cuentos de fantasmas, que reúne relatos breves de 1868 a 1908, esta propuesta concentra la tensión en una sola historia reinterpretada con imágenes. Comparte con Henry James el pulso inquietante, pero cambia el formato de antología por el diálogo constante entre prosa y dibujo.",
+      "texto": "Con Cuentos de fantasmas comparte el terror sobrenatural de Henry James, pero este volumen concentra la tensión en un único arco ilustrado. Frente a Otra vuelta de tuerca - The Turn of the Screw, prescinde del cotejo bilingüe para priorizar la imagen.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370182724"
+        "isbn-9781836472865",
+        "isbn-9791370182724",
+        "isbn-9781836472858"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c89d96dd60fd820d",
+  "fuente_hash": "4a220f351f6284d4",
   "origen": "gemini-web"
 }

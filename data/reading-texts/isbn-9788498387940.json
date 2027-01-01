@@ -4,16 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, los aficionados a las criaturas de Harry Potter pueden conocer mejor la fauna de su mundo mágico. Newt Scamander describe especies como el thunderbird, el puffskein y los escarbatos, con detalles sobre sus hábitats y costumbres. La lectura se organiza alrededor de las características de estos animales, sin desarrollar una aventura protagonizada por Harry.",
+      "texto": "A partir de 10 años, Newt Scamander presenta criaturas mágicas como un manual de magizoología. Quien ya conoce Hogwarts puede consultar dónde vive el thunderbird o qué come el puffskein.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Animales fantásticos y dónde encontrarlos incorpora un nuevo prólogo atribuido a Newt Scamander y seis criaturas adicionales. La traducción española corresponde a Alicia Dellepiane Rawson. Esta actualización amplía el catálogo del mundo mágico con información sobre especies poco conocidas y conserva su presentación como manual de magizoología.",
+      "texto": "Un prólogo de Newt y seis animales nuevos actualizan el compendio clásico de Scamander. Alicia Dellepiane Rawson traduce una versión cuyos beneficios van a Comic Relief y Lumos.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
@@ -21,7 +20,7 @@
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Animales fantásticos y dónde encontrarlos se recomienda desde los 10 años y tiene 128 páginas. Su estructura de catálogo facilita una lectura por entradas, centrada en las particularidades de cada criatura. El formato breve permite explorar la fauna de Hogwarts sin afrontar una novela extensa de la saga.",
+      "texto": "El thunderbird, el puffskein y los escarbatos se consultan en 128 páginas desde los 10 años. Es un compendio breve para entrar y salir, no una aventura continuada con un protagonista en peligro.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
@@ -30,12 +29,13 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Harry Potter y la piedra filosofal, en su edición MinaLima, comparte con Animales fantásticos y dónde encontrarlos el universo mágico de Hogwarts. La novela ilustrada desarrolla una historia con personajes y acontecimientos, mientras el compendio de Newt Scamander describe criaturas y sus hábitos. El segundo funciona como lectura complementaria de consulta.",
+      "texto": "Los cuentos de Beedle el bardo ofrece los relatos clásicos de los magos con su narración y con su moraleja. Animales fantásticos y dónde encontrarlos cataloga las criaturas de Newt Scamander, mientras Harry Potter y la piedra filosofal cuenta la novela con sus sorpresas interactivas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788498387933",
         "isbn-9788418174070"
       ]
     }
@@ -43,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f06e30a5f2cc0a44",
-  "origen": "copilot-web"
+  "fuente_hash": "e754494a15625781",
+  "origen": "meta-web"
 }

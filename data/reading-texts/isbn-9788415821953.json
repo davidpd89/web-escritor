@@ -1,41 +1,51 @@
 {
   "id": "isbn-9788415821953",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores desde 9 años que siguen el examen entran en la segunda prueba en un bosque tétrico. Los equipos deben arrebatarse pergaminos de conjuros y un enemigo desconocido espera a los participantes.",
+      "texto": "Para lectores de manga de aventuras a partir de 9 años, especialmente quienes quieran seguir las primeras etapas de Naruto. Esta entrega desarrolla una prueba de acceso en la que los participantes deben conseguir pergaminos mientras se enfrentan a enemigos dentro de un bosque peligroso.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "genero_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 9 años. La historia contiene enfrentamientos, amenazas y situaciones de peligro físico; la prueba descrita plantea incluso el riesgo de muerte para sus participantes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La prueba del bosque se lee desde los 9 años en tapa blanda y Kindle, con 184 páginas. Arrebatar pergaminos entre equipos convierte el examen de grado medio en una batalla por sobrevivir.",
+      "modulo": "encaje_documentado",
+      "texto": "Una aventura de competición y supervivencia dentro de un examen ninja. La búsqueda de pergaminos obliga a los participantes a enfrentarse entre sí mientras un adversario desconocido aumenta la incertidumbre de la prueba.",
       "evidencias": [
         "sinopsis_editorial",
-        "edad_recomendada",
-        "formatos_disponibles",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 12/72 enfrenta a Neji, ninja de élite, contra Naruto en el examen. Naruto nº 05/72 precede a esta segunda prueba, donde el bosque y los pergaminos sustituyen al duelo individual.",
+      "texto": "Naruto nº 05/72 prepara el recorrido de esta entrega dentro de la misma aventura. Naruto nº 07/72 continúa la historia después del enfrentamiento con un adversario misterioso, mientras que Naruto nº 46/72 presenta una escala de conflicto mucho mayor, con un ataque contra toda una aldea.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788415866121",
-        "isbn-9788415821939"
+        "isbn-9788415821939",
+        "isbn-9788415821977",
+        "isbn-9788415866466"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5f95c7931ec3634c",
-  "origen": "meta-web"
+  "fuente_hash": "810df04f7fd4c535",
+  "origen": "chatgpt-web"
 }

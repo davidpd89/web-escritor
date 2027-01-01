@@ -4,26 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 9 a 12 años, sirve para acercar relatos de Miguel de Cervantes mediante un recuento pensado para lectores en formación. Reúne episodios como el de La gitanilla y La española inglesa en Edebé.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "De 9 a 12 años, sus 208 páginas en tapa dura ofrecen un volumen de extensión media para lectura por capítulos. La encuadernación fija acompaña una selección de aventuras con rapto, batallas y caminos.",
+      "texto": "Dirigida a lectores de 9 a 12 años que se acercan por primera vez a las novelas ejemplares. Acerca el recorrido de La gitanilla y el rapto de Isabela en 208 páginas.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "Adecuada entre 9 y 12 años, su extensión de 208 páginas resulta manejable para lectura escolar o compartida. Se edita por Edebé desde el 12 de septiembre de 2008 en tapa dura, tapa blanda y audiolibro. Permite elegir entre encuadernación resistente o escucha.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La española inglesa, aquí el episodio se integra en un compendio divulgativo junto a otras piezas del ciclo. Don Quijote de la Mancha (Selección de aventuras) concentra la lectura en el hidalgo y su escudero.",
+      "texto": "Con La española inglesa comparte el episodio londinense de Isabela, pero aquí convive con otras piezas adaptadas. Frente a Don Quijote de la Mancha, cambia la parodia de libros de caballerías por enredos urbanos y marítimos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -40,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d9b3d2426772bdc8",
+  "fuente_hash": "f2ee21595166ba72",
   "origen": "gemini-web"
 }

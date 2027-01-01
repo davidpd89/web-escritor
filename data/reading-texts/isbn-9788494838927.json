@@ -4,16 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Novela especulativa sobre el exceso de información, pensada para lectores de 16 a 18 años en adelante que toleran tramas abstractas. Tom McCarthy sigue a U. en su bloqueo ante el Gran Informe.",
+      "texto": "Ficción especulativa sobre saturación informativa, indicada de 16 a 18 años para quienes toleran tramas abstractas y derivas ensayísticas. Tom Mccarthy sigue a U. ante el encargo de redactar el Gran Informe.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "mas_vendidos_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "De 16 a 18 años encaja con su densidad conceptual y sus visiones urbanas sombrías, más que con una intriga convencional. No se apoya en violencia explícita, sino en el vértigo del ruido digital.",
+      "texto": "De 16 a 18 años, la obra no se apoya en violencia explícita sino en la desorientación mental y en visiones urbanas ruinosas. Puede resultar ardua para quien busca causalidad narrativa clásica.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,38 +21,36 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El encargo etnográfico se desborda en cargas de datos, apariciones y ensoñaciones apocalípticas a lo largo de 197 páginas. Plantea una lectura analítica sobre cómo traducir el presente a símbolos.",
+      "texto": "Convierte un encargo etnográfico inabarcable en un recorrido por archivos, cargas y ensoñaciones. El conflicto nace de intentar traducir un flujo continuo de señales a un texto coherente.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Segunda edición en tapa blanda de Pálido Fuego, con 197 páginas y disponibilidad en Kindle. Conserva el texto de la novela finalista del Man Booker Prize sin añadir prólogos declarados.",
-      "evidencias": [
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Segunda edición en tapa blanda de Pálido Fuego con 197 páginas, pensada para una lectura compacta de su entramado conceptual. Mantiene el pulso seco de una novela concebida como diagnóstico de época.",
+      "evidencias": [
+        "edicion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Elegía aborda el duelo y la contención vital desde el drama íntimo, mientras que aquí el conflicto nace del colapso de los datos. Con Gracias por el fuego comparte la frustración moderna, pero cambia la tensión política por la sátira conceptual.",
+      "texto": "Con Elegía comparte una mirada sombría sobre el balance vital, pero este libro sustituye el duelo íntimo por la sátira tecnocrática. Frente a El cielo está vacío, reduce el drama familiar para explorar la abstracción urbana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788420688367"
+        "isbn-9788426431363"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5bdbb857488100cd",
+  "fuente_hash": "3016bb6a3979d6ad",
   "origen": "gemini-web"
 }

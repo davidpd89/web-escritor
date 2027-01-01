@@ -1,10 +1,20 @@
 {
   "id": "isbn-9788410860582",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lector recomendado: jóvenes desde 14 años que continúan Alma buscando a Lam, su hermano pequeño. Joseph sigue oro perdido de La Douce Amélie entre Santo Domingo, Luisiana, Versalles, París y Liverpool. Piratas y esclavitud cruzan caminos.",
+      "texto": "Alma 2. La hechicera continúa una aventura histórica juvenil y conviene leer antes Alma. El viento se levanta. Alma busca a su hermano Lam mientras Joseph sigue el rastro de un tesoro desaparecido. El recorrido por Santo Domingo, Luisiana y Europa relaciona la aventura con la esclavitud y la separación familiar.",
+      "evidencias": [
+        "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta segunda entrega de Alma. La historia incluye esclavitud, familias separadas, traiciones y personajes que actúan movidos por la codicia. Estos conflictos forman parte de una aventura histórica donde la búsqueda de un hermano y el deseo de libertad tienen un peso central.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,18 +22,19 @@
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Esperanza, codicia y libertad se cruzan en familias separadas por la esclavitud y en la búsqueda de Lam. El oro perdido de La Douce Amélie mueve a Joseph mientras Alma recorre Santo Domingo, Luisiana, Versalles, París y Liverpool. Piratas y traidores complican ambos caminos.",
+      "modulo": "encaje_documentado",
+      "texto": "La hechicera desarrolla dos búsquedas que avanzan por distintos escenarios históricos. Alma intenta encontrar a Lam y Joseph persigue el oro de La Douce Amélie, mientras sus caminos atraviesan ciudades y territorios vinculados al comercio colonial. La tensión surge de los encuentros con piratas, traidores y personas afectadas por la esclavitud.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alma. El viento se levanta abre en 1786, inicio frente a esta continuación de búsqueda de Lam. La vida entera concentra una noche límite en la Francia ocupada durante la Segunda Guerra Mundial. Aquí Joseph sigue el oro perdido y Alma cruza Santo Domingo, Versalles y Liverpool.",
+      "texto": "Alma. El viento se levanta es el comienzo de la serie y debe leerse antes de La hechicera. La vida entera también sitúa una historia personal en un contexto histórico de violencia, pero transcurre durante la ocupación de Francia en la Segunda Guerra Mundial. Esta entrega de Alma desarrolla una aventura de mayor extensión y recorrido geográfico.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788432251726"
@@ -33,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "53ed95b4046db065",
-  "origen": "meta-web"
+  "fuente_hash": "7e98edf25f07e9ed",
+  "origen": "copilot-web"
 }

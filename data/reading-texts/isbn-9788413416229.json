@@ -1,40 +1,46 @@
 {
   "id": "isbn-9788413416229",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, la segunda novela de My Hero Academia se recomienda a seguidores de la Yûei interesados en la vida escolar de sus héroes. Un campamento de verano permite a los alumnos entrenar sus dones y convivir fuera de las clases habituales. La historia presta atención tanto al aprendizaje como a sus relaciones personales.",
+      "texto": "Los lectores desde los 9 años que ya conocen la escuela Yûei tienen aquí la segunda novela de My Hero Academia. El grupo se va de campamento a la escuela de verano para fortalecer el uso de su don.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El campamento de la Yûei protagoniza una novela de 188 páginas recomendada desde los 9 años. Es la segunda entrega narrativa de My Hero Academia y se centra en el entrenamiento y la convivencia de los estudiantes. Su formato en prosa permite conocer a los personajes durante las actividades y los momentos de descanso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "El campamento de verano de la Yûei se recomienda desde los 9 años y se centra en el entrenamiento y en el tiempo libre del grupo. El conflicto nace del esfuerzo por mejorar el don, no de una amenaza descrita en detalle.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La escuela de verano permite ver a los alumnos de la Yûei fuera de las clases, tal y como son en su tiempo libre. El entrenamiento del don convive con esa mirada cotidiana a la convivencia del grupo.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia comparte con su segunda novela el universo de los estudiantes que se preparan para convertirse en héroes. El primer volumen narrativo introduce la serie en este formato, mientras que el segundo se centra en un campamento de verano de la Yûei. Los entrenamientos y la convivencia permiten conocer cómo utilizan sus dones fuera de las clases habituales.",
+      "texto": "My Hero Academia nº 01 (novela) presenta la especialidad de héroe de la escuela Yûei y sus jornadas abiertas para los padres. Esta segunda novela, en cambio, lleva a los alumnos de campamento a la escuela de verano para mejorar el uso de su don.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788416693504",
+        "isbn-9788413410982"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "acc5aace46020692",
-  "origen": "copilot-web"
+  "fuente_hash": "959aa748e6d13ba4",
+  "origen": "meta-web"
 }

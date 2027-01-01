@@ -1,53 +1,41 @@
 {
   "id": "isbn-9788412386134",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, para lectores que buscan ediciones ilustradas con piezas manipulables sobre el folclore europeo. Los Hermanos Grimm reúnen veinte relatos en 224 páginas con diseño de MinaLima, desde Blancanieves hasta Hänsel y Gretel.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edad_recomendada",
-        "numero_paginas",
-        "otros_papeles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde 9 años, con la dureza tradicional de los relatos orales recogidos desde 1812 junto a la vistosidad de las láminas. El componente lúdico e interactivo de MinaLima convive con envidias, castigos y pruebas clásicas.",
+      "texto": "Niños desde los 9 años que ya leen cuentos largos tienen aquí veinte historias de los Hermanos Grimm. Blancanieves, Rapunzel, Cenicienta y Hänsel y Gretel se presentan con ilustraciones de MinaLima.",
       "evidencias": [
         "edad_recomendada",
-        "otros_papeles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La selección de veinte piezas funciona como muestrario visual donde el objeto editorial acompaña cada fábula. Combina títulos como Blancanieves, Rapunzel o Hänsel y Gretel en 224 páginas.",
-      "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se separa de Cuentos de los Hermanos Grimm por priorizar el despliegue gráfico y los elementos interactivos sobre la sobriedad de bolsillo. Frente a Cuentos completos, recorta el corpus a una antología de vitrina.",
+      "modulo": "edad_y_formato",
+      "texto": "Veinte cuentos ocupan 224 páginas en tapa dura, con elementos interactivos de MinaLima. La edad recomendada empieza en los 9 años, aunque el volumen ilustrado también se dirige a coleccionistas.",
       "evidencias": [
-        "afines_catalogo",
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Alicia en el país de las maravillas comparte la edición ilustrada de MinaLima, pero sigue una sola historia de Lewis Carroll. Aquí se reúnen veinte cuentos breves de tradición oral.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788408195979",
-        "isbn-9788483933886"
+        "isbn-9788412386103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dc828b42a1e8c2f8",
-  "origen": "gemini-web"
+  "fuente_hash": "9a7b182d3185c8a1",
+  "origen": "meta-web"
 }

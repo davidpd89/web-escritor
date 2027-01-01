@@ -4,28 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pequeños detectives desde 4 años que disfrutan buscando pistas ocultas entre viñetas y escenas recargadas. Troll Troll arranca la serie con un robo en una tienda de chuches traducido por Daruma Serveis Lingüístics.",
+      "texto": "A partir de 4 años, acerca a los pequeños lectores a los misterios mediante un cómic de investigación visual. El detective Culete recorre una ciudad japonesa para descubrir quién ha robado los dulces de una tienda. Las pistas escondidas en las ilustraciones permiten participar en la resolución del caso.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 32 páginas en tapa dura se prestan a releer cada lámina con lupa, en sintonía con la franja de 3 a 5 años. La mezcla de cómic y álbum ilustrado sostiene la atención sin exigir lectura fluida.",
-      "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
-        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_formato",
+      "texto": "A partir de 4 años, sus 32 páginas presentan una investigación mediante viñetas e ilustraciones llenas de pequeños detalles. Los lectores pueden buscar pistas tanto en las imágenes como en el texto mientras acompañan al detective Culete. El formato de tapa dura está planteado para los primeros acercamientos al cómic.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Brigada Felina 1 - Los guardianes de isla Brumosa comparte la entrada al cómic infantil, pero cambia el juego hacia la pesquisa visual de un caso urbano. Respecto a ¡Misterio en el hipermercado!, rebaja la sátira adulta para centrarse en el hallazgo de detalles.",
+      "texto": "Brigada Felina 1. Los guardianes de isla Brumosa comparte el formato de cómic para primeros lectores y el protagonismo de una investigación con personajes infantiles. El detective Culete plantea un caso de robo con pistas escondidas en las ilustraciones, mientras el otro título desarrolla una aventura de amistad y misterio.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -38,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7f9ed705cdf72595",
-  "origen": "gemini-web"
+  "fuente_hash": "4841fe3d0c5ecf0e",
+  "origen": "chatgpt-web"
 }

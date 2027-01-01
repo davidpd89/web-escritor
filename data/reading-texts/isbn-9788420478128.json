@@ -4,35 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cartero de Neruda interesa a lectores de narrativa breve que buscan una historia sobre amistad, poesía y transformación personal. La relación entre Mario Jiménez y Pablo Neruda se desarrolla en Isla Negra, mientras el clima político chileno condiciona sus vidas. La novela combina conversaciones sobre literatura y amor con un desenlace marcado por la historia del país.",
+      "texto": "Breve relato de iniciación moral, recomendable para lectores que disfrutan del diálogo íntimo entre un joven aprendiz y un creador consagrado. Mario Jiménez deja la pesca para repartir cartas en Isla Negra, donde traba trato con Pablo Neruda.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mario Jiménez abandona la pesca para repartir correspondencia en Isla Negra, donde Pablo Neruda es su único destinatario. La admiración inicial se convierte gradualmente en una amistad construida mediante conversaciones sobre poesía, sentimientos y política. El deterioro del contexto político chileno introduce una amenaza exterior que transforma el sentido de esa relación.",
+      "texto": "Conversaciones sobre amor, versos y política sostienen el vínculo entre el cartero y el poeta antes de que el entorno enrarecido precipite el desenlace. La brevedad de sus 152 páginas concentra el peso en los matices del trato cotidiano.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alfaguara presenta esta versión de El cartero de Neruda como la edición definitiva de la novela de Antonio Skármeta. El texto procede de una historia que el autor llevó primero al cine con Ardiente paciencia, en 1983, y transformó después en novela. Esta edición permite leer la versión literaria de una obra que también ha llegado al teatro y la ópera.",
+      "texto": "Catalogada como definitiva por el sello Alfaguara, esta reimpresión en rústica de marzo de 2025 recoge la novela nacida de Ardiente paciencia. Su extensión contenida facilita una lectura seguida del clásico de Antonio Skármeta.",
       "evidencias": [
-        "sinopsis_editorial",
         "edicion",
-        "editorial"
+        "editorial",
+        "fecha_publicacion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La composición también sitúa una historia personal bajo la presión de una dictadura y utiliza la experiencia cotidiana para mostrar sus consecuencias. El cartero de Neruda desarrolla ese contexto mediante la amistad entre un joven trabajador y un poeta. La relación con la literatura y el aprendizaje sentimental adquiere aquí mayor importancia.",
+      "texto": "La composición comparte el telón de fondo represivo y la mirada de infancia, pero sustituye la amistad literaria por el miedo doméstico bajo dictadura. Neruda por Skarmeta gira en torno al mismo escritor, aunque abandona la ficción dialogada por otro registro.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9789507314209",
         "isbn-9791399036879"
       ]
     }
@@ -40,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fe36b628fd903164",
-  "origen": "copilot-web"
+  "fuente_hash": "c12cabfab6fa2763",
+  "origen": "gemini-web"
 }

@@ -4,37 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta antología de 132 páginas en Ediciones Siruela encaja con los lectores que buscan un cruce entre misterio ligero y cuento moral. Reúne piezas de sátira criminal junto a fábulas sentimentales.",
+      "texto": "Desde los 14 años, El crimen de lord Arthur Savile y otros relatos interesa a lectores de cuentos que combinan sátira y emoción. La selección reúne un asesinato tratado con ironía, un fantasma cómico y varias historias de hadas. El contraste entre humor y melancolía permite conocer registros diferentes de Oscar Wilde.",
       "evidencias": [
-        "editorial",
-        "numero_paginas",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años marcan la recomendación de esta colección de relatos con contenidos variados. El crimen de lord Arthur Savile gira alrededor de un asesinato, aunque se presenta desde la ironía. El fantasma de Canterville utiliza elementos sobrenaturales con humor y los cuentos de hadas incluyen sufrimiento y personajes vulnerables.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La premisa trata el homicidio como un trámite mundano y desactiva el terror gótico mediante el humor. Su conflicto alterna el absurdo de costumbres con la ternura melancólica.",
+      "texto": "La colección reúne historias que tratan el crimen, lo sobrenatural y la fragilidad humana desde tonos diferentes. El asesinato de lord Arthur Savile se convierte en una sátira moral, mientras el fantasma de Canterville provoca situaciones cómicas. El Príncipe Feliz y El ruiseñor y la rosa introducen una sensibilidad más melancólica.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El fantasma de Canterville: Y Otros Relatos, aquí se prioriza un recorte breve en vez de la ordenación cronológica en tres colecciones. Con El fantasma de Canterville y otros relatos: 37 comparte la vocación antológica, sin el enfoque escolar.",
+      "texto": "El fantasma de Canterville y otros relatos comparte los cuentos más conocidos de Wilde, pero su edición escolar añade actividades y un prólogo. El crimen de lord Arthur Savile y otros relatos reúne historias de humor criminal, fantasmas y cuentos sentimentales. Cuentos completos amplía el recorrido a toda la narrativa breve del autor.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417430054",
         "isbn-9788416465040",
-        "isbn-9788418933370"
+        "isbn-9788408309543",
+        "isbn-9788418933370",
+        "isbn-9788417430054"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "71edb42df686dc2e",
-  "origen": "gemini-web"
+  "fuente_hash": "ddac18c697849978",
+  "origen": "copilot-web"
 }

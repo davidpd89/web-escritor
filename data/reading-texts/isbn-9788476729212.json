@@ -4,26 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quien prefiere acercarse a Walt Whitman en selección breve tiene aquí una antología de Hojas de hierba. El volumen Millenium suma prólogo de Horacio Vázquez-Rial y deja la lectura en 115 páginas, sin afrontar la obra completa.",
+      "texto": "Quienes buscan una antología breve de Walt Whitman en tapa dura tienen este volumen de El Mundo. Horacio Vázquez-Rial prologa la selección de Hojas de hierba en 112 páginas.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Horacio Vázquez-Rial firma el prólogo de esta antología Millenium publicada por El Mundo. Su brevedad, 115 páginas en formato de 12x21 cm, la distingue de ediciones íntegras o bilingües de Hojas de hierba.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "autores",
+        "edicion",
+        "numero_paginas",
         "editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Canto a mí mismo aísla el poema que ocupaba más de la mitad de la primera edición de 1855. Hojas de hierba-antología ofrece en cambio una muestra escogida del conjunto, guiada por el prólogo de Horacio Vázquez-Rial.",
+      "modulo": "esta_edicion",
+      "texto": "El prólogo de Horacio Vázquez-Rial abre esta antología Millenium en tapa dura. Su tamaño de 12x21 cm y sus 112 páginas la distinguen de las ediciones bilingües más amplias.",
       "evidencias": [
         "sinopsis_editorial",
-        "afines_catalogo"
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Hojas de hierba en antología bilingüe subraya la igualdad del hombre y la mujer en Walt Whitman. Esta antología se queda con el prólogo de Horacio Vázquez-Rial, mientras Canto a mí mismo ocupaba media primera edición.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467083859",
@@ -35,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3afdc1133d2a3976",
+  "fuente_hash": "1b0463d77733a370",
   "origen": "meta-web"
 }

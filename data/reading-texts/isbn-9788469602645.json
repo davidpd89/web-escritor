@@ -4,19 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La Residencia de los Dioses interesa a lectores infantiles de Astérix que disfrutan de los enfrentamientos ingeniosos con los romanos. Julio César intenta transformar los alrededores de la aldea gala mediante una urbanización. El conflicto combina humor, resistencia vecinal y los recursos habituales de Panorámix.",
+      "texto": "La construcción de una urbanización romana junto a la aldea gala ofrece humor para lectores de 7 a 9 años. Julio César intenta expulsar a sus enemigos mediante la llegada de nuevos vecinos. Astérix y Panorámix responden con ingenio y poción mágica a una estrategia basada en transformar su entorno.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "De 7 a 9 años, este álbum de 48 páginas presenta una historia completa de Astérix con ilustraciones de Albert Uderzo. La trama enfrenta a la aldea gala con un proyecto residencial impulsado por Julio César. Su extensión breve y el predominio del humor visual permiten seguir el conflicto sin conocer otras entregas.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
+        "otros_papeles",
         "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix y los Juegos Olímpicos comparte con La Residencia de los Dioses el protagonismo de los galos y sus conflictos con el mundo romano. La vuelta a la Galia de Astérix pertenece a la misma serie, mientras este álbum concentra su argumento en una estrategia urbanística de Julio César.",
+      "texto": "Astérix y los Juegos Olímpicos también utiliza una competición con los romanos para desarrollar el humor de la serie. La vuelta a la Galia de Astérix presenta otra aventura relacionada con el territorio. La Residencia de los Dioses concentra la confrontación en una urbanización construida para desplazar a los habitantes de la aldea.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788469602591",
@@ -27,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6cd14488df446d62",
+  "fuente_hash": "a749281ae8fd7103",
   "origen": "copilot-web"
 }

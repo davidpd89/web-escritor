@@ -4,37 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde París, donde vivía desde 1936, Chaves Nogales observa el colapso francés ante Alemania. Su mirada sirve a quien busca testimonio directo sobre desmoralización militar, burocracia ineficaz y distancia entre gobernantes y ciudadanos.",
+      "texto": "Quienes buscan historia militar y social de la Francia ocupada tienen aquí el testimonio de Manuel Chaves Nogales. Alianza Editorial publica sus 208 páginas con prólogo de Francisco Cánovas.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Biblioteca Chaves Nogales acoge esta salida en tapa dura de Alianza Editorial, con 208 páginas. Francisco Cánovas firma el prólogo y figura también como colaborador, un acompañamiento específico frente a ediciones sin ese texto introductorio.",
-      "evidencias": [
-        "titulo",
-        "edicion",
-        "numero_paginas",
         "sinopsis_editorial",
+        "autores",
+        "editorial",
+        "numero_paginas",
         "otros_papeles"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Alianza Editorial edita este volumen en tapa dura con prólogo de Francisco Cánovas Sánchez, dentro de la Biblioteca Chaves Nogales. Reúne 208 páginas de crónica sobre el colapso francés ante Alemania y el régimen de Vichy, disponible también en tapa blanda, Kindle y audiolibro.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "otros_papeles",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
+      ]
+    },
+    {
       "modulo": "temas_y_enfoque",
-      "texto": "Apatía, derrotismo, egoísmo e indiferencia forman el caldo que posibilita el régimen de Vichy. Más que narrar batallas, el enfoque pregunta por el liderazgo y la responsabilidad política cuando una sociedad pierde confianza en sí misma.",
+      "texto": "La desmoralización militar, la burocracia y el derrotismo explican el tránsito hacia la colaboración. El enfoque examina la responsabilidad de las élites desde la observación directa en París.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A sangre y fuego mira la Guerra Civil española desde una perspectiva humana, mientras aquí el escenario es Francia durante la Segunda Guerra Mundial. Diarios de la Segunda Guerra Mundial ofrece crónicas breves de 1939 a 1944 frente a esta reflexión continuada.",
+      "texto": "A sangre y fuego aborda la Guerra Civil española desde relatos corales, mientras aquí el foco recae en la capitulación francesa. Frente a La vuelta a Europa en avión, abandona el viaje aéreo por la autopsia política.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788492663613",
         "isbn-9791387752590"
       ]
     }
@@ -42,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5a54699aa9290a60",
-  "origen": "meta-web"
+  "fuente_hash": "2834f8d063901e04",
+  "origen": "gemini-web"
 }

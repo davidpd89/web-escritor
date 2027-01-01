@@ -4,44 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una entrada juvenil a Jane Austen para quienes se acercan por primera vez a las cinco hermanas Bennet y sus enredos de vecindario. El sello escolar ajusta su tono de lectura sin perder el contraste con Darcy.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 16 años resulta accesible por su humor de costumbres y su enredo sentimental sin crudeza explícita. La fricción principal pasa por los juicios precipitados y las presiones familiares en torno al matrimonio.",
+      "texto": "Desde los 16 años, Orgullo y prejuicio se recomienda a lectores juveniles de romance clásico con humor y crítica social. Elisabeth Bennet rechaza inicialmente la actitud orgullosa de Darcy, mientras Jane se siente atraída por Charles Bengley. Los malentendidos entre ambas parejas muestran el peso de las apariencias y las diferencias económicas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 16 años, la novela presenta conflictos sentimentales condicionados por el orgullo, los prejuicios y las expectativas matrimoniales. Las cinco hijas de los Bennet viven en una sociedad donde el estatus económico influye en sus posibilidades de casarse. La dificultad principal procede de las convenciones sociales y del lenguaje propio de un clásico literario.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La llegada de Charles Bengley y Darcy altera la rutina de los Bennet y multiplica los malentendidos entre orgullo y afecto. El conflicto avanza a través de sus encuentros sociales y rectificaciones mutuas.",
+      "texto": "La llegada de Charles Bengley y Darcy altera las relaciones de la familia Bennet en la Inglaterra rural de finales del siglo XVIII. Elisabeth interpreta la altivez de Darcy como una muestra de desprecio, mientras Jane establece un vínculo inmediato con Bengley. La novela utiliza ambas relaciones para explorar cómo los prejuicios dificultan el reconocimiento del amor.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La abadía de Northanger comparte la ironía de Jane Austen, pero cambia la sátira gótica de lecturas por el juego de alianzas y desaires de salón. Las obras maestras de Jane Austen amplía el repertorio más allá de un solo título.",
+      "texto": "Orgullo y Prejuicio, en Clásicos Universales, comparte con esta edición la crítica de las convenciones sociales mediante el romance de Elisabeth y Darcy. El estuche Jane Austen reúne además Sentido y sensibilidad, otra novela sobre relaciones condicionadas por la posición económica. Aquí destacan los malentendidos y el contraste entre las dos parejas Bennet.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418395673",
-        "isbn-9791388015564"
+        "isbn-9788491058304",
+        "isbn-9788466246187",
+        "isbn-9788408305200",
+        "isbn-9788410206236"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1ece2c7b54280889",
-  "origen": "gemini-web"
+  "fuente_hash": "b7cecc539ec17eff",
+  "origen": "copilot-web"
 }

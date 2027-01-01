@@ -1,40 +1,47 @@
 {
   "id": "isbn-9788410293083",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cierre de la trilogía mitológica de Pol Gise para lectores desde 12 años, concebido para quienes gusten de relecturas descaradas en 288 páginas. Sísifo relata su astucia y sus disputas con Salmoneo.",
+      "texto": "Sísifo narra su propia historia con humor y mentiras, en una novela mitológica recomendada desde los 12 años. Pol Gise reconstruye su infancia, los conflictos con Salmoneo y las decisiones que lo llevaron a desafiar la muerte. Es el cierre de la trilogía formada también por Hades y Hércules.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edad_recomendada",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los lectores desde los 12 años pueden seguir esta reinterpretación de Sísifo y su condena. La muerte, el engaño y los castigos impuestos por los dioses ocupan buena parte del conflicto. El relato los presenta mediante una voz humorística, aunque la inevitabilidad de morir y las relaciones familiares difíciles son asuntos recurrentes.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El volumen revisa el castigo de la roca desde la confesión de un rey mentiroso que quiso burlar la muerte. Su enfoque combina humor contemporáneo con el armazón del mito clásico.",
+      "modulo": "encaje_documentado",
+      "texto": "Sísifo, el hombre que engañó a la muerte convierte al rey castigado en narrador de sus propias faltas. Su versión de los acontecimientos explica cómo la mentira marcó sus relaciones y por qué intentó prolongar su existencia. La conocida roca aparece como consecuencia de una historia personal que el personaje decide contar.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hades, el dios menos malo comparte el tono irónico de Pol Gise sobre el panteón griego, aunque cambia el engaño mortal por el inframundo. Los mitos eternos agrupa esta entrega junto a otras figuras del ciclo.",
+      "texto": "Hades, el dios menos malo inicia la trilogía mitológica de Pol Gise y presenta el mundo divino desde la voz de Hades. Hércules, el héroe que no quiso serlo continúa con otro personaje de la tradición griega. Sísifo cierra el conjunto desde la perspectiva de un mortal obsesionado con evitar la muerte.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410293557",
-        "isbn-9788499989549",
-        "isbn-9791387869625"
+        "isbn-9788419812063",
+        "isbn-9788410293571"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6f6372f11a3f8144",
-  "origen": "gemini-web"
+  "fuente_hash": "6af5e2a21cab3164",
+  "origen": "copilot-web"
 }

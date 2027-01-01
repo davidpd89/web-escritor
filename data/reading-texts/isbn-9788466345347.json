@@ -4,7 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "It está recomendado a partir de 14 años y desarrolla una historia de terror que conecta la infancia con la edad adulta. Interesa a lectores que buscan una narración extensa sobre el regreso de una amenaza sobrenatural y las heridas del pasado. La acción se concentra en Derry, donde un grupo debe cumplir una promesa realizada veintisiete años antes.",
+      "texto": "Desde los 14 años, It se recomienda a lectores de terror sobrenatural capaces de afrontar una novela extensa y violenta. Sus 1504 páginas alternan el miedo infantil con el regreso de los protagonistas a Derry veintisiete años después. Un payaso siniestro encarna una amenaza que conecta asesinatos, recuerdos traumáticos y una antigua promesa.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 14 años, It presenta asesinatos y mutilaciones de niños, amenazas de muerte y una figura sobrenatural aterradora. El regreso de los protagonistas a Derry obliga a revivir experiencias traumáticas de su infancia. La violencia y la extensión de 1504 páginas requieren lectores con tolerancia al terror intenso y a historias prolongadas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,27 +21,18 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 14 años, la lectura incluye asesinatos y mutilaciones de niños, además de una figura de payaso asociada al terror. La amenaza reaparece periódicamente en Derry y obliga a los protagonistas a revivir experiencias traumáticas de su infancia. La violencia contra menores y el miedo sostenido son los contenidos más delicados.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Derry funciona como escenario de una amenaza que regresa después de largos periodos de aparente tranquilidad. Los protagonistas vuelven al pueblo veintisiete años después para enfrentarse a aquello que marcó su niñez. La narración combina el terror sobrenatural con la memoria compartida y las consecuencias duraderas de una experiencia infantil.",
+      "texto": "La aparición periódica de un payaso asesino convierte Derry en un escenario donde el miedo se transmite entre generaciones. Los protagonistas regresan después de veintisiete años para cumplir una promesa infantil y enfrentarse a la amenaza. La novela relaciona la supervivencia adulta con el recuerdo de una infancia marcada por el horror.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Pesadillas y alucinaciones II también utiliza sucesos extraordinarios y amenazas recurrentes, pero los distribuye entre historias diferentes. Después comparte el protagonismo infantil y el enfrentamiento con fuerzas sobrenaturales. It desarrolla una narración mucho más extensa, organizada alrededor de Derry y del regreso de sus protagonistas al lugar donde comenzó su miedo.",
+      "texto": "Carrie también relaciona la adolescencia con violencia y poderes sobrenaturales, aunque su conflicto nace del acoso escolar y la venganza. It desarrolla una amenaza colectiva que reaparece en Derry tras veintisiete años. Pesadillas y alucinaciones II comparte la presencia de sucesos periódicos inquietantes, pero reúne historias independientes en lugar de una novela extensa.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788466382243"
@@ -42,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7fd2b74cf7b97681",
+  "fuente_hash": "1f112e1cd74a0053",
   "origen": "copilot-web"
 }

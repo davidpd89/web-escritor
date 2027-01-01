@@ -4,39 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relato breve de 80 páginas para quien busca el lado alegórico y poético de Oscar Wilde en tapa blanda. Sigue a un joven pescador enfrentado a la separación entre amor terrenal y alma.",
-      "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea una fábula fantástica de 80 páginas centrada en el coste simbólico de renunciar a la propia alma. El conflicto nace de elegir entre el afecto humano y la pureza espiritual.",
+      "texto": "El pescador y su alma interesa a lectores juveniles de cuentos fantásticos que plantean dilemas sobre el amor y la identidad. Oscar Wilde utiliza la búsqueda del alma de un joven pescador para enfrentar el deseo terrenal con las exigencias espirituales. Su brevedad permite concentrar la lectura en el conflicto moral.",
       "evidencias": [
         "sinopsis_editorial",
+        "genero_amazon",
         "numero_paginas"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un joven pescador emprende una búsqueda relacionada con su propia alma y debe afrontar la tensión entre la pasión amorosa y la pureza espiritual. La fantasía sirve para representar una división interior que no puede resolverse mediante decisiones prácticas. El relato se centra en las consecuencias morales del deseo y del amor.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a El fantasma de Canterville y otros cuentos, concentra la atención en una sola parábola en lugar de repartir el volumen entre varias piezas. Con El retrato de Dorian Gray comparte el motivo del alma, pero adopta el tono de cuento alegórico.",
+      "texto": "El príncipe feliz y otros cuentos también utiliza elementos fantásticos para plantear cuestiones morales, pero reúne varias narraciones. El pescador y su alma desarrolla un único conflicto entre pasión y espiritualidad. El fantasma de Canterville comparte la imaginación sobrenatural de Wilde, aunque emplea el humor para cuestionar las convenciones sociales.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410177840",
-        "isbn-9788468334820",
-        "isbn-9788420712307"
+        "isbn-9788420712307",
+        "isbn-9788466753784"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d9d2d615926cafd5",
-  "origen": "gemini-web"
+  "fuente_hash": "6abcad1caad361ef",
+  "origen": "copilot-web"
 }

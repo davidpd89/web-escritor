@@ -4,27 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera parte de una historia fantástica en dos volúmenes, dirigida a lectores de cuentos tradicionales reinterpretados con magia y conspiraciones. Una princesa desterrada debe rescatar a sus hermanos transformados en grullas sin pronunciar palabras que puedan causarles la muerte.",
+      "texto": "Desde los 14 años, Seis grullas interesa a lectores de fantasía inspirada en cuentos tradicionales y maldiciones familiares. Es la primera entrega de una serie de dos libros y reinterpreta el cuento de los Seis cisnes. La princesa Shiori debe enfrentarse a una prohibición de hablar mientras intenta salvar a sus hermanos.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 14 años son la edad recomendada para esta historia de magia, destierro y amenazas familiares. La madrastra de Shiori transforma a sus hermanos en grullas y establece una maldición que vincula cada palabra pronunciada con la muerte de uno de ellos. También aparecen un compromiso matrimonial no deseado y una conspiración política.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fantasía de inspiración folclórica basada en el cuento de los Seis cisnes. Shiori pierde su posición en Kiata después de revelar una magia prohibida y sufrir la maldición de su madrastra. La búsqueda de sus hermanos se entrelaza con una conspiración sucesoria y una alianza romántica inesperada.",
+      "texto": "Shiori oculta una capacidad mágica prohibida hasta que pierde el control durante su compromiso. Su madrastra la expulsa de Kiata y convierte a sus hermanos en aves, imponiéndole un silencio mortal. La búsqueda familiar se entrelaza con una conspiración por el trono y obliga a la princesa a utilizar precisamente la magia que había aprendido a reprimir.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Seis grullas nº 01 presenta la misma historia en otra edición, con la princesa Shiori enfrentada al exilio y a la maldición de sus hermanos. La promesa del dragón continúa la serie y desplaza el escenario hacia el reino de un dragón, después del conflicto inicial por el trono de Kiata.",
+      "texto": "La promesa del dragón continúa la historia de Seis grullas y amplía su mundo fantástico hacia el reino de un dragón. Seis grullas presenta el origen de la maldición familiar y la relación de Shiori con una magia prohibida. Ambas entregas mantienen la inspiración en los cuentos tradicionales y los conflictos de poder.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788445019733"
@@ -34,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6c6238610431faf9",
+  "fuente_hash": "c6264bed19ae5ff9",
   "origen": "copilot-web"
 }

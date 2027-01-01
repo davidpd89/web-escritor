@@ -1,34 +1,30 @@
 {
   "id": "isbn-9788437613819",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de Letras Universales/Universal Writings, orientado a lectores que quieren abarcar el repertorio mitológico de Ovidio en un solo bloque. Reúne cerca de 250 relatos de mutación.",
+      "texto": "Interesa a lectores de poesía clásica y mitología que disfrutan de relatos encadenados por un motivo común. La obra reúne cerca de 250 mitos y leyendas en los que dioses, animales, objetos y, especialmente, seres humanos experimentan transformaciones. Su extensión permite acercarse a un amplio repertorio de relatos de la tradición romana.",
       "evidencias": [
-        "saga_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Articula la herencia elegíaca, lírica y trágica de la Antigüedad a través de cambios de forma que afectan sobre todo a los seres humanos. Sus 832 páginas en tapa blanda reúnen casi 250 mitos y leyendas en un solo volumen.",
+      "modulo": "encaje_documentado",
+      "texto": "Propone un recorrido mitológico construido a partir de relatos independientes relacionados por las transformaciones de sus protagonistas. Las metamorfosis afectan tanto a seres divinos y animales como a elementos inanimados, aunque el cambio experimentado por los seres humanos ocupa un lugar central.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Arte de amar, centrada en los códigos del cortejo romano, aquí manda el fresco cosmológico y trágico. Con Cartas de las heroínas comparte el universo de Ovidio, pero sustituye el monólogo femenino por el catálogo de metamorfosis.",
+      "texto": "Odisea comparte el carácter de relato clásico construido sobre un amplio imaginario mitológico, pero se articula alrededor de un viaje protagonizado por un héroe. Cartas de las heroínas ofrece otra aproximación a los personajes de los mitos, esta vez mediante voces femeninas que cuentan sus propias historias.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788467058789",
         "isbn-9791370091637"
       ]
     }
@@ -36,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c2a2bafdd24a15b2",
-  "origen": "gemini-web"
+  "fuente_hash": "2367581a6d1609ee",
+  "origen": "chatgpt-web"
 }

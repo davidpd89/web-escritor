@@ -4,28 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 8 a 12 años, resulta cercana para lectores jóvenes que sientan rechazo ante los libros impuestos por el entorno. Santiago García-Clairac plantea el giro de César hacia la obra de su padre.",
+      "texto": "Relato metaliterario para chavales que recelan de los libros y viven cambios por el oficio de sus padres. Santiago García-Clairac gira en 136 páginas en torno a César y a un manuscrito de su padre.",
       "evidencias": [
-        "edad_recomendada",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Adecuada de 8 a 12 años, su tapa blanda de 136 páginas sostiene un relato breve con ilustraciones de Fermín Solís Campos y Enrique Flores. En Kindle funciona para lectura seguida, aunque el papel acompaña mejor el salto de capítulo.",
+      "texto": "De 8 a 12 años en su franja habitual, en 136 páginas con ilustraciones de Fermín Solís Campos y Enrique Flores. Se publica en tapa dura, tapa blanda y Kindle.",
       "evidencias": [
         "edad_recomendada",
-        "formatos_disponibles",
         "numero_paginas",
-        "otros_papeles"
+        "otros_papeles",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El ejército negro 7, deja atrás la fantasía épica de batallas para centrarse en el vínculo metaliterario en ruta. Con Abdel comparte el desplazamiento constante, pero sustituye la vida nómada por la carretera de un escritor.",
+      "texto": "Frente a El ejército negro 7: Arturo, volcada en la fantasía épica de Santiago García-Clairac, aquí el conflicto es doméstico y literario. Con Abdel comparte el peso del desplazamiento, aunque cambia el desierto por la vida de escritor.",
       "evidencias": [
         "afines_catalogo",
+        "autores",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -36,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f73113c1ee66f66a",
+  "fuente_hash": "83f927c05e72bac5",
   "origen": "gemini-web"
 }

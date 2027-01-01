@@ -4,41 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Entre los 4 y los 8 años, está dirigido a pequeños lectores que disfrutan de los versos y las ilustraciones. Su mensaje sobre conservar la curiosidad, cuestionar las convenciones y mantener la imaginación también favorece la lectura compartida entre distintas generaciones.",
+      "texto": "De 4 a 8 años, encaja con quien lee en voz alta un álbum en verso. Roald Dahl invita a mirar con ojos brillantes, a cuestionarlo todo y a romper los moldes.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Quentin Blake firma las ilustraciones de este primer álbum de Roald Dahl, presentado en tapa dura. Sus 32 páginas combinan imágenes y versos para desarrollar una reflexión sobre el crecimiento y la conservación de una mirada infantil hacia el mundo.",
-      "evidencias": [
-        "otros_papeles",
         "sinopsis_editorial",
-        "edicion",
-        "numero_paginas",
         "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La extensión de 32 páginas y la estructura rimada permiten realizar sesiones breves de lectura con niños de 4 a 8 años. El formato de álbum facilita alternar la escucha del texto con la observación de las ilustraciones y la conversación sobre su mensaje.",
+      "modulo": "esta_edicion",
+      "texto": "El primer álbum de Roald Dahl ilustrado por Quentin Blake distingue esta edición de Alfaguara. Sus 32 páginas en tapa dura dejan el peso en el dibujo y en el mensaje.",
       "evidencias": [
+        "sinopsis_editorial",
+        "otros_papeles",
+        "editorial",
         "numero_paginas",
+        "edicion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La franja de 4 a 8 años y las 32 páginas lo dejan en lectura compartida y breve. La tapa dura, el Kindle y el audiolibro cubren el álbum en casa y fuera.",
+      "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "numero_paginas",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Juan y la habichuela mágica presenta una situación infantil que rompe con las expectativas cotidianas mediante el intercambio de una vaca por una semilla. No crezcas nunca aborda esa disposición hacia lo inesperado mediante versos ilustrados que invitan a cuestionar las convenciones.",
+      "texto": "Juan y la habichuela mágica cambia la vaca de la familia por una sola habichuela. James y el melocotón gigante alarga el viaje en la fruta; este álbum se queda en el poema breve.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788420483191",
         "isbn-9791388277030"
       ]
     }
@@ -46,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9a9a1fd72561cc73",
-  "origen": "chatgpt-web"
+  "fuente_hash": "4fd45328548c89d7",
+  "origen": "meta-web"
 }

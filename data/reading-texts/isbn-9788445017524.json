@@ -4,28 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Arranque de trilogía vikinga en bolsillo Booket, para nuevos lectores de John Gwynne sin pagar edición especial. Un siglo tras extinguirse los dioses, sus huesos prometen inmenso poder en Vigrið.",
+      "texto": "Arranque de Hermanos de sangre, pensado desde los 14 años para quienes buscan fantasía nórdica en bolsillo sin renunciar a la escala épica. Tres figuras marcadas por la guerra cruzan sus rutas en Vigrið.",
       "evidencias": [
-        "sinopsis_editorial",
-        "editorial"
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 14 años encaja por su aventura coral, aunque la trama acumula represalias cruentas, esclavitud y batallas duras. El rastro de restos divinos sostiene una atmósfera áspera.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Una cazadora en persecución peligrosa, una noble tras la fama y un thrall vengativo entre mercenarios moldean el destino del mundo. Mitos, magia y venganzas sangrientas definen el universo nórdico.",
+      "texto": "La obra plantea un pulso de clanes entre una cazadora, una noble ambiciosa y un thrall en busca de ajuste de cuentas. Simon Saito firma la traducción de este primer tramo.",
       "evidencias": [
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hermanos de Sangre nº 02/03 El hambre de los dioses: 2 (Fantasía) continúa la trilogía ya con diosa dragona libre. HDS nº 01/03 La sombra de los dioses (Cantos tintados): 1 (Fantasía) es esta novela en edición especial.",
+      "texto": "Con El hambre de los dioses comparte el territorio de Vigrið y el tono vikingo, pero este libro abre el ciclo en lugar de prolongar sus consecuencias. Frente a La sombra de los dioses en edición de cantos tintados, prioriza la lectura de batalla sobre el objeto de colección.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445021637",
         "isbn-9788445014905"
       ]
     }
@@ -33,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f35e798bff3cea2a",
-  "origen": "meta-web"
+  "fuente_hash": "d489828cb3cde3bd",
+  "origen": "gemini-web"
 }

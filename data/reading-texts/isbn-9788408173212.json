@@ -4,48 +4,54 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, convence a quien busca el texto de Carlo Collodi sin recortes escolares. Arranca cuando Geppetto toma las herramientas para tallar su muñeco y se apoya en la traducción de Antonio Colinas. Conviene a lectores con paciencia.",
+      "texto": "Desde los 12 años, Las aventuras de Pinocho interesa a lectores juveniles que quieren conocer el clásico de Carlo Collodi. La historia comienza con Geppetto fabricando una marioneta de madera. Esta versión de 195 páginas permite acercarse al personaje mediante la traducción de Antonio Colinas.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
         "sinopsis_editorial",
-        "traduccion"
+        "traduccion",
+        "numero_paginas",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 12 años, esta edición de Austral Editorial conserva la dureza de las pruebas del muñeco. El contraste entre el taller de Geppetto y los engaños del camino muestra un registro más áspero que en ediciones abreviadas. La traducción de Antonio Colinas sostiene ese tono.",
+      "texto": "A partir de los 12 años, Las aventuras de Pinocho presenta una historia fantástica centrada en una marioneta creada por Geppetto. La lectura corresponde a un clásico juvenil de 195 páginas traducido por Antonio Colinas. El punto de partida combina la fabricación artesanal del muñeco con su condición de personaje extraordinario.",
       "evidencias": [
         "edad_recomendada",
-        "editorial",
         "sinopsis_editorial",
+        "numero_paginas",
         "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La talla inicial del muñeco abre una fábula de consecuencias y desobediencia. En sus 195 páginas el recorrido pesa más que el chiste rápido, con un tono clásico. Es una lectura para detenerse en el oficio de la prosa.",
+      "texto": "Geppetto fabrica una marioneta a partir de un trozo de madera, estableciendo el punto de partida de Las aventuras de Pinocho. La narración pertenece a la tradición de los clásicos fantásticos juveniles. La traducción de Antonio Colinas ofrece una vía de acceso en castellano a la historia creada por Carlo Collodi.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon",
+        "traduccion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Pinocho (Clásicos ilustrados de MinaLima), este volumen prescinde del despliegue visual de objeto para centrarse en la prosa de Antonio Colinas. También se aparta de las versiones abreviadas pensadas para primeros lectores.",
+      "texto": "Pinocho, en la edición de MinaLima, presenta las aventuras de la marioneta con criaturas mágicas y personajes peligrosos. Las aventuras de Pinocho de Mi Primera Biblioteca adapta el texto e incorpora juegos y actividades infantiles. Esta versión traducida por Antonio Colinas se dirige a lectores desde los 12 años y conserva el comienzo con Geppetto.",
       "evidencias": [
         "afines_catalogo",
         "traduccion",
+        "edad_recomendada",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412386189"
+        "isbn-9788413618821",
+        "isbn-9798874345143"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ab8858e39ae99248",
-  "origen": "gemini-web"
+  "fuente_hash": "7609d34b5b742915",
+  "origen": "copilot-web"
 }

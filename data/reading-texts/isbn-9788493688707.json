@@ -4,38 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Apropiado para lectores de narrativa decimonónica que prefieren piezas breves reunidas en un solo tomo. Honoré de Balzac concentra en 240 páginas cuatro relatos encabezados por el coronel Chabert.",
+      "texto": "Cuatro narraciones de Honoré de Balzac interesan a lectores adultos que buscan conocer distintas piezas de su obra. El coronel Chabert comparte volumen con El verdugo, El elixir de larga vida y La obra maestra desconocida. La recopilación permite alternar textos independientes y acercarse a la narrativa francesa mediante una extensión contenida.",
       "evidencias": [
+        "titulo",
         "autores",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conjunto alterna reclamos de identidad, dilemas morales y obsesión estética en torno a El verdugo, El elixir de larga vida y La obra maestra desconocida. Propone una lectura escalonada más que una novela continua.",
+      "texto": "El coronel Chabert presenta una lectura organizada en cuatro piezas independientes de Honoré de Balzac. La obra maestra desconocida, incluida también en el volumen, puede leerse por separado, mientras que El verdugo y El elixir de larga vida amplían la selección. La traducción de Mercedes López-Ballesteros permite recorrer estos textos en castellano dentro de una misma recopilación.",
       "evidencias": [
-        "sinopsis_editorial"
+        "titulo",
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Mercedes López-Ballesteros firma la traducción de este volumen de Reino de Redonda en tapa dura. Incluye la referencia de Javier Marías en su arranque editorial.",
+      "texto": "Mercedes López-Ballesteros firma la traducción de esta recopilación de Honoré de Balzac. Reino de Redonda publicó el volumen en 2011, reuniendo El coronel Chabert con otros tres relatos en 240 páginas. La inclusión de La obra maestra desconocida permite leer en un mismo libro una pieza que también circula como publicación independiente.",
       "evidencias": [
         "sinopsis_editorial",
-        "edicion",
+        "titulo",
+        "autores",
         "editorial",
-        "formatos_disponibles"
+        "fecha_publicacion",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La obra maestra desconocida, este tomo integra ese relato dentro de un conjunto mayor de Balzac. El Padre Goriot desarrolla el realismo social en una arquitectura novelesca extensa.",
+      "texto": "La obra maestra desconocida forma parte de El coronel Chabert, pero también puede leerse como libro independiente. En esta recopilación aparece acompañada de El verdugo y El elixir de larga vida, lo que amplía el recorrido por Honoré de Balzac. La piel de zapa ofrece otra lectura del mismo autor mediante una obra publicada por separado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788497944199",
+        "isbn-9788422685036",
         "isbn-9791387624538"
       ]
     }
@@ -43,6 +53,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b4856e9af9a42fd9",
-  "origen": "gemini-web"
+  "fuente_hash": "3df5d86ee1e6ee51",
+  "origen": "copilot-web"
 }

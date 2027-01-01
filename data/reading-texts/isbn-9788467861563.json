@@ -4,45 +4,46 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 12 años que prefieren una novela de Holmes a los relatos sueltos. El caso lleva a Holmes y a Wattson hasta una mansión del valle de Sussex, casi inexpugnable. La investigación salta después a las minas de Pensilvania y a su sociedad secreta.",
+      "texto": "Desde los 12 años, quien sigue un asesinato en Sussex hasta Pensilvania tiene aquí dos escenarios. Holmes y Watson investigan a un caballero americano muerto en su mansión fortaleza.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación empieza a partir de los 12 años, con un asesinato violento y un despacho con sangre. Hay una servidumbre aterrada y sospechas sobre la viuda y su amigo de confianza. La segunda parte entra en una sociedad secreta sangrienta de Pensilvania.",
-      "evidencias": [
-        "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Su lectura se parte en dos: primero la investigación en Inglaterra y después el origen del crimen. El salto a las minas de Pensilvania explica los aspectos ocultos hasta ensamblar las piezas. Quien busca solo el caso cerrado debe contar con ese largo retroceso.",
-      "evidencias": [
         "sinopsis_editorial",
+        "genero_amazon",
         "afines_catalogo"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 12 años son la edad indicada para esta edición ilustrada por Enrique Flores. Conviene saber que hay un despacho con sangre, una servidumbre aterrada y sospechas de infidelidad sobre la viuda.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La mansión aparentemente inexpugnable plantea el enigma en Inglaterra y la explicación cruza el Atlántico. Las minas de Pensilvania y una sociedad secreta sangrienta ensamblan en la segunda parte el motivo del crimen.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Las aventuras de Sherlock Holmes reúne relatos breves tras Estudio en escarlata y El signo de los cuatro. Historias de detectives mezcla a Poe, a Conan Doyle y a Maurice Leblanc en siete aventuras. El valle del terror sostiene un solo crimen entre Sussex y Estados Unidos.",
+      "texto": "Estudio en escarlata presenta por primera vez a Holmes y a Watson, antes de este caso de Sussex. Las aventuras de Sherlock Holmes cambia la novela en dos partes por relatos cortos independientes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466705691",
-        "isbn-9788414334485",
-        "isbn-9788467860948"
+        "isbn-9788420712659",
+        "isbn-9788466705691"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f7b1c3de5b5aa3c7",
+  "fuente_hash": "e3f9f11e0bdbe830",
   "origen": "meta-web"
 }

@@ -1,32 +1,37 @@
 {
   "id": "isbn-9788408273486",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es una divulgación de 296 páginas para quienes buscan unas explicaciones clínicas a sus fallos de memoria y sus manías diarias. Saul Martínez-Horta traduce los lapsus, las alucinaciones y las emociones intensas a unas claves cerebrales.",
+      "texto": "Los olvidos, lapsus y experiencias extrañas de la vida cotidiana reciben una explicación neuropsicológica en este libro. Saúl Martínez-Horta se dirige a lectores interesados en comprender el cerebro sin partir de conocimientos especializados. Examina también las fobias, las manías y las emociones intensas desde una perspectiva científica.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "¿Dónde están las llaves? utiliza situaciones habituales para mostrar cómo interviene el cerebro en la percepción, la memoria y las emociones. Los errores involuntarios y las experiencias aparentemente inexplicables se convierten en preguntas neuropsicológicas. El enfoque busca distinguir los mecanismos cerebrales de las interpretaciones intuitivas de lo que ocurre.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Retoma la mirada neuropsicológica de Cerebros rotos, pero baja el foco de los casos extremos a la rutina. Frente a El cerebro enamorado, amplía el repertorio más allá del vínculo afectivo.",
+      "texto": "Cerebros rotos también parte de experiencias humanas relacionadas con el funcionamiento cerebral, pero utiliza historias de pacientes con alteraciones de la memoria. 100 lecciones de neurociencia organiza las explicaciones en consejos y conceptos breves. ¿Dónde están las llaves? toma como punto de partida olvidos, fobias y percepciones extrañas de la vida diaria.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788418345487",
-        "isbn-9788408324874"
+        "isbn-9788403524323"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2f3039dbfaa14612",
-  "origen": "gemini-web"
+  "fuente_hash": "aa8afd4c3aec421f",
+  "origen": "copilot-web"
 }

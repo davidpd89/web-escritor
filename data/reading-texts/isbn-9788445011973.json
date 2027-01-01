@@ -4,37 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El Ojo del Mundo abre La Rueda del Tiempo y es el punto de partida de sus 14 volúmenes. Interesa a lectores que disfrutan acompañando a protagonistas de origen humilde en el descubrimiento de un mundo fantástico. Esta publicación incorpora además los relatos Desde dos ríos y La llaga.",
+      "texto": "Primer tomo de La Rueda del Tiempo, sirve a lectores desde catorce años que buscan fantasía extensa con viaje de iniciación. Robert Jordan reúne aquí los relatos Desde dos ríos y La llaga, traducidos por Dolors Gallart. Exige margen para un mundo amplio.",
       "evidencias": [
-        "titulo",
         "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años marca el inicio orientativo por el asalto nocturno de los trollocs y la persecución sostenida. Las emboscadas y la amenaza de corrupción mágica elevan la dureza del trayecto. Es un arranque de largo aliento.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Campo de Emond proporciona un comienzo rural a una aventura marcada por la irrupción de criaturas consideradas legendarias. La presencia de Moraine y su capacidad para manejar el Poder Único introducen la magia como una fuerza decisiva para la supervivencia de los protagonistas.",
+      "texto": "Parte de la irrupción de Moraine en Campo de Emond y del ataque que obliga a Rand Al’Thor y sus amigos a huir. El conflicto opone la calma aldeana a un despertar bélico que convierte leyendas en peligro inmediato. Estructura la partida del grupo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cielo en Llamas continúa la trayectoria de Rand dentro de La Rueda del Tiempo. El Ojo del Mundo presenta su salida de Campo de Emond ante una amenaza desconocida, mientras que el volumen posterior lo sitúa en Rhuidean, dentro de una historia ya avanzada.",
+      "texto": "Sienta las bases del recorrido que luego complica La Rueda del Tiempo nº 03/14 El Dragón Renacido, aunque aquí predomina la fuga inicial sobre el peso de la corona. Frente a La Rueda del Tiempo nº 04/14 El ascenso de la Sombra, concentra la escala en pocos escenarios.",
       "evidencias": [
-        "titulo",
+        "afines_catalogo",
         "saga_amazon",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445007044"
+        "isbn-9788445007020",
+        "isbn-9788445007037"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cc4d80af27c2fad0",
-  "origen": "chatgpt-web"
+  "fuente_hash": "abbb1d9792109c5a",
+  "origen": "gemini-web"
 }

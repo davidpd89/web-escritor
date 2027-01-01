@@ -4,44 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Relato breve de iniciación, concebido para lectores jóvenes y adultos que toleran finales secos tras una fachada amable. Bruno, de nueve años, observa el mundo desde una casa pegada a una cerca sin comprender su alcance.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "edad_recomendada"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 12 años resulta viable su lectura guiada, aunque la propia contraportada sugiere acompañar a partir de los trece por su desenlace. La inocencia del narrador amplifica el golpe moral de la última parte.",
+      "texto": "A partir de 12 años, se dirige a lectores interesados en novelas históricas que abordan la guerra desde una mirada infantil. La experiencia de Bruno al trasladarse con su familia junto a una cerca permite acercarse a una realidad marcada por la violencia y la separación sin anticipar los principales acontecimientos.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La novela retiene la información clave para que el lector reconstruya el horror antes que el protagonista. Traducción de Gemma Rovira Ortega para un texto de economía extrema.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial sitúa la lectura a partir de los 12 años. Conviene tener en cuenta el contexto de guerra, la violencia, la persecución y las consecuencias humanas del sistema de campos de concentración, tratados desde la perspectiva de un niño.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "traduccion"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La narración sigue la experiencia de un niño que abandona su entorno habitual para vivir junto a un recinto separado por una cerca. Su mirada infantil permite descubrir progresivamente una realidad histórica violenta, mientras el relato preserva deliberadamente el misterio sobre el desarrollo de los acontecimientos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a La casa del propósito especial, que despliega sesenta y cinco años de crónica imperial y exilio, aquí todo se comprime en un recinto. Con Los elementos comparte el interés por la culpa y sus consecuencias.",
+      "texto": "La casa del propósito especial comparte el interés por los secretos y los acontecimientos históricos que condicionan la vida de sus protagonistas. Sin embargo, aquella propuesta se apoya en un desarrollo narrativo de intriga, mientras que esta novela limita la perspectiva a la experiencia de un niño de nueve años ante una realidad que no comprende plenamente.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466377829",
-        "isbn-9791387640477"
+        "isbn-9788466377829"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ad28f337366bd38a",
-  "origen": "gemini-web"
+  "fuente_hash": "0c66e860d008004a",
+  "origen": "chatgpt-web"
 }

@@ -1,23 +1,29 @@
 {
   "id": "isbn-9788439739012",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ensayo breve de no ficción, recomendado a quienes buscan una lectura directa y recogida sobre el impacto de una pérdida repentina. Nace de la imposibilidad de viajar a Nigeria durante la pandemia. Sirve para acompañar momentos de duelo.",
+      "texto": "Interesa a quien ha perdido a su padre y busca palabras para las primeras semanas del duelo. Chimamanda Ngozi Adichie escribe desde Estados Unidos mientras su familia está en Nigeria, separada por la pandemia de COVID-19.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La muerte repentina del padre se mira desde la ira, la soledad y el vacío, pero también desde la lengua y las tradiciones igbo. El apodo nwoke neli convierte el tributo familiar en una reflexión sobre la identidad de la hija.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Todos deberíamos ser feministas comparte el formato conciso de intervención personal, pero aquí el registro es íntimo y elegíaco antes que programático. Frente a El peligro de la historia única, ancla la memoria en el luto familiar.",
+      "texto": "Todos deberíamos ser feministas recoge el discurso de Chimamanda Ngozi Adichie sobre el feminismo en el siglo XXI. Sobre el duelo, en cambio, es una crónica autobiográfica breve nacida de un artículo en The New Yorker.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788439733928",
         "isbn-9788439730484"
       ]
     }
@@ -25,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e76aeac2e4c05552",
-  "origen": "gemini-web"
+  "fuente_hash": "c240292ffd2f9b09",
+  "origen": "meta-web"
 }

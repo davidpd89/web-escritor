@@ -1,33 +1,38 @@
 {
   "id": "isbn-9788411487450",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 14 años, puede interesar a estudiantes que quieran conocer cómo se investiga el comportamiento y la mente. Richard Wiseman presenta la psicología como una disciplina capaz de cuestionar prejuicios y aportar conocimientos aplicables a debates educativos, políticos y filosóficos.",
+      "texto": "Las investigaciones sobre la mente que presenta Richard Wiseman ofrecen una introducción a la psicología desde los 14 años. El libro interesa a estudiantes que quieren comprender cómo trabajan los psicólogos y cómo se comprueban las ideas sobre la conducta. También relaciona esta disciplina con la educación, la política y la filosofía.",
       "evidencias": [
-        "edad_recomendada",
-        "autores",
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Psicología: ¿Por qué importa? examina la utilidad de investigar el comportamiento humano mediante métodos científicos. Richard Wiseman explica cómo esta disciplina permite cuestionar prejuicios y creencias extendidas. También plantea los problemas actuales del estudio de la mente y la responsabilidad de quienes realizan investigaciones psicológicas.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Psicología diferencial para entender tu personalidad estudia las diferencias individuales y sus consecuencias personales y profesionales. Richard Wiseman amplía el campo de reflexión hacia los métodos de investigación psicológica, el pensamiento crítico y la utilidad social de esta disciplina.",
+      "texto": "Aprendiendo a aprender se concentra en cómo funciona el aprendizaje y en las estrategias para mejorarlo. Deshaciendo errores estudia las aportaciones de Kahneman y Tversky al conocimiento de la mente. Psicología: ¿Por qué importa? ofrece una perspectiva más amplia sobre la investigación psicológica, sus métodos y sus aplicaciones sociales.",
       "evidencias": [
-        "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9783697107610"
+        "isbn-9788418045301",
+        "isbn-9788499927411"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a05d5eb63fc4afca",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0c58b7b6694ca9e3",
+  "origen": "copilot-web"
 }

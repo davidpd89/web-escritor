@@ -4,20 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños y niñas que disfrutan de los cuentos protagonizados por animales y de las lecturas compartidas antes de dormir. Sus cinco protagonistas permiten abordar la autoestima, la autenticidad y la empatía mediante historias acompañadas por la voz de una madre narradora. También resulta adecuado para familias que buscan momentos tranquilos de lectura y conversación sobre valores.",
+      "texto": "Abarca de 6 a 12 años como colección de relatos breves para leer en familia. Una madre narra al amparo de la luna historias protagonizadas por coneja, elefanta, ratona, erizo y tortuga.",
       "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Sus 40 páginas en tapa dura permiten dosificar los cuentos a lo largo de varias noches entre los 6 y los 12 años. El trabajo gráfico de Eazala María refuerza la atmósfera serena del volumen.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "otros_papeles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "De mayor quiero ser... feliz 4 comparte el propósito de trabajar la autoestima y la positividad infantil mediante varios cuentos, aunque se organiza alrededor de seis historias centradas en esas emociones. Los cuentos de Mamiluna utiliza animales como protagonistas y sitúa la lectura en un ambiente nocturno y familiar, con especial atención a la empatía y la conexión entre madres e hijos.",
+      "texto": "SUEÑOS MÁGICOS apunta a un tramo más inicial con mayúsculas para aprender a leer, mientras este conjunto alarga el recorrido hasta los 12 años. De mayor quiero ser... feliz 4 adopta un tono más programático de autoestima.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
         "isbn-9788448872830",
+        "isbn-9781915270672",
         "isbn-9788448850616"
       ]
     }
@@ -25,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4a80ea16355e92ad",
-  "origen": "chatgpt-web"
+  "fuente_hash": "07578bd67850533e",
+  "origen": "gemini-web"
 }

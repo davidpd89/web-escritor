@@ -4,45 +4,55 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fantasía épica de inspiración vikinga, primer tomo de tres, para quien entra por los huesos de dioses extinguidos hace un siglo. Esos restos prometen gran poder a quien se atreva a buscarlos en Vigrið.",
+      "texto": "Inicio de Hermanos de sangre, orientado desde los 14 años a lectores de fantasía épica de inspiración nórdica. Tres personajes con agendas propias cruzan sus caminos en la tierra de Vigrið.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 14 años encaja por su escala aventurera, pero incluye combates cruentos, venganza y mercenarios. La búsqueda de huesos de dioses sostiene un tono bélico y sombrío.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Tres guerreros se cruzan con rumores de guerra: una cazadora en búsqueda peligrosa, una noble que quiere fama en batalla y un esclavo que busca venganza entre los Hermanos de Sangre.",
+      "texto": "Propone una fantasía coral donde una cazadora, una mujer noble y un esclavo responden a un mundo en guerra. Traducción de Simon Saito para una premisa centrada en reliquias divinas.",
       "evidencias": [
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición especial en tapa dura con sobrecubierta, acabados metalizados, cantos tintados y guardas ilustradas, con 504 páginas. Traduce Simon Saito, como en las ediciones corrientes de la trilogía.",
+      "texto": "Es una edición en tapa dura con sobrecubierta, acabados metalizados, cantos tintados y guardas ilustradas que publica Minotauro. Su presentación cuidada la distingue en la estantería frente a las tiradas más sencillas.",
       "evidencias": [
-        "sinopsis_editorial",
+        "titulo",
+        "editorial",
         "edicion",
-        "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La sombra de los dioses (Serie Hermanos de sangre 1) (Literatura fantástica) es la misma novela sin cantos tintados. Hds 3 la furia de los dioses cantos tintados cierra la batalla entre dioses y mortales.",
+      "texto": "Con El hambre de los dioses comparte universo y ambientación vikinga, pero este título abre la serie en lugar de continuar el conflicto. Frente a La sombra de los dioses en serie estándar, aquí pesa más el acabado de colección.",
       "evidencias": [
         "afines_catalogo",
+        "edicion",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445017524",
-        "isbn-9788445022764"
+        "isbn-9788445017524"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4019ddf5234ea886",
-  "origen": "meta-web"
+  "fuente_hash": "1f4356400b7b8a3c",
+  "origen": "gemini-web"
 }

@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensado para niños y jóvenes que comienzan a familiarizarse con los relatos bíblicos, admite también la lectura familiar. La narración relaciona los distintos episodios para que puedan comprender su conexión dentro de la historia cristiana de la salvación.",
+      "texto": "Los lectores jóvenes tienen 498 páginas en tapa dura con los grandes relatos de la Biblia. Emily Stimpson Chapman narra desde la creación hasta la historia de la salvación. Su narración ágil y cercana se comparte en familia.",
+      "evidencias": [
+        "numero_paginas",
+        "edicion",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Diana Renzina ilustra una experiencia visual pensada para disfrutar y recordar. Santos, papas y Padres de la Iglesia ayudan a comprender los acontecimientos. Sus historias forman un mismo relato del amor de Dios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Diana Renzina aporta las ilustraciones de este volumen de 500 páginas publicado en tapa dura. Junto a los episodios bíblicos aparecen aportaciones de santos, pontífices y Padres de la Iglesia que ayudan a interpretar el significado religioso de las narraciones.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "edicion"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Historias Bíblicas Bilingües comparte el acercamiento ilustrado a los relatos de la Biblia, con el añadido del inglés y el español para nuevos lectores. La historia de todas las historias pone el acento en la continuidad entre los acontecimientos y su interpretación cristiana.",
+      "texto": "Ester la reina valiente comparte en familia una historia de fe y propósito. Historias Bíblicas Bilingües da vida en inglés y español a relatos queridos, mientras que este volumen recorre toda la salvación.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9798951018199",
         "isbn-9798384534174"
       ]
     }
@@ -34,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a4a4ad1a98819e97",
-  "origen": "chatgpt-web"
+  "fuente_hash": "e7568cd94b18a66a",
+  "origen": "meta-web"
 }

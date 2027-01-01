@@ -4,39 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores a partir de 14 años de manga de terror que conocen a Lovecraft o quieren leerlo en viñetas. Es el segundo tomo de dos de la adaptación de Gou Tanabe, con la expedición de la universidad de Miskatonic en la Antártida en 1930.",
+      "texto": "Cierre de la adaptación de Gou Tanabe, pensado para lectores desde 14 años que disfruten del horror científico en manga. La expedición de la universidad de Miskatonic en 1930 avanza entre montañas negras y fósiles colosales con un trazo que amplifica lo inhóspito.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial",
         "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada parte de los 14 años, acorde con un manga seinen de expedición polar y hallazgos imposibles. El grupo de Lake encuentra fósiles de enormes criaturas en las entrañas de montañas negras desconocidas, tras separarse del doctor Dyer.",
+      "texto": "A partir de 14 años resulta coherente con el clima asfixiante de la Antártida y el desconcierto ante restos biológicos anómalos. El peso del relato recae en la claustrofobia y la amenaza latente más que en el sobresalto inmediato.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "El doctor Dyer lidera una expedición con trineos, aeroplanos y la perforadora del profesor Pabodie. El profesor Lake se separa hacia el noroeste tras ver un patrón estriado en fragmentos de pizarra.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Articula una exploración polar donde el choque entre el geólogo Dyer y el biólogo Lake detona el desastre. Aviones, perforadoras y pizarra estriada sostienen una lectura que convierte el rigor de campo en vértigo.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El color que cayó del cielo adapta otro relato del mundo de Lovecraft en un solo volumen. Las Montañas de la Locura cierra en cambio en dos tomos la expedición antártica de Dyer y Lake.",
+      "texto": "Con En la noche de los tiempos comparte el pulso gráfico de Gou Tanabe sobre el terror lovecraftiano, pero aquí domina el aislamiento glaciar frente al enigma temporal. Frente a El color que cayó del cielo, desplaza la amenaza desde un entorno rural hacia una campaña científica.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "saga_amazon"
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788411403542",
         "isbn-9788413417752"
       ]
     }
@@ -44,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ffea965a28e8861c",
-  "origen": "meta-web"
+  "fuente_hash": "cb76969eef9af5fe",
+  "origen": "gemini-web"
 }

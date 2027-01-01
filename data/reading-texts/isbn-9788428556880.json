@@ -4,29 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para niños que comienzan a conocer la Biblia o se preparan para recibir la Primera Comunión. El lenguaje sencillo y las ilustraciones permiten descubrir los episodios bíblicos mediante lecturas compartidas con familiares o durante la formación religiosa.",
+      "texto": "Pensada para niños de 5 a 9 años que empiezan a familiarizarse con los relatos bíblicos. La selección presenta historias del Antiguo y del Nuevo Testamento mediante un lenguaje sencillo y acompañadas de ilustraciones, con una orientación introductoria y adaptada a los lectores más pequeños.",
       "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los relatos del Antiguo Testamento y del Nuevo Testamento forman el núcleo del volumen. La selección presenta estas narraciones religiosas mediante explicaciones fáciles de comprender e imágenes de carácter amable, con un enfoque pensado para despertar la curiosidad infantil.",
-      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "La Biblia. Nuevo Testamento también utiliza las ilustraciones para acercar los relatos bíblicos al lector. Mi primera Biblia Ilustrada abarca además historias del Antiguo Testamento y emplea un lenguaje sencillo pensado expresamente para los primeros años de lectura.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Reúne relatos bíblicos de ambos testamentos y los adapta a una lectura infantil. Su enfoque prioriza la comprensión de las historias y el acercamiento visual mediante ilustraciones llamativas, en lugar de ofrecer una reproducción íntegra del texto bíblico.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Biblia Infantil Ilustrada también selecciona y adapta episodios bíblicos para facilitar su comprensión a los lectores jóvenes. Mi primera Biblia Ilustrada presenta relatos de los dos testamentos, mientras que Conocer la Biblia. Antiguo Testamento se concentra exclusivamente en la primera parte de la tradición bíblica. La Biblia. Nuevo Testamento ofrece el recorrido complementario, centrado en los relatos del segundo testamento y acompañado de ilustraciones.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9788467769210",
+        "isbn-9788428843850",
         "isbn-9791388220357",
         "isbn-9781806074280"
       ]
@@ -35,6 +36,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e2847212249d8f44",
+  "fuente_hash": "68a236eced2ccd2a",
   "origen": "chatgpt-web"
 }

@@ -4,40 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El segundo caso de Indira Ramos interesa a lectores de novela negra sobre crímenes antiguos y límites de la justicia. La inspectora regresa de su excedencia y debe colaborar con Iván Moreno, a quien oculta un secreto. La aparición de las huellas de un antiguo fugitivo abre una investigación sobre posibles asesinatos posteriores.",
+      "texto": "El segundo caso de Indira Ramos se dirige a lectores adultos de novela negra que disfrutan con investigaciones condicionadas por límites legales. Las otras niñas enfrenta a la inspectora con un antiguo asesino cuyo delito ha prescrito, mientras sus propios secretos complican el regreso al trabajo policial.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Indira vuelve a Madrid después de casi tres años apartada del servicio y encuentra indicios sobre un criminal que vive con otra identidad. Su asesinato conocido ha prescrito, de modo que la policía necesita pruebas de nuevos delitos para detenerlo. La investigación se complica por las tensiones personales entre la inspectora e Iván Moreno.",
+      "texto": "La aparición de unas huellas dactilares reactiva el interés policial por un criminal que vive con otra identidad. La prescripción de su antiguo asesinato impide actuar por aquel delito, de modo que la investigación debe encontrar hechos posteriores. El conflicto profesional se entrelaza con la relación personal entre dos investigadores.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las otras niñas se presenta como una edición especial limitada de verano en formato de bolsillo. El volumen corresponde a la segunda entrega de Indira Ramos y conserva la investigación de un antiguo fugitivo cuyo crimen ha prescrito. La publicación reúne 416 páginas sin anunciar capítulos adicionales ni cambios narrativos.",
+      "texto": "Las otras niñas aparece en esta presentación especial limitada de verano como libro de bolsillo de Penguin Bolsillo. Publicada el 2 de julio de 2026, contiene 416 páginas y corresponde al segundo volumen de la trilogía Indira Ramos. La novela también puede leerse en formato digital o escucharse en audiolibro.",
       "evidencias": [
         "titulo",
         "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
         "saga_amazon",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Indira Ramos. La trilogía reúne Las otras niñas junto a El buen padre e Indira, por lo que permite seguir los tres casos de la inspectora. En Las otras niñas, la investigación se centra en un antiguo asesino cuyo delito ha prescrito. Indira continúa la serie con el hallazgo de varios cadáveres sin relación aparente y nuevas tensiones dentro del equipo policial.",
+      "texto": "El buen padre introduce a Indira Ramos mediante una investigación contrarreloj sobre secuestros y un asesinato. Las otras niñas desplaza el problema hacia un criminal protegido por la prescripción de su delito. Indira continúa la trilogía con varios cadáveres aparentemente inconexos y nuevas tensiones dentro del equipo policial.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
+        "afines_catalogo",
         "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788410352476",
         "isbn-9788417910990"
       ]
     }
@@ -45,6 +48,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2c0913751295c684",
+  "fuente_hash": "4136638c3ee709d9",
   "origen": "copilot-web"
 }

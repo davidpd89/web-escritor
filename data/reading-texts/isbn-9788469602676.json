@@ -4,31 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes siguen la saga Astérix con gusto por el humor de enredo encuentran aquí un viaje de choque cultural. René Goscinny y Albert Uderzo trasladan la acción a una isla donde el orgullo pesa tanto como los golpes.",
+      "texto": "De 7 a 9 años, este álbum resulta recomendable para lectores infantiles de aventuras cómicas con viajes y enfrentamientos contra los romanos. Astérix y Obélix acompañan a un prisionero hasta Córcega para ayudar a sus habitantes. El humor se apoya en el carácter orgulloso de los isleños y en los abusos de la autoridad romana.",
       "evidencias": [
-        "saga_amazon",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación editorial sitúa la lectura entre los 7 y los 9 años. Sus 48 páginas presentan una aventura completa de Astérix en formato de cómic, con dibujos de Albert Uderzo y traducción de Víctor Mora. Está disponible en tapa dura y Kindle, dos opciones para seguir una historia apoyada en la narración gráfica.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "genero_amazon",
         "otros_papeles",
+        "traduccion",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Astérix en Helvecia comparte el tono cómico de la serie Astérix y la traducción de Víctor Mora, aunque aquí el motor es devolver a un prisionero a su tierra para frenar los abusos del pretor. El cambio de escenario desplaza los chistes hacia el carácter susceptible de los isleños.",
+      "texto": "Astérix en Helvecia comparte con este álbum el protagonismo del héroe galo y un destino geográfico concreto. Los laureles del César pertenece igualmente a sus aventuras, pero remite a un objetivo diferente. Astérix en Córcega destaca por la ayuda a un prisionero y el enfrentamiento con el pretor que explota a los habitantes de la isla.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
-        "traduccion",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788469602638"
+        "isbn-9788469602638",
+        "isbn-9788469602652"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fcee3869ad7f6a6f",
-  "origen": "gemini-web"
+  "fuente_hash": "8899821ddd30c0a5",
+  "origen": "copilot-web"
 }

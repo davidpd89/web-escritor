@@ -1,31 +1,42 @@
 {
   "id": "isbn-9788498292336",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Las ascensiones de Walter Bonatti interesan a lectores de memorias de montaña y de la historia del alpinismo. El autor recuerda expediciones al K2, el Pilar del Dru y el Cervino durante los años 50 y 60. También explica por qué abandonó la escalada para dedicarse a explorar territorios remotos.",
+      "texto": "De interés para aficionados a la montaña y a la no ficción de riesgo que busquen un balance vital tras la edad de oro del alpinismo. Walter Bonatti repasa 256 páginas traducidas por Pilar González Rodríguez.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "numero_paginas",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Conecta los años cincuenta y sesenta del alpinismo clásico —con el Gran Capucin, el K2, el Pilar del Dru, el Frêney, el Gasherbrum IV y el Cervino— con la salida hacia el reportaje de exploración. Walter Bonatti examina las tensiones humanas de la cordada y el abandono en la cima desde una autobiografía sobria. Sus 256 páginas, en traducción de Pilar González Rodríguez, priorizan la ética del testimonio sobre la épica.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Montañas de una vida comparte con Soledad el interés por la experiencia personal de los alpinistas ante desafíos extremos. Benjamin Védrines centra su testimonio en los Drus. Walter Bonatti reconstruye una trayectoria más amplia, con expediciones al K2 y otras cumbres, además de reflexionar sobre su retirada del alpinismo.",
+      "texto": "Con Conquistadores de lo inútil comparte el horizonte de la alta montaña europea y asiática, aunque allí pesa más la épica colectiva. Frente a Soledad: Mi cita con los Drus, aquí el arco abarca décadas y el cambio de oficio.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498297454"
+        "isbn-9788498291445"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8073ce970c12d8db",
-  "origen": "copilot-web"
+  "fuente_hash": "395d486350776529",
+  "origen": "gemini-web"
 }

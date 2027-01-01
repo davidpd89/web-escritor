@@ -4,31 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores infantiles atraídos por las expediciones extraordinarias, esta entrega de Julio Verne para niños plantea una aventura de exploración subterránea. Una inscripción antigua impulsa a un profesor, su sobrino y un guía a internarse en un volcán islandés, donde el interés científico se mezcla con el riesgo de lo desconocido.",
+      "texto": "Desde los 12 años, conviene a quien quiera leer la expedición de Lidenbrock con la inscripción de Arne Saknussemm como punto de partida. El profesor de mineralogía baja con su sobrino Axel y el guía Hans por la chimenea del Snæfellsjökull. Son 336 páginas en tapa dura o blanda.",
       "evidencias": [
-        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "formatos_disponibles"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La edad indicada parte de los 12 años y la extensión llega a 336 páginas. Se ofrece en tapa dura, tapa blanda y audiolibro, así que puede leerse en papel o escucharse por capítulos. El desciframiento de la inscripción de Arne Saknussemm pide cierta paciencia al principio.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Viaje al centro de la Tierra y El viaje al centro de la tierra comparten la expedición hacia el interior del planeta y el interés por la exploración científica. Esta edición pertenece a la colección Julio Verne para niños y se presenta en tapa dura, mientras que las otras permiten acercarse al mismo relato desde colecciones diferentes.",
+      "texto": "Julio Verne reúne tres relatos conocidos en un solo volumen, útil si se prefiere probar varias historias antes que una expedición larga. Viaje alrededor de la luna cambia el volcán islandés por el espacio. Aquí todo gira en torno a Axel, Hans y la bajada por el Snæfellsjökull.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788467756791",
-        "isbn-9788467050660",
-        "isbn-9788497946124"
+        "isbn-9788476347812"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2c4a41a215d04e43",
-  "origen": "copilot-web"
+  "fuente_hash": "5dfb3044474e64aa",
+  "origen": "meta-web"
 }

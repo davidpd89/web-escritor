@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, para lectores juveniles que aceptan una historia de pérdida en 208 páginas. Conor despierta siete minutos tras la medianoche y halla un monstruo en su ventana. Su madre sigue un tratamiento arduo y el visitante quiere la verdad.",
+      "texto": "A partir de 12 años, acompaña a lectores jóvenes y adultos que buscan una fábula breve sobre el duelo sin edulcorantes. Patrick Ness condensa en 208 páginas, traducidas por Carlos Jiménez Arribas, las visitas nocturnas a Conor.",
       "evidencias": [
         "edad_recomendada",
+        "autores",
         "numero_paginas",
+        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación parte de los 12 años, aunque el tema es delicado. Hay una madre enferma, pesadillas casi cada noche y dificultad para aceptar la pérdida. El monstruo es antiguo y distinto del esperado, más exigente que terrorífico.",
+      "texto": "Doce años marcan un umbral razonable para afrontar una enfermedad grave y la aceptación de la pérdida. Las escenas oníricas y la exigencia de verdad pueden resultar duras si hay un duelo reciente.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,27 +23,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Mezcla malicia, humor y conmoción alrededor de los lazos que unen a la vida. Conor no teme solo al monstruo de la ventana, sino a decir lo que evita. La verdad pedida convierte la visita nocturna en centro emocional.",
+      "texto": "Una criatura antigua irrumpe tras la medianoche para exigir relatos honestos más allá del miedo nocturno. El conflicto enfrenta la negación del niño con la realidad clínica de su madre.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Luna nueva pertenece a la saga Crepúsculo y pone el foco en Edward y el romance sobrenatural. Un monstruo viene a verme usa lo sobrenatural para hablar de Conor y su madre enferma. Cambia la saga romántica por una novela breve sobre aceptar la pérdida.",
+      "texto": "Con Un monstruo viene a verme: A Partir de una idea de Siobhan Dowd comparte el núcleo emocional, aunque aquí se lee en el sello de bolsillo de Penguin. Frente a De hombres a monstruos, sustituye la epopeya coral por una habitación y una herida íntima.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788416588114",
-        "isbn-9788466332972"
+        "isbn-9788466358194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0a03adc7ef92338a",
-  "origen": "meta-web"
+  "fuente_hash": "f07b9da4a55f4e62",
+  "origen": "gemini-web"
 }

@@ -4,19 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer título de la Biblioteca John Scalzi para los lectores que buscan una premisa de ciencia ficción militar con ironía y reclutamiento de ancianos. El volumen reúne 304 páginas traducidas por Rafael Marín.",
+      "texto": "La vieja guardia inicia una serie de seis libros para lectores desde los 16 años interesados en ciencia ficción militar y rejuvenecimiento. El reclutamiento de ancianos en un ejército espacial plantea un intercambio entre recuperar la juventud y perder la posibilidad de volver a la Tierra. La guerra convierte esa segunda vida en una obligación peligrosa.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "traduccion",
-        "afines_catalogo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 16 años, conviene a quienes toleran el combate espacial duro, las bajas constantes y las referencias explícitas al deseo y al sexo tras el rejuvenecimiento corporal. El tono burlón amortigua la crudeza del frente.",
+      "texto": "Desde los 16 años se recomienda esta historia de guerra espacial protagonizada por personas mayores que reciben cuerpos jóvenes. La novela incluye combates contra especies alienígenas, riesgo de muerte y referencias al deseo sexual recuperado. El reclutamiento implica abandonar definitivamente la Tierra y asumir una vida militar sin retorno.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -24,21 +21,19 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "A los sesenta y cinco años, 1.022 reclutas reciben cuerpos juveniles para defender colonias remotas sin poder volver a la Tierra. El conflicto enfrenta el vigor recuperado con una guerra de desgaste sin retorno.",
+      "texto": "Un grupo de 1.022 ancianos se incorpora a las Fuerzas de Defensa Coloniales al cumplir sesenta y cinco años. La tecnología les proporciona cuerpos jóvenes sin borrar sus recuerdos ni su experiencia. El conflicto enfrenta las posibilidades de una nueva juventud con la obligación de combatir por planetas deshabitados y renunciar al regreso.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La vieja guardia nº 01/06 comparte el arranque de la campaña de Scalzi, aunque esta edición funciona como puerta de entrada de precio especial. Frente a La humanidad dividida, conserva la premisa de reclutamiento pero cambia el tono hacia una escala más coral.",
+      "texto": "La vieja guardia presenta también el reclutamiento de ancianos rejuvenecidos para una guerra espacial, aunque su descripción sitúa el alistamiento a los setenta y cinco años. Esta edición de comienzo de serie lo establece a los sesenta y cinco. La humanidad dividida muestra una fase posterior del conflicto, centrada en la política de la Unión Colonial.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445013281",
         "isbn-9788445018033"
       ]
     }
@@ -46,6 +41,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "081610be0efb6f3c",
-  "origen": "gemini-web"
+  "fuente_hash": "3e4ece70547aa243",
+  "origen": "copilot-web"
 }

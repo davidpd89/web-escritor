@@ -1,31 +1,36 @@
 {
   "id": "isbn-9788413846507",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectores que estudian las controversias políticas y sociales surgidas alrededor de la vacunación durante la pandemia. Alexandra Henrion Caude cuestiona las decisiones institucionales y empresariales relacionadas con el ARN mensajero, desde una postura crítica que incluye afirmaciones científicamente controvertidas.",
+      "texto": "Quien cuestiona cómo se aprobaron las vacunas de ARN mensajero encontrará aquí una crítica frontal. Alexandra Henrion Caude señala a Pfizer, BioNTech y Moderna y a los gobiernos que impulsaron su uso masivo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El COVID-19 sirve de punto de partida para discutir transparencia, controles y riesgos genéticos. El enfoque desconfía de dejar la salud en manos de intereses políticos y corporativos.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alarga tu esperanza de vida plantea la posibilidad de intervenir sobre procesos biológicos asociados al envejecimiento. Los aprendices de brujo aborda las intervenciones biotecnológicas desde el cuestionamiento de las decisiones sanitarias y los intereses empresariales, con un enfoque polémico sobre la vacunación.",
+      "texto": "Crónica de una sociedad intoxicada critica el consumo de medicamentos y la industria sanitaria en España. Los aprendices de brujo se concentra, en cambio, en el ARN mensajero y en la pandemia.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788466391467"
+        "isbn-9788411002271"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "17eb5ef5d309671f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "cccab123a86944a6",
+  "origen": "meta-web"
 }

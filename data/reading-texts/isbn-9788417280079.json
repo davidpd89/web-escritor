@@ -1,39 +1,39 @@
 {
   "id": "isbn-9788417280079",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La caricatura de tragedia en cuatro jornadas interesa a los lectores de teatro cómico en verso. Pedro Muñoz Seca parodia los dramas románticos sin acritud contra el género, según Jacinto Benavente.",
+      "texto": "La parodia de los dramas románticos de Pedro Muñoz Seca interesa a lectores de teatro cómico y literatura clásica. La venganza de Don Mendo utiliza las convenciones del género para convertirlas en situaciones humorísticas. Jacinto Benavente destaca su carácter de broma literaria sin ataques directos a otras obras.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La broma literaria no alude a ninguna obra determinada ni pretende ser el Quijote de los dramas románticos. Su enfoque es divertirse el primero con la parodia, sin que nadie pueda darse por ofendido.",
+      "modulo": "encaje_documentado",
+      "texto": "La venganza de Don Mendo transforma el lenguaje solemne del drama romántico en materia de burla teatral. Su humor nace de exagerar recursos propios de las tragedias históricas, sin plantearse como una crítica contra una pieza concreta. La estructura en cuatro jornadas mantiene la forma dramática mientras altera su tono.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Yerma también es teatro en verso, poema trágico en tres actos de Federico García Lorca. Don Mendo invierte ese tono: caricatura de tragedia para reírse de los dramas románticos.",
+      "texto": "La Venganza de Don Mendo ofrece el mismo texto teatral en otra edición. Sainetes medievales comparte el uso del verso y la ambientación histórica para producir humor escénico, pero José Cedena reúne piezas breves contemporáneas. Pedro Muñoz Seca construye una parodia de los grandes dramas románticos.",
       "evidencias": [
-        "afines_catalogo",
-        "titulo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788420675732"
+        "isbn-9788497407731",
+        "isbn-9788416968589"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2066ea70d5db6d5b",
-  "origen": "meta-web"
+  "fuente_hash": "b48442ecfce3a5fe",
+  "origen": "copilot-web"
 }

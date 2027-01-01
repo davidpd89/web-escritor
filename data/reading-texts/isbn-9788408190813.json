@@ -4,45 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 12 años, resulta útil para quienes deseen leer el relato de supervivencia de Daniel Defoe en una edición completa con traducción de Carlos Pujol. Mantiene el pulso de crónica insular.",
+      "texto": "Los 28 años de supervivencia de Robinson Crusoe en una isla tropical ofrecen una aventura para lectores desde los 12 años. Daniel Defoe desarrolla las dificultades de vivir aislado y construir una existencia con recursos limitados. La novela también examina la necesidad de compañía y cooperación humana.",
       "evidencias": [
-        "edad_recomendada",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Marcado desde los 12 años, el aislamiento prolongado y la precariedad material sostienen su dureza. No busca el sobresalto gratuito, sino el desgaste de resistir en soledad.",
+      "texto": "Desde los 12 años, esta novela presenta un naufragio, aislamiento prolongado y dificultades constantes para sobrevivir. Robinson pasa 28 años lejos de su entorno habitual y debe adaptarse a una isla remota. La soledad y el riesgo físico forman parte de una lectura extensa que también aborda la capacidad de superar adversidades.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Articula veintiocho años de permanencia forzosa como aprendizaje técnico, moral y de superación personal. El conflicto gira en torno a organizar la existencia y recuperar el hermanamiento con sus semejantes. Con traducción de Carlos Pujol, equilibra crónica de recursos y relato de viaje.",
+      "texto": "Robinson Crusoe utiliza el naufragio de un joven inglés para explorar la supervivencia sin los recursos de la sociedad de origen. El protagonista debe aprender a sostener su vida durante décadas en una isla tropical. El conflicto combina obstáculos materiales, aislamiento y la necesidad de relacionarse con otros seres humanos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "traduccion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La edición presenta la traducción de Carlos Pujol en su encuadernación de tapa dura de Austral Editorial, pensada como un ejemplar duradero. También dispone de su edición en Kindle.",
+      "texto": "Esta edición especial de Robinson Crusoe incorpora la traducción de Carlos Pujol y se presenta en tapa dura. Sus 512 páginas recogen la novela de Daniel Defoe publicada originalmente en 1719. El volumen permite seguir la experiencia del náufrago durante sus 28 años de aislamiento.",
       "evidencias": [
         "traduccion",
         "edicion",
-        "formatos_disponibles"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Las Aventuras de Tom Sawyer, centrada en la travesura compartida, aquí domina el ingenio solitario en un entorno hostil. Con Fable: Libro Uno comparte el peligro marítimo, en clave fantástica.",
+      "texto": "Fable también desarrolla aventuras en un entorno marítimo peligroso, aunque su conflicto incorpora personajes que buscan aprovecharse de otros. Las Aventuras de Tom Sawyer comparte el protagonismo juvenil y el descubrimiento de situaciones nuevas. Robinson Crusoe concentra la narración en la supervivencia individual durante un aislamiento de 28 años.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788467768695"
@@ -52,6 +51,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a60490c77366c0af",
-  "origen": "gemini-web"
+  "fuente_hash": "7adb038278ffc638",
+  "origen": "copilot-web"
 }

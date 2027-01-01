@@ -4,23 +4,26 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primer volumen de La villa de las telas, indicado para quienes quieren entrar en el ciclo desde la llegada de Marie al servicio de los Melzer. El contraste entre la cocina y los bailes de invierno marca el arranque.",
+      "texto": "Puerta de entrada a La villa de las telas para quienes buscan sagas corales de principios del siglo XX. Con 624 páginas en Plaza & Janés, arranca en el Augsburgo de 1913 y lleva traducción de Marta Mabres Vicens.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas",
+        "traduccion"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Une el aprendizaje de una huérfana en el hogar textil con la distancia de Paul respecto a la vida mundana. Sus 624 páginas sientan las tensiones que recorrerán la serie.",
+      "texto": "La llegada de Marie desde un orfanato a la cocina de los Melzer cruza vidas de servicio y alta burguesía en la industria textil. El vínculo con Paul desafía las expectativas del baile de invierno y destapa un secreto familiar.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a El legado de la villa de las telas, donde la familia ya afronta crisis de posguerra, este volumen expone la formación del vínculo. Con La mansión. Tiempos de tormenta comparte el peso de los secretos domésticos.",
+      "texto": "El legado de la villa de las telas lleva la familia a la posguerra con nuevas tensiones, lejos del arranque en la cocina. Con La mansión. Tiempos de tormenta comparte el gusto por las casonas, pero cambia el reparto y su historia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -34,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8781096082f93364",
+  "fuente_hash": "134e42c768a7568f",
   "origen": "gemini-web"
 }

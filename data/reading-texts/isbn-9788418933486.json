@@ -4,27 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El cuarto libro de Ana Shirley la sitúa ya graduada y lejos de su prometido Gilbert. Lucy Maud Montgomery la pone tres años al frente del Instituto Summerside, contándolo en cartas sobre caseras, rencillas y una alumna.",
+      "texto": "Nueve a doce años define el público de esta entrega epistolar sobre el primer empleo y la vida en el pueblo. Lucy Maud Montgomery sigue a Ana Shirley en Summerside, en la traducción de Catalina Muñoz. Incluye ilustraciones de Giselfust.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "autores",
+        "traduccion",
+        "otros_papeles"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Nueve a doce años se ajusta a un tono amable centrada en roces vecinales, caseras exigentes y afecto hacia una alumna. No contiene episodios duros ni conflictos extremos. Predomina el optimismo cotidiano.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Summerside funciona como una prueba de su independencia: dirigir el instituto y ganarse a la familia más prominente del pueblo. Las cartas que le escribe a Gilbert mezclan su día a día con las ancianas caseras, su estricta ama de llaves y la relación que establece con una de sus alumnas.",
+      "texto": "Arranca cuando Ana asume la dirección del Instituto Summerside durante tres años y relata a Gilbert sus choques con la familia local. El conflicto reside en ganarse un lugar lejos del hogar sin perder su carácter. Las cartas ordenan el relato.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Anne de Tejas Verdes devuelve a Ana a la granja remota de Canadá donde necesitaban brazos para el campo. En Álamos Ventosos ya es directora y prometida, así que el conflicto pasa de adaptarse a una casa a sostener su autoridad.",
+      "texto": "Conecta con Ana, la de Ingleside en el calor familiar de Lucy Maud Montgomery, pero aquí la prueba es la autoridad docente lejos de casa en vez de la crianza numerosa. Frente a Anne de Tejas Verdes: 13 (El jardín invisible), ofrece una etapa intermedia más luminosa.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788411318389",
         "isbn-9791399083484"
       ]
     }
@@ -32,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "5793f94aebc06980",
-  "origen": "meta-web"
+  "fuente_hash": "f3de46111531984e",
+  "origen": "gemini-web"
 }

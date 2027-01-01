@@ -4,18 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a lectores infantiles que siguen la colección en orden, porque es su segundo libro. Astérix y Obélix viajan a la lejana Lutecia a por una hoz de oro para Panoramix.",
+      "texto": "Segundo álbum de Astérix, recomendable para aficionados al cómic de humor que disfrutan de expediciones con enredo. Albert Uderzo y René Goscinny envían al héroe y a Obélix a Lutecia tras romperse la herramienta de Panoramix.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "El corte marcado a partir de 14 años se acompaña de 48 páginas en Editorial Bruño, una medida breve de álbum gráfico. La traducción de Jaime Perich figura en esta edición en tapa dura y formato digital.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
+        "editorial",
+        "traduccion",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Astérix el galo abre la serie, mientras que esta entrega ya pone a la pareja en camino por un encargo concreto. Astérix y los godos también los saca de la aldea, pero para rescatar al druida raptado.",
+      "texto": "A diferencia de Astérix el galo, que abre la serie, este viaje desplaza la acción fuera de la aldea hacia Lutecia. Con Astérix y los godos comparte el dúo protagonista, pero cambia el rumbo del encargo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788469602508",
@@ -26,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a4a1f72580f48186",
-  "origen": "meta-web"
+  "fuente_hash": "c06e328e41a38493",
+  "origen": "gemini-web"
 }

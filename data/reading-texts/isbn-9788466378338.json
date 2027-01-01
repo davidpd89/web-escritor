@@ -4,35 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a las lectoras de la saga Outlander que han seguido a sus personajes a lo largo de miles de páginas. El volumen reúne sus relatos y sus novelas breves inéditas en español para completar algunos huecos de sus historias.",
+      "texto": "Una antología de relatos y novelas cortas vinculadas a Outlander para quienes ya conocen su reparto y desean explorar márgenes. Reúne 656 páginas en Penguin Bolsillo, traducidas por Laura Fernández Nogales.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas",
+        "editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra cubre lagunas y bifurcaciones nacidas del tronco de Forastera sin exigir el arco de una única campaña. El conflicto se reparte en episodios autónomos que amplían lealtades y ángulos secundarios.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "A partir de la historia de Forastera, las piezas apuntan en direcciones nuevas dentro del mismo mundo. Sus 656 páginas en bolsillo se leen como colección, no como entrega numerada de la saga.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Forastera es la primera entrega de la saga Outlander, para empezar el viaje completo. Siete piedras para resistir o caer presupone ese mundo y rellena huecos con relatos breves.",
+      "texto": "Frente a Ecos del pasado, que sostiene una trama troncal de largo aliento, aquí la lectura se fragmenta en piezas breves. Con Cuenta a las abejas que me fui comparte el mismo mundo, pero evita el peso de un cierre cronológico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466377782"
+        "isbn-9788466377706",
+        "isbn-9788466377720"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "2b40e057c1f4ae10",
-  "origen": "meta-web"
+  "fuente_hash": "2b255b36faa2c850",
+  "origen": "gemini-web"
 }

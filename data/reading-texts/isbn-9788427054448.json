@@ -4,16 +4,18 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Primera parte de Herencia oscura, dirigida a lectores desde los 16 años que buscan romantasy con rivalidad política. El matrimonio impuesto entre dos adversarios sirve de base a una relación de desconfianza y atracción, mientras la protagonista intenta dominar una magia peligrosa.",
+      "texto": "Apertura de Herencia oscura, pensada desde 16 años para quienes buscan fantasía romántica con intriga dinástica en 480 páginas. Rebecca Robinson enfrenta a Vaasa Kozár y a Reid de Mireh, con traducción de Pilar de la Peña Minguell.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial"
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada a partir de 16 años. Incluye amenazas de muerte, manipulación familiar, un matrimonio impuesto y planes de invasión militar. La relación romántica comienza bajo condiciones de desconfianza y presión política, mientras la protagonista teme sufrir el mismo destino mortal que su madre.",
+      "texto": "Marcada desde 16 años, la novela gira en torno a un enlace forzado con fines de invasión, maldiciones mortales y complots fraternos. El componente bélico y la desconfianza constante pesan más que el humor.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -21,40 +23,41 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Fantasía romántica de intrigas dinásticas y alianza entre enemigos. Vaasa debe enfrentarse a una herencia mágica que teme mortal y a las maniobras de su hermano; Reid le ofrece conocimiento a cambio de apoyo político, complicando los límites entre estrategia y deseo.",
+      "texto": "Comprometida por su hermano para provocar una guerra, Vaasa acepta la boda con la idea de escapar y acaba pactando con Reid sobre su magia. El conflicto mide la desconfianza mutua ante un plan de invasión.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Edición de tapa dura con cantos tintados publicada por Martínez Roca en 2025. Incorpora la traducción al castellano de Pilar de la Peña Minguell y presenta el primer volumen de Herencia oscura en un formato de especial interés para coleccionistas de romantasy.",
+      "texto": "Ediciones Martínez Roca publica el 3 de septiembre de 2025 esta tirada en tapa dura con cantos tintados y 480 páginas, traducida por Pilar de la Peña Minguell. Su acabado distingue el inicio de Herencia oscura frente a las ediciones en tapa blanda, Kindle o audiolibro.",
       "evidencias": [
-        "titulo",
         "edicion",
+        "editorial",
         "fecha_publicacion",
+        "numero_paginas",
+        "saga_amazon",
         "traduccion",
-        "saga_amazon"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El malvado y la maldita es la continuación directa, indicada para quien quiera seguir el conflicto abierto en este primer volumen. Rose in chains también propone fantasía romántica atravesada por relaciones de poder, aunque su premisa se articula alrededor del cautiverio.",
+      "texto": "Frente a El malvado y la maldita, establece el pacto inicial y la sospecha antes del segundo tramo de la pareja. Con Rose in chains comparte el gancho de fantasía romántica con cantos tintados, pero prioriza una boda estratégica con fines de conquista.",
       "evidencias": [
         "afines_catalogo",
-        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427055414",
-        "isbn-9788408307464"
+        "isbn-9788408307464",
+        "isbn-9788427055414"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "54c3f2aeba69eb56",
-  "origen": "copilot-web"
+  "fuente_hash": "ed0d5f1ab56ac345",
+  "origen": "gemini-web"
 }

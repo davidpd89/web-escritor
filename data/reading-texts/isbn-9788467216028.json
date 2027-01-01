@@ -4,27 +4,29 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a coleccionistas de Rosa Montero que buscan su repertorio completo: la entrada reúne la referencia de Círculo de Lectores junto a los títulos del catálogo afín. Más que adelantar el argumento, funciona como ficha de localización para completar estanterías.",
+      "texto": "Historia Del Rey Transparente pertenece a la narrativa fantástica de Rosa Montero y puede interesar a lectores de ese género. Es una novela extensa, de alrededor de 480 páginas, publicada en esta edición por Círculo de Lectores en 2005. Su lectura requiere más continuidad que la de los textos breves de la autora.",
       "evidencias": [
-        "autores",
-        "editorial",
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "genero_amazon",
+        "sinopsis_editorial",
+        "numero_paginas",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El asiento ofrece una lectura de consulta centrada en el ejemplar de 2005 en Barcelona, sin desarrollar trama ni conflicto en su nota. Quien acude a él comprueba datos de edición antes de decidir su compra.",
+      "texto": "Historia Del Rey Transparente se presenta como una novela de Rosa Montero dentro de la fantasía. La extensión de esta edición permite anticipar una lectura larga, no una colección de piezas independientes. El volumen corresponde a una publicación de Círculo de Lectores de 2005.",
       "evidencias": [
         "sinopsis_editorial",
-        "fecha_publicacion"
+        "genero_amazon",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Estuche Bruna Husky, concebido como conjunto de serie con vocación narrativa, este registro queda en una nota de catálogo. Con La ridícula idea de no volver a verte comparte el vínculo con el archivo de la autora, pero sin ofrecer aquí el gancho ensayístico o íntimo del volumen.",
+      "texto": "El estuche Bruna Husky también reúne narrativa de Rosa Montero con componentes alejados del realismo cotidiano, aunque sus novelas forman una serie protagonizada por Bruna Husky. La ridícula idea de no volver a verte se aproxima a la experiencia real de Marie Curie y al duelo personal. Historia Del Rey Transparente pertenece a su vertiente fantástica.",
       "evidencias": [
         "afines_catalogo",
+        "genero_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
@@ -36,6 +38,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cbfe9b4e11d3de6c",
-  "origen": "gemini-web"
+  "fuente_hash": "ccad9759b2fb2c0f",
+  "origen": "copilot-web"
 }

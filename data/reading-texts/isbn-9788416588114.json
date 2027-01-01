@@ -4,15 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 12 a 17 años, Conor y su madre enferma hacen esta novela adecuada para quien busca una historia familiar con un monstruo. La visita llega siete minutos después de la medianoche y no coincide con la pesadilla que él esperaba.",
+      "texto": "De 12 a 17 años, convence a quienes buscan una historia breve sobre el duelo sin moralinas ni artificios. En 208 páginas de Nube de Tinta, traducidas por Carlos Jiménez Arribas, Patrick Ness sigue las visitas nocturnas a Conor.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "editorial",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Conor recibe al monstruo en una lectura marcada de 12 a 17 años. El tratamiento de su madre, la pesadilla repetida y la dificultad para aceptar la pérdida son los contenidos que pueden doler a lectores sensibles.",
+      "texto": "Entre los 12 y los 17 años se asume la dureza de una enfermedad oncológica y el desgarro de aceptar la pérdida. Las apariciones oníricas y el reclamo de verdad pueden remover en exceso a quien atraviesa un duelo reciente.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,26 +24,29 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un monstruo antiguo se presenta en la ventana y exige a Conor lo más peligroso: la verdad. Entre la enfermedad de su madre y sus pesadillas, el relato explora los lazos que unen a la vida cuando aceptar la pérdida cuesta.",
+      "texto": "Siete minutos después de la medianoche, una criatura antigua irrumpe en la ventana de Conor para exigir honestidad más allá de sus pesadillas habituales. El conflicto enfrenta el refugio en la negación con la realidad clínica de su madre.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ladrona de libros sigue a una niña alemana de nueve años dada en adopción hasta el final de la II Guerra Mundial. Aquí el centro es Conor, su madre en tratamiento y un monstruo que le pide la verdad en plena noche.",
+      "texto": "Frente a Un monstruo viene a verme, conserva el mismo núcleo de duelo y ternura en la edición de Nube de Tinta, con un recorrido idéntico de páginas. Con De hombres a monstruos cambia la habitación y la herida íntima por una guerra coral de gran metraje.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788499088075"
+        "isbn-9788466362399",
+        "isbn-9788466358194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f588006060121eac",
-  "origen": "meta-web"
+  "fuente_hash": "aa827391161d5a3f",
+  "origen": "gemini-web"
 }

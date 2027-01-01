@@ -4,34 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a lectores de Austen que quieren su primera obra con parodia gótica. Catherine Morland, fantasiosa y lectora de novelas de fantasmas, busca aventuras y misterios. Su entorno, en cambio, solo piensa en buscarle un marido conveniente.",
+      "texto": "La abadía de Northanger interesa a lectores de clásicos con humor literario y protagonistas influidas por sus lecturas. Catherine Morland interpreta el mundo a través de las novelas góticas que tanto disfruta. Sus deseos de misterio chocan con un entorno preocupado por encontrarle un matrimonio conveniente.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Se presenta como el Quijote de las novelas de fantasmas por su protagonista y su parodia. Apareció después de la muerte de Austen por un editor negligente. Referencias literarias y humor sostienen sus 272 páginas.",
+      "texto": "La fascinación de Catherine Morland por las historias de fantasmas transforma sus expectativas sobre la vida cotidiana. La protagonista desea experimentar aventuras mientras su entorno se ocupa de las convenciones matrimoniales. Jane Austen utiliza esa distancia entre imaginación y realidad para parodiar los excesos de la novela gótica.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Alma la ofrece en tapa dura dentro de Clásicos ilustrados, con dibujos de Giselfust. La traducción es de Laura Fernández y también está en Kindle. Ilustración y nueva versión distinguen esta edición.",
+      "texto": "La abadía de Northanger cuenta con traducción de Laura Fernández e ilustraciones de Giselfust. El volumen presenta la parodia de las novelas góticas de Jane Austen en una edición ilustrada. Las imágenes acompañan una historia donde las fantasías literarias de Catherine Morland condicionan su interpretación de las personas y los acontecimientos.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "otros_papeles",
         "traduccion",
-        "formatos_disponibles",
-        "titulo"
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Mansfield Park también cambia la vida de una joven, Fanny Price, al educarla los Bertram. Catherine Morland choca entre sus fantasías góticas y el marido que le buscan. Cambia la educación en casa ajena por la parodia de novelas de fantasmas.",
+      "texto": "Emma también presenta una protagonista cuyas ideas sobre los demás provocan situaciones cómicas y complicaciones sentimentales. Catherine Morland interpreta la realidad mediante sus lecturas góticas, mientras Emma intenta organizar el matrimonio de Harriet Smith. Mansfield Park comparte la crítica de las convenciones sociales, pero adopta un conflicto más centrado en la posición familiar.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,6 +42,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3582b10095a70d22",
-  "origen": "meta-web"
+  "fuente_hash": "e44734c2e1cce42c",
+  "origen": "copilot-web"
 }

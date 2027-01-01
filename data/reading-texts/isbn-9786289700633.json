@@ -1,32 +1,31 @@
 {
   "id": "isbn-9786289700633",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una entrega de 140 páginas dentro de la serie de Fulvio Octavio Mosquera Orejuela para quien busque mensajes de cierre y promesa. Habla en segunda persona sobre etapas que concluyen. Encaja como lectura de ánimo.",
+      "texto": "El despertar espiritual que plantea Fulvio Octavio Mosquera Orejuela interesa a lectores de reflexiones sobre el cambio interior. Misterios del Despertar utiliza una voz que anuncia el final de etapas difíciles y una nueva comprensión de las relaciones humanas. Su enfoque es espiritual y emocional, no narrativo.",
       "evidencias": [
-        "numero_paginas",
-        "saga_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea el tránsito desde la escasez y el desánimo hacia una lectura providencial de lo vivido. No desarrolla trama ni personajes: opera como exhortación continua. Pide sintonía con su registro.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Misterios del Despertar presenta la transformación personal como el cierre de experiencias dolorosas y el comienzo de otra forma de entender a las personas. El discurso se dirige directamente al lector mediante afirmaciones de esperanza y renovación. La idea central es que las dificultades anteriores adquieren sentido durante ese proceso de conciencia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Misterios de mi Evolución, que ataca la idolatría y el fanatismo, aquí domina el anuncio de recompensa y comprensión humana. Comparte el tono de guía directa de la colección.",
+      "texto": "Misterios de la Verdad también relaciona el crecimiento espiritual con la comprensión de las decisiones personales. Misterios de mi Evolución comparte la idea del despertar interior, aunque cuestiona la tendencia a delegar el pensamiento en figuras externas. Misterios del Despertar se centra en la superación de etapas difíciles y la renovación emocional.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
+        "isbn-9786289700657",
         "isbn-9786289610376"
       ]
     }
@@ -34,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "1edbc161e0c8e0f4",
-  "origen": "gemini-web"
+  "fuente_hash": "4ac93f8e3bf08914",
+  "origen": "copilot-web"
 }

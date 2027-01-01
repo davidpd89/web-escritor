@@ -1,47 +1,49 @@
 {
   "id": "isbn-9788411121903",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 9 años, este primer manga de Mientras Yubooh Duerme interesa a aficionados a las escuelas mágicas. La incorporación de la protagonista a una academia llena de fenómenos extraños combina el descubrimiento de nuevas amistades con preguntas sobre los secretos del lugar.",
+      "texto": "El primer volumen de Mientras Yubooh Duerme inicia una aventura de magia escolar para lectores desde los 9 años. Yubooh Rowell entra en la Academia Saturno, donde estudia su amiga Salvia. Los rumores sobre brujos, la luna llena y unos peces que lloran convierten su llegada en una investigación llena de preguntas.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
-        "saga_amazon",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 9 años marcan el comienzo de la edad recomendada para esta historia de fantasía. La Academia Saturno presenta elementos misteriosos, posibles brujos y fenómenos relacionados con la luna llena. Los peces llorones y la presencia de Esteban aportan inquietud, aunque el planteamiento se apoya también en la amistad y la curiosidad escolar.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La edad orientativa comienza a los 9 años y el manga tiene 164 páginas, disponibles en tapa dura y blanda. Este volumen inicia una historia de fantasía escolar donde la curiosidad por la brujería y los sucesos inexplicables impulsa la aventura.",
+      "modulo": "encaje_documentado",
+      "texto": "Mientras Yubooh Duerme comienza con la incorporación de Yubooh Rowell a una escuela rodeada de secretos. Su amistad con Salvia sirve de vínculo inicial con la Academia Saturno. Las sospechas sobre la magia, el misterioso Esteban y la aparición de peces llorones introducen preguntas que impulsan la exploración del lugar.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Planeta Manga: Mientras Yubooh Duerme nº 06 mantiene la ambientación académica y los misterios relacionados con la magia. Mientras este primer volumen presenta el entorno y sus personajes, la sexta entrega intensifica los conflictos vinculados al precio de los poderes.",
+      "texto": "Planeta Manga: Mientras Yubooh Duerme nº 02 continúa las experiencias de Yubooh en la Academia Saturno y debe leerse después de este inicio. Planeta Manga: Mientras Yubooh Duerme n.º 01 (Edición especial) ofrece otra presentación del primer volumen. La historia comienza con la llegada de la protagonista y sus sospechas sobre los secretos de la escuela.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791387921835",
-        "isbn-9791388102066",
         "isbn-9788411122542",
-        "isbn-9791387921811"
+        "isbn-9791387921835",
+        "isbn-9791387921811",
+        "isbn-9791388102066"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ce452fa85b6ab7c4",
-  "origen": "chatgpt-web"
+  "fuente_hash": "7823dadfcb21525d",
+  "origen": "copilot-web"
 }

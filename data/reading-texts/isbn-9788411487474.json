@@ -4,37 +4,41 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La obra interesa a lectores de clásicos sobre la creación artística y el conflicto entre innovación y reconocimiento. Claude Lantier intenta transformar la pintura parisina, pero encuentra la oposición de los círculos académicos. Su relación con Christine y su amistad con Sandoz muestran cómo la ambición creativa afecta a los vínculos personales.",
+      "texto": "Interesa a quien lee a Émile Zola desde su novela más autobiográfica y su amistad con Cézanne. Claude Lantier sueña con revolucionar el arte de París con su estilo innovador y solo encuentra puertas cerradas. Su defensa de Manet, Monet y las vanguardias choca con el conservadurismo de la Academia francesa.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Claude Lantier persigue una renovación de la pintura que las instituciones artísticas de París se resisten a aceptar. Christine, su modelo y compañera sentimental, queda vinculada a una obra que el pintor no consigue terminar. La novela relaciona esa frustración con las tensiones entre amistad, amor y vocación artística.",
+      "texto": "Su defensa de Manet, Monet y las vanguardias choca con el conservadurismo de la Academia francesa. Christine, su modelo y enamorada, sostiene su gran obra inacabada junto al novelista Sandoz. El dolor de la creación incomprendida ordena su ciclo Rougon-Macquart.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La obra cuenta con traducción de José Ramón Monreal Salvador y se presenta en esta edición de tapa dura de Alianza Editorial. Pertenece al ciclo naturalista de los Rougon-Macquart y conserva la historia del pintor Claude Lantier. La relación autobiográfica con la amistad de Zola y Cézanne aporta una clave para interpretar el conflicto artístico.",
+      "texto": "Su tapa dura de Alianza de 2024 trae la traducción de José Ramón Monreal en 520 páginas. Su colección de bolsillo literario lo presenta junto a Germinal o Naná del mismo ciclo. También existe en Kindle y en audiolibro.",
       "evidencias": [
-        "traduccion",
         "edicion",
-        "sinopsis_editorial"
+        "fecha_publicacion",
+        "traduccion",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La obra comparte con Germinal el enfoque naturalista de Émile Zola y la atención a personajes enfrentados a estructuras sociales difíciles de cambiar. Germinal retrata las condiciones del proletariado minero mediante Étienne Lantier. La obra traslada esa tensión al mundo artístico de París y al rechazo de la pintura innovadora.",
+      "texto": "Germinal baja a la mina con Étienne Lantier y su proletariado en huelga. El dinero critica la banca y las altas finanzas del capitalismo. Aquí el frente es el arte parisino y su Academia cerrada.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788413370422",
+        "isbn-9788413375267",
         "isbn-9788491817147"
       ]
     }
@@ -42,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "dbce2fdc41015612",
-  "origen": "copilot-web"
+  "fuente_hash": "8066437b9d6c72cd",
+  "origen": "meta-web"
 }

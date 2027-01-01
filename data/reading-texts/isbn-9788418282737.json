@@ -1,48 +1,46 @@
 {
   "id": "isbn-9788418282737",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a seguidores de la NBA que disfrutan discutiendo temporadas míticas, villanos y dúos con ironía. Shea Serrano plantea en 256 páginas preguntas provocadoras sobre el baloncesto profesional.",
+      "texto": "Los aficionados a la NBA que discuten sobre la mejor temporada de Michael Jordan tienen aquí sus debates con humor. Shea Serrano mezcla los datos de la historia de la liga con preguntas fantásticas, como la de crear un frankenjugador con partes de otros jugadores.",
       "evidencias": [
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Esta nueva edición ampliada en rústica de Contra suma dos capítulos inéditos y las ilustraciones de Arturo Torres. Conserva el cruce entre dato comprobado y ocurrencias como el frankenjugador.",
-      "evidencias": [
-        "edicion",
-        "otros_papeles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "contenido_y_uso",
-      "texto": "Organiza los debates cerrados sobre Michael Jordan, los mates insolentes y los anillos decisivos, con las aportaciones de Reggie Miller. Sirve para las tertulias de afición más que como una cronología exhaustiva.",
+      "modulo": "encaje_documentado",
+      "texto": "Cada pregunta sobre la NBA se responde con argumentos, ilustraciones de Arturo Torres y un tono de conversación entre aficionados. Entran tanto el título más importante como los mates más insolentes.",
       "evidencias": [
         "sinopsis_editorial",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Se aproxima a Jugones de la NBA por el repaso a figuras y épocas de la liga, pero cambia el tono. Aquel apuesta por el perfil directo; este convierte cada tema en un debate humorístico.",
+      "modulo": "esta_edicion",
+      "texto": "Dos capítulos inéditos distinguen esta nueva edición ampliada de Baloncesto (y otras hierbas). Mantiene las ilustraciones de Arturo Torres y los debates sobre Jordan, villanos y dúos de la NBA.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "otros_papeles",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Odio correr se centra en empezar y no abandonar la carrera, desde la experiencia de Brendan Leonard. Baloncesto (y otras hierbas) se dedica, en cambio, a discutir la historia de la NBA.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788413843124"
+        "isbn-9791387955588"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b133ae55f417eb11",
-  "origen": "gemini-web"
+  "fuente_hash": "fdd8020a2daed325",
+  "origen": "meta-web"
 }

@@ -1,29 +1,37 @@
 {
   "id": "isbn-9788418345777",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El análisis funcional de la conducta interesa a quienes desean comprender y modificar hábitos propios o ajenos. Ramón Nogueras Pérez explica cómo el aprendizaje condiciona nuestras decisiones, incluso las aparentemente absurdas. Los ejemplos abarcan desde la educación y el autismo hasta las compras y el diseño de aplicaciones móviles.",
+      "texto": "El análisis funcional de la conducta es la herramienta central de esta introducción a la psicología de Ramón Nogueras Pérez. Interesa a quienes quieren comprender cómo se forman y mantienen los hábitos. Sus ejemplos abarcan el aprendizaje, las decisiones de compra, las aplicaciones móviles y la intervención educativa.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Por qué pollas haces eso explica las conductas aparentemente absurdas mediante los principios del aprendizaje. Parte del análisis funcional desarrollado por Burrhus F. Skinner para estudiar qué circunstancias mantienen o modifican una acción. Aplica este enfoque a situaciones cotidianas y a contextos como las aulas, las empresas y la intervención psicológica.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por qué compramos la burra estudia los mecanismos de persuasión que influyen en nuestras decisiones. Por qué pollas haces eso amplía el análisis hacia el aprendizaje y las consecuencias que mantienen una conducta. Ambos explican comportamientos cotidianos, pero el segundo introduce el análisis funcional como herramienta para modificar hábitos.",
+      "texto": "Por qué compramos la burra estudia cómo funciona la persuasión entre personas, mientras Por qué creemos en mierdas examina los mecanismos del autoengaño. Por qué pollas haces eso amplía el análisis a los principios que explican cualquier conducta aprendida. Su herramienta principal es el análisis funcional, utilizado para comprender y cambiar hábitos.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788418345098"
+        "isbn-9788418345098",
+        "isbn-9791387534196"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ccf4454f3555a7ec",
+  "fuente_hash": "49689512ba0b9c7d",
   "origen": "copilot-web"
 }

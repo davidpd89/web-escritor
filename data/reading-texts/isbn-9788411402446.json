@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788411402446",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños desde los 8 años que siguen al Karasuno lo ven en un amistoso contra el Date Kogyo. Hinata y Kageyama intentan dar la vuelta a la situación ante el muro inexpugnable de sus oponentes.",
+      "texto": "El volumen 26 de Haikyû!! continúa los partidos de Karasuno y está recomendado desde los 8 años. Hinata y Kageyama buscan superar la defensa del Date Kogyo antes del torneo nacional. Conviene comenzar la serie por el primer tomo, ya que este episodio desarrolla técnicas y rivalidades anteriores.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 8 años, este manga presenta competición deportiva, frustración ante los errores y presión por superar a un rival. Hinata y Kageyama deben adaptar su ataque frente al bloqueo del Date Kogyo. La tensión procede del resultado del partido y de la preparación para el campeonato nacional de voleibol.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de 8 años, sus 192 páginas cierran el amistoso contra el Date Kogyo y abren el torneo nacional con el nuevo año. La nueva arma del Karasuno se prueba contra un muro donde el ataque rápido pierde eficacia.",
+      "modulo": "encaje_documentado",
+      "texto": "Haikyû!! nº 26 desarrolla un problema táctico durante el encuentro amistoso entre Karasuno y Date Kogyo. El ataque rápido de Hinata y Kageyama pierde eficacia ante la defensa rival, lo que obliga al equipo a buscar otra solución. La llegada del nuevo año marca además el comienzo de la siguiente competición nacional.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Haikyû!! nº 12/45 empieza las eliminatorias del torneo de primavera en un momento anterior de la serie. Haikyû!! nº 04/45 sigue el manga de deporte, amistad y superación mucho antes de este amistoso con el Date Kogyo.",
+      "texto": "El tomo 25 de Haikyû!! precede al enfrentamiento táctico que desarrolla esta entrega, mientras el tomo 27 abre el Campeonato Nacional de Voleibol de Institutos de Primavera. El volumen 26 funciona como transición entre ambas fases: Hinata y Kageyama intentan superar el bloqueo del Date Kogyo antes de que Karasuno afronte la competición nacional.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9788491747673",
-        "isbn-9788491747758"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b94175ae8326d5f9",
-  "origen": "meta-web"
+  "fuente_hash": "e94c6efd1a7d7453",
+  "origen": "copilot-web"
 }

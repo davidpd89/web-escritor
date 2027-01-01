@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La novela del dictador de Valle-Inclán conviene a lectores de clásicos españoles con lenguaje exigente. Santos Banderas gobierna Santa Fe de Tierra Firme. La obra es de 1926 y suma 328 páginas.",
+      "texto": "Edición de bolsillo con estudio de Margarita Santos Zas, pensada para lectores que quieren rastrear el origen de la novela de dictador en la obra de Ramón María del Valle-Inclán. Relata el fin de la dictadura de Santos Banderas en 328 páginas. Publicado por Alianza Editorial, encaja en quien busca contexto filológico junto al texto.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "editorial",
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El relato sigue el fin de una dictadura con un español de América recreado de forma personal. Su renovación la convirtió en madre de un subgénero. Después lo cultivaron Asturias o García Márquez.",
+      "texto": "La caída de la autocracia en Santa Fe de Tierra Firme se construye con un español sintético que recrea el habla americana en 328 páginas. Enlaza el viaje de 1921 a México con la madurez de Tirano Banderas. Disponible en Alianza Editorial en tapa dura, tapa blanda, Kindle y audiolibro.",
       "evidencias": [
+        "editorial",
+        "numero_paginas",
+        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sonata de otoño presenta al Marqués de Bradomín en sus memorias. La Media Noche mira la Primera Guerra Mundial en relato breve. Tirano Banderas se desplaza a un país americano imaginario.",
+      "texto": "Frente a La Media Noche, desplaza el apunte bélico hacia una arquitectura novelesca completa de poder. Con Tirano Banderas comparte la revuelta contra el tirano, pero aporta el respaldo filológico de esta colección.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788418567926",
+        "isbn-9788490749494",
+        "isbn-9788417782153",
         "isbn-9788491045595"
       ]
     }
@@ -34,6 +39,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "88725c115d1f3923",
-  "origen": "meta-web"
+  "fuente_hash": "f89a4fc18eaaf47a",
+  "origen": "gemini-web"
 }

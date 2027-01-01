@@ -1,53 +1,44 @@
 {
   "id": "isbn-9788498459036",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El clásico de Homero en álbum ilustrado conviene a quien se acerca a los Mini Clásicos en formato breve. Son 24 páginas en tapa blanda dentro de la colección Clásicos, pensadas para lectores jóvenes.",
+      "texto": "Una miniatura de la colección Clásicos pensada para quienes buscan una primera aproximación muy breve a Homero sin enfrentarse a un tomo extenso. Sus 24 páginas condensan el viaje en estampas ágiles, útiles como aperitivo antes de una edición completa. En Algar Editorial funciona mejor como puerta de entrada visual que como estudio del poema.",
       "evidencias": [
-        "sinopsis_editorial",
+        "saga_amazon",
         "autores",
         "numero_paginas",
-        "formatos_disponibles",
-        "saga_amazon"
+        "editorial",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Se indica para lectores de 12 a 17 años, aunque el texto editorial lo presenta en formato de álbum ilustrado para niños pequeños. Conviene mirar el ejemplar antes de elegirlo: son solo 24 páginas en tapa blanda.",
+      "modulo": "edad_y_formato",
+      "texto": "De 12 a 17 años en su franja indicada, en un álbum ilustrado de 24 páginas adaptado para los jóvenes. Está disponible en tapa blanda y audiolibro.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Reducir un clásico a álbum ilustrado propone una toma de contacto breve con Homero. La colección Mini Clásicos lo deja en 24 páginas para lectores jóvenes, frente a ediciones completas del poema.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Odisea en Tiempo de clásicos lleva ilustraciones de Pep Montserrat y texto de Albert Jané y Rafa Mammos. Este Mini Clásicos lo presenta en álbum ilustrado de 24 páginas para niños pequeños.",
+      "texto": "Frente a ODISEA Liberada, pensada como edición portátil de mayor calado, aquí la síntesis es extrema. Con Leo solito la Odisea comparte el propósito divulgativo, aunque sin el planteamiento didáctico de lectura autónoma.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788498253351"
+        "isbn-9788469646137",
+        "isbn-9788410323995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b4efc4123f571c27",
-  "origen": "meta-web"
+  "fuente_hash": "af6a692692bdf269",
+  "origen": "gemini-web"
 }

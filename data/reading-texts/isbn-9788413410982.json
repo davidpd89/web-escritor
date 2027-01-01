@@ -1,58 +1,53 @@
 {
   "id": "isbn-9788413410982",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Para lectores de 10 a 12 años, esta primera novela amplía la experiencia de quienes conocen My Hero Academia. Su enfoque en la formación escolar de los héroes resulta adecuado para aficionados interesados en las relaciones entre alumnos, profesores y familias.",
+      "texto": "Quien tiene entre 10 y 12 años y quiere entrar en My Hero Academia sin el manga puede empezar por esta primera novela. La escuela Yûei prepara a sus alumnos para ser héroes entre el festival deportivo y las prácticas.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Las jornadas abiertas para los padres se sitúan en una franja de 10 a 12 años. La tensión viene de enseñar a las familias lo que vale cada alumno de la especialidad de héroe.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "El festival deportivo y las prácticas en las agencias muestran la formación de héroe como una sucesión de pruebas escolares. Las jornadas para los padres convierten ese aprendizaje en una exhibición ante la familia.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Planeta Cómic presenta en tapa blanda la primera entrega narrativa del universo de My Hero Academia, con traducción de Daruma Serveis Lingüistics S.L. Su particularidad frente a los tomos del manga reside en trasladar las experiencias escolares de los personajes al formato de novela.",
+      "texto": "La traducción de Daruma Serveis Lingüistics S.L. acompaña esta primera novela de Kohei Horikoshi en tapa blanda y Kindle. Sus 188 páginas adaptan el mundo del manga a una lectura narrada.",
       "evidencias": [
-        "edicion",
         "traduccion",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "como_se_utiliza",
-      "texto": "Este volumen funciona como punto de entrada a la colección de novelas vinculadas al manga. Puede leerse como complemento de las aventuras gráficas, prestando atención a las actividades formativas de la escuela Yûei y a la participación de las familias en sus jornadas abiertas.",
-      "evidencias": [
-        "titulo",
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Las 188 páginas ofrecen a los lectores de 10 a 12 años una extensión manejable para iniciarse en la vertiente narrativa de la colección. La familiaridad con el entorno escolar de los personajes puede facilitar el paso desde la lectura de manga hacia textos de mayor continuidad.",
-      "evidencias": [
+        "sinopsis_editorial",
         "numero_paginas",
-        "edad_recomendada",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 05 comparte el universo de los estudiantes que aspiran a convertirse en héroes, pero desarrolla sus aventuras mediante el manga y los enfrentamientos de un torneo. Esta primera novela dedica mayor atención a la experiencia educativa y a la participación familiar.",
+      "texto": "My Hero Academia continúa en su segunda novela con el campamento de la escuela de verano. Esta primera entrega se queda, en cambio, en la Yûei, entre el festival deportivo y las jornadas para los padres.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial",
         "afines_catalogo"
       ],
-      "enlaces": [
-        "isbn-9788491460961"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "0f85afafa2c71c78",
-  "origen": "chatgpt-web"
+  "fuente_hash": "fa11ade259934baf",
+  "origen": "meta-web"
 }

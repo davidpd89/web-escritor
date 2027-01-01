@@ -4,39 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, quien lee los clásicos españoles en adaptación sigue a Calisto tras el rechazo de Melibea. Acude a Celestina, la vieja alcahueta, y ella mueve sus artimañas para lograr lo que él busca.",
+      "texto": "La adaptación de La Celestina está pensada para lectores desde los 14 años que se inician en los clásicos españoles. Su extensión reducida y las ilustraciones permiten acercarse al conflicto entre Calisto, Melibea y Celestina mediante una presentación más breve que la obra original.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "otros_papeles"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad indicada es desde los 14 años para una historia de enamoramiento, rechazo y mediación de una alcahueta. La adaptación ilustrada por Alberto G. Ayerbe ocupa 96 páginas.",
+      "texto": "Recomendada a partir de los 14 años, esta adaptación incluye un amor no correspondido, manipulaciones y comportamientos interesados que conducen a un conflicto trágico. Su contenido puede resultar delicado para lectores sensibles a las relaciones coercitivas o a las consecuencias destructivas de los engaños.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "otros_papeles",
-        "numero_paginas"
+        "genero_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Calisto no consigue acercarse a Melibea por sí mismo y delega en Celestina, cuyas maniobras hacen avanzar la acción. El conflicto nace de ese amor no correspondido al principio y de los medios empleados para torcerlo.",
+      "texto": "La obra adapta la historia de un joven noble que recurre a una intermediaria para conseguir el amor de una mujer que lo rechaza. La intervención de Celestina introduce engaños y maniobras interesadas. La propuesta permite conocer el conflicto central de una tragicomedia clásica mediante una versión abreviada.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Celestina en Clásicos castellanos pone el acento en el amor imposible de Calisto y Melibea junto a otras parejas. La versión teatral de Luis García Montero moderniza el texto para escena, frente a esta adaptación ilustrada de 96 páginas.",
+      "texto": "La Celestina Rústica comparte el conflicto amoroso de Calisto y Melibea, pero esta adaptación de Susaeta ofrece una lectura de 96 páginas con ilustraciones. Celestina, de Cuadernos pedagógicos, se vincula a una representación teatral concreta, por lo que propone otro acercamiento a la obra desde su dimensión escénica.",
       "evidencias": [
-        "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "afines_catalogo",
+        "numero_paginas",
+        "otros_papeles",
+        "editorial"
       ],
       "enlaces": [
         "isbn-9788490411964",
+        "isbn-9788483432761",
         "isbn-9788483106426",
         "isbn-9788416827961"
       ]
@@ -45,6 +50,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e402ca6ae233d1d2",
-  "origen": "meta-web"
+  "fuente_hash": "32623a9cb74cd481",
+  "origen": "copilot-web"
 }

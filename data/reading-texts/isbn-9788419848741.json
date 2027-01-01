@@ -4,15 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Caleb, con habilidades especiales, debe vigilar a Victoria en la primera parte de la bilogía Extraños. Interesa a quien empieza la historia por este tomo y busca romance juvenil con un protagonista que se ve como un monstruo.",
+      "texto": "Esta primera parte de Bilogía Extraños está dirigida a los lectores de dieciséis o diecisiete años que buscan un romance con fricción oscura. Caleb arrastra sus encargos turbios por culpa de sus dones y tiene que vigilar a Victoria, una joven de vida corriente.",
       "evidencias": [
         "saga_amazon",
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "De 16 a 17 años, Caleb trabaja para gente de moral dudosa y ha hecho cosas que le han manchado las manos y el alma. Vigilar a Victoria lo obliga a elegir entre su mundo y la única persona que le ha importado.",
+      "texto": "Dieciséis a diecisiete años delimitan una lectura donde el protagonista asocia sus poderes a la culpa y trabaja para clientes sin escrúpulos. El conflicto moral pesa tanto como el acercamiento a Victoria en su piso.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -20,23 +21,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Victoria tiene trabajo rutinario, apartamento pequeño y un gato extraño, frente a la vida complicada de Caleb. La misión de vigilarla se complica porque él desconoce el significado del amor y debe decidir a qué mundo pertenece.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la tapa dura distinguen esta edición especial limitada del primer Extraños. El arranque sigue siendo Caleb vigilando a Victoria, pero el objeto está pensado para quien colecciona la bilogía de Joana Marcús.",
+      "texto": "Un encargo de vigilancia que se tuerce articula el choque entre el mundo clandestino de Caleb y la rutina de Victoria. La tensión nace de elegir entre obedecer a quienes lo emplean o proteger a la única persona que le importa.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
         "saga_amazon"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Cantos pintados en tapa dura identifican esta tirada limitada de Montena, fechada en octubre de 2024. Abre Bilogía Extraños con 544 páginas y un formato pensado para quienes coleccionan las ediciones especiales de Joana Marcús.",
+      "evidencias": [
+        "edicion",
+        "editorial",
+        "fecha_publicacion",
+        "numero_paginas",
+        "saga_amazon",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Sempiterno cierra la bilogía Extraños con el desenlace de Caleb y Victoria, así que va después de este tomo. Aquí se plantea la misión de vigilarla y la elección entre su mundo de moral dudosa y ella.",
+      "texto": "Sempiterno continúa este mismo universo y resuelve el arco de Caleb y Victoria, con el desgaste propio de un cierre de bilogía. Frente a la edición estándar de Etéreo, aquí manda el acabado especial sobre el mismo planteamiento.",
       "evidencias": [
         "afines_catalogo",
         "saga_amazon",
@@ -51,6 +57,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4e413c9efa50aa24",
-  "origen": "meta-web"
+  "fuente_hash": "566265a0b8e8c9a3",
+  "origen": "gemini-web"
 }

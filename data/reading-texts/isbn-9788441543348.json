@@ -1,38 +1,38 @@
 {
   "id": "isbn-9788441543348",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda edición de Curso intensivo de Python interesa a quienes empiezan a programar y quieren desarrollar sus propias aplicaciones. Eric Matthes enseña el uso de las variables, las clases, las listas y los bucles mediante ejercicios progresivos. Después introduce herramientas como Pygame, Matplotlib, Plotly y Django para crear videojuegos, visualizar datos y desarrollar aplicaciones web.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El aprendizaje comienza con los fundamentos de Python 3.X y la escritura de código estructurado. La parte práctica incluye un videojuego 2D inspirado en Space Invaders, visualizaciones interactivas y una aplicación web. Los ejercicios también introducen pruebas de código, cadenas f y organización de datos.",
+      "texto": "Enseña a programar en Python 3.X mediante ejercicios y proyectos prácticos, dirigido a quienes empiezan desde cero con el lenguaje. Eric Matthes revisa en esta segunda edición la sintaxis, las cadenas f y las herramientas actuales.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "contenido_y_uso",
+      "texto": "Combina fundamentos de variables, listas, clases y bucles con un juego tipo Space Invaders, gráficos y una app web. Sirve como manual de trabajo con Pygame, Matplotlib, Plotly y Django en 544 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Curso intensivo de Python. Tercera Edición mantiene la enseñanza por proyectos y actualiza herramientas como VS Code y pytest. La segunda edición trabaja Python 3.X con Pygame, Plotly y Django mediante ejercicios y aplicaciones completas. El limpiador de código se ocupa de las prácticas profesionales de programación, mientras este manual enseña primero a construir programas.",
+      "texto": "Frente a Python para análisis de datos, este volumen reparte el esfuerzo entre bases del lenguaje y tres proyectos variados en vez de centrarse solo en tablas. Con Aprender PHP, MySQL y JavaScript cambia la pila tecnológica hacia el desarrollo web clásico.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788441549241",
-        "isbn-9788441540842"
+        "isbn-9788441546837",
+        "isbn-9788426727152"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b3ea483d9d28da93",
-  "origen": "copilot-web"
+  "fuente_hash": "1e872fea8560c34b",
+  "origen": "gemini-web"
 }

@@ -4,38 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quinto volumen de Biblioteca John Scalzi, concebido para lectores de ciencia ficción militar con peso diplomático. El teniente Harry Wilson asume misiones paralelas mientras estalla el engaño de la Unión Colonial.",
+      "texto": "La humanidad dividida es la quinta entrega de seis para lectores desde los 16 años que siguen la política de La Vieja Guardia. El teniente Harry Wilson participa en una misión para proteger la Unión Colonial tras revelarse su engaño a la Tierra. La diplomacia entre especies adquiere tanta importancia como las operaciones militares.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 16 años son la edad recomendada para este conflicto de ciencia ficción militar y política. La trama incluye guerras contra especies alienígenas, manipulación de poblaciones y tensiones entre alianzas interestelares. La supervivencia de la Unión Colonial depende de decisiones diplomáticas tomadas bajo amenaza.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La indignación de la Tierra ante el reclutamiento encubierto abre una crisis de alianzas en toda la galaxia. El conflicto exige maniobras políticas tan decisivas como el trabajo del Equipo B.",
+      "texto": "La Tierra descubre que la Unión Colonial ha utilizado a sus habitantes como soldados sin explicarles la verdadera situación de la guerra. Otras especies intentan aprovechar esa ruptura para formar una alianza contra la Unión. Harry Wilson trabaja en un equipo encargado de afrontar crisis inesperadas mientras los diplomáticos buscan evitar el colapso político.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Prepara el terreno de La Vieja Guardia nº 06/06 El final de todas las cosas, con traducción de Simon Saito y el mismo universo de John Scalzi. Frente a La vieja guardia nº 01/06, desplaza el foco del alistamiento individual hacia la fractura geopolítica.",
+      "texto": "El final de todas las cosas continúa la serie y mantiene el conflicto entre la Unión Colonial y un universo hostil. La humanidad dividida concentra su tensión en la ruptura de confianza con la Tierra y las negociaciones entre especies. La historia de Zoë ofrece otra perspectiva de los acontecimientos galácticos a través de una protagonista diferente.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788445013335",
-        "isbn-9788445013281"
+        "isbn-9788445013335"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd1d9112df208ccb",
-  "origen": "gemini-web"
+  "fuente_hash": "d6fcc9c386daabf9",
+  "origen": "copilot-web"
 }

@@ -1,41 +1,49 @@
 {
   "id": "isbn-9788415866404",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores desde 9 años del duelo Sasuke-Deidara siguen la minibomba Karura de nivel C4. El sharingan de Sasuke ve venir el ataque y Deidara, acorralado, prepara una técnica que puede costarle la vida.",
+      "texto": "Para lectores de manga shōnen a partir de 9 años que prefieran los enfrentamientos individuales y las técnicas especiales. El volumen concentra la acción en el duelo entre Deidara y Sasuke, con ataques de gran capacidad destructiva y una técnica que pone en riesgo la vida de quien la utiliza.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
+        "sinopsis_editorial",
+        "mas_vendidos_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Recomendado a partir de 9 años. Contiene combates, armas o técnicas explosivas, amenazas de muerte y enfrentamientos con riesgo para la integridad de los personajes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El duelo entre Sasuke y Deidara se recomienda desde los 9 años, en tapa blanda y en Kindle. Sus 192 páginas se concentran en la minibomba Karura de nivel C4, en lo que el sharingan permite ver venir y en la técnica definitiva de un Deidara acorralado, sin reparto de misiones entre varios equipos.",
+      "modulo": "encaje_documentado",
+      "texto": "Este tramo de la serie desarrolla un combate basado en la estrategia y el uso de habilidades especiales. La diferencia entre los ataques de los contendientes convierte el enfrentamiento en una lucha por anticiparse a los movimientos del contrario.",
       "evidencias": [
         "sinopsis_editorial",
-        "edad_recomendada",
-        "formatos_disponibles",
-        "numero_paginas"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 31/72 acerca el final de una lucha con Sakura y Chiyo en peligro ante Sasori. Naruto nº 34/72 entra en la guarida de Orochimaru con Sai, frente al duelo explosivo con Deidara.",
+      "texto": "Naruto nº 41/72 cambia el foco hacia la operación de los Akatsuki para capturar a Jiraiya, que se ha infiltrado en una aldea enemiga. Naruto nº 42/72 mantiene las aventuras de los ninjas, mientras que Naruto nº 31/72 presenta otro enfrentamiento marcado por una lucha especialmente encarnizada.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788415866312",
-        "isbn-9788415866343"
+        "isbn-9788415866411",
+        "isbn-9788415866428",
+        "isbn-9788415866312"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a84241fd7fa57a0a",
-  "origen": "meta-web"
+  "fuente_hash": "30f7343afab2d29a",
+  "origen": "chatgpt-web"
 }
