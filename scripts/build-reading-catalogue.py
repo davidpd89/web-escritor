@@ -8878,6 +8878,9 @@ def render_oficio(p, data, template, autores):
         aparte += entrevistas.enlace_desde_ficha(charla, 'Leer su entrevista en ' + entrevistas.SECCION)
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros ' + o['que'] + ' ' + p['nombre']) + '">'
              + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in mejores) + '</ul>')
+    foto = foto_de_persona(p, data, autores)
+    if foto:
+        cover = author_photo({'nombre': p['nombre'], 'foto': foto}, False)
     chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in generos)
     heading = ('<h1>' + nombre + '</h1><div class="bk-firma"><p class="bk-grupo">' + esc(o['uno']) + '</p><p class="catalogue-author-count"><a href="#oficio-libros">'
                + miles(len(obras)) + ' obras en el catálogo</a></p></div>' + ('<ul class="catalogue-tags catalogue-tags--compact">' + chips + '</ul>' if chips else ''))
@@ -8906,7 +8909,7 @@ def render_oficio(p, data, template, autores):
             + ficha_pestanas([(i, t) for i, t, on in (('oficio-libros', 'Libros', True), ('oficio-autores', 'Autores', len(por_autor) > 1), ('oficio-faq', 'Preguntas', True)) if on])
             + ficha_seccion('oficio-libros', 'Libros ' + o['que'] + ' ' + nombre, card_grid(obras[:OFICIO_TARJETAS], data, anchor) + mas)
             + (fichas_con_portada('oficio-autores', 'Autores', 'de autores', lista_autores, unidad=' autores') if len(por_autor) > 1 else '')
-            + ficha_preguntas('oficio-faq', 'Preguntas sobre ' + nombre, ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + fuente
+            + ficha_preguntas('oficio-faq', 'Preguntas sobre ' + nombre, ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + fuente + persona_foto_credito(p, data, autores)
             + '<div class="catalogue-end"><a class="text-action" href="' + o['base'] + '">Ver todos: ' + esc(o['muchos']) + '</a></div></main>')
     rol = {'traductores': 'traducción', 'ilustradores': 'ilustración', 'narradores': 'voz de audiolibros'}[p['oficio']]
     title = title_that_fits([f'{p["nombre"]}, {rol}: {len(obras)} libros y autores', f'{p["nombre"]}: {rol} y libros', f'{p["nombre"]}: {rol}', p['nombre']])
@@ -9065,25 +9068,64 @@ def gente_pantalla_enlaces(data):
     return cached(data, 'gente_pantalla_enlaces', lambda: {k: v for gente in gente_pantalla(data).values() for k, v in oficios_libro.enlaces_pantalla(gente).items()})
 
 
-def foto_de_persona(p, autores):
-    """El retrato de quien traduce, narra, actúa…: el de su ficha de autor, si la tiene."""
-    return (autores.get(p['nombre']) or {}).get('foto')
+def personas_fotos(data, root=ROOT):
+    """{slug: {nombre, qid, foto}} de quienes actúan, dirigen o ponen música (scripts/fotos_personas.py). Una foto sin su
+    fichero en el almacén no se enseña, como las de autor."""
+    def leer():
+        ruta = root / 'data/reading-personas-fotos.json'
+        fotos = json.loads(ruta.read_text(encoding='utf-8'))['fotos'] if ruta.is_file() else {}
+        return {s: x if cover_store.exists(x['foto']['url'], root) else {**x, 'foto': None} for s, x in fotos.items()}
+    return cached(data, 'personas_fotos', leer)
+
+
+def autor_de_persona(p, data, autores):
+    """La ficha de autor de quien traduce, narra, actúa… En el cine el nombre no basta: el John Williams de las bandas sonoras
+    no es el de Stoner. Allí es el mismo solo si Wikidata dice que es la misma persona."""
+    suyo = autores.get(p['nombre'])
+    if not suyo or p.get('oficio') not in oficios_libro.PANTALLA:
+        return suyo
+    qid = (personas_fotos(data).get(p.get('slug')) or {}).get('qid')
+    return suyo if qid and qid == suyo.get('wikidata') else None
+
+
+def foto_de_persona(p, data, autores):
+    """El retrato de quien traduce, narra, actúa…: en el cine, el suyo; si no, el de su ficha de autor."""
+    propia = (personas_fotos(data).get(p.get('slug')) or {}).get('foto') if p.get('oficio') in oficios_libro.PANTALLA else None
+    return propia or (autor_de_persona(p, data, autores) or {}).get('foto')
+
+
+def persona_foto_credito(p, data, autores):
+    """De quién es el retrato de la ficha: la licencia pide decirlo."""
+    foto, suyo = foto_de_persona(p, data, autores), autor_de_persona(p, data, autores)
+    if not foto:
+        return ''
+    if suyo and suyo.get('foto') is foto:
+        return author_photo_credit_line(suyo)
+    licencia = esc(foto['licencia'])
+    if foto.get('licencia_url'):
+        licencia = '<a href="' + esc(foto['licencia_url']) + '" target="_blank" rel="noopener noreferrer license">' + licencia + NEW_TAB + '</a>'
+    return ('<p class="catalogue-source">Foto de <a href="' + esc(foto['fuente_url']) + '" target="_blank" rel="noopener noreferrer">'
+            + esc(photo_credit_name(foto['autor'])) + NEW_TAB + '</a> · ' + licencia + '</p>')
 
 
 def persona_jsonld(p, data, autores, trabajo):
     """El nodo de quien traduce, narra, actúa, dirige…: la misma identidad en todas sus páginas. Es la de su ficha de autor si la
     tiene; si no, la de su primer oficio con página. Una por página partía a la persona en varias para Google y dejó «Check
-    content indexes» en rojo en main (28/12, 114 personas, scripts/check-canonical-entity-ids.py)."""
-    suyo = autores.get(p['nombre'])
+    content indexes» en rojo en main (28/12, 114 personas, scripts/check-canonical-entity-ids.py). Quien solo comparte el
+    nombre con un autor lleva otra identidad y lo dice (disambiguatingDescription)."""
+    suyo = autor_de_persona(p, data, autores)
+    tocayo = not suyo and p['nombre'] in autores
     if suyo:
         suya, ancla = author_url(suyo), '#person'
     else:
-        primeras = cached(data, 'persona_primera_pagina', lambda: {q['nombre']: q['url'] for gente in reversed(
-            [*oficios(data).values(), *gente_pantalla(data).values()]) for q in gente})
+        primeras = cached(data, 'persona_primera_pagina' + ('_tocayos' if tocayo else ''), lambda: {q['nombre']: q['url'] for gente in reversed(
+            [*(() if tocayo else oficios(data).values()), *gente_pantalla(data).values()]) for q in gente})
         suya, ancla = primeras.get(p['nombre'], p['url']), '#persona'
     empresa = es_organizacion(suyo or {'nombre': p['nombre']})
+    foto = None if empresa else foto_de_persona(p, data, autores)
     return {'@type': 'Organization' if empresa else 'Person', '@id': SITE + suya + ancla, 'name': p['nombre'], 'url': SITE + suya,
-            **({} if empresa else {'jobTitle': trabajo})}
+            **({} if empresa else {'jobTitle': trabajo}), **({'image': photo_object({'foto': foto})} if foto else {}),
+            **({'disambiguatingDescription': 'De las películas y series; no consta que sea quien firma los libros con este nombre.'} if tocayo else {})}
 
 
 def oficios_con_lista(data):
@@ -9159,13 +9201,16 @@ def render_persona_pantalla(p, data, template, autores):
         boton = (url(libros[0]), 'Ver el libro', '')
     fuera = ' target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="' + boton[2] + '"' if boton[2] else ''
     buy = '<div class="bk-compra" data-barra="' + nombre + '"><a class="catalogue-buy-link" href="' + esc(boton[0]) + '"' + fuera + '>' + boton[1] + ('<span class="sr-only"> (otra pestaña)</span>' if fuera else '') + '</a></div>'
-    suyo = autores.get(p['nombre'])
+    suyo = autor_de_persona(p, data, autores)
     aparte = f'<p>También escribe: <a href="{author_url(suyo)}">sus libros</a>.</p>' if suyo else ''
     otras = [(oficios_libro.PANTALLA[k]['muchos'].lower(), q['url']) for k, gente in gente_pantalla(data).items() if k != p['oficio'] for q in gente if q['slug'] == p['slug']]
     if otras:
         aparte += '<p>También está en ' + _spanish_list([f'<a href="{u}">{k}</a>' for k, u in otras]) + '.</p>'
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros de las películas de ' + p['nombre']) + '">'
              + ''.join('<li><a href="' + url(b) + '">' + image(b, sizes='(max-width: 700px) 16vw, 116px') + '</a></li>' for b in libros[:3]) + '</ul>')
+    foto = foto_de_persona(p, data, autores)
+    if foto:
+        cover = author_photo({'nombre': p['nombre'], 'foto': foto}, False)
     heading = ('<h1>' + nombre + '</h1><div class="bk-firma"><p class="bk-grupo">' + esc(o['uno']) + '</p><p class="catalogue-author-count"><a href="#persona-piezas">'
                + f'{n} {que} de libros</a></p></div>')
     en_paginas = {g['slug']: g['url'] for g in paginas_pantalla(data)}
@@ -9186,7 +9231,7 @@ def render_persona_pantalla(p, data, template, autores):
             + ficha_seccion('persona-libros', 'Los libros', card_grid(libros, data, anchor))
             + (fichas_con_portada('persona-obras', 'Obras', 'de obras', obras, 'Otras', ' obras') if len(grupos) > 1 else '')
             + ficha_preguntas('persona-faq', 'Preguntas sobre ' + nombre, ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
-            + '<p class="catalogue-source">El reparto, la dirección y la música son de Wikidata.</p>'
+            + '<p class="catalogue-source">El reparto, la dirección y la música son de Wikidata.</p>' + persona_foto_credito(p, data, autores)
             + '<div class="catalogue-end"><a class="text-action" href="' + o['base'] + '">Ver todos: ' + esc(o['muchos']) + '</a></div></main>')
     basadas = {'películas': 'películas basadas en libros', 'series': 'series basadas en libros'}.get(que, 'películas y series basadas en libros')
     title = title_that_fits([f'{p["nombre"]}: {basadas} y sus personajes', f'{p["nombre"]}: {basadas}', f'{p["nombre"]}: libros y pantalla', p['nombre']] if con_papel
@@ -10674,7 +10719,7 @@ def render_sagas_index(sagas, data, template, page_number=1):
 def oficio_rows(gente, data, autores, anchor):
     """Una fila por quien traduce, ilustra o narra: lo mismo que la de un autor, con las obras en las que trabaja."""
     index = category_index(data)
-    return sort_hub_rows([{**entity_stats(obras_de_oficio(p['libros']), data, index, anchor), 'p': p, 'name': p['nombre'], 'owners': [], 'foto': foto_de_persona(p, autores),
+    return sort_hub_rows([{**entity_stats(obras_de_oficio(p['libros']), data, index, anchor), 'p': p, 'name': p['nombre'], 'owners': [], 'foto': foto_de_persona(p, data, autores),
                            'nodo': persona_jsonld(p, data, autores, '')} for p in gente])
 
 
@@ -10686,7 +10731,7 @@ def pantalla_rows(gente, data, autores, anchor):
         libros = list({b['id']: b for _, g, _ in p['piezas'] for _, b in g['libros']}.values())
         anio = max(int(x['anio']) for x, _, _ in p['piezas'])
         latest = min(f'{anio}-01-01', anchor)
-        rows.append({**entity_stats(libros, data, index, anchor), 'p': p, 'name': p['nombre'], 'owners': [], 'foto': foto_de_persona(p, autores), 'nodo': persona_jsonld(p, data, autores, ''),
+        rows.append({**entity_stats(libros, data, index, anchor), 'p': p, 'name': p['nombre'], 'owners': [], 'foto': foto_de_persona(p, data, autores), 'nodo': persona_jsonld(p, data, autores, ''),
                      'score': len(p['piezas']), 'latest': latest, 'dates': [latest], 'upcoming': [], 'upcoming_label': '', 'cuando': f'Lo último · {anio}', 'paginas': paginas})
     return sorted(rows, key=lambda r: (-r['score'], [-ord(c) for c in r['latest']], r['name'].casefold()))
 
@@ -10752,7 +10797,8 @@ def persona_hub_spec(oficio, data=None):
             'description': '{n} personas ' + ('con dos o más películas o series basadas en libros del catálogo, ' + que + ' y los libros de cada una.' if pantalla else 'en la lista: ' + que + '.'),
             'other_link': '<a class="text-action" href="/recomendaciones/autores/">Autores</a>', 'botones': oficios_enlaces(data, oficio) if data else '',
             'card': pantalla_card if pantalla else oficio_card, 'sorts': lambda rows: PANTALLA_HUB_SORTS if pantalla else PERSONA_HUB_SORTS, 'orden': 'score' if pantalla else '',
-            'schema_item': lambda r: {'@type': r['nodo']['@type'], '@id': r['nodo']['@id'], 'name': r['name'], 'url': r['nodo']['url']}}
+            'schema_item': lambda r: {'@type': r['nodo']['@type'], '@id': r['nodo']['@id'], 'name': r['name'], 'url': r['nodo']['url'],
+                                      **{k: v for k, v in r['nodo'].items() if k == 'disambiguatingDescription'}}}
 
 
 def persona_hub_rows(oficio, gente, data, autores):

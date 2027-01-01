@@ -31,6 +31,10 @@ class IntakeFailure(unittest.TestCase):
         cuarentena = patch.object(refresh.reading_quarantine, 'apply', return_value=[])
         cuarentena.start()
         self.addCleanup(cuarentena.stop)
+        # Lo mismo con las sinopsis guardadas (01/01): leía el estado real y cambiaba 51 ficheros del catálogo.
+        guardadas = patch.object(refresh, 'sinopsis_guardadas', return_value=0)
+        guardadas.start()
+        self.addCleanup(guardadas.stop)
 
     def run_refresh(self, intake, market_error=None, issue_error=None, price_status=None, assemble_error=None,
                     sinopsis_error=None, autores_error=None):
@@ -45,7 +49,8 @@ class IntakeFailure(unittest.TestCase):
              patch.object(refresh, 'discard_intake_writes', calls.discard), \
              patch.object(refresh, 'write_if_changed'), \
              patch.object(refresh, 'market_refresh', calls.market), \
-             patch.object(refresh, 'sinopsis_refresh', calls.sinopsis),              patch.object(refresh, 'autores_refresh', calls.autores), \
+             patch.object(refresh, 'sinopsis_refresh', calls.sinopsis), \
+             patch.object(refresh, 'autores_refresh', calls.autores), \
              patch.object(refresh, 'sellos_refresh', return_value=False), \
              patch.object(refresh, 'follow_main'), \
              patch.object(refresh, 'save_checkpoint', return_value='cp'), \

@@ -79,6 +79,7 @@ EDITION_NOISE = re.compile(r'(?: (?:no|num|numero|vol|volumen|tomo|parte) [0-9iv
 RECHECK_DAYS = 60  # un autor que Wikidata no conocía se vuelve a buscar pasado este plazo
 WIKIS = ('es', 'en', 'ca', 'gl', 'eu', 'fr', 'it', 'de', 'pt')
 NOT_PORTRAIT = re.compile(r'(firma|signature|signatur|autograph|logo|escudo|coat[ _]of[ _]arms|grave|tumba|cemetery|cementerio|'
+                          r'cmentarz|friedhof|cimeti[èe]re|cimitero|кладовище|кладбищ|могила|'
                           r'statue|estatua|monument|placa|plaque|\.svg$|\.pdf$|\.djvu$)', re.I)
 
 
