@@ -201,6 +201,8 @@ class ApplyFichaCompleta(unittest.TestCase):
         self.assertEqual(personas_jsonld({'autores': ['A'], 'traductores': ['T'], 'traductores_fuente': dict(fuente, url='http://x')}), {})
         self.assertEqual(personas_jsonld({'autores': ['Ana  Uno'], 'ilustradores': ['ana uno', ' ', 'Ilu', 'Ilu'], 'ilustradores_fuente': fuente}),
                          {'illustrator': [{'@type': 'Person', 'name': 'Ilu'}]})
+        # La firma lleva tildes que el autor guardado no (01/01/2027, «Exploraciones gráficas»): es el autor.
+        self.assertEqual(personas_jsonld({'autores': ['Antonio Juarez Chicote'], 'ilustradores': ['Antonio Juárez Chicote'], 'ilustradores_fuente': fuente}), {})
         self.assertEqual(campos_invalidos({'id': 'a', 'traductores_fuente': fuente}), ['traductores_fuente inválido'])
         self.assertEqual(campos_invalidos({'id': 'a', 'ilustradores': ['I'], 'ilustradores_fuente': {'origen': 'inventado'}}), ['ilustradores_fuente inválido'])
 

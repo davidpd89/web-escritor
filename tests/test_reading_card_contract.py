@@ -8,6 +8,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tests'))
@@ -91,6 +92,7 @@ class CardContractTest(unittest.TestCase):
         books = [b for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
                  if portada_provisional.en_la_web(b)]
         m.presentar_nombres(books)  # la página lleva el nombre presentado; el dato lo recoge la próxima carga
+        reading_autopublicado.rotular(books)  # y «Autopublicado», sin enlace, en lugar del sello (#3625)
         self.assertGreater(len(books), 100)
         known_authors = {a['nombre'] for a in m.author_records()}
         fallos = {}

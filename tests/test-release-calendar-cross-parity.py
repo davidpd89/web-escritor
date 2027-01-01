@@ -19,6 +19,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/reading-catalogue.json'
@@ -79,7 +80,8 @@ def calendar_events(payload):
 class ReleaseCalendarCrossParity(unittest.TestCase):
     def test_committed_calendar_matches_all_published_book_pages(self):
         data = catalogue_store.load(DATA)
-        published = builder.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)])  # como la web
+        # Como la web: nombre presentado y «Autopublicado» en lugar del sello (#3625).
+        published = reading_autopublicado.rotular(builder.presentar_nombres([b for b in data['libros'] if portada_provisional.en_la_web(b)]))
         # El mismo día que el builder (CATALOGO_HOY fijado por la puerta o, sin él, el de los datos): recalcularlo aquí
         # dejaba fuera los libros que salen el día de la compilación al cruzar medianoche (23/12).
         anchor = builder.data_anchor(published)
