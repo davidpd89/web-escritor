@@ -4,31 +4,25 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Datos de la casa reunidos para una emergencia en España definen Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. Libretas Por si acaso firma sus 72 páginas.",
+      "texto": "Pensada para propietarios o inquilinos que desean dejar resuelto dónde se cortan suministros o cómo actúa quien cuida la vivienda. Resume en 72 páginas la operativa cotidiana de una casa.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Por si acaso: Libreta de la casa · España: Encuentra la información que necesitas en una emergencia. suma 72 páginas en castellano, fechadas el 2026-10-23. Su única encuadernación de Libretas Por Si Acaso es tapa blanda, sin Kindle para los datos de la casa.",
+      "modulo": "contenido_y_uso",
+      "texto": "Reúne los doce bloques editables sobre los contratos, las reparaciones y las alertas, junto con las indicaciones de Protección Civil, la lista para la mochila de emergencia y una tarjeta para fotocopiar. Se guarda en la vivienda para una consulta inmediata.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "fecha_publicacion",
-        "formatos_disponibles",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Por si acaso: Libreta personal · España: Encuentra la información que necesitas en una emergencia. comparte serie y emergencia, pero se ocupa de información personal. Por si acaso: Libreta de las mascotas · España: Encuentra la información que necesitas en una emergencia. cambia la casa por las mascotas.",
+      "texto": "Comparte el enfoque preventivo y las fichas sueltas con Por si acaso: Libreta personal, pero ancla la información en la vivienda y no en el titular. Con Por si acaso: Libreta de las mascotas coincide en el aviso de urgencia, cambiando el foco a los suministros.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409943579",
@@ -39,6 +33,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "60fb303280970a6f",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "243ee32285d100cb",
+  "origen": "gemini-web"
 }

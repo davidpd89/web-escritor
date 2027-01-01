@@ -4,37 +4,32 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde 7 años, encaja con primeros lectores de cómic gamberro: John Patrick Green arranca el ciclo en 208 páginas a color. Traducido por Mariola Cortés-Cros, alcanzó el nº 72 en Cómics de humor para niños el 25 de diciembre de 2026.",
+      "texto": "A partir de 7 años, Mango y Zas abren la serie InvestiGators con dos misterios a la vez. Buscan al chef Ocarino Mostacho y vigilan qué traman unos científicos locos.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
-        "traduccion",
-        "mas_vendidos_amazon",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "A partir de 7 años, el volumen reúne 208 páginas ilustradas a todo color con un formato de viñetas detectivescas. La edición en tapa blanda acompaña el inicio de la serie de Mango y Zas.",
+      "texto": "Las 208 páginas a todo color y los CHALECOS de espías sostienen un cómic detectivesco gamberro para sus primeros lectores. Es el primer volumen de los cuatro de su serie, pensado para iniciar a los niños en la lectura con su humor visual.",
       "evidencias": [
-        "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte dúo protagonista y gag detectivesco con InvestiGators 2 - De cabeza al váter, aunque este título abre el doble caso de Ocarino Mostacho. Frente a InvestiGators 4 - Hormigas contra robots, presenta el primer despliegue de artilugios.",
+      "texto": "InvestiGators 2 - De cabeza al váter continúa con Mango y Zas como agentes contra supervillanos. Este Agentes con Muchos Dientes va antes, porque presenta su primera misión juntos y al chef desaparecido.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9788410489455",
-        "isbn-9788410489172",
         "isbn-9798890988478"
       ]
     }
@@ -43,5 +38,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "7fac8001eeb1a5e6",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

@@ -4,51 +4,53 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los fragmentos de amor y la prosa poética definen la lectura de Lo que nunca te cuento. Carmina Such. Edición Ilustrada. | Prosa poética, Fragmentos de amor, Edición ilustrada, La Conga Editorial. La combinación de escritura poética e ilustraciones de AdiósMargarita! dirige la atención tanto al texto como a su acompañamiento visual.",
+      "texto": "Desde los 16 años, los fragmentos de Carmina Such interesarán a lectores de prosa poética sobre el amor y sus contradicciones. Los textos presentan ilusiones, despedidas y deseos que persisten después de una relación. Su estructura independiente permite leer cada escena por separado y relacionarla con las demás.",
       "evidencias": [
-        "titulo",
+        "edad_recomendada",
+        "sinopsis_editorial",
         "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y el contenido aborda relaciones dolorosas, despedidas y sentimientos difíciles de resolver. Los fragmentos de Carmina Such examinan la intensidad emocional del amor sin desarrollar una narración continua. La lectura puede remover recuerdos personales de separaciones o vínculos no correspondidos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los fragmentos de Lo que nunca te cuento observan distintas situaciones sentimentales sin construir una historia lineal. Cada texto se concentra en una emoción o un recuerdo, desde la ilusión hasta una despedida prolongada. El conjunto permite reconocer contradicciones afectivas mediante escenas breves que mantienen su independencia.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de AdiósMargarita! forman parte de esta edición ilustrada de la obra de Carmina Such. La Conga Editorial la publicó el 13 de febrero de 2026, con el ISBN 9788409831548.",
+      "texto": "La edición ilustrada de Lo que nunca te cuento incorpora imágenes de AdiósMargarita! junto a los textos de Carmina Such. El volumen se presenta en tapa dura y conserva una estructura de fragmentos que pueden leerse en cualquier orden. Las ilustraciones añaden una interpretación visual a las emociones expresadas en la prosa poética.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Lo que nunca te cuento se presenta en tapa dura, con 128 páginas de prosa poética y fragmentos de amor de Carmina Such. Esta edición de La Conga Editorial incorpora ilustraciones de AdiósMargarita!, por lo que el contenido combina textos e imágenes. Está publicada en castellano y se identifica con el ISBN 9788409831548.",
-      "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "autores",
-        "editorial",
-        "idioma",
-        "isbn13"
+        "sinopsis_editorial",
+        "edicion",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El dolor de decir adiós es una referencia cercana a Lo que nunca te cuento por su vínculo temático con las emociones y los afectos. La obra de Carmina Such se distingue por presentarse expresamente como prosa poética y fragmentos de amor acompañados de ilustraciones de AdiósMargarita!.",
+      "texto": "Mis (no pretendidas) reflexiones de domingo también pertenece a la literatura ilustrada y utiliza una escritura de carácter personal. Lo que nunca te cuento se concentra en fragmentos sobre el amor, las despedidas y el deseo. El mapa que dibujo a ciegas comparte la exploración de emociones dolorosas, aunque desde una mirada poética más amplia.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798279257607"
+        "isbn-9791399231915"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c3212e2d02a36ce",
+  "encargo": 2,
+  "fuente_hash": "fb670a1c92f325c3",
   "origen": "copilot-web"
 }

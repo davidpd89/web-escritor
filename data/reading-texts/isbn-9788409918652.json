@@ -4,31 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "¿Dónde está la Navidad?, firmado por Srta Elena Rodríguez Roncero y Alynor Díaz, encaja en la lectura infantil vinculada a la temática navideña. Su extensión de 24 páginas y el sello En Clave Menor apuntan a sesiones cortas pensadas para primeros lectores o acompañamiento adulto. La edición figura en castellano con fecha del 2026-11-16.",
+      "texto": "De 0 a 10 años, para familias que cantan y cuentan historias juntas. En Clave Menor acerca la música, la lectura y la educación emocional con una experiencia musical interactiva para grandes y pequeñas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Veinticuatro páginas en Tapa blanda definen la única edición disponible de ¿Dónde está la Navidad?. En Clave Menor no registra alternativa digital ni en audio. La selección se reduce a comprobar si interesa ese volumen de 24 páginas en castellano.",
+      "modulo": "edad_y_formato",
+      "texto": "Sus 24 páginas en tapa blanda encajan como cuento breve de Navidad para leer en voz alta. Su pregunta es clara: si desaparecieran las luces, los árboles y los regalos, cómo saber que sigue siendo Navidad.",
       "evidencias": [
         "numero_paginas",
         "formatos_disponibles",
-        "titulo",
-        "editorial",
-        "idioma"
+        "sinopsis_editorial",
+        "edad_recomendada"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Elfo muy travieso busca familia pone a un elfo travieso como protagonista navideño. ¿Dónde está la Navidad? no busca personaje que adoptar: pregunta qué queda de la fiesta sin luces, sin árboles y sin regalos.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ],
+      "enlaces": [
+        "isbn-9791388094200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "38f8668daa83c179",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "802eab00419cd9aa",
+  "origen": "meta-web"
 }

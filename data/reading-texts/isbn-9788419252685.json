@@ -4,31 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Compendio de 864 páginas pensado para seguidores que ya conocen Sangre y cenizas y Sombra en las brasas. La traducción de Guiomar Manso de Zuñiga Spottorno ordena notas, escenas y referencias desde la voz de Miss Willa.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Releer episodios conocidos como si fueran un diario íntimo sostiene este volumen complementario. Funciona como consulta paralela y relectura ampliada, no como trama autónoma de inicio.",
+      "texto": "Interesa a lectores que ya siguen las sagas de fantasía romántica relacionadas con sangre y cenizas y quieren ampliar su conocimiento de ese universo. El volumen funciona como material complementario: combina información de referencia con relatos, escenas y apuntes personales que ofrecen perspectivas adicionales sobre los personajes. Es preferible abordarlo después de conocer las historias principales.",
       "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "El libro adopta la forma de un compendio que amplía la información sobre dos sagas de fantasía romántica. Junto a materiales de consulta y datos relacionados con el universo narrativo, incorpora escenas y relatos presentados desde una perspectiva personal. El formato de diario y las anotaciones atribuidas a Miss Willa permiten recuperar acontecimientos conocidos desde otro punto de vista.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Nacida de sangre y cenizas comparte el mismo mapa de lealtades y obsesiones, pero aquí no hay arco principal sino anotaciones al margen. Respecto a Una sombra en las brasas, cambia el avance de la saga por un archivo de trastienda.",
+      "texto": "Nacida de sangre y cenizas desarrolla la continuidad narrativa de una de las sagas que este compendio acompaña, mientras que Visiones de carne y sangre se centra en ampliar información y ofrecer materiales adicionales. Un alma de ceniza y sangre también prolonga ese universo, pero lo hace mediante una narración integrada en la historia principal y no mediante una recopilación de referencias y escenas complementarias.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788410239241",
-        "isbn-9788417854515",
         "isbn-9788417854317"
       ]
     }
@@ -36,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c4d1dfa84fe4acfa",
-  "origen": "gemini-web"
+  "fuente_hash": "e9814fa38a9d2fd7",
+  "origen": "chatgpt-web"
 }

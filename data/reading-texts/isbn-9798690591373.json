@@ -4,41 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quien quiere leer la poesía de Antonio Machado centrada en Campos de Castilla en castellano. No encaja con quien busca novela o ensayo actual, porque son 268 páginas de verso.",
+      "texto": "Estudiantes de humanidades y lectores de poesía clásica encuentran aquí 268 páginas de Antonio Machado en edición de bajo coste. Reúne los versos vinculados al paisaje y a la conciencia histórica del autor. Sirve como acceso directo a un título troncal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
+        "sinopsis_editorial",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "En tapa blanda son 268 páginas, agradable para lectura reposada. En Kindle se lleva en el bolsillo y en audiolibro permite escuchar los poemas, opción útil para quien alterna lectura y escucha.",
+      "modulo": "encaje_documentado",
+      "texto": "El sentimiento temporal y el compromiso cívico articulan una poesía que mira hacia Castilla desde el desarraigo. La tensión surge entre la evocación del territorio y el peso del exilio en 1939. Avanza como corpus lírico de alcance nacional.",
       "evidencias": [
-        "formatos_disponibles",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte título y autor con Campos de Castilla (Letras Hispánicas), de Antonio Machado, los dos recogen los poemas de Antonio Machado. Esta edición de Antonio Machado y Literatura Pública consta de 268 páginas en tapa blanda, mientras la de Letras Hispánicas es una edición filológica distinta.",
+      "texto": "Comparte con Antología Poetica-Machado el recorrido por la temporalidad y la voz del poeta andaluz. Cambia el alcance respecto a Poesía completa: aquí se concentra el núcleo de Campos de Castilla, sin el despliegue de inéditos y variantes.",
       "evidencias": [
-        "titulo",
         "afines_catalogo",
-        "autores",
-        "numero_paginas",
-        "formato_edicion"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437608662",
-        "isbn-9788419466761"
+        "isbn-9788420675763",
+        "isbn-9788476401552",
+        "isbn-9788466360395"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "12a3ffe0811ac1f4",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "6ff2fe5b2be5aa3c",
+  "origen": "gemini-web"
 }

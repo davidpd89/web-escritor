@@ -1,47 +1,40 @@
 {
   "id": "isbn-9791388445446",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El reflejo de lo que somos sitúa a Ángel Rovira Sánchez en el romance con una novela de 168 páginas. Quien busque romance en castellano en un volumen breve, sin una saga numerada en el título, tiene aquí esa extensión. La editorial lo incluye en romance y no anuncia serie.",
+      "texto": "Pensado para quienes ya siguieron las dos entregas anteriores de la serie y buscan el cierre del círculo de personajes. Ángel Rovira Sánchez remata el arco de Abril, Eneas, Oliver, Lucas y Julia en ciento sesenta y ocho páginas. El volumen no parte de cero para quien desconoce sus antecedentes.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "autores",
-        "categorias",
-        "numero_paginas",
-        "idioma",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Una carta misteriosa sacude el proyecto de Abril y Eneas mientras el resto del círculo afronta divorcios, traumas y paternidad. El conflicto resuelve las deudas sentimentales acumuladas en las entregas previas. Sostiene el drama en la amistad y la diversidad sexual.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "168 páginas en castellano componen la tapa blanda de Exlibric para El reflejo de lo que somos. Su fecha editorial es 2026-10-08 y no consta Kindle ni audiolibro entre los formatos disponibles. La lectura recogida es, por tanto, la del impreso de Ángel Rovira Sánchez.",
-      "evidencias": [
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles",
-        "editorial",
-        "titulo",
-        "fecha_publicacion",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "A un segundo de ti: 1 (Indomite), de Natalia Sánchez Diana, se anuncia como entrega 1 de Indomite y mide el tiempo en un segundo. El reflejo de lo que somos, de Ángel Rovira Sánchez, no lleva número ni serie en el título. Su imagen central es un reflejo compartido, no una cuenta atrás amorosa.",
+      "texto": "Frente a Todo lo que somos juntos, opera como cierre de una trilogía coral más que de una bilogía centrada en dos figuras. Con Las dulces aventuras en la pensión Cinnamon Spice comparte el tono afectivo, pero cambia el escenario de posada por el seguimiento de amistades.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788409205691"
+        "isbn-9791387575854",
+        "isbn-9788408323310",
+        "isbn-9788408321194"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8bee506e5b163bab",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "7b0c864d5454c678",
+  "origen": "gemini-web"
 }

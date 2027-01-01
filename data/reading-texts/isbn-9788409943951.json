@@ -4,24 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a aficionados del Levante UD que prefieren leyendas contadas con humor a biografías convencionales. Jorge Hernández Madrid escribe en voz personal, con cultura popular, en 136 páginas.",
+      "texto": "Convence a seguidores del Levante UD que huyen de la biografía deportiva clásica. Jorge Hernández Madrid reúne figuras y episodios del club con guiños a la cultura popular y 136 páginas de tono cercano.",
       "evidencias": [
-        "sinopsis_editorial",
         "autores",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "Héroes, pioneros y leyendas granotas se cuentan una y mil veces desde el amor al club. Rigurosidad y respeto conviven con referencias populares, sin ficha fría de palmarés.",
+      "texto": "La mirada parte de un aficionado que reivindica la memoria del universo granota sin solemnidad. El humor espontáneo y el afecto hacia la entidad sostienen el recorrido por sus nombres propios.",
       "evidencias": [
         "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "A diferencia de El gran libro de los mundiales de fútbol, de enfoque global y tecnológico, aquí manda el apego local. Con 120 historias del Atlético de Madrid coincide en el formato episódico, pero cambia el escudo y el tono.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9791387709624",
+        "isbn-9788419965028"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "62196e4f30de81a6",
-  "origen": "meta-web"
+  "fuente_hash": "a82aa9b1a1bcfccf",
+  "origen": "gemini-web"
 }

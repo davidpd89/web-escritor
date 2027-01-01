@@ -4,28 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Codex Yuso interesa a lectores de misterio histórico con viajes temporales y conflictos sobre la alteración del pasado. Fray Mateo, antropólogo vinculado al monasterio de Yuso, entra en contacto con un libro capaz de mostrarle acontecimientos decisivos. Su incapacidad para intervenir se enfrenta a la voluntad de otra persona de modificar la historia.",
+      "texto": "Novela de 322 páginas para lectores de intriga histórica y viajes en el tiempo que prefieren el testimonio forzado a la acción pirotécnica. Juanca Romero Hasmen sitúa el arranque en el monasterio de Yuso, con un códice anónimo y la vigilancia del Vaticano.",
       "evidencias": [
-        "sinopsis_editorial",
-        "genero_amazon"
+        "autores",
+        "numero_paginas",
+        "genero_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un libro desconocido del monasterio de Yuso obliga a Fray Mateo a presenciar muertes y traiciones que marcaron el pasado sin poder evitarlas. Alguien cercano decide romper esa limitación e intervenir directamente en los acontecimientos históricos. La vigilancia del Vaticano y de una organización secreta convierte el conflicto temporal en una disputa sobre las consecuencias de cambiar lo ocurrido.",
+      "texto": "Obliga a fray Mateo a presenciar episodios decisivos sin poder intervenir, bajo la mirada de una orden y del Vaticano. El conflicto nace cuando un compañero intenta corregir el pasado.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Silentii y Codex Yuso comparten una intriga relacionada con sociedades secretas y la manipulación de la historia. Diego Rucci presenta a un ingeniero y una criptóloga que descubren una intervención clandestina prolongada desde el Renacimiento. Juanca Romero Hasmen sitúa el conflicto en un monasterio, donde un libro permite contemplar el pasado y plantea la posibilidad de modificarlo.",
+      "texto": "Comparte la manipulación oculta de la historia con Silentii, pero cambia la criptografía científica por un volumen que impone testimonio. Frente a La Laguna, leyendas y misterios, amplía el enigma local hacia el tiempo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412095845",
         "isbn-9786319180534"
       ]
     }
@@ -33,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "749183605014f997",
-  "origen": "copilot-web"
+  "fuente_hash": "bd75134c5bb528a2",
+  "origen": "gemini-web"
 }

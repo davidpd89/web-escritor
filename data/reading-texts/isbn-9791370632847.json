@@ -4,42 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Mi pasión: El amor nace de un reto: 1 (Romance), de Federick Ávila, anuncia un amor que nace de un reto. El título lo identifica como el n.º 1 dentro de Romance, así que abre una secuencia. Letrame lo publica en 452 páginas, extensión larga para esa primera entrega.",
+      "texto": "Novela de 452 páginas para lectores de romance juvenil dispuestos a lidiar con un arranque crudo y giros familiares. Federick Ávila sitúa a Burack, de trece años, y a Guney en un cambio de país.",
       "evidencias": [
-        "titulo",
         "autores",
-        "editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "452 páginas en tapa blanda o Kindle componen Mi pasión: El amor nace de un reto: 1 (Romance), de Federick Ávila. Letrame publica el impreso en castellano el 2026-11-09. No aparece tapa dura ni audiolibro para este n.º 1.",
+      "modulo": "encaje_documentado",
+      "texto": "Cruza el choque de un adolescente trasplantado a Italia con los secretos que erosionan la imagen de su madre. El conflicto combina el rechazo inicial con una dependencia afectiva bajo presión.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "titulo",
-        "autores",
-        "editorial",
-        "sinopsis_editorial",
-        "fecha_publicacion"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dulce Pasion Gitana: Una Visión del Amor, de Tabatha Pérez García, comparte el amor como motor anunciado en el título. Federick Ávila lo hace nacer de un reto; Tabatha Pérez García lo presenta como una visión del amor.",
+      "texto": "Con Exitus [saga corsarios I] comparte el golpe de una figura materna que fractura la estabilidad, aunque aquí el foco está en el exilio y la identidad. Frente a Gothikana, abandona el gótico universitario por el drama íntimo.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9781387441631"
+        "isbn-9788409926589",
+        "isbn-9788412784008"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "982d326b35731bfc",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "d1009318f0cb2b36",
+  "origen": "gemini-web"
 }

@@ -3,22 +3,31 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El testimonio arranca en los ochenta ante el impacto de las drogodependencias y la creación de la primera comunidad terapéutica de Andalucía. Combina memoria personal y balance de vocación asistencial.",
+      "modulo": "para_quien",
+      "texto": "El origen de la Fundación Emet Arco Iris interesará a lectores de memorias sobre intervención social y drogodependencias. Alfonso Fernández Zamorano recuerda cómo respondió a la crisis de adicciones de los años ochenta. Su testimonio reconstruye la creación de la primera comunidad terapéutica de Andalucía y los obstáculos que afrontó.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La expansión de las drogodependencias a comienzos de los años ochenta constituye el contexto de la iniciativa de Alfonso Fernández Zamorano. El autor relata encuentros con personas afectadas y dificultades para poner en marcha una respuesta asistencial. La dignidad humana y la confianza en la recuperación orientan su interpretación de aquella experiencia.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sacando pecho; una manera de entender la política aborda la esfera pública desde la memoria, pero aquí el eje es la gestión asistencial fuera de la política. El camino del cambio; el relato humano detrás de un giro histórico traza un itinerario biográfico, frente al pulso comunitario de este volumen.",
+      "texto": "Sacando pecho; una manera de entender la política también utiliza las memorias personales para explicar una trayectoria vinculada a la transformación de la sociedad española. Donde aún nadie miraba se concentra en la respuesta a las drogodependencias de los años ochenta y la creación de una comunidad terapéutica en Andalucía. Su perspectiva procede del trabajo directo con personas afectadas por las adicciones.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205652",
-        "isbn-9791370203474"
+        "isbn-9791370205652"
       ]
     }
   ],
@@ -26,5 +35,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "70f85f2b76214d12",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Nerea Gail Montés sitúa El Orbe de Cristal (Los Cuervos Blancos) entre fantasía, novela juvenil y romance, según la editorial. El orbe de cristal y Los Cuervos Blancos identifican el volumen de 481 páginas.",
+      "texto": "Primer título de Los Cuervos Blancos, con 481 páginas, recomendado de 12 a 17 años para aficionados a la fantasía épica con intriga cortesana. Nerea Gail Montés sigue el exilio de Christine de Artia.",
       "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
         "autores",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "numero_paginas",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "481 páginas hacen de El Orbe de Cristal (Los Cuervos Blancos), de Nerea Gail Montés, un impreso extenso en tapa blanda. Naia Guerrero Marín figura como editorial, con fecha 2026-11-17 e ISBN 9788409926770. El registro lo sitúa en castellano. Kindle y audiolibro no acompañan a esa única versión consignada.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientada a la franja de 12 a 17 años, incluye traiciones familiares, muerte y un exilio forzado tras un hallazgo palaciego. La tensión bélica y los pactos dinásticos piden cierto hábito en fantasía extensa.",
       "evidencias": [
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "editorial",
-        "fecha_publicacion",
-        "isbn13",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un giro geopolítico entre las Islas Cohper y la realeza trisalvina, con mares dulces, lagos salados y el agua como moneda de poder. El conflicto se dispara cuando la heredera debe aliarse con la casa rival.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Belle Morte 1 - Belle Morte: Fantasía, romance y vampiros (Wattpad), de Bella Higgin, anuncia vampiros, frente al orbe de cristal y Los Cuervos Blancos de Nerea Gail Montés. Aurora (La Academia, 2): Edición limitada a precio especial (Colección Especial), de Nerea Llanes, remite a La Academia.",
+      "texto": "Con La Reina velada coincide en el intercambio de identidades y el peligro cortesano, aunque aquí pesa más la frontera dinástica. Frente a Anatema, rebaja el tono sombrío de supervivencia por una épica juvenil.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408325635",
-        "isbn-9788419085603"
+        "isbn-9788466393553"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "0accb10b7bbc8297",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "fbad9962ec25c0b7",
+  "origen": "gemini-web"
 }

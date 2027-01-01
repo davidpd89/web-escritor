@@ -4,22 +4,31 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de tres años, los pequeños seguidores de los héroes de Marvel tienen aquí piezas cortas para leer antes de dormirse. El volumen reúne doscientas dieciséis páginas ilustradas con ritmo de cinco minutos.",
+      "texto": "Desde los 3 años, estas historias ilustradas interesarán a pequeños que conocen a los héroes de Marvel. Cada relato está pensado para leerse en unos cinco minutos, lo que facilita compartirlo antes de dormir. La recopilación reúne distintas aventuras del universo de superhéroes en un mismo volumen.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_formato",
-      "texto": "Sus doscientas dieciséis páginas en tapa blanda funcionan como antología dosificada para la franja desde tres años. Facilita leer un episodio suelto cada noche sin exigir atención sostenida.",
+      "texto": "La recomendación comienza a los 3 años y el libro reúne 216 páginas de relatos ilustrados. Aunque el volumen es extenso, cada historia está concebida para una lectura de cinco minutos. Esta división permite seleccionar una aventura de Marvel por sesión sin necesidad de continuarla al día siguiente.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Spider-Man. 5 minutos para soñar comparte el formato de relatos ilustrados breves, pero se centra en un único superhéroe. Marvel. 5 minutos para soñar reúne aventuras de distintos personajes del universo Marvel. Spidey y su superequipo también propone historias cortas, aunque protagonizadas por un grupo concreto.",
+      "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial"
+      ],
+      "enlaces": [
+        "isbn-9788418610387"
       ]
     }
   ],
@@ -27,5 +36,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "a59d8e57c9d610a6",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

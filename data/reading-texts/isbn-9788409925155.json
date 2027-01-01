@@ -4,29 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Está pensado para niños y niñas de 8 a 12 años interesados en comprender la ciencia relacionada con el fútbol. Sus 145 propuestas combinan curiosidades, interrogantes y retos, por lo que responde menos a quienes buscan una novela deportiva o una narración protagonizada por futbolistas.",
+      "texto": "De 8 a 12 años, los niños futboleros que preguntan por qué el balón hace curvas tienen aquí sus respuestas. Angel Manuel Montero Anaya explica la física, el cuerpo humano, las reglas y la mente del equipo con palabras claras e ilustraciones a todo color. Sirve tanto a quienes juegan en un equipo como a quienes se saben todos los jugadores.",
       "evidencias": [
-        "titulo",
-        "categorias"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición en tapa blanda contiene 100 páginas en castellano dedicadas a cuestiones científicas relacionadas con el fútbol. La combinación de preguntas y retos permite realizar consultas puntuales, repartir las actividades entre distintas sesiones o compartirlas durante el tiempo libre.",
+      "modulo": "como_se_utiliza",
+      "texto": "Los 145 porqués se leen seguidos o abriendo el libro por cualquier página, según la curiosidad del momento. Sus 15 retos con dos niveles permiten comprobar lo aprendido jugando en casa, en el parque o en el campo. El test final de 20 preguntas y el diploma de científico del fútbol cierran el recorrido como un pequeño examen divertido.",
       "evidencias": [
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Las 100 páginas a todo color reparten 145 porqués en 6 capítulos breves y visuales. Se abre por cualquier página, con porqués estrella a doble página y otros rápidos.",
+      "evidencias": [
         "numero_paginas",
-        "idioma",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La ciencia del baloncesto para niños: El libro de los porqués del baloncesto: 145 curiosidades, preguntas y retos para niños y niñas amantes del ... a 12 años (La ciencia del deporte para niños) comparte autoría y estructura divulgativa con este libro. La diferencia está en la disciplina deportiva que sirve de punto de partida para las explicaciones y actividades: baloncesto frente a fútbol.",
+      "texto": "La ciencia del baloncesto para niños repite la fórmula de 145 curiosidades y retos para su deporte. Aquí las preguntas son el penalti desde 11 metros, la curva del balón y el salto anticipado del portero.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788409945122"
@@ -35,6 +40,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "be7d00d6a91e1f88",
-  "origen": "chatgpt-web"
+  "encargo": 2,
+  "fuente_hash": "8c8138cc51ffafc5",
+  "origen": "meta-web"
 }

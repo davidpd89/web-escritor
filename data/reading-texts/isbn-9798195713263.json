@@ -3,32 +3,44 @@
   "familia": "narrativa",
   "bloques": [
     {
+      "modulo": "para_quien",
+      "texto": "El duelo ajedrecístico entre Czentovic y el señor B. interesará a lectores de suspense psicológico sobre la resistencia mental. La historia transcurre en un transatlántico entre Nueva York y Buenos Aires. El pasado de aislamiento del misterioso pasajero convierte la partida en una prueba de su estabilidad psicológica.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La superioridad de Mirko Czentovic parece indiscutible hasta que un desconocido interviene en una partida colectiva. La capacidad del señor B. procede de una experiencia de cautiverio y aislamiento psicológico. El enfrentamiento en el tablero permite explorar cómo una habilidad intelectual puede convertirse también en una amenaza para quien la posee.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "esta_edicion",
-      "texto": "Anotada y con prólogo, así se anuncia esta Novela de ajedrez dentro de UNIVERSO STEFAN ZWEIG. Independently Published la saca en tapa blanda y castellano el 5 de mayo de 2026. Son 106 páginas, frente a Novela de ajedrez: 10 sin ese anuncio en el título.",
+      "texto": "La edición anotada de Novela de ajedrez incorpora una nueva traducción al español de Pau Campos Soler. También incluye un prólogo sobre el contexto histórico de la obra y notas explicativas para acompañar su lectura. Estos materiales permiten relacionar el enfrentamiento entre Czentovic y el señor B. con el trasfondo psicológico del relato.",
       "evidencias": [
         "sinopsis_editorial",
-        "titulo",
-        "fecha_publicacion",
-        "numero_paginas",
-        "afines_catalogo"
+        "traduccion",
+        "titulo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Novela de ajedrez: 10 ofrece la misma obra de Stefan Zweig sin anunciar anotación ni prólogo. Esta versión añade ese aparato y se cobija en UNIVERSO STEFAN ZWEIG. Carta de una desconocida: Edición con prólogo y notas comparte el tipo de edición, pero cambia la historia.",
+      "texto": "La otra Novela de ajedrez del catálogo comparte el enfrentamiento entre un campeón extraordinario y personajes de capacidades intelectuales distintas. Esta versión añade traducción de Pau Campos Soler, prólogo y notas. Miedo también desarrolla tensión psicológica alrededor de la angustia, aunque mediante una historia de amor y traición.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "traduccion"
       ],
       "enlaces": [
-        "isbn-9788495359452",
-        "isbn-9788410392540"
+        "isbn-9788495359452"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "e365e62bb74620a7",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "735a313df642d952",
+  "origen": "copilot-web"
 }

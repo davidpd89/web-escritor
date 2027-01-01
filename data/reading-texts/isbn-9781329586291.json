@@ -1,38 +1,31 @@
 {
   "id": "isbn-9781329586291",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Amarres Gay, de Eva Moreno, identifica desde su título una temática de amarres vinculada al ámbito gay. Sus 68 páginas y su clasificación en religión y espiritualidad lo sitúan entre las publicaciones breves relacionadas con prácticas esotéricas.",
+      "texto": "Interesa a los amantes de la magia que buscan hechizos de amor y amarres gay en un formato muy breve. Eva Moreno dirige la obra a ese público concreto en solo 68 páginas en tapa blanda. No es un tratado general de esoterismo, sino una guía centrada en el deseo amoroso.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "categorias"
+        "formatos_disponibles"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Las 68 páginas de Amarres Gay están reunidas en una edición de tapa blanda publicada por Lulu.com. El libro de Eva Moreno está en castellano y tiene fecha editorial del 29 de septiembre de 2015. Ese es el formato recogido para el título.",
+      "modulo": "temas_y_enfoque",
+      "texto": "El amor se aborda desde el hechizo y el amarre gay, no desde la psicología de pareja ni desde el consejo sentimental. La obra se presenta como magia práctica para quienes ya creen en ese camino y buscan aplicarlo. Su brevedad de 68 páginas refuerza ese carácter directo y utilitario.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "editorial",
-        "autores",
-        "idioma",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Hechizos de amor, de Eva Moreno, comparte con Amarres Gay la referencia a prácticas esotéricas relacionadas con los vínculos afectivos. La diferencia está en el alcance expresado por sus títulos: Hechizos de amor menciona los hechizos amorosos en general y Amarres Gay concreta su enfoque en los amarres gay.",
+      "texto": "Hechizos de amor llena sus páginas de magia y de misticismo con la intención de ayudar en la búsqueda de la felicidad. Amarres Gay estrecha el foco hacia los amarres gay y se dirige a los amantes de la magia en solo 68 páginas. La diferencia está en el destinatario y en la concreción del hechizo amoroso.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores",
-        "categorias"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9781329571228"
@@ -41,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8e5c23f3eb815866",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "f90b794168f8dc6c",
+  "origen": "meta-web"
 }

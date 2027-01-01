@@ -4,42 +4,44 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza, de Pedro Javier Prieto Ocete y Clara Muñoz García, se centra en la exploración de la naturaleza desde una perspectiva infantil. El subtítulo presenta la obra como un pasaporte vinculado al entorno natural. Sus 132 páginas corresponden a una propuesta de lectura sobre ese ámbito.",
+      "texto": "De 6 a 12 años, para sus exploradoras y sus exploradores de la naturaleza. Su cuaderno propone sus 100 misiones prácticas para observar, investigar y comprender su entorno natural en familia o en el aula.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Pedro Javier Prieto Ocete publica El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza en tapa blanda, con 132 páginas en castellano. La edición está fechada el 2026-10-26. El volumen corresponde al ISBN 9788409924400.",
+      "modulo": "como_se_utiliza",
+      "texto": "Cada bloque pide dibujar, colorear, comparar, buscar sus pistas y anotar sus descubrimientos. Al completarlo, su explorador colorea su insignia, registra sus expediciones y recibe su diploma final.",
       "evidencias": [
-        "titulo",
-        "editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Su franja de 6 a 12 años se reparte en sus 132 páginas en tapa blanda de cuaderno. Sus plantas, sus animales, su cielo, su agua, su suelo y su orientación incluyen sus mapas y sus experimentos.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Búscame en Guatemala - Find me in Guatemala: 1 (Pequeños Exploradores Bilingües - Little Bilingual Explorers), de Clémence Camacho, comparte con El gran libro de los pequeños exploradores y exploradoras: Pasaporte de la Naturaleza la exploración infantil. El primero se centra en Guatemala y utiliza un título bilingüe; el segundo, de Pedro Javier Prieto Ocete y Clara Muñoz García, sitúa la naturaleza como objeto de exploración.",
+      "texto": "Tata, Gata y una lata cuida su planeta desde su idea pequeña como una lata. El gran libro de los pequeños exploradores y exploradoras lo convierte en sus misiones, con sus Parques Nacionales de España.",
       "evidencias": [
-        "titulo",
-        "autores",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788409954971"
+        "isbn-9791399324907"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f82566f43e28f48e",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "cdeccf6af227b6a8",
+  "origen": "meta-web"
 }

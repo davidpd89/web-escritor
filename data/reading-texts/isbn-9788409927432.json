@@ -4,39 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores interesados en las biografías y las memorias, especialmente con quienes disfrutan de obras distribuidas en varios volúmenes. Tiene 224 páginas y el título lo identifica como el n.º I de la Trilogía del Altar, por lo que se ajusta menos a quienes prefieren lecturas independientes de cualquier serie.",
+      "texto": "Quien busca testimonios sobre la supervivencia en prisión encontrará el primer volumen de la Trilogía del Altar. El autor reconstruye sus años en el sistema penitenciario español durante los noventa, desde una experiencia marcada por la hostilidad institucional y la resistencia personal. El relato combina episodios carcelarios con una mirada documental.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas"
+        "saga_amazon",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La tapa blanda ofrece una edición física de 224 páginas para quienes prefieren conservar los volúmenes de una trilogía en la estantería. Kindle permite leer la obra desde un dispositivo compatible, ajustar el tamaño de letra y transportar el libro sin añadir peso físico al equipaje.",
+      "modulo": "temas_y_enfoque",
+      "texto": "La experiencia penitenciaria se presenta a través de episodios de fuga, iniciativas clandestinas y formas de resistencia dentro de la prisión. El relato examina la arbitrariedad del sistema y la capacidad de reconstruirse en condiciones extremas. Su enfoque testimonial se define como una crónica documental de la supervivencia física y psicológica.",
       "evidencias": [
-        "formatos_disponibles",
-        "formato_edicion",
-        "numero_paginas",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Las lecturas más directamente relacionadas son El altar de los vivos: Trilogía del Altar · Libro II y Sin altar: Trilogía del Altar · Libro III, ambas de Santiago Daniel Blázquez Rozalén. Comparten autor y denominación de trilogía, pero sus títulos identifican posiciones distintas dentro del conjunto, mientras que esta obra figura como el volumen inicial.",
+      "texto": "El altar de los vivos continúa el recorrido autobiográfico por experiencias de exclusión y transformación personal iniciado en este volumen. El altar de los irrecuperables se concentra en los años de prisión y en las estrategias de supervivencia frente al sistema penitenciario, mientras que la segunda entrega aborda la infancia y el origen de otros conflictos vitales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial",
+        "afines_catalogo",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788409933440",
-        "isbn-9788409935628"
+        "isbn-9788409933440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "5202208f6eef5c3c",
+  "encargo": 2,
+  "fuente_hash": "9f6c000e5234ae9c",
   "origen": "chatgpt-web"
 }

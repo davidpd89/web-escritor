@@ -4,39 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Aventura fantástica de 305 páginas en tapa blanda para lectores jóvenes atraídos por enigmas y mundos ocultos. Christian Rowan sitúa el arranque bajo Madrid, donde Timothy Clarton detecta patrones invisibles. Publicado el 9 de diciembre de 2026, combina acción y fantasía.",
+      "texto": "De 7 a 14 años, lectores de aventuras con portales y enigmas tienen aquí 305 páginas de fantasía juvenil. Un chico observador sigue el rastro de su padre bajo Madrid. Funciona bien para quienes prefieren misterio con grupo de amigos.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "fecha_publicacion",
-        "genero_amazon"
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre 7 y 14 años, la historia introduce amenazas oscuras y la figura de Vharok sobre un mundo inestable. La ausencia del padre y las pruebas de los portales pueden inquietar a los más pequeños. El tono general se mantiene aventurero.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Sigue a Timothy Clarton, de diez años, cuando una pista sobre su padre lo lleva a Sungard junto a Max y Claire. Superar pruebas y frenar a Vharok exige descifrar reglas temporales.",
+      "texto": "Un acceso oculto bajo Madrid lleva a Timothy, Max y Claire a Sungard, donde el tiempo obedece otras reglas. El conflicto une la búsqueda familiar con el aprendizaje para ser guardián. Combina acertijos de observación y peligro cósmico.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el pulso iniciático de Los Protectores, pero cambia los superhéroes urbanos por portales y guardianes. Frente a La última bruja, desarrolla una novela extensa en lugar de viñetas.",
+      "texto": "Coincide con Elba y el secreto de Thot en mezclar magia, misterio y protagonismo juvenil en clave de aventura. Cambia el escenario frente a Los Protectores: aquí el salto ocurre hacia un reino temporal oculto bajo Madrid, sin superhéroes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491749233",
-        "isbn-9788412825183"
+        "isbn-9788412825183",
+        "isbn-9791399126211"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6e250af212115bbc",
+  "fuente_hash": "85367b00a0a334f2",
   "origen": "gemini-web"
 }

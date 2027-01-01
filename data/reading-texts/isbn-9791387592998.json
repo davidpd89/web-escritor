@@ -4,43 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Atrae a bibliófilos y curiosos por la trastienda de los códices: Christopher de Hamel sigue doce manuscritos ilustrados a lo largo de un milenio. Lideró el nº 1 en Diseño de libros el 25 de diciembre de 2026, con 688 páginas en Atico de los Libros.",
+      "texto": "Los doce manuscritos medievales estudiados interesarán a lectores de historia del libro y arte europeo. Christopher de Hamel reconstruye sus propietarios, desplazamientos y funciones culturales a lo largo de mil años. La investigación combina historia política, circulación del conocimiento y observación de códices ilustrados.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "mas_vendidos_amazon",
-        "numero_paginas",
-        "editorial"
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La traducción de Claudia Casanova respalda esta tirada limitada con cantos pintados en tapa dura de Atico de los Libros. Salió el 19 de octubre de 2026 y pesa 1460 g.",
+      "texto": "Grandes manuscritos medievales se presenta en una edición limitada de tapa dura con cantos pintados. La traducción al castellano corresponde a Claudia Casanova. Sus 688 páginas recorren doce códices ilustrados y permiten seguir tanto sus características artísticas como los cambios de propietario y ubicación a lo largo del tiempo.",
       "evidencias": [
-        "traduccion",
+        "titulo",
         "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "medidas_y_peso"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra rastrea sus robos, sus subastas y sus cambios de manos entre escribas, reyes y bibliotecas para mostrar cómo viajó el saber. Su enfoque cruza la crónica cultural y la pesquisa documental.",
-      "evidencias": [
+        "traduccion",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria de los códices permite examinar cómo circulaban el conocimiento y el poder en la Europa medieval. Christopher de Hamel sigue las relaciones entre escribas, monarcas, artistas y coleccionistas. El enfoque combina investigación histórica y observación material de los manuscritos, tratados como protagonistas de sus propias historias.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Románico la palabra de dios comparte el horizonte medieval, pero aquí el protagonismo recae en códices y coleccionistas antes que en templos. 100 oficios para el recuerdo rescata saberes antiguos, con un tono más costumbrista.",
+      "texto": "Románico la palabra de dios también busca interpretar mensajes culturales conservados en obras medievales, aunque se centra en la piedra y los canteros. Grandes manuscritos medievales estudia doce códices ilustrados y reconstruye sus recorridos históricos. La atención se desplaza hacia la escritura, la imagen y la transmisión del saber.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370205515",
-        "isbn-9791388220289"
+        "isbn-9791370205515"
       ]
     }
   ],
@@ -48,5 +45,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "9d577103e5b8ce1f",
-  "origen": "gemini-web"
+  "origen": "copilot-web"
 }

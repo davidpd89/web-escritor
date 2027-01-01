@@ -3,33 +3,39 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "encaje_documentado",
-      "texto": "Plantea una lectura poética de fricción donde el idioma busca reparar pérdidas sin amortiguar la crudeza. El eje descansa en el pulso acumulado de tres décadas de escritura, no en una trama.",
+      "modulo": "para_quien",
+      "texto": "Su antología de 30 años define a sus lectoras y a sus lectores de poesía desobediente. Claudia Masin la prologa y la selecciona ella misma, tras sus doce libros de poemas premiados.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Su lectura propone una antología de 30 años, no un poemario nuevo de un solo impulso. Claudia Masin llama punk a su poesía porque desobedece frente a la violencia y la crueldad de estos tiempos. Infancia, daño, amor, pérdida y heridas primarias buscan reparación en la potencia sanadora del lenguaje.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Visor Libros presenta esta antología en tapa blanda con prólogo y selección de Claudia Masin. Concentra en 252 páginas poemas escritos durante treinta años, con unas medidas de 12.5 × 1.3 × 19.5 cm.",
+      "texto": "Su edición en tapa blanda de Visor Libros reúne sus textos de 30 años en sus 252 páginas. Su selección de la propia autora ordena su Poesía Reunida previa y sus antologías anteriores.",
       "evidencias": [
         "edicion",
-        "editorial",
         "sinopsis_editorial",
-        "numero_paginas",
-        "medidas_y_peso"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En contraste con La materia sensible, recogida en un tramo más despojado, aquí se ordena un balance de treinta años. Con La mujer maravilla y yo comparte el diálogo con la herida, pero amplía el arco más allá de un símbolo.",
+      "texto": "Curar y ser curados reflexiona en ensayo sobre la herida y la fuerza de la palabra para reparar. La poesía es el nuevo punk ofrece los poemas mismos, seleccionados y prologados por Claudia Masin tras doce libros. Diana Bellessi resume su efecto diciendo que Masin hace temblar la página.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9788412976199",
-        "isbn-9788412145809"
+        "isbn-9789874830272"
       ]
     }
   ],
@@ -37,5 +43,5 @@
   "version": 3,
   "encargo": 2,
   "fuente_hash": "dec5d27212956137",
-  "origen": "gemini-web"
+  "origen": "meta-web"
 }

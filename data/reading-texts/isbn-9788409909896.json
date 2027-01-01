@@ -1,45 +1,37 @@
 {
   "id": "isbn-9788409909896",
-  "familia": "residual",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sol Fernández firma Desnuda a los 50 con un enfoque centrado en esa etapa vital, pensado para lectores interesados en relatos de vida en primera persona. Su extensión de 160 páginas permite una lectura breve y directa dentro del catálogo.",
+      "texto": "A los cincuenta, con marido, tres hijos y ocho perros, Sol define a sus lectoras. Sol Fernández cuenta historias de su vida con licencias de imaginación y con una terapeuta en el reparto.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "numero_paginas",
-        "categorias"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Tapa blanda y Kindle son las dos opciones registradas para Desnuda a los 50, con 160 páginas en la edición impresa de Solbella Fernández Fraile. Publicada el 2026-11-06 en castellano, la versión digital ofrece lectura electrónica sin edición física alternativa.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Su cabeza discute con lo que dice en voz alta: por la mañana odia a su marido y luego reconoce que lo quiere. No pretende dar lecciones a nadie, porque bastante tiene con lo suyo.",
       "evidencias": [
-        "titulo",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
-        "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Atrevi2: Emprendedores en primera persona, de Manuel Fernández comparte el tono testimonial de Desnuda a los 50, aunque el primer volumen se centra en trayectorias emprendedoras. Donde aún nadie miraba: Origen e historia de la Fundación Emet Arco Iris (Memorias y biografías), de Alfonso Fernández Zamorano amplía el foco hacia la historia institucional de una entidad.",
+      "texto": "El valor de ser distinto pone nombre clínico a las altas capacidades a los cincuenta años. Desnuda a los 50 se queda en la comedia doméstica de Sol, con sus tres hijos, sus ocho perros y su mente contradictoria.",
       "evidencias": [
-        "titulo",
+        "sinopsis_editorial",
         "afines_catalogo"
       ],
       "enlaces": [
-        "isbn-9789569986949",
-        "isbn-9791370204976"
+        "isbn-9788409897056"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "894607ea5cb166c0",
-  "origen": "gemini-web"
+  "encargo": 2,
+  "fuente_hash": "e48927bae25ead57",
+  "origen": "meta-web"
 }

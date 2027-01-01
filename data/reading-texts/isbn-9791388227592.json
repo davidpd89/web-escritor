@@ -4,49 +4,47 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Laura Lastra sitúa A noventa minutos de ti en el cruce de romance y novela juvenil, con un volumen de 204 páginas. Editado por Libros Indie en castellano el 2026-10-01, responde a quienes buscan una historia breve dentro de ese marco.",
+      "texto": "A partir de los catorce años, atrae a lectores de romance juvenil que disfrutan de las historias de amistad larga puestas a prueba por una carrera deportiva. Laura Lastra sigue el vínculo entre Hugo y Patricia desde el colegio hasta el estadio. Encaja con quien prefiere el conflicto íntimo al melodrama extremo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas",
-        "editorial",
-        "idioma",
-        "fecha_publicacion"
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Libros Indie publica A noventa minutos de ti, de Laura Lastra, en una edición de tapa blanda con 204 páginas en castellano. El catálogo registra esta referencia con fecha del 2026-10-01 e ISBN 9791388227592, bajo las etiquetas Romance y Juvenil. Sin tapa dura, e-book ni audiolibro listados, la elección se reduce a ese volumen impreso.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los catorce años, su conflicto gira en torno a renuncias afectivas, expectativas familiares y presión por el éxito sin recurrir a escenas explícitas. Las doscientas cuatro páginas en tapa blanda mantienen un tono adolescente accesible. No exige madurez previa más allá del interés por las rupturas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "edicion",
-        "fecha_publicacion",
+        "edad_recomendada",
         "numero_paginas",
-        "formato_edicion",
-        "idioma",
-        "isbn13",
-        "categorias",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea el choque entre la promesa de infancia de Hugo y Patricia y las exigencias del fútbol profesional. La distancia y las elecciones personales tensan una relación nacida entre partidos improvisados. El drama reside en medir qué se sacrifica por pertenecer.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Alguien nuevo (Serie Alguien 1) (Ficción crossover), de Laura Kneidl figura en el catálogo junto a A noventa minutos de ti, aunque el título de Kneidl pertenece a una serie numerada y el de Lastra no indica entrega. Con 10 citas a ciegas (Ficción), de Ashley Elston comparte el terreno de la ficción catalogada, sin que conste si ambas mantienen el mismo tono juvenil.",
+      "texto": "Frente a After. Almas perdidas, rebaja la toxicidad y el desgaste extremo para centrarse en un obstáculo vocacional y de calendario. Con Cuando nadie mira comparte el público juvenil, pero prescinde de lo sobrenatural.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788427224643",
-        "isbn-9788408234401"
+        "isbn-9788408135678",
+        "isbn-9788409912780"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f24ddbe79a7f247d",
+  "encargo": 2,
+  "fuente_hash": "efaaad16dd0226c3",
   "origen": "gemini-web"
 }

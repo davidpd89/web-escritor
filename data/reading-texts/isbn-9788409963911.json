@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788409963911",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Infancia, familia y amistades con ironía interesan a lectores de memorias breves y humor cotidiano. Susana Aparicio Rotaeta recorre su vida con anécdotas, ilustraciones y fotografías.",
+      "texto": "Los recuerdos de Susana Aparicio Rotaeta interesarán a lectores de memorias personales contadas con humor. La autora reconstruye episodios de infancia, relaciones familiares y amistades mediante anécdotas e ironía. Las fotografías y las ilustraciones acompañan una mirada afectuosa a las personas que han influido en su trayectoria.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La identidad personal aparece vinculada a los recuerdos cotidianos y a las relaciones mantenidas a lo largo de los años. Susana Aparicio Rotaeta utiliza episodios autobiográficos para reconocer la influencia de familiares y amigos. El tono alterna la emoción con observaciones humorísticas, sin convertir la memoria en una narración solemne.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,20 +20,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos para quererte mejor trabaja autoestima con ilustraciones de Raquel Díaz Reguera para circular por la montaña rusa vital. Una piedra en la tinaja es memoria personal de 156 páginas: infancia, amistades, fotos y humor desenfadado.",
+      "texto": "Al andar también construye una memoria personal a partir de encuentros, emociones y experiencias recordadas. Una piedra en la tinaja sustituye el recorrido del Camino de Santiago por episodios de la vida de Susana Aparicio Rotaeta. Su rasgo distintivo es el humor con que observa las relaciones familiares y las pequeñas situaciones cotidianas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ],
       "enlaces": [
-        "isbn-9788408194637"
+        "isbn-9791388099496"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fd9dc2efeecd7012",
-  "origen": "meta-web"
+  "fuente_hash": "6939f7a9301881a0",
+  "origen": "copilot-web"
 }

@@ -4,39 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es para lectores de Infantil y juvenil que quieren una historia corta sobre una cigarra ibérica, con 36 páginas en tapa blanda de Sonia Quilón Sánchez. No encaja con quien busque una novela extensa o un texto sin base en Divulgación científica.",
+      "texto": "A partir de 3 años, adultos y peques curiosos por la fauna del suelo tienen aquí una puerta de entrada naturalista. Sigue las mudas y el despertar subterráneo de Tetti con vocabulario sencillo. Sirve tanto para leer en voz alta como para dar los primeros pasos autónomos.",
       "evidencias": [
-        "titulo",
-        "categorias",
-        "numero_paginas",
-        "autores"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Solo figura Tapa blanda, de 36 páginas, manejable para manos pequeñas y lectura compartida. Al ser edición de Sonia Quilón Sánchez en ese formato, se guarda fácil y no requiere dispositivo.",
+      "modulo": "edad_y_formato",
+      "texto": "De 3 a 8 años encaja con un álbum ilustrado de 36 páginas en tapa blanda, breve y manejable para una sola sesión. Las ilustraciones de Sonia Quilón Sánchez y Rafael Quilón Jimeno acompañan el tránsito bajo tierra sin recargar la página.",
       "evidencias": [
-        "formatos_disponibles",
+        "edad_recomendada",
         "numero_paginas",
-        "editorial"
+        "formatos_disponibles",
+        "otros_papeles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte divulgación para público infantil con Aprende ciencia con Mon. El cuerpo humano (Aprende con Mon), aunque Tetti la cigarra ibérica se centra en un animal concreto y no en el cuerpo. Con Aprende ciencia con Mon. Las estaciones (Aprende con Mon) coincide en formato breve y enfoque explicativo, pero cambia el tema de estaciones a fauna ibérica.",
+      "texto": "Comparte con Astronáutica la vocación de traducir conceptos científicos a un lenguaje accesible para los más pequeños. Cambia el enfoque respecto a Galileo Galilei: aquí la divulgación pasa por el ciclo biológico de un insecto, no por una biografía.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "categorias"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408294825",
-        "isbn-9788408295709"
+        "isbn-9788448850548"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "ab57305f83365916",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "0b7a2e08791c263e",
+  "origen": "gemini-web"
 }
