@@ -11,6 +11,7 @@ html.v1 [data-family="findability"] .findability-entry h2{margin:0 0 .45rem;font
 html.v1 [data-family="findability"] .findability-entry h3{margin:1.25rem 0 .35rem;font:600 var(--text-base)/1.35 var(--font-ui)}
 html.v1 [data-family="findability"] .findability-entry p{max-width:60ch;margin:.35rem 0;font:400 var(--text-base)/1.58 var(--font-reading)}
 html.v1 [data-family="findability"] .findability-entry__body{display:flow-root}
+html.v1 [data-family="findability"] .findability-entry__body>picture{display:contents}
 html.v1 [data-family="findability"] .findability-entry__img{float:right;width:clamp(5.5rem,11vw,9rem);height:auto;margin:.2rem 0 .8rem 1.25rem;border:1px solid var(--color-border)}
 html.v1 [data-family="findability"] .findability-entry__note{color:var(--color-muted)}
 html.v1 [data-family="findability"] .findability-links{display:grid;align-content:start;gap:.15rem}
