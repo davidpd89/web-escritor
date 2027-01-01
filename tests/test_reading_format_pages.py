@@ -27,6 +27,13 @@ def libro_de(tarjeta):
     return re.search(r'data-book-id="([^"]*)"', tarjeta)[1]
 
 
+def ficha_de_la_obra(tarjeta, f):
+    """En la vista Películas, la película o serie que no está en Prime Video enlaza a «Reparto y datos» de su ficha (#3649):
+    no hay nada que vender. Solo vale en esa vista; en Música siempre hay disco."""
+    return f == f'pantalla:{builder.extras_amazon.EN_PANTALLA}' and bool(re.search(
+        rf'data-cell-view="{f}"><a class="catalogue-format" href="/recomendaciones/libros/[^"/]+/#en-la-pantalla" data-obra="[^"]+"', tarjeta))
+
+
 class CeldasTest(unittest.TestCase):
     def test_el_ahorro_frente_al_papel_se_ve_y_no_exagera(self):
         """LETIZIA (28/12, David): 11,39 € en Kindle frente a 22,70 € en papel y la tarjeta no lo decía."""
@@ -142,6 +149,11 @@ class FormatPagesTest(unittest.TestCase):
             tarjetas = re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link catalogue-card__buy".*?</a>', self.pages[f], re.S)
             self.assertTrue(tarjetas, f)
             for t in tarjetas:
+                if ficha_de_la_obra(t, f):
+                    # Película sin Prime Video (#3649): solo enlaza a su ficha; portada, título y botón siguen vendiendo el libro.
+                    if 'data-base-href' in t or not re.search(r'class="catalogue-buy-link catalogue-card__buy" href="https://www\.amazon\.es/[^"]*tag=davidporto-21', t):
+                        fallos[libro_de(t)] = f'{f}: sin Prime Video, la tarjeta debe seguir vendiendo el libro'
+                    continue
                 boton = re.search(r'<a class="catalogue-buy-link catalogue-card__buy" href="([^"]*)" data-base-href="([^"]*)" data-base-label="(Comprar en Amazon: [^"]*)" data-base-text="Comprar en Amazon"[^>]*aria-label="([^"]*)"[^>]*>([^<]*) <', t)
                 titulo = re.search(r'<h3><a href="([^"]*)" data-base-href=', t)  # el título, al mismo sitio
                 if not (boton and boton[5] == meta['boton'] and boton[4].startswith(meta['boton'] + ': ')
@@ -156,7 +168,8 @@ class FormatPagesTest(unittest.TestCase):
         fallos = {}
         for f in (k for k in builder.FORMAT_PAGES if ':' in k):
             for t in re.findall(r'<li class="catalogue-card" .*?class="catalogue-buy-link', self.pages[f], re.S):
-                if not re.search(rf'data-cell-view="{f}"[^>]*><a [^>]*data-ver-href="https://www\.amazon\.es/dp/[A-Z0-9]{{10}}\?tag=davidporto-21" data-obra="[^"]+"', t):
+                if not re.search(rf'data-cell-view="{f}"[^>]*><a [^>]*data-ver-href="https://www\.amazon\.es/dp/[A-Z0-9]{{10}}\?tag=davidporto-21" data-obra="[^"]+"', t) \
+                        and not ficha_de_la_obra(t, f):
                     fallos[libro_de(t)] = f'{f}: sin enlace directo a la obra'
         incumplen('vista de pantalla sin obra', fallos)
 

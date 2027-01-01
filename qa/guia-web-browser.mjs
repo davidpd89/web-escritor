@@ -26,11 +26,8 @@ const OBLIGATORIOS = {
   },
   catalogo: {
     exacto: false,
-    // «Precio y formato» ya no sale: su bloque (select hidden de precio_formato) dejó de verse con el panel plegable (#2134); la guía
-    // debe apuntar al grupo «Formato y precio» cuando se suba la versión de v1-shell.js (95 páginas).
-    // La vista ([data-catalogue-views]) es «Próximamente, Kindle y audiolibros» desde «Ya publicados por defecto» (#2577).
-    escritorio: ['Busca lo que quieras', 'Afina la búsqueda', 'Próximamente, Kindle y audiolibros', 'Resultados', 'Otras formas de explorar'],
-    movil: ['Busca lo que quieras', 'Filtros', 'Resultados', 'Otras formas de explorar'],
+    // En el orden de la página (01/01). Los paneles «Dentro de…» dependen de menu.json y no son obligatorios.
+    escritorio: ['El menú de arriba', 'Resumen de la semana', 'Busca un libro', 'Tipo de libro', 'Los filtros', 'Próximamente y formatos', 'Ordena los resultados'],
   },
   autores: {exacto: true, escritorio: ['Los autores', 'Busca un autor', 'Incluir próximamente', 'Ordena la lista', 'Resultados']},
   autor: {exacto: false, escritorio: ['El autor', 'Todos sus libros']},
@@ -98,10 +95,16 @@ for (const r of filtro) {
 const browser = await chromium.launch({headless: true, ...(process.env.QA_CHROMIUM_EXECUTABLE_PATH ? {executablePath: process.env.QA_CHROMIUM_EXECUTABLE_PATH} : {})});
 const fallos = [];
 
+// GUIA_JS_LOCAL y GUIA_CSS_LOCAL: probar la guía local contra la web publicada (GUIA_BASE_URL) sin desplegar.
+const guiaLocal = async (context) => {
+  const {GUIA_JS_LOCAL: js, GUIA_CSS_LOCAL: css} = process.env;
+  if (js) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: js, contentType: 'application/javascript'}));
+  if (css) await context.route(/\/assets\/guia-web\.css/, r => r.fulfill({path: css, contentType: 'text/css'}));
+};
+
 const nuevoContexto = async (viewport, extra = {}) => {
   const context = await browser.newContext({viewport, reducedMotion: 'reduce', ...extra});
-  // GUIA_JS_LOCAL: probar un guia-web.js local contra la web publicada (GUIA_BASE_URL) sin desplegar.
-  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
+  await guiaLocal(context);
   // Sin popup de newsletter; el aviso de la guía se aplaza solo en la primera carga (se abre con el botón «?»).
   await context.addInitScript(() => {
     localStorage.setItem('nl-popup-ts', String(Date.now()));
@@ -338,11 +341,66 @@ async function probarCarga() {
   }
 }
 
+// La explicación filtro a filtro se pide aparte; «Cerrar» no apaga la guía y la × queda dentro de su esquina.
+async function probarDetalleYCierre(viewport) {
+  const ruta = '/recomendaciones/', zona = 'catalogo', movil = viewport.width < 900, etiqueta = `detalle ${ruta} ${viewport.width}`;
+  const context = await nuevoContexto(viewport, movil ? {hasTouch: true, isMobile: true} : {});
+  const page = await context.newPage(), errores = [];
+  page.on('pageerror', e => errores.push(e.message));
+  const cajonModal = () => page.evaluate(() => Boolean(document.querySelector('dialog#catalogue-refine:modal')));
+  try {
+    await page.goto(base + ruta, {waitUntil: 'domcontentloaded'});
+    const boton = page.locator('.dp-guia-boton');
+    await boton.waitFor({state: 'attached', timeout: 20000});
+    if (await boton.isHidden()) await page.locator('.dp-guia-aviso [data-guia="ahora-no"]').click();
+    await boton.click();
+    await esperarPaso(page, 1);
+    await page.locator('.driver-popover .dp-guia-cerrar').click();
+    await page.locator('.driver-popover').waitFor({state: 'detached', timeout: 5000});
+    assert.ok(await boton.isVisible(), `${etiqueta}: «Cerrar» se lleva el botón «?»`);
+    assert.notEqual(await estadoZona(page, zona), 'visto', `${etiqueta}: «Cerrar» da la guía por vista`);
+    assert.notEqual(await estadoZona(page, 'todo'), 'no', `${etiqueta}: «Cerrar» apaga la guía`);
+    await boton.click();
+    const total = await totalPasos(page), mas = page.locator('.driver-popover .dp-guia-mas');
+    let paso = 1;
+    for (; paso < total; paso++) {
+      await esperarPaso(page, paso);
+      if (await mas.isVisible()) break;
+      await page.locator('.driver-popover-next-btn').click();
+    }
+    assert.ok(await mas.isVisible(), `${etiqueta}: ningún paso ofrece la explicación filtro a filtro`);
+    await mas.click();
+    await esperarPaso(page, paso + 1);
+    const largo = await totalPasos(page);
+    assert.ok(largo > total, `${etiqueta}: pedir el detalle no añade pasos (${largo})`);
+    if (movil) assert.ok(await cajonModal(), `${etiqueta}: el cajón de filtros no se abre para explicarlos`);
+    for (let i = paso + 1; i < largo; i++) {
+      await page.locator('.driver-popover-next-btn').click();
+      await esperarPaso(page, i + 1);
+      assert.ok((await page.evaluate(pasoActual)).visible, `${etiqueta}: el paso ${i + 1} apunta a un bloque oculto`);
+    }
+    assert.ok(!(await cajonModal()), `${etiqueta}: el cajón sigue abierto tras explicar los filtros`);
+    const cruz = await page.evaluate(() => {
+      const g = document.querySelector('.driver-popover').getBoundingClientRect();
+      const x = document.querySelector('.driver-popover-close-btn').getBoundingClientRect();
+      return {derecha: g.right - x.right, arriba: x.top - g.top};
+    });
+    assert.ok(cruz.derecha >= 0 && cruz.derecha < 16 && cruz.arriba >= 0 && cruz.arriba < 16, `${etiqueta}: la × no está en su esquina ${JSON.stringify(cruz)}`);
+    assert.deepEqual(errores, [], `${etiqueta}: errores de página`);
+    console.log(`ok ${etiqueta}: ${total} pasos, ${largo} con detalle`);
+  } catch (e) {
+    fallos.push(e.message);
+    console.error(`FALLO ${etiqueta}: ${e.message}`);
+  } finally {
+    await context.close();
+  }
+}
+
 // En el móvil, la ficha de un libro no se tapa sola: ni guía ni aviso, tampoco en la primera visita; queda el «?».
 async function probarFichaMovil(ruta) {
   const etiqueta = `ficha en móvil ${ruta}`;
   const context = await browser.newContext({viewport: {width: 390, height: 844}, reducedMotion: 'reduce', hasTouch: true, isMobile: true});
-  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
+  await guiaLocal(context);
   await context.addInitScript(() => {
     localStorage.setItem('nl-popup-ts', String(Date.now()));
     Object.defineProperty(Navigator.prototype, 'webdriver', {get: () => false});
@@ -364,7 +422,7 @@ async function probarFichaMovil(ruta) {
 async function probarPrimeraVisita() {
   const ruta = '/recomendaciones/', etiqueta = `primera visita ${ruta}`;
   const context = await browser.newContext({viewport: {width: 1280, height: 900}, reducedMotion: 'reduce'});
-  if (process.env.GUIA_JS_LOCAL) await context.route(/\/assets\/guia-web\.js/, r => r.fulfill({path: process.env.GUIA_JS_LOCAL, contentType: 'application/javascript'}));
+  await guiaLocal(context);
   await context.addInitScript(() => {
     localStorage.setItem('nl-popup-ts', String(Date.now()));
     Object.defineProperty(Navigator.prototype, 'webdriver', {get: () => false});
@@ -410,6 +468,7 @@ try {
     await probarPrimeraVisita();
     await probarRobustez();
     await probarCarga();
+    for (const ancho of [1280, 390]) await probarDetalleYCierre({width: ancho, height: 860});
   }
   const fichasPedidas = filtro.length ? filtro.filter(r => FICHAS[r]) : Object.keys(FICHAS);
   const todas = {...ZONAS, ...await resolverFichas(fichasPedidas)};
