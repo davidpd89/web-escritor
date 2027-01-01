@@ -89,7 +89,7 @@ try {
       assert.ok(!(await page.locator('.tool-findings-block').nth(4).innerText()).includes('davidportodiaz@gmail.com'), `${name}: canal de correcciones expone el email en HTML estático`);
 
       const statusTerms = await page.locator('.spec-ledger dt').allTextContents();
-      assert.deepEqual(statusTerms.map(value => value.trim()), ['open', 'closed', 'indirect', 'award_only', 'unknown'], `${name}: estados cerrados alterados`);
+      assert.deepEqual(statusTerms.map(value => value.trim()), ['Acepta manuscritos', 'Recepción cerrada', 'Vía indirecta', 'Solo convocatoria/premio', 'Estado por verificar'], `${name}: estados cerrados alterados`);
 
       const overflow = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
       assert.ok(overflow <= 1, `${name}: overflow horizontal ${overflow}px`);
