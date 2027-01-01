@@ -124,7 +124,10 @@ DURACIONES = RAIZ / '.local' / 'puerta_duraciones.json'
 ANTES_DE_PUSH = ('tests/test_reparar_en_origen.py', 'tests/test_check_reading_data_cobertura.py',
                  'tests/test_gh_listas.py', 'tests/test_git_rutas_nul.py',
                  # 26/12: registros que se miran enteros en 5 s; los dos llegaron rojos a main con su PR en verde.
-                 'tests/test_salida_qa_js.py', 'tests/test_gpt_modo.py')
+                 'tests/test_salida_qa_js.py', 'tests/test_gpt_modo.py',
+                 # 01/01: cuatro módulos que cargan los builders faltaban en FUENTES (clave de la caché de la web) desde
+                 # el 31/12. El contrato no nombra el módulo nuevo y la selección no lo elegía: 7 s, se corre siempre.
+                 'tests/test_materializar_generados.py')
 GANCHO = r"""#!/bin/sh
 # Instalado por scripts/puerta_previa.py --instalar. Corre en TODOS los worktrees del clon al hacer push.
 # Se salta en ramas de automatizacion y en main. Para saltarlo a mano: SKIP_PREPUSH=1 git push
