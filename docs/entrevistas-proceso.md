@@ -31,7 +31,7 @@ El repositorio es público: el fichero no se sube hasta tener el permiso, y su c
 python scripts/entrevista_estado.py <slug> dice qué está hecho, qué falta, qué apartados quedan vacíos y qué contestó que no se
 publica. Se ejecuta al empezar y antes de subir. El orden completo al recibir respuestas:
 
-1. Guardar el texto de su correo en respuestas.txt y sus imágenes en adjuntos/ (carpeta de la persona).
+1. entrevista_bajar.py <slug> --de <su dirección>: su texto en respuestas.txt y sus ficheros en adjuntos/.
 2. entrevista_duplicados.py <slug>: sus propias webs y Google, con frases entrecomilladas.
 3. Autopublicado: entrevista_libro.py <asin> … (libro, portada y ficha de autor). Con editorial entra por el catálogo: comprobar
    autor, libro y ficha de la editorial.
@@ -42,7 +42,9 @@ publica. Se ejecuta al empezar y antes de subir. El orden completo al recibir re
 6. Libros o autores que nombra: estanteria con estanteria_titulo «Autores de los que habla», enlazando sus fichas. No se le atribuyen
    títulos que no haya dicho.
 7. tarjeta_entrevista.py <slug> --carpeta …: la del enlace, la de publicación y la de historia.
-8. aprobada: true, PR, fusión, revisar la página y dejar en borrador el correo publicada.
+8. entrevista_previa.py <slug> --guardar: capturas de cómo queda, sin publicar, y la ficha fuera del repo. Borrador del
+   correo con esa imagen y lo que falte.
+9. Con el visto bueno: aprobada: true, PR, fusión, revisar la página y dejar en borrador el correo publicada.
 
 Sus textos no se editan: solo erratas.
 
