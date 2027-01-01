@@ -40,13 +40,16 @@ const LISTO = () => {
 
 // Una carga que agota el plazo se repite una vez: con el PC o la red cargados, un solo fallo dejaba sin mirar el resto del
 // recorrido. Si la segunda tampoco llega, es fallo.
+// Se espera al documento (domcontentloaded), no a «load»: «load» espera también a las portadas de davidpd89.github.io, que
+// nadie mira para tocar la página, y las dos cargas agotaron los 30 s (avisos 01/01/2027 07:21, «recorrido-roto» en los
+// dos móviles; a otra hora, load en 1-4 s). Que la página está lista lo dice después LISTO (esperar()).
 const abrir = async (pag, ruta) => {
   try {
-    await pag.goto(BASE + ruta, { waitUntil: 'load' });
+    await pag.goto(BASE + ruta, { waitUntil: 'domcontentloaded' });
   } catch (e) {
     if (e.name !== 'TimeoutError') throw e;
     console.log(`  AVISO carga repetida: ${ruta} no llegó en 30 s`);
-    await pag.goto(BASE + ruta, { waitUntil: 'load' });
+    await pag.goto(BASE + ruta, { waitUntil: 'domcontentloaded' });
   }
 };
 
@@ -411,11 +414,15 @@ async function recorrer(nombreDisp) {
     const grupos = casillas.filter((c) => c.f === F && !c.dis && !c.oculta);
     paso(`faceta probada: ${F} (${grupos.length} casillas)`);
     await page.waitForFunction(() => /\d/.test(document.querySelector('[data-catalogue-count]')?.textContent || ''), null, { timeout: 15000 }).catch(() => null);
+    // Tras tocar una casilla el panel se vuelve a pintar; con el PC cargado eso pasa de los 5 s de plazo y la casilla
+    // parecía irse: 4 «casilla-desaparece» el 01/01/2027 07:21 que con el mismo código a otra hora no salieron. Antes de
+    // dar el hallazgo se espera a que la página acabe de pintar (esperar, 30 s) y se mira otra vez.
+    const otraVez = async (mirar) => { const r = await mirar(); if (r !== null) return r; await esperar(30000); return mirar(); };
     for (const g of grupos) {
       const caja2 = page.locator(`[data-catalogue-refine] input[data-facet=${F}][value="${g.v}"]`);
       // 23/12: una casilla que ya no está en el panel tras el toque anterior agotaba los 30 s de isChecked y abortaba
       // todo el recorrido («recorrido-roto»); ahora es un hallazgo propio y se sigue con la siguiente.
-      if (!(await caja2.count())) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} ya no está en el panel tras tocar la anterior`, `${LISTADO}, Filtrar, recorrer ${F} en ${nombreDisp}`); continue; }
+      if (!(await otraVez(async () => ((await caja2.count()) ? true : null)))) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} ya no está en el panel tras tocar la anterior`, `${LISTADO}, Filtrar, recorrer ${F} en ${nombreDisp}`); continue; }
       const antes = await estado();
       // Como una persona: si la casilla está en una sección plegada («Tipo de libro»), primero se abre tocando su
       // título. Hasta el 23/12 el recorrido tocaba la casilla oculta y daba 15 falsos «no se marca» por dispositivo.
@@ -423,12 +430,12 @@ async function recorrer(nombreDisp) {
       if (await plegada.count()) { await plegada.tap().catch(() => null); await pausa(400); }
       // 26/12 (avisos 1055): la casilla también puede irse al abrir su sección; evaluate sin plazo agotaba 30 s y
       // abortaba todo el recorrido del Pixel 7 («recorrido-roto») por la misma casilla que en el iPhone salía propia.
-      const visible = await caja2.evaluate((x) => x.scrollIntoView({ block: 'center' }), null, { timeout: 5000 }).then(() => true, () => false);
+      const visible = await otraVez(() => caja2.evaluate((x) => x.scrollIntoView({ block: 'center' }), null, { timeout: 5000 }).then(() => true, () => null));
       if (!visible) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} ya no está en el panel al ir a tocarla`, `${LISTADO}, Filtrar, recorrer ${F} en ${nombreDisp}`); continue; }
       await caja2.locator('xpath=ancestor::label').tap().catch(() => null);
       await pausa(900);
       await esperar();
-      const marcada = await caja2.isChecked({ timeout: 5000 }).catch(() => null);
+      const marcada = await otraVez(() => caja2.isChecked({ timeout: 5000 }).catch(() => null));
       if (marcada === null) { bug(`casilla-desaparece-${g.v}`, 'baja', `la casilla ${F}=${g.v} desaparece al tocarla`, `${LISTADO}, Filtrar, tocar «${g.v}» en ${nombreDisp}`); continue; }
       const despues = await estado();
       paso(`casilla ${F}=${g.v} -> ${marcada}`);
