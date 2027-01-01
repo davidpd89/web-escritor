@@ -14,8 +14,6 @@ import urllib.parse
 import urllib.robotparser
 from pathlib import Path
 
-from bs4 import BeautifulSoup
-
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import editoriales_logos as logos  # noqa: E402
@@ -42,6 +40,7 @@ def _llano(texto):
 
 def enlaces(pagina, base):
     """Páginas de la misma web que hablan de la editorial: primero una de cada tema."""
+    from bs4 import BeautifulSoup
     casa, hallados = urllib.parse.urlparse(base).netloc.removeprefix('www.'), {}
     for a in BeautifulSoup(pagina, 'lxml').find_all('a', href=True):
         try:
@@ -62,6 +61,7 @@ def enlaces(pagina, base):
 
 def texto_de(pagina):
     """(título, líneas de texto) de una página, sin menús, formularios ni código."""
+    from bs4 import BeautifulSoup
     sopa = BeautifulSoup(pagina, 'lxml')
     titulo = sopa.title.get_text(' ', strip=True) if sopa.title else ''
     for x in sopa(['script', 'style', 'noscript', 'nav', 'header', 'form', 'svg', 'template', 'iframe', 'select', 'button']):

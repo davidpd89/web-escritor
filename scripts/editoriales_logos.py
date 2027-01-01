@@ -22,9 +22,7 @@ from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-import requests
-from bs4 import BeautifulSoup
-from PIL import Image, ImageChops, ImageStat
+# `requests`, `bs4` y PIL se importan donde se usan: el generador del catálogo carga este módulo solo para leer los datos.
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
@@ -97,6 +95,7 @@ def se_llama(web, nombre):
 
 
 def bajar(url):
+    import requests
     r = requests.get(url, headers={'User-Agent': AGENTE}, timeout=(8, 15))
     r.raise_for_status()
     if len(r.content) > MAXIMO_BYTES:
@@ -114,6 +113,7 @@ def _src(img):
 
 def candidatos(pagina, base, nombre):
     """URL de las imágenes que pueden ser el logo, de más a menos segura. Primero, la que la web declara suya en sus datos."""
+    from bs4 import BeautifulSoup
     sopa, notas = BeautifulSoup(pagina, 'lxml'), {}
     for guion in sopa.find_all('script', type='application/ld+json'):
         m = re.search(r'"logo"\s*:\s*(?:\{[^{}]*?"(?:url|contentUrl)"\s*:\s*)?"([^"{}]+\.(?:png|svg|webp|jpe?g)[^"{}]*)"', guion.string or '')
@@ -180,6 +180,7 @@ class Pintor:
 
 def preparar(contenido, pintar):
     """(webp, ancho, alto, fondo) con el logo recortado a su tinta, o None si no se vería bien."""
+    from PIL import Image, ImageChops, ImageStat
     if b'<svg' in contenido[:2000].lower():
         contenido = pintar(contenido)
     imagen = Image.open(io.BytesIO(contenido))
@@ -225,6 +226,7 @@ def preparar(contenido, pintar):
 
 def de_los_grupos(nombres, log=print, traer=bajar):
     """{slug: (url del logo, página)} de los sellos que Planeta y Penguin enseñan en su web."""
+    from bs4 import BeautifulSoup
     por_llave = {}
     for slug, nombre in nombres.items():
         por_llave.setdefault(llave(nombre), []).append(slug)

@@ -2,6 +2,7 @@
 import datetime as dt
 import io
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -115,3 +116,11 @@ def test_sin_navegador_el_svg_queda_para_otra_pasada(raiz):
     finally:
         logos.Pintor = original
     assert cuenta == {'mirados': 1, 'web_sin_respuesta': 1}
+
+
+def test_se_carga_sin_librerias_de_terceros():
+    """El generador del catálogo y la CI importan estos módulos sin tener bs4, requests ni PIL instalados."""
+    codigo = ('import sys; sys.modules.update(dict.fromkeys(("bs4", "requests", "PIL", "lxml"))); '
+              f'sys.path.insert(0, {str(Path(logos.__file__).parent)!r}); import editoriales_logos, editoriales_web')
+    hecho = subprocess.run([sys.executable, '-c', codigo], capture_output=True, text=True, timeout=60)
+    assert hecho.returncode == 0, hecho.stderr
