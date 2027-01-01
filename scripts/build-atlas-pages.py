@@ -1265,6 +1265,9 @@ PAISES_UE = frozenset(("Alemania", "Austria", "Bélgica", "Bulgaria", "Chipre", 
 
 
 def internet_fuera(city: dict) -> str:
+    if city.get("slug") == "madrid":
+        return ('<p>¿Te gusta la música de las historias? <a href="/recursos/conciertos-musica-de-cine-madrid/">'
+                'Conciertos de cine y clásica en Madrid</a>.</p>')
     if not city.get("pais") or city["pais"] in PAISES_UE:
         return ""
     return (f'<p>¿Viajas a {esc(city_name(city))}? '
