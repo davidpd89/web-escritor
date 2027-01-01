@@ -97,6 +97,22 @@ html.v1 .bk-perfil :is(.bk-ranking,.catalogue-tags) small{flex:none;margin-left:
 html.v1 .bk-perfil .bk-ranking li>small{flex:0 1 auto;margin-left:0;}
 html.v1 .bk-perfil .bk-ranking li>span{min-width:0;overflow-wrap:anywhere;}
 html.v1 .bk-perfil .bk-bloque>p+h3{margin-top:1.2rem;}
+/* Tarjetas de enlace (01/01, p2, p4 y p7): géneros, semanas y categorías con las portadas de sus más vendidos. Cuatro por
+   fila, dos en el móvil; el enlace es el nombre y ocupa toda la tarjeta. */
+html.v1 .bk-perfil .bk-fichas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:0;padding:0;list-style:none;font:400 .92rem/1.4 var(--font-ui);}
+html.v1 .bk-perfil .bk-fichas>li{position:relative;display:flex;flex-direction:column;min-width:0;padding:.9rem;border:1px solid var(--bk-linea);border-radius:10px;background:#fff;transition:border-color .15s,box-shadow .15s;}
+html.v1 .bk-perfil .bk-fichas>li[hidden]{display:none;}
+html.v1 .bk-perfil .bk-fichas__portadas{display:grid;grid-template:minmax(0,1fr)/repeat(3,minmax(0,1fr));gap:.45rem;aspect-ratio:2/1;min-height:0;margin-bottom:.75rem;}
+html.v1 .bk-perfil .bk-fichas__img{display:block;width:100%;height:100%;min-height:0;object-fit:contain;object-position:bottom;border-radius:3px;}
+html.v1 .bk-perfil .bk-fichas>li>a{color:var(--catalogue-blue);font-weight:700;text-decoration:none;overflow-wrap:break-word;}
+html.v1 .bk-perfil .bk-fichas>li>a::after{content:"";position:absolute;inset:0;border-radius:10px;}
+html.v1 .bk-perfil .bk-fichas>li>a:focus-visible{outline:none;}
+html.v1 .bk-perfil .bk-fichas>li>a:focus-visible::after{outline:2px solid var(--catalogue-blue);outline-offset:2px;}
+html.v1 .bk-perfil .bk-fichas+.bk-ver-todo{margin-top:1rem;}
+html.v1 .bk-perfil .bk-fichas>li>small{margin-top:.25rem;color:var(--bk-gris);font-size:.8rem;}
+@media(hover:hover){html.v1 .bk-perfil .bk-fichas>li:hover{border-color:var(--catalogue-blue);box-shadow:0 4px 14px rgba(23,20,18,.1);}}
+@media(max-width:1000px){html.v1 .bk-perfil .bk-fichas{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){html.v1 .bk-perfil .bk-fichas{gap:.7rem;}html.v1 .bk-perfil .bk-fichas>li{padding:.7rem;}html.v1 .bk-perfil .bk-fichas__portadas{gap:.3rem;}}
 /* Buscador de los índices que son una lista de enlaces (30/12): el campo del catálogo, con el recuento debajo. */
 html.v1 .bk-perfil .bk-busca{max-width:34rem;margin:0 0 1.4rem;}
 html.v1 .bk-perfil .bk-busca__estado{min-height:1.4em;margin:.35rem 0 0;color:var(--bk-gris);font:400 .85rem/1.4 var(--font-ui);}

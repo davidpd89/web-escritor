@@ -252,7 +252,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=7">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=5">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=6">'
 
 
 def with_community_css(page):
@@ -3271,16 +3271,34 @@ def ficha_portada(migas, heading, body, intro=''):
             + '<header class="bk-continuacion"><h1>' + heading + '</h1>' + intro + '</header>' + body + '</main>')
 
 
-def ficha_papel(items):
-    """Lista de enlaces con su dato debajo (bk-ranking--papel); `items`: [(dirección, texto, dato)]."""
-    return ('<ul class="bk-ranking bk-ranking--papel">' + ''.join('<li><a href="' + esc(href) + '">' + esc(text) + '</a> <small>' + esc(small) + '</small></li>' for href, text, small in items) + '</ul>')
+FICHA_PORTADAS = 3
+FICHA_CANDIDATAS = 12  # un tipo y sus géneros comparten los más vendidos: con margen para no repetir portada
+
+
+def tarjetas_enlace(items):
+    """Listado de enlaces como tarjetas con portadas, el formato del resto de la web (David, 01/01: «sin diseño»).
+    `items`: [(dirección, texto, dato, libros)]; de `libros`, por orden de preferencia, salen hasta FICHA_PORTADAS
+    portadas que no estén ya en otra tarjeta de la misma lista. El enlace es solo el nombre: el CSS lo extiende a la tarjeta."""
+    vistas, out = set(), ''
+    for href, text, small, libros in items:
+        suyos = [b for b in libros if b['id'] not in vistas and not portada_provisional.es_provisional(b)][:FICHA_PORTADAS]
+        vistas.update(b['id'] for b in suyos)
+        fotos = ''.join(image(b, True, '64px', 'bk-fichas__img', '') for b in suyos)
+        out += ('<li><span class="bk-fichas__portadas" aria-hidden="true">' + fotos + '</span><a href="' + esc(href) + '">' + esc(text)
+                + '</a> <small>' + esc(small) + '</small></li>')
+    return '<ul class="bk-fichas">' + out + '</ul>'
+
+
+def mas_vendidos_de(nombre, libros):
+    """Los más vendidos de una lista con nombre propio (una categoría), calculados una sola vez por construcción."""
+    return una_vez('mas-vendidos-de:' + nombre, (libros,), lambda: best_selling_works(libros, FICHA_CANDIDATAS))
 
 
 def busca_en_lista(label):
     """Buscador de los índices que son una lista de enlaces (sagas, premios, oficios, categorías): filtra lo que ya está en
     la página (assets/lista-busca.js, solo en estas páginas). Desactivado hasta que carga el JS, como los del catálogo."""
     return ('<div class="catalogue-search-area bk-busca"><label class="catalogue-search"><span class="sr-only">' + esc(label) + '</span><input type="search" maxlength="100" autocomplete="off" placeholder="'
-            + esc(label) + '" data-lista-busca disabled></label><p class="bk-busca__estado" role="status" data-lista-estado></p></div><script defer src="/assets/lista-busca.js?v=2"></script>')
+            + esc(label) + '" data-lista-busca disabled></label><p class="bk-busca__estado" role="status" data-lista-estado></p></div><script defer src="/assets/lista-busca.js?v=3"></script>')
 
 
 BOX_ORDER = ('tapa-dura', 'tapa-blanda', 'bolsillo', 'ebook', 'audiolibro')
@@ -9350,7 +9368,7 @@ def build_amazon_categories(data, books):
             child = node(key, names['tipo'][t], selected.values(), 'grande=' + g + '&tipo=' + t)
             prefix = cfg['prefijos'].get(g, 'Libros de')
             child.update(slug=t, tipo=g, parent=item, title=cfg['titulos'].get(key) or prefix + ' ' + _lower_first(names['tipo'][t]),
-                         subs=sorted(((s, names['gen'][s], len(ids)) for s, ids in by_sub.get((g, t), {}).items() if s in names['gen']),
+                         subs=sorted(((s, names['gen'][s], len(ids), [selected[i] for i in sorted(ids)]) for s, ids in by_sub.get((g, t), {}).items() if s in names['gen']),
                                      key=lambda x: (-x[2], x[1].casefold(), x[0])))
             genres.append(child)
         item['generos'] = sorted(genres, key=lambda c: (-len(c['libros']), c['nombre'].casefold(), c['slug']))
@@ -9422,20 +9440,21 @@ def render_category(c, data, books, template, active_authors=()):
 
     # Con «Incluir próximamente»: la cifra del enlace cuenta también lo que aún no ha salido (789, no 722).
     whole = '&estado=todos'
+    de_nodo = lambda g: (g['link'], g['title'], len(g['libros']), mas_vendidos_de(g['key'], g['libros']))  # noqa: E731
     if parent:
         fragment = 'grande=' + c['tipo'] + '&tipo=' + c['slug']
-        children = [('/recomendaciones/#' + fragment + '&gen=' + s + whole, n, k) for s, n, k in c['subs'][:CATEGORY_CHILDREN]]
+        children = [('/recomendaciones/#' + fragment + '&gen=' + s + whole, n, k, mas_vendidos_de(c['key'] + '/' + s, suyos)) for s, n, k, suyos in c['subs'][:CATEGORY_CHILDREN]]
         children_title = 'Subgéneros'
-        siblings = [g for g in parent['generos'] if g is not c and g['page']][:CATEGORY_RELATED]
-        related = ([(parent['link'], parent['title'], len(parent['libros']))] if parent['page'] else []) + [(g['link'], g['title'], len(g['libros'])) for g in siblings]
+        siblings = [g for g in parent['generos'] if g is not c and g['page']]
+        related = [de_nodo(g) for g in ([parent] if parent['page'] else []) + siblings][:CATEGORY_RELATED]
     else:
         fragment = 'grande=' + c['tipo']
-        children = [(g['link'], g['title'], len(g['libros']))
+        children = [de_nodo(g)
                     for g in c['generos'] if g['key'] not in category_config()['excluir']][:CATEGORY_CHILDREN]
         children_title = 'Géneros'
-        related = [(t['link'], t['title'], len(t['libros'])) for t in amazon_categories(data, books)
+        related = [de_nodo(t) for t in amazon_categories(data, books)
                    if t is not c and t['page']][:CATEGORY_RELATED]
-    cuantos = lambda filas: ficha_papel([(href, text, miles(k) + (' libro' if k == 1 else ' libros')) for href, text, k in filas])  # noqa: E731
+    cuantos = lambda filas: tarjetas_enlace([(href, text, miles(k) + (' libro' if k == 1 else ' libros'), libros) for href, text, k, libros in filas])  # noqa: E731
     children_html = ficha_seccion('category-children', children_title + ' de ' + esc(_lower_first(heading)), cuantos(children), 'bk-caja') if children else ''
     suyos = {}
     for b in c['libros'] if top_authors else ():
@@ -9484,13 +9503,22 @@ def render_categories_index(data, books, template):
     canonical = SITE + CATEGORIES_BASE
     tree = amazon_categories(data, books)
     pages = category_pages(data, books)
-    blocks = ''
+    blocks, sueltas = '', []
+
+    def tarjetas(nodos):
+        return tarjetas_enlace([(g['link'], g['title'], miles(len(g['libros'])) + ' libros', mas_vendidos_de(g['key'], g['libros'])) for g in nodos])
+
     for t in tree:
         items = [g for g in t['generos'] if g['page']]
         if not (t['page'] or items):
             continue
+        if not items:  # sin géneros propios no llena un bloque: va con los demás en «Más categorías»
+            sueltas.append(t)
+            continue
         head = '<a href="' + t['link'] + '">' + esc(t['nombre']) + '</a>' if t['page'] else esc(t['nombre'])
-        blocks += ficha_seccion('cat-' + t['slug'], head + ' <small>' + miles(len(t['libros'])) + ' libros</small>', ficha_papel([(g['link'], g['title'], miles(len(g['libros'])) + ' libros') for g in items]) if items else '', 'bk-caja')
+        blocks += ficha_seccion('cat-' + t['slug'], head + ' <small>' + miles(len(t['libros'])) + ' libros</small>', tarjetas(items), 'bk-caja')
+    if sueltas:
+        blocks += ficha_seccion('cat-mas', 'Más categorías', tarjetas(sueltas), 'bk-caja')
     summary = (miles(len(pages)) + ' categorías de libros del árbol de Amazon con página propia, de ' + miles(len(tree))
                + ' tipos de libro: novedades, próximos lanzamientos y autores con más libros de cada una.')
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Categorías', CATEGORIES_BASE)]
@@ -9523,7 +9551,8 @@ def category_redirect():
 
 WEEK_URL = '/recomendaciones/novedades-de-la-semana/'
 WEEK_DAY_LIMIT = 12  # portadas por día; el resto, enlace al catálogo filtrado (una semana trae cientos de libros)
-WEEK_AHEAD = 6
+WEEK_AHEAD = 8
+WEEK_GENRES = 8  # dos filas de cuatro tarjetas, como las próximas semanas
 DAYS_ES = ('lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo')
 
 
@@ -9616,10 +9645,14 @@ def render_week_page(books, data, template):
         days += carousel('week-' + day.isoformat(), name + ' · ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'), 'Libros del ' + DAYS_ES[offset], 'del ' + DAYS_ES[offset],
                          [(b, state.capitalize()) for b in visible], full=True, more=more)
         tabs.append(('week-' + day.isoformat(), DAYS_ES[offset].capitalize() + ' ' + str(day.day)))
-    genres = top_genres(week, 10)
+    genres = top_genres(week, WEEK_GENRES)
+
+    def los_de(ruta):
+        return best_selling_works([b for b in week if any(c['ruta'] == ruta for c in amazon_genres(b))], FICHA_CANDIDATAS)
+
     context = ''
     if genres:
-        context = ficha_seccion('week-genres', 'Géneros de la semana', ficha_papel([(pages.get(c['ruta'], c['href']), c['nombre'], str(n) + (' libro' if n == 1 else ' libros')) for c, n in genres])
+        context = ficha_seccion('week-genres', 'Géneros de la semana', tarjetas_enlace([(pages.get(c['ruta'], c['href']), c['nombre'], str(n) + (' libro' if n == 1 else ' libros'), los_de(c['ruta'])) for c, n in genres])
                                 + '<p class="bk-ver-todo"><a href="' + esc(catalogue_range_url(monday, sunday)) + '">Ver los ' + str(len(week)) + ' libros de la semana con filtros</a></p>', 'bk-caja')
     ahead, ahead_facts = [], []
     for k in range(1, WEEK_AHEAD + 1):
@@ -9629,9 +9662,10 @@ def render_week_page(books, data, template):
             continue
         lead = top_genres(selected, 3)
         ahead.append((catalogue_range_url(first, first + timedelta(days=6)), 'Semana del ' + week_range_label(first),
-                      str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + (': ' + ', '.join(c['nombre'] + ' ' + str(n) for c, n in lead) if lead else '')))
+                      str(len(selected)) + (' libro' if len(selected) == 1 else ' libros') + (': ' + ', '.join(c['nombre'] + ' ' + str(n) for c, n in lead) if lead else ''),
+                      best_selling_works(selected, FICHA_PORTADAS)))
         ahead_facts.append('del ' + week_range_label(first) + ', ' + str(len(selected)) + (' libro' if len(selected) == 1 else ' libros'))
-    upcoming_html = ficha_seccion('week-ahead', 'Las próximas semanas', ficha_papel(ahead)
+    upcoming_html = ficha_seccion('week-ahead', 'Las próximas semanas', tarjetas_enlace(ahead)
                                   + '<p class="bk-ver-todo"><a href="/' + ICS_PATH + '">Añadir los próximos lanzamientos a tu calendario</a> · <a href="/' + NEWS_FEED_PATH + '">Novedades por RSS</a></p>', 'bk-caja') if ahead else ''
     faq = [('¿Qué libros salen esta semana en España?',
             ('Del ' + label + ' salen ' + str(len(week)) + ' libros del catálogo; por ejemplo: ' + '; '.join('«' + display_title(b['titulo']) + '», de ' + ', '.join(b['autores']) + ' (' + publication_date_label(b) + ')' for b in sorted(week, key=lambda b: (weight(b), b['fecha_publicacion'], b['titulo'].casefold(), b['id']))[:3]) + '.') if week
