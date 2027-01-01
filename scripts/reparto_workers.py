@@ -238,6 +238,48 @@ def reglas_ediciones(todos, libros=None):
     return sorted(reglas)
 
 
+# Coletillas que no distinguen un sello de otro: «Maeva Ediciones» es «Maeva».
+COLETILLAS_SELLO = {'editorial', 'ediciones', 'editores', 'editoriales', 'edicions', 'libros', 'grupo', 'publicaciones'}
+
+
+def _misma_firma(slug):
+    """Un nombre pasado a otra transcripción: Dostoyevski y Dostoyevsky son Dostoievski; Sophocles, Sófocles."""
+    for a, b in (('sky', 'ski'), ('ph', 'f'), ('tch', 'ch'), ('y', 'i'), ('th', 't'), ('kh', 'j')):
+        slug = slug.replace(a, b)
+    return re.sub(r'(.)\1+', r'\1', slug)
+
+
+def _mismo_sello(slug):
+    return '-'.join(p for p in slug.split('-') if p not in COLETILLAS_SELLO)
+
+
+def reglas_otra_grafia(todos, registro=None, apuntadas=()):
+    """301 de la ficha de autor o sello que dejó de publicarse y cuyo nombre, con otra grafía, sí tiene ficha.
+
+    Las listas `retiradas` solo apuntan las uniones hechas por el normalizador; si la firma cambió por otra vía la
+    dirección daba 404 («Fiódor Dostoyevski», 379 impresiones en diciembre). Solo con una única heredera: sin ella sigue
+    en 404, que es lo correcto. `apuntadas`: direcciones que ya tienen su regla."""
+    if registro is None:
+        registro = json.loads(REGISTRO.read_text(encoding='utf-8'))['entries']
+    reglas = []
+    for seccion, clave in (('autores', _misma_firma), ('editoriales', _mismo_sello)):
+        base = f'/recomendaciones/{seccion}/'
+        vivas = {}
+        for rel in todos:
+            partes = rel.split('/')
+            if rel.startswith(base[1:]) and len(partes) == 4 and partes[3] == 'index.html':
+                vivas.setdefault(clave(partes[2]), []).append(f'{base}{partes[2]}/')
+        retiradas = []
+        for e in registro:
+            slug = e['url'].removeprefix(base).strip('/')
+            if e['url'].startswith(base) and slug and '/' not in slug and e['url'] not in apuntadas:
+                herederas = vivas.get(clave(slug), []) if clave(slug) else []
+                if len(herederas) == 1:
+                    retiradas.append({'url': e['url'], 'sustituidaPor': herederas})
+        reglas += reglas_retiradas(todos, retiradas, seccion)
+    return reglas
+
+
 def reglas_oficios(todos, registro=None):
     """301 de quien traduce, ilustra, narra o actúa y perdió su página: a la de su nombre completo si ahora está ahí
     («Kirsti Baggethun» → «Kirsti Baggethun Kristensen»), y si no, a la lista de su oficio.
@@ -483,8 +525,9 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     if out.exists():
         shutil.rmtree(out)
     todos = {r for rs in asignacion.values() for r in rs}
-    retiradas = reglas_por_worker(reglas_generos(todos) + reglas_autores(todos) + reglas_sellos(todos) + reglas_oficios(todos)
-                                  + reglas_ediciones(todos), plan)
+    unidas = reglas_autores(todos) + reglas_sellos(todos)
+    retiradas = reglas_por_worker(reglas_generos(todos) + unidas + reglas_oficios(todos) + reglas_ediciones(todos)
+                                  + reglas_otra_grafia(todos, apuntadas={r.split()[0] for r in unidas}), plan)
     for w, rels in asignacion.items():
         destino = out / w / 'dist'
         for rel in rels:
