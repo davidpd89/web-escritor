@@ -460,6 +460,20 @@ def about_author_page(rel: str, src: str) -> str:
     return link.group(1) + "index.html" if link else ""
 
 
+HUB_PAGE = re.compile(r"(?:^|/)recomendaciones/(?:autores|editoriales)/(?:pagina/\d+/)?index\.html$")
+CARD_FICHA = re.compile(r'class="catalogue-card__ficha" href="[^"]*?(recomendaciones/(?:autores|editoriales)/[^/"]+/)"')
+
+
+def card_fichas(rel: str, src: str) -> set[str]:
+    """Fichas de autor o sello que presentan las tarjetas de un índice (autores/, editoriales/ y sus páginas).
+
+    01/01 (#3639, run 53154768521): la tarjeta de autor del índice repite la presentación de su ficha, con los mismos
+    títulos originales («Minima moralia», «Linea nigra», «Cloaca maxima»); lo que allí no es falta tampoco lo es aquí."""
+    if not HUB_PAGE.search(rel.replace("\\", "/")):
+        return set()
+    return {path + "index.html" for path in CARD_FICHA.findall(src)}
+
+
 def own_title_words(rel: str) -> set[str]:
     """Palabras de los títulos de obra del texto propio de una ficha de autor.
 
@@ -527,6 +541,8 @@ def scan(rel: str, path: Path) -> list[tuple[str, int, str, str]]:
         for word in flagged_words(text, context):
             if titles is None:
                 titles = own_title_words(rel) | own_title_words(about_author_page(rel, src)) | author_name_words(rel, src)
+                for ficha in card_fichas(rel, src):
+                    titles |= own_title_words(ficha)
                 names = names_in(t for _, t, _ in pieces)
             if word in titles or named(text, word, names):
                 continue

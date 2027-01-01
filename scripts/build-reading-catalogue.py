@@ -11157,6 +11157,10 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     # La guía de las entrevistas es pública e indexable: va al sitemap y, por tanto, al registro (sin ella, check-navigation-coverage
     # falla con «sitemap route missing from registry», 31/12).
     registry['entries'].append({'id': 'reading-index-entrevistas-guia', 'url': entrevista_paginas.GUIA, 'label': entrevista_paginas.GUIA_TITULO, 'shortLabel': 'Guía de las entrevistas', 'type': 'article', 'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['writer'], 'jobs': ['publicar-presentar'], 'sourceFile': entrevista_paginas.GUIA.lstrip('/') + 'index.html'})
+    # Cada entrevista publicada (aprobada y no de ejemplo) va al sitemap: también al registro (01/01, alex-blau).
+    registry['entries'] += [{'id': 'reading-interview-' + e['slug'], 'url': entrevistas.url(e), 'label': 'Entrevista a ' + e['nombre'], 'shortLabel': e['nombre'], 'type': 'article',
+                             'territory': 'recomendaciones', 'parentId': 'recommendations-hub', 'hubId': 'recommendations-hub', 'discoverability': 'secondary', 'audience': ['reader'],
+                             'jobs': ['buscar-lecturas'], 'sourceFile': entrevistas.url(e).lstrip('/') + 'index.html'} for e in charlas if not e.get('ejemplo')]
     registry['entries'] += saga_registry_entries(sagas)
     if sagas:
         registry['entries'].append({'id': 'reading-index-sagas', 'url': SAGAS_BASE, 'label': SAGAS_NOMBRE, 'shortLabel': 'Sagas en orden', 'type': 'article', 'territory': 'recomendaciones',

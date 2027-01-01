@@ -98,6 +98,16 @@ def portada(libro: dict, fuente: str, hoy: str, root: Path) -> None:
                  portada_edicion_verificada=True)
 
 
+def registrar_ingesta(libro: dict, hoy: str, root: Path = ROOT) -> None:
+    """Un libro isbn-* solo se conserva con su registro «publicado» en el estado de ingesta (import-reading-sheet.py,
+    has_intake_record): sin él, Check content indexes falla con «Libro automático sin registro de ingesta» (01/01, alex-blau)."""
+    ruta = root / 'data/reading-intake-state.json'
+    estado = json.loads(ruta.read_text(encoding='utf-8')) if ruta.exists() else {'schema_version': 1, 'items': {}}
+    estado['items']['isbn13:' + libro['isbn13']] = {'estado_ingesta': 'publicado', 'fuente': 'entrevista', 'isbn13': libro['isbn13'],
+                                                    'libro_id': libro['id'], 'primera_deteccion': hoy, 'publicado_en': hoy}
+    ruta.write_text(json.dumps(estado, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+
+
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument('asin')
@@ -121,6 +131,7 @@ def main() -> None:
     datos['libros'].append(libro)
     datos['libro_categorias'] += [{'categoria_id': c, 'libro_id': libro['id']} for c in a.categoria]
     almacen.save(catalogo, datos)
+    registrar_ingesta(libro, hoy)
     autores = ROOT / 'data/reading-authors.json'
     registro = json.loads(autores.read_text(encoding='utf-8'))
     if not any(x['nombre'] == a.autor for x in registro['autores']):

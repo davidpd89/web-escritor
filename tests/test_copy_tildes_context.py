@@ -59,6 +59,28 @@ class SobreElAutorTests(unittest.TestCase):
         self.assertFalse(tildes.unaccented_prose('Frances Hodgson Burnett escribe para lectores de todas las edades y vive en Nueva York. ' * 4))
 
 
+class IndiceDeAutoresTests(unittest.TestCase):
+    """01/01, run 53154768521 (#3639): la tarjeta del índice de autores repite la presentación de su ficha."""
+
+    TARJETA = ('<ul><li><p class="catalogue-card__description"><span>{texto}</span></p><div class="catalogue-card__actions">'
+               '<a class="catalogue-card__ficha" href="/recomendaciones/autores/{slug}/" target="_blank">Ver ficha</a></div></li></ul>')
+
+    def escanea(self, slug, texto='Conocida por Linea nigra y Punto de cruz.', ruta='recomendaciones/autores/pagina/232/index.html'):
+        with tempfile.TemporaryDirectory() as tmp:
+            page = Path(tmp) / 'index.html'
+            page.write_text(self.TARJETA.format(slug=slug, texto=texto), encoding='utf-8')
+            return [x[2] for x in tildes.scan(ruta, page)]
+
+    def test_titulo_original_del_autor_no_es_falta_en_su_tarjeta(self):
+        self.assertEqual(self.escanea('jazmina-barrera'), [])
+        self.assertEqual(self.escanea('jazmina-barrera', ruta='recomendaciones/autores/index.html'), [])
+
+    def test_otro_autor_la_prosa_y_otras_paginas_siguen_señalándose(self):
+        self.assertEqual(self.escanea('no-existe'), ['linea'])
+        self.assertEqual(self.escanea('jazmina-barrera', 'Su ultima novela.'), ['ultima'])
+        self.assertEqual(self.escanea('jazmina-barrera', ruta='recomendaciones/otra/index.html'), ['linea'])
+
+
 class FuentesDeEditorialTests(unittest.TestCase):
     """27/12, run 52126683796: la ficha del sello cita sus fuentes con el título de la página externa tal como viene."""
 
