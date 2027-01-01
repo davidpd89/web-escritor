@@ -6123,12 +6123,21 @@ def author_saga_rows(a, t, by_key, filas):
     """Las sagas del autor: las del catálogo (`filas`) y las de su texto propio, sin repetir ninguna. La que el catálogo no
     tiene entera sale completa, con lo que falta en portada tipográfica y enlace a su búsqueda en Amazon."""
     clave = lambda nombre: orden_sagas.nombre_serie(orden_sagas.nombre_visible(nombre))
-    por_nombre, salen, vistas = {clave(n): (n, libros) for n, libros in filas}, [], set()
+    salen, vistas = [], set()
+
+    def la_del_catalogo(s):
+        """Su fila del catálogo: la que se llama igual o, si no, la que tiene la mayoría de sus libros en esta («De la
+        familia del Valle» y «Familia del Valle» son la misma)."""
+        suyos = {edition_key(x) for x in s['libros']}
+        libres = [f for f in filas if f[0] not in vistas]
+        igual = next((f for f in libres if clave(f[0]) == clave(s['nombre'])), None)
+        return igual or next((f for f in libres if 2 * sum(edition_key(x['titulo']) in suyos for x, _ in f[1]) > len(f[1])), (None, []))
+
     for s in t.get('sagas') or []:
-        nombre, libros = por_nombre.get(clave(s['nombre']), (None, []))
+        nombre, libros = la_del_catalogo(s)
         if nombre and all(edition_key(x) in by_key for x in s['libros']):
             continue
-        vistas.add(clave(s['nombre']))
+        vistas.add(nombre)
         por_numero = {why: b for b, why in libros if why}
         fila = []
         for n, titulo in zip(saga_numeros(s), s['libros']):
@@ -6143,7 +6152,7 @@ def author_saga_rows(a, t, by_key, filas):
         if nuevos and all(orden):
             fila = [x for _, x in sorted(zip((int(m[1]) for m in orden), fila), key=lambda p: p[0])]
         salen.append((nombre or orden_sagas.nombre_visible(s['nombre']), fila, '' if nuevos else saga_gaps_note(s)))
-    salen += [f for f in filas if clave(f[0]) not in vistas]
+    salen += [f for f in filas if f[0] not in vistas]
     return sorted(salen, key=lambda f: (-sum(not b.get('sin_ficha') for b, _ in f[1]), -len(f[1]), f[0]))
 
 

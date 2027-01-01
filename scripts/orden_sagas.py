@@ -296,6 +296,33 @@ def colecciones(libros):
     return claves | {k for k, grupos in firmas.items() if len(grupos) >= COLECCION_FIRMAS}
 
 
+def series_ajenas(libros):
+    """{id(libro): (clave, número)} de los libros a los que Amazon pone la serie de otro autor.
+
+    Rick Riordan tenía la saga «Mile High», que es de Liz Tomforde: Amazon llama así a seis libros de «Los héroes del
+    Olimpo» (01/01/2027). Vale lo que escriben los títulos si ninguno del grupo nombra la serie de Amazon, ni en su
+    sinopsis, y al menos dos, y la mayoría, escriben otra misma serie con el mismo número."""
+    grupos, salida = {}, {}
+    for libro in libros:
+        if libro.get('autores') and (dicho := _amazon(libro)):
+            grupos.setdefault((libro['autores'][0], dicho[0]), []).append((libro, dicho[1]))
+    for (_, clave), suyos in grupos.items():
+        votos = {}
+        for libro, numero in suyos:
+            if (t := del_titulo(libro['titulo'])) and t[0] != clave and t[1] == numero:
+                votos.setdefault(t[0], set()).add(numero)
+        if DE_EDICION.search(clave):
+            continue
+        escrita = max(sorted(votos), key=lambda k: len(votos[k]), default='')
+        if not escrita or len(votos[escrita]) < 2 or 2 * len(votos[escrita]) <= len({n for _, n in suyos}):
+            continue
+        nombra = re.compile(r'\b' + r'\W+'.join(map(re.escape, clave.split())) + r'\b')
+        if any(nombra.search(_plain(x)) for libro, _ in suyos for x in textos_de(libro)[:2] if x):
+            continue
+        salida.update((id(libro), (escrita, numero)) for libro, numero in suyos)
+    return salida
+
+
 def subseries(libros):
     """{id(libro): (clave, número) de su subserie} de los libros a los que Amazon da el número de otro tomo de la serie.
 
@@ -308,7 +335,7 @@ def subseries(libros):
     for libro in libros:
         if dicho := _amazon(libro):
             por_numero.setdefault(dicho, []).append(libro)
-    salida = {}
+    salida = series_ajenas(libros)
     for (nombre, _), mismos in por_numero.items():
         if nombre in de_sello:
             salida.update((id(x), t if (t := del_titulo(x['titulo'])) and t[0] not in de_sello else None) for x in mismos)
@@ -479,6 +506,90 @@ def _une_coautores(grupos, nombres, numero_de, clave_obra):
                     numero_de.setdefault(destino, {}).setdefault(numero, dado)
 
 
+TRATAMIENTOS = frozenset('doctor doctora dr dra inspector inspectora detective comisario comisaria comandante capitan capitana teniente '
+                         'sargento sargenta subinspector subinspectora'.split())
+DE_PASO = frozenset('el la los las the de del y ciclo serie saga'.split())
+# Lo que distingue otra edición o una serie derivada de la misma obra: nunca se junta con la principal.
+DE_EDICION = re.compile(r'\b(?:edicion|edition|ilustrad[oa]s?|integral|recopilatori[oa]|color|novelas?|manga|comic|'
+                        r'twin|deluxe|kanzenban|omnibus|catala|estuche|perfect|maximum|bolsillo)\b')
+
+
+def _misma_obra(una, otra):
+    """«La víctima 2117» y «La víctima 2117. Un caso que sigue abierto»: las claves de dos ediciones del mismo libro."""
+    return una == otra or una.startswith(otra + ' ') or otra.startswith(una + ' ')
+
+
+def _suma_numeros(suyas, ajenas):
+    """({obra: número} que `ajenas` añade a `suyas`, obras que chocan): choca la que trae un número que ya es de otro
+    libro. Si es otra edición de uno que ya está, lleva el número de ese."""
+    nuevas, chocan = {}, set()
+    for obra, n in ajenas.items():
+        if obra in suyas or not any(m == n and not _misma_obra(obra, x) for x, m in suyas.items()):
+            nuevas[obra] = suyas.get(obra, n)
+        elif (m := next((m for x, m in suyas.items() if _misma_obra(obra, x)), None)) is not None:
+            nuevas[obra] = m
+        else:
+            chocan.add(obra)
+    return nuevas, chocan
+
+
+def _equivalen(una, otra, obras, listas):
+    """¿Son dos formas de escribir el nombre de la misma saga de un autor? `obras`: {clave: {obra: número}}; `listas`:
+    {clave: obras de la lista del texto del autor}. Si sus números ya son de otros libros, son dos series («Viaje al Reino
+    de la fantasía» y «El Reino de la Fantasía»); si se salen de la cuenta, son de una colección («Leo Caldas 547»)."""
+    suyas, ajenas = obras.get(una, {}), obras.get(otra, {})
+    nuevas, chocan = _suma_numeros(suyas, ajenas)
+    comunes = ajenas.keys() & (suyas.keys() | listas.get(una, set())) | suyas.keys() & listas.get(otra, set())
+    tope = max([len(listas.get(una, ())), *suyas.values()]) + 10
+    if una in listas and otra in listas or 3 * len(chocan) > len(comunes) or max(nuevas.values(), default=0) > tope:
+        return False
+    a, b = set(una.split()) - DE_PASO, set(otra.split()) - DE_PASO
+    trato_a, trato_b = a & TRATAMIENTOS, b & TRATAMIENTOS
+    a, b = a - TRATAMIENTOS, b - TRATAMIENTOS
+    if not a or not b or not (a <= b or b <= a) or DE_EDICION.search(' '.join(a ^ b)):
+        return False
+    if a == b or trato_a and trato_a == trato_b:  # «Doctora Kay Scarpetta», «Inspector (John) Rebus»
+        return True
+    return bool(comunes)
+
+
+def nombres_equivalentes(obras, listas):
+    """{clave: clave} con la que se queda cada saga de un autor escrita de varias formas.
+
+    «Kay Scarpetta» y «Doctora Kay Scarpetta», «Departamento Q» y «Los casos del Departamento Q» salían como dos sagas,
+    cada una con los números que le faltaban a la otra (01/01/2027). Manda el nombre del texto del autor y, si no, el que
+    llevan más entregas. Apunta en `obras` los números que la saga no tenía; los que ya tenía no se tocan."""
+    salida = {}
+    claves = sorted(obras.keys() | listas.keys(), key=lambda k: (k not in listas, -len(obras.get(k, {})), k))
+    for i, buena in enumerate(claves):
+        if buena in salida:
+            continue
+        for otra in claves[i + 1:]:
+            if otra not in salida and _equivalen(buena, otra, obras, listas):
+                salida[otra] = buena
+                obras[buena] = obras.get(buena, {}) | _suma_numeros(obras.get(buena, {}), obras.get(otra, {}))[0]
+    return salida
+
+
+def _une_nombres(autor_texto, explicitos, obras_del_autor, edition_key):
+    """Junta en `explicitos` las sagas de un autor escritas de varias formas y devuelve {clave: clave que se queda}."""
+    obras, listas = {}, {}
+    for s in (autor_texto or {}).get('sagas', []):
+        if clave := nombre_serie(s['nombre']):
+            claves = [edition_key(x) for x in s['libros']]
+            listas.setdefault(clave, set()).update(claves)
+            for obra, n in zip(claves, numeros_de_lista(s, edition_key, explicitos, obras_del_autor, autor_texto)):
+                if n is not None and obra in obras_del_autor:  # el resto puede ser uno nuestro con el título en inglés
+                    obras.setdefault(clave, {}).setdefault(obra, n)
+    for (obra, clave), n in explicitos.items():
+        obras.setdefault(clave, {}).setdefault(obra, n)
+    iguales = nombres_equivalentes(obras, listas)
+    for buena in set(iguales.values()):
+        for obra, n in obras[buena].items():
+            explicitos.setdefault((obra, buena), n)
+    return iguales
+
+
 def con_nombre(libros, autores, textos, b=None):
     """[(nombre de la saga, [(número o None, ediciones)])]: listas de entregas en orden de lectura; cada entrega es la lista de sus ediciones (la primera publicada, delante).
 
@@ -491,7 +602,7 @@ def con_nombre(libros, autores, textos, b=None):
     slug_de = {}
     for a in autores:
         slug_de.setdefault(a['nombre'], a.get('slug'))
-    candidatos, explicitos, sub, catalogo_de, numero_de, dichos = [], {}, subseries(libros), {}, {}, {}
+    candidatos, explicitos, sub, catalogo_de, numero_de, dichos, iguales = [], {}, subseries(libros), {}, {}, {}, {}
     for libro in libros:
         if (libro.get('estado') != 'publicado' or not libro.get('autores') or libro['autores'][0] in b.COLLECTIVE_AUTHORS
                 or es_pack(libro['titulo'])):
@@ -499,6 +610,7 @@ def con_nombre(libros, autores, textos, b=None):
         autor, obra, dicho = libro['autores'][0], b.edition_key(libro['titulo']), numero_explicito(libro, sub)
         candidatos.append((autor, obra, dicho, libro))
         catalogo_de.setdefault(autor, set()).add(obra)
+    for autor, obra, dicho, libro in candidatos:
         if dicho:
             explicitos.setdefault(autor, {}).setdefault((obra, dicho[0]), dicho[1])
         dichos.setdefault(autor, []).append((libro['titulo'], dicho))
@@ -507,9 +619,12 @@ def con_nombre(libros, autores, textos, b=None):
             explicitos.setdefault(autor, {}).setdefault((obra, escrito[0]), escrito[1])
     for autor, suyos in dichos.items():
         suma_sin_subtitulo(suyos, explicitos.setdefault(autor, {}), catalogo_de[autor], b.edition_key)
+        iguales[autor] = _une_nombres(textos.get(slug_de.get(autor)), explicitos[autor], catalogo_de[autor], b.edition_key)
     grupos, sueltos, claves_texto, nombres = {}, {}, {}, {}
     for autor, obra, explicito, libro in candidatos:
         dicho, del_texto = None, ''
+        if explicito and (obra, buena := iguales[autor].get(explicito[0])) in explicitos[autor]:
+            explicito = buena, explicitos[autor][obra, buena]
         for i, s in enumerate((textos.get(slug_de.get(autor)) or {}).get('sagas', [])):
             if any(b.edition_key(x) == obra for x in s['libros']) and (nombre := nombre_serie(s['nombre'])):
                 if (autor, i) not in claves_texto:
@@ -529,7 +644,7 @@ def con_nombre(libros, autores, textos, b=None):
             del_autor = next((n for n in nombres_del_texto(del_texto) if nombre_serie(n) == dicho[0]), '')
             for nombre, peso in ((del_autor, 100), (nombre_saga(amazon, textos_de(libro)), 10),
                                  (nombre_visible(titulo[2]) if titulo else '', 1)):
-                if nombre and nombre_serie(nombre) == dicho[0]:
+                if nombre and iguales[autor].get(c := nombre_serie(nombre), c) == dicho[0]:
                     votos[nombre] = votos.get(nombre, 0) + peso
         else:
             sueltos.setdefault((autor, nombre_serie(re.sub(r'\([^()]*\)', ' ', libro['titulo']))), []).append(libro)

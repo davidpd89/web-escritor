@@ -204,6 +204,20 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertEqual(reglas[f'/{base}alberto-ciria/'], f'/{base}')
         self.assertEqual(len(reglas), 4)
 
+    def test_la_saga_que_cambia_de_nombre_lleva_a_la_que_tiene_sus_libros(self):
+        """Unir «Doctora Kay Scarpetta» con «Kay Scarpetta» quita una página (01/01/2027); sin heredera, a la lista."""
+        base = 'recomendaciones/sagas/'
+        todos = [base + 'index.html', base + 'kay-scarpetta/index.html', base + 'otra/index.html']
+        html = {todos[1]: ''.join(f'<a href="/recomendaciones/libros/l{n}/">' for n in range(1, 6)),
+                todos[2]: '<a href="/recomendaciones/libros/l9/">'}
+        libros = [{'slug': f'l{n}', 'estado': 'publicado', 'saga_amazon': {'nombre': nombre, 'numero': n}} for n, nombre in
+                  ((1, 'Doctora Kay Scarpetta'), (2, 'Doctora Kay Scarpetta'), (3, 'Kay Scarpetta'), (8, 'Perdida'), (9, 'Perdida'))]
+        registro = [{'url': f'/{base}{s}/'} for s in ('doctora-kay-scarpetta', 'kay-scarpetta', 'perdida', 'sin-libros')]
+        reglas = tabla(rw.reglas_sagas(todos, html.__getitem__, registro, libros))
+        self.assertEqual({o: d for o, d in reglas.items() if o.endswith('/')},
+                         {f'/{base}doctora-kay-scarpetta/': f'/{base}kay-scarpetta/', f'/{base}perdida/': f'/{base}',
+                          f'/{base}sin-libros/': f'/{base}'})
+
 
 if __name__ == '__main__':
     unittest.main()

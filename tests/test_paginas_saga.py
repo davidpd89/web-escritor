@@ -365,7 +365,8 @@ class PaginasSagaTest(unittest.TestCase):
         books += [self.book(f'Norte {n}', 'Norte', n, authors=(quien,)) for quien in ('Ana Prueba', 'Luis Prueba') for n in (1, 2, 3)]
         data = self.data(books)
         sagas = {s['slug']: s for s in builder.amazon_sagas(data)}
-        self.assertEqual(sorted(sagas), ['las-doce-puertas', 'mile-high', 'norte', 'norte-luis-prueba'])
+        self.assertEqual(sorted(sagas), ['las-doce-puertas', 'los-heroes-del-olimpo', 'mile-high', 'norte', 'norte-luis-prueba'])
+        self.assertEqual(sagas['los-heroes-del-olimpo']['autores'], ['Rick Prueba'])
         self.assertEqual(sagas['mile-high']['autores'], ['Liz Prueba'])
         self.assertEqual(len(sagas['las-doce-puertas']['entregas']), 5)
         titulos = [re.search('<title>(.*?)</title>', builder.render_saga(s, data, self.template))[1] for s in sagas.values()]
