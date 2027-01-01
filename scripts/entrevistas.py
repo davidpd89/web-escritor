@@ -138,7 +138,7 @@ def _parrafos(texto):
 
 
 # Símbolos de assets/iconos.svg (los mismos que el pie de la web).
-ICONOS = {'WhatsApp': 'i030bc7', 'Telegram': 'ibac027', 'X': 'i4c77a7', 'Facebook': 'i534ff7', 'LinkedIn': 'i1ef5fe', 'Discord': 'i128b39'}
+ICONOS = {'WhatsApp': 'iba28e3', 'Telegram': 'ibac027', 'X': 'i4c77a7', 'Facebook': 'i534ff7', 'LinkedIn': 'i1ef5fe', 'Discord': 'i128b39'}
 
 
 def _icono(nombre):

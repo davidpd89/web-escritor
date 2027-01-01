@@ -16,7 +16,7 @@
   const DRIVER_JS = '/assets/vendor/driver/driver.js.iife.js?v=1';
   const DRIVER_CSS = '/assets/vendor/driver/driver.css?v=1';
   // Estilos en fichero aparte: el CSP (style-src 'self') bloquea un <style> inyectado.
-  const GUIA_CSS = '/assets/guia-web.css?v=3';
+  const GUIA_CSS = '/assets/guia-web.css?v=4';
   // Promesa que se cumple cuando la hoja ya se aplica (o falla): quien mide posiciones espera a tener estilos.
   const enlazarCss = (href) => {
     let link = document.querySelector(`link[href="${href}"]`);
@@ -32,6 +32,18 @@
       link.addEventListener('error', ok, { once: true });
     });
   };
+
+  // Explicación filtro a filtro, solo para quien la pide en el paso «Los filtros».
+  const FILTROS = [
+    ['[data-facet-group="tipo"]', 'Género', 'Lo primero que conviene marcar: novela, cómic, infantil, ensayo…'],
+    ['[data-facet-group="gen"]', 'Subgénero', 'Para concretar. Si arriba marcas novela, aquí puedes quedarte solo con la negra.'],
+    ['[data-facet-group="formato"]', 'Formato y precio', 'Por ejemplo, bolsillo por menos de 10 €. El precio es el del formato que marques.'],
+    ['[data-facet-group="edicion"]', 'Edición', 'Ediciones especiales, limitadas, ilustradas o de coleccionista. Útil para un regalo.'],
+    ['[data-facet-group="saga"]', 'Sagas', 'Solo libros que forman parte de una serie, puestos en orden de lectura.'],
+    ['[data-facet-group="suscripcion"]', 'Kindle+', 'Los que entran en la suscripción Kindle+ (antes Unlimited).'],
+    ['[data-facet-group="pantalla"]', 'Película, serie o música', 'Libros que tienen película o serie, o la banda sonora en Amazon Music.'],
+    ['[data-facet-group="idioma"]', 'Traducido a', 'Libros que también existen en otro idioma. Por ejemplo, para leer el mismo en inglés.'],
+  ];
 
   const ZONAS = [
     {
@@ -50,15 +62,18 @@
       id: 'catalogo',
       ruta: /^\/recomendaciones\/(index\.html)?$/,
       pasos: [
-        ['[data-filter="q"]', 'Busca lo que quieras', 'Escribe un título, un autor o un ISBN. No hace falta acertar el orden: «allende isabel» encuentra a Isabel Allende.'],
-        ['#catalogue-refine', 'Afina la búsqueda', '¿Buscas novela negra en bolsillo por menos de 10 €? Marca tipo, género, formato y precio a la vez: se suman.'],
+        // Orden de la página, de arriba abajo (David, 01/01): menú y sus grupos, semana, búsqueda, filtros y resultados.
+        ['nav.section-context', 'El menú de arriba', 'Desde aquí llegas a todo: el catálogo, los autores, las editoriales y el atlas. Los que llevan flecha se despliegan.'],
+        ['#section-menu-0', 'Dentro de Catálogo', 'Las novedades y lo que está por salir, los libros por categoría y los que puedes leer en Kindle, escuchar o ver en pantalla.', { abre: '[aria-controls="section-menu-0"]' }],
+        ['#section-menu-1', 'Dentro de Autores', 'Quién hay detrás de cada libro: autores, traductores, ilustradores y voces. Y quién lo llevó a la pantalla: actores, directores y músicos.', { abre: '[aria-controls="section-menu-1"]' }],
+        ['.catalogue-views__week', 'Resumen de la semana', 'Los libros que salen estos días, reunidos en una página. Buena parada si solo quieres ver qué hay de nuevo.'],
+        ['[data-filter="q"]', 'Busca un libro', 'Escribe un título, un autor o un ISBN.'],
+        ['[data-catalogue-show-only]', 'Tipo de libro', 'Un toque y ves solo novela, cómic, infantil, cocina…'],
+        ['#catalogue-refine', 'Los filtros', 'Para afinar: género, formato, precio, sagas… Puedes marcar varios a la vez.', { mas: FILTROS }],
         // En móvil los filtros van plegados en un cajón: el paso señala el botón que lo abre (en escritorio no se ve y se salta).
-        ['[data-catalogue-refine-toggle]', 'Filtros', 'Toca aquí para elegir tipo, género, formato y precio. Puedes marcar varios a la vez.'],
-        ['[data-catalogue-show-only]', 'Solo mostrar', 'Elige novela, poesía, cómic, infantil, cocina… para ver solo eso. Después puedes afinar dentro con sus géneros.'],
-        ['[data-facet-group="formato"]', 'Formato y precio', 'Pon cuánto quieres gastar y marca debajo el formato: así el precio es el de ese formato y no el más barato.'],
-        ['[data-catalogue-views]', 'Próximamente, Kindle y audiolibros', 'Activa «Incluir próximamente» para ver también los libros que aún no han salido. Kindle y Audiolibros abren las páginas de cada formato.'],
-        ['[data-catalogue-count]', 'Resultados', 'Cuántos libros quedan con tus filtros. Copia la dirección de la página y quien la abra verá la misma búsqueda.'],
-        ['nav.section-context', 'Otras formas de explorar', 'Si no sabes qué buscar, entra por autores, editoriales o por el lugar donde ocurre la historia.'],
+        ['[data-catalogue-refine-toggle]', 'Los filtros', 'Toca aquí para afinar: género, formato, precio, sagas… Puedes marcar varios a la vez.', { mas: FILTROS }],
+        ['[data-catalogue-views]', 'Próximamente y formatos', 'Activa «Incluir próximamente» para ver también lo que aún no ha salido. Kindle, Audiolibros, Películas y Música abren su propia página.'],
+        ['[data-filter="orden"]', 'Ordena los resultados', 'Los más recientes, los más baratos en cada formato, los mejor valorados… Debajo tienes los libros.'],
       ],
     },
     {
@@ -89,7 +104,7 @@
       ruta: /^\/recomendaciones\/autores\/?$/,
       pasos: [
         ['header.catalogue-heading', 'Los autores', 'Todos los autores con libros aquí. Cada uno tiene su página con sus libros y por dónde empezar.'],
-        ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido, en el orden que quieras.'],
+        ['[data-filter="q"]', 'Busca un autor', 'Escribe el nombre o el apellido.'],
         ['[data-catalogue-views]', 'Incluir próximamente', 'Enciéndelo para ver también a los que tienen un libro por salir.'],
         ['[data-filter="orden"]', 'Ordena la lista', 'Por su libro más reciente, por orden alfabético o por edad.'],
         ['[data-catalogue-count]', 'Resultados', 'Cuántos autores quedan con lo que has elegido.'],
@@ -101,7 +116,7 @@
       pasos: [
         ['header.catalogue-heading', 'Las editoriales', 'Las editoriales con libros aquí, cada una con su página.'],
         // Desde #2262 el índice usa el mismo componente que autores: el buscador es [data-filter="q"] (en móvil también a la vista).
-        ['[data-filter="q"]', 'Encuentra un sello', 'Basta con parte del nombre: «anag» encuentra Anagrama.'],
+        ['[data-filter="q"]', 'Encuentra un sello', 'Escribe su nombre.'],
         ['.catalogue-grid', 'Elige uno', 'Toca una para ver qué acaba de publicar y qué va a sacar.'],
       ],
     },
@@ -129,8 +144,8 @@
       pasos: [
         ['header.catalogue-heading', 'Concursos literarios', 'Premios, concursos y becas con el plazo abierto, comprobados con sus bases.'],
         ['.catalogue-filters', 'Filtra', 'Por género, premio, quién puede participar o cómo se envía la obra.'],
-        ['ul.catalogue-grid', 'Los concursos', 'Del que cierra antes al que cierra después. «Ver bases» abre la página oficial.'],
         ['.catalogue-views', 'Los que ya cerraron', 'Activa «Incluir cerrados» para ver los del último año: casi todos vuelven a convocarse.'],
+        ['ul.catalogue-grid', 'Los concursos', 'Del que cierra antes al que cierra después. «Ver bases» abre la página oficial.'],
       ],
     },
     {
@@ -272,9 +287,50 @@
     return true;
   };
   // Un selector puede casar con una copia oculta (móvil/escritorio): se usa la primera que se ve.
-  const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description]) => {
-    const el = [...document.querySelectorAll(selector)].find(visible);
-    return el ? [{ element: el, popover: { title, description } }] : [];
+  const primeroVisible = (selector) => [...document.querySelectorAll(selector)].find(visible);
+  // Lo que un paso despliega para enseñarlo (un grupo del menú, un filtro) se recoge al pasar a otro o al cerrar.
+  const desplegados = new Map();
+  let cajon = null; // el de los filtros en el móvil: abierto mientras se explican uno a uno
+  const recoger = (paso) => {
+    desplegados.forEach((pliega, elemento) => {
+      if (elemento === paso?.element) return;
+      desplegados.delete(elemento);
+      pliega();
+    });
+    if (!paso?.detalle) { cajon?.close(); cajon = null; }
+  };
+  const pasoMenu = (abridor, selector, popover) => {
+    const paso = { popover };
+    const abierto = () => abridor.getAttribute('aria-expanded') === 'true';
+    paso.element = () => {
+      if (!abierto()) abridor.click();
+      desplegados.set(paso.element, () => { if (abierto()) abridor.click(); });
+      return primeroVisible(selector) || abridor;
+    };
+    return paso;
+  };
+  const pasosVisibles = () => zona.pasos.flatMap(([selector, title, description, extra]) => {
+    const el = primeroVisible(extra?.abre || selector);
+    if (!el) return [];
+    if (extra?.abre) return [pasoMenu(el, selector, { title, description })];
+    return [{ element: el, popover: { title, description }, mas: extra?.mas }];
+  });
+  // Filtro a filtro: cada uno se abre en su paso. En el móvil están en un cajón modal: Driver.js se muda dentro de él y el globo sigue respondiendo.
+  const pasosDetalle = ({ element, mas }) => mas.flatMap(([selector, title, description]) => {
+    const filtro = document.querySelector(selector);
+    if (!filtro || filtro.hidden) return [];
+    const paso = { popover: { title, description }, detalle: true };
+    paso.element = () => {
+      const panel = filtro.closest('dialog');
+      if (panel && !panel.open) { cajon = panel; panel.showModal(); }
+      if (!visible(filtro)) return element;
+      if (!filtro.open) {
+        filtro.open = true;
+        desplegados.set(paso.element, () => { filtro.open = false; });
+      }
+      return filtro;
+    };
+    return [paso];
   });
 
   let carga = null;
@@ -322,8 +378,8 @@
 
   // Guía y ventana modal nunca a la vez: Driver.js quita los clics a todo lo que no es su globo y un <dialog> modal
   // deja inerte el globo, así que no respondía ningún botón y en el móvil no hay Escape (29/12). La marca avisa a las
-  // ventanas que se abren solas (newsletter-popup.js); si aun así se abre una, la guía se quita sola.
-  const hayModal = () => Boolean(document.querySelector('dialog:modal'));
+  // ventanas que se abren solas (newsletter-popup.js); si aun así se abre una, la guía se quita sola (salvo el cajón de filtros, que lo abre ella).
+  const hayModal = () => [...document.querySelectorAll('dialog:modal')].some((ventana) => ventana !== cajon);
   const vigiaModal = new MutationObserver(() => { if (activa && hayModal()) activa.destroy(); });
   const marcarAbierta = (abierta) => {
     document.documentElement.toggleAttribute('data-guia-abierta', abierta);
@@ -377,22 +433,48 @@
       disableActiveInteraction: true,
       // Solo cuenta como vista si se llegó al último paso; cerrarla antes (Escape, ×) solo la aplaza en la sesión.
       onHighlighted: (_el, _paso, { driver: d }) => { completa = completa || d.isLastStep(); },
-      // «No volver a mostrar» dentro de la propia guía (David, 21/12): cuando se abre sola en la primera visita no
-      // había aviso con «No volver a ofrecer», y la única salida era pasarla o cerrarla. Apaga la guía en toda la web.
+      onHighlightStarted: (_el, paso) => recoger(paso), // recibe una copia del paso: se reconoce por su elemento
+      // Debajo de Anterior y Siguiente, las dos salidas: cerrar (se volverá a ofrecer otro día) y no volver a mostrarla
+      // en toda la web. Antes solo estaba la segunda y para dejarla a medias había que acertar con la × (David, 01/01).
       onPopoverRender: (popover, { driver: d }) => {
-        const nunca = document.createElement('button');
-        nunca.type = 'button';
-        nunca.className = 'dp-guia-nunca';
-        nunca.textContent = 'No volver a mostrar';
-        nunca.addEventListener('click', () => {
-          guardar({ todo: 'no' });
-          if (boton) boton.hidden = true;
-          d.destroy();
-        });
-        popover.wrapper.append(nunca);
+        const crear = (clase, texto, alPulsar) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.className = clase;
+          b.textContent = texto;
+          b.addEventListener('click', alPulsar);
+          return b;
+        };
+        const i = d.getActiveIndex();
+        const paso = pasos[i];
+        // Tocar el globo no es tocar fuera del menú: sin esto, el grupo que se está explicando se cerraba.
+        popover.wrapper.addEventListener('pointerdown', (e) => e.stopPropagation());
+        if (paso?.mas && !pasos.some((p) => p.detalle)) {
+          popover.footer.before(crear('dp-guia-mas', 'Explícame filtro a filtro', () => {
+            const detalle = pasosDetalle(paso);
+            if (!detalle.length) return;
+            pasos.splice(i + 1, 0, ...detalle); // Driver.js lee esta misma lista en cada paso
+            d.moveNext();
+          }));
+        } else if (paso?.detalle && pasos[i + 1]?.detalle) {
+          const despues = pasos.findIndex((p, n) => n > i && !p.detalle);
+          if (despues > 0) popover.footer.before(crear('dp-guia-mas', 'Saltar los filtros', () => d.moveTo(despues)));
+        }
+        const salir = document.createElement('div');
+        salir.className = 'dp-guia-salir';
+        salir.append(
+          crear('dp-guia-cerrar', 'Cerrar', () => d.destroy()),
+          crear('dp-guia-nunca', 'No volver a mostrar', () => {
+            guardar({ todo: 'no' });
+            if (boton) boton.hidden = true;
+            d.destroy();
+          }),
+        );
+        popover.wrapper.append(salir);
       },
       onDestroyed: () => {
         activa = null;
+        recoger();
         marcarAbierta(false);
         if (leer().todo === 'no') boton?.remove();
         else if (completa && !cierrePorCorte) guardar({ [zona.id]: 'visto' });
