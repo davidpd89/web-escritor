@@ -8,6 +8,7 @@ import tempfile
 from pathlib import Path
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+import reading_autopublicado  # noqa: E402
 import reading_catalogue_store as catalogue_store  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -58,6 +59,10 @@ with tempfile.TemporaryDirectory() as tmp:
     # En la web solo los publicados con portada real: los de portada provisional esperan fuera (portada_provisional.en_la_web).
     from portada_provisional import en_la_web  # noqa: E402
     assert len(m.validate(original, ROOT)) == sum(en_la_web(b) for b in original['libros'])
+    # La marca guardada es la que da el detector: si alguien lo cambia sin recalcularla, el sello que leen los QA de
+    # navegador y el de la web se separan (01/01: 269 libros de RBA en la web y 267 esperados).
+    viejas = [b['id'] for b in original['libros'] if (b.get('autopublicado') is True) != bool(reading_autopublicado.motivo(b))]
+    assert not viejas, f'marca «autopublicado» sin recalcular (reading_quarantine.repair_autopublicado): {viejas[:10]}'
     template = (ROOT / 'scripts/templates/reading-catalogue.html.tmpl').read_text(encoding='utf-8')
     assert 'tag=davidporto-21' in m.fuente_enlazada('https://www.amazon.es/dp/1439138737', 'Ficha')  # editoriales, 25/12
     assert 'sponsored' in m.fuente_enlazada('https://www.amazon.es/dp/1439138737', 'Ficha')

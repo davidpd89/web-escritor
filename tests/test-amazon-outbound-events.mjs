@@ -1,7 +1,7 @@
 // Contratos de salida Amazon: no requieren navegador, login ni red.
 // A ejecutar al autorizar QA: node --test tests/test-amazon-outbound-events.mjs
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import vm from 'node:vm';
@@ -126,4 +126,33 @@ test('listener: «Ver ficha» se cuenta aparte y nunca como compra', () => {
     assert.ok(names.has(name), `${name} sin registrar en data/analytics-events.json`);
   }
   assert.deepEqual(runClick({ href, page: '/recomendaciones/' }), []);
+});
+
+test('listener: un enlace con data-gc envía su nombre, una sola vez', () => {
+  const cat = '[data-reading-catalogue]';
+  const clic = (href, gc, inside = [cat]) => runClick({ href, dataset: { gc }, page: '/recomendaciones/', inside });
+  assert.deepEqual(clic('https://www.amazon.es/pruebaprime?tag=davidporto-21', 'prime-prueba-vista'), ['prime-prueba-vista']);
+  assert.deepEqual(clic('https://www.amazon.es/hz/audible/mlp/mfpdp/B0GB6LGQFH?tag=davidporto-21', 'audible-prueba-casilla-ficha'), ['audible-prueba-casilla-ficha']);
+  // Una película no cuenta como compra del libro.
+  assert.deepEqual(clic(product, 'prime-video-obra-ficha'), ['prime-video-obra-ficha']);
+  // El propio libro en otro formato o idioma sigue siendo compra.
+  assert.deepEqual(clic(product, 'kindle-compra-vista', [cat, '.catalogue-format']), ['comprar-amazon-recomendaciones-ficha-formato']);
+  assert.deepEqual(clic(product, 'traduccion-ficha'), ['comprar-amazon-recomendaciones-ficha']);
+  // Nombre no válido: se ignora y manda la categoría general.
+  assert.deepEqual(clic(product, 'Con espacios'), ['comprar-amazon-recomendaciones-ficha']);
+  assert.deepEqual(runClick({ href: product, dataset: { gc: 'prime-prueba-vista' }, inside: ['#buy-dialog'] }), []);
+});
+
+test('todo data-gc de los generadores está registrado', () => {
+  const { prefijos, siguen_en_comprar_amazon: compra } = registry.enlaces_marcados;
+  const familias = Object.keys(prefijos);
+  const cubierto = (n) => names.has(n) || compra.includes(n) || familias.some((f) => n.startsWith(f));
+  const vistos = [];
+  for (const file of readdirSync(resolve(base, 'scripts')).filter((f) => f.endsWith('.py'))) {
+    if (file === 'check-analytics-taxonomy.py') continue;
+    const code = readFileSync(resolve(base, 'scripts', file), 'utf8');
+    for (const [, name] of code.matchAll(/data-gc="([a-z0-9-]+)/g)) vistos.push([file, name]);
+  }
+  assert.ok(vistos.length > 5, 'No se ha encontrado ningún data-gc en los generadores');
+  assert.deepEqual(vistos.filter(([, n]) => !cubierto(n)), []);
 });

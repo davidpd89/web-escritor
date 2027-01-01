@@ -58,6 +58,25 @@
     { "name": "visita-resenas-goodreads-manecillas", "action": "review_outbound", "context": "manecillas-goodreads", "note": "Clic a ficha Goodreads de Manecillas; no confirma reseña publicada." },
     { "name": "visita-resenas-casa-manecillas", "action": "review_outbound", "context": "manecillas-casa", "note": "Clic a Casa del Libro de Manecillas; no confirma reseña publicada." }
   ],
+  "enlaces_marcados": {
+    "note": "Enlaces con data-gc de las paginas generadas: script.js envia ese nombre tal cual en cada clic. Hasta el 01/01/2027 nadie los enviaba (salvo en el modal de Samuel), asi que no hay datos anteriores. Un clic no equivale a un alta ni a una venta. Aqui van las familias por prefijo; tests/test-amazon-outbound-events.mjs exige que todo data-gc de los generadores este cubierto.",
+    "prefijos": {
+      "audible-prueba-": "Prueba gratis de Audible (bonus por alta).",
+      "kindle-unlimited-": "Prueba o libro incluido en Kindle Unlimited (bonus por alta).",
+      "prime-prueba-": "Prueba gratis de Amazon Prime (bonus por alta).",
+      "prime-student-": "Prueba de Prime Student (bonus por alta).",
+      "prime-video-": "Pelicula o serie en Prime Video.",
+      "amazon-music-": "Banda sonora, musica o prueba de Amazon Music.",
+      "lista-nacimiento-": "Lista de nacimiento de Amazon (bonus por lista).",
+      "lista-boda-": "Lista de boda de Amazon (bonus por lista).",
+      "pantalla-ver-": "Ver la pelicula o serie desde la vista Pantalla.",
+      "viator-": "Visitas guiadas de Viator en el atlas.",
+      "telegram-canal-": "Canal de Telegram del formato.",
+      "vista-": "Cambio de vista del catalogo (Kindle, audiolibros, peliculas, musica).",
+      "saga-siguiente": "Siguiente libro de la saga, desde la ficha."
+    },
+    "siguen_en_comprar_amazon": ["audiolibro-castellano-ficha", "traduccion-ficha", "kindle-compra-vista", "audiolibro-compra-vista"]
+  },
   "article_bridge": {
     "note": "assets/*.js (herramientas del Cuaderno y afines) nunca llaman a _gcEvent directamente: disparan un CustomEvent 'dp:analytics' local con {event:<nombre_snake_case>, target?}, y _dpAnalyticsBridge() en script.js lo valida (regex /^[a-z0-9_-]{1,64}$/i) y lo reenvia a GoatCounter como 'article-<nombre_snake_case>'. El checker valida el <nombre_snake_case> tal como aparece en cada fichero (antes del prefijo), no el nombre final con prefijo, porque asi es como se emite en el codigo fuente.",
     "wire_prefix": "article-",
