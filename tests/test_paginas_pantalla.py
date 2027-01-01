@@ -103,6 +103,11 @@ class PaginasPantalla(unittest.TestCase):
         for asin in ('B0AAAAAAA1', 'B0MUSICA01'):
             self.assertRegex(principal, r'<a [^>]*href="https://www\.amazon\.es/dp/' + asin + r'\?tag=[^"]+"[^>]*rel="sponsored nofollow')
         self.assertIn('<h2 id="pantalla-diferencias">', principal)
+        # David, 01/01/2027: nada de «texto plano»; cada cambio en su recuadro, el consejo con el libro y la música con sus discos.
+        cambios = re.search(r'<ul class="bk-cambios">(.*?)</ul>', principal, re.S).group(1)
+        self.assertEqual(cambios.count('<li><p>'), 2)
+        self.assertRegex(principal, r'<div class="bk-antes"><a class="bk-antes__libro" href="/recomendaciones/libros/[^"]+" tabindex="-1" aria-hidden="true">')
+        self.assertRegex(principal, r'<div class="bk-musica">(<div><p>.*?</div>)?<div class="bk-pruebas">')
         self.assertEqual(principal.count('<h1'), 1)
         grafo = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1))['@graph']
         self.assertEqual([x['@type'] for x in grafo], ['WebPage', 'CreativeWork', 'Movie', 'Movie', 'BreadcrumbList'])

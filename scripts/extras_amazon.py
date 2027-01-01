@@ -206,7 +206,8 @@ def enlaces(libro, tag, hoy):
         elegidos = videos[:1 if gratis else MAX_VIDEOS]
         filas = [('video', 'prime-video-obra-ficha', f'{AMAZON}/dp/{v["asin"]}?tag={tag}', titulo_y_anio(v), _donde(v, hoy), False) for v in elegidos]
         if gratis:
-            filas.append(('prime', 'prime-prueba-obra-ficha', f'{PRIME}?tag={tag}', 'Prime', 'Míralo gratis con la prueba', True))
+            # Primero el alta, que es lo que necesita quien no tiene Prime, y debajo la película (David, 01/01/2027).
+            filas.insert(0, ('prime', 'prime-prueba-obra-ficha', f'{PRIME}?tag={tag}', '¿Aún no tienes Prime?', 'Empieza la prueba gratis', True))
         clases = {v['tipo'] in SERIES for v in elegidos}
         de = ' de la saga' if hay['saga'] else ' del libro'
         cual = 'La película y la serie' if len(clases) == 2 else ('Las series' if clases == {True} else 'Las películas') if len(elegidos) > 1 else 'La serie' if clases == {True} else 'La película'
@@ -318,7 +319,7 @@ def lista_musica(musica, tag):
         return ''
     return '<div class="bk-pruebas">' + ''.join(
         f'<a class="bk-prueba bk-prueba--music" href="{AMAZON}/dp/{m["asin"]}?tag={tag}" target="_blank" rel="sponsored nofollow noopener noreferrer" data-gc="amazon-music-obra-pagina">'
-        f'<span><strong>Amazon Music</strong> {escape(m["titulo"])}<span class="sr-only"> (en Amazon; otra pestaña)</span></span></a>' for m in musica[:MAX_MUSICA]) + '</div>'
+        f'<span><strong>{escape(m["titulo"])}</strong> Escúchala en Amazon Music<span class="sr-only"> (otra pestaña)</span></span></a>' for m in musica[:MAX_MUSICA]) + '</div>'
 
 
 def seccion(libro, titulo, tag, hoy, pagina=None, gente=None):

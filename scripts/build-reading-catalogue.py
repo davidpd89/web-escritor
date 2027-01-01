@@ -252,7 +252,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=7">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=6">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=7">'
 
 
 def with_community_css(page):
@@ -8704,9 +8704,16 @@ def render_pantalla(g, data, template):
     piezas = sorted(g['piezas'], key=lambda p: (p['id'] not in textos, not p.get('asin'), -p['anio']))
     adaptaciones = extras_amazon.lista_piezas(piezas, tag, today, textos, 'prime-video-obra', PANTALLA_VISTA, gente_pantalla_enlaces(data))
 
-    def parrafos(texto):
-        return ''.join('<p>' + esc(x.strip()) + '</p>' for x in texto.split('\n\n') if x.strip())
-    musica = parrafos(t.get('musica') or '') + extras_amazon.lista_musica(g['musica'], tag)
+    def parrafos(texto, antes='<p>', despues='</p>'):
+        return ''.join(antes + esc(x.strip()) + despues for x in texto.split('\n\n') if x.strip())
+    # Con las piezas de la ficha de libro (David, 01/01/2027: «texto plano de word ahí colocado sin más»): cada cambio en su
+    # recuadro, el consejo junto al libro y la música al lado de sus discos.
+    diferencias = ('<ul class="bk-cambios">' + parrafos(t['diferencias'], '<li><p>', '</p></li>') + '</ul>'
+                   '<div class="bk-antes"><a class="bk-antes__libro" href="' + url(mejores[0]) + '" tabindex="-1" aria-hidden="true">' + image(mejores[0], True, '84px', alt='') + '</a>'
+                   '<div><h3>Qué leer y qué ver antes</h3>' + parrafos(t['leer_o_ver'])
+                   + '<a class="text-action" href="' + url(mejores[0]) + '">Ver «' + esc(faq_title(mejores[0])) + '»</a></div></div>')
+    sobre_musica, discos = parrafos(t.get('musica') or ''), extras_amazon.lista_musica(g['musica'], tag)
+    musica = '<div class="bk-musica">' + ('<div>' + sobre_musica + '</div>' if sobre_musica else '') + discos + '</div>' if sobre_musica or discos else ''
     faq = pantalla_continuacion(g, mejores[0], data) + ''.join(detail_question(x['pregunta'], '<p>' + esc(x['respuesta']) + '</p>') for x in t['faq'])
     fuentes = ('<ul>' + ''.join('<li>' + (fuente_enlazada(f['url'], f['titulo']) if third_party_links.alive(f['url']) else esc(f['titulo'])) + '</li>' for f in t['fuentes'])
                + '</ul><p class="catalogue-source">Texto revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) + '. Las fechas, el reparto y la dirección son de Wikidata.</p>')
@@ -8715,7 +8722,7 @@ def render_pantalla(g, data, template):
     body = (ficha_pestanas([(i, x) for i, x, on in (('pantalla-versiones', 'Versiones', True), ('pantalla-diferencias', 'Libro y pantalla', True), ('pantalla-musica', 'Música', musica),
                                                     ('pantalla-libros', 'Libros', True), ('pantalla-faq', 'Preguntas', faq)) if on])
             + '<section class="bk-caja bk-pantalla" aria-labelledby="pantalla-versiones"><h2 id="pantalla-versiones">' + esc(que[:1].upper() + que[1:]) + ' de ' + nombre + '</h2>' + adaptaciones + '</section>'
-            + ficha_seccion('pantalla-diferencias', 'Qué cambia entre el libro y la pantalla', parrafos(t['diferencias']) + '<h3>Qué leer y qué ver antes</h3>' + parrafos(t['leer_o_ver']), 'bk-caja')
+            + ficha_seccion('pantalla-diferencias', 'Qué cambia entre el libro y la pantalla', diferencias, 'bk-caja')
             + (ficha_seccion('pantalla-musica', 'Música y banda sonora', musica, 'bk-caja') if musica else '')
             + ficha_seccion('pantalla-libros', 'Libros de ' + nombre, card_grid(shown, data, data_anchor(published_books(data))))
             + ficha_preguntas('pantalla-faq', 'Preguntas sobre ' + nombre, faq) + ficha_plegada('pantalla-fuentes', 'Fuentes', fuentes))
