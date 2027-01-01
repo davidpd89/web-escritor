@@ -58,7 +58,8 @@ class FormatosSinLandmarkRepetido(unittest.TestCase):
     def test_la_fila_de_la_prueba_no_parte_el_nombre_letra_a_letra(self):
         # 29/12: con «Gratis con la prueba» en una sola línea, «Kindle+» quedaba en 16 px y salía «Ki/nd/le».
         css = (Path(__file__).resolve().parents[1] / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
-        self.assertIn('.catalogue-formats--card .catalogue-format.is-trial{grid-template-columns:max-content minmax(0,1fr);}', css)
+        self.assertIn('.catalogue-formats--card .catalogue-format.is-trial{grid-template-columns:fit-content(47%) minmax(0,1fr);}', css)
+        self.assertIn('.catalogue-formats--card .catalogue-format.is-trial>span:first-child{overflow-wrap:normal;}', css)
 
 
 if __name__ == '__main__':

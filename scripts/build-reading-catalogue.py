@@ -252,7 +252,7 @@ def genre_channel_cta(group, source="book", config=None):
 FICHA_CSS = '<link rel="stylesheet" href="/assets/ficha-libro.css?v=7">'
 # Lo que la ficha de autor y la de sello añaden a la de libro (27/12): foto redonda, bloques y cajas plegadas. Va aparte
 # para no cambiar ficha-libro.css (y su ?v=) ni una letra de las fichas de libro.
-PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=4">'
+PERFIL_CSS = '<link rel="stylesheet" href="/assets/ficha-perfil.css?v=5">'
 
 
 def with_community_css(page):
@@ -6968,10 +6968,8 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
     if sagas := author_saga_rows(a, t, by_key, filas):
         parts['sagas'] = ('sagas', 'Sagas', saga_carousels(sagas, full=True, data=data))
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
-    parts['biografia'] = ('biografia', 'Biografía de ' + name, ''.join('<p>' + esc(p) + '</p>' for p in paragraphs)
-                          + '<p class="catalogue-source">Fuentes: ' + ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(f.get('titulo') or f['url']) + NEW_TAB + '</a>')
-                                                                               if source_linkable(f['url']) else esc(f.get('titulo') or f['url']) for f in t['fuentes'])
-                          + ('. Revisado ' + esc(_on_date(life_date_label(t['fecha_revision']))) if t.get('fecha_revision') else '') + '.</p>')
+    # 01/01 (David, punto 16): sin la línea «Fuentes… Revisado el…» a la vista; el registro del texto las conserva.
+    parts['biografia'] = ('biografia', 'Biografía de ' + name, ''.join('<p>' + esc(p) + '</p>' for p in paragraphs))
     similar = [(related_by_name[x['nombre']], x['motivo']) for x in t.get('parecidos', []) if x.get('nombre') in related_by_name]
     if similar:
         parts['parecidos'] = similar_section(a, similar, portadas or {})
@@ -7275,7 +7273,7 @@ def author_questions(a, faq, obras, premiado, context):
         pendientes['obras'] = ('obras', '¿En qué orden se publicaron los libros de ' + a['nombre'] + '?', obras[2])
     if premiado:
         pendientes['premios'] = ('author-premios', '¿Qué premios literarios ha ganado ' + a['nombre'] + '?', premios_autor_html(premiado))
-    salen = []
+    salen, larga = [], ''
     for q, answer in faq:
         body, ident = '<p>' + esc(answer) + '</p>', ''
         for tipo in list(pendientes):
@@ -7283,9 +7281,17 @@ def author_questions(a, faq, obras, premiado, context):
                 ident, _, lista = pendientes.pop(tipo)
                 body += lista
                 break
-        salen.append(detail_question(q, body, 'bk-larga' if ident == 'obras' else '', ident))
-    salen += [detail_question(q, body, 'bk-larga' if ident == 'obras' else '', ident) for ident, q, body in pendientes.values()]
-    return ''.join(salen) + detail_question('¿Qué géneros y editoriales tiene ' + a['nombre'] + ' en este catálogo?', context, '', 'author-context')
+        if ident == 'obras':
+            larga = detail_question(q, body, 'bk-larga', ident)
+        else:
+            salen.append(detail_question(q, body, '', ident))
+    for ident, q, body in pendientes.values():
+        if ident == 'obras':
+            larga = detail_question(q, body, 'bk-larga', ident)
+        else:
+            salen.append(detail_question(q, body, '', ident))
+    # La de la bibliografía ocupa la fila entera: al final, o parte en dos la rejilla y deja un hueco (David, 01/01, p18).
+    return ''.join(salen) + detail_question('¿Qué géneros y editoriales tiene ' + a['nombre'] + ' en este catálogo?', context, '', 'author-context') + larga
 
 
 def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1):  # skipcq: PY-R1000
@@ -7361,11 +7367,9 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         faq=[(x['pregunta'],x['respuesta']) for x in own['faq']]+[(q,r) for q,r in faq if not q.startswith(('¿Cuándo nació','¿Qué tipo de libros escribe'))]
     if first and (parecidos:=parecidos_de_la_ficha(a,own,related,con_ficha,data,books,topics.values())):
         parts['parecidos']=similar_section(a,parecidos,{o['nombre']:libro_de_autor(o['nombre'],books) for o,_ in parecidos})
-    shown_ids=[(AUTHOR_ID_LABELS[k],a['identificadores'][k]) for k in ('web','wikipedia') if k in a.get('identificadores',{}) and (k!='web' or third_party_links.alive(a['identificadores'][k]))]
-    links=('<p class="catalogue-source">Más sobre '+esc(a['nombre'])+': '+' · '.join('<a href="'+esc(h)+'" target="_blank" rel="noopener noreferrer">'+esc(t)+NEW_TAB+'</a>' for t,h in shown_ids)+'</p>') if shown_ids else ''
+    # 01/01 (David, punto 17): sin «Más sobre X: Wikipedia» a la vista; la identidad va en sameAs.
     charla=entrevistas.de_autor(a['slug'])
-    if charla:
-        links=entrevistas.enlace_desde_ficha(charla,'Leer su entrevista en '+entrevistas.SECCION)+links
+    links=entrevistas.enlace_desde_ficha(charla,'Leer su entrevista en '+entrevistas.SECCION) if charla else ''
     premiado=premios(data)['de_autor'].get(a['slug'])
     faq_html=ficha_preguntas('author-faq','Preguntas frecuentes sobre '+esc(a['nombre']),author_questions(a,faq,parts.get('obras'),premiado,context+editorial_signals(selected=selected)))
     trail=[('Inicio','/'),('Libros recomendados','/recomendaciones/'),('Autores',AUTHORS_BASE),(a['nombre'],author_url(a))]
@@ -7386,16 +7390,20 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
                +'<p class="catalogue-author-count">'+count_html+breakdown_html+'</p>')
         heading='<h1>'+esc(a['nombre'])+'</h1><div class="bk-firma">'+firma+'</div>'+('<ul class="catalogue-tags catalogue-tags--compact">'+chips+'</ul>' if chips else '')
         label=amazon_author_label(a,selected)
-        buy=release_milestones(selected,anchor,own)+(boton_amazon(amazon_author_destination(a,selected),label,label+': '+a['nombre']) if person_like else '')+author_start_card(own,selected,anchor)
-        hero=ficha_cabecera(photo,heading,'<div class="bk-compra" data-barra="'+esc('Libros de '+a['nombre']+' en Amazon')+'">'+buy+'</div>' if buy else '',clamped('bio-entera',5,[bio],'<p>'+esc(bio)+'</p>')+biography_source+links)
+        # 01/01 (David, punto 17): primero qué libro comprar, después lo último y lo próximo, y al final toda su obra.
+        buy=author_start_card(own,selected,anchor)+release_milestones(selected,anchor,own)+(boton_amazon(amazon_author_destination(a,selected),label,label+': '+a['nombre']) if person_like else '')
+        # Y la biografía entera en el mismo bloque que la presentación, con un solo «Leer más», como la sinopsis de un libro.
+        vida=parts.get('biografia') or ('biografia','Biografía de '+esc(a['nombre']),'')
+        presentacion=('<h2 id="'+vida[0]+'" class="sr-only">'+vida[1]+'</h2>' if person_like else '')+clamped('bio-entera',9,[bio,*re.findall('<p>(.*?)</p>',vida[2])],'<p>'+esc(bio)+'</p>'+vida[2])
+        hero=ficha_cabecera(photo,heading,'<div class="bk-compra" data-barra="'+esc('Libros de '+a['nombre']+' en Amazon')+'">'+buy+'</div>' if buy else '',presentacion+biography_source+links)
         sagas='<div id="sagas">'+(parts['sagas'][2] if 'sagas' in parts else saga_carousels(filas,full=True,data=data))+'</div>' if 'sagas' in parts or filas else ''
-        visible=[(i,t) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),
-                                          ('sagas','Sagas',sagas),('parecidos','Si te gusta',parts.get('parecidos')),('author-faq','Preguntas',faq_html)) if on]
+        visible=[(i,t) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('sagas','Sagas',sagas),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),
+                                          ('parecidos','Si te gusta',parts.get('parecidos')),('author-faq','Preguntas',faq_html)) if on]
         tabs=ficha_pestanas(visible) if len(visible)>=3 else ''
-        # David, 31/12: la biografía, arriba y aparte; sagas y parecidos, con portadas como en la ficha de libro; y el orden
-        # de publicación, los premios y su obra en el catálogo, dentro de las preguntas y no como otras cajas iguales.
-        hero+=ficha_plegada(*parts['biografia'],'bk-biografia') if parts.get('biografia') else ''
-        body=((ficha_seccion(*parts['empezar'],'catalogue-author-text') if parts.get('empezar') else '')+books_html+sagas
+        # David, 31/12: sagas y parecidos, con portadas como en la ficha de libro; y el orden de publicación, los premios y
+        # su obra en el catálogo, dentro de las preguntas y no como otras cajas iguales. 01/01: las sagas, antes que las
+        # tarjetas: el orden de lectura es lo que más se busca de un autor y quedaba debajo de todos sus libros.
+        body=((ficha_seccion(*parts['empezar'],'catalogue-author-text') if parts.get('empezar') else '')+sagas+books_html
               +(author_atlas_places(a) if person_like else '')+(ficha_seccion(*parts['parecidos'],'catalogue-author-text') if parts.get('parecidos') else ''))
     else:
         hero=('<header class="bk-continuacion"><h1>'+esc(a['nombre'])+': página '+str(page_number)+'</h1>'
@@ -7563,8 +7571,9 @@ def release_milestones(selected, anchor, own=None):
             titulo = display_title(b['titulo'])
             if label in ('Última publicación', 'Próximo libro'):  # anuncia la obra; la edición se dice en su ficha
                 titulo = edicion_especial.sin_nota_edicion(titulo)
-            rows.append('<li><span>' + label + ':</span> <a href="' + url(b) + '">' + esc(titulo) + '</a>'
-                        + (' <span class="catalogue-milestone-date">(' + esc(day) + ')</span>' if day else '') + '</li>')
+            mini = ('<a class="catalogue-milestone__cover" href="' + url(b) + '" tabindex="-1" aria-hidden="true">' + image(b, True, '48px', 'catalogue-milestone__img', '') + '</a>') if b.get('portada_local') or portada_provisional.es_provisional(b) else ''
+            rows.append('<li>' + mini + '<span class="catalogue-milestone__label">' + label + ':</span> <a href="' + url(b) + '">' + esc(titulo) + '</a>'
+                        + (' <span class="catalogue-milestone-date">' + esc(day) + '</span>' if day else '') + '</li>')
     return ('<ul class="catalogue-milestones">' + ''.join(rows) + '</ul>') if rows else ''
 
 
@@ -10208,23 +10217,58 @@ def author_score(dates, anchor, count):
     return 35 * soon + 30 * fresh + 4 * min(count, 5)
 
 
-def hub_card(r, entity, base, cover, search, ficha, amazon_url, lines, extra_attrs=''):
-    """Tarjeta base de los índices de autores y sellos (26/12): atributos para el JS común, foto o portada, cuándo
-    salió o sale su libro, géneros, nombre, las líneas propias de cada tipo, «Ver ficha» y «Sus libros en Amazon»."""
+HUB_CARD_BOOKS = 3
+
+
+def hub_years(a):
+    """«1842–1910», «Nació en 1975» o «Murió en 1910»: en la tarjeta bastan los años; la fecha entera está en la ficha."""
+    born, died = (str(int(v[:4])) if v else '' for v in (a.get('nacimiento'), a.get('fallecimiento')))
+    return f'{born}–{died}' if born and died else 'Nació en ' + born if born else 'Murió en ' + died if died else ''
+
+
+def hub_count(n, one, many):
+    return f'{n} {one if n == 1 else many}'
+
+
+def hub_text(bs, own, short=''):
+    """Lo que hace de sinopsis en la tarjeta de autor o de sello: su biografía breve o la presentación de su ficha, la
+    que más cuente; sin ninguna, la sinopsis de su libro más vendido, diciendo de cuál es."""
+    text = max((short or '').strip(), ((own or {}).get('intro') or '').strip(), key=len)
+    if not text and (star := best_selling(bs)) and card_text(star):
+        text = f'«{display_title(star["titulo"])}»: {card_text(star)}'
+    return text
+
+
+def hub_books(bs, name):
+    """Sus libros más vendidos, del más nuevo al más antiguo y cada uno con enlace a su ficha: el recuento a secas no llevaba a ninguno (David, 01/01)."""
+    rows = ''
+    for b in _newest_first(best_selling_works(bs, HUB_CARD_BOOKS)):
+        bounds = publication_bounds(b)
+        rows += f'<li><a href="{url(b)}"><span>{esc(display_title(b["titulo"]))}</span>' + (f'<small>{bounds[0][:4]}</small>' if bounds else '') + '</a></li>'
+    return f'<ul class="catalogue-hub-books" aria-label="Libros de {esc(name)}">{rows}</ul>' if rows else ''
+
+
+def hub_card(r, entity, base, cover, search, ficha, amazon_url, line, facts, text, extra_attrs=''):
+    """Tarjeta base de los índices de autores y sellos (26/12): atributos para el JS común y, en el mismo orden y con las
+    mismas alturas que la tarjeta de libro (David, 01/01): fecha, nombre, sello o grupo (`line`), datos en una línea
+    (`facts`), géneros en una línea, texto, sus libros y botones."""
     bs, name = r['books'], entity['nombre']
     attrs = (f'data-catalogue-book data-group="{" ".join(r["groups"])}" data-book-id="{esc(entity["slug"])}" data-categories="{esc(" ".join(r["categories"]))}" data-title="{esc(name)}"'
              f' data-sort-name="{esc(name.casefold())}" data-score="{r["score"]}" data-search="{esc(search)}" data-books="{len(bs)}"'
              + (f' data-dates="{" ".join(r["dates"])}"' if r['dates'] else '') + (f' data-published="{r["latest"]}"' if r['latest'] else '') + extra_attrs)
     amazon = f'href="{esc(amazon_url)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
     when = r['upcoming_label'] if r['upcoming'] else ('Último libro · ' + r['latest_label']) if r['latest'] else ''
-    genres = r['genres'][:2] if len(r['genres']) <= 2 else []
-    chips = ''.join(f'<li><a href="{base}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres) or ('<li><span>Varios géneros</span></li>' if r['genres'] else '')
-    if genres:
-        attrs += genre_attr(genres)
-    # Mismo orden que la tarjeta de libro: fecha, nombre, datos, géneros y botones.
-    body = ((f'<p class="eyebrow catalogue-when"><span class="catalogue-date">{esc(when)}</span></p>' if when else '')
-            + f'<h3><a {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{esc(name)}</a></h3>'
-            + ''.join(lines[:-1]) + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '') + lines[-1])
+    genres = r['genres'][:2]  # los dos en los que más publica, en una sola línea
+    chips = ''.join(f'<li><a href="{base}#genero={esc(c["id"])}"{genre_attr([c])}>{esc(c["nombre"])}</a></li>' for c in genres)
+    attrs += genre_attr(genres) if genres else ''
+    books = hub_books(bs, name)
+    text = cut(text, CARD_SYNOPSIS_FILAS.get(books.count('<li>'), CARD_SYNOPSIS))
+    # Los huecos de fecha, sello, datos y géneros se pintan aunque falte el dato: así todo empieza a la misma altura.
+    body = (f'<p class="eyebrow catalogue-when"><span class="catalogue-date">{esc(when)}</span></p>'
+            f'<h3><a {amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)">{esc(name)}</a></h3>'
+            f'<p class="catalogue-author">{esc(line)}</p><p class="catalogue-byline"><span class="catalogue-publisher">{esc(" · ".join(x for x in facts if x))}</span></p>'
+            + (f'<ul class="catalogue-tags catalogue-tags--compact">{chips}</ul>' if chips else '<div class="catalogue-tags catalogue-tags--compact"></div>')
+            + f'<p class="catalogue-card__description"><span>{esc(text)}</span></p>{books}')
     buy = f'<a class="catalogue-buy-link catalogue-card__buy" {amazon} aria-label="Ver los libros de {esc(name)} en Amazon (otra pestaña)">Sus libros en Amazon <span aria-hidden="true">↗</span></a>'
     return card_box(attrs, f'{amazon} aria-label="Libros de {esc(name)} en Amazon (otra pestaña)"', cover, body, ficha, name, buy)
 
@@ -10234,16 +10278,9 @@ def author_card(r, lazy=True):
     titles = ' '.join(b['titulo'] for b in bs)
     isbns = ' '.join(b['isbn13'] for b in bs if b.get('isbn13'))
     born = a.get('nacimiento', '')[:4]
-    bio = a.get('biografia_breve')
-    # Sin biografía, sus libros, como en la tarjeta de sello: «escribe sobre todo sociedad» repetía la etiqueta (26/12).
-    description = first_sentence(bio) if bio else ', '.join(display_title(b['titulo']) for b in bs[:2]) + ('…' if len(bs) > 2 else '')
-    life = life_line(a)
-    lines = [(f'<p class="catalogue-author-life">{esc(life)}</p>' if life else ''),
-             f'<p class="author-book-count"><strong>{len(bs)}</strong> {"libro" if len(bs) == 1 else "libros"} en el catálogo</p>',
-             (f'<p class="catalogue-author">{esc(r["imprint"])}</p>' if r['imprint'] else ''),
-             (f'<p class="catalogue-card__description">{esc(description)}</p>' if description else '')]
-    return hub_card(r, a, AUTHORS_BASE, author_photo(a, lazy), a['nombre'] + ' ' + titles + ' ' + isbns, author_url(a), amazon_author_destination(a, bs), lines,
-                    f' data-born="{born}"' if born else '')
+    text = hub_text(bs, AUTHOR_TEXTS.get(a['slug']), a.get('biografia_breve'))
+    return hub_card(r, a, AUTHORS_BASE, author_photo(a, lazy), a['nombre'] + ' ' + titles + ' ' + isbns, author_url(a), amazon_author_destination(a, bs),
+                    r['imprint'], (hub_years(a), hub_count(len(bs), 'libro', 'libros')), text, f' data-born="{born}"' if born else '')
 
 
 AUTHOR_HUB_SORTS = (('editorial', 'Último libro · más reciente primero'), ('destacados', 'Destacados · próximos y novedades'), ('nombre', 'Nombre · A–Z'))
@@ -10573,14 +10610,10 @@ def publisher_card(r, lazy=True):
     searchable = bs[:PUBLISHER_SEARCH_BOOKS]
     titles = ' '.join(b['titulo'] for b in searchable)
     isbns = ' '.join(b['isbn13'] for b in searchable if b.get('isbn13'))
-    count = len(bs)
-    owner = '' if r['owner'] == 'Sellos independientes' else r['owner']
-    names = r['authors']
-    lines = [f'<p class="author-book-count"><strong>{count}</strong> {"libro" if count == 1 else "libros"} en el catálogo · {names} {"autor" if names == 1 else "autores"}</p>',
-             (f'<p class="catalogue-author">{esc(owner)}</p>' if owner else '<p class="catalogue-author">Sello independiente</p>'),
-             f'<p class="catalogue-card__description">{esc(", ".join(display_title(b["titulo"]) for b in bs[:2]))}{"…" if count > 2 else ""}</p>']
+    owner = 'Sello independiente' if r['owner'] == 'Sellos independientes' else r['owner']
     cover = '<span class="catalogue-cover-box">' + image(star, lazy, "(max-width: 600px) 35vw, 200px", "catalogue-book-cover", "Portada de " + display_title(star["titulo"])) + '</span>'
-    return hub_card(r, p, PUBLISHERS_BASE, cover, p['nombre'] + ' ' + r['owner'] + ' ' + titles + ' ' + isbns, publisher_url(p), publisher_amazon_destination(p), lines)
+    return hub_card(r, p, PUBLISHERS_BASE, cover, p['nombre'] + ' ' + r['owner'] + ' ' + titles + ' ' + isbns, publisher_url(p), publisher_amazon_destination(p),
+                    owner, (hub_count(len(bs), 'libro', 'libros'), hub_count(r['authors'], 'autor', 'autores')), hub_text(bs, PUBLISHER_TEXTS.get(p['slug'])))
 
 
 def publisher_hub_spec():

@@ -287,9 +287,10 @@ html.v1 .catalogue-author-count{color:var(--catalogue-deep);font:600 .78rem/1.4 
 /* Autores y sellos usan la tarjeta de libro (26/12): solo cambian el retrato redondo y el alto estimado. */
 html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"]{contain-intrinsic-size:auto 560px;}
 html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"] .catalogue-card__actions{grid-template-columns:minmax(0,1fr);}
-html.v1 .catalogue-authors-hub .catalogue-card__cover img.catalogue-author-photo{width:100%;max-width:200px;object-fit:cover;}
+html.v1 .catalogue-authors-hub .catalogue-card__cover{text-decoration:none;}
+html.v1 .catalogue-authors-hub .catalogue-card__cover .catalogue-author-photo{width:100%;max-width:200px;object-fit:cover;}
 html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{aspect-ratio:1;max-height:200px;}
-@media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{max-height:140px;}}
+@media(max-width:450px){html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover{max-height:140px;}html.v1 .catalogue-authors-hub .catalogue-card[data-card="libro"] .catalogue-card__cover .catalogue-author-photo{width:140px;height:140px;max-width:100%;margin-inline:auto;}}
 /* Ficha de autor: retrato a la izquierda, datos a la derecha; en móvil, apilado. */
 
 html.v1 .catalogue-author-figure{margin:0;}
@@ -301,7 +302,7 @@ html.v1 .catalogue-author-hero div>p:not([class]){max-width:65ch;line-height:1.6
 
 /* 09/12: último y próximo libro bajo la cabecera de autor y sello. */
 html.v1 .catalogue-milestones{list-style:none;margin:.75rem 0 0;padding:0;display:grid;gap:.25rem;font:400 .95rem/1.5 var(--font-ui);}
-html.v1 .catalogue-milestones span:first-child{font-weight:700;}
+html.v1 .catalogue-milestone__label{font-weight:700;}
 /* 10/12: */
 html.v1 .catalogue-milestones>li{min-width:0;overflow-wrap:anywhere;}
 html.v1 .catalogue-milestone-date{color:var(--catalogue-muted,#5c5c5c);}
@@ -358,8 +359,6 @@ html.v1 .catalogue-tags a[data-genero]{background:var(--genre-bg);color:var(--ge
 html.v1 .catalogue-card .catalogue-tags--compact a{font-size:.8125rem;}
 html.v1 .catalogue-author-hero[data-genero]{border-top:6px solid var(--genre-accent);padding-top:1rem;}
 
-html.v1 .author-book-count{margin:.3rem 0;color:#475569;font-size:.8125rem;}
-html.v1 .author-book-count strong{color:#1e293b;font-size:1.25rem;font-variant-numeric:tabular-nums;}
 html.v1 .catalogue-card[data-genero] .catalogue-author-photo--initials{background:var(--genre-bg);color:var(--genre-ink);border:2px solid var(--genre-accent);}
 /* GPT UX r3 (C2-C4): buscador dominante, géneros rápidos con su color, recuento visible y cabecera móvil baja. */
 html.v1 .reading-catalogue .catalogue-search input[type="search"]{min-height:48px;border:2px solid var(--catalogue-deep);border-radius:8px;font-size:1rem;}
@@ -860,6 +859,17 @@ html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card
 html.v1 .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description:has(>span)>span{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:round(down,100cqh / 1.55em,1);line-clamp:round(down,100cqh / 1.55em,1);}
 }
 html.v1 .catalogue-card[data-card="libro"] .catalogue-formats--card .catalogue-format__o{color:var(--color-muted);font:400 .7rem/1 var(--font-ui);}
+/* Tarjeta de autor y de sello (David, 01/01): mismas alturas que la de libro; en el sitio de los formatos, sus libros. */
+html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"][data-card][data-card] .catalogue-card__description{--syn-min:calc(6 * 1.55em + .8rem);--syn-lines:6;}
+html.v1 [data-catalogue-hub] .catalogue-card[data-card="libro"] .catalogue-author{min-height:1.45em;}
+html.v1 .catalogue-hub-books{list-style:none;margin:.6rem 0 0;padding:0;border:1px solid var(--catalogue-blue);border-radius:6px;background:#fff;overflow:hidden;}
+html.v1 .catalogue-hub-books li{margin:0;padding:0 .5rem;}html.v1 .catalogue-hub-books li+li{border-top:1px solid var(--catalogue-rule);}
+html.v1 .catalogue-hub-books a{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:center;gap:.5rem;min-height:36px;color:var(--color-accent);font:400 var(--text-xs)/1.3 var(--font-ui);text-decoration:none;}
+html.v1 .catalogue-hub-books a>span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-decoration:underline;text-underline-offset:2px;}
+html.v1 .catalogue-hub-books small{color:var(--color-muted);font-size:inherit;font-variant-numeric:tabular-nums;}
+html.v1 .catalogue-hub-books a:is(:hover,:focus-visible){color:var(--color-accent-hover);}
+html.v1 .catalogue-hub-books a:focus-visible{outline-offset:-3px;}
+@media(max-width:640px){html.v1 .catalogue-hub-books a{min-height:44px;}}
 /* Banderas de las traducciones (David, 25/12): sprite de scripts/idiomas_libro.py, 20x13 por fila. */
 html.v1 .lang-flag{display:block;flex:none;width:20px;height:13px;border-radius:2px;background:url("/assets/banderas-idiomas.png?v=1") 0 0/20px auto no-repeat;box-shadow:0 0 0 1px rgba(23,20,18,.18);}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-langs{position:absolute;right:5px;bottom:26%;z-index:2;display:flex;flex-direction:column;align-items:center;gap:4px;}
