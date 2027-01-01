@@ -103,25 +103,25 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 | PVP («Precio recomendado») | precio tachado | ✅ (si el catálogo no lo tiene) | ahorro en % | — | [ ] |
 | Valoración media y nº | `averageCustomerReviews` | ✅ (fichero de valoraciones) | estrellas | — | [ ] |
 | Histograma 5★…1★ | `#histogramTable` (carga diferida) | 🟡 (23/12, se lee si está pintado) | `histograma` en el registro; pintarlo: diseño, con David | baja | [ ] |
-| Autores **con su papel** | `bylineInfo_feature_div` | ❌ | «traducción de…», «ilustraciones de…» | alta | [ ] |
+| Autores **con su papel** | `bylineInfo_feature_div` | ✅ (27 % con traductor; ilustrador y narrador, si los hay) | «traducción de…», «ilustraciones de…» | alta | [ ] |
 | Saga y número | `seriesBulletWidget` («Libro 5 de 5») | ✅ | `saga_amazon` → «Orden de lectura» de la ficha, JSON-LD y evidencia de textos | alta | [x] |
 | Saga completa en orden | `aplus_feature_div` (A+) | ❌ | todos los tomos con su ASIN | media | [ ] |
-| Más vendidos (puesto y categoría) | detalles «Clasificación» | 🟡 | «n.º 3 en Fantasía juvenil» | media | [ ] |
+| Más vendidos (puesto y categoría) | detalles «Clasificación» | ✅ (75 %) | «n.º 3 en Fantasía juvenil» | media | [ ] |
 | Insignia n.º 1 | `zeitgeistBadge_feature_div` | ❌ | «El n.º 1 más vendido en…» | media | [ ] |
 | Migas (ruta de categorías) | `wayfinding-breadcrumbs_feature_div` | ✅ | sin listados, la ruta entra en `categorias_amazon` (taxonomía y prompt) | alta | [x] |
 | Edad recomendada | detalles | ✅ (si falta) | filtro por edades | — | [ ] |
 | Páginas | detalles | ✅ | rellena `numero_paginas` si falta | media | [x] |
 | Editorial | detalles | 🟡 | contraste con la nuestra | baja | [ ] |
 | Fecha de publicación | detalles | 🟡 | corrige fechas de preventa | media | [ ] |
-| Idioma | detalles | ❌ | descarta ediciones no castellanas | media | [ ] |
-| ISBN-10 / ISBN-13 | detalles | ❌ | verificación cruzada | baja | [ ] |
-| Peso y dimensiones | detalles | ❌ | datos SEO del libro | baja | [ ] |
+| Idioma | detalles | ✅ | descarta ediciones no castellanas | media | [ ] |
+| ISBN-10 / ISBN-13 | detalles | ✅ | verificación cruzada | baja | [ ] |
+| Peso y dimensiones | detalles | ✅ (peso 97 %, medidas 84 %) | datos SEO del libro | baja | [ ] |
 | Edición (número) | detalles | ❌ | distinguir reediciones | baja | [ ] |
 | Biografía del autor (castellano) | `editorialReviews_feature_div` | ❌ | página de autor con texto propio | alta | [ ] |
 | Tarjeta del autor (foto, bio) | `moreAboutTheAuthorCard_feature_div` | ❌ | foto del autor | alta | [ ] |
 | Segunda mano «desde» | `olpLinkWidget_feature_div` | 🟡 (23/12) | `segunda_mano_centimos` en el registro; pintarlo: diseño, con David | baja | [ ] |
-| Comprados juntos habitualmente | carrusel (6 ASIN en el HTML) | ❌ | relacionados reales | media | [ ] |
-| También vieron / compraron | carrusel diferido (`encryptedLazyLoadRenderRequest`) | ❌ | relacionados; pide cargar el bloque | media | [ ] |
+| Comprados juntos habitualmente | carrusel (6 ASIN en el HTML) | ✅ | relacionados reales | media | [ ] |
+| También vieron / compraron | carrusel diferido (`encryptedLazyLoadRenderRequest`) | ✅ (17 % / 7 %) | relacionados; pide cargar el bloque | media | [ ] |
 | Portada grande | `data-old-hires` (SL1500) | ✅ | sustituye la provisional | — | [ ] |
 | Galería (contraportada, interior) | `colorImages` / `hiRes`, `data-a-dynamic-image` | ❌ | carrusel de portadas | alta | [ ] |
 
@@ -202,39 +202,88 @@ página de autor), 6 (serie sin número), 7 y parte del 10 (idioma, peso, dimens
 ## 9. Cobertura medida
 
 <!-- cobertura:inicio -->
-Medido el 2026-12-21 con `python scripts/amazon_campos_cobertura.py --doc` sobre `wt-amazon-edge-lector`.
+Medido el 2027-01-01 con `python scripts/amazon_campos_cobertura.py --doc` sobre `wt-amazon-edge-lector`.
 
-**Fichas /dp/ (auditoría)**: 28 registros.
+**Fichas /dp/ (auditoría)**: 4053 registros.
 
 | campo | registros | % |
 |---|---:|---:|
-| `amazon` | 28 | 100 |
-| `asin` | 28 | 100 |
-| `estado` | 28 | 100 |
-| `fecha` | 28 | 100 |
-| `ficha` | 28 | 100 |
-| `ficha.editorial` | 28 | 100 |
-| `ficha.fecha_publicacion` | 28 | 100 |
-| `ficha.migas` | 28 | 100 |
-| `ficha.paginas` | 28 | 100 |
-| `mostrados` | 28 | 100 |
-| `portada` | 28 | 100 |
-| `sinopsis_amazon` | 28 | 100 |
-| `portada_amazon` | 13 | 46 |
-| `ficha.precios` | 8 | 29 |
-| `ficha.mas_vendidos` | 6 | 21 |
-| `ficha.edad` | 5 | 18 |
-| `faltan` | 4 | 14 |
-| `valoracion` | 4 | 14 |
-| `valoracion.numero_valoraciones` | 4 | 14 |
-| `valoracion.puntuacion` | 4 | 14 |
-| `ficha.saga` | 2 | 7 |
-| `ficha.bolsillo` | 1 | 4 |
+| `estado` | 4053 | 100 |
+| `fecha` | 4053 | 100 |
+| `portada` | 4053 | 100 |
+| `asin` | 4029 | 99 |
+| `amazon` | 4018 | 99 |
+| `precios_v` | 4018 | 99 |
+| `sinopsis_v` | 4018 | 99 |
+| `ficha` | 4015 | 99 |
+| `ficha.editorial` | 4005 | 99 |
+| `ficha.fecha_publicacion` | 4005 | 99 |
+| `mostrados` | 3984 | 98 |
+| `ficha.migas` | 3981 | 98 |
+| `ficha.paginas` | 3963 | 98 |
+| `ficha.precios` | 3875 | 96 |
+| `ficha.idioma` | 3687 | 91 |
+| `ficha.isbn13` | 3684 | 91 |
+| `ficha.autores_amazon` | 3601 | 89 |
+| `ficha.peso_g` | 3574 | 88 |
+| `sinopsis_amazon` | 3414 | 84 |
+| `portada_amazon` | 3405 | 84 |
+| `ficha_v` | 2923 | 72 |
+| `ficha.dimensiones_cm` | 2868 | 71 |
+| `ficha.mas_vendidos` | 2334 | 58 |
+| `ficha.disponibilidad_formatos` | 1636 | 40 |
+| `ficha.pvp_centimos` | 1615 | 40 |
+| `valoracion` | 1600 | 39 |
+| `valoracion.numero_valoraciones` | 1600 | 39 |
+| `valoracion.puntuacion` | 1600 | 39 |
+| `portadas_formato` | 1351 | 33 |
+| `ficha.histograma` | 1302 | 32 |
+| `ficha.en_suscripcion` | 1291 | 32 |
+| `ficha.tambien_vieron` | 1139 | 28 |
+| `ficha.segunda_mano_centimos` | 923 | 23 |
+| `ficha.edad` | 806 | 20 |
+| `ficha.comprados_juntos` | 727 | 18 |
+| `ficha.traductores` | 708 | 17 |
+| `faltan` | 706 | 17 |
+| `ficha.relacionados` | 677 | 17 |
+| `ficha.otros_idiomas` | 667 | 16 |
+| `ficha.duracion_min` | 529 | 13 |
+| `ficha.narradores` | 528 | 13 |
+| `ficha.preventa` | 525 | 13 |
+| `ficha.otros_papeles` | 484 | 12 |
+| `ficha.saga` | 415 | 10 |
+| `sin_confirmar` | 261 | 6 |
+| `ficha.campos_nuevos` | 235 | 6 |
+| `ficha.ilustradores` | 220 | 5 |
+| `ficha.serie` | 200 | 5 |
+| `ficha.del_autor` | 166 | 4 |
+| `ficha.bolsillo` | 153 | 4 |
+| `ficha.tambien_compraron` | 12 | 0 |
+| `titulo_amazon` | 1 | 0 |
 
-Guardado pero roto:
+**Listados /s (barredor)**: 23857 registros.
 
-- sinopsis_amazon: carrusel de detalles en vez de descripción: 15
-- sinopsis_amazon: leída con el extractor v1 (se relee): 28
-
-**Listados /s (barredor)**: sin datos guardados todavía.
+| campo | registros | % |
+|---|---:|---:|
+| `asin` | 23857 | 100 |
+| `imagen` | 23857 | 100 |
+| `titulo` | 23857 | 100 |
+| `visto` | 23857 | 100 |
+| `fecha` | 23755 | 100 |
+| `nodos` | 22926 | 96 |
+| `formato` | 22696 | 95 |
+| `precio_centimos` | 20732 | 87 |
+| `autores` | 19989 | 84 |
+| `formatos` | 10879 | 46 |
+| `pasado` | 9956 | 42 |
+| `opiniones` | 5603 | 23 |
+| `valoracion` | 5603 | 23 |
+| `pvp_centimos` | 5448 | 23 |
+| `edad` | 2913 | 12 |
+| `otras_ediciones` | 1570 | 7 |
+| `segunda_mano_centimos` | 805 | 3 |
+| `edicion` | 191 | 1 |
+| `insignia` | 129 | 1 |
+| `insignia_en` | 78 | 0 |
+| `insignia_tipo` | 78 | 0 |
 <!-- cobertura:fin -->

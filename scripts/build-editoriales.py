@@ -255,13 +255,9 @@ def load_and_validate(path: Path, today: date) -> tuple[dict, list[dict], list[s
 
 
 SHARE_IMAGE = "https://davidportodiaz.com/assets/compartir/editoriales.jpg"
-# Dimensiones reales del fichero, no las recomendadas. check-social-cards.py
-# compara lo declarado con los bytes de la imagen y marca dimension-drift si no
-# coinciden: declarar 1200x630 "porque es lo que pide Open Graph" seria mentir
-# sobre un fichero que mide otra cosa.
 SHARE_IMAGE_WIDTH = 1200
 SHARE_IMAGE_HEIGHT = 630
-SHARE_IMAGE_ALT = "David Porto Díaz, autor de Samuel entre mundos y Las manecillas del recuerdo"
+SHARE_IMAGE_ALT = "Editoriales: qué publican y cómo trabajan | David Porto Díaz"
 
 
 def page_shell(*, title: str, description: str, canonical: str, main_html: str, jsonld: dict, js: bool = False, extra_css: str = "", html_attrs: str = "") -> str:

@@ -23,6 +23,12 @@ class PorDondeEmpezar(unittest.TestCase):
         self.assertEqual(m.start_reason(motivo, rest=True), 'Luego viene todo lo demás.')
         self.assertEqual(m.start_reason('Una sola frase.', rest=True), '')
 
+    def test_sin_mas_motivo_dice_anio_y_saga(self):
+        t = {'obras': [{'titulo': 'Uno', 'anio': 1999, 'saga': 'Mi saga'}, {'titulo': 'Dos', 'anio': -350, 'saga': None}]}
+        self.assertEqual(m.first_work_note('Uno', t), 'Publicado originalmente en 1999, forma parte de «Mi saga».')
+        self.assertEqual(m.first_work_note('Dos', t), 'Publicado originalmente en 350 a. C.')
+        self.assertEqual(m.first_work_note('Tres', t), 'Nuestra primera recomendación.')
+
     def test_la_seccion_no_repite_la_cabecera(self):
         texto = {'por_donde_empezar': [{'titulo': 'Uno', 'motivo': 'Frase de la cabecera. Lo que añade.'},
                                        {'titulo': 'Dos', 'motivo': 'Segundo motivo. Con dos frases.'}],

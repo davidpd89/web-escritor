@@ -6862,7 +6862,7 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
     link = lambda title: author_title_link(title, a, by_key)
     parts = {'empezar': ('empezar', 'Por dónde empezar a leer a ' + name, motivos(
         ((by_key.get(edition_key(x['titulo'])) or sin_ficha(x['titulo'], a['nombre']), '<strong>' + link(x['titulo']) + '</strong>',
-          (start_reason(x['motivo'], rest=True) or 'Nuestra primera recomendación.') if start_shown and not i else x['motivo'])
+          (start_reason(x['motivo'], rest=True) or first_work_note(x['titulo'], t)) if start_shown and not i else x['motivo'])
          for i, x in enumerate(t['por_donde_empezar'])), 'ol')),
              'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
                        + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
@@ -6890,6 +6890,15 @@ def saga_gaps_note(saga):
         return f'<p>Falta en esta lista el libro {faltan[0]}.</p>'
     seguidos = len(faltan) > 2 and faltan[-1] - faltan[0] == len(faltan) - 1
     return '<p>Faltan en esta lista los libros ' + (f'{faltan[0]} a {faltan[-1]}' if seguidos else _spanish_list(faltan)) + '.</p>'
+
+
+def first_work_note(titulo, t):
+    """Lo que se dice del primer libro cuando su único motivo ya está en la cabecera: su año y su saga, no una frase vacía."""
+    obra = next((w for w in t.get('obras') or [] if edition_key(w['titulo']) == edition_key(titulo)), None)
+    if not obra:
+        return 'Nuestra primera recomendación.'
+    frase = 'Publicado originalmente en ' + work_year_label(obra['anio']) + (', forma parte de «' + obra['saga'] + '»' if obra.get('saga') else '')
+    return frase.rstrip('.') + '.'
 
 
 def start_reason(motivo, rest=False):
