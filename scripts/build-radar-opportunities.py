@@ -441,7 +441,7 @@ def render_page_body(items, today, watchlist=None, unconfirmed=None):
   <link rel="stylesheet" href="/assets/v1-tools.css?v=7" />
   <link rel="stylesheet" href="/assets/reading-catalogue.css?v=120">
   <link rel="stylesheet" href="/assets/radar-convocatorias.css?v=8">
-  <script defer src="/assets/reading-catalogue.js?v=119"></script>
+  <script defer src="/assets/reading-catalogue.js?v=120"></script>
   <script type="application/ld+json">{schema}</script>
 </head>
 <body data-back-to-top>

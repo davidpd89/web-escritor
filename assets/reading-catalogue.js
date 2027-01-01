@@ -2078,6 +2078,9 @@ const readingOffers = (() => {
     const asked = askedOf(terms), score = byRelevance ? new Map(hits.map(card => [card, relevance(card, terms, rawWords, fuzzyQuery === v.q, asked)])) : null;
     const grid = gridBox(), found = inOrder(hits, v, (a, b) => compare(a, b) || ((a.dataset.noCover !== undefined) - (b.dataset.noCover !== undefined)) || a.order - b.order), visible = found.length;
     if (score) found.sort((a, b) => score.get(b) - score.get(a));
+    // Y que el desplegable lo diga: al buscar, el orden por defecto no es «Más recientes».
+    const byDefault = sortField?.options[0];
+    if (byDefault) { byDefault.dataset.label ??= byDefault.textContent; byDefault.textContent = score ? 'Más relevantes' : byDefault.dataset.label; }
 
     if (cascade && !restCols && kidsRoute !== shownRoute) renderCascade(false, k => { const t = routeTally(routeState(v)); hits.forEach(t.add); return t.into(new Map(ROUTE_FACETS.map(x => [x, new Map()]))).get(k); });
     const job = ++facetJob;
