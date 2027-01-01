@@ -1285,10 +1285,14 @@ const readingOffers = (() => {
   };
   // Primera pulsación (29/12): lo que sale al pulsar cada botón de arriba viene ya hecho (tarjetas/inicio-<tipo>.json, lo
   // escribe catalogue_first_tap_files) y se pinta sin el índice. Al llegar este, apply() da lo mismo y no repinta nada.
-  const tapSlugs = new Set(root.dataset.catalogueIndex && !formatPage && !HUB && grandRow && location.pathname === BASE ? showOnly.filter(s => s.dataset.facetFor === 'grande').map(s => s.value) : []);
-  const tapFiles = new Map(), tapCards = new Map(), tapKey = v => JSON.stringify({...v, grande: []});
+  // En la vista Kindle, lo mismo con su casilla Kindle+ (inicio-kindle-unlimited.json).
+  const tapFacet = formatPage === 'ebook' ? 'suscripcion' : 'grande';
+  const tapSlugs = new Set(!root.dataset.catalogueIndex || HUB ? [] : formatPage === 'ebook' ? boxesOf(tapFacet).map(b => b.value).filter(x => x === 'kindle-unlimited')
+    : !formatPage && grandRow && location.pathname === BASE ? showOnly.filter(s => s.dataset.facetFor === 'grande').map(s => s.value) : []);
+  const tapFiles = new Map(), tapCards = new Map(), tapKey = v => JSON.stringify({...v, [tapFacet]: []});
   // tapBase: los filtros sin tocar. tapShown: el tipo pintado. tapLive: la lista ya es la de los filtros marcados.
-  let tapBase = '', tapShown = '', tapLive = false, tapPage = 1, tapSaved = null;
+  // startKey: los filtros de la página tal como llega; con ellos la lista ya es la buena y no hay nada que esperar.
+  let tapBase = '', tapShown = '', tapLive = false, tapPage = 1, tapSaved = null, startKey = '', startCount = '', waitTimer = 0;
   const tapFile = (slug, priority = 'low') => {
     if (!tapSlugs.has(slug)) return null;
     let file = tapFiles.get(slug);
@@ -1297,16 +1301,25 @@ const readingOffers = (() => {
       fetch('/recomendaciones/tarjetas/inicio-' + slug + '.json?v=' + encodeURIComponent(root.dataset.catalogueVersion), {priority, signal: AbortSignal.timeout(20000)})
         .then(r => { if (!r.ok) throw new Error('First tap unavailable'); return r.json(); })
         .then(data => {
-          if (data?.version !== root.dataset.catalogueVersion || data.nivel !== (skipTipo(slug) ? 'gen' : 'tipo')) throw new Error('First tap changed');
+          if (data?.version !== root.dataset.catalogueVersion || (tapFacet === 'grande' ? data.nivel !== (skipTipo(slug) ? 'gen' : 'tipo') : !Array.isArray(data.tarjetas))) throw new Error('First tap changed');
           file.data = data;
-          if (tapBase && !hydrated && !staticFallback && checkedIn('grande').some(b => b.value === slug)) previewState();
+          if (tapBase && !hydrated && !staticFallback && boxesOf(tapFacet).some(b => b.checked && b.value === slug)) previewState();
         }).catch(() => tapFiles.delete(slug));
     }
     return file;
   };
   const tapWait = () => {
-    tapLive = false; setBusy('indice', true);
-    return setTimeout(() => { const count = countLine(); if (count && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
+    tapLive = false; setBusy('indice', true); clearTimeout(waitTimer);
+    waitTimer = setTimeout(() => { const count = countLine(); if (count && busy.has('indice') && !tapLive && !hydrated && !staticFallback) count.textContent = 'Buscando…'; }, 400);
+  };
+  // ¿Los filtros piden una lista distinta de la que trae la página? Abrir un grupo o enfocar el buscador no la cambia, y
+  // atenuarla entonces parecía una recarga (David, 01/01).
+  const listPending = v => JSON.stringify(v) !== startKey || new URLSearchParams(location.hash.slice(1)).has('pagina');
+  const waitIfPending = v => {
+    if (hydrated || staticFallback || tapLive) return;
+    if (listPending(v)) { tapWait(); return; }
+    clearTimeout(waitTimer); setBusy('indice', false);
+    const count = countLine(); if (count && startCount) count.textContent = startCount;
   };
   // Primera búsqueda (31/12): los libros con una palabra que empieza por lo escrito vienen en tarjetas/buscar-<tres letras>.json
   // (catalogue_search_files), ya en su orden. Se enseñan los más pertinentes sin esperar a los textos de todo el catálogo;
@@ -1362,7 +1375,7 @@ const readingOffers = (() => {
     const job = ++searchJob, grid = gridBox();
     if (!v.q || !tapBase || !grid || staticFallback || syncing || (hydrated && searchWarmed && !textsMissing)) return;
     const estado = JSON.parse(tapBase).estado;
-    if (tapKey({...v, q: '', estado: v.estado === 'todos' ? estado : v.estado}) !== tapBase || v.grande.length || (!touched && new URLSearchParams(location.hash.slice(1)).has('pagina'))) return;
+    if (tapKey({...v, q: '', estado: v.estado === 'todos' ? estado : v.estado}) !== tapBase || formatPage || v.grande.length || (!touched && new URLSearchParams(location.hash.slice(1)).has('pagina'))) return;
     const terms = queryOf(v), word = terms.map(([term]) => term).filter(searchStart).sort((a, b) => b.length - a.length)[0];
     if (!word || terms.some(([term]) => /^97[89]\d/.test(term))) return;
     try {
@@ -1389,10 +1402,10 @@ const readingOffers = (() => {
   // Verdadero si la lista queda ya como la dejaría apply().
   const previewTap = v => {
     if (!tapBase) return false;
-    const pure = tapKey(v) === tapBase && v.grande.length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
-    const slug = pure ? v.grande[0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = gridBox();
+    const pure = tapKey(v) === tapBase && v[tapFacet].length < 2 && (touched || !new URLSearchParams(location.hash.slice(1)).has('pagina'));
+    const slug = pure ? v[tapFacet][0] || '' : '', file = slug ? tapFile(slug, 'high') : null, grid = gridBox();
     tapPage = 1;
-    if (!grid || !pure || (slug && !file?.data)) { tapWait(); void previewSearch(v); return false; }
+    if (!grid || !pure || (slug && !file?.data)) { tapLive = false; void previewSearch(v); return false; }
     searchJob++; delete root.dataset.cataloguePreview;
     const at = name => root.querySelector('[data-catalogue-' + name + ']'), texts = ['count', 'refine-count', 'apply'];
     if (!tapSaved) { if (!slug) return false; tapSaved = {els: [...grid.children], texts: texts.map(name => at(name)?.textContent)}; }
@@ -1408,11 +1421,12 @@ const readingOffers = (() => {
         });
       }
       const els = slug ? file.els : tapSaved.els;
+      if (formatPage) modeCards(els, formatPage);
       routeTags(els.map(cardFromElement), v);
       grid.replaceChildren(...els);
       tapShown = slug;
     }
-    if (slug) {
+    if (slug && tapFacet === 'grande') {
       mountRoute(file.data.nivel);
       for (const [value, , n] of routeData.names.grande) { const label = routeBoxes('grande').find(b => b.value === value)?.closest('label'); if (label && !label.dataset.count) label.dataset.count = n || 0; }
       shownRoute = JSON.stringify(ROUTE_ORDER.map(k => v[k]));
@@ -1428,7 +1442,7 @@ const readingOffers = (() => {
     return true;
   };
   // Con el índice aún en camino: la categoría elegida, sus casillas y el conmutador se ven ya; la lista llega después.
-  const previewState = () => { const v = values(); syncShowOnly(); if (!previewTap(v)) previewCascade(v); for (const a of root.querySelectorAll('[data-catalogue-view]')) markView(a, effectiveView(v)); };
+  const previewState = () => { const v = values(); syncShowOnly(); if (!previewTap(v)) { waitIfPending(v); previewCascade(v); } for (const a of root.querySelectorAll('[data-catalogue-view]')) markView(a, effectiveView(v)); };
   const chooseRoute = (k, value) => {
     const box = routeBoxes(k).find(b => b.value === value); if (!box) return;
     clearFrom(k); box.checked = true; cascadeOpen = false; cascadeFocus = 'children';
@@ -1991,7 +2005,7 @@ const readingOffers = (() => {
       group.querySelector('[data-facet-selected]').textContent = chosen ? '(' + chosen + (chosen === 1 ? ' elegida)' : ' elegidas)') : barren ? '(sin libros)' : '';
       // Marcar un tipo abre «Género» con solo los suyos
       const parent = pick(v.tipo).length || pick(v.grande).length;
-      const wanted = Boolean(chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent)));
+      const wanted = Boolean(chosen || (k === 'gen' && parent) || (k === 'sub' && (pick(v.gen).length || parent)) || (k === 'suscripcion' && pick(v.formato).includes('ebook')));
       if (wanted && !('wanted' in group.dataset)) {
         group.dataset.wanted = group.open ? '' : 'auto'; group.open = true;
       } else if (!wanted && 'wanted' in group.dataset) {
@@ -2032,7 +2046,7 @@ const readingOffers = (() => {
       // La dirección (y el paso del historial) se guarda ya, como sin esperar: «Atrás» durante la espera vuelve a donde volvía.
       if (save) saveUrl(v, pushNext);
       // Con la lista del primer toque ya puesta no hay nada que esperar: ni «Buscando…» ni atenuarla otra vez.
-      const done = tapLive && tapKey(v) === tapBase && v.grande.join() === tapShown;
+      const done = tapLive ? tapKey(v) === tapBase && v[tapFacet].join() === tapShown : !tapSaved && currentPage === 1 && !listPending(v);
       if (!done) sayWaiting(wait);
       restWait = true; paintJob++; facetJob++; root.dataset.facetsPending = 'true'; setBusy('resto', !done); setBusy('tarjetas', false); syncShowOnly(); previewCascade(v);
       addRest().then(() => warmFilter(v, () => wait !== textWait)).then(() => { if (wait !== textWait) return; restWait = false; apply(save); setBusy('resto', false); markReady(); }, () => {
@@ -2509,14 +2523,19 @@ const readingOffers = (() => {
     if (m0) {
       syncMode(v0); modeCards(cards.map(card => card.el).filter(Boolean), m0);
       for (const box of boxes) if (box.dataset.facet === modeParts(m0)[0] && !isMode(box, m0) && !box.checked) { const label = box.closest('label'); if (label) label.hidden = true; }
+      // Con Kindle elegido, Kindle+ a la vista (David, 01/01); renderFacets hace lo mismo al filtrar.
+      const plus = m0 === 'ebook' ? boxesOf('suscripcion')[0]?.closest('details') : null;
+      if (plus && !('wanted' in plus.dataset)) { plus.dataset.wanted = plus.open ? '' : 'auto'; plus.open = true; }
     }
   }
   if (!hydrated) {
 
     enableControls(true);
     // Solo desde los filtros sin tocar: el navegador puede haber repuesto los de una visita anterior.
-    if (tapSlugs.size && !boxes.some(b => b.checked) && fields.every(f => f.tagName === 'SELECT' ? f.selectedIndex === Math.max(0, [...f.options].findIndex(o => o.defaultSelected)) : f.value === f.defaultValue)) tapBase = tapKey(values());
+    const pristine = boxes.every(b => b.checked === b.defaultChecked) && fields.every(f => f.tagName === 'SELECT' ? f.selectedIndex === Math.max(0, [...f.options].findIndex(o => o.defaultSelected)) : f.value === f.defaultValue);
+    if (pristine) { startKey = JSON.stringify(values()); startCount = countLine()?.textContent || ''; if (tapSlugs.size) tapBase = tapKey(values()); }
     for (const type of ['pointerover', 'pointerdown', 'focusin']) grandRow?.addEventListener(type, event => { const slug = event.target.closest?.('label')?.querySelector('input')?.value; if (tapBase && !hydrated && slug) tapFile(slug, 'high'); }, {passive: true});
+    for (const type of ['pointerover', 'pointerdown', 'focusin']) if (tapFacet === 'suscripcion') boxesOf(tapFacet)[0]?.closest('details')?.addEventListener(type, () => { if (tapBase && !hydrated) for (const slug of tapSlugs) tapFile(slug, 'high'); }, {passive: true});
     // Hasta que llega el índice las pestañas ya reflejan el hash: sin esto «Próximos» seguía marcando «Ya publicados» durante toda la carga y parecía no responder.
     const previewView = () => {
       const p = new URLSearchParams(location.hash.slice(1)), links = [...root.querySelectorAll('[data-catalogue-view]')], asked = p.get('estado') || (p.get('q')?.trim() ? 'todos' : 'publicados');
@@ -2532,12 +2551,15 @@ const readingOffers = (() => {
     form?.addEventListener('submit', event => { event.preventDefault(); touched = true; });
     root.addEventListener('input', () => { touched = true; }, true);
     root.addEventListener('change', () => { touched = true; }, true);
-    root.addEventListener('input', event => { if (event.target.matches?.('[data-filter="q"]') && !hydrated && tapBase) previewState(); });
+    root.addEventListener('input', event => { if (event.target.matches?.('[data-filter="q"]') && !hydrated) previewState(); });
+    // Orden, precio, fechas… y «Restablecer»: la lista se marca ocupada al cambiarlos, no antes.
+    root.addEventListener('change', event => { if (event.target.matches?.('[data-filter]') && !hydrated) previewState(); });
+    form?.addEventListener('reset', () => setTimeout(() => { if (!hydrated) { touched = true; previewState(); } }, 0));
     let resume = false;
     try { resume = sessionStorage.getItem('catalogue-hydrate') === '1'; sessionStorage.removeItem('catalogue-hydrate'); } catch {   }
     // Lo pesado de hidratar (leer el índice) espera a que acabe el toque y se pinte su respuesta: con el índice ya en la
     // caché, leerlo entre el pointerdown y el click retrasaba el click y con él el INP del primer toque (23/12).
-    let released = Promise.resolve(), firstTarget = null;
+    let released = Promise.resolve();
     // Paginador antes de hidratar (QA del catálogo, 24/12)
     const preNav = !location.hash.slice(1) && !resume ? renderPrePager() : null;
     const link = navigator.connection;
@@ -2572,7 +2594,6 @@ const readingOffers = (() => {
           const timer = setTimeout(end, 1000);
           ['pointerup', 'pointercancel'].forEach(type => window.addEventListener(type, end, true));
         });
-        firstTarget = event.target;
         events.forEach(type => root.removeEventListener(type, go, true));
         window.removeEventListener('hashchange', go);
         resolve();
@@ -2580,11 +2601,8 @@ const readingOffers = (() => {
       events.forEach(type => root.addEventListener(type, go, true));
       window.addEventListener('hashchange', go);
     });
-    // Con el resultado del botón ya bajado no se atenúa nada: se pinta en el clic de este mismo toque.
-    const tapped = tapBase && !tapLive ? firstTarget?.closest?.('.catalogue-show-only--grandes label')?.querySelector('input')?.value : '';
-    let saying = 0;
-    if (tapped && tapFiles.get(tapped)?.data) saying = setTimeout(() => { if (!tapLive && !hydrated) tapWait(); }, 400);
-    else if (!tapLive) saying = tapWait();
+    // Solo se atenúa si lo pedido es otra lista (previewState lo hace en cada cambio); el primer toque por sí solo, no.
+    waitIfPending(values());
     // Con red móvil lenta el índice tarda ~10 s: sin aviso la lista vieja seguía y el filtro parecía no funcionar.
     // Se atenúa y se marca ocupada mientras llega (una precarga en reposo empeoraba el 18/12, con 4 MB; con el índice partido, no).
     const afterPaint = () => new Promise(done => { const timer = setTimeout(done, 100); requestAnimationFrame(() => setTimeout(() => { clearTimeout(timer); done(); }, 0)); });
@@ -2592,7 +2610,7 @@ const readingOffers = (() => {
     mounting = matchMedia('(max-width:900px)').matches ? released.then(afterPaint).then(() => mountRoutes()) : mountRoutes(true);
     loadMarket();
     const hydratedOk = await hydrate(() => released.then(afterPaint));
-    clearTimeout(saying);
+    clearTimeout(waitTimer);
     if (!hydratedOk) {
       if (!reloadPending) { setBusy('indice', false); if (chipRow) chipRow.hidden = true; }
       // Sin índice, los enlaces #pagina=N no llevan a nada: vuelve el paginador estático (si lo hay).
