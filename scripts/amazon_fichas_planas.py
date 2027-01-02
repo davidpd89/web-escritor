@@ -15,7 +15,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from queue import Empty, Queue
 
-GUARDAR_CADA = 90      # segundos
+GUARDAR_CADA = 600     # segundos; el fichero entero son decenas de MB y una parada brusca solo obliga a releer 10 min
 ESPERA = (30 * 60, 4 * 3600)  # primera espera tras un freno de Amazon, y la mayor
 # Segundos de más entre fichas al arrancar, y el máximo; cada freno lo dobla y no se vuelve atrás. Antes se arrancaba a 0
 # y se aprendía con el primer freno, pero cada reinicio lo olvidaba: tres arranques el 25/12, tres frenos de 30 min.

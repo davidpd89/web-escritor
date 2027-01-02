@@ -9,7 +9,7 @@ con varias pestañas. Cada pestaña es un trabajador; el coordinador reparte (no
   sigue siendo (nodo, página): la página lleva el orden en las centenas (101 = página 1 por precio ascendente).
 - cada tarjeta no patrocinada de una hoja (también Kindle/audiolibro sin ISBN) va a OUT/tarjetas.jsonl con su nodo.
 
-Continuo: al terminar una vuelta entera (no queda nada por leer) empieza otra con `hechas` vacío y su número y fecha
+Una vuelta por día: al terminar una vuelta entera (no queda nada por leer) y ser ya otro día, empieza otra con `hechas` vacío y su número y fecha
 en `vuelta`. La vuelta nueva empieza por lo nuevo: las páginas 1 van primero y, en cada hoja, mientras una página
 traiga sobre todo ASIN que no estaban en la cabeza de la vuelta anterior (páginas 1..CABEZA), la siguiente pasa
 delante del resto. Sin topes propios: solo frena por captcha o 429 (espera creciente) y una página que falla
@@ -48,6 +48,7 @@ NUEVO = 0.5  # una página con menos de esta parte de ASIN conocidos es «nueva�
 REINTENTOS = 5
 VENCIDA_S = 180  # una tarea sin respuesta en este tiempo (pestaña colgada o trabajador muerto) se reparte otra vez
 GUARDAR_S = 20
+AVISO_ESPERA_S = 3600
 ROTAR_MB = float(os.environ.get('BARRIDO_ROTAR_MB', '1024'))
 ARCHIVOS = int(os.environ.get('BARRIDO_ARCHIVOS', '3'))
 # Las pestañas del barrido no descargan imágenes (la tarjeta trae la URL de la portada en el HTML).
@@ -163,6 +164,11 @@ class Coordinador:
 
     def terminada(self):
         return not self.cola and not self.en_vuelo
+
+    def toca_otra_vuelta(self):
+        """Una vuelta empezada por día (David, 02/01/2027): la siguiente a una de hoy espera a mañana, porque releer lo
+        mismo el mismo día no trae nada y gasta peticiones a Amazon."""
+        return str(self.vuelta.get('inicio') or '')[:10] < self.fecha()[:10]
 
     def nueva_vuelta(self):
         fin = self.fecha()
@@ -429,7 +435,7 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None, perfil=None, cerrar_ed
 
     procs = [arrancar(i) for i in range(pestanas)]
     limite = time.time() + horas * 3600 if horas else None
-    guardado, ultimo_log = time.time(), -1
+    guardado, ultimo_log, aviso_espera = time.time(), -1, 0.0
     log(f'arranque: {pestanas} pestañas, Edge {puerto}, OUT {out}; {coord.resumen()}')
     try:
         while (not limite or time.time() < limite) and not (parar is not None and parar.is_set()):
@@ -452,8 +458,13 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None, perfil=None, cerrar_ed
                 if espera:
                     time.sleep(espera)
             if coord.terminada():
-                log(f'FIN VUELTA {coord.resumen()}')
-                coord.nueva_vuelta()
+                if coord.toca_otra_vuelta():
+                    log(f'FIN VUELTA {coord.resumen()}')
+                    coord.nueva_vuelta()
+                elif time.time() - aviso_espera > AVISO_ESPERA_S:
+                    # Se repite cada hora para que el pulso vea una parada a propósito y no un barrido colgado.
+                    log(f'vuelta de hoy terminada, la siguiente mañana; {coord.resumen()}')
+                    aviso_espera = time.time()
             if time.time() - guardado > GUARDAR_S:
                 f.flush()
                 guardar_estado(est_path, coord.guardable())

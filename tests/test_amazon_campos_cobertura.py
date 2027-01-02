@@ -35,3 +35,19 @@ def _bloque_en(tmp_path):
     cob.escribir_doc('nuevo\n', doc)
     assert doc.read_text(encoding='utf-8') == f'antes\n{cob.INICIO}\nnuevo\n{cob.FIN}\ndespués\n'
     assert 'sin datos' in cob.informe(tmp_path)
+
+
+def test_mide_las_fichas_enteras_y_todo_el_fondo():
+    import gzip
+    import json
+    with tempfile.TemporaryDirectory() as carpeta:
+        raiz = Path(carpeta)
+        completas = raiz / '.local/reading-amazon-audit/completas'
+        completas.mkdir(parents=True)
+        (completas / 'A.json.gz').write_bytes(gzip.compress(json.dumps({'bloque': {'titulo': 'T'}}).encode()))
+        fondo = raiz / '.local/amazon-listados/fondo.jsonl'
+        fondo.parent.mkdir(parents=True)
+        fondo.write_text('["9", {"asin": "A"}]\n["9", {"asin": "A", "titulo": "T"}]\n["8", {"asin": "B"}]\n{roto', encoding='utf-8')
+        total, fichas = cob.muestra_fichas(completas)
+        assert total == 1 and fichas == [{'titulo': 'T'}]
+        assert cob.campos(cob.filas_fondo(fondo))['asin'] == 2

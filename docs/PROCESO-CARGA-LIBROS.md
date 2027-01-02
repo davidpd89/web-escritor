@@ -2,12 +2,12 @@
 
 Documento maestro, acordado con David el 25/12/2026. Si el código y este documento no coinciden, uno de los dos está mal: se corrige en la misma PR.
 
-**Idea:** Amazon se lee una vez y se guarda entero. La carga no busca libros: publica los que ya están leídos.
+**Idea:** cada ficha de Amazon se lee y sus datos se guardan enteros. La carga no busca libros: publica los que ya están leídos.
 
 | Fase | Qué hace | Estado (26/12/2026) |
 |---|---|---|
 | 1. Listado | Recorre Amazon cada día, por categoría y fecha, y apunta todos los libros | Funciona |
-| 2. Ficha | Abre uno a uno los libros que faltan en la web y guarda la página entera | Funciona |
+| 2. Ficha | Abre uno a uno los libros que faltan en la web y guarda todo lo que el extractor saca de la página (no el HTML) | Funciona |
 | 3. Publicar | Sube los libros leídos que cumplen las reglas de entrada | Funciona: 676 de los 895 libros leídos ya están en la web |
 | 4. Actualizar | Cambia en la web solo el dato que ha cambiado | Funciona por lotes; falta que sea dato a dato |
 | 5. Textos | La IA escribe el texto propio con la ficha guardada | Funciona aparte; falta darle la ficha guardada |
@@ -26,17 +26,17 @@ Se decide en el PC, antes de la carga. A Actions solo llegan los libros en estad
 
 | Caso | Estado | Qué se hace |
 |---|---|---|
-| En español, con editorial y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
+| En español, con editorial (también autopublicados, David 02/01/2027) y con portada | `leido` | Se publica, tenga el ISBN del país que tenga |
 | Amazon pone la imagen gris de «no disponible» | `sin_portada` | No se publica. Se vuelve a abrir cuando el listado diario ya traiga portada |
 | La portada de Amazon es una miniatura (menos de 220×320), el desplegado entero de la cubierta o «Imagen no disponible» | publicado sin página | Espera a que Amazon ponga una portada válida |
-| Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `autopublicado` | No se publica |
+| Autopublicado: lo dice su editorial (KDP, Lulu, Círculo Rojo…, o el propio autor) o su ISBN (978-84-09) | `leido` | Se publica, con «Autopublicado» como editorial y sin página de sello |
 | Amazon no dice la editorial | `espera` | No se publica todavía. Se relee cada 7 días y entra si aparece |
 | Sin edición en español | `otro_idioma` | No se publica. Se guarda para un futuro catálogo aparte en ese idioma |
 | No es un libro de lectura (agendas, cuadernos, colorear), o la ficha es de otro ISBN | `descartado` | No se publica |
 | Falta título, autor, fecha o ISBN | `espera` | Se relee al día siguiente |
 | Amazon no mostró la página | `error` | Se reintenta al día siguiente |
 
-De todos los que se abren se conserva la ficha. Los que ya se ven autopublicados o agendas en el listado no se abren.
+De todos los que se abren se conserva la ficha. Los que ya se ven agendas en el listado no se abren.
 
 **Orden (David, 26/12): presente, futuro y después pasado, agrupado por autor.** Es el mismo al leer fichas, al publicar y al escribir los textos:
 
@@ -49,7 +49,7 @@ Del fondo solo se leen libros en español, con portada y precio, de autores que 
 
 ## Fase 1. Listado diario
 
-El lector abre cada categoría de Libros de amazon.es, en español y por fecha.
+El lector abre cada categoría de Libros de amazon.es, en español y por fecha. El barrido de categorías empieza como mucho una vuelta al día: terminada la de hoy, espera a mañana (David, 02/01/2027).
 
 Los libros de editoriales españolas que la carga aparcó porque la API no daba su materia, su autor o su fecha se preguntan una vez al mes, de 16 en 16 (`amazon_lotes.py`). Entran en el listado y siguen el mismo camino que los demás.
 
@@ -136,7 +136,11 @@ Si el PC lleva más de 3 días sin subir fichas, la carga avisa y busca como ant
 
 ## Fase 4. Actualizar
 
-El listado del día se compara con el anterior. Si en un libro publicado cambia el precio, la valoración, la fecha, la portada o un formato, se cambia ese dato. Los libros nuevos pasan a la fase 2.
+Lo que el listado dice de un libro publicado se aplica en la publicación siguiente: precio, valoración, formatos y fecha de publicación (esta, solo si la tarjeta es la de su ISBN); la portada, solo si la nuestra es generada. Los libros nuevos pasan a la fase 2.
+
+La ficha de un libro publicado se relee además cada 7 días (`AUDIT_AFTER`): los puestos de más vendidos caducan a los 9 días y el precio del audiolibro solo está en su ficha.
+
+Hay dos fuentes de precio: la API de Creators (workflow «Precios Amazon», cada día en GitHub) y las búsquedas del lector.
 
 **Precios, formatos y valoración de lo publicado** (`scripts/amazon_lotes.py`): el lector pregunta a Amazon por los libros de la web de 16 en 16, en una sola búsqueda con sus ISBN. Cada libro, cada 2 días, porque la web deja de enseñar un precio a los 3 días de comprobarlo. Medido el 25/12: encuentra 233 de 240, unos 20.000 libros por hora.
 

@@ -15,12 +15,10 @@ from __future__ import annotations
 import hashlib
 import html as _html
 import io
-import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
 
-import entrevistas
 
 VARIANTES = ('a',)
 FONTS = Path(__file__).resolve().parents[1] / 'assets' / 'fonts'
@@ -84,12 +82,6 @@ def con_titulo_provisional(book: dict) -> bool:
     return bool(TITULO_PROVISIONAL.fullmatch((book.get('titulo') or '').strip()))
 
 
-# Autopublicados con página, por ISBN (David, 01/01/2027: los que pueden traer tráfico). Elegidos con Search Console del
-# 1 al 28/12/2026 entre los 3.378 con portada real: al menos 1 clic o 10 impresiones, o puesto de Amazon en Libros por
-# debajo de 150.000; sin los sellos que fabrican en serie (Lucid Page Media, tiptop…). Recuperan todos los clics que
-# tenían. La lee también qa/lib/reading-catalogue.mjs.
-AUTOPUBLICADOS_CON_PAGINA = frozenset(json.loads(
-    Path(__file__).with_name('autopublicados-con-pagina.json').read_text(encoding='utf-8')))
 
 
 def en_la_web(book: dict) -> bool:
@@ -97,15 +89,10 @@ def en_la_web(book: dict) -> bool:
     portada»). Los de portada provisional siguen en el catálogo con sus datos y vuelven solos cuando llega la portada.
     Única regla para todo lo que enlaza a /recomendaciones/libros/<slug>/ (fichas, listados, sitemap, calendario,
     índice del bot, Telegram): así ningún enlace apunta a una ficha que no se generó.
-    Tampoco los autopublicados (David, 23/12), salvo los que traen tráfico: `autopublicado: true` lo
-    deriva cada carga con el detector único (reading_autopublicado); el dato se conserva, solo no se publica.
-    Dos excepciones, por ISBN: el libro de alguien entrevistado en «La voz del libro» (David, 30/12) y los de
-    AUTOPUBLICADOS_CON_PAGINA; la carga puede volver a marcarlos y siguen teniendo página.
+    Los autopublicados tienen página como los demás (David, 02/01/2027); `autopublicado: true` solo cambia el rótulo
+    de su editorial (reading_autopublicado).
     Ni los que aún llevan el título de trabajo de la editorial: entran solos cuando llega el bueno."""
-    return (book.get('estado') == 'publicado' and not es_provisional(book)
-            and (book.get('autopublicado') is not True or book.get('isbn13') in AUTOPUBLICADOS_CON_PAGINA
-                 or book.get('isbn13') in entrevistas.isbn_entrevistados())
-            and not con_titulo_provisional(book))
+    return book.get('estado') == 'publicado' and not es_provisional(book) and not con_titulo_provisional(book)
 
 
 def html(book: dict, alt: str | None = None) -> str:

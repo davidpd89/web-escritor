@@ -146,10 +146,10 @@ por fecha. Para tenerla hay que añadir una pasada por relevancia por departamen
 | Todos sus libros | `/e/ID` | 🟡 en datos | `amazon_libros` (ids del catálogo, máx. 60) y `amazon_total_libros`; los que faltan van a la carga (`semillas_amazon_autores`) | media | [ ] |
 | Más vendidos por categoría | `/gp/bestsellers/books/NODO` | ❌ | insignia y orden por ventas | media | [ ] |
 
-## 6. API de Creators (cuando haya acceso)
+## 6. API de Creators (en marcha)
 
-Precios, formatos, imágenes y clasificación por ASIN en lote. No da sinopsis. Mientras tanto, todo sale del Edge
-lector. Lo que dé la API se cruzará con lo de esta tabla; no sustituye a las fichas.
+Precios, formatos, imágenes y clasificación por ASIN en lote (workflow «Precios Amazon»). No da sinopsis. No
+sustituye a las fichas ni a las búsquedas del lector: de los precios manda el visto más tarde.
 
 ## 7. Lo que estaba mal y se ha arreglado (autocrítica)
 
@@ -202,88 +202,72 @@ página de autor), 6 (serie sin número), 7 y parte del 10 (idioma, peso, dimens
 ## 9. Cobertura medida
 
 <!-- cobertura:inicio -->
-Medido el 2027-01-01 con `python scripts/amazon_campos_cobertura.py --doc` sobre `wt-amazon-edge-lector`.
+Medido el 2027-01-02 con `python scripts/amazon_campos_cobertura.py --doc` sobre `wt-amazon-edge-lector`.
 
-**Fichas /dp/ (auditoría)**: 4053 registros.
-
-| campo | registros | % |
-|---|---:|---:|
-| `estado` | 4053 | 100 |
-| `fecha` | 4053 | 100 |
-| `portada` | 4053 | 100 |
-| `asin` | 4029 | 99 |
-| `amazon` | 4018 | 99 |
-| `precios_v` | 4018 | 99 |
-| `sinopsis_v` | 4018 | 99 |
-| `ficha` | 4015 | 99 |
-| `ficha.editorial` | 4005 | 99 |
-| `ficha.fecha_publicacion` | 4005 | 99 |
-| `mostrados` | 3984 | 98 |
-| `ficha.migas` | 3981 | 98 |
-| `ficha.paginas` | 3963 | 98 |
-| `ficha.precios` | 3875 | 96 |
-| `ficha.idioma` | 3687 | 91 |
-| `ficha.isbn13` | 3684 | 91 |
-| `ficha.autores_amazon` | 3601 | 89 |
-| `ficha.peso_g` | 3574 | 88 |
-| `sinopsis_amazon` | 3414 | 84 |
-| `portada_amazon` | 3405 | 84 |
-| `ficha_v` | 2923 | 72 |
-| `ficha.dimensiones_cm` | 2868 | 71 |
-| `ficha.mas_vendidos` | 2334 | 58 |
-| `ficha.disponibilidad_formatos` | 1636 | 40 |
-| `ficha.pvp_centimos` | 1615 | 40 |
-| `valoracion` | 1600 | 39 |
-| `valoracion.numero_valoraciones` | 1600 | 39 |
-| `valoracion.puntuacion` | 1600 | 39 |
-| `portadas_formato` | 1351 | 33 |
-| `ficha.histograma` | 1302 | 32 |
-| `ficha.en_suscripcion` | 1291 | 32 |
-| `ficha.tambien_vieron` | 1139 | 28 |
-| `ficha.segunda_mano_centimos` | 923 | 23 |
-| `ficha.edad` | 806 | 20 |
-| `ficha.comprados_juntos` | 727 | 18 |
-| `ficha.traductores` | 708 | 17 |
-| `faltan` | 706 | 17 |
-| `ficha.relacionados` | 677 | 17 |
-| `ficha.otros_idiomas` | 667 | 16 |
-| `ficha.duracion_min` | 529 | 13 |
-| `ficha.narradores` | 528 | 13 |
-| `ficha.preventa` | 525 | 13 |
-| `ficha.otros_papeles` | 484 | 12 |
-| `ficha.saga` | 415 | 10 |
-| `sin_confirmar` | 261 | 6 |
-| `ficha.campos_nuevos` | 235 | 6 |
-| `ficha.ilustradores` | 220 | 5 |
-| `ficha.serie` | 200 | 5 |
-| `ficha.del_autor` | 166 | 4 |
-| `ficha.bolsillo` | 153 | 4 |
-| `ficha.tambien_compraron` | 12 | 0 |
-| `titulo_amazon` | 1 | 0 |
-
-**Listados /s (barredor)**: 23857 registros.
+**Fichas /dp/ (muestra de 94158 guardadas)**: 3000 registros.
 
 | campo | registros | % |
 |---|---:|---:|
-| `asin` | 23857 | 100 |
-| `imagen` | 23857 | 100 |
-| `titulo` | 23857 | 100 |
-| `visto` | 23857 | 100 |
-| `fecha` | 23755 | 100 |
-| `nodos` | 22926 | 96 |
-| `formato` | 22696 | 95 |
-| `precio_centimos` | 20732 | 87 |
-| `autores` | 19989 | 84 |
-| `formatos` | 10879 | 46 |
-| `pasado` | 9956 | 42 |
-| `opiniones` | 5603 | 23 |
-| `valoracion` | 5603 | 23 |
-| `pvp_centimos` | 5448 | 23 |
-| `edad` | 2913 | 12 |
-| `otras_ediciones` | 1570 | 7 |
-| `segunda_mano_centimos` | 805 | 3 |
-| `edicion` | 191 | 1 |
-| `insignia` | 129 | 1 |
-| `insignia_en` | 78 | 0 |
-| `insignia_tipo` | 78 | 0 |
+| `aplus` | 3000 | 100 |
+| `captcha` | 3000 | 100 |
+| `detalles` | 3000 | 100 |
+| `muestra` | 3000 | 100 |
+| `no_encontrada` | 3000 | 100 |
+| `portada` | 3000 | 100 |
+| `titulo` | 3000 | 100 |
+| `titulo_pagina` | 3000 | 100 |
+| `url` | 3000 | 100 |
+| `firma` | 2994 | 100 |
+| `migas` | 2956 | 99 |
+| `migas_nodos` | 2956 | 99 |
+| `descripcion` | 2903 | 97 |
+| `sinopsis` | 2899 | 97 |
+| `precio` | 2491 | 83 |
+| `mas_vendidos` | 2340 | 78 |
+| `formatos` | 2245 | 75 |
+| `carruseles` | 2182 | 73 |
+| `autores_tarjeta` | 2127 | 71 |
+| `histograma` | 2101 | 70 |
+| `valoracion` | 2101 | 70 |
+| `valoraciones` | 2101 | 70 |
+| `disponibilidad` | 1918 | 64 |
+| `opiniones` | 1864 | 62 |
+| `editorial` | 1804 | 60 |
+| `bio_editorial` | 1704 | 57 |
+| `segunda_mano` | 1575 | 52 |
+| `descuento` | 1320 | 44 |
+| `pvp` | 1312 | 44 |
+| `idiomas_obra` | 1075 | 36 |
+| `resumen_opiniones` | 857 | 29 |
+| `imagenes` | 768 | 26 |
+| `serie_texto` | 680 | 23 |
+| `comprados_juntos` | 679 | 23 |
+| `precios_audible` | 197 | 7 |
+| `numero_uno` | 27 | 1 |
+| `comprados_mes` | 1 | 0 |
+
+**Listados /s (fondo, un registro por libro)**: 547863 registros.
+
+| campo | registros | % |
+|---|---:|---:|
+| `asin` | 547863 | 100 |
+| `titulo` | 547863 | 100 |
+| `visto` | 547863 | 100 |
+| `imagen` | 547694 | 100 |
+| `fecha` | 537443 | 98 |
+| `nodos` | 528658 | 96 |
+| `formato` | 527603 | 96 |
+| `autores` | 520463 | 95 |
+| `precio_centimos` | 331994 | 61 |
+| `opiniones` | 238134 | 43 |
+| `valoracion` | 238130 | 43 |
+| `formatos` | 196215 | 36 |
+| `pvp_centimos` | 131887 | 24 |
+| `segunda_mano_centimos` | 93091 | 17 |
+| `edad` | 73610 | 13 |
+| `otras_ediciones` | 61877 | 11 |
+| `insignia` | 2020 | 0 |
+| `edicion` | 1446 | 0 |
+| `insignia_en` | 809 | 0 |
+| `insignia_tipo` | 809 | 0 |
 <!-- cobertura:fin -->

@@ -105,7 +105,8 @@ PAUSAS = {
     'run-desactivado': r'^run desactivado:.*',
     # 25/12 (avisos lote 2239): con las altas en pausa, reading-amazon-audit.py apaga a propósito el barrido rápido,
     # los listados y su importación; el pulso avisaba cada hora de «1 h sin progreso» del barrido.
-    'altas-en-pausa': r'^Altas en pausa:.*',
+    # 02/01/2027: el barrido da una vuelta al día y, terminada, espera a mañana: tampoco es una caída.
+    'altas-en-pausa': r'^(?:Altas en pausa:|\d\d:\d\d:\d\d vuelta de hoy terminada).*',
 }
 # Cada vuelta del bucle empieza con «--- <fecha> arranque»: una pausa anunciada antes del último arranque ya no vale
 # (si al levantarla el bucle no vuelve a avanzar, se avisa en vez de quedar callado para siempre).

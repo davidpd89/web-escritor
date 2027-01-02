@@ -33,13 +33,6 @@ export function readCatalogue(root = process.cwd()) {
   return data;
 }
 
-// Autopublicados con página: la misma lista que lee scripts/portada_provisional.py.
-let conPagina;
-function autopublicadosConPagina() {
-  conPagina ||= new Set(JSON.parse(fs.readFileSync(fileURLToPath(new URL('../../scripts/autopublicados-con-pagina.json', import.meta.url)), 'utf8')));
-  return conPagina;
-}
-
 // ¿Tiene el libro página en la web? Misma regla que scripts/portada_provisional.py (en_la_web / es_provisional):
 // publicado y con portada real. Contar «estado === 'publicado'» esperaba las 2.124 fichas de portada provisional
 // que ya no se generan (#2703, 23/12). tests/test_portada_provisional_paridad_js.py vigila que no se separen.
@@ -53,23 +46,9 @@ export function esProvisional(book) {
 }
 // Título de trabajo de la editorial («Untitledja4687»): no sale hasta tener el bueno (portada_provisional.con_titulo_provisional).
 const TITULO_PROVISIONAL = /^untitled ?[a-z]{0,6}\d{3,}$/i;
-// Libros de personas entrevistadas (data/entrevistas, aprobada y sin ser la de ejemplo): los únicos autopublicados con página.
-let entrevistados;
-function isbnEntrevistados() {
-  if (entrevistados) return entrevistados;
-  const dir = fileURLToPath(new URL('../../data/entrevistas', import.meta.url));
-  entrevistados = new Set();
-  for (const name of fs.existsSync(dir) ? fs.readdirSync(dir).filter(n => n.endsWith('.json')) : []) {
-    const item = JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8'));
-    if (item.aprobada === true && !item.ejemplo) for (const isbn of item.isbn || []) entrevistados.add(isbn);
-  }
-  return entrevistados;
-}
 export function enLaWeb(book) {
-  // Ni autopublicados (KDP, Lulu, autor-editor; David, 23/12): `autopublicado: true` lo deriva la carga.
-  // Salvo los de alguien entrevistado (David, 30/12) y los que traen tráfico (01/01), por ISBN.
+  // Los autopublicados tienen página como los demás (David, 02/01/2027).
   return book.estado === 'publicado' && !esProvisional(book)
-    && (book.autopublicado !== true || autopublicadosConPagina().has(book.isbn13) || isbnEntrevistados().has(book.isbn13))
     && !TITULO_PROVISIONAL.test(String(book.titulo || '').trim());
 }
 

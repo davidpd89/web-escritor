@@ -114,8 +114,11 @@ La alternativa 3. Hay tres fuentes con un solo navegador (el Edge lector del pue
   sinopsis o portada en alta.
 - **(c) Página de autor**: biografía y foto, y sus libros con serie y puesto.
 
-La API de Creators sigue siendo la fuente del precio. Lo de Amazon por página completa la ficha y no pisa un dato
+La API de Creators sigue siendo una fuente del precio. Lo de Amazon por página completa la ficha y no pisa un dato
 verificado.
+
+Actualización (25/12/2026): las búsquedas de 16 en 16 del lector (`amazon_lotes.py`) son la segunda fuente de precio;
+manda el visto más tarde. Detalle en [PROCESO-CARGA-LIBROS](../PROCESO-CARGA-LIBROS.md).
 
 ## Motivo
 
