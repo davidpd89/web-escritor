@@ -5534,14 +5534,6 @@ def regalos_de_mundo(autores):
     return ''
 
 
-def guia_de_idiomas(b):
-    # Solo la ruta principal: como ruta secundaria entran novelas y crónicas.
-    rutas = ordered_routes(b)
-    if rutas and 'aprendizaje-y-ensenanza-de-idiomas' in (rutas[0]['gen'] or ()):
-        return '<p class="catalogue-end"><a class="text-action" href="/recursos/aprender-idiomas-leyendo/">Cómo aprender un idioma leyendo</a></p>'
-    return ''
-
-
 @con_dueno(1)
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
@@ -5602,7 +5594,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     main+=ficha_pestanas(tabs)
     main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+places+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
-    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+guia_de_idiomas(b)+'</main>'
+    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
