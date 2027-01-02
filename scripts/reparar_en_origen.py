@@ -22,6 +22,7 @@ la entrada (la borra sola cuando el contrato deja de apartarlo).
 """
 from __future__ import annotations
 
+import copy
 import functools
 import json
 import re
@@ -40,8 +41,10 @@ import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 import reading_titulos_tildes  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, precio_minimo, price_outliers, subir_revision  # noqa: E402
+from reading_formato_idioma import detecta_formato_en_otra_lengua, repara_formato_en_otra_lengua  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
+import reading_sinopsis_indice  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
@@ -682,8 +685,12 @@ REGLAS = {
                              reading_sinopsis_idioma.repara_sinopsis_idioma),
     'sinopsis_de_librero': Regla('sinopsis_de_librero', reading_sinopsis_librero.detecta_sinopsis_de_librero,
                                  reading_sinopsis_librero.repara_sinopsis_de_librero),
+    'sinopsis_indice': Regla('sinopsis_indice', reading_sinopsis_indice.detecta_sinopsis_indice,
+                             reading_sinopsis_indice.repara_sinopsis_indice),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
+    'formato_en_otra_lengua': Regla('formato_en_otra_lengua', detecta_formato_en_otra_lengua,
+                                    lambda b, ctx: repara_formato_en_otra_lengua(b)),
     'paginas_de_estuche': Regla('paginas_de_estuche', _detecta_con(reading_normalizar.normalizar_paginas),
                                 _repara_con(reading_normalizar.normalizar_paginas)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
@@ -708,6 +715,7 @@ REGLAS_DE_LOTE = {
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
                         'test_basura_fuente_smoke': 'basura_fuente',
+                        'test_formato_en_otra_lengua_smoke': 'formato_en_otra_lengua',
                         'test_sinopsis_repetida_smoke': 'sinopsis_repetida'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
@@ -764,6 +772,31 @@ FAMILIAS = {
 }
 
 
+def _sin_tumbar(regla, libro, hacer):
+    """Una ficha con un tipo inesperado (un ASIN que es una lista, un ISBN con letras) no para el lote: esa regla se salta,
+    la ficha se queda como estaba y el contrato de datos la aparta (02/01/2027: dos casos en la misma regla nueva)."""
+    try:
+        return hacer()
+    except (TypeError, ValueError, AttributeError, KeyError, IndexError) as exc:
+        print(f'::warning::La regla {regla.id} no puede leer {libro.get("id", "?")}: {type(exc).__name__}: {exc}', flush=True)
+        return None
+
+
+def motivo_de(regla, libro):
+    return _sin_tumbar(regla, libro, lambda: regla.detecta(libro))
+
+
+def _repara(regla, libro, contexto):
+    if not regla.repara or not motivo_de(regla, libro):
+        return 0
+    antes = copy.deepcopy(libro)
+    hechos = _sin_tumbar(regla, libro, lambda: regla.repara(libro, contexto))
+    if hechos is None and libro != antes:  # a medias: vuelve a como estaba
+        libro.clear()
+        libro.update(antes)
+    return hechos or 0
+
+
 def reparar_uno_a_uno(libros, contexto=None):
     """Las reglas que miran un solo libro, sin las de lote: lo usa quien escribe unas pocas fichas fuera de la
     carga (publicación de Amazon). Devuelve {regla: libros reparados}."""
@@ -771,7 +804,7 @@ def reparar_uno_a_uno(libros, contexto=None):
     cuenta = {}
     for libro in libros:
         for regla in REGLAS.values():
-            if regla.repara and regla.detecta(libro) and regla.repara(libro, contexto):
+            if _repara(regla, libro, contexto):
                 cuenta[regla.id] = cuenta.get(regla.id, 0) + 1
     return cuenta
 
@@ -799,7 +832,7 @@ def reparar(libros, previos=None, recuperadores=()):
 
 def sin_reparar(libro):
     """Reglas que el libro sigue incumpliendo tras reparar: lo que de verdad va a cuarentena."""
-    return [(r.id, r.detecta(libro)) for r in REGLAS.values() if r.detecta(libro)]
+    return [(r.id, motivo) for r in REGLAS.values() if (motivo := motivo_de(r, libro))]
 
 
 # --- aprendizaje ---------------------------------------------------------------------------------------------------

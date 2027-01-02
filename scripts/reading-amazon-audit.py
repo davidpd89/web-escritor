@@ -38,6 +38,7 @@ from reading_titles import tidy_title  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 from reading_amazon_market import FICHA_V, PRECIOS_V, SINOPSIS_V, asin_from_url, audit_book, apply_audit, apply_format_covers, cover_kind, drop_foreign_asins, format_covers_due, fetch_amazon_image, fetch_amazon_page, isbn10, key, replace_cover  # noqa: E402
 from sinopsis_google_books import cercania, sinopsis_de  # noqa: E402
+from reading_formato_idioma import idiomas_creibles, repara_formato_en_otra_lengua  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua, contradice_castellano, idioma_de  # noqa: E402
 from reparar_en_origen import _palabras, fecha_publicacion_imposible  # noqa: E402
 from campos_ficha_amazon import PERSONAS_CON_FUENTE  # noqa: E402
@@ -969,7 +970,7 @@ def apply_ficha_completa(book, record, ficha, asins):
         if not book.get('peso_g') and type(peso) is int and 10 <= peso <= 10000:
             book['peso_g'] = peso
             puestos.append('peso')
-    idiomas = ficha.get('otros_idiomas')
+    idiomas = idiomas_creibles(book, ficha.get('otros_idiomas'))
     if idiomas and idiomas != book.get('otros_idiomas'):  # una lectura sin el selector no borra lo que ya había
         book['otros_idiomas'] = idiomas
         puestos.append('otros_idiomas')
@@ -1171,7 +1172,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
     if filas:
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
-    stats = {'formats_added': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
+    stats = {'formats_added': 0, 'foreign_formats_dropped': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
              'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'retired': {}}
     # Las filas de los listados fechan con hora (para comparar valoraciones); los campos del libro solo guardan el
     # día (check-reading-data: «fecha ISO obligatoria»). Se normaliza aquí, en la única entrada al catálogo (#2651).
@@ -1187,6 +1188,9 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
             stats['synopses_added'] += 1
             con_sinopsis.append(book)
         puestos = apply_ficha(book, record, asins)
+        # Aquí y no con las demás reglas: esas solo pasan por las fichas con sinopsis nueva, y cualquiera puede traer hoy
+        # un formato que Amazon da a la vez como traducción.
+        stats['foreign_formats_dropped'] += repara_formato_en_otra_lengua(book)
         stats['ages_added'] += 'edad' in puestos
         stats['pvps_added'] += 'pvp' in puestos
         stats['pages_added'] += 'paginas' in puestos

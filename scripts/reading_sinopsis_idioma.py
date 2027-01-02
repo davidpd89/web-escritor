@@ -172,6 +172,9 @@ _MARCAS = {'ca': r'catal[aà]n?|catalana', 'gl': r'galego|gallego', 'eu': r'eusk
            'fr': r'franc[eé]s|fran[cç]ais', 'it': r'italiano', 'pt': r'portugu[eé]s', 'de': r'alem[aá]n|deutsch'}
 MARCA_TITULO = re.compile(r'\((?:(?:versi[oó]n|edici[oó]n?|edition) en |)(' + '|'.join(_MARCAS.values()) +
                           r')(?: edition)?\)', re.I)
+# Los mangas de Planeta Cómic en catalán: «Naruto Català n. 50/72», «Bola de Drac Sèrie Vermella n. 274» (en castellano
+# es «Bola de Dragón»). No vale la palabra suelta: «La vida de Neus Català convertida en novela» es castellano.
+CATALAN_SIN_PARENTESIS = re.compile(r'\bbola de drac\b|\bcatal[aà] n(?:\.|º|[uú]m)', re.I)
 
 
 def lengua_del_titulo(titulo, candidata=None):
@@ -183,6 +186,8 @@ def lengua_del_titulo(titulo, candidata=None):
     marca = MARCA_TITULO.search(titulo)
     if marca:
         return next(c for c, patron in _MARCAS.items() if re.fullmatch(patron, marca.group(1), re.I))
+    if CATALAN_SIN_PARENTESIS.search(titulo):
+        return 'ca'
     if candidata not in VACIAS:
         return None
     # «Art for All: Surrealistas»: el nombre de la colección no dice la lengua; manda lo que sigue a los dos puntos.
