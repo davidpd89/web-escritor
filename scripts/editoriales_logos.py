@@ -8,7 +8,10 @@ Dos orígenes, por este orden:
 El logo se pinta (los SVG también, así no se sirve código ajeno), se recorta a su tinta y va al almacén de portadas. Un logo
 blanco, hecho para una cabecera oscura, se guarda con `fondo: oscuro`. Lo que no llega a verse bien no entra.
 
-python scripts/editoriales_logos.py [--maximo N] [--solo slug …]
+Un logo malo que alguien ha visto se apunta en `descartados` ({slug: motivo}) y ese sello no se vuelve a mirar. Un dominio
+caducado que ahora es de otro queda en `webs_ocupadas` y la ficha deja de enlazarlo.
+
+python scripts/editoriales_logos.py [--maximo N] [--solo slug …] [--webs]
 """
 import argparse
 import base64
@@ -18,6 +21,7 @@ import json
 import re
 import sys
 import urllib.parse
+import zlib
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -48,6 +52,10 @@ AJENO = re.compile(r'(?i)facebook|instagram|twitter|youtube|tiktok|whatsapp|link
                    r'cookie|payment|pago|google|app-?store|cart|carrito|search|buscar|menu|loading|spinner|banner|slide|award|premio')
 # El dominio caducado enseña el logo de quien lo vende o lo aloja.
 APARCADO = re.compile(r'(?i)namecheap|godaddy|hostinger|dinahosting|sedoparking|parkingcrew|hostgator|bluehost|ovhcloud|cdmon')
+# Lo que pone quien se queda un dominio caducado: apuestas, venta del dominio o una página en otra escritura.
+OCUPADA = re.compile(r'(?i)\bcasinos?\b|\bslots?\b|\btogel\b|\bjudi\b|\bpoker\b|\bgacor\b|\bbetting\b|'
+                     r'\b(?:domain|dominio)\b.{0,40}(?:for sale|en venta|a la venta|expired|caducado)|buy this domain|'
+                     r'[\u0e00-\u0eff\u3040-\u30ff\u4e00-\u9fff\u0400-\u04ff\u0600-\u06ff\uac00-\ud7af]{3}')
 LOGO = re.compile(r'(?i)logo|brand|marca')
 
 
@@ -101,6 +109,39 @@ def bajar(url):
     if len(r.content) > MAXIMO_BYTES:
         raise ValueError('demasiado grande')
     return r.content, r.url
+
+
+def ocupada(pagina):
+    """¿El título de la página es de quien se ha quedado el dominio?"""
+    from bs4 import BeautifulSoup
+    titulo = BeautifulSoup(pagina, 'lxml').title
+    return bool(titulo and OCUPADA.search(titulo.get_text(' ', strip=True)))
+
+
+def revisar_webs(datos, root=ROOT, *, hoy, todas=False, traer=bajar):
+    """Abre cada mes las webs que enlazan las fichas, repartidas por días. Devuelve las que han cambiado de manos."""
+    ruta = root / 'data/editoriales-wikidata.json'
+    fichas = json.loads(ruta.read_text(encoding='utf-8'))['editoriales'] if ruta.is_file() else {}
+    webs = {editoriales_wikidata.host(e['web']): e['web'] for e in fichas.values() if e.get('web')}
+    ocupadas = datos.setdefault('webs_ocupadas', {})
+
+    def mirar(nombre):
+        try:
+            return ocupada(traer(webs[nombre])[0])
+        except Exception:  # noqa: BLE001 - sin respuesta no se sabe: se queda como estaba
+            return None
+
+    toca, cambian = [h for h in sorted(webs) if todas or zlib.crc32(h.encode()) % 30 == hoy.toordinal() % 30], []
+    with ThreadPoolExecutor(8) as hilos:
+        for nombre, es in zip(toca, hilos.map(mirar, toca)):
+            if es is None or es == (nombre in ocupadas):
+                continue
+            cambian.append(nombre)
+            if es:
+                ocupadas[nombre] = hoy.isoformat()
+            else:
+                del ocupadas[nombre]
+    return cambian
 
 
 def _src(img):
@@ -244,12 +285,16 @@ def de_los_grupos(nombres, log=print, traer=bajar):
     return salida
 
 
-def run(root=ROOT, *, hoy=None, maximo=None, solo=(), log=print, traer=bajar):
+def run(root=ROOT, *, hoy=None, maximo=None, solo=(), webs=False, log=print, traer=bajar):
     hoy, datos, nombres = hoy or dt.date.today(), leer(root), sellos(root)
     limite = (hoy - dt.timedelta(days=REPASO_DIAS)).isoformat()
     for slug in [s for s, x in datos['logos'].items() if not cover_store.exists(x['url'], root)]:
         del datos['logos'][slug]
-    faltan = [s for s in nombres if (not solo or s in solo) and s not in datos['logos'] and (solo or datos['sin_logo'].get(s, '') < limite)]
+    cambian = revisar_webs(datos, root, hoy=hoy, todas=webs, traer=traer)
+    if cambian:
+        log(f'Webs de editorial que han cambiado de manos: {", ".join(cambian)}')
+    faltan = [s for s in nombres if (not solo or s in solo) and s not in datos['logos'] and s not in datos.get('descartados', {})
+              and (solo or datos['sin_logo'].get(s, '') < limite)]
     faltan = sorted(faltan)[:maximo]
     directorio = {p['slug']: p.get('website_url') or '' for p in json.loads((root / 'data/editoriales.json').read_text(encoding='utf-8'))['publishers']}
     cuenta, grupos = Counter(mirados=len(faltan)), de_los_grupos(nombres, log, traer) if faltan else {}
@@ -263,7 +308,7 @@ def run(root=ROOT, *, hoy=None, maximo=None, solo=(), log=print, traer=bajar):
             if not web:
                 return []
             html, base = traer(web)
-            if not se_llama(base, nombres[slug]):  # el dominio lleva ahora a otra web
+            if not se_llama(base, nombres[slug]) or ocupada(html):  # el dominio lleva ahora a otra web
                 return []
             bajadas = []
             for u in candidatos(html, base, nombres[slug]):
@@ -309,6 +354,7 @@ if __name__ == '__main__':
     opciones = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     opciones.add_argument('--maximo', type=int)
     opciones.add_argument('--solo', nargs='*', default=())
+    opciones.add_argument('--webs', action='store_true', help='abre todas las webs enlazadas, no solo las de hoy')
     o = opciones.parse_args()
-    print(json.dumps(run(maximo=o.maximo, solo=o.solo), ensure_ascii=False))
+    print(json.dumps(run(maximo=o.maximo, solo=o.solo, webs=o.webs), ensure_ascii=False))
     print('Subidas al almacén:', cover_store.flush('Logos de editoriales'))

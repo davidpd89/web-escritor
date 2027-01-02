@@ -78,11 +78,17 @@ def wikidata_url(slug, root=ROOT):
     clave = str(path)
     if clave not in _CACHE:
         _CACHE[clave] = json.loads(path.read_text(encoding='utf-8'))['editoriales'] if path.exists() else {}
+        logos = Path(root) / 'data/reading-publisher-logos.json'  # quien abre esas webs anota las que ya son de otro
+        ocupadas = json.loads(logos.read_text(encoding='utf-8')).get('webs_ocupadas', {}) if logos.exists() else {}
+        for e in _CACHE[clave].values():
+            if host(e.get('web')) in ocupadas:
+                del e['web']
     return _CACHE[clave].get(slug, {}).get('url', '')
 
 
 def web_oficial(slug, root=ROOT):
-    """Web oficial (P856) de una editorial emparejada y confirmada, o ''. Se pinta solo si el control la dio por viva."""
+    """Web oficial (P856) de una editorial emparejada y confirmada, o ''. Se pinta solo si el control la dio por viva
+    y no está entre las `webs_ocupadas`: dominios caducados que ahora son de otro (scripts/editoriales_logos.py)."""
     wikidata_url(slug, root)
     return _CACHE[str(Path(root) / 'data/editoriales-wikidata.json')].get(slug, {}).get('web', '')
 

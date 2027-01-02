@@ -742,6 +742,8 @@ class AlientaRealBuilderContractTests(unittest.TestCase):
         builder = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(builder)
 
+        # La fecha de hoy, no una fija: se validan las 150 fichas vivas y la primera revisada después caía por «en el futuro» (02/01).
+        hoy = builder.site_today()
         current = json.loads((root / "data" / "editoriales.json").read_text(encoding="utf-8"))
         candidate_doc = json.loads((root / "docs/research/gpt/editoriales-alienta-candidata-2026-10-22.json").read_text(encoding="utf-8"))
         candidate = copy.deepcopy(candidate_doc["proposed_publisher"])
@@ -758,11 +760,11 @@ class AlientaRealBuilderContractTests(unittest.TestCase):
 
             # The real production validator checks all 150 existing rows plus
             # the candidate; published output remains unchanged.
-            _, public_rows, warnings = builder.load_and_validate(data_file, TODAY)
+            _, public_rows, warnings = builder.load_and_validate(data_file, hoy)
             self.assertEqual(len(public_rows), sum(p.get("publish") is True for p in current["publishers"]))
             self.assertNotIn("alienta-editorial", {p["slug"] for p in public_rows})
             self.assertTrue(any("alienta-editorial" in w and "publish" in w for w in warnings))
-            count, build_warnings = builder.build(data_file, temp_root / "site", TODAY, True)
+            count, build_warnings = builder.build(data_file, temp_root / "site", hoy, True)
             self.assertEqual(count, len(public_rows))
             self.assertFalse((temp_root / "site").exists())
             self.assertEqual(warnings, build_warnings)
@@ -772,7 +774,7 @@ class AlientaRealBuilderContractTests(unittest.TestCase):
             candidate["publish"] = True
             test_data["publishers"][-1] = candidate
             data_file.write_text(json.dumps(test_data, ensure_ascii=False), encoding="utf-8")
-            count_with_alienta, _ = builder.build(data_file, temp_root / "site", TODAY, True)
+            count_with_alienta, _ = builder.build(data_file, temp_root / "site", hoy, True)
             self.assertEqual(count_with_alienta, count + 1)
             self.assertFalse((temp_root / "site").exists())
 

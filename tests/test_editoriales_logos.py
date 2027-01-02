@@ -106,6 +106,33 @@ def test_un_dominio_aparcado_no_presta_su_logo():
     assert logos.candidatos(pagina, 'https://www.sello.com/', 'Sello') == []
 
 
+@pytest.mark.parametrize('titulo,es', [
+    ('ECC99 \u0e40\u0e27\u0e47\u0e1a\u0e2b\u0e27\u0e22', True), ('Situs Judi Slot Gacor', True), ('sello.com domain is for sale', True),
+    ('Editorial Faro | Libros', False), ('Nube · Apuestas literarias de otoño', False), ('El dominio del alma — Faro', False), ('', False),
+])
+def test_un_dominio_que_ahora_es_de_otro_se_reconoce_por_su_titulo(titulo, es):
+    assert logos.ocupada(f'<html><head><title>{titulo}</title></head></html>'.encode()) is es
+
+
+def test_la_ficha_deja_de_enlazar_la_web_que_ahora_es_de_otro_y_la_recupera(raiz, monkeypatch):
+    ruta = raiz / 'data/editoriales-wikidata.json'
+    ruta.write_text(json.dumps({'editoriales': {'faro': {'web': 'https://www.editorialfaro.com/'}, 'nube': {'web': 'https://nube.es/'}}}), encoding='utf-8')
+    ajena = lambda u: ('<title>Casino Faro</title>'.encode(), u) if 'faro' in u else red(u)  # noqa: E731
+    enlace = lambda slug: (monkeypatch.setattr(logos.editoriales_wikidata, '_CACHE', {}), logos.editoriales_wikidata.web_oficial(slug, raiz))[1]  # noqa: E731
+    cuenta = logos.run(raiz, hoy=HOY, webs=True, traer=ajena, log=lambda _: None)
+    assert 'logos' not in cuenta
+    assert logos.leer(raiz)['webs_ocupadas'] == {'editorialfaro.com': '2027-01-01'}
+    assert (enlace('faro'), enlace('nube')) == ('', 'https://nube.es/')
+    logos.run(raiz, hoy=HOY, webs=True, traer=red, log=lambda _: None)
+    assert enlace('faro') == 'https://www.editorialfaro.com/'
+
+
+def test_un_logo_descartado_a_mano_no_vuelve(raiz):
+    logos.guardar({'logos': {}, 'sin_logo': {}, 'descartados': {'faro': 'es una foto'}}, raiz)
+    assert 'logos' not in logos.run(raiz, hoy=HOY, traer=red, log=lambda _: None)
+    assert logos.leer(raiz)['descartados'] == {'faro': 'es una foto'}
+
+
 def test_sin_navegador_el_svg_queda_para_otra_pasada(raiz):
     class Roto(logos.Pintor):
         def __call__(self, svg):

@@ -261,6 +261,12 @@ class CachePorClaveTest(_RepoGit):
         rr.rebasar('main')
         self.assertEqual(json.loads((self.root / self.CACHE).read_text()), self.esperado())
 
+    def test_la_cache_con_varios_mapas_dentro_se_une_en_cada_uno(self):
+        b = self.js({'logos': {'a': 1}, 'sin': {'b': '1'}}); m = self.js({'logos': {'a': 1, 'c': 3}, 'sin': {'b': '1'}})
+        r = self.js({'logos': {'a': 2, 'b': 9}, 'sin': {}, 'nuevo': {'z': 1}})
+        self.assertEqual(json.loads(rr.unir_cache_por_partes(b, m, r)), {'logos': {'a': 2, 'b': 9, 'c': 3}, 'sin': {}, 'nuevo': {'z': 1}})
+        self.assertIsNone(rr.unir_cache_por_partes(b, m, self.js({'logos': [1]})))
+
     def test_borrados_de_un_lado_y_lados_que_no_son_objetos(self):
         b = self.js({'x': 1, 'y': 2}); m = self.js({'x': 1, 'y': 2, 'z': 3}); r = self.js({'y': 2})
         self.assertEqual(json.loads(rr.unir_cache(b, m, r)), {'y': 2, 'z': 3})
