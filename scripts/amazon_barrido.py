@@ -9,7 +9,12 @@ con varias pestañas. Cada pestaña es un trabajador; el coordinador reparte (no
   sigue siendo (nodo, página): la página lleva el orden en las centenas (101 = página 1 por precio ascendente).
 - cada tarjeta no patrocinada de una hoja (también Kindle/audiolibro sin ISBN) va a OUT/tarjetas.jsonl con su nodo.
 
-Una vuelta por día: al terminar una vuelta entera (no queda nada por leer) y ser ya otro día, empieza otra con `hechas` vacío y su número y fecha
+Vueltas cortas y completas (02/01/2027): una completa son 155.000 páginas y más de cuatro días, y la cuarta solo
+traía un 0,5 % de productos sin ver. Cada CADA_COMPLETA_DIAS hay una completa; las demás son cortas: en cada hoja,
+solo el orden por fecha y solo mientras la página traiga algún libro por salir o de los últimos RECIENTE_DIAS (unas
+12.700 páginas).
+
+Una vuelta por día: al terminar una vuelta (no queda nada por leer) y ser ya otro día, empieza otra con `hechas` vacío y su número y fecha
 en `vuelta`. La vuelta nueva empieza por lo nuevo: las páginas 1 van primero y, en cada hoja, mientras una página
 traiga sobre todo ASIN que no estaban en la cabeza de la vuelta anterior (páginas 1..CABEZA), la siguiente pasa
 delante del resto. Sin topes propios: solo frena por captcha o 429 (espera creciente) y una página que falla
@@ -30,7 +35,7 @@ import os
 import random
 import sys
 import time
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote
 
@@ -53,6 +58,8 @@ ROTAR_MB = float(os.environ.get('BARRIDO_ROTAR_MB', '1024'))
 ARCHIVOS = int(os.environ.get('BARRIDO_ARCHIVOS', '3'))
 # Las pestañas del barrido no descargan imágenes (la tarjeta trae la URL de la portada en el HTML).
 IMAGENES = ['*.jpg', '*.jpeg', '*.png', '*.gif', '*.webp', '*.svg', '*.ico', '*.woff', '*.woff2']
+CADA_COMPLETA_DIAS = 30  # una vuelta entera (todas las páginas y órdenes) para el fondo antiguo
+RECIENTE_DIAS = 30       # la vuelta corta avanza por fecha mientras haya libros de estos días o por salir
 # prioridades de la cola
 P1, NOVEDAD, RESTO = 0, 1, 2
 
@@ -130,7 +137,10 @@ class Coordinador:
         for nodo in self.arbol:
             self.meter(nodo, 1)
         for nodo, h in self.hojas.items():
-            if (nodo, 1) in self.hechas:
+            if self.corta():
+                if (nodo, 1) in self.hechas and h.get('sigue'):
+                    self.meter(nodo, h['sigue'])
+            elif (nodo, 1) in self.hechas:
                 for p in range(2, min(int(h.get('ultima') or 1), TOPE) + 1):
                     self.meter(nodo, p)
                 if h.get('tope'):
@@ -170,13 +180,23 @@ class Coordinador:
         mismo el mismo día no trae nada y gasta peticiones a Amazon."""
         return str(self.vuelta.get('inicio') or '')[:10] < self.fecha()[:10]
 
+    def corta(self):
+        return bool(self.vuelta.get('corta'))
+
     def nueva_vuelta(self):
         fin = self.fecha()
         historia = self.est.setdefault('vueltas', [])
         historia.append({'n': self.vuelta['n'], 'inicio': self.vuelta.get('inicio'), 'fin': fin,
-                         'paginas': len(self.hechas)})
+                         'paginas': len(self.hechas), **({'corta': True} if self.corta() else {})})
         del historia[:-30]
+        if not self.corta():
+            self.est['completa_fin'] = fin
         self.vuelta = self.est['vuelta'] = {'n': int(self.vuelta['n']) + 1, 'inicio': fin}
+        hace = (date.fromisoformat(fin[:10]) - timedelta(days=CADA_COMPLETA_DIAS)).isoformat()
+        if str(self.est.get('completa_fin') or '')[:10] > hace:
+            self.vuelta['corta'] = True
+        for h in self.hojas.values():
+            h.pop('sigue', None)
         self.hechas.clear()
         self.reintentos.clear()
         self.sembrar()
@@ -220,6 +240,8 @@ class Coordinador:
         ultima = int(datos.get('ultima_pagina') or 1) if datos.get('siguiente') else 1
         hoja = self.hojas.setdefault(nodo, {})
         hoja.update(ultima=ultima, tope=ultima >= TOPE, resumen=datos.get('resumen'))
+        if self.corta():
+            return  # la siguiente página la pide _hoja si esta aún trae algo reciente
         for p in range(2, min(ultima, TOPE) + 1):
             self.meter(nodo, p)
         if hoja['tope']:
@@ -245,8 +267,24 @@ class Coordinador:
             hoja['cabeza'] = sorted(set(hoja['cabeza']) | {a for a in asins if a})
         previa = set(hoja.get('cabeza_previa') or [])
         ultima = min(int(hoja.get('ultima') or 1), TOPE)
+        if self.corta():
+            if pagina < ultima and self._trae_reciente(datos):
+                hoja['sigue'] = pagina + 1
+                self.meter(nodo, pagina + 1)
+            else:
+                hoja.pop('sigue', None)
+            return
         if previa and asins and pagina < ultima and sum(a in previa for a in asins) < NUEVO * len(asins):
             self.meter(nodo, pagina + 1, NOVEDAD)  # aún sale lo nuevo: la página siguiente pasa delante
+
+    def _trae_reciente(self, datos):
+        """Alguna tarjeta por salir o de los últimos RECIENTE_DIAS. Si ninguna trae fecha, se sigue: no se sabe."""
+        from amazon_listados import fecha_iso
+        fechas = [f for t in datos.get('tarjetas') or [] if not t.get('patrocinado') and (f := fecha_iso(t.get('fecha')))]
+        if not fechas:
+            return bool(datos.get('tarjetas'))
+        desde = date.fromisoformat(str(self.vuelta['inicio'])[:10]) - timedelta(days=RECIENTE_DIAS)
+        return max(fechas) >= desde.isoformat()
 
     def guardable(self):
         self.est['hechas'] = sorted(self.hechas)
@@ -257,7 +295,7 @@ class Coordinador:
         return f'páginas {self.paginas} {self.resumen()}'
 
     def resumen(self):
-        return (f'vuelta {self.vuelta["n"]} páginas {self.paginas} tarjetas {self.tarjetas} nodos {len(self.arbol)} '
+        return (f'vuelta {self.vuelta["n"]}{" corta" if self.corta() else ""} páginas {self.paginas} tarjetas {self.tarjetas} nodos {len(self.arbol)} '
                 f'hojas {len(self.hojas)} cola {len(self.cola)} captchas {self.captchas}')
 
 

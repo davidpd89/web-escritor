@@ -49,7 +49,7 @@ Del fondo solo se leen libros en español, con portada y precio, de autores que 
 
 ## Fase 1. Listado diario
 
-El lector abre cada categoría de Libros de amazon.es, en español y por fecha. El barrido de categorías empieza como mucho una vuelta al día: terminada la de hoy, espera a mañana (David, 02/01/2027).
+El lector abre cada categoría de Libros de amazon.es, en español y por fecha. El barrido de categorías hace a diario una vuelta corta (solo por fecha, mientras haya libros por salir o de los últimos 30 días) y cada 30 días una completa, y no empieza dos el mismo día (02/01/2027: una completa son 155.000 páginas y la cuarta solo traía un 0,5 % de productos sin ver).
 
 Los libros de editoriales españolas que la carga aparcó porque la API no daba su materia, su autor o su fecha se preguntan una vez al mes, de 16 en 16 (`amazon_lotes.py`). Entran en el listado y siguen el mismo camino que los demás.
 

@@ -126,6 +126,7 @@ class VueltaNueva(unittest.TestCase):
         correr(coord, sitio)
         self.assertTrue(coord.terminada())
         coord.nueva_vuelta()
+        self.assertTrue(coord.vuelta.pop('corta'))  # tras una completa toca corta; aquí se mide la completa
         self.assertEqual(coord.vuelta, {'n': 2, 'inicio': '2026-12-23T10:00:00'})
         self.assertEqual(coord.est['vueltas'][0]['paginas'], 3 + 9 + 9)
         self.assertFalse(coord.hechas)
