@@ -8,6 +8,8 @@ La cuarta, vista recorriendo la web ese mismo día: la letra con tilde se perdi�
 Solo se une cuando las dos mitades no son palabras y con una única letra dan una del vocabulario de las sinopsis.
 
 La quinta, del 02/01/2027: la letra llegó convertida en otro signo («pa¡ses», «espa?ol»). Medido: 165 fichas, 34 en el título.
+
+La sexta, del mismo día: letras leídas como japonés, marcas de maquetación y signos invisibles (19 fichas).
 """
 import functools
 import re
@@ -193,7 +195,28 @@ def _palabra_con_signo(m, seguro=False):
     return buena.capitalize() if rota[0].isupper() else buena
 
 
+# La sexta, del mismo día: la «Ñ» y la «ª» leídas como japonés de ancho medio («la UﾑA Rota», «5ｦed»), las marcas de
+# maquetación de la editorial («libro-objeto [CA30.1]en») y los signos que no se ven. El que une dos emojis se queda.
+ENE_JAPONESA = re.compile('[A-Za-zÀ-ÿ]+ﾑ[A-Za-zÀ-ÿ]*')
+ORDINAL_JAPONES = re.compile(r'(?<=\d)ｦ')
+MARCA = re.compile(r'(?: ?\[[A-Z]{1,3}\d+\.\d+\])+(?=([^\s.,;:!?)»”])?)')  # con decimal: «[B2]» y «[PS5]» son texto
+INVISIBLE = re.compile('[\u200b\u200e\u200f\u202a-\u202e\u2060\ufeff]|\u200d(?![\u2600-\u27bf\U0001f000-\U0001faff])')
+
+
+def _con_ene(m):
+    palabra = m[0].replace('ﾑ', 'ñ')
+    if m.string.replace('ﾑ', '').isupper():
+        return palabra.upper()
+    return palabra.capitalize() if palabra[0].isupper() else palabra.lower()
+
+
+def restos_de_maquetacion(texto):
+    texto = ORDINAL_JAPONES.sub('ª', ENE_JAPONESA.sub(_con_ene, INVISIBLE.sub('', texto)))
+    return MARCA.sub(lambda m: ' ' if m[1] else '', texto)
+
+
 def signos_por_letra(texto):
+    texto = restos_de_maquetacion(texto)
     if not SIGNO.search(texto):
         return texto
     seguro = bool(ENTRE_MINUSCULAS.search(texto)) and any(_palabra_con_signo(m) != m[0] for m in CON_SIGNO.finditer(texto))
@@ -202,7 +225,7 @@ def signos_por_letra(texto):
 
 
 def reparar_signos(texto):
-    """El texto con las cinco clases deshechas."""
+    """El texto con las seis clases deshechas."""
     texto = tildes_sueltas(controles_de_windows(texto))  # antes que la «á» de relleno: «pasara´ádesatará»
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:

@@ -20,11 +20,13 @@ CASOS = (  # títulos reales del catálogo publicado el 24/12/2026
     ('Trama humana, la: Una introducción a la sociología', 'La trama humana: Una introducción a la sociología'),
     ('Comeback inesperado, un (Kpop Girls 2)', 'Un comeback inesperado (Kpop Girls 2)'),
     ('Sonido De La Tierra, El (Novela)', 'El Sonido De La Tierra (Novela)'),
+    ('Arte de la guerra,El -Sun Tzu', 'El arte de la guerra -Sun Tzu'),
+    ('Ciencia del Surf,La: olas', 'La Ciencia del Surf: olas'),
     ('FE armada, la: Católicos y violencia política', 'La FE armada: Católicos y violencia política'),
 )
 INTACTOS = (
     'Ranuja, la NO bruja', 'Madrid, la ciudad (Guía)', 'Sol, playa, el (Novela)', 'El hobbit', 'Alicia, un cuento: 3',
-    'Historia de Roma. Augusto, el (Ensayo)',
+    'Historia de Roma. Augusto, el (Ensayo)', 'Rojo,la: notas', 'Dolor, duele,El: 89', 'Lima,Laura',
 )
 
 

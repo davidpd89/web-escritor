@@ -45,6 +45,15 @@ ROTOS = {
     'des\xacgranan identi\xacficar': 'desgranan identificar',
     'los cientí\xaccos': 'los científicos',
     'Spiderman n? 06': 'Spiderman nº 06',
+    # Letras leídas como japonés, marcas de maquetación y signos invisibles (02/01/2027), con textos reales.
+    'Ediciones la UﾑA Rota': 'Ediciones la Uña Rota',
+    'S.coop. Pequeﾑa': 'S.coop. Pequeña',
+    'LA MONTAﾑA': 'LA MONTAÑA',
+    'Maria y Yo 5ｦed': 'Maria y Yo 5ªed',
+    'un libro-objeto [CA30.1]en formato acordeón': 'un libro-objeto en formato acordeón',
+    'los altares: [CA10.1]joven': 'los altares: joven',
+    'a veces[NS1.1], cuando': 'a veces, cuando',
+    'Antoni\u200f Pinent': 'Antoni Pinent',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
          'la Entidad.Exe', 'Wolf.E (Los Soldados)', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
@@ -54,7 +63,8 @@ SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, o
          'el miedo campa a sus anchas', 'animar a tu peque a comer de todo',
          # Aquí el «?» es un guion, una raya, un apóstrofo o el final de una frase: no se adivina.
          'la obra?siendo la primera', 'D?Artagnan', 'Nobody?s', 'AMERICANO¡Un libro', 'del atlante¿y tú', 'Tic?s', 'Konichi¡guau',
-         'O¿neil', 'Autíc?ko', '¿Qué? ¡Nada!', 'D. Miguel (¿1547?)', '10 £ y 5 ¢')
+         'O¿neil', 'Autíc?ko', '¿Qué? ¡Nada!', 'D. Miguel (¿1547?)', '10 £ y 5 ¢',
+         'ﾑｼの本', 'Inglés [B2] para [PS5]', 'una familia \U0001f468\u200d\U0001f469 feliz')
 
 
 class SignosDeFuenteTest(unittest.TestCase):
