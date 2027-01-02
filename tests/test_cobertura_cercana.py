@@ -203,6 +203,27 @@ class Clasificar(unittest.TestCase):
                          ('en_cuarentena', 'sinopsis'))
 
 
+    def test_obras_ediciones_y_disponibilidad_confirmada(self):
+        isbn, otra, dia = '9788400000103', '9788400000202', '2027-01-02'
+        obra = {isbn: {'motivo': 'otra edición de una obra del catálogo', 'obra': otra}}
+        idioma = {isbn: {'motivo': 'idioma: ingles'}}
+        visto = {isbn: {'visto': '2027-01-01', 'otras_ediciones': [otra]}}
+
+        def situacion(publicados=(), cola=None, rechazados=None, listados=None):
+            return cc.clasificar(isbn, set(publicados), cola or {}, {}, {}, dia, None, rechazados, listados)
+        self.assertEqual(situacion([otra], rechazados=obra)[0], 'otra_edicion')
+        self.assertEqual(situacion([otra], listados=visto)[0], 'otra_edicion')
+        self.assertEqual(situacion(rechazados=obra)[0], 'fuera_por_norma')  # la otra edición ya no está en la web
+        self.assertEqual(situacion(rechazados=idioma), ('fuera_por_norma', 'idioma: ingles'))
+        self.assertEqual(situacion(listados=visto)[0], 'ausente_en_amazon')
+        self.assertEqual(situacion()[0], 'sin_explicar')
+        self.assertEqual(situacion([isbn], rechazados=idioma)[0], 'en_la_web')
+        cola = {isbn: {'intentos': 0, 'siguiente': dia}}
+        self.assertEqual(situacion(cola=cola, rechazados=idioma)[0], 'en_cola')  # manda lo activo
+        self.assertTrue(cc.en_amazon(isbn, 'en_cola', visto))
+        self.assertFalse(cc.en_amazon(isbn, 'en_cola', {}))
+
+
 class PublicadosEnLaWeb(unittest.TestCase):
     def test_borrador_no_cuenta_como_en_la_web(self):
         """Codex P2 (#2685): la regla de published_books(): solo estado publicado."""
@@ -215,18 +236,27 @@ class PublicadosEnLaWeb(unittest.TestCase):
 
 class Coberturas(unittest.TestCase):
     def test_editorial_sin_autoediciones_y_979_cuenta_como_editorial(self):
-        detalle = [{'isbn13': '9788409000001', 'situacion': 'en_cola'},
-                   {'isbn13': '9788409000002', 'situacion': 'no_en_amazon_aun'},
-                   {'isbn13': '9791399000001', 'situacion': 'sin_explicar'},
-                   {'isbn13': '9788467000001', 'situacion': 'en_la_web'}]
+        detalle = [{'isbn13': '9788409000001', 'situacion': 'en_cola', 'en_amazon': False},
+                   {'isbn13': '9788409000002', 'situacion': 'no_en_amazon_aun', 'en_amazon': False},
+                   {'isbn13': '9791399000001', 'situacion': 'ausente_en_amazon', 'en_amazon': True},
+                   {'isbn13': '9788467000001', 'situacion': 'en_la_web', 'en_amazon': True}]
         r = cc.coberturas(detalle)
         self.assertEqual(r['autoediciones'], 2)
         self.assertEqual(r['cobertura'], 0.25)
-        self.assertEqual(r['cobertura_amazon'], 0.333)
+        self.assertEqual(r['cobertura_amazon'], 0.5)
+        self.assertEqual(r['sin_confirmar_en_amazon'], 2)
         self.assertEqual(r['cobertura_editorial'], 0.5)
 
+    def test_por_obras_cuenta_la_otra_edicion_y_quita_lo_que_no_cabe_por_norma(self):
+        detalle = [{'isbn13': f'978846700000{n}', 'situacion': s, 'en_amazon': s != 'sin_explicar'} for n, s in enumerate(
+            ('en_la_web', 'otra_edicion', 'fuera_por_norma', 'ausente_en_amazon', 'sin_explicar'))]
+        r = cc.coberturas(detalle)
+        self.assertEqual(r['cobertura_amazon'], 0.25)
+        self.assertEqual(r['cobertura_obras'], 0.667)
+
     def test_vacio(self):
-        self.assertEqual(cc.coberturas([]), {'cobertura': None, 'cobertura_amazon': None,
+        self.assertEqual(cc.coberturas([]), {'cobertura': None, 'cobertura_amazon': None, 'cobertura_obras': None,
+                                              'sin_confirmar_en_amazon': 0,
                                               'cobertura_editorial': None, 'autoediciones': 0})
 
 

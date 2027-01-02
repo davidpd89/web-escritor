@@ -62,18 +62,22 @@ jobs:
           import json
           r = json.load(open('.ci/reading-intake/cobertura-cercana.json', encoding='utf-8'))
           # Las autoediciones 978-84-09 que faltan suelen no estar en Amazon: se cuentan, no abren aviso.
-          sin = [d for d in r['fuera'] if d['situacion'] == 'sin_explicar' and not d.get('autoedicion')]
+          faltan = [d for d in r['fuera'] if d['situacion'] == 'ausente_en_amazon']
+          sin = faltan + [d for d in r['fuera'] if d['situacion'] == 'sin_explicar' and not d.get('autoedicion')]
           if sin:
               print(f"Día {r['dia']}, ventana {r['ventana'][0]} a {r['ventana'][1]}: {r['libros']} libros, cobertura {r['cobertura']} "
-                    f"(de editorial: {r.get('cobertura_editorial')}; de lo que Amazon ya tiene: {r.get('cobertura_amazon')}; "
+                    f"(de editorial: {r.get('cobertura_editorial')}; de lo que consta en Amazon: {r.get('cobertura_amazon')}; "
+                    f"por obras: {r.get('cobertura_obras')}; "
                     f"autoediciones 978-84-09: {r.get('autoediciones')}).\n")
               print(f"Situación: {r['situacion']}\n")
               if not r.get('completo', True):
                   print(f"Informe parcial: parado por {r['parado_por']} tras {r['rondas']} rondas; "
                         f"{len(r['listados_a_medias'])} listados a medias.\n")
-              print('Sin explicar (ni en la web, ni en la cola, ni pendientes, ni descartados):\n')
+              print('Ni en la web, ni en la cola, ni pendientes, ni descartados, ni rechazados. Si la carga está activa, '
+                    'los recoge sola en uno o dos días de estos mismos listados:\n')
               for d in sin[:50]:
-                  print(f"- {d['isbn13']} ({d['fecha'] or 'sin fecha'}, {d['categoria']})")
+                  nota = 'Amazon lo tiene' if d in faltan else 'sin confirmar en Amazon'
+                  print(f"- {d['isbn13']} ({d['fecha'] or 'sin fecha'}, {d['categoria']}): {nota}")
           EOF
           if [ ! -s /tmp/cuerpo.md ]; then echo "Nada sin explicar."; exit 0; fi
           titulo='Cobertura: libros de hoy, mañana y pasado sin explicar'
