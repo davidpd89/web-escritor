@@ -4389,6 +4389,33 @@ def route_chips(counts, categories=()):
     return f'<div class="quick-genres quick-genres--rutas">{row}{sheet}</div>' if sheet else row
 
 
+ELEGIR_JS = '/assets/catalogue-elegir.mjs?v=1'
+# Los grupos que se pueden quitar a la vista (David, 02/01); el resto, en «Ver más».
+HIDE_ROW = (('Novela', 'novela'), ('Cómic y manga', 'comic'), ('Infantil y juvenil', 'infantil juvenil'), ('Manuales', 'manuales'))
+
+
+def catalogue_picker(chips):
+    """Encima de la lista (David, 02/01): el test, la fila «Ver solo» y «Quita lo que NO quieras ver»."""
+    if not chips:
+        return chips
+    label = '<p class="catalogue-row-label" aria-hidden="true">Ver solo</p>'
+    return f'<div class="catalogue-picker">{quiz_button()}{label}{chips}{hide_row()}</div>'
+
+
+def quiz_button():
+    return (f'<button type="button" class="catalogue-elegir-test" data-elegir="test" data-src="{ELEGIR_JS}" aria-haspopup="dialog" disabled>'
+            'Haz el test y descubre tu próxima lectura</button>')
+
+
+def hide_row():
+    """«Quita lo que NO quieras ver»: todo marcado; lo desmarcado queda en gris y sale de la lista. Los dos campos
+    ocultos llevan lo quitado (sin) y el género elegido en el test (solo) a la dirección, como cualquier filtro."""
+    boxes = ''.join(f'<label class="catalogue-hide__item"><input type="checkbox" value="{esc(v)}" data-ocultar checked disabled><span>{esc(t)}</span></label>' for t, v in HIDE_ROW)
+    more = f'<button type="button" class="catalogue-hide__more" data-elegir="ocultar" data-src="{ELEGIR_JS}" aria-haspopup="dialog" disabled>Ver más</button>'
+    hidden = ''.join(f'<input type="text" hidden data-filter="{k}" form="catalogue-search-form">' for k in ('sin', 'solo'))
+    return f'<fieldset class="catalogue-hide"><legend>Quita lo que <b>NO</b> quieras ver</legend>{boxes}{more}</fieldset>{hidden}'
+
+
 def facet_counts(data, books, anchor):
     """Recuentos de la vista por defecto (sin filtros) para cada casilla, con la misma lógica que las fichas (grupo,
     categorías públicas y formatos). El catálogo completo solo se descarga al primer toque (rendimiento), y hasta
@@ -4529,6 +4556,8 @@ def render_filters(data, type_options, counts=None, show_only=(), categories=())
     # Con las rutas de Amazon el género se elige en el panel (tipo → género → subgénero): el botón «Filtrar por
     # género» sobraba entre el buscador y la fila de grupos (David, 22/12).
     quick_links = route_chips(counts, categories) if routes_on else show_only_bar(type_options, show_only)
+    if routes_on:
+        quick_links = catalogue_picker(quick_links)
     return filter_panel(search, facets, controls, quick_links)
 
 

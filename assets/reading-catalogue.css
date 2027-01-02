@@ -879,3 +879,21 @@ html.v1 .catalogue-translations a{display:inline-flex;align-items:center;gap:.4r
 html.v1 .reading-catalogue .catalogue-heading>.oficios-nav{flex-basis:100%;grid-column:1/-1;margin:.25rem 0 0;}
 html.v1 .oficios-nav a{min-height:36px;padding:.25rem .75rem;font-size:.8125rem;}
 html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--color-accent);border-color:transparent;color:#fff;}
+/* Test, «Ver solo» y «Quita lo que NO quieras ver» (David, 02/01). */
+html.v1 .reading-catalogue .catalogue-show-only--grandes .catalogue-show-only__item{border-radius:8px;}
+html.v1 .reading-catalogue .catalogue-picker{grid-column:1/-1;display:flex;flex-direction:column;width:100%;min-width:0;margin:.75rem 0 0;}
+html.v1 .reading-catalogue .catalogue-picker .quick-genres{margin:0;}
+html.v1 .reading-catalogue .catalogue-row-label{margin:.8rem 0 0;font:700 .9rem/1.4 var(--font-ui);color:var(--catalogue-deep);}
+html.v1 .reading-catalogue button.catalogue-elegir-test{display:block;width:100%;min-height:44px;margin:0;padding:.55rem .8rem;border:1px solid var(--catalogue-blue);border-radius:8px;background:#fff;color:var(--catalogue-blue);font:600 .9rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;box-shadow:none;cursor:pointer;}
+html.v1 .reading-catalogue .catalogue-hide{display:flex;flex-wrap:wrap;gap:.5rem;margin:.7rem 0 0;padding:0;border:0;min-width:0;}
+html.v1 .reading-catalogue .catalogue-hide legend{padding:0;margin:0 0 .45rem;font:700 .9rem/1.4 var(--font-ui);color:var(--catalogue-deep);}
+html.v1 .reading-catalogue .catalogue-hide legend b{color:#b3261e;}
+html.v1 .reading-catalogue .catalogue-hide__item{display:inline-flex;align-items:center;gap:.4rem;width:auto;min-height:40px;margin:0;padding:.35rem .65rem;border:1px solid var(--catalogue-rule);border-radius:8px;background:#fff;color:var(--catalogue-deep);font:500 .85rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;cursor:pointer;}
+html.v1 .reading-catalogue .catalogue-hide__item input{flex:0 0 18px;width:18px;height:18px;min-height:0;margin:0;accent-color:var(--catalogue-blue);}
+html.v1 .reading-catalogue .catalogue-hide__item:has(input:not(:checked)){background:#eeeff1;color:#5f646d;}
+html.v1 .reading-catalogue button.catalogue-hide__more{min-height:40px;margin:0;padding:.35rem .8rem;border:1px dashed var(--catalogue-blue);border-radius:8px;background:#fff;color:var(--catalogue-blue);font:700 .85rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;box-shadow:none;cursor:pointer;}
+@media (max-width:720px){html.v1 .reading-catalogue .catalogue-heading .catalogue-views__week{display:none;}}
+
+@media print{html.v1 .catalogue-elegir-test,html.v1 .catalogue-hide{display:none!important;}}
+@media (min-width:901px){html.v1 button.catalogue-elegir-test{max-width:40rem;}}
+html.v1 button.catalogue-elegir-test[aria-busy]{opacity:.55;cursor:progress;}
