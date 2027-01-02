@@ -39,7 +39,7 @@ import mojibake  # noqa: E402
 import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 import reading_titulos_tildes  # noqa: E402
-from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, price_outliers, subir_revision  # noqa: E402
+from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, precio_minimo, price_outliers, subir_revision  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
@@ -314,7 +314,6 @@ def repara_dos_puntos(book, ctx):
 
 
 # --- precios y fechas de oferta (test_market_published_offer_chronology.test_price_dates) ---------------------------
-PRECIO_MINIMO_CENTIMOS = 100  # por debajo es un precio mal leído (99 de un ebook: 10 de las últimas 14 cargas)
 # Por encima es una oferta de un vendedor externo, no el precio del libro (15/12/2026, lector real: «Culpa la tienes tú»
 # de Quico Espino a 531,00 € y «Magritte» en tapa blanda a 1000,00 €). Medido en los 32.190 precios del catálogo: la
 # tapa blanda, el ebook y el audiolibro reales llegan a 495 € (diccionario jurídico) y la tapa dura a 700 € (fotolibro).
@@ -322,7 +321,7 @@ PRECIO_MAXIMO_CENTIMOS = {'tapa-blanda': 50000, 'bolsillo': 50000, 'ebook': 5000
 
 
 def precio_fuera_de_rango(precio, formato):
-    return precio < PRECIO_MINIMO_CENTIMOS or precio > PRECIO_MAXIMO_CENTIMOS.get(formato, 100000)
+    return precio < precio_minimo(formato) or precio > PRECIO_MAXIMO_CENTIMOS.get(formato, 100000)
 
 
 def _fecha(texto):
