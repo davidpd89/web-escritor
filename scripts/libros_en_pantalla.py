@@ -194,7 +194,7 @@ def _entidades_guardadas(ruta, props, dias):
     return salida
 
 
-def entidades(ids, props, ruta=None, dias=WIKIDATA_DIAS):
+def entidades(ids, props, ruta=None, dias=WIKIDATA_DIAS, idiomas='es|mul|en'):
     """{id: entidad} de la API de Wikidata, de 50 en 50 y sin prisa; si pide esperar, se espera lo que diga. Cada tanda queda
     en disco: si se corta, la siguiente vez sigue donde iba."""
     ruta = ruta or LOCAL / 'pantalla-entidades.jsonl'
@@ -203,7 +203,7 @@ def entidades(ids, props, ruta=None, dias=WIKIDATA_DIAS):
     ids = sorted(set(ids) - set(salida))
     print(f'Wikidata: {len(salida)} entidades en disco, {len(ids)} por traer', flush=True)
     for n in range(0, len(ids), 50):
-        pide = {'action': 'wbgetentities', 'ids': '|'.join(ids[n:n + 50]), 'props': props, 'languages': 'es|mul|en', 'format': 'json', 'maxlag': '5'}
+        pide = {'action': 'wbgetentities', 'ids': '|'.join(ids[n:n + 50]), 'props': props, 'languages': idiomas, 'format': 'json', 'maxlag': '5'}
         peticion = urllib.request.Request(API + '?' + urllib.parse.urlencode(pide), headers={'User-Agent': 'catalogo-libros/1.0'})
         for intento in range(1, 9):
             espera = ''

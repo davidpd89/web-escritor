@@ -1,5 +1,5 @@
 {
-  "_nota": "Premios literarios con página en /recomendaciones/premios/ (scripts/premios_libros.py). Cada QID se comprobó en Wikidata el 29/12/2026. «unico»: una sola persona lo gana cada año; si Wikidata da dos, sobra la que no lleva referencia o ninguna de las dos se publica. «excluidos»: finalistas, premios honoríficos de otra categoría o rechazados que Wikidata anota como ganados (premio, autor, año).",
+  "_nota": "Premios literarios con página en /recomendaciones/premios/ (scripts/premios_libros.py). Cada QID se comprobó en Wikidata el 29/12/2026. «unico»: una sola persona lo gana cada año; si Wikidata da dos, sobra la que no lleva referencia o ninguna de las dos se publica. «excluidos»: finalistas, premios honoríficos de otra categoría o rechazados que Wikidata anota como ganados (premio, autor, año). «palmares»: premios cuya lista entera de ganadores se publica; qué significa cada regla está en scripts/palmares_premios.py. Repasados uno a uno el 02/01/2027.",
   "grupos": [
     {
       "id": "trayectoria",
@@ -42,7 +42,10 @@
       "qids": [
         "Q37922"
       ],
-      "que": "Lo concede la Academia Sueca desde 1901 al conjunto de una obra, no a un libro."
+      "que": "Lo concede la Academia Sueca desde 1901 al conjunto de una obra, no a un libro.",
+      "palmares": {
+        "compartidos": ["1904", "1917", "1966", "1974"]
+      }
     },
     {
       "slug": "cervantes",
@@ -51,7 +54,16 @@
       "qids": [
         "Q81466"
       ],
-      "que": "Lo concede el Ministerio de Cultura de España desde 1976 a quien ha escrito su obra en español."
+      "que": "Lo concede el Ministerio de Cultura de España desde 1976 a quien ha escrito su obra en español.",
+      "palmares": {
+        "compartidos": [
+          "1979"
+        ],
+        "poner": [
+          ["1978", null, "Dámaso Alonso", null],
+          ["1982", null, "Luis Rosales", null]
+        ]
+      }
     },
     {
       "slug": "princesa-de-asturias-de-las-letras",
@@ -60,7 +72,10 @@
       "qids": [
         "Q3332454"
       ],
-      "que": "Se entrega en Oviedo desde 1981; hasta 2014 se llamó Príncipe de Asturias."
+      "que": "Se entrega en Oviedo desde 1981; hasta 2014 se llamó Príncipe de Asturias.",
+      "palmares": {
+        "compartidos": ["1982", "1986", "1988", "2003"]
+      }
     },
     {
       "slug": "nacional-de-las-letras-espanolas",
@@ -69,7 +84,18 @@
       "qids": [
         "Q2248929"
       ],
-      "que": "Lo concede el Ministerio de Cultura de España desde 1984 a toda una trayectoria."
+      "que": "Lo concede el Ministerio de Cultura de España desde 1984 a toda una trayectoria.",
+      "palmares": {
+        "poner": [
+          ["1985", null, "Julio Caro Baroja", null],
+          ["1990", "Q770123", "José Hierro", null],
+          ["2000", null, "Martín de Riquer", null],
+          ["2011", "Q1393782", "José Luis Sampedro", null],
+          ["2012", null, "Francisco Rodríguez Adrados", null],
+          ["2013", null, "Luis Goytisolo", null],
+          ["2025", "Q6004752", "María Victoria Atencia", null]
+        ]
+      }
     },
     {
       "slug": "fil-de-literatura-en-lenguas-romances",
@@ -79,7 +105,12 @@
         "Q1347261"
       ],
       "que": "Lo entrega la Feria Internacional del Libro de Guadalajara (México) desde 1991.",
-      "unico": true
+      "unico": true,
+      "palmares": {
+        "poner": [
+          ["2026", "Q290491", "Gioconda Belli", null]
+        ]
+      }
     },
     {
       "slug": "jerusalen",
@@ -116,7 +147,82 @@
         "Q1630979"
       ],
       "que": "Lo convoca la editorial Planeta desde 1952 para una novela inédita y se falla cada octubre en Barcelona.",
-      "unico": true
+      "unico": true,
+      "palmares": {
+        "quitar": [
+          ["1962", "Q5780957"],
+          ["1972", "Q55942094"],
+          ["1973", "Q93495810"],
+          ["1975", "Q1109994"],
+          ["2005", "Q2050283"],
+          ["2013", "Q3943044"],
+          ["2017", "Q19267524"],
+          ["2021", "Q5699835"],
+          ["2021", "Q5934901"],
+          ["2021", "Q61455823"],
+          ["2021", "Q99653031"]
+        ],
+        "poner": [
+          ["2021", "Q99653031", "Carmen Mola", "La Bestia"],
+          ["2026", "Q83566", "Isabel Allende", "La hora antes del alba"]
+        ],
+        "obras": {
+          "2025": "Vera, una historia de amor",
+          "2024": "Victoria",
+          "2022": "Lejos de Luisiana",
+          "2015": "Hombres desnudos",
+          "2014": "Milena o el fémur más bello del mundo",
+          "2013": "El cielo ha vuelto",
+          "2009": "Contra el viento",
+          "2008": "La Hermandad de la Buena Suerte",
+          "2007": "El mundo",
+          "2005": "Pasiones romanas",
+          "2004": "Un milagro en equilibrio",
+          "2003": "El baile de la Victoria",
+          "2002": "El huerto de mi amada",
+          "2001": "La canción de Dorotea",
+          "2000": "Mientras vivimos",
+          "1998": "Pequeñas infamias",
+          "1997": "La tempestad",
+          "1996": "El desencuentro",
+          "1995": "La mirada del otro",
+          "1992": "La prueba del laberinto",
+          "1987": "En busca del unicornio",
+          "1985": "Yo, el rey",
+          "1984": "Crónica sentimental en rojo",
+          "1983": "La guerra del general Escobar",
+          "1982": "Jaque a la dama",
+          "1981": "Y Dios en la última playa",
+          "1980": "Volavérunt",
+          "1979": "Los mares del Sur",
+          "1978": "La muchacha de las bragas de oro",
+          "1976": "En el día de hoy",
+          "1975": "La gangrena",
+          "1974": "Icaria, Icaria...",
+          "1973": "Azaña",
+          "1972": "La cárcel",
+          "1971": "Condenados a vivir",
+          "1970": "La cruz invertida",
+          "1969": "En la vida de Ignacio Morel",
+          "1968": "Con la noche a cuestas",
+          "1967": "Las últimas banderas",
+          "1966": "A tientas y a ciegas",
+          "1965": "Equipaje de amor para la tierra",
+          "1964": "Las hogueras",
+          "1963": "El cacique",
+          "1962": "Se enciende y se apaga una luz",
+          "1961": "La mujer de otro",
+          "1960": "El atentado",
+          "1959": "La noche",
+          "1958": "Pasos sin huellas",
+          "1957": "La paz empieza nunca",
+          "1956": "El desconocido",
+          "1955": "Tres pisadas de hombre",
+          "1954": "Pequeño teatro",
+          "1953": "Una casa con goteras",
+          "1952": "En la noche no hay caminos"
+        }
+      }
     },
     {
       "slug": "nadal",
@@ -126,7 +232,78 @@
         "Q926015"
       ],
       "que": "Lo convoca Ediciones Destino desde 1944 y se falla la noche de Reyes en Barcelona.",
-      "unico": true
+      "unico": true,
+      "palmares": {
+        "obras": {
+          "2025": "El secreto de Marcial",
+          "2024": "Bajo tierra seca",
+          "2023": "Nosotros",
+          "2022": "Las formas del querer",
+          "2021": "El lunes nos querrán",
+          "2020": "El mapa de los afectos",
+          "2019": "Los crímenes de Alicia",
+          "2018": "Un amor",
+          "2017": "Media vida",
+          "2016": "La víspera de casi todo",
+          "2015": "Cabaret Biarritz",
+          "2014": "La vida era eso",
+          "2013": "Estaba en el aire",
+          "2012": "El temblor del héroe",
+          "2011": "Donde nadie te encuentre",
+          "2010": "Lo que esconde tu nombre",
+          "2009": "Esperadme en el cielo",
+          "2008": "Lo que sé de los vampiros",
+          "2007": "Mercado de espejismos",
+          "2006": "Llámame Brooklyn",
+          "2001": "El niño de los coroneles",
+          "1997": "Quién",
+          "1996": "Matando dinosaurios con tirachinas",
+          "1995": "Cruzar el Danubio",
+          "1993": "La razón del mal",
+          "1992": "Ciegas esperanzas",
+          "1991": "Los otros días",
+          "1990": "La soledad era esto",
+          "1988": "Retratos de ambigú",
+          "1987": "La ocasión",
+          "1986": "Balada de Caín",
+          "1985": "Flor de sal",
+          "1984": "La otra orilla de la droga",
+          "1983": "Regocijo en el hombre",
+          "1982": "La torre herida por el rayo",
+          "1981": "Cantiga de agüero",
+          "1980": "Concerto grosso",
+          "1979": "El ingenioso hidalgo y poeta Federico García Lorca asciende a los infiernos",
+          "1978": "Narciso",
+          "1977": "Conversación sobre la guerra",
+          "1976": "Lectura insólita de «El Capital»",
+          "1975": "Las ninfas",
+          "1974": "Culminación de Montoya",
+          "1972": "Groovy",
+          "1971": "El cuajarón",
+          "1970": "Libro de las memorias de las cosas",
+          "1969": "Las hermanas coloradas",
+          "1968": "Un hombre que se parecía a Orestes",
+          "1967": "Réquiem por todos nosotros",
+          "1966": "La zancada",
+          "1965": "El buen salvaje",
+          "1964": "El miedo y la esperanza",
+          "1963": "El día señalado",
+          "1962": "Muerte por fusilamiento",
+          "1961": "El curso",
+          "1960": "Las ciegas hormigas",
+          "1959": "Primera memoria",
+          "1958": "No era de los nuestros",
+          "1956": "La frontera de Dios",
+          "1954": "La muerte le sienta bien a Villalobos",
+          "1953": "Siempre en capilla",
+          "1952": "Nosotros, los Rivero",
+          "1951": "La noria",
+          "1949": "Las últimas horas",
+          "1948": "Sobre las piedras grises",
+          "1946": "Un hombre",
+          "1945": "La luna ha entrado en casa"
+        }
+      }
     },
     {
       "slug": "alfaguara",
@@ -324,7 +501,13 @@
       "qids": [
         "Q4377193"
       ],
-      "que": "Lo convocan Patrimonio Nacional y la Universidad de Salamanca para el conjunto de una obra poética."
+      "que": "Lo convocan Patrimonio Nacional y la Universidad de Salamanca para el conjunto de una obra poética.",
+      "palmares": {
+        "poner": [
+          ["2025", "Q4250379", "Luis Alberto de Cuenca", null],
+          ["2026", "Q4419165", "Jaime Siles", null]
+        ]
+      }
     },
     {
       "slug": "nacional-de-poesia",
@@ -360,7 +543,10 @@
       "qids": [
         "Q160082"
       ],
-      "que": "Se entrega en el Reino Unido desde 1969 a una novela escrita en inglés."
+      "que": "Se entrega en el Reino Unido desde 1969 a una novela escrita en inglés.",
+      "palmares": {
+        "compartidos": ["1974", "1992", "2019"]
+      }
     },
     {
       "slug": "booker-internacional",
@@ -369,7 +555,12 @@
       "qids": [
         "Q2052291"
       ],
-      "que": "Se entrega en el Reino Unido desde 2005; hoy distingue un libro traducido al inglés y reparte la dotación con quien lo tradujo."
+      "que": "Se entrega en el Reino Unido desde 2005; hoy distingue un libro traducido al inglés y reparte la dotación con quien lo tradujo.",
+      "palmares": {
+        "quitar": [
+          ["2005", "Q537725"]
+        ]
+      }
     },
     {
       "slug": "pulitzer-de-ficcion",
@@ -379,7 +570,13 @@
         "Q833633",
         "Q1155483"
       ],
-      "que": "Se entrega en Estados Unidos desde 1918; hasta 1947 fue el Pulitzer de Novela."
+      "que": "Se entrega en Estados Unidos desde 1918; hasta 1947 fue el Pulitzer de Novela.",
+      "palmares": {
+        "compartidos": ["2023"],
+        "obras": {
+          "2024": "Night Watch"
+        }
+      }
     },
     {
       "slug": "pulitzer-de-no-ficcion",
@@ -406,7 +603,13 @@
       "qids": [
         "Q187300"
       ],
-      "que": "Lo concede la Academia Goncourt desde 1903 a una obra en prosa en francés."
+      "que": "Lo concede la Academia Goncourt desde 1903 a una obra en prosa en francés.",
+      "palmares": {
+        "idioma": "fr",
+        "compartidos": [
+          "1906"
+        ]
+      }
     },
     {
       "slug": "renaudot",
@@ -415,7 +618,16 @@
       "qids": [
         "Q755723"
       ],
-      "que": "Se entrega en Francia desde 1926, el mismo día que el Goncourt."
+      "que": "Se entrega en Francia desde 1926, el mismo día que el Goncourt.",
+      "palmares": {
+        "idioma": "fr",
+        "quitar": [
+          ["2008", "Q3047384"]
+        ],
+        "poner": [
+          ["2026", "Q5493097", "François-Henri Désérable", "Le Palais"]
+        ]
+      }
     },
     {
       "slug": "medicis-extranjero",
@@ -433,7 +645,22 @@
       "qids": [
         "Q731542"
       ],
-      "que": "Se entrega en Italia desde 1947 a un libro de narrativa en italiano."
+      "que": "Se entrega en Italia desde 1947 a un libro de narrativa en italiano.",
+      "palmares": {
+        "idioma": "it",
+        "quitar": [
+          ["2023", "Q141284508"],
+          ["1974", "Q20898843"],
+          ["2016", "Q1153825"]
+        ],
+        "poner": [
+          ["2026", null, "Michele Mari", "I convitati di pietra"]
+        ],
+        "obras": {
+          "2025": "L'anniversario",
+          "2023": "Come d'aria"
+        }
+      }
     },
     {
       "slug": "campiello",
@@ -442,7 +669,75 @@
       "qids": [
         "Q2108706"
       ],
-      "que": "Se entrega en Venecia desde los años sesenta a un libro de narrativa italiana, con un jurado de lectores."
+      "que": "Se entrega en Venecia desde los años sesenta a un libro de narrativa italiana, con un jurado de lectores.",
+      "palmares": {
+        "idioma": "it",
+        "obras": {
+          "2025": "Di spalle a questo mondo",
+          "2024": "Alma",
+          "2023": "La Resistenza delle donne",
+          "2022": "I miei stupidi intenti",
+          "2021": "L'acqua del lago non è mai dolce",
+          "2020": "Vita, morte e miracoli di Bonfiglio Liborio",
+          "2014": "Morte di un uomo felice",
+          "2013": "L'amore graffia il mondo",
+          "2012": "La collina del vento",
+          "2011": "Non tutti i bastardi sono di Vienna",
+          "2009": "Venuto al mondo",
+          "2008": "Rossovermiglio",
+          "2007": "Mille anni che sto qui",
+          "2006": "La vedova scalza",
+          "2004": "Una barca nel bosco",
+          "2003": "Il maestro dei santi pallidi",
+          "2002": "Il custode dell'acqua",
+          "2001": "Nati due volte",
+          "1999": "Fuochi fiammanti a un'hora di notte",
+          "1998": "Il talento",
+          "1997": "Il caso Courrier",
+          "1996": "Esilio",
+          "1995": "Il coraggio del pettirosso",
+          "1994": "Sostiene Pereira",
+          "1993": "La valle dei cavalieri",
+          "1992": "La casa a Nord-Est",
+          "1991": "Di buona famiglia",
+          "1990": "La lunga vita di Marianna Ucrìa",
+          "1989": "Effetti personali",
+          "1988": "Le strade di polvere",
+          "1987": "I fuochi del Basento",
+          "1986": "La partita",
+          "1985": "Gli occhi di una donna",
+          "1984": "Per amore, solo per amore",
+          "1983": "La conchiglia di Anataj",
+          "1982": "Se non ora, quando?",
+          "1981": "Diceria dell'untore",
+          "1980": "Il fratello italiano",
+          "1979": "Storia di Tönle",
+          "1978": "Carlo Magno",
+          "1977": "Il selvaggio di Santa Venere",
+          "1976": "Il busto di gesso",
+          "1975": "Il prato in fondo al mare",
+          "1974": "Alessandra",
+          "1973": "Il trono di legno",
+          "1972": "Per le antiche scale",
+          "1971": "Ritratto in piedi",
+          "1970": "L'attore",
+          "1969": "L'airone",
+          "1968": "L'avventura d'un povero cristiano",
+          "1967": "Orfeo in paradiso",
+          "1966": "Questa specie d'amore",
+          "1965": "La compromissione",
+          "1964": "Il male oscuro"
+        },
+        "quitar": [
+          ["2005", "Q3905289"],
+          ["2005", "Q3620203"]
+        ],
+        "poner": [
+          ["2026", null, "Marcello Fois", "L'immensa distrazione"],
+          ["2005", "Q3905289", "Pino Roveredo", "Mandami a dire"],
+          ["2005", "Q3620203", "Antonio Scurati", "Il sopravvissuto"]
+        ]
+      }
     },
     {
       "slug": "lambda",
@@ -460,7 +755,10 @@
       "qids": [
         "Q255032"
       ],
-      "que": "Lo votan desde 1953 los miembros de la Convención Mundial de Ciencia Ficción."
+      "que": "Lo votan desde 1953 los miembros de la Convención Mundial de Ciencia Ficción.",
+      "palmares": {
+        "compartidos": ["1966", "1993", "2010"]
+      }
     },
     {
       "slug": "hugo-a-la-mejor-novela-corta",
@@ -469,7 +767,10 @@
       "qids": [
         "Q549884"
       ],
-      "que": "Lo votan desde 1968 los miembros de la Convención Mundial de Ciencia Ficción."
+      "que": "Lo votan desde 1968 los miembros de la Convención Mundial de Ciencia Ficción.",
+      "palmares": {
+        "compartidos": ["1968", "1977"]
+      }
     },
     {
       "slug": "nebula-a-la-mejor-novela",
@@ -478,7 +779,13 @@
       "qids": [
         "Q266012"
       ],
-      "que": "Lo votan desde 1966 los escritores de la asociación estadounidense de ciencia ficción y fantasía."
+      "que": "Lo votan desde 1966 los escritores de la asociación estadounidense de ciencia ficción y fantasía.",
+      "palmares": {
+        "compartidos": ["1967"],
+        "poner": [
+          ["2026", "Q7609341", "Stephen Graham Jones", "The Buffalo Hunter Hunter"]
+        ]
+      }
     },
     {
       "slug": "locus-a-la-mejor-novela-de-fantasia",
@@ -487,7 +794,8 @@
       "qids": [
         "Q607354"
       ],
-      "que": "Lo votan desde 1978 los lectores de la revista «Locus»."
+      "que": "Lo votan desde 1978 los lectores de la revista «Locus».",
+      "palmares": {}
     },
     {
       "slug": "locus-a-la-mejor-novela-de-ciencia-ficcion",
@@ -496,7 +804,12 @@
       "qids": [
         "Q2576795"
       ],
-      "que": "Lo votan los lectores de la revista «Locus»."
+      "que": "Lo votan los lectores de la revista «Locus».",
+      "palmares": {
+        "poner": [
+          ["2014", null, "James S. A. Corey", "Abaddon's Gate"]
+        ]
+      }
     },
     {
       "slug": "mundial-de-fantasia",
@@ -505,7 +818,14 @@
       "qids": [
         "Q898527"
       ],
-      "que": "Se entrega desde 1975 en la Convención Mundial de Fantasía."
+      "que": "Se entrega desde 1975 en la Convención Mundial de Fantasía.",
+      "palmares": {
+        "compartidos": ["1985", "1991", "2001", "2003", "2009", "2018"],
+        "poner": [
+          ["2025", "Q16198845", "Robert Jackson Bennett", "The Tainted Cup"],
+          ["2026", "Q610567", "M. R. Carey", "Once Was Willem"]
+        ]
+      }
     },
     {
       "slug": "bram-stoker",
@@ -514,7 +834,13 @@
       "qids": [
         "Q221178"
       ],
-      "que": "Lo concede la asociación estadounidense de escritores de terror."
+      "que": "Lo concede la asociación estadounidense de escritores de terror.",
+      "palmares": {
+        "compartidos": ["1987", "2005"],
+        "obras": {
+          "2025": "The Buffalo Hunter Hunter"
+        }
+      }
     },
     {
       "slug": "bsfa",
@@ -523,7 +849,18 @@
       "qids": [
         "Q4836602"
       ],
-      "que": "Lo votan los miembros de la Asociación Británica de Ciencia Ficción."
+      "que": "Lo votan los miembros de la Asociación Británica de Ciencia Ficción.",
+      "palmares": {
+        "compartidos": [
+          "2013"
+        ],
+        "quitar": [
+          ["2023", "Q1712282"]
+        ],
+        "poner": [
+          ["2023", null, "Juliet E. McKenna", "The Green Man's Quarry"]
+        ]
+      }
     },
     {
       "slug": "ignotus",
@@ -677,7 +1014,16 @@
       "qids": [
         "Q622813"
       ],
-      "que": "La conceden los bibliotecarios de Estados Unidos desde 1922 a un libro infantil."
+      "que": "La conceden los bibliotecarios de Estados Unidos desde 1922 a un libro infantil.",
+      "palmares": {
+        "quitar": [
+          ["1987", "Q5200153"],
+          ["1971", "Q114509"]
+        ],
+        "poner": [
+          ["2026", null, "Renée Watson", "All the Blues in the Sky"]
+        ]
+      }
     },
     {
       "slug": "nacional-del-comic",
@@ -704,7 +1050,20 @@
       "qids": [
         "Q1542772"
       ],
-      "que": "Lo entrega el festival de cómic de Angulema (Francia) a toda una carrera."
+      "que": "Lo entrega el festival de cómic de Angulema (Francia) a toda una carrera.",
+      "palmares": {
+        "compartidos": ["2008"],
+        "quitar": [
+          ["1982", "Q440139"],
+          ["1989", "Q12113"],
+          ["1992", "Q312835"],
+          ["1999", "Q206685"]
+        ],
+        "poner": [
+          ["1982", null, "Paul Gillon", null],
+          ["2019", "Q219948", "Rumiko Takahashi", null]
+        ]
+      }
     },
     {
       "slug": "gran-premio-del-comic-de-barcelona",

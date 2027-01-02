@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
+import palmares_premios as pp  # noqa: E402
 import premios_libros as pl  # noqa: E402
 
 
@@ -154,6 +155,106 @@ class ObraPremiada(unittest.TestCase):
         self.assertIsNone(obra('nobel', ['La vegetariana: Premio Nobel de Literatura 2024']), 'el Nobel no es por un libro')
 
 
+class PalmaresEntero(unittest.TestCase):
+    """scripts/palmares_premios.py: de las filas de Wikidata y las reglas de config/ a la lista año a año."""
+    NOMBRES = {'Q101': 'Ana', 'Q102': 'Blas', 'Q103': 'Coro', 'Q201': 'Uno (novela)', 'Q202': 'Dos'}
+
+    def lista(self, *filas, **regla):
+        """Cada fila: (quién o qué, año, clave=valor)."""
+        filas = [{'w': w, 'a': 'Q1', 'y': f'{a}-01-01', **({} if 'au' in x else {'hum': '1'}), **x} for w, a, x in filas]
+        conf = {'premios': [{'slug': 'planeta', 'qids': ['Q1'], 'palmares': regla}, {'slug': 'nobel', 'qids': ['Q2']}]}
+        salida = pp.construir(filas, conf, lambda q, idioma: self.NOMBRES.get(q), HOY)
+        self.assertEqual(list(salida), ['planeta'])  # sin regla no hay palmarés
+        return [(f['anio'], f['nombre'], f['obra']) for f in salida['planeta']]
+
+    def test_del_mas_reciente_al_mas_antiguo_sin_futuro_ni_sin_fecha_ni_retirados(self):
+        self.assertEqual(self.lista(('Q101', 2001, {'o': 'Q201'}), ('Q102', 2003, {}), ('Q103', 2030, {}), ('Q103', '', {}),
+                                    ('Q103', 2002, {'rank': 'http://wikiba.se/ontology#DeprecatedRank'})),
+                         [('2003', 'Blas', None), ('2001', 'Ana', 'Uno')])
+
+    def test_el_premio_anotado_en_el_libro_vale_para_su_autor_y_no_se_repite_con_la_fecha_de_la_gala(self):
+        self.assertEqual(self.lista(('Q201', 2001, {'au': 'Q101'})), [('2001', 'Ana', 'Uno')])
+        self.assertEqual(self.lista(('Q101', 2002, {}), ('Q201', 2001, {'au': 'Q101'})), [('2002', 'Ana', None)])
+        self.assertEqual(self.lista(('Q101', 2002, {'o': 'Q201'}), ('Q101', 2001, {'o': 'Q201'})), [('2001', 'Ana', 'Uno')])
+
+    def test_dos_en_un_anio(self):
+        dos = [('Q101', 2001, {}), ('Q102', 2001, {})]
+        self.assertEqual(self.lista(*dos), [])  # no se sabe cuál
+        self.assertEqual(len(self.lista(*dos, compartidos=['2001'])), 2)
+        self.assertEqual(self.lista(*dos, quitar=[['2001', 'Q102']]), [('2001', 'Ana', None)])
+        self.assertEqual(self.lista(('Q101', 2001, {'r': 'x'}), ('Q102', 2001, {})), [('2001', 'Ana', None)])
+        self.assertEqual(self.lista(*dos, ('Q202', 2001, {'au': 'Q102'})), [('2001', 'Blas', 'Dos')])
+        self.assertEqual(len(self.lista(*dos, ('Q202', 2001, {'au': 'Q101'}), ('Q202', 2001, {'au': 'Q102'}))), 2)  # a cuatro manos
+
+    def test_lo_puesto_a_mano_solo_cubre_un_anio_vacio_y_la_obra_que_falta(self):
+        self.assertEqual(self.lista(('Q101', 2001, {}), poner=[['2001', None, 'Otro', 'X'], ['2002', None, 'Nuevo', 'Y']], obras={'2001': 'Z'}),
+                         [('2002', 'Nuevo', 'Y'), ('2001', 'Ana', 'Z')])
+
+    def test_una_primera_fila_muy_suelta_es_una_fecha_mala(self):
+        self.assertEqual([a for a, _, _ in self.lista(('Q101', 1900, {}), ('Q102', 1950, {}), ('Q103', 1951, {}))], ['1951', '1950'])
+
+    def test_un_premio_que_pierde_filas_conserva_las_que_tenia(self):
+        import libros_en_pantalla as wikidata
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'data').mkdir()
+            conf = {'premios': [{'slug': 'planeta', 'qids': ['Q1'], 'palmares': {}}]}
+            viejo = [{'anio': a, 'qid': None, 'nombre': 'N', 'obra': None} for a in ('2002', '2001')]
+            ruta = Path(tmp) / pl.PALMARES
+            ruta.write_text(json.dumps({'fecha': '2000-01-01', 'premios': {'planeta': viejo}}), encoding='utf-8')
+            avisos = []
+            with patch.object(pl, 'lista', return_value=conf), patch.object(wikidata, 'consulta', return_value=[]), \
+                    patch.object(wikidata, 'entidades', return_value={}):
+                pp.refrescar(tmp, log=avisos.append)
+            self.assertEqual(pl.leer_palmares(tmp)['premios']['planeta'], viejo)
+            self.assertTrue(avisos[0].startswith('::warning::'))
+            with patch.object(pl, 'lista', return_value=conf), patch.object(wikidata, 'consulta', side_effect=AssertionError):
+                self.assertEqual(pp.refrescar(tmp), 0)  # recién hecho: no se vuelve a preguntar
+
+    def test_un_fichero_roto_no_tumba_la_web(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(pl.leer_palmares(tmp)['premios'], {})
+            (Path(tmp) / 'data').mkdir()
+            buena = {'anio': '2001', 'nombre': 'Ana'}
+            for texto, sale in (('[]', {}), ('{"fecha": 1}', {}), ('{', {}),
+                                (json.dumps({'fecha': '', 'premios': {'x': [buena, None, {'anio': 'ayer', 'nombre': 'B'}], 'y': 3}}), {'x': [buena]})):
+                (Path(tmp) / pl.PALMARES).write_text(texto, encoding='utf-8')
+                self.assertEqual(pl.leer_palmares(tmp)['premios'], sale)
+
+
+class MandaElPalmares(unittest.TestCase):
+    CONF = {**CONF, 'premios': [{**CONF['premios'][0], 'palmares': {}}, CONF['premios'][1]]}
+
+    def cruza(self, datos, gente, *entero, libros_de=None):
+        entero = [dict(zip(('anio', 'qid', 'nombre', 'obra'), f)) for f in entero]
+        filas = pl.manda_el_palmares(self.CONF, pl.palmares(self.CONF, datos, gente), {'planeta': entero, 'nobel': []}, gente, libros_de)
+        return filas, entero
+
+    def test_quita_al_que_no_gano_y_completa_al_que_le_faltaba(self):
+        datos = {**gana(1, ('Q1', '2001', 'A', 0), ('Q2', '1990', None, 0)), **gana(2, ('Q1', '2002', 'B', 0))}
+        filas, entero = self.cruza(datos, [autor(1), autor(2), autor(3)],
+                                   ('2003', 'Q103', 'Autor 3', 'C'), ('2002', 'Q999', 'De fuera', 'D'), ('2001', 'Q101', 'Autor 1', 'A'))
+        self.assertEqual([(f['anio'], f['autor']['slug'], f['obra']) for f in filas['planeta']], [('2003', 'autor-3', 'C'), ('2001', 'autor-1', 'A')])
+        self.assertEqual(['aqui' in x for x in entero], [True, False, True])
+        self.assertEqual(len(filas['nobel']), 1)  # sin regla `palmares` no se toca
+
+    def test_por_nombre_solo_cuando_no_hay_duda(self):
+        sin_qid = autor(1, wikidata=None)
+        casos = [([autor(1)], None, None, True),  # la fila no tiene identidad y hay un solo autor así llamado
+                 ([autor(1), {**autor(2), 'nombre': 'Autor 1'}], None, None, False),
+                 ([autor(1)], 'Q999', None, False),  # un homónimo con otra identidad
+                 ([sin_qid], 'Q999', None, False),
+                 ([sin_qid], 'Q999', {'Autor 1': [libro('Otra cosa')]}, False),
+                 ([sin_qid], 'Q999', {'Autor 1': [libro('La obra')]}, True)]
+        for gente, qid, libros_de, sale in casos:
+            with self.subTest(gente=gente, qid=qid, libros_de=libros_de):
+                filas, _ = self.cruza({}, gente, ('2001', qid, 'Autor 1', 'La obra'), libros_de=libros_de)
+                self.assertEqual(len(filas['planeta']), int(sale))
+
+    def test_los_anios_que_faltan(self):
+        self.assertEqual(pl.sin_ganador([{'anio': '2004'}, {'anio': '2001'}, {'anio': '2002'}]), ['2003'])
+        self.assertEqual(pl.sin_ganador([]), [])
+
+
 def premio_wd(qid, anio=None, obra=None, refs=0, rango='normal'):
     detalle = {}
     if anio:
@@ -261,6 +362,21 @@ class ListaPublicada(unittest.TestCase):
                 self.assertTrue(all(re.fullmatch(r'Q\d+', q) for q in premio['qids']))
 
 
+    def test_los_palmares_publicados_cumplen_sus_reglas(self):
+        datos = pl.leer_palmares(ROOT)
+        reglas = {p['slug']: p['palmares'] for p in self.conf['premios'] if p.get('palmares') is not None}
+        self.assertEqual(set(datos['premios']), set(reglas))
+        self.assertRegex(datos['fecha'], r'^\d{4}-\d\d-\d\d$')
+        for slug, regla in reglas.items():
+            filas = datos['premios'][slug]
+            with self.subTest(slug):
+                self.assertLessEqual(set(regla), {'idioma', 'compartidos', 'quitar', 'poner', 'obras'})
+                self.assertGreater(len(filas), 9)
+                self.assertEqual([f['anio'] for f in filas], sorted((f['anio'] for f in filas), reverse=True))
+                self.assertEqual(len(filas), len({(f['anio'], f['nombre']) for f in filas}))
+                self.assertFalse({(f['anio'], f['qid']) for f in filas} & ({tuple(x) for x in regla.get('quitar', ())} - {tuple(x[:2]) for x in regla.get('poner', ())}))
+
+
 class Paginas(unittest.TestCase):
     def setUp(self):
         self.gente = [autor(n) for n in (1, 2, 3)]
@@ -291,6 +407,23 @@ class Paginas(unittest.TestCase):
         self.assertEqual(html.count('<h1'), 1)
         for bloque in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
             json.loads(bloque)
+
+    def test_la_pagina_con_palmares_da_todos_los_ganadores_los_tenga_o_no_el_catalogo(self):
+        ajenos = [{'anio': str(a), 'qid': None, 'nombre': f'De <fuera> {a}', 'obra': None} for a in range(1980, 1999)]
+        entero = [{'anio': '2004', 'qid': None, 'nombre': 'La última', 'obra': 'Reciente'},
+                  *({'anio': f['anio'], 'qid': f['autor']['wikidata'], 'nombre': f['autor']['nombre'], 'obra': f['obra'], 'aqui': f} for f in self.paginas[0]['filas']),
+                  *reversed(ajenos)]
+        html = build.render_premio({**self.paginas[0], 'entero': entero, 'fecha': '2027-01-02'}, self.data, self.plantilla)
+        seccion = re.search(r'id="premio-palmares".*?</section>', html, re.S).group(0)
+        self.assertEqual(re.findall(r'<b>(\d{4})</b>', seccion), [f['anio'] for f in entero])
+        self.assertEqual(seccion.count('<details'), 1)
+        self.assertEqual(seccion.count('/recomendaciones/autores/'), 3)
+        self.assertIn('libro-1-0/', seccion)
+        self.assertIn('De &lt;fuera&gt; 1980', seccion)
+        self.assertIn('1999', seccion)  # el año sin ganador se dice
+        self.assertIn('Premio Nobel de Literatura 2004: La última, por «Reciente»', html)
+        self.assertIn('todos los ganadores', re.search('<title>(.*?)</title>', html).group(1))
+        self.assertNotIn('id="premio-palmares"', build.render_premio(self.paginas[0], self.data, self.plantilla))
 
     def test_las_fichas_con_portada_no_pierden_enlaces_ni_repiten_libro(self):
         libro = self.data['libros'][0]
