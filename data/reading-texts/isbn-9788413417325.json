@@ -1,47 +1,45 @@
 {
   "id": "isbn-9788413417325",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Número 65 de 112 de Dragon Ball para quien busca el arranque del choque directo con Moro tras Saganbo. El ejemplar concentra la primera activación del ultrainstinto en un combate de ritmo medido.",
-      "evidencias": [
-        "saga_amazon",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 9 años se acomoda a una lectura rápida de 32 páginas centrada en el intercambio de golpes. La traducción de Daruma Serveis Lingüistics S.L. mantiene la claridad en los momentos de mayor impacto.",
+      "texto": "Dragon Ball Serie Roja nº 274 se recomienda desde los 9 años a seguidores de Goku interesados en sus nuevas técnicas de combate. El enfrentamiento con Moro introduce el ultrainstinto por primera vez y mantiene un equilibrio inicial entre los rivales. Es el volumen 65 de una serie de 112, por lo que continúa una historia ya avanzada.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Ofrece un episodio de confrontación pura en 32 páginas tras neutralizar a un teniente desbordado. El conflicto se reduce a medir si la nueva técnica basta para equilibrar la presión de Moro.",
+      "modulo": "edad_y_formato",
+      "texto": "Las 32 páginas de Dragon Ball Serie Roja nº 274 presentan una entrega corta de manga shōnen recomendada a partir de los 9 años. La acción se concentra en el combate posterior a la derrota de Saganbo, con el control de la energía como elemento importante. Se ofrece en tapa blanda y forma parte de una publicación por entregas.",
       "evidencias": [
+        "numero_paginas",
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial",
-        "numero_paginas"
+        "formatos_disponibles",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Respecto a Dragon Ball Serie Roja, marca el umbral del enfrentamiento decisivo en vez de preparar el terreno. Con entregas posteriores de Dragon Ball Serie Roja comparte el formato de grapa, aunque aquí predomina el tanteo inicial.",
+      "texto": "Dragon Ball Serie Roja nº 273 es la entrega inmediatamente anterior y comparte la continuidad de esta etapa de la serie. Dragon Ball Serie Roja nº 275 sigue al episodio en el que Goku utiliza el ultrainstinto contra Moro. El nº 274 destaca dentro de esa secuencia por presentar el primer uso de la técnica durante un enfrentamiento directo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "numero_paginas"
+        "saga_amazon"
       ],
-      "enlaces": []
+      "enlaces": [
+        "isbn-9788413417332",
+        "isbn-9788413417257"
+      ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c27a843a33c60e98",
-  "origen": "gemini-web"
+  "fuente_hash": "c2d5eef6df91d0b4",
+  "origen": "copilot-web"
 }

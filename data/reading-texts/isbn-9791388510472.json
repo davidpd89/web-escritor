@@ -1,21 +1,24 @@
 {
   "id": "isbn-9791388510472",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sirve a docentes, juristas y vinculados a la Universidad de Burgos: Carlos De Lara Vences y María Cristina Rodríguez García reúnen en 552 páginas un homenaje conmemorativo. Atelier Libros lo publica en tapa blanda.",
+      "texto": "El cuarenta aniversario de la Facultad de Derecho de la Universidad de Burgos da sentido a este volumen académico. Interesa a juristas, investigadores y antiguos miembros de la institución por reunir aportaciones de distintas disciplinas y documentar su relación con la ciudad y sus organismos públicos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La trayectoria docente e investigadora de la Facultad de Derecho de Burgos sirve de hilo conductor. El volumen combina trabajos de diferentes especialidades jurídicas con una reflexión institucional sobre la formación universitaria, la producción de conocimiento y su aplicación al servicio de la sociedad.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte con Derecho y práctica jurídica en transformación el carácter colectivo, pero prioriza la memoria institucional de cuatro décadas sobre el análisis monográfico de Derecho de la propiedad horizontal.",
+      "texto": "Análisis de algunas cuestiones relevantes desde el derecho público y privado comparte el origen universitario y la pluralidad de perspectivas jurídicas, pero se concentra en la Ley 12/2023 sobre vivienda. Derecho y práctica jurídica en transformación estudia problemas actuales concretos; Algunos hitos jurídicos incorpora además la memoria institucional de la Facultad de Derecho de Burgos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "27daab58ed30b5c8",
-  "origen": "gemini-web"
+  "fuente_hash": "9e1f4362a0db559f",
+  "origen": "copilot-web"
 }

@@ -1,31 +1,39 @@
 {
   "id": "isbn-9788410396197",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Es la segunda entrega de Emma, pensada para quienes ya tomaron cariño al tono ligero de la serie. Emma encadena líos con Kaiden, el club de atletismo, Beatriz y los roces con Mar en su día a día escolar.",
+      "texto": "De 9 a 17 años, esta segunda entrega de Emma continúa las relaciones iniciadas en Los sueños de Emma. El beso con Kaiden altera la situación de la protagonista, mientras Mar complica su vida escolar. La historia combina romance adolescente, amistades y actividades del club de atletismo.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 9 y los 17 años, la historia presenta un romance adolescente sin contenido explícito en el conflicto descrito. Emma debe afrontar las consecuencias de un beso, las tensiones con Mar y las dificultades de crecer. El instituto y el grupo de amigos sirven de marco para esos problemas.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "De 9 a 17 años resulta accesible por su prosa directa, en 296 páginas de tapa blanda en Montena. La extensión sostiene varios frentes escolares y románticos sin exigir lecturas densas ni tramas complejas.",
+      "modulo": "encaje_documentado",
+      "texto": "La lista de deseos de Emma deja paso a problemas relacionados con Kaiden y con la convivencia en el instituto. Mar se convierte en una fuente de conflictos, mientras Beatriz y los demás amigos mantienen su apoyo. El atletismo continúa siendo una parte importante de la vida de la protagonista.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "editorial",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Avanza respecto a Los sueños de Emma con el grupo ya asentado y el foco puesto en las consecuencias de un beso. Sirve de antesala directa a Las estrellas de Emma, manteniendo el mismo conflicto coral.",
+      "texto": "Los sueños de Emma presenta a la protagonista y sus primeras aspiraciones; Los problemas de Emma desarrolla las consecuencias del beso con Kaiden y los enfrentamientos con Mar. Las estrellas de Emma continúa la misma serie. La relación entre los tres libros aconseja seguir su orden narrativo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
         "isbn-9791387972547",
@@ -36,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "93fceb8acc95f209",
-  "origen": "gemini-web"
+  "fuente_hash": "2d74dcd803662bfe",
+  "origen": "copilot-web"
 }

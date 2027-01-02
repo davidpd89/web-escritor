@@ -1,33 +1,41 @@
 {
   "id": "isbn-9788412660975",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 10 años en adelante, el ladrón de tumbas interesa a lectores de misterio con primos protagonistas. Úrsula Llanos reúne a los nietos en la casona de su abuelo, famoso arqueólogo del Valle de los Reyes.",
+      "texto": "De 10 a 18 años, este primer caso de Los primos Herranz combina misterio familiar y arqueología egipcia. La amenaza de míster X gira alrededor de una pieza de oro conservada por el abuelo, antiguo descubridor de una tumba faraónica. Es el inicio de una serie de cinco entregas.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 10 y los 18 años, la intriga se construye alrededor de un intento de robo en la casa del abuelo. El delincuente busca una estatuilla procedente de una tumba del Valle de los Reyes. La situación introduce peligro y tensión sin que el conflicto descrito dependa de escenas violentas explícitas.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El primer volumen de Los primos Herranz suma 272 páginas en tapa blanda, una extensión mayor para su edad. El fin de semana en la casona concentra el intento de robo de míster X.",
+      "modulo": "encaje_documentado",
+      "texto": "Una antigua casona, un arqueólogo y una figura de oro procedente de Egipto delimitan el misterio. La acción se concentra durante un fin de semana, cuando los nietos deben impedir que míster X se apodere del objeto. El conflicto combina la protección de un familiar con la defensa de una pieza arqueológica.",
       "evidencias": [
-        "saga_amazon",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En Crimen en Los álamos, Úrsula Llanos reúne a una familia en la finca del abuelo diabético. En El misterio de la máscara verde, el abuelo es arqueólogo y lo que peligra es su estatuilla de oro egipcia.",
+      "texto": "Atraco también parte de un delito, aunque relaciona la investigación con el pasado laboral de una economista. Crimen en Los álamos comparte el escenario familiar y la presencia de un abuelo, pero introduce un conflicto médico. El misterio de la máscara verde utiliza un tesoro egipcio como centro de la intriga juvenil.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
+        "isbn-9788494497452",
         "isbn-9788412660944"
       ]
     }
@@ -35,6 +43,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "675e985e0fad1df8",
-  "origen": "meta-web"
+  "fuente_hash": "93a0b5c10990c359",
+  "origen": "copilot-web"
 }
