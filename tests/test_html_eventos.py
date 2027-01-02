@@ -146,6 +146,18 @@ class Paridad(unittest.TestCase):
             z.write_bytes(b'basura')
         self.assertEqual(correr(registrador(html_eventos.HTMLParser), texto, True), esperado)
 
+    def test_solo_leer_no_graba_y_reproduce_lo_que_ya_hay(self):
+        """SOLO_LEER: una página que no está se tokeniza de verdad sin escribir la caché; una que está se reproduce."""
+        class L(registrador(html_eventos.HTMLParser)):
+            SOLO_LEER = True
+        texto = RELLENO + CASOS[0]
+        esperado = correr(registrador(Real), texto, True)
+        self.assertEqual(correr(L, texto, True), esperado)
+        self.assertFalse(any(Path(self.tmp.name).rglob('*.z')), 'SOLO_LEER no debe grabar')
+        correr(registrador(html_eventos.HTMLParser), texto, True)   # otra pasada la calienta
+        with mock.patch.object(html_eventos._hp.HTMLParser, 'goahead', side_effect=AssertionError('debía leer la caché')):
+            self.assertEqual(correr(L, texto, True), esperado)
+
     def test_cache_sin_marca_de_cierre_tokeniza_de_verdad(self):
         texto = RELLENO + CASOS[0]
         esperado = correr(registrador(Real), texto, True)
