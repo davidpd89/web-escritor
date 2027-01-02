@@ -92,6 +92,7 @@ CAMPOS_TARJETA = ('asin', 'patrocinado', 'titulo', 'autores', 'fecha', 'formatos
 CAMPOS_FILA = {
     'asin': ('usa', 'amazon_listados_aplicar'),
     'fecha': ('usa', 'catalogo_amazon'),
+    'fecha_propia': ('usa', 'amazon_listados_aplicar'),
     'visto': ('usa', 'amazon_listados_aplicar'),
     'pasado': ('usa', 'catalogo_amazon'),
     'nodos': ('usa', 'amazon_listados_aplicar'),
@@ -202,6 +203,8 @@ def libros(datos, nodo, hoy, impresos=None):
         formato = next((f for f in formatos if f.get('asin') == asin), {})
         fila = {'asin': asin, 'titulo': t.get('titulo'), 'fecha': fecha, 'nodos': [nodo], 'visto': hoy,
                 'autores': [{k: v for k, v in a.items() if v} for a in t.get('autores') or [] if a.get('nombre')]}
+        if t.get('asin') == asin:
+            fila['fecha_propia'] = 1  # la fecha de la tarjeta es la de su ASIN: la de un Kindle no vale para el papel
         # Todos los formatos de la tarjeta (tapa, Kindle, audiolibro) con su ASIN, precio y PVP en céntimos.
         todos = [{k: v for k, v in (('asin', f.get('asin')), ('nombre', f.get('nombre')),
                                     ('precio_centimos', centimos(f.get('precio'))), ('pvp_centimos', centimos(f.get('pvp'))),

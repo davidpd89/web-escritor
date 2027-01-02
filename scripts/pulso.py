@@ -106,10 +106,14 @@ PAUSAS = {
     # 25/12 (avisos lote 2239): con las altas en pausa, reading-amazon-audit.py apaga a propósito el barrido rápido,
     # los listados y su importación; el pulso avisaba cada hora de «1 h sin progreso» del barrido.
     'altas-en-pausa': r'^Altas en pausa:.*',
+    # 02/01/2027: el barrido da una vuelta al día y, terminada, espera a mañana (y no hay nada nuevo que importar). Solo
+    # para el barrido: los listados siguen vigilados. El aviso se repite cada hora y caduca: sin él, se vuelve a avisar.
+    'vuelta-del-dia': r'^(?:Altas en pausa:|\d\d:\d\d:\d\d vuelta de hoy terminada \((?P<cuando>[0-9T:-]+)\)).*',
 }
 # Cada vuelta del bucle empieza con «--- <fecha> arranque»: una pausa anunciada antes del último arranque ya no vale
 # (si al levantarla el bucle no vuelve a avanzar, se avisa en vez de quedar callado para siempre).
 ARRANQUE = r'^--- .* arranque\s*$'
+VIGENCIA_PAUSA_H = 2  # una pausa con fecha que no se repite en este tiempo ya no excusa nada
 # Los registros vigilados viven en los repos de C:/GIT o en temporales; nada fuera (Sonar S2083/S6549, 03/12).
 RAICES_LOG = tuple(os.path.realpath(r) for r in (Path(ROOT.anchor) / 'GIT', ROOT, tempfile.gettempdir()))
 
@@ -195,6 +199,8 @@ def chequear_log(c, t, previo, info=tarea_info):
     # la pausa, no es una caída. Vuelve a vigilarse en cuanto aparezca progreso después de la pausa.
     pausas = list(re.finditer(pausa, texto, re.M)) if pausa else []
     arranques = list(re.finditer(ARRANQUE, texto, re.M)) if pausas else []
+    if pausas and (cuando := pausas[-1].groupdict().get('cuando')) and horas(_fecha(cuando), t) > VIGENCIA_PAUSA_H:
+        pausas = []
     if (pausas and (not progresos or pausas[-1].start() > progresos[-1].start())
             and (not arranques or pausas[-1].start() > arranques[-1].start())):
         return True, f'parada deliberada: {pausas[-1].group(0)[:80]}', nuevo

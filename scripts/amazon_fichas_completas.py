@@ -9,7 +9,6 @@ semana a semana; después los salidos en los últimos RECIENTE días; al final e
 `nuevos.json` apunta cómo quedó cada uno:
   leido          ficha completa guardada: lista para publicar
   sin_portada    Amazon enseña su imagen gris; se relee cuando el listado diario ya traiga cubierta
-  autopublicado  lo dice su editorial (KDP, Lulu…, o el propio autor) o su ISBN (978-84-09): apartado
   otro_idioma    no está en español: apartado hasta que exista el filtro de idiomas
   espera         a la ficha le falta otro dato sin el que no se publica; se relee cada día (sin editorial, cada 7)
   descartado     no es un libro de lectura, o la ficha es de otro libro
@@ -31,7 +30,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from author_names import author_key, may_have_card  # noqa: E402
 from fecha_cercana import cercania, lejana  # noqa: E402
 from reading_amazon_market import edge_extract, isbn10, page_ficha, page_is_captcha, page_synopsis  # noqa: E402
-from reading_autopublicado import motivo as autopublicado  # noqa: E402
 from reading_sinopsis_idioma import codigo_lengua  # noqa: E402
 from reading_taxonomy import non_reading_reason  # noqa: E402
 
@@ -58,7 +56,7 @@ FONDO_DIAS = 60
 RELEER_SIN_EDITORIAL = 7  # una preventa la recibe más tarde; si nunca llega, suele ser autopublicado
 SIN_EDITORIAL = 'sin editorial'
 ENTRAN = ('leido', 'sin_portada')  # ya o en cuanto tengan cubierta
-REGLAS_V = 6            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
+REGLAS_V = 7            # subirla al cambiar `veredicto`: lo ya leído se vuelve a juzgar sin abrir la página
 # Lo que solo pinta el navegador: una lectura sin él no borra lo que ya se tenía.
 SOLO_NAVEGADOR = ('formatos', 'carruseles', 'videos')
 
@@ -201,7 +199,7 @@ def del_fondo(isbn, fila, autores):
     if suyos:
         return min(suyos, key=lambda k: (autores[k], k))
     firmas = [a.get('nombre') or '' for a in fila.get('autores') or []]
-    if opiniones(fila) < MUY_LEIDO or sobra(isbn, fila.get('titulo'), autores=firmas):
+    if opiniones(fila) < MUY_LEIDO or sobra(fila.get('titulo')):
         return None
     return next((author_key(n) for n in firmas if may_have_card(n)), None)
 
@@ -238,11 +236,9 @@ def portada_real(imagen):
     return imagen if isinstance(imagen, str) and imagen and imagen[0] not in '01' else None
 
 
-def sobra(isbn, titulo, editorial='', autores=(), migas=()):
+def sobra(titulo, migas=()):
     """Por qué un libro no entra en la web, con las reglas de la carga; None si entra. Sin editorial ni migas sirve para
-    descartarlo antes de abrir su ficha."""
-    if why := autopublicado({'isbn13': isbn, 'editorial': editorial, 'autores': list(autores)}):
-        return 'autopublicado: ' + why
+    descartarlo antes de abrir su ficha. Los autopublicados entran (David, 02/01/2027)."""
     if why := non_reading_reason(titulo or '', migas):
         return 'no es un libro de lectura: ' + why
     return None
@@ -260,8 +256,8 @@ def veredicto(isbn, bloque):
     if ficha.get('isbn13') and ficha['isbn13'] != isbn:
         return 'descartado', f"la ficha es del ISBN {ficha['isbn13']}"
     autores = [a['nombre'] for a in ficha.get('autores_amazon') or []]
-    if why := sobra(isbn, bloque.get('titulo'), ficha.get('editorial') or '', autores, ficha.get('migas') or ()):
-        return ('autopublicado' if why.startswith('autopublicado') else 'descartado'), why
+    if why := sobra(bloque.get('titulo'), ficha.get('migas') or ()):
+        return 'descartado', why
     lenguas = [i.strip() for i in (ficha.get('idioma') or '').split(',') if i.strip()]
     if lenguas and not any(codigo_lengua(i) == 'es' for i in lenguas):
         return 'otro_idioma', ficha['idioma']
@@ -333,6 +329,8 @@ class Nuevos:
         r = self.registro.get(isbn)
         if not r:
             return True
+        if r['estado'] == 'autopublicado':  # la regla se quitó (02/01/2027): sin ficha guardada que juzgar, se relee
+            return True
         dias = (hoy - date.fromisoformat(r['fecha'])).days
         if r['estado'] == 'sin_portada' and not portada_real((fila or {}).get('imagen')):
             return False
@@ -352,7 +350,7 @@ class Nuevos:
         hoy, self.en_web = date.fromisoformat(hoy), set(en_web)
         autores = autores_por_cercania(libros, hoy) if len(self.esperando(caduca(hoy))) < LISTOS_MAX else {}
         self.cola = [(isbn, fila) for isbn, fila in cola_de(self.fondo(), en_web, hoy, autores)
-                     if self.toca(isbn, hoy, fila) and not sobra(isbn, fila.get('titulo'))]
+                     if self.toca(isbn, hoy, fila) and not sobra(fila.get('titulo'))]
         return len(self.cola)
 
     def listos(self, hoy):

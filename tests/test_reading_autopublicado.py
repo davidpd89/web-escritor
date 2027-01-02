@@ -117,27 +117,19 @@ class Detector(unittest.TestCase):
         self.assertIsNotNone(spec)
         self.assertIs(reading_ttl_source.SELF_PUBLISHED, auto.ISBN_AUTOR_EDITOR)
         texto = (ROOT / 'scripts/reading_intake_pipeline.py').read_text(encoding='utf-8')
-        self.assertIn('reading_autopublicado.motivo(record)', texto)
         self.assertNotIn('SELF_PUBLISHING', texto)
 
 
-class AltaRechazada(unittest.TestCase):
-    """La entrada rechaza el alta autopublicada antes de montarla, con el mismo detector que el contrato."""
+class AltaAdmitida(unittest.TestCase):
+    """Los autopublicados entran como los demás (David, 02/01/2027); el detector solo los marca."""
 
-    def test_amazon_rechaza_y_no_reintenta(self):
+    def test_amazon_los_monta(self):
         import catalogo_amazon as ca
         from test_catalogo_amazon import isbn, item
-        self.assertEqual(ca.to_record({'item': item()}, '2026-12-23')['editorial'], 'Ediciones del Faro')
         for caso in (item(publisher='Independently published'), item(publisher='Lulu.com'),
                      item(ean=isbn('978840900001')), item(publisher='Benito Pérez Galdós')):
-            with self.subTest(caso['itemInfo']['byLineInfo']['manufacturer']), self.assertRaises(ca.Rejected) as err:
-                ca.to_record({'item': caso}, '2026-12-23')
-            self.assertTrue(str(err.exception).startswith('autopublicado: '))
-            self.assertFalse(str(err.exception).startswith(ca.RETRYABLE))
-
-    def test_amazon_importa_el_detector_unico(self):
-        texto = (ROOT / 'scripts/catalogo_amazon.py').read_text(encoding='utf-8')
-        self.assertIn('from reading_autopublicado import motivo as autopublicado', texto)
+            with self.subTest(caso['itemInfo']['byLineInfo']['manufacturer']):
+                self.assertTrue(ca.to_record({'item': caso}, '2026-12-23')['editorial'])
 
 
 class PanelDelCatalogo(unittest.TestCase):

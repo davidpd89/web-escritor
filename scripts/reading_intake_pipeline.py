@@ -875,8 +875,6 @@ def ingest(config, root, cache, *, max_new=None, max_requests=None, apply=False,
                     if waiting(previous, today):
                         stats['examined'] -= 1
                         continue
-                if why := reading_autopublicado.motivo(record):
-                    raise SourceError('Autopublicado: ' + why)
                 if not record.get('sinopsis_breve'):
                     raise SourceError('Sinopsis editorial ausente; se conserva la ficha anterior o queda pendiente')
                 if author_identity_conflicts(record,state):

@@ -64,7 +64,7 @@ def test_muestra_de_fichas_solo_libros_con_ficha(tmp_path, monkeypatch):
     (carpeta / '01.json').write_text(json.dumps(libros), encoding='utf-8')
     mod = _cargar('enlaces_internos_fichas')
     monkeypatch.setattr(mod, 'RAIZ', tmp_path)
-    assert {b['slug'] for _, b in mod.muestra(60, 1)} == {'con-ficha'}
+    assert {b['slug'] for _, b in mod.muestra(60, 1)} == {'con-ficha', 'autopublicado'}
 
 
 def test_mas_del_autor_espera_al_contador_y_no_a_un_tiempo_fijo():

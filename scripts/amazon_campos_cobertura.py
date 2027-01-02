@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Cobertura real de los campos de Amazon que guardamos (docs/amazon-campos.md, bloque «Cobertura medida»).
 
-Cuenta, campo a campo, cuántos registros lo traen en lo que de verdad se guardó: la auditoría de fichas del Edge
-lector (`.local/reading-amazon-audit/audit.json`) y el barredor de listados (`.local/amazon-listados/
-amazon-listados.json`). No mira el código ni lo que «debería» salir: si un campo no está en los datos, sale 0.
+Cuenta, campo a campo, cuántos registros lo traen en lo que de verdad se guardó: las fichas enteras
+(`.local/reading-amazon-audit/completas/`, una muestra repartida) y todas las filas de los listados
+(`.local/amazon-listados/fondo.jsonl`). No mira el código ni lo que «debería» salir: si un campo no está en los datos,
+sale 0. Hasta el 02/01/2027 miraba la auditoría, que se vacía al publicar, y solo la ventana de novedades.
 
 También cuenta lo guardado que está mal (sinopsis que es el carrusel de detalles, valoraciones fuera de rango),
 para que el documento no diga «capturado» de algo que se capturó roto.
@@ -15,8 +16,10 @@ para que el documento no diga «capturado» de algo que se capturó roto.
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import re
+import zlib
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -43,6 +46,40 @@ def filas(datos):
     return [v for v in (datos.values() if isinstance(datos, dict) else datos) if isinstance(v, dict)]
 
 
+MUESTRA = 3000  # fichas enteras que se abren: abrir las ~100.000 tarda demasiado y la muestra da el mismo porcentaje
+
+
+def muestra_fichas(carpeta, n=MUESTRA):
+    """(total, bloques): hasta `n` fichas guardadas, repartidas por igual en el orden de su ASIN."""
+    rutas = sorted(Path(carpeta).glob('*.json.gz'))
+    bloques = []
+    for ruta in rutas[::max(1, len(rutas) // n)][:n]:
+        try:
+            bloque = json.loads(gzip.decompress(ruta.read_bytes())).get('bloque')
+        except (OSError, EOFError, ValueError, AttributeError, zlib.error):
+            continue
+        if isinstance(bloque, dict):
+            bloques.append(bloque)
+    return len(rutas), bloques
+
+
+def filas_fondo(path):
+    """La última fila de cada libro de fondo.jsonl (una `[isbn, fila]` por línea)."""
+    libros = {}
+    try:
+        with open(path, encoding='utf-8') as f:
+            for linea in f:
+                try:
+                    isbn, fila = json.loads(linea)
+                except (ValueError, TypeError):
+                    continue  # línea a medio escribir: el lector está en marcha
+                if isinstance(fila, dict):  # solo qué campos trae (y la nota): son más de 500.000 filas
+                    libros[isbn] = {k: v if k == 'valoracion' else 1 for k, v in fila.items() if v not in (None, '', [], {})}
+    except OSError:
+        pass
+    return list(libros.values())
+
+
 def campos(registros, anidados=('ficha', 'valoracion')):
     """Counter de campo -> registros que lo traen con valor; los anidados como «ficha.paginas»."""
     cuenta = Counter()
@@ -60,16 +97,14 @@ def rotos(registros):
     """Lo guardado que está mal, por tipo."""
     malos = Counter()
     for r in registros:
-        if SINOPSIS_ROTA.search(r.get('sinopsis_amazon') or ''):
+        if SINOPSIS_ROTA.search(r.get('sinopsis_amazon') or r.get('sinopsis') or ''):
             malos['sinopsis_amazon: carrusel de detalles en vez de descripción'] += 1
         valoracion = r.get('valoracion')
         # La ficha guarda {'puntuacion': 4.7, ...}; el barredor de listados, el texto tal cual («4,7»).
         nota = valoracion.get('puntuacion') if isinstance(valoracion, dict) else valoracion
-        if isinstance(nota, str):
-            try:
-                nota = float(nota.replace(',', '.'))
-            except ValueError:
-                nota = 0
+        if isinstance(nota, str):  # «4,7» en el listado; «4,7 de 5 estrellas» en la ficha entera
+            numero = re.match(r'\s*(\d+(?:[.,]\d+)?)', nota)
+            nota = float(numero[1].replace(',', '.')) if numero else 0
         if nota is not None and not 1 <= nota <= 5:
             malos['valoracion: nota fuera de 1-5'] += 1
         if r.get('estado') == 'ok' and r.get('sinopsis_amazon') is not None and r.get('sinopsis_v') is None:
@@ -104,11 +139,11 @@ def acotar(raiz):
 
 def informe(raiz):
     raiz = Path(raiz)
-    fichas = filas(leer(raiz / '.local/reading-amazon-audit/audit.json'))
-    listados = filas(leer(raiz / '.local/amazon-listados/amazon-listados.json'))
+    total, fichas = muestra_fichas(raiz / '.local/reading-amazon-audit/completas')
+    listados = filas_fondo(raiz / '.local/amazon-listados/fondo.jsonl')
     return (f'Medido el {date.today().isoformat()} con `python scripts/amazon_campos_cobertura.py --doc` '
-            f'sobre `{raiz.name}`.\n\n' + tabla('Fichas /dp/ (auditoría)', fichas) + '\n'
-            + tabla('Listados /s (barredor)', listados))
+            f'sobre `{raiz.name}`.\n\n' + tabla(f'Fichas /dp/ (muestra de {total} guardadas)', fichas) + '\n'
+            + tabla('Listados /s (fondo, un registro por libro)', listados))
 
 
 def escribir_doc(texto, doc=DOC):

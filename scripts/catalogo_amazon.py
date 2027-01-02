@@ -728,7 +728,9 @@ def discarded_isbns():
         if isinstance(entry, dict):
             out.add(entry.get('isbn13'))
     today = date.today().isoformat()
-    out |= {isbn for isbn, row in read_json(rejected_path(), {}).items() if row.get('hasta', '') > today}
+    # Los rechazos por autopublicado anteriores al 02/01/2027 ya no valen: esa regla se quitó.
+    out |= {isbn for isbn, row in read_json(rejected_path(), {}).items()
+            if row.get('hasta', '') > today and not str(row.get('motivo', '')).startswith('autopublicado')}
     return out - {None}
 
 
@@ -1831,11 +1833,6 @@ def to_record(entry, day, proper=None):
     publisher = publisher_name(byline.get('manufacturer')) or publisher_name(byline.get('brand'))
     if not publisher:
         raise Rejected('sin editorial')
-    # Solo libros con editorial (David, 23/12): un alta autopublicada no se monta. Mismo detector que el contrato
-    # (reading_autopublicado, el que marca `autopublicado` en cada carga); no es reintentable, se descarta.
-    from reading_autopublicado import motivo as autopublicado
-    if why := autopublicado({'isbn13': isbn, 'asin': asin, 'editorial': publisher, 'autores': authors}):
-        raise Rejected('autopublicado: ' + why)
     binding_text = text(amazon_dict(info.get('classifications')).get('binding'))
     # «Tapa blanda (Bunko)» (manga) es tapa blanda: la variante entre paréntesis no cambia el formato.
     fmt = PRINT_BINDINGS.get(key(binding_text)) or BINDINGS.get(key(binding_text)) or BINDINGS.get(key(re.sub(r'\s*\([^)]*\)\s*$', '', binding_text or '')))

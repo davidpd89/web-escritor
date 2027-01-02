@@ -160,7 +160,8 @@ class Turno(unittest.TestCase):
                                     (documento(firma=[]), 'espera', 'autor'),
                                     (documento(portada=None), 'sin_portada', None),
                                     (documento(portada='01GmVhVRioL'), 'sin_portada', None),
-                                    (documento(detalles={'Editorial': 'Independently published'}), 'autopublicado', 'plataforma'),
+                                    (documento(detalles={'Idioma': 'Español', 'Editorial': 'Independently published', 'ISBN-13': '978-8491296027',
+                                                          'Fecha de publicación': '8 enero 2027'}), 'leido', None),
                                     (documento(detalles={'Idioma': 'Español', 'ISBN-13': '978-8491296027', 'Fecha de publicación': '8 enero 2027'}), 'espera', 'sin editorial'),
                                     (documento(detalles={'Idioma': 'Polaco'}), 'otro_idioma', 'Polaco'),
                                     (documento(detalles={}), 'espera', 'fecha, ISBN'),
@@ -206,17 +207,24 @@ class Turno(unittest.TestCase):
             n = fc.Nuevos(None, tmp, lambda: {'9788409000001': {'fecha': HOY, 'titulo': 'Mis versos'},
                                               '9788491296027': {'fecha': HOY, 'titulo': 'Agenda 2027'},
                                               '9788491296028': {'fecha': HOY, 'titulo': 'Una novela'}})
-            self.assertEqual((n.poner_cola(set(), HOY), n.cola[0][0]), (1, '9788491296028'))
+            n.poner_cola(set(), HOY)  # el autopublicado (978-84-09) entra; la agenda, no
+            self.assertEqual(sorted(i for i, _ in n.cola), ['9788409000001', '9788491296028'])
 
     def test_un_cambio_de_reglas_vuelve_a_juzgar_sin_abrir_la_pagina(self):
         with tempfile.TemporaryDirectory() as tmp:
-            n, _ = self.nuevos(tmp, documento(detalles={'Editorial': 'Lulu.com'}))
+            n, _ = self.nuevos(tmp, documento(titulo='Agenda 2027'))
             n.turno(HOY)
             for r in n.registro.values():
                 r.update(estado='leido', v=0)
             n.registro_ruta.write_text(json.dumps(n.registro), encoding='utf-8')
             otra = fc.Nuevos(None, tmp, n.fondo).registro['9788491296027']
-            self.assertEqual((otra['estado'], otra['v']), ('autopublicado', fc.REGLAS_V))
+            self.assertEqual((otra['estado'], otra['v']), ('descartado', fc.REGLAS_V))
+
+    def test_un_apartado_antiguo_por_autopublicado_se_relee(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n, _ = self.nuevos(tmp, documento())
+            n.registro = {'9788491296027': {'estado': 'autopublicado', 'fecha': HOY, 'v': 6}}
+            self.assertTrue(n.toca('9788491296027', fc.date.fromisoformat(HOY)))
 
     def test_captcha_deja_el_libro_el_primero_y_un_fallo_no_para_la_cola(self):
         with tempfile.TemporaryDirectory() as tmp:

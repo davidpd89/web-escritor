@@ -12,10 +12,12 @@ para clasificar sin deducir. Si la mayoría de esas ramas son infantiles, el lib
 hace el barrido de precios con las ramas de la API. Los libros a los que el listado no llega reciben su fila (solo la
 ruta) de la búsqueda suelta por ISBN del lector (scripts/amazon_isbn_sueltos.py), por este mismo camino.
 """
+import re
 from datetime import date
 
 import amazon_listados
-from reading_amazon_market import EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, key
+from reparar_en_origen import fecha_publicacion_imposible
+from reading_amazon_market import EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, isbn10, key
 from reading_taxonomy import CHILD_ID, CHILD_ROOTS, normalize_text
 
 PORTADA = 'https://m.media-amazon.com/images/I/{}.jpg'
@@ -163,6 +165,16 @@ def registro(fila, arbol=None):
     return nuevo
 
 
+def con_fecha(registro_listado, fila, isbn):
+    """La fecha de publicación de la tarjeta, para que un lanzamiento que Amazon mueve se actualice sin reabrir la ficha
+    (apply_ficha_completa la filtra igual que la de la ficha). Solo si la tarjeta es la de este ISBN (`fecha_propia` y
+    su ASIN es el ISBN-10): la de otro formato trae la fecha de otra edición. Una fecha de relleno no pisa nada."""
+    fecha = str(fila.get('fecha') or '')
+    if (fila.get('fecha_propia') and fila.get('asin') == isbn10(isbn) and re.fullmatch(r'\d{4}-\d{2}-\d{2}', fecha)
+            and fecha != '1900-01-01' and not fecha_publicacion_imposible({'fecha_publicacion': fecha})):
+        registro_listado['ficha'].update(isbn13=isbn, fecha_publicacion=fecha)
+
+
 def unir(ficha, listado):
     """La ficha manda; el listado añade formatos, precios, PVP y portada que la ficha no trae, y la valoración si es
     más reciente (con su propia fecha, para que caduque cuando toca)."""
@@ -180,6 +192,9 @@ def unir(ficha, listado):
         if fmt not in precios or (visto > dia and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
             precios[fmt], fechas[fmt] = centimos, visto
     datos.update(precios=precios, precios_fecha=fechas)
+    nueva = listado['ficha'].get('fecha_publicacion')
+    if nueva and datos.get('isbn13') == listado['ficha']['isbn13'] and listado['fecha'][:10] > dia:
+        datos['fecha_publicacion'] = nueva
     if not datos.get('pvp_centimos') and listado['ficha'].get('pvp_centimos'):
         datos['pvp_centimos'] = listado['ficha']['pvp_centimos']
     # La insignia del listado entra si la ficha no trae puestos o si el listado la vio después, con su propia fecha
@@ -258,6 +273,7 @@ def combinar(fichas, filas, libros, arbol=None):
     junto = dict(fichas)
     for isbn, fila in filas.items():
         if (bid := por_isbn.get(isbn)) and (nuevo := registro(fila, arbol)):
+            con_fecha(nuevo, fila, isbn)
             junto[bid] = unir(junto.get(bid), nuevo)
     return junto
 
