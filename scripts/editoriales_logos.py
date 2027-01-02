@@ -32,6 +32,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import editoriales_wikidata  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
+from site_clock import site_today  # noqa: E402
 
 DATOS = 'data/reading-publisher-logos.json'
 AGENTE = 'Mozilla/5.0 (compatible; catalogo-libros/1.0)'
@@ -286,7 +287,7 @@ def de_los_grupos(nombres, log=print, traer=bajar):
 
 
 def run(root=ROOT, *, hoy=None, maximo=None, solo=(), webs=False, log=print, traer=bajar):
-    hoy, datos, nombres = hoy or dt.date.today(), leer(root), sellos(root)
+    hoy, datos, nombres = hoy or site_today(), leer(root), sellos(root)
     limite = (hoy - dt.timedelta(days=REPASO_DIAS)).isoformat()
     for slug in [s for s, x in datos['logos'].items() if not cover_store.exists(x['url'], root)]:
         del datos['logos'][slug]

@@ -62,6 +62,14 @@ class RequirementsLockTest(unittest.TestCase):
         self.assertIn('requirements.txt', vistos)
 
     @unittest.skipUnless(GITHUB.is_dir(), 'checkout parcial de la puerta: solo scripts/')
+    def test_ningun_workflow_usa_un_python_anterior_al_del_lock(self):
+        # 02/01: el simulador de crecimiento seguía en 3.11 y numpy 2.6.0 ya no se publica para esa versión.
+        viejos = [f'{f.relative_to(ROOT).as_posix()}: {v}' for f in sorted(GITHUB.rglob('*.yml'))
+                  for v in re.findall(r'python-version:\s*[\'"]?(\d+\.\d+)', f.read_text(encoding='utf-8'))
+                  if tuple(map(int, v.split('.'))) < (3, 12)]
+        self.assertEqual(viejos, [], 'los requisitos se compilan para Python 3.12')
+
+    @unittest.skipUnless(GITHUB.is_dir(), 'checkout parcial de la puerta: solo scripts/')
     def test_dependabot_mira_scripts(self):
         self.assertRegex((GITHUB / 'dependabot.yml').read_text(encoding='utf-8'),
                          r'package-ecosystem: "pip"\s+directory: "/scripts"')
