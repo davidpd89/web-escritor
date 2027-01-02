@@ -1,37 +1,48 @@
 {
   "id": "isbn-9788418260193",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El meteorito interesa a lectores de memorias ilustradas sobre las contradicciones de la maternidad. Amaia Arrazola relata el embarazo, el parto y los primeros años con su hija Ane. La experiencia combina el amor por la niña con la inseguridad, el cansancio y el duelo por la vida que tenía antes.",
+      "texto": "Conecta con quien busca un testimonio gráfico sobre la llegada del primer hijo. Amaia Arrazola narra en 168 páginas el impacto de Ane tras el embarazo y el parto.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El meteorito incluye un prólogo de Esther Vivas que presenta la maternidad desde sus dificultades menos visibles. El testimonio ilustrado de Amaia Arrazola recoge la llegada de Ane y los cambios que produjo en su vida. La edición reúne esa experiencia personal con una introducción centrada en la necesidad de reconocer las contradicciones maternas.",
+      "texto": "Se presenta en tapa dura dentro de la serie Ilustración de Lunwerg Editores. Incluye un prólogo de Esther Vivas que enmarca el tono descarnado del relato.",
+      "evidencias": [
+        "edicion",
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Rehúye el manual de crianza para centrarse en la fractura cotidiana. Expone la inseguridad, la frustración y la pérdida de la vida previa junto a un apego incondicional.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "39 semanas también presenta experiencias personales relacionadas con el inicio de la maternidad. El meteorito amplía ese recorrido hacia los cambios emocionales posteriores al nacimiento de Ane y la pérdida de la vida anterior. Totoro y yo comparte el lenguaje ilustrado de Amaia Arrazola, pero se dedica al cine de Hayao Miyazaki en lugar de la experiencia autobiográfica.",
+      "texto": "Mantiene la voz gráfica y personal de Totoro y yo, pero El meteorito abandona el viaje cinéfilo para excavar en el desgaste familiar. Frente a Wabi sabi, cambia el paisaje de Japón por la intimidad del hogar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788418820724",
-        "isbn-9788416489282"
+        "isbn-9788416890637"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7465ca944f2dd30c",
-  "origen": "copilot-web"
+  "fuente_hash": "c7a8578d0792083b",
+  "origen": "gemini-web"
 }

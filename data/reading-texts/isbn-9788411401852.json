@@ -1,43 +1,50 @@
 {
   "id": "isbn-9788411401852",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, interesa a quien sigue a Izuku cuando la Clase A deja de ser un refugio seguro. En este volumen 35, Izuku descubre la identidad del traidor de su clase y las razones que lo llevaron a actuar, mientras los héroes japoneses aprovechan el respiro que les dio Star and Stripe al destruir varios poderes de AFO.",
+      "texto": "El tomo 35 de My Hero Academia continúa una trama avanzada y requiere conocer los acontecimientos anteriores. A partir de los 9 años, interesa a lectores que siguen el conflicto entre los héroes japoneses y AFO. La revelación de un traidor en la Clase A añade tensión a las relaciones entre compañeros.",
+      "evidencias": [
+        "saga_amazon",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 9 años, este volumen presenta enfrentamientos entre héroes y amenazas relacionadas con poderes especiales. Izuku descubre una traición dentro de la Clase A y las razones que la motivaron. El conflicto puede resultar inquietante por la pérdida de confianza entre compañeros y la tensión de los combates.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El volumen 35 tiene 192 páginas en tapa blanda y también está en Kindle, un formato manejable para lectores de 9 a 12 años que ya siguen la serie. La traducción de Ayako Koike acompaña un tomo de transición: Star and Stripe ha mermado a AFO y los héroes esperan recuperar la ventaja.",
+      "modulo": "encaje_documentado",
+      "texto": "Star and Stripe ha debilitado a AFO al destruir parte de sus poderes, lo que modifica temporalmente el equilibrio del enfrentamiento. Mientras los héroes japoneses intentan aprovechar esa oportunidad, Izuku descubre la identidad del traidor de la Clase A. El volumen combina el conflicto general con una revelación que afecta al grupo.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "formatos_disponibles",
-        "genero_amazon",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 02: 2 (Manga Shonen) da la bienvenida a la Academia de Héroes. En el nº 35, esa academia esconde un traidor en la Clase A y Izuku conoce sus motivos.",
+      "texto": "My Hero Academia nº 34 precede directamente a este volumen y permite seguir los acontecimientos que desembocan en la situación actual. My Hero Academia nº 36 continúa la historia después de la revelación del traidor. El tomo 35 funciona como enlace entre ambos y desarrolla las consecuencias de la intervención de Star and Stripe.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788416693511"
+        "isbn-9788411401869",
+        "isbn-9788411401845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b365abbaacc7db1b",
-  "origen": "meta-web"
+  "fuente_hash": "6b26949bd1e06e07",
+  "origen": "copilot-web"
 }

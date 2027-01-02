@@ -1,37 +1,40 @@
 {
   "id": "isbn-9788491139546",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los estudiantes de medicina que ya usan el tratado de Guyton y Hall tendrán su compendio de bolsillo. John E. Hall resume los conceptos fundamentales para revisarlos de forma rápida en cualquier momento.",
+      "texto": "Orienta a estudiantes de medicina que necesitan repasar fisiología con rapidez. John E. Hall sintetiza en 736 páginas los conceptos clave de la decimocuarta edición del tratado principal.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La estructura del tratado se reproduce en un formato sinóptico y conciso, con los conceptos actualizados de la 14.ª edición. Las referencias a las páginas y al índice permiten saltar al estudio más exhaustivo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Funciona como cuaderno de consulta sinóptica con remisiones a páginas y capítulos del tratado. Incorpora acceso digital en inglés a texto completo, figuras y referencias desde varios dispositivos.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Compendio de medicina de urgencias también es una guía de bolsillo, pero terapéutica y centrada en procesos urgentes. Langman. Embriología Médica cambia la fisiología por el desarrollo embrionario, otro campo del estudio médico.",
+      "texto": "Comparte el formato de bolsillo y repaso rápido de Lippincott. Histología de bolsillo, aunque aquí el temario se concentra en fisiología médica. A diferencia de Todas las Bibliotecas a tu alcance Vol. II, no es un banco de tests sino una síntesis vinculada a un tratado.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491134954",
-        "isbn-9788419284860"
+        "isbn-9788410871007",
+        "isbn-9791388065057"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "63b9813ef5fb893c",
-  "origen": "meta-web"
+  "fuente_hash": "3b84d6ab6a4caefb",
+  "origen": "gemini-web"
 }

@@ -4,24 +4,23 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Lectores de teatro costumbrista español del siglo XIX tienen un drama en cinco actos y en verso. Luís Mejías y Escassy ambienta en Écija, en 114 páginas, a unos hermanos huérfanos acogidos por distintas familias.",
+      "texto": "Los cinco actos en verso de Los Siete Niños de Ecija interesan a lectores de teatro costumbrista español. La historia utiliza la acogida de varios hermanos huérfanos para mostrar diferentes ambientes familiares de Écija. El contraste entre hogares permite observar las convenciones sociales del siglo XIX.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Cada familia que acoge a los hermanos huérfanos representa un tipo social y cultural diferente de Écija. El conflicto se lee comparando esos hogares andaluces, dentro del costumbrismo español del siglo XIX.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Un grupo de hermanos sin padres queda repartido entre distintas familias de Écija. Cada hogar representa una posición social y unas costumbres particulares. La estructura dramática en verso permite desarrollar esos contrastes mediante las relaciones entre personajes y los conflictos derivados de la acogida.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El Cura de Aldea reflexiona sobre la vida en una pequeña aldea en tres actos en verso. La Cadena del Esclavo lleva también el verso a tres actos, pero sobre la esclavitud en Cuba.",
+      "texto": "El Cura de Aldea también utiliza una comunidad pequeña para examinar relaciones y valores sociales mediante el teatro en verso. La Cadena del Esclavo aborda una situación de desigualdad más directamente vinculada a la esclavitud. Los Siete Niños de Ecija presenta esas diferencias a través de familias de acogida.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -35,6 +34,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ac589d20cfdad6b6",
-  "origen": "meta-web"
+  "fuente_hash": "dd1a6be7c8cd74c6",
+  "origen": "copilot-web"
 }

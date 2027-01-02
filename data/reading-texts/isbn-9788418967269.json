@@ -1,33 +1,40 @@
 {
   "id": "isbn-9788418967269",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a los lectores que buscan un recorrido exhaustivo por la depresión, entre el testimonio propio, la clínica y la historia social. Andrew Solomon reúne 704 páginas actualizadas, en la traducción de Francisco José Ramos Mena.",
+      "texto": "Conviene a quienes buscan un estudio exhaustivo sobre la depresión. Andrew Solomon combina su propia experiencia con testimonios de pacientes, médicos, científicos y filósofos a lo largo de 704 páginas.",
       "evidencias": [
         "autores",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La obra examina la enfermedad desde la clínica, la política sanitaria y la historia social. Repasa opciones farmacológicas, terapias alternativas y el impacto desigual del trastorno en distintos grupos humanos.",
+      "evidencias": [
         "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Neurociencia para vencer la depresión plantea pautas breves para modificar hábitos cotidianos, mientras que este volumen de Andrew Solomon amplía el foco hacia entrevistas médicas, políticas y farmacológicas. Frente a Terapia Racional Emotiva Conductual, cambia el manual clínico acotado por un atlas coral sobre la enfermedad y sus grupos sociales.",
+      "texto": "Dialoga con Ansiedad por su ambición ensayística, pero El demonio de la depresión pesa más por su amplitud documental y el testimonio en primera persona. Con La mente al descubierto comparte el interés por la psique, aunque cambia el foco hacia experimentos históricos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788449333422"
+        "isbn-9788432229046",
+        "isbn-9788413619200"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4b69aa0c3506933d",
+  "fuente_hash": "30bb056f1ef03e61",
   "origen": "gemini-web"
 }

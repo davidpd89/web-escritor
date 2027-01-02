@@ -4,44 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 16 años, esta primera entrega de Reality encaja con lectores de romances competitivos y relaciones fingidas. Las condiciones enfrentadas para conseguir el premio introducen una incertidumbre sentimental ligada a las estrategias de cada concursante.",
+      "texto": "El romance entre Remi Evans y Asher Hall abre la bilogía Reality. Es una lectura juvenil desde los 16 años que combina competición televisiva, alianzas forzadas y sentimientos fingidos. El dinero del premio determina las decisiones de ambos protagonistas.",
       "evidencias": [
-        "edad_recomendada",
         "saga_amazon",
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación de lectura comienza a los 16 años. Las dificultades económicas familiares, la posibilidad de ingresar en prisión y la manipulación de los sentimientos ajenos introducen conflictos que van más allá de la competición televisiva.",
-      "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 16 años, la novela plantea una competición en la que los participantes utilizan el engaño y la manipulación sentimental para alcanzar sus objetivos. Remi necesita ayudar económicamente a su padre y Asher intenta evitar la cárcel. La presión procede de esos intereses enfrentados.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Las reglas del concurso obligan a los protagonistas a colaborar mientras persiguen resultados incompatibles. La tensión romántica nace de la dificultad para distinguir entre una estrategia destinada a conseguir dinero y unos sentimientos que podrían alterar sus prioridades.",
+      "texto": "Trickster enfrenta a Remi Evans y Asher Hall en un concurso cuyo premio asciende a un millón de dólares. Para avanzar deben colaborar, aunque las condiciones de victoria de cada uno perjudican al otro. La relación fingida convierte la confianza y el enamoramiento en parte de la estrategia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Misha Zhukov debe morir mantiene la combinación de competición televisiva y conflicto amoroso. No confíes en Asher Hall establece una dinámica concreta de engaño sentimental en la que las condiciones de victoria enfrentan directamente los intereses de la pareja protagonista.",
+      "texto": "Misha Zhukov debe morir continúa Reality con una nueva pareja enfrentada por un episodio de exposición pública y otro concurso televisivo. No confíes en Asher Hall presenta primero el mecanismo de competición romántica de la serie, donde el engaño y el dinero complican la relación.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408326939"
+        "isbn-9788408298090"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "54c1c933a2258b5b",
-  "origen": "chatgpt-web"
+  "fuente_hash": "d78c5946b3f770fe",
+  "origen": "copilot-web"
 }

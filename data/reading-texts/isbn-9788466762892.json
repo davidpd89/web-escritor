@@ -1,42 +1,47 @@
 {
   "id": "isbn-9788466762892",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los lectores de 14 años encontrarán aquí los relatos míticos de Ovidio con las ilustraciones de Beatriz Martín Vidal. El volumen lleva también el trabajo de José Cayetano Navarro López.",
+      "texto": "A partir de los 14 años, interesa a lectores que quieren acercarse a los relatos mitológicos de Ovidio. Las historias presentan transformaciones de personajes en animales, árboles y rocas, dentro de una tradición literaria que ha inspirado distintas expresiones artísticas. La edición incluye ilustraciones de Beatriz Martín Vidal.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
         "sinopsis_editorial",
         "otros_papeles"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Las historias míticas giran en torno a protagonistas convertidos en árboles, animales o rocas. Esa transformación ha alimentado durante siglos a pintores, escultores, escritores y músicos.",
+      "modulo": "encaje_documentado",
+      "texto": "El libro reúne historias mitológicas articuladas alrededor de las transformaciones de sus protagonistas. Los cambios de forma, que convierten a personajes en animales, árboles o rocas, constituyen el núcleo de los relatos. La obra de Ovidio forma parte de la tradición clásica y ha servido de referencia a pintores, escultores, escritores y músicos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cartas de las heroínas da voz a Penélope, Briseida, Dido, Deianira y Medea. Metamorfosis reúne relatos de cambios de forma en una edición adaptada para lectores desde los 14 años.",
+      "texto": "Comparte con Cartas de las heroínas el universo de personajes de la mitología clásica y la obra de Ovidio. La diferencia está en el enfoque: aquellas cartas dan voz a figuras femeninas como Penélope, Dido o Medea, mientras que Metamorfosis reúne relatos centrados en los cambios de forma de sus protagonistas.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "edad_recomendada",
-        "otros_papeles"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9791370091637"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 14 años. Los relatos giran alrededor de transformaciones que afectan a los protagonistas de las historias míticas, convertidos en animales, árboles o rocas. La mitología clásica constituye el marco de estas narraciones, presentadas en una edición ilustrada.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "otros_papeles"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "df424a8963428a84",
-  "origen": "meta-web"
+  "fuente_hash": "4f5f25353725f0d2",
+  "origen": "chatgpt-web"
 }

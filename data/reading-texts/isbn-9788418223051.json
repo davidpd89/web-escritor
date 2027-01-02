@@ -1,36 +1,40 @@
 {
   "id": "isbn-9788418223051",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Bobette Buster, asesora de Pixar, Disney y Sony Animation, enseña storytelling a quien vende un producto o comparte una misión. Sus ejercicios buscan un núcleo emocional que conecte con el mundo.",
+      "texto": "Sirve a profesionales, marcas y creadores que necesitan construir un relato convincente. Bobette Buster condensa en 136 páginas diez principios narrativos apoyados en casos reales.",
       "evidencias": [
+        "autores",
+        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Generar, estructurar y dar forma a la historia y el poder del detalle resplandeciente articulan diez principios. Emprendedores, activistas, visionarios y líderes aportan estilos y temas variados.",
+      "modulo": "contenido_y_uso",
+      "texto": "Combina pautas de estructura con ejercicios prácticos para dar forma a un núcleo emocional. La traducción de Jaciento Pariente acerca estas herramientas a proyectos de comunicación y liderazgo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El diálogo de Robert McKee escucha la voz de los personajes en la página, la escena y la pantalla. Storytelling se centra, en cambio, en contar tu propia historia con conexión emocional.",
+      "texto": "Resulta más ágil y transversal que Anatomía del guión, ya que Storytelling aplica la narración a empresas y activismo además del cine. Frente a Escribir cine, prescinde del manual académico de escuela para priorizar el enfoque práctico.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788490654286"
+        "isbn-9788484284437",
+        "isbn-9788484289722"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ca65e743d8bace38",
-  "origen": "meta-web"
+  "fuente_hash": "50206eefad742822",
+  "origen": "gemini-web"
 }

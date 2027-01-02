@@ -4,7 +4,15 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 14 años, quienes leen los relatos breves de J. R. R. Tolkien encuentran aquí cinco de sus cuentos de fantasía. Egidio, el granjero de Ham y Las aventuras de Tom Bombadil forman parte del volumen. El herrero de Wootton Mayor y Hoja de Niggle lo completan.",
+      "texto": "A partir de 14 años, quien quiere a Tolkien en relatos breves tiene aquí cinco en un volumen. Incluye Egidio, el granjero de Ham, Tom Bombadil, El herrero de Wootton Mayor y Hoja de Niggle.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 14 años para estos cinco relatos de fantasía y aventuras de J. R. R. Tolkien. Incluye piezas como Egidio, el granjero de Ham, Las aventuras de Tom Bombadil y Hoja de Niggle, de tonos muy distintos. El ensayo Sobre los cuentos de hadas añade una parte teórica que puede resultar más densa para lectores jóvenes.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
@@ -12,45 +20,36 @@
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años se recomienda este volumen de 416 páginas para lectores de todas las edades según su presentación. Sus cinco relatos de fantasía y de aventuras se leen de forma independiente entre sí. El ensayo sobre los cuentos de hadas añade una lectura teórica a las historias.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "encaje_documentado",
-      "texto": "Cada relato breve reafirma el lugar de su autor como contador de historias fuera de sus novelas largas. El granjero de Ham, Tom Bombadil y el herrero de Wootton Mayor ocupan mundos distintos entre sí. Hoja de Niggle cierra una selección pensada como un único volumen.",
+      "texto": "Los cinco trabajos breves muestran a Tolkien como contador de historias fuera de sus novelas largas. Egidio, Tom Bombadil y el herrero de Wootton Mayor dan variedad de tonos y mundos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de Alan Lee se diseñaron especialmente para este volumen y se presentan como inéditas. Su epílogo acompaña la introducción de Tom Shippey y su ensayo Sobre los cuentos de hadas. La traducción corre a cargo de traductores varios en esta edición en rústica.",
+      "texto": "El volumen reúne cinco relatos en 416 páginas con ilustraciones inéditas especialmente diseñadas para esta edición. Alan Lee aporta además un epílogo propio, así que su mirada acompaña visualmente las historias. Tom Shippey firma la introducción y se incluye el ensayo Sobre los cuentos de hadas sobre la imaginación del creador de El Hobbit.",
       "evidencias": [
         "sinopsis_editorial",
-        "traduccion",
-        "edicion"
+        "autores",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En Cuentos inconclusos, sus relatos se centran en la historia de la Tierra Media y llegan con las ilustraciones de Alan Lee, de John Howe y de T. Nasmith. En La Comunidad del Anillo, la primera parte de su aventura épica también se ilustra con el trabajo de Alan Lee. Frente a ambos, estos cinco cuentos se apartan en parte de ese mundo y de su guerra para seguir a sus granjeros y a sus herreros.",
+      "texto": "Estuche Tolkien reúne El Hobbit y El Señor de los Anillos en cuatro obras maestras de gran extensión. Cuentos desde el Reino Peligroso ofrece en cambio cinco relatos breves, con Egidio, Tom Bombadil y Hoja de Niggle.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788445017319"
+        "isbn-9788445018538"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9cc852f476d330b4",
+  "fuente_hash": "4cf661780f87e979",
   "origen": "meta-web"
 }

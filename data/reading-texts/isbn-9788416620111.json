@@ -1,23 +1,29 @@
 {
   "id": "isbn-9788416620111",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Madres, padres y docentes que se preguntan cómo se forma el cerebro encontrarán la plasticidad neuronal explicada con rigor cercano. David Bueno Torrens pregunta por el estilo de vida, la sociedad, la educación y el azar.",
+      "texto": "Interesa a lectores que quieren comprender cómo se forma y modifica el cerebro a lo largo de la vida. David Bueno Torrens explica la plasticidad neuronal y examina la influencia de la biología, la educación, la sociedad y los pensamientos en su desarrollo. También plantea qué consecuencias tiene ese conocimiento para la educación de los hijos.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La plasticidad cerebral sirve de punto de partida para estudiar cómo intervienen la herencia biológica, el entorno social, la educación y las experiencias personales en la configuración del cerebro. David Bueno Torrens combina explicaciones de neurociencia con una reflexión sobre la responsabilidad individual y colectiva en el desarrollo de las personas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El cerebro del adolescente se concentra en esa etapa y en cómo acompañarla desde la familia y la escuela. Educa tu cerebro pregunta si podemos cambiarlo y optimizarlo, mientras aquí el foco es cómo se construye y se reconstruye.",
+      "texto": "Comparte con Educa tu cerebro el interés por explicar el funcionamiento cerebral y las posibilidades de modificarlo mediante nuestros hábitos. Este libro amplía el enfoque hacia la influencia de la educación, la sociedad y la biología en la construcción del cerebro, mientras que Educa tu cerebro se orienta a su optimización para una vida más plena.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425361357",
         "isbn-9788425365621"
       ]
     }
@@ -25,6 +31,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cc61728cf54c33b5",
-  "origen": "meta-web"
+  "fuente_hash": "1f7f218c1cb1de79",
+  "origen": "chatgpt-web"
 }
