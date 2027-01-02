@@ -287,6 +287,8 @@ def facet_categories(cats):
 
 
 PRICE_FIELDS = {'precio_centimos', 'precio_referencia_centimos'}
+# Lo que Amazon dijo al leer el precio (reading_amazon_market.disponibilidad_schema); sin dato no está la clave.
+DISPONIBILIDADES = {'InStock', 'PreOrder', 'BackOrder'}
 # Una oferta solo se muestra si Amazon la confirmó hace como mucho estos días; después desaparece sola.
 OFFER_MAX_DAYS = 3
 # Día del último barrido de precios (máxima fecha_verificacion con precio). Las ofertas reconfirmadas ese día
@@ -692,7 +694,8 @@ def validate(data, root, actual):
         require(isinstance(formats, list), f'{name}: formatos_compra debe ser una lista')
         seen_formats = set()
         for option in formats:
-            require(isinstance(option, dict) and set(option) - PRICE_FIELDS == {'formato', 'url', 'fuente_url', 'fecha_verificacion'}, f'{name}: formato de compra inválido')
+            require(isinstance(option, dict) and set(option) - PRICE_FIELDS - {'disponibilidad'} == {'formato', 'url', 'fuente_url', 'fecha_verificacion'}, f'{name}: formato de compra inválido')
+            require(option.get('disponibilidad', 'InStock') in DISPONIBILIDADES, name + ': disponibilidad inválida')
             for key in PRICE_FIELDS:
                 require(key not in option or (type(option[key]) is int and (50 if option.get('formato') in DIGITAL_FORMATS else 100) <= option[key] <= 100000), f'{name}: precio de formato fuera de rango')
             require(option['formato'] in FORMATS and option['formato'] not in seen_formats, f'{name}: formato duplicado o desconocido')
@@ -1527,17 +1530,41 @@ def edition_example(e, anchor=None):
         node['inLanguage'] = e['idioma']
     if e.get('traductores'):
         node['translator'] = [{'@type': 'Person', 'name': n} for n in e['traductores']]
-    o = edition_price(e, anchor)
+    o = edition_offer(e, anchor)
     if o:
-        upcoming = (e.get('fecha_publicacion') or '') > anchor
         node['offers'] = {'@type': 'Offer', 'price': f"{o['precio_centimos'] / 100:.2f}", 'priceCurrency': 'EUR',
-                          'availability': 'https://schema.org/' + ('PreOrder' if upcoming else 'InStock'),
-                          'url': amazon_es(o['url'])}
+                          **availability_schema(o, e, anchor), 'url': amazon_es(o['url'])}
     return node
 
 
 # Formato de la caja de compra -> bookFormat de schema.org (el bolsillo es una tapa blanda; schema.org no lo distingue).
 PURCHASE_FORMAT_SCHEMA = BOOK_FORMATS_SCHEMA
+
+
+def availability_schema(o, b, anchor):
+    """`availability` de la oferta: la que dio Amazon al leer ese precio, o nada. No se deduce de la fecha de salida:
+    un libro publicado puede estar agotado (02/01). Una preventa leída antes de salir el libro ya no dice nada."""
+    estado = o.get('disponibilidad')
+    if not estado or (estado == 'PreOrder' and (b.get('fecha_publicacion') or '9999') <= anchor):
+        return {}
+    return {'availability': 'https://schema.org/' + estado}
+
+
+def same_edition(b, o):
+    """¿La oferta es de la edición de esta ficha? Su mismo ISBN o, si Amazon le da un código propio, su mismo formato.
+    Un ASIN que es otro ISBN-10 es otro libro impreso, y si otra opción ya lleva este ISBN, la edición es esa."""
+    if own_isbn(b, o['url']):
+        return True
+    if any(own_isbn(b, x['url']) for x in b.get('formatos_compra') or () if x.get('url')):
+        return False
+    return o.get('formato') == b.get('formato_edicion') and not re.fullmatch(r'\d{9}[\dX]', amazon_asin(o['url']) or '')
+
+
+def edition_offer(b, anchor):
+    """Oferta vigente de esta misma edición para los datos estructurados, o None. El botón puede llevar a otro formato
+    que sí se vende; declarar ese precio bajo este ISBN es falso (02/01: unas 650 fichas, tapas con precio de Kindle)."""
+    vigentes = [o for o in purchase_formats(b) if o.get('precio_centimos') and offer_is_current(o, anchor) and same_edition(b, o)]
+    return next((o for o in vigentes if own_isbn(b, o['url'])), vigentes[0] if vigentes else None)
 
 
 def offer_schema(o, b, anchor):
@@ -1550,9 +1577,8 @@ def offer_schema(o, b, anchor):
     link = amazon_es(o.get('url') or '')
     if not (o.get('precio_centimos') and offer_is_current(o, anchor) and 'tag=' in link):
         return None
-    upcoming = (b.get('fecha_publicacion') or '') > anchor
     return {'@type': 'Offer', 'price': f"{o['precio_centimos'] / 100:.2f}", 'priceCurrency': 'EUR',
-            'availability': 'https://schema.org/' + ('PreOrder' if upcoming else 'InStock'), 'url': link}
+            **availability_schema(o, b, anchor), 'url': link}
 
 
 def format_examples(b, anchor):
@@ -1570,7 +1596,7 @@ def format_examples(b, anchor):
             continue
         seen.add(f)
         node = {'@type': 'Book', 'bookFormat': 'https://schema.org/' + PURCHASE_FORMAT_SCHEMA[f]}
-        if f == own and b.get('isbn13'):
+        if f == own and b.get('isbn13') and same_edition(b, o):
             node['isbn'] = b['isbn13']
         if offer := offer_schema(o, b, anchor):
             node['offers'] = offer
@@ -2757,7 +2783,7 @@ def en_prueba_producto(b):
 def main_offer(b, anchor):
     """Oferta a la que lleva el botón principal, con precio comprobado y vigente; None si no la hay.
 
-    Es la misma cifra que la caja de formatos muestra: el botón la repite y el JSON-LD la declara como Offer.
+    Es la misma cifra que la caja de formatos muestra y el botón repite. El JSON-LD declara la de edition_offer.
     """
     destination = amazon_destination(b)
     return next((o for o in purchase_formats(b) if o.get('precio_centimos') and destination
@@ -5515,7 +5541,8 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
-    schema={'@context':'https://schema.org','@graph':[{'@type':['Book','Product'] if offer and en_prueba_producto(b) else 'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':pais_de_autor(a)}} if pais_de_autor(a) and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if sello_real(b) else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{offer['precio_centimos']/100:.2f}",'priceCurrency':'EUR','availability':'https://schema.org/'+('PreOrder' if (b.get('fecha_publicacion') or '')>anchor else 'InStock'),'url':destination,'seller':{'@type':'Organization','name':'Amazon.es'}}} if offer else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
+    propia=edition_offer(b,anchor)
+    schema={'@context':'https://schema.org','@graph':[{'@type':['Book','Product'] if propia and en_prueba_producto(b) else 'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':pais_de_autor(a)}} if pais_de_autor(a) and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if sello_real(b) else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{propia['precio_centimos']/100:.2f}",'priceCurrency':'EUR',**availability_schema(propia,b,anchor),'url':amazon_es(propia['url']),'seller':{'@type':'Organization','name':'Amazon.es'}}} if propia else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
     if places:
         schema['@graph'][0]['contentLocation']=lugares_libro.esquema(BOOK_PLACES[b['id']])
     if charlas:

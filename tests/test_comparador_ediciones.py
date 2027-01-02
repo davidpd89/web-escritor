@@ -40,7 +40,7 @@ def edition(n, fmt='tapa-blanda', pages=300, price=1500, year=2020, sufijo='', e
     if pages:
         b['numero_paginas'] = pages
     if price:
-        b['formatos_compra'] = [{'formato': fmt, 'precio_centimos': price, 'fecha_verificacion': '2026-12-20',
+        b['formatos_compra'] = [{'formato': fmt, 'precio_centimos': price, 'fecha_verificacion': '2026-12-20', 'disponibilidad': 'InStock',
                                  'url': f'https://www.amazon.es/dp/B0SINT{n:04d}?{TAG}'}]
     if traductores:
         b['traductores'] = traductores

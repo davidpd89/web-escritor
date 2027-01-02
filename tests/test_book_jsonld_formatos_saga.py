@@ -31,8 +31,8 @@ def ficha(i, formatos, **extra):
     return b
 
 
-def formato(fmt, n, price=None, checked=HOY):
-    o = {'formato': fmt, 'url': f'https://www.amazon.es/dp/B0SINT{n:04d}?{TAG}', 'fecha_verificacion': checked}
+def formato(fmt, n, price=None, checked=HOY, **extra):
+    o = {'formato': fmt, 'url': f'https://www.amazon.es/dp/B0SINT{n:04d}?{TAG}', 'fecha_verificacion': checked, **extra}
     if price:
         o['precio_centimos'] = price
     return o
@@ -60,7 +60,8 @@ class JsonLdFormatosTest(unittest.TestCase):
     tearDown = setUp
 
     def test_con_precio_workexample_por_formato_y_offer(self):
-        b = ficha('con-precio', [formato('tapa-blanda', 1, 1895), formato('ebook', 2, 999), formato('audiolibro', 3, 2100)])
+        b = ficha('con-precio', [formato(f, n, p, disponibilidad='InStock')
+                                 for f, n, p in (('tapa-blanda', 1, 1895), ('ebook', 2, 999), ('audiolibro', 3, 2100))])
         node = book_node(render(b))
         examples = node['workExample']
         self.assertEqual([e['bookFormat'].rsplit('/', 1)[1] for e in examples], ['Paperback', 'EBook', 'AudiobookFormat'])
@@ -93,9 +94,33 @@ class JsonLdFormatosTest(unittest.TestCase):
         self.assertIn('offers', node)
 
     def test_preventa_es_preorder(self):
-        b = ficha('preventa', [formato('tapa-blanda', 8, 2000), formato('ebook', 9, 1000)], fecha_publicacion='2027-02-01')
+        b = ficha('preventa', [formato('tapa-blanda', 8, 2000, disponibilidad='PreOrder'),
+                               formato('ebook', 9, 1000, disponibilidad='PreOrder')], fecha_publicacion='2027-02-01')
         node = book_node(render(b))
         self.assertEqual({e['offers']['availability'] for e in node['workExample']}, {'https://schema.org/PreOrder'})
+
+    def test_la_disponibilidad_no_se_deduce_de_la_fecha(self):
+        for fecha in ('2020-03-01', '2027-02-01'):  # publicado y por publicar: sin dato de Amazon no se afirma nada
+            node = book_node(render(ficha('callada', [formato('tapa-blanda', 8, 2000)], fecha_publicacion=fecha)))
+            self.assertEqual(node['offers']['price'], '20.00')
+            self.assertNotIn('availability', node['offers'])
+
+    def test_una_preventa_leida_antes_de_salir_el_libro_ya_no_se_afirma(self):
+        node = book_node(render(ficha('salio', [formato('tapa-blanda', 8, 2000, disponibilidad='PreOrder')], fecha_publicacion=HOY)))
+        self.assertNotIn('availability', node['offers'])
+
+    def test_el_precio_de_otra_edicion_no_se_declara_bajo_este_isbn(self):
+        otra_tapa = dict(formato('tapa-blanda', 1, 1500), url=f'https://www.amazon.es/dp/8400000001?{TAG}')
+        for nombre, formatos in (('dura-kindle', [formato('ebook', 2, 999)]), ('otro-impreso', [otra_tapa])):
+            html = render(ficha(nombre, formatos, **({'formato_edicion': 'tapa-dura'} if nombre == 'dura-kindle' else {})))
+            self.assertNotIn('offers', book_node(html), nombre)
+            self.assertEqual(book_node(html)['@type'], 'Book', nombre)  # un Product sin oferta es inválido
+            self.assertIn('9,99' if nombre == 'dura-kindle' else '15,00', html)  # el botón sigue con su precio
+
+    def test_la_oferta_es_la_de_su_edicion_aunque_el_boton_lleve_a_otra(self):
+        node = book_node(render(ficha('varias', [formato('ebook', 2, 999), formato('tapa-blanda', 1, 1895)])))
+        self.assertEqual(node['offers']['price'], '18.95')
+        self.assertIn('B0SINT0001', node['offers']['url'])
 
     def test_saga_propia_con_posicion(self):
         builder.AUTHOR_TEXTS['autora'] = {'sagas': [{'nombre': 'Saga Sintética', 'libros': ['Libro Sintético cero', 'Libro Sintético saga']}]}
