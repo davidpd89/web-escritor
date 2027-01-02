@@ -19,7 +19,7 @@ SIN_SESION = 'https://www.bing.com/webmasters/about?siteUrl=https://davidportodi
 class Falsa:
     """Pestaña de mentira: `botones` son los que existen; cada descarga deja un CSV."""
 
-    def __init__(self, carpeta, url=b.URL, botones=('Download', 'Pages', 'Download all')):
+    def __init__(self, carpeta, url=b.URL, botones=('Download', 'Pages', 'Grounding Queries', 'Download all')):
         self.carpeta, self.url, self.botones, self.pulsados = carpeta, url, botones, []
 
     def cmd(self, *_, **__):
@@ -49,10 +49,10 @@ class Descarga(unittest.TestCase):
         self.addCleanup(tmp.cleanup)
         self.carpeta = Path(tmp.name)
 
-    def test_baja_por_dia_y_por_pagina_pero_no_las_consultas(self):
+    def test_baja_por_dia_por_pagina_y_por_consulta(self):
         p = Falsa(self.carpeta)
-        self.assertEqual(b.obtener(p, self.carpeta, dormir=lambda s: None), ['Download', 'Download all'])
-        self.assertEqual(p.pulsados, ['Download', 'Pages', 'Download all'])
+        self.assertEqual(b.obtener(p, self.carpeta, dormir=lambda s: None), ['Download', 'Download all', 'Download all'])
+        self.assertEqual(p.pulsados, ['Download', 'Pages', 'Download all', 'Grounding Queries', 'Download all'])
 
     def test_pagina_cambiada_no_es_sesion_caducada(self):
         avisar = mock.Mock()
@@ -66,7 +66,7 @@ class Descarga(unittest.TestCase):
         def avisar():
             p.url = b.WEBMASTERS + 'home'
             return True
-        self.assertEqual(len(b.obtener(p, self.carpeta, avisar, lambda s: None)), 2)
+        self.assertEqual(len(b.obtener(p, self.carpeta, avisar, lambda s: None)), 3)
 
     def test_sin_sesion_y_ya_avisado_no_espera(self):
         dormir = mock.Mock()
@@ -76,7 +76,7 @@ class Descarga(unittest.TestCase):
 
     def test_renovar_la_sesion_no_es_perderla(self):
         p, avisar = Falsa(self.carpeta, 'https://login.live.com/x'), mock.Mock()
-        self.assertEqual(len(b.obtener(p, self.carpeta, avisar, lambda s: setattr(p, 'url', b.URL))), 2)
+        self.assertEqual(len(b.obtener(p, self.carpeta, avisar, lambda s: setattr(p, 'url', b.URL))), 3)
         avisar.assert_not_called()
 
     def test_direcciones(self):
@@ -98,6 +98,17 @@ class Orden(unittest.TestCase):
         h = {'semanas': {'2026-12-19': {'copilot': {'citas': 0}}}, 'bing_ia': {}}
         self.assertEqual(self._main(h, bajar)[0], 0)
         bajar.assert_not_called()
+
+    def test_las_consultas_se_quedan_en_el_equipo(self):
+        dias = '"Date","Citations"\n' + ''.join(f'"12/{d}/2026 12:00:00 AM","1"\n' for d in range(19, 27))
+        consultas = '"Grounding Query","Citations"\n"orden de una saga","3"\n'
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(b, 'CONSULTAS', Path(tmp) / 'c'):
+            codigo, guardar, _ = self._main(v._vacio(), mock.Mock(return_value=[dias, consultas]))
+            self.assertEqual(codigo, 0)
+            self.assertEqual([f.read_text(encoding='utf-8') for f in b.CONSULTAS.iterdir()], [consultas])
+        publico = str(guardar.call_args.args[0])
+        self.assertIn("'distintas': 1", publico)
+        self.assertNotIn('orden de una saga', publico)
 
     def test_fallo_o_semana_sin_publicar_no_guarda(self):
         corto = '"Date","Citations"\n"12/20/2026 12:00:00 AM","1"\n'

@@ -7,6 +7,8 @@ David ya ha iniciado sesión. Una descarga trae tres meses: una semana perdida s
 - Si la última semana cerrada ya está guardada, termina sin abrir el navegador.
 - Sin sesión, avisa por ntfy (uno al día como mucho), deja la pestaña abierta y espera unos minutos; si nadie entra,
   la siguiente pasada lo vuelve a intentar.
+- Las consultas con las que Copilot llega a la web se quedan en este equipo (`CONSULTAS`): el histórico es público y de
+  ellas solo lleva cuántas hay.
 - Al acabar cierra su pestaña, y el Edge entero si no queda en él trabajo de nadie.
 
   python scripts/bing_web.py [--rehacer]
@@ -29,6 +31,7 @@ import visibilidad as v  # noqa: E402
 
 PUERTO = 9221
 PERFIL = str(Path(os.environ.get('LOCALAPPDATA', '.')) / f'Edge-CDP-{PUERTO}')
+CONSULTAS = Path(os.environ.get('LOCALAPPDATA', '.')) / 'web-escritor' / 'bing-consultas'
 WEBMASTERS = 'https://www.bing.com/webmasters/'
 URL = f'{WEBMASTERS}aiperformance?siteUrl=https://{v.ZONA}/'
 CARGA_S = 60       # tope para que la página pinte sus botones
@@ -126,7 +129,7 @@ def _hasta(condicion, tope, dormir=time.sleep, cada=1.0):
 
 
 def descargar(p, carpeta, dormir=time.sleep):
-    """Textos de los CSV (por día, por página). SinSesion si Bing pide entrar; SinDatos si la página ha cambiado."""
+    """Textos de los CSV (por día, por página, por consulta). SinSesion si Bing pide entrar; SinDatos si la página ha cambiado."""
     p.cmd('Browser.setDownloadBehavior', behavior='allow', downloadPath=str(carpeta))
     p.ir(URL)
     textos, vistos = [], set()
@@ -141,9 +144,8 @@ def descargar(p, carpeta, dormir=time.sleep):
             raise SinSesion
         return p.pulsar(texto)
 
-    # «Download» baja el gráfico por día; «Download all», la lista elegida. La lista por consulta no se baja: trae
-    # los textos de las consultas y de ellos no se guarda nada.
-    for pasos in (('Download',), ('Pages', 'Download all')):
+    # «Download» baja el gráfico por día; «Download all», la lista elegida.
+    for pasos in (('Download',), ('Pages', 'Download all'), ('Grounding Queries', 'Download all')):
         for paso in pasos:
             if not _hasta(lambda t=paso: pulsar(t), CARGA_S, dormir):
                 raise v.SinDatos(f'AI Performance no muestra «{paso}»: Bing ha cambiado la página o no ha cargado')
@@ -154,6 +156,14 @@ def descargar(p, carpeta, dormir=time.sleep):
         vistos.add(ruta)
         textos.append(ruta.read_text(encoding='utf-8-sig'))
     return textos
+
+
+def guardar_consultas(textos, hoy):
+    """Copia local del CSV por consulta, uno por descarga."""
+    for texto in textos:
+        if 'consultas' in v.leer_csv_bing(texto):
+            CONSULTAS.mkdir(parents=True, exist_ok=True)
+            (CONSULTAS / f'{hoy.isoformat()}.csv').write_text(texto, encoding='utf-8')
 
 
 def _avisar():
@@ -202,7 +212,9 @@ def main(argv=None, bajar=_bajar, hoy=None):
         print('copilot: al día')
         return 0
     try:
-        nuevo = v.importar_bing(bajar(), hoy)
+        textos = bajar()
+        nuevo = v.importar_bing(textos, hoy)
+        guardar_consultas(textos, hoy)
         if esperada not in nuevo['semanas']:
             raise v.SinDatos(f'Bing aún no ha publicado entera la semana {esperada}')
     except SinSesion:
