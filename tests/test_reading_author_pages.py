@@ -92,7 +92,7 @@ class AuthorPagesTest(unittest.TestCase):
         self.assertIn('rel="next"', segunda)
         self.assertIn('<nav class="catalogue-pagination catalogue-static-pagination"', segunda)  # el mismo componente que el catálogo
         self.assertIn('<h1>Autora Sur: página 2</h1>', segunda)
-        self.assertIn(f'Mostrando {SIZE + 1}–{2 * SIZE} de {len(self.books)} libros', segunda)
+        self.assertIn(f'Mostrando {SIZE + 1}–{2 * SIZE} de {len(self.books)} obras', segunda)
         graph = self.schema(segunda)['@graph']
         self.assertEqual(graph[0]['@id'], 'https://davidportodiaz.com/recomendaciones/autores/autora-sur/#person')
         self.assertEqual(graph[1]['@id'], 'https://davidportodiaz.com/recomendaciones/autores/autora-sur/pagina/2/')
@@ -136,6 +136,23 @@ class AuthorPagesContractsTest(unittest.TestCase):
                     mock.patch.object(q.build, 'publisher_records', return_value=[]), \
                     mock.patch.object(q.build, 'directory_publisher_records', return_value=[]):
                 self.assertEqual(q.retired_pages(data, root), ['recomendaciones/autores/autora-sur/pagina/3/index.html'])
+
+    def test_las_ediciones_de_una_obra_no_gastan_pagina(self):
+        """La ficha, el número de páginas y la cuarentena cuentan obras: 48 obras con una reedición caben en una página."""
+        import reading_quarantine as q
+        libros_ = libros(SIZE)
+        reedicion = dict(libros_[0], id='otra', slug='otra', titulo=libros_[0]['titulo'] + ' (Edición especial)')
+        self.assertEqual(builder.author_pages_total([*libros_, reedicion], '2026-12-23'), 1)
+        self.assertEqual(builder.author_pages_total(libros(SIZE + 1), '2026-12-23'), 2)
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / 'recomendaciones/autores/autora-sur/pagina/2/index.html'
+            f.parent.mkdir(parents=True)
+            f.write_text('x', encoding='utf-8')
+            data = {'libros': [dict(b, estado='publicado') for b in [*libros_, reedicion]]}
+            with mock.patch.object(q.build, 'author_records', return_value=[AUTORA]), \
+                    mock.patch.object(q.build, 'publisher_records', return_value=[]), \
+                    mock.patch.object(q.build, 'directory_publisher_records', return_value=[]):
+                self.assertEqual(q.retired_pages(data, Path(tmp)), ['recomendaciones/autores/autora-sur/pagina/2/index.html'])
 
     def test_wikidata_admite_el_qid_en_las_continuaciones(self):
         wspec = importlib.util.spec_from_file_location('wikidata_author_pages', ROOT / 'scripts/check-wikidata-sameas.py')
