@@ -96,6 +96,13 @@ class Homonimos(unittest.TestCase):
             # 28/12 (Albert Einstein): el año es el de la nacionalidad.
             (False, ficha(nacimiento='1879-03-14'),
              'Eva Nueva fue una física nacida en Alemania y nacionalizada estadounidense en 1940.'),
+            # 02/01 (Mikel Alonso): pocos años de diferencia, pero tampoco es el mismo lugar.
+            (True, ficha(nacimiento='1980', lugar_nacimiento='Tolosa'), 'Eva Nueva (Bilbao, 1973) es investigadora.'),
+            (False, ficha(nacimiento='1980', lugar_nacimiento='Bilbao'), 'Eva Nueva (Bilbao, 1973) es investigadora.'),
+            (False, ficha(nacimiento='1980'), 'Eva Nueva (Bilbao, 1973) es investigadora.'),
+            # Francesco Patrizi: un año y el nombre antiguo del pueblo. Ximena Santaolalla: «década de», no un año.
+            (False, ficha(nacimiento='1528', lugar_nacimiento='Cres'), 'Eva Nueva, nacida en Cherso en 1529, fue filósofa.'),
+            (False, ficha(nacimiento='1984', lugar_nacimiento='Pachuca'), 'Eva Nueva, nacida en Hidalgo en la década de 1980.'),
         ]
         for esperado, autor, texto in casos:
             with self.subTest(texto):
@@ -165,6 +172,25 @@ class Homonimos(unittest.TestCase):
         self.assertNotIn('wikidata', otro)
         self.assertEqual(report['otro']['qid'], 'Q10')  # el verificado no se pierde
         self.assertEqual(sano['wikidata'], 'Q5')
+
+    def test_los_restos_de_un_qid_soltado_se_van(self):
+        """02/01: Antonio Soler, Paul Harding y 36 más conservaban país y lugar del homónimo ya descartado."""
+        with tempfile.TemporaryDirectory() as tmp:
+            resto = {'slug': 'paul', 'nombre': 'Paul', 'pais': 'Canadá', 'pais_wikidata': 'Q16', 'lugar_nacimiento': 'Toronto'}
+            sano = {'slug': 'eva', 'nombre': 'Eva', 'wikidata': 'Q5', 'pais': 'España', 'pais_wikidata': 'Q29'}
+            report = {'paul': {'qid': None, 'motivo': 'homónimo', 'descartados': ['Q7']},
+                      'eva': {'qid': 'Q5', 'motivo': 'escritor', 'descartados': ['Q4']}}
+            self.assertEqual(enrich.soltar_homonimos({'autores': [resto, sano]}, report, Path(tmp), HOY), 1)
+        self.assertEqual(resto, {'slug': 'paul', 'nombre': 'Paul'})
+        self.assertEqual(report['paul']['descartados'], ['Q7'])
+        self.assertEqual(sano['pais'], 'España')
+
+    def test_ninguna_ficha_publicada_lleva_datos_de_un_homonimo_descartado(self):
+        raiz = Path(__file__).resolve().parents[1]
+        report = json.loads((raiz / 'data/reading-authors-wikidata.json').read_text(encoding='utf-8'))
+        autores = json.loads((raiz / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+        mal = {a['slug']: r for a in autores if (r := enrich.restos_de_identidad(a, report.get(a['slug']) or {}))}
+        self.assertEqual(mal, {}, 'python scripts/enrich-reading-authors.py los quita (soltar_homonimos)')
 
     def test_el_nombre_principal_gana_al_alias_entre_escritores(self):
         """25/12: Emily Brontë (14 libros) salía «ambiguo (2)» porque Charlotte la llevaba de alias."""
