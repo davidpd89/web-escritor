@@ -615,6 +615,14 @@ HOMONIMOS = {
     'isbn-9789464992793': {'VA': 'Varios autores'},
     # 01/01/2027: el historiador de la Antigüedad tardía; «Robot salvaje» y «¡El hilo lo es todo!» son del ilustrador.
     'isbn-9788430623402': {'Peter Brown': 'Peter Robert Lamont Brown'},
+    # 02/01/2027: la tienda firma un tomo con el autor de otra serie; la portada impresa dice el bueno. No se deduce solo
+    # de los demás tomos: una serie puede cambiar de autor de verdad (Astérix, Millennium).
+    'isbn-9791388103711': {'Rumiko Takahashi': 'Naoki Urasawa'},
+    'isbn-9788426445032': {'Davis': 'Quino'},
+    # Txano y Óscar 7, 8 y 9: la ilustradora no es la presentadora de «Yo sí que como», y el escritor es el de los demás tomos.
+    'isbn-9788412109382': {'Xarpa Books': 'Julio Santos', 'Patricia Pérez': 'Patricia Pérez Redondo'},
+    'isbn-9788412382907': {'Xarpa Books': 'Julio Santos', 'Patricia Pérez': 'Patricia Pérez Redondo'},
+    'isbn-9788412382921': {'Xarpa Books': 'Julio Santos', 'Patricia Pérez': 'Patricia Pérez Redondo'},
 }
 
 
@@ -622,6 +630,22 @@ def separar_homonimos(ident, names) -> list[str]:
     """Las firmas de un libro con cada homónimo por su nombre completo (`HOMONIMOS`). Idempotente."""
     tabla = HOMONIMOS.get(ident, {})
     return list(dict.fromkeys(n for n in (tabla.get(name, name) for name in names or []) if n))
+
+
+NOMBRE_DE_SELLO = re.compile(r'\b(?:editorial|ediciones|edicions|editores|publishing|books|press)\b', re.I)
+
+
+def sin_editorial_firmante(names, editorial) -> list[str]:
+    """Las firmas sin la propia editorial del libro cuando firma junto a una persona («Mark Twain» y «Susaeta Ediciones»).
+
+    Solo si el nombre es a la vez el de la editorial del libro y el de un sello: «Canal de Isabel II» o «DK» pueden ser
+    autores de lo que editan. Si no queda nadie con nombre propio, se deja. Idempotente."""
+    names = list(names or [])
+    sello = _fold(str(editorial or ''))
+    if not sello or not NOMBRE_DE_SELLO.search(str(editorial)):
+        return names
+    quedan = [n for n in names if _fold(str(n)) != sello]
+    return quedan if any(_fold(str(n)) not in _COLLECTIVE for n in quedan) else names
 
 
 def split_authors(names) -> list[str]:

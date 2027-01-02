@@ -165,6 +165,16 @@ class AutoresRetiradosTest(unittest.TestCase):
         self.assertNotIn(base + 'viva/', reglas)
         self.assertEqual(rw.reglas_sellos([], retiradas), [])
 
+    def test_la_pagina_que_sobra_de_un_autor_va_a_su_ficha(self):
+        """Juntar ediciones deja a un autor con menos páginas (02/01/2027): la última no puede acabar en 404."""
+        b = 'recomendaciones/'
+        todos = [f'{b}{r}index.html' for r in ('autores/', 'autores/ana/', 'autores/ana/pagina/2/', 'editoriales/', 'editoriales/sello/')]
+        registro = [{'url': f'/{b}{r}'} for r in ('autores/ana/pagina/2/', 'autores/ana/pagina/3/', 'autores/sin-ficha/pagina/2/',
+                                                  'autores/pagina/9/', 'editoriales/sello/pagina/2/')]
+        self.assertEqual(tabla(rw.reglas_continuaciones(todos, registro)), {
+            f'/{b}autores/ana/pagina/3/': f'/{b}autores/ana/', f'/{b}autores/ana/pagina/3': f'/{b}autores/ana/',
+            f'/{b}editoriales/sello/pagina/2/': f'/{b}editoriales/sello/', f'/{b}editoriales/sello/pagina/2': f'/{b}editoriales/sello/'})
+
     def test_la_edicion_retirada_va_a_la_que_queda(self):
         """Al reunir dos ediciones de una obra, la retirada pasaba a 404 (121 fichas el 30/12)."""
         base = 'recomendaciones/libros/'

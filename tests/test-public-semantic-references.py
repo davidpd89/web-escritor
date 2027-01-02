@@ -22,6 +22,9 @@ ARIA_IDREF_ATTRS = {
     "aria-labelledby",
     "aria-owns",
 }
+ARIA_REF_ATTRS = ARIA_IDREF_ATTRS | {"aria-activedescendant"}
+AUDITED_TAGS = {"a", "button", "dialog"}
+SPECIAL_TAGS = INTERACTIVE_TAGS | {"img", "label", "form"}
 VOID_TAGS = {
     "area", "base", "br", "col", "embed", "hr", "img", "input", "link",
     "meta", "param", "source", "track", "wbr",
@@ -40,6 +43,10 @@ class Node:
 
 
 class AuditParser(HTMLParser):
+    # Lee la caché de eventos si otra pasada ya la calentó, pero no la escribe: «Contratos del catálogo» no la calienta
+    # y grabar las 71.000 páginas triplicaba lo que tarda (scripts/html_eventos.py, SOLO_LEER).
+    SOLO_LEER = True
+
     def __init__(self, source: Path):
         super().__init__(convert_charrefs=True)
         self.source = source
@@ -51,8 +58,10 @@ class AuditParser(HTMLParser):
         self.stack: List[Node] = []
         self.errors: List[str] = []
 
-    def _attrs(self, attrs) -> Dict[str, str]:
-        return {k.lower(): (v or "") for k, v in attrs}
+    @staticmethod
+    def _attrs(attrs) -> Dict[str, str]:
+        # html.parser ya entrega en minúsculas la etiqueta y los nombres de atributo (también al reproducir la caché).
+        return {k: (v or "") for k, v in attrs} if attrs else {}
 
     def _hay_texto(self) -> None:
         for node in reversed(self.stack):
@@ -70,27 +79,42 @@ class AuditParser(HTMLParser):
                 return node
         return None
 
+    # Con 71.000 páginas este contrato iba a 800-900 s de sus 900 (02/01: dos rojos seguidos de «Contratos del catálogo»
+    # sin ningún dato mal). Además de no grabar la caché (SOLO_LEER), cada etiqueta hace solo lo que le toca
+    # (los atributos que casi ninguna lleva se miran con isdisjoint, sin crear conjuntos) y el texto se descarta sin
+    # strip() cuando su padre ya tiene nombre. Mismos errores y mismo orden: tests/test-public-integrity-guards-unit.py.
     def handle_starttag(self, tag: str, attrs):  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1
-        tag = tag.lower()
         a = self._attrs(attrs)
-        line, _ = self.getpos()
+        line = self.getpos()[0]
         node = Node(tag, a, line)
-        if tag in {"a", "button", "dialog"} or "role" in a or "data-reading-catalogue" in a:  # lo que mira audit()
+        if a:
+            if tag in AUDITED_TAGS or "role" in a or "data-reading-catalogue" in a:  # lo que mira audit()
+                self.nodes.append(node)
+
+            element_id = a.get("id")
+            if element_id and (element_id := element_id.strip()):
+                self.ids.setdefault(element_id, []).append(line)
+
+            if not ARIA_REF_ATTRS.isdisjoint(a):
+                for attr in ARIA_IDREF_ATTRS & a.keys():
+                    raw = a[attr].strip()
+                    if raw:
+                        for token in raw.split():
+                            self.refs.append((attr, token, line, tag))
+                active_desc = a.get("aria-activedescendant", "").strip()
+                if active_desc:
+                    self.refs.append(("aria-activedescendant", active_desc, line, tag))
+        elif tag in AUDITED_TAGS:
             self.nodes.append(node)
 
-        element_id = a.get("id", "").strip()
-        if element_id:
-            self.ids.setdefault(element_id, []).append(line)
+        if tag in SPECIAL_TAGS:
+            self._special_starttag(tag, a, line)
 
-        for attr in ARIA_IDREF_ATTRS & a.keys():
-            raw = a.get(attr, "").strip()
-            if raw:
-                for token in raw.split():
-                    self.refs.append((attr, token, line, tag))
-        active_desc = a.get("aria-activedescendant", "").strip()
-        if active_desc:
-            self.refs.append(("aria-activedescendant", active_desc, line, tag))
+        if tag not in VOID_TAGS:
+            self.stack.append(node)
 
+    def _special_starttag(self, tag: str, a: Dict[str, str], line: int) -> None:
+        """Lo que solo miran img, label, a, form y las etiquetas interactivas (las demás no pasan por aquí)."""
         if tag == "img" and a.get("alt", "").strip():
             self._hay_texto()
 
@@ -120,23 +144,25 @@ class AuditParser(HTMLParser):
                         f"<{ancestor.tag}> from line {ancestor.line}"
                     )
 
-        if tag not in VOID_TAGS:
-            self.stack.append(node)
-
     def handle_startendtag(self, tag: str, attrs):
         self.handle_starttag(tag, attrs)
-        if self.stack and self.stack[-1].tag == tag.lower():
+        if self.stack and self.stack[-1].tag == tag:
             self.stack.pop()
 
     def handle_endtag(self, tag: str):
-        tag = tag.lower()
-        for i in range(len(self.stack) - 1, -1, -1):
-            if self.stack[i].tag == tag:
-                del self.stack[i:]
+        stack = self.stack
+        if stack and stack[-1].tag == tag:  # lo normal: cierra la última abierta
+            stack.pop()
+            return
+        for i in range(len(stack) - 1, -1, -1):
+            if stack[i].tag == tag:
+                del stack[i:]
                 return
 
     def handle_data(self, data: str):
-        if data.strip():
+        # Si la etiqueta abierta ya tiene texto, sus antecesores también (_hay_texto): nada que apuntar.
+        stack = self.stack
+        if stack and not stack[-1].con_texto and data and not data.isspace():
             self._hay_texto()
 
     def audit(self) -> List[str]:  # skipcq: PY-R1000 - heredada, refactor con hash idéntico en la orden P2-1

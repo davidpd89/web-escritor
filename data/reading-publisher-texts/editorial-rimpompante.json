@@ -1,8 +1,8 @@
 {
   "slug": "editorial-rimpompante",
   "identificado": true,
-  "intro": "Editorial Rimpompante es un sello editorial independiente español, sin integración conocida en un gran grupo editorial, que opera desde 2021 y se dedica principalmente a la literatura infantil y juvenil. Su catálogo reúne cuentos ilustrados, relatos de aventuras, fantasía y obras orientadas a valores y educación emocional, con distribución física en papel en España e impresión bajo demanda en distintos formatos.",
-  "historia": "Editorial Rimpompante inició su actividad en 2021 como un proyecto centrado en la edición infantil con sede operativa vinculada a España. Desde sus inicios ha articulado su propuesta en torno a servicios personalizados de publicación para escritores e ilustradores, abarcando corrección, maquetación, diseño de cubierta, gestión de ISBN y difusión en librerías y canales digitales.\n\nSu catálogo se ha ampliado de forma sostenida hasta superar los trescientos títulos registrados en bases bibliográficas españolas, con presencia de obras de autoría contemporánea como Lidia Andrés Peña, Maya Palacios, Laura Lastra Asperilla o Brenda Casiano. En su oferta editorial conviven títulos de ficción infantil, aventuras y fantasía con propuestas centradas en la empatía, el aprendizaje y la gestión de emociones.\n\nAdemás del libro impreso, el sello contempla ediciones electrónicas y audiolibros, así como acciones de promoción vinculadas a presentaciones y notas de prensa.",
+  "intro": "Editorial Rimpompante es un sello español independiente, con sede en Sevilla, activo desde 2021 y especializado en literatura infantil y juvenil. Publica cuentos ilustrados, álbumes en tapa dura, relatos de aventuras y fantasía y obras centradas en valores y educación emocional. Su actividad incluye servicios de publicación para autores, distribución física en papel en España e impresión bajo demanda para otros mercados.",
+  "historia": "Editorial Rimpompante comenzó su actividad en 2021 como editorial infantil con sede en Sevilla. Su propuesta se dirige a escritores que ya tienen un cuento terminado e ilustrado, a autores con un manuscrito pendiente de ilustración y a quienes parten de una idea inicial. Para estos perfiles ofrece servicios personalizados de publicación y packs editoriales, además de un plan de marketing para cada libro.\n\nEl catálogo está formado sobre todo por cuentos y relatos infantiles de autores contemporáneos, entre ellos Lidia Andrés Peña, Maya Palacios, Laura Lastra Asperilla, Brenda Casiano, Elena Ogando Pena y Judit Vabad. Entre los títulos recientes figuran Lucas y la puerta escondida, Ratitos danzados, Maya cambia el cuento, ¿Dónde está tu papá? y Marcos el tigre miedoso que aprendió a ser valiente. Las historias combinan aventura, fantasía y misterio con temas como los miedos, la empatía, la superación y las relaciones familiares.\n\nLa editorial declara que destina el 1 % del precio de venta sin IVA de los libros comprados en librerías a asociaciones españolas de apoyo a la infancia. También presenta sus libros como obras con valores y enseñanzas para lectores infantiles.",
   "fundacion": 2021,
   "colecciones": [
     {
@@ -29,29 +29,42 @@
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Editorial Rimpompante?",
-      "respuesta": "Opera como sello independiente bajo su propia denominación y no figura integrado en un gran grupo editorial español."
+      "respuesta": "Opera bajo su propia denominación como sello independiente y no figura integrado en un gran grupo editorial español."
     },
     {
-      "pregunta": "¿Cuándo se fundó Editorial Rimpompante?",
-      "respuesta": "Los directorios especializados del sector sitúan su fundación en 2021."
+      "pregunta": "¿Cuándo se fundó Editorial Rimpompante y dónde está su sede?",
+      "respuesta": "Su fundación se sitúa en 2021 y su sede está en Sevilla."
     },
     {
-      "pregunta": "¿Qué tipo de autores y libros publica Editorial Rimpompante?",
-      "respuesta": "Publica principalmente literatura infantil y juvenil, con cuentos ilustrados, aventuras, fantasía y relatos centrados en valores, entre ellos obras de Lidia Andrés Peña, Maya Palacios y Laura Lastra Asperilla."
+      "pregunta": "¿Qué tipo de libros publica Editorial Rimpompante?",
+      "respuesta": "Publica literatura infantil y juvenil, sobre todo cuentos ilustrados, aventuras, fantasía y relatos sobre valores y emociones, como Lucas y la puerta escondida de Lidia Andrés Peña y Maya cambia el cuento de Elena Ogando Pena."
     },
     {
       "pregunta": "¿Acepta manuscritos Editorial Rimpompante?",
-      "respuesta": "En su sitio web oficial ofrece vías de publicación para autores con cuentos ilustrados o manuscritos pendientes de ilustración mediante servicios editoriales personalizados."
+      "respuesta": "Sí. Su web permite enviar manuscritos infantiles, tanto cuentos terminados e ilustrados como textos pendientes de ilustración."
     },
     {
       "pregunta": "¿Qué colecciones tiene Editorial Rimpompante?",
-      "respuesta": "En bases bibliográficas españolas aparecen colecciones como Triceratops, El gato león, Rimpompante, Si no lo leo no lo creo y Chihuahua."
+      "respuesta": "En las bases bibliográficas aparecen Triceratops, El gato león, Rimpompante, Si no lo leo no lo creo y Chihuahua."
     }
   ],
+  "manuscritos": {
+    "texto": "Acepta manuscritos de literatura infantil a través de su web. Se dirige a autores con un cuento terminado e ilustrado, con un texto pendiente de ilustración o con una idea inicial, y ofrece servicios personalizados de publicación.",
+    "url": "https://www.rimpompante.com/manuscrito/"
+  },
+  "sede": "Sevilla",
+  "web_leida": {
+    "url": "https://www.rimpompante.com/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Editorial Rimpompante",
       "url": "https://www.rimpompante.com/"
+    },
+    {
+      "titulo": "Envíanos tu manuscrito - Editorial Rimpompante",
+      "url": "https://www.rimpompante.com/manuscrito/"
     },
     {
       "titulo": "Todos los libros de Editorial Rimpompante",
@@ -70,6 +83,6 @@
       "url": "https://saposyprincesas.elmundo.es/ocio-en-casa/lectura-libros-ninos/rimpompante-editorial-infantil"
     }
   ],
-  "fecha_revision": "2026-12-26",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }

@@ -1,58 +1,92 @@
 {
   "slug": "editorial-universitas",
   "identificado": true,
-  "intro": "Editorial Universitas es un sello editorial español con sede en Madrid, integrado en la sociedad Editorial Universitas, S.L. Su catálogo reúne obras académicas, manuales universitarios y ensayos, con especial presencia en derecho, educación, ciencias sociales, historia y política, además de incursiones en narrativa como la ciencia ficción y la ficción histórica. Combina publicaciones en formato impreso y digital orientadas a docencia, investigación y público general.",
-  "historia": "Editorial Universitas desarrolla su actividad en Madrid como sello independiente bajo la sociedad Editorial Universitas, S.L., con domicilio en la calle Sor Ángela de la Cruz, 43, piso 1, puerta 2, y presencia en el directorio de editores de la Comunidad de Madrid. Sin pertenecer a un gran grupo editorial, su evolución se ha articulado en torno a la edición universitaria, jurídica y de ciencias sociales, con registros bibliográficos que se remontan al menos a finales de los años noventa.\n\nA lo largo de su trayectoria ha consolidado un fondo amplio en los canales de distribución librera españoles, con especial peso de las líneas de Derecho, Historia, Educación y estudios sociales. En el ámbito jurídico destaca la serie sobre Derecho constitucional español firmada por José Antonio Alonso de Antonio y Ángel Luis Alonso de Antonio, con ediciones escalonadas en 2013, 2023 y 2026.\n\nEn su etapa más reciente ha ampliado su catálogo hacia la docencia conectada con la tecnología, el trabajo social y las relaciones internacionales, con obras como Asistentes de inteligencia artificial generativa en la universidad, España e Israel, 40 años caminando juntos e Inanna: Del mito sumerio a la conciencia de silicio, manteniendo ediciones impresas y digitales.",
+  "intro": "Editorial Universitas es una editorial española independiente con sede en Madrid, vinculada a la sociedad Editorial Universitas, S.L., constituida en 1988. Está especializada en libros universitarios, manuales docentes, ensayos y publicaciones de investigación. Su catálogo abarca derecho, educación, economía, comunicación, historia, psicología, política y trabajo social. También publica obras de narrativa y divulgación. Cuenta con más de 1.000 títulos y 700 autores, y ofrece servicios de edición, corrección, diseño y distribución en papel y formato digital.",
+  "historia": "Editorial Universitas desarrolla su actividad en Madrid a través de Editorial Universitas, S.L., sociedad constituida el 28 de julio de 1988. La editorial está especializada en publicaciones universitarias y materiales destinados a la docencia y la investigación. Su trayectoria se ha centrado en el derecho, las ciencias sociales y las humanidades, con especial atención a los manuales de educación superior y a las asignaturas de la Universidad Nacional de Educación a Distancia (UNED).\n\nA lo largo de su actividad ha reunido un fondo de más de 1.000 títulos y ha trabajado con más de 700 autores. Entre sus publicaciones jurídicas figuran los manuales de Derecho constitucional español de José Antonio Alonso de Antonio y Ángel Luis Alonso de Antonio, así como investigaciones sobre derechos fundamentales, organización territorial, derecho romano y administración pública. También ha publicado obras de Antonio Torres del Moral, Consuelo Maqueda Abreu, Remedios Morán Martín y Antonio López Peláez. Su catálogo incorpora colecciones especializadas en constitucionalismo comparado, bioética, derecho mercantil, comunicación y ciencias sociales.\n\nEn sus publicaciones recientes ha ampliado la atención a la inteligencia artificial aplicada a la enseñanza, la innovación educativa, el deporte, la geografía y las relaciones internacionales. Entre sus títulos figuran Asistentes de inteligencia artificial generativa en la universidad, Deporte, educación y sociedad y España e Israel, 40 años caminando juntos. La editorial gestiona la preparación de originales, corrección, diseño, trámites de ISBN y depósito legal, contratos de edición y distribución física y digital. También incorpora publicaciones académicas a Dialnet.",
+  "fundacion": 1988,
   "colecciones": [
     {
+      "nombre": "Colección Constitucional Comparado",
+      "descripcion": "Publica investigaciones sobre derecho constitucional, sistemas políticos, derechos fundamentales, migraciones, libertad religiosa y constitucionalismo europeo e iberoamericano."
+    },
+    {
+      "nombre": "Colección Derecho y Justicia Global",
+      "descripcion": "Reúne estudios jurídicos sobre constitucionalismo, justicia, derechos y transformaciones de los ordenamientos legales en distintos países."
+    },
+    {
       "nombre": "Colección Bioética y Pensamiento Jurídico",
-      "descripcion": "Reúne estudios y reflexiones sobre ética aplicada, filosofía del derecho y cuestiones jurídicas."
+      "descripcion": "Agrupa investigaciones sobre bioética, filosofía del derecho, responsabilidad jurídica y problemas éticos relacionados con las normas y las instituciones."
     },
     {
-      "nombre": "Derecho",
-      "descripcion": "Agrupa manuales, tratados y monografías sobre derecho constitucional, civil, histórico y procesal."
+      "nombre": "Colección Mundo Digital",
+      "descripcion": "Publica estudios sobre comunicación audiovisual, medios digitales, publicidad, periodismo e innovación tecnológica en la comunicación."
     },
     {
-      "nombre": "Historia",
-      "descripcion": "Incluye ensayos y obras de divulgación o investigación histórica y geopolítica."
+      "nombre": "Colección Ciencias Sociales",
+      "descripcion": "Reúne investigaciones y ensayos sobre sociedad, políticas públicas, educación, instituciones y procesos de transformación social."
+    },
+    {
+      "nombre": "Colección Praxis",
+      "descripcion": "Agrupa publicaciones orientadas al estudio y la aplicación práctica de conocimientos profesionales y académicos."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Editorial Universitas?",
-      "respuesta": "Opera de forma independiente bajo la razón social Editorial Universitas, S.L., con sede en la calle Sor Ángela de la Cruz, 43, en Madrid, y teléfono de contacto 91 563 36 52."
+      "respuesta": "Editorial Universitas opera como editorial independiente bajo la sociedad Editorial Universitas, S.L., constituida en 1988. Tiene su sede en Madrid y está especializada en publicaciones universitarias y académicas."
     },
     {
-      "pregunta": "¿Qué tipo de autores publica Editorial Universitas?",
-      "respuesta": "Publica principalmente docentes, juristas e investigadores universitarios, como José Antonio Alonso de Antonio, Ángel Luis Alonso de Antonio, Francisco José Morales Yago y Esther Raya Diez, junto a firmas de ensayo y narrativa como Bailey Nomi y Alfredo Hidalgo Lavié."
+      "pregunta": "¿Cuándo se fundó Editorial Universitas?",
+      "respuesta": "La sociedad Editorial Universitas, S.L. se constituyó el 28 de julio de 1988. La editorial señala una trayectoria de más de cuatro décadas vinculada al libro universitario."
     },
     {
-      "pregunta": "¿Cuáles son las líneas principales de su catálogo?",
-      "respuesta": "Sus áreas centrales son el derecho constitucional y público, la educación, el trabajo social, la historia y la política, complementadas por títulos de comunicación, relaciones internacionales y divulgación académica."
+      "pregunta": "¿Qué autores y libros publica Editorial Universitas?",
+      "respuesta": "Entre sus autores figuran José Antonio Alonso de Antonio, Ángel Luis Alonso de Antonio, Antonio Torres del Moral, Francisco José Morales Yago, Esther Raya Diez y Antonio López Peláez. Publica manuales de derecho constitucional, historia, educación y trabajo social, además de investigaciones sobre inteligencia artificial, comunicación y relaciones internacionales."
     },
     {
-      "pregunta": "¿Acepta manuscritos Editorial Universitas?",
-      "respuesta": "Gestiona propuestas y consultas editoriales a través de su canal oficial en universitas.es y del correo universitas@universitas.es, donde conviene verificar requisitos de formato, coedición y publicación antes de enviar un original."
+      "pregunta": "¿Editorial Universitas publica libros para estudiantes de la UNED?",
+      "respuesta": "Sí. Dispone de una sección dedicada a la Universidad Nacional de Educación a Distancia, con manuales y materiales de estudio sobre derecho, historia, geografía, educación, ingeniería y otras disciplinas. Entre sus títulos figuran Historia del mundo contemporáneo. Curso de acceso directo (UNED) y Geografía de la percepción y el comportamiento."
+    },
+    {
+      "pregunta": "¿Cómo se puede publicar un libro en Editorial Universitas?",
+      "respuesta": "La editorial recibe consultas de autores interesados en publicar mediante el formulario de contacto de su web. Ofrece servicios de corrección, maquetación, diseño de cubierta, evaluación de textos, gestión de ISBN y depósito legal, contratos y distribución. Las condiciones concretas de cada proyecto se acuerdan con la editorial."
     }
   ],
+  "manuscritos": {
+    "texto": "Editorial Universitas atiende propuestas de autores interesados en publicar libros, especialmente obras universitarias, manuales, ensayos y trabajos de investigación. El contacto inicial se realiza mediante el formulario de su página web, seleccionando la opción Editar libro y explicando el proyecto. La editorial ofrece asesoramiento sobre preparación del original, evaluación, condiciones de edición y distribución.",
+    "url": "https://universitas.es/contacta/"
+  },
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://universitas.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "Editorial Universitas - Web oficial",
+      "titulo": "Editorial Universitas - Presentación y servicios editoriales",
+      "url": "https://universitas.es/editorial/"
+    },
+    {
+      "titulo": "Editorial Universitas - Catálogo y novedades",
       "url": "https://universitas.es/"
     },
     {
-      "titulo": "Avisos Legales - Editorial Universitas",
-      "url": "https://universitas.es/avisos-legales/"
+      "titulo": "Editorial Universitas - Colección Constitucional Comparado",
+      "url": "https://universitas.es/categoria-producto/coleccion-constitucional-comparado/"
     },
     {
-      "titulo": "Editorial Universitas | Portal del Lector - Comunidad de Madrid",
-      "url": "https://www.comunidad.madrid/portal-lector/editores/editorial-universitas"
+      "titulo": "Editorial Universitas - Publicaciones para la UNED",
+      "url": "https://universitas.es/categoria-producto/uned/"
     },
     {
-      "titulo": "Todos los libros de Editorial Universitas, S.L. - TodosTusLibros",
-      "url": "https://www.todostuslibros.com/editoriales/editorial-universitas-s-l_75619"
+      "titulo": "Editorial Universitas - Contacto",
+      "url": "https://universitas.es/contacta/"
+    },
+    {
+      "titulo": "Editorial Universitas, S.L. - Información empresarial de Iberinform",
+      "url": "https://www.iberinform.es/empresa/460033/editorial-universitas"
     }
   ],
-  "fecha_revision": "2026-12-26",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "copilot-web"
 }

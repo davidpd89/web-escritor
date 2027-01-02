@@ -110,8 +110,10 @@ def _ruta(directorio: Path, clave: str) -> Path:
     return directorio / clave[:2] / f'{clave}.z'
 
 
-def eventos(texto: str, convert_charrefs: bool = True, directorio: Path | None = None) -> list[tuple]:
-    """Eventos de `texto`, de la caché si existe; si no, tokeniza y guarda (escritura atómica)."""
+def eventos(texto: str, convert_charrefs: bool = True, directorio: Path | None = None,
+            grabar: bool = True) -> list[tuple] | None:
+    """Eventos de `texto`, de la caché si existe; si no, tokeniza y guarda (escritura atómica). Con `grabar=False`,
+    None si no están (quien llama tokeniza sin grabar: ver HTMLParser.SOLO_LEER)."""
     if directorio is None:
         return tokenizar(texto, convert_charrefs)
     ruta = _ruta(directorio, _clave(texto, convert_charrefs))
@@ -120,6 +122,8 @@ def eventos(texto: str, convert_charrefs: bool = True, directorio: Path | None =
         return marshal.loads(zlib.decompress(ruta.read_bytes()))  # skipcq: BAN-B302
     except (OSError, ValueError, EOFError, TypeError, zlib.error):
         pass   # ausente o corrupto: se tokeniza y se reescribe
+    if not grabar:
+        return None
     evs = tokenizar(texto, convert_charrefs)
     ruta.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(dir=ruta.parent, suffix='.tmp')
@@ -175,9 +179,15 @@ class HTMLParser(_hp.HTMLParser):
     """`html.parser.HTMLParser` que reproduce los eventos de la caché cuando puede.
 
     Una subclase que solo mira unas etiquetas las declara en `SOLO`: ve los mismos eventos de esas etiquetas y de su
-    contenido, sin trocear el resto de la página (getpos() no vale entonces)."""
+    contenido, sin trocear el resto de la página (getpos() no vale entonces).
+
+    Con `SOLO_LEER = True` reproduce lo que ya esté en la caché, pero una página que no esté se tokeniza de verdad sin
+    grabarla: grabar cuesta más que tokenizar (grabar los eventos, comprimirlos y escribir: 31 s frente a 10 s en
+    1.500 fichas) y solo compensa si otro contrato vuelve a leer esa página. 02/01: el de referencias semánticas, el
+    primero en arrancar y el único que recorre las 71.000 páginas, no acababa en sus 900 s con la caché fría."""
 
     SOLO: tuple[str, ...] = ()
+    SOLO_LEER: bool = False
 
     def __init__(self, *, convert_charrefs: bool = True):
         super().__init__(convert_charrefs=convert_charrefs)
@@ -199,7 +209,10 @@ class HTMLParser(_hp.HTMLParser):
                 or not _cacheable(type(self))):
             self.__real = True
             return super().feed(data)
-        evs = eventos(data, self.__convert, directorio)
+        evs = eventos(data, self.__convert, directorio, grabar=not self.SOLO_LEER)
+        if evs is None:            # SOLO_LEER y la página no está en la caché
+            self.__real = True
+            return super().feed(data)
         corte = next((i for i, e in enumerate(evs) if e[0] == _CLOSE), None)
         if corte is None:          # caché sin marca de cierre (versión distinta): se tokeniza de verdad
             self.__real = True

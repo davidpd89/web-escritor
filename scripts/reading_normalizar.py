@@ -13,7 +13,7 @@ import re
 import unicodedata
 from datetime import date
 
-from reading_intake_core import Y_EN_NOMBRE, _drop_repeated, clean_author, clean_title, split_authors, strip_shouting
+from reading_intake_core import Y_EN_NOMBRE, _drop_repeated, clean_author, clean_title, sin_editorial_firmante, split_authors, strip_shouting
 from reading_signos import reparar_signos, tildes_sueltas
 from reading_titles import fix_mojibake
 
@@ -131,6 +131,7 @@ def normalizar_autores(book):
         if nombre and nombre not in limpios:
             limpios.append(nombre)
     limpios = [nombre for nombre in limpios if nombre.casefold() not in RESTOS_DE_AUTOR] or limpios
+    limpios = sin_editorial_firmante(limpios, book.get('editorial'))
     return _set(book, 'autores', limpios) if limpios else 0
 
 

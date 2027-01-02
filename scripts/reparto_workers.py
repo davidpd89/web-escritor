@@ -281,6 +281,22 @@ def reglas_otra_grafia(todos, registro=None, apuntadas=()):
     return reglas
 
 
+def reglas_continuaciones(todos, registro=None):
+    """301 de …/pagina/N/ de un autor o un sello que ya no llega a tantas páginas, a su ficha. Juntar las ediciones de cada
+    obra (02/01/2027) dejó a Jane Austen y a otros nueve autores con una página menos."""
+    if registro is None:
+        registro = json.loads(REGISTRO.read_text(encoding='utf-8'))['entries']
+    todos, reglas = set(todos), []
+    for seccion in ('autores', 'editoriales'):
+        retiradas = []
+        for e in registro:
+            hit = re.fullmatch(rf'(/recomendaciones/{seccion}/[^/]+/)pagina/[0-9]+/', e['url'])
+            if hit and hit[1][1:] + 'index.html' in todos:
+                retiradas.append({'url': e['url'], 'sustituidaPor': [hit[1]]})
+        reglas += reglas_retiradas(todos, retiradas, seccion)
+    return reglas
+
+
 def reglas_oficios(todos, registro=None):
     """301 de quien traduce, ilustra, narra o actúa y perdió su página: a la de su nombre completo si ahora está ahí
     («Kirsti Baggethun» → «Kirsti Baggethun Kristensen»), y si no, a la lista de su oficio.
@@ -565,6 +581,7 @@ def repartir(dist, out, plan):  # skipcq: PY-R1000 - pasos secuenciales del repa
     todos = {r for rs in asignacion.values() for r in rs}
     unidas = reglas_autores(todos) + reglas_sellos(todos)
     retiradas = reglas_por_worker(reglas_generos(todos) + unidas + reglas_oficios(todos) + reglas_ediciones(todos)
+                                  + reglas_continuaciones(todos)
                                   + reglas_sagas(todos, lambda rel: (dist / rel).read_text(encoding='utf-8'))
                                   + reglas_otra_grafia(todos, apuntadas={r.split()[0] for r in unidas}), plan)
     for w, rels in asignacion.items():

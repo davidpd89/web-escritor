@@ -2,7 +2,7 @@
   "slug": "lom-ediciones",
   "identificado": true,
   "intro": "LOM Ediciones es una editorial independiente chilena con sede en Santiago, fundada en 1990, que opera bajo su propia estructura sin pertenecer a un gran grupo editorial. Publica ensayo, ciencias sociales, historia, política, derechos humanos, arte, diseño y literatura chilena y latinoamericana, además de títulos infantiles y juveniles. Su catálogo reúne obras como Malestar en el trabajo, América Latina moderna?, Dibujo en Chile y Libertad sindical y derechos humanos.",
-  "historia": "LOM Ediciones nació en 1990 en Santiago de Chile, coincidiendo con el inicio de la transición democrática, impulsada por Paulo Slachevsky y Silvia Aguilera. El nombre remite a la palabra lom, asociada al sol en idioma yagán, y su proyecto inicial se orientó al rescate de la memoria y de la historia social, política y cultural de las últimas décadas del siglo XX.\n\nA lo largo de su trayectoria ha mantenido un perfil independiente y ha tejido redes de cooperación editorial en el ámbito iberoamericano. En 1994 firmó un acuerdo de edición simultánea con sellos como Ediciones Era en México, Ediciones Trilce en Uruguay y Txalaparta en España, y forma parte de espacios de editores independientes.\n\nSu catálogo combina literatura y reflexión académica o crítica, con autores como Pedro Lemebel, Enrique Lihn, Augusto Monterroso, Georges Perec y Claudio Bertoni, junto a firmas vinculadas a la investigación y el ensayo como Jorge Larraín, Elizabeth Lira y Hugo Rojas. En el ámbito de reconocimientos, en 2025 la obra Algarabía, de Rafael Rubio, publicada por el sello, figuró entre las ganadoras de los Premios Mejores Obras Literarias en Chile.",
+  "historia": "LOM Ediciones nació en 1990 en Santiago de Chile, al inicio de la transición democrática, impulsada por Paulo Slachevsky y Silvia Aguilera. El nombre remite a la palabra lom, asociada al sol en idioma yagán, y su proyecto se orientó al rescate de la memoria y de la historia social, política y cultural de las últimas décadas del siglo XX.\n\nA lo largo de su trayectoria ha mantenido un perfil independiente y ha tejido redes de cooperación editorial en el ámbito iberoamericano. En 1994 firmó un convenio de edición simultánea con Ediciones Era en México, Ediciones Trilce en Uruguay y Txalaparta en España, y mantiene presencia en ferias y encuentros del libro como La Furia del Libro en Santiago.\n\nSu catálogo combina narrativa, poesía y ensayo o investigación en sociología, historia, derecho y política, con autores como Pedro Lemebel, Enrique Lihn, Augusto Monterroso, Georges Perec y Claudio Bertoni, junto a firmas como Jorge Larraín, Elizabeth Lira, Hugo Rojas y Gabriel Salazar. En 2025, Algarabía, de Rafael Rubio, editada por el sello, figuró entre las ganadoras de los Premios Mejores Obras Literarias en Chile.",
   "fundacion": 1990,
   "colecciones": [
     {
@@ -11,17 +11,21 @@
     },
     {
       "nombre": "Narrativa y poesía",
-      "descripcion": "Agrupa ficción, crónica y obra poética de autores chilenos, latinoamericanos y traducciones seleccionadas."
+      "descripcion": "Agrupa ficción, crónica, teatro y obra poética de autores chilenos, latinoamericanos y traducciones seleccionadas."
     },
     {
       "nombre": "Sin Norte",
       "descripcion": "Línea vinculada al catálogo del sello asociada a textos de análisis político y pensamiento crítico."
+    },
+    {
+      "nombre": "Actuel Marx",
+      "descripcion": "Línea temática vinculada a estudios críticos y teoría social en el catálogo del sello."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece LOM Ediciones?",
-      "respuesta": "No pertenece a un gran conglomerado mediático; es una editorial independiente con sede en Santiago de Chile que opera bajo su propio sello."
+      "respuesta": "No pertenece a un gran grupo editorial; es una editorial independiente con sede en Santiago de Chile que opera bajo su propia estructura."
     },
     {
       "pregunta": "¿Quién fundó LOM Ediciones y en qué año?",
@@ -29,17 +33,34 @@
     },
     {
       "pregunta": "¿Qué autores y temáticas destacan en su catálogo?",
-      "respuesta": "Combina literatura con ensayo e investigación en sociología, historia, política, derechos humanos y arte; entre los nombres asociados al sello figuran Pedro Lemebel, Enrique Lihn, Jorge Larraín, Elizabeth Lira y Hugo Rojas."
+      "respuesta": "Combina literatura con ensayo e investigación en sociología, historia, política, derechos humanos y arte; entre los nombres vinculados al sello figuran Pedro Lemebel, Enrique Lihn, Jorge Larraín, Elizabeth Lira y Hugo Rojas."
+    },
+    {
+      "pregunta": "¿Acepta manuscritos LOM Ediciones?",
+      "respuesta": "En su sitio web figura una página específica de procedimiento de manuscritos que indica que la recepción de obras para evaluación se encuentra cerrada."
     },
     {
       "pregunta": "¿Tiene presencia editorial fuera de Chile?",
-      "respuesta": "Sí, mantiene distribución y convenios internacionales, además de contar con títulos catalogados en bases y librerías de España."
+      "respuesta": "Sí, mantiene acuerdos y circulación internacional, además de contar con cientos de títulos catalogados en bases y librerías de España."
     }
   ],
+  "manuscritos": {
+    "texto": "Su sección de procedimiento de manuscritos indica que la recepción de obras para evaluación está cerrada.",
+    "url": "https://lom.cl/pages/procedimiento-manuscritos"
+  },
+  "sede": "Santiago",
+  "web_leida": {
+    "url": "https://lom.cl/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Historia - LOM Chile",
       "url": "https://lom.cl/pages/historia"
+    },
+    {
+      "titulo": "Procedimiento Manuscritos - Lom Ediciones",
+      "url": "https://lom.cl/pages/procedimiento-manuscritos"
     },
     {
       "titulo": "LOM Ediciones - Wikipedia, la enciclopedia libre",
@@ -54,6 +75,6 @@
       "url": "https://publishnews.es/chile-otorga-sus-premios-literarios-2025/"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "gemini-web"
 }

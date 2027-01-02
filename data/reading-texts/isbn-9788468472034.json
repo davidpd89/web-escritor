@@ -1,39 +1,50 @@
 {
   "id": "isbn-9788468472034",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Haber agredido a un dragón celestial pone en apuros a la banda, para lectores desde los 9 años. Cada vez más acorralados, ven llegar al almirante Kizaru, el Mono Amarillo, y la isla se convierte en trampa mortal.",
+      "texto": "Desde los 9 años, encaja con seguidores del volumen 52 de One Piece. Eiichiro Oda lleva a la banda al límite tras atacar a un dragón celestial, con la traducción de Daruma Serveis Lingüistics S.L.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "autores",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Orientado a partir de 9 años, este episodio endurece el cerco sobre los protagonistas. La presencia del almirante Kizaru convierte la isla en un escenario de amenaza constante para piratas ajenos al choque.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La trampa mortal de la isla ocupa 208 páginas desde los 9 años. Otros piratas involucrados sin haber hecho nada amplían el cerco dentro de la historia de piratas que buscan el tesoro.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un episodio de asedio donde cada movimiento reduce el margen de escape. El conflicto gira en torno a resistir una ofensiva desproporcionada sin perder la cohesión del grupo.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "One Piece nº 062 reúne a la banda tras dos años separada rumbo al Nuevo Mundo por la isla de los hombres pez. Aquí todavía están acorralados tras agredir a un dragón celestial, con Kizaru llegando.",
+      "texto": "Conecta con One Piece nº 051: Las 11 Supernovas por el cruce de tripulaciones, pero abandona la exploración previa para centrarse en el cerco. En One Piece nº 053: La condición de Rey se prolonga el golpe anímico tras la dispersión del equipo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788468476391"
+        "isbn-9788468472041",
+        "isbn-9788468472027"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9dc3bd7d48fdf7da",
-  "origen": "meta-web"
+  "fuente_hash": "1b298ad05025c6b3",
+  "origen": "gemini-web"
 }

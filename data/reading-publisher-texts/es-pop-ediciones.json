@@ -2,7 +2,7 @@
   "slug": "es-pop-ediciones",
   "identificado": true,
   "intro": "Es Pop Ediciones es una editorial independiente española con sede en Madrid, dirigida desde 2008 por Óscar Palmer, crítico y traductor de cómic y libros. No forma parte de un grupo editorial mayor. Publica biografías, ensayos y crónicas culturales centradas en la cultura popular, con atención a la música, el cine, el cómic, los videojuegos y la historia social y cultural de los siglos XX y XXI.",
-  "historia": "Es Pop Ediciones inició su actividad en 2008 bajo la dirección de Óscar Palmer Yáñez, nacido en Capdepera en 1975 y vinculado profesionalmente a la crítica y la traducción de cómic y libros. La marca Es Pop Ediciones quedó registrada en España ese mismo año a nombre de Palmer. Desde sus primeros títulos, el sello se orientó a la no ficción sobre cultura popular, con traducciones de obras publicadas originalmente en inglés y una presencia destacada de la biografía musical. Entre los libros de esa etapa figura Los trapos sucios, de Neil Strauss, sobre Mötley Crüe, publicado en 2008.\n\nSu catálogo posterior ha mantenido esa línea e incorpora ensayo sobre cine, cómic, música y videojuegos, además de crónicas e historias orales. Ha publicado Marvel Comics, de Sean Howe; La plaga de los cómics, de David Hajdu; Maestros del Doom, sobre la creación de id Software; Soy Ozzy, autobiografía de Ozzy Osbourne; Todo el mundo adora nuestra ciudad, historia oral del grunge; Señores del caos, sobre el black metal noruego; y Hollywood gótico y Halloween, de David J. Skal. También edita narrativa y cómic vinculados al terror y al humor, como Los espantajos, de Richard Sala.",
+  "historia": "Es Pop Ediciones inició su actividad en 2008 bajo la dirección de Óscar Palmer Yáñez, nacido en Capdepera en 1975 y vinculado profesionalmente a la crítica y la traducción de cómic y libros. La marca Es Pop Ediciones quedó registrada en España ese mismo año a nombre de Palmer. Desde sus primeros títulos, el sello se orientó a la no ficción sobre cultura popular, con traducciones de obras publicadas originalmente en inglés y una presencia destacada de la biografía musical. Entre los libros de esa etapa figura Los trapos sucios, de Neil Strauss, sobre Mötley Crüe, publicado en 2008.\n\nSu catálogo posterior ha mantenido esa línea e incorpora ensayo sobre cine, cómic, música y videojuegos, además de crónicas e historias orales. Ha publicado Marvel Comics, de Sean Howe; La plaga de los cómics, de David Hajdu; Maestros del Doom, sobre la creación de id Software; Soy Ozzy, autobiografía de Ozzy Osbourne; Todo el mundo adora nuestra ciudad, historia oral del grunge; Señores del caos, sobre el black metal noruego; y Hollywood gótico y Halloween, de David J. Skal. También edita narrativa y cómic vinculados al terror y al humor, como Los espantajos, de Richard Sala, y títulos fuera de colección como Ayer enterramos a un niño en Palma, de Tomeu Canyelles.",
   "fundacion": 2008,
   "colecciones": [
     {
@@ -16,6 +16,10 @@
     {
       "nombre": "Colección Sepia",
       "descripcion": "Ediciones ilustradas de textos breves de autores clásicos, como Los muertos, de James Joyce, Lady Susan, de Jane Austen, y El monstruo, de Stephen Crane."
+    },
+    {
+      "nombre": "Valdemar/Es Pop",
+      "descripcion": "Línea de narrativa de género publicada junto a Valdemar, con títulos como A la cara, de Christa Faust, y Capturado, de Neil Cross."
     }
   ],
   "faq": [
@@ -33,10 +37,27 @@
     },
     {
       "pregunta": "¿Qué autores ha publicado Es Pop Ediciones?",
-      "respuesta": "Entre sus autores figuran Neil Strauss, Sean Howe, David Hajdu, David J. Skal, Chuck Klosterman, Ozzy Osbourne y Richard Sala."
+      "respuesta": "Entre sus autores figuran Neil Strauss, Sean Howe, David Hajdu, David J. Skal, Chuck Klosterman, Ozzy Osbourne, Rob Halford y Richard Sala."
+    },
+    {
+      "pregunta": "¿Qué colecciones tiene Es Pop Ediciones?",
+      "respuesta": "Su línea principal es Es Pop Ensayo. También ha publicado la Colección Pulpo Negro, de novela negra, la Colección Sepia, de clásicos breves ilustrados, y títulos de narrativa en Valdemar/Es Pop."
     }
   ],
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://espop.es/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
+    {
+      "titulo": "Quiénes somos / Manifiesto – Es Pop Ediciones",
+      "url": "https://espop.es/quienes-somos-manifiesto/"
+    },
+    {
+      "titulo": "Es Pop Ediciones",
+      "url": "https://espop.es/"
+    },
     {
       "titulo": "Palmer, Óscar - Library of Congress",
       "url": "https://id.loc.gov/authorities/names/no2013073633.html"
@@ -44,14 +65,6 @@
     {
       "titulo": "Pequeña y mediana edición: la jungla de papel - La Casa Encendida",
       "url": "https://www.lacasaencendida.es/en/talks/pequena-y-mediana-edicion-la-jungla-de-papel"
-    },
-    {
-      "titulo": "Cowboy Song by Graeme Thomson (Es Pop Ediciones) - Fonts In Use",
-      "url": "https://fontsinuse.com/uses/38316/cowboy-song-by-graeme-thomson-es-pop-edicione"
-    },
-    {
-      "titulo": "Por mal camino - National Library of Australia",
-      "url": "https://catalogue.nla.gov.au/catalog/6541045"
     },
     {
       "titulo": "Los muertos by James Joyce - Open Library",
@@ -62,6 +75,6 @@
       "url": "https://openlibrary.org/books/OL47089869M"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "meta-web"
 }

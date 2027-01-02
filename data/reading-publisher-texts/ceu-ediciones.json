@@ -1,74 +1,92 @@
 {
   "slug": "ceu-ediciones",
   "identificado": true,
-  "intro": "CEU Ediciones es el sello editorial de la Fundación Universitaria San Pablo CEU, integrado en el grupo educativo CEU con sede en Madrid. Publica libros académicos, manuales universitarios, ensayo, filosofía, historia, política y revistas científicas vinculadas a la actividad docente e investigadora de sus centros, con un catálogo que supera los mil títulos registrados en ISBN.",
-  "historia": "CEU Ediciones actúa como el brazo editorial de la Fundación Universitaria San Pablo CEU, entidad vinculada a la red de centros y universidades del grupo CEU en España y miembro de la Unión de Editoriales Universitarias Españolas. A través de este sello se canaliza la producción científica y humanística de sus facultades, institutos y centros de investigación, además de obras de divulgación y pensamiento.\n\nSu catálogo abarca áreas como historia, filosofía, educación, derecho, comunicación, sociología y humanismo cristiano, junto con publicaciones periódicas como las revistas Doxa y Constelaciones. En el ámbito de los autores y títulos que integran su recorrido reciente figuran nombres como Marcello Pera, Gregorio Luri, Javier Barraycoa Martínez, José Manuel Otero Novas o Rafael Núñez Huesca, además de ensayos como La nación sin autoestima o Memoria de la Dictadura y de la Transición.\n\nEn los últimos años ha reforzado su presencia en el ensayo contemporáneo con la convocatoria del Premio CEU Ediciones de Ensayo Sapientia Cordis, iniciado en 2023 y dotado con 15.000 euros, cuya tercera edición distinguió a Rafael Núñez Huesca y que en 2026 abrió su cuarta convocatoria.",
+  "intro": "CEU Ediciones es el sello editorial de la Fundación Universitaria San Pablo CEU, perteneciente al grupo educativo CEU, con sede en Madrid. Su actividad editorial tiene antecedentes desde la década de 1970 y adoptó la marca CEU Ediciones en 2006. Publica libros universitarios, ensayos, manuales académicos y revistas científicas sobre filosofía, historia, política, educación, derecho, economía, literatura y humanismo cristiano. Entre sus autores figuran Marcello Pera, Gregorio Luri, Rafael Núñez Huesca y José Manuel Otero Novas.",
+  "historia": "CEU Ediciones es el sello de la Fundación Universitaria San Pablo CEU, institución educativa fundada en 1933 por la Asociación Católica de Propagandistas, cuyo principal impulsor fue Ángel Herrera Oria. La actividad editorial de la Fundación se remonta a la década de 1970, mientras que CEU Ediciones comenzó a utilizarse como marca editorial en 2006 para reunir las publicaciones de los distintos centros educativos del grupo. Forma parte de la Unión de Editoriales Universitarias Españolas y mantiene su sede en Madrid.\n\nSu catálogo comprende manuales universitarios, investigaciones, monografías, ensayos y publicaciones periódicas. Las colecciones abarcan historia, filosofía, educación, derecho, economía, comunicación, literatura, arquitectura, música y ciencias de la salud. También publica trabajos vinculados a instituciones del CEU, como el Instituto de Humanidades Ángel Ayala y el Congreso Católicos y Vida Pública. Entre sus revistas académicas figuran Doxa Comunicación y Constelaciones. La dirección editorial está a cargo de Ana Rodríguez de Agüero y Delgado.\n\nEn el ámbito del ensayo contemporáneo publica a Marcello Pera, Gregorio Luri, Javier Barraycoa Martínez, José Manuel Otero Novas, Aquilino Cayuela y Rafael Núñez Huesca. Entre sus títulos recientes figuran Derechos humanos y cristianismo, Pedagogismo, Humanismo cristiano y Memoria de la Dictadura y de la Transición. Desde 2023 convoca el Premio CEU Ediciones de Ensayo Sapientia Cordis, dotado con 15.000 euros y la publicación de la obra ganadora. Su tercera edición, fallada en 2026, distinguió a Rafael Núñez Huesca por La nación sin autoestima y concedió accésits a Javier Redondo Jordán y Ricardo Calleja Rovira.",
+  "fundacion": 2006,
   "colecciones": [
     {
+      "nombre": "Sapientia Cordis",
+      "descripcion": "Publica ensayos de filosofía, historia, política y humanidades que examinan cuestiones sociales, culturales y antropológicas, incluidos los trabajos reconocidos por el Premio CEU Ediciones de Ensayo Sapientia Cordis."
+    },
+    {
       "nombre": "Historia y Pensamiento",
-      "descripcion": "Reúne obras situadas entre la historia, la filosofía y las ciencias sociales sobre procesos históricos e ideas de la tradición occidental."
+      "descripcion": "Reúne estudios históricos, ensayos filosóficos y obras de ciencias sociales dedicadas a acontecimientos del pasado y a las ideas que han configurado la civilización occidental."
     },
     {
-      "nombre": "Revistas",
-      "descripcion": "Agrupa publicaciones periódicas académicas y especializadas del entorno universitario del grupo, con opciones en acceso abierto."
-    },
-    {
-      "nombre": "Constelaciones",
-      "descripcion": "Integra números y monografías vinculadas a la revista de arquitectura de la Universidad CEU San Pablo."
+      "nombre": "Ciencias de la Educación",
+      "descripcion": "Agrupa investigaciones y publicaciones académicas sobre pedagogía, formación del profesorado, métodos educativos y relaciones entre educación y humanidades."
     },
     {
       "nombre": "CEU-CEFAS",
-      "descripcion": "Publicaciones y cuadernos asociados a la actividad de formación y análisis del centro CEU-CEFAS."
+      "descripcion": "Publica estudios, informes y cuadernos relacionados con el análisis político, social, económico y cultural desarrollado por el centro CEU-CEFAS."
+    },
+    {
+      "nombre": "Derecho",
+      "descripcion": "Incluye manuales universitarios, investigaciones jurídicas y estudios especializados sobre distintas ramas del derecho y su aplicación."
+    },
+    {
+      "nombre": "Literatura",
+      "descripcion": "Reúne estudios de crítica literaria, historia de la literatura y análisis de obras y autores de la tradición literaria europea."
     }
   ],
   "faq": [
     {
-      "pregunta": "¿A qué grupo pertenece CEU Ediciones?",
-      "respuesta": "Pertenece a la Fundación Universitaria San Pablo CEU, dentro del grupo educativo CEU, y figura en la Unión de Editoriales Universitarias Españolas."
+      "pregunta": "¿A qué grupo editorial pertenece CEU Ediciones?",
+      "respuesta": "CEU Ediciones pertenece a la Fundación Universitaria San Pablo CEU, institución educativa vinculada a la Asociación Católica de Propagandistas. Es el sello editorial del grupo CEU, que integra universidades, colegios y otros centros educativos en España. También forma parte de la Unión de Editoriales Universitarias Españolas."
     },
     {
-      "pregunta": "¿Qué tipo de autores y temas publica CEU Ediciones?",
-      "respuesta": "Publica principalmente docentes, investigadores y ensayistas en materias como filosofía, historia, política, educación, ciencias sociales y humanismo cristiano, con títulos como Derechos humanos y cristianismo o Pedagogismo."
+      "pregunta": "¿Cuándo se fundó CEU Ediciones?",
+      "respuesta": "CEU Ediciones nació como marca editorial en 2006 para reunir la producción bibliográfica de los centros de la Fundación Universitaria San Pablo CEU. Su actividad editorial tiene antecedentes desde la década de 1970. La Fundación CEU fue creada en 1933."
     },
     {
-      "pregunta": "¿Qué colecciones o líneas editoriales tiene?",
-      "respuesta": "Mantiene líneas temáticas y colecciones como Historia y Pensamiento, CEU-CEFAS, Constelaciones y Revistas, además de catálogos por disciplinas universitarias."
+      "pregunta": "¿Qué autores y libros publica CEU Ediciones?",
+      "respuesta": "Publica ensayos de Marcello Pera, autor de Derechos humanos y cristianismo; Rafael Núñez Huesca, autor de La nación sin autoestima; Gregorio Luri y Fausto di Biase, autores de Pedagogismo; y José Manuel Otero Novas, autor de Humanismo cristiano. También figuran en su catálogo Javier Barraycoa Martínez, Aquilino Cayuela, José Miguel Ortí Bordás, Esther Sestelo Longueira y Ricardo Calleja Rovira."
     },
     {
-      "pregunta": "¿Convoca algún premio literario o de ensayo?",
-      "respuesta": "Sí, convoca el Premio CEU Ediciones de Ensayo Sapientia Cordis, creado en 2023 y dotado con 15.000 euros más la publicación de la obra ganadora."
+      "pregunta": "¿Qué colecciones tiene CEU Ediciones?",
+      "respuesta": "Entre sus colecciones actuales figuran Sapientia Cordis, Historia y Pensamiento, Ciencias de la Educación, CEU-CEFAS, Derecho, Literatura, Comunicación, Economía y Empresa, Areté y Familia y Vida. También mantiene colecciones relacionadas con la actividad académica e investigadora de las universidades y centros del CEU."
     },
     {
-      "pregunta": "¿Cómo se gestionan los originales para el premio del sello?",
-      "respuesta": "Para el Premio de Ensayo Sapientia Cordis, las bases contemplan el envío de obras inéditas en español por correo electrónico a ceuediciones@ceu.es, sujetas a revisión por pares y fallo del jurado."
+      "pregunta": "¿Qué es el Premio CEU Ediciones de Ensayo Sapientia Cordis?",
+      "respuesta": "Es un premio de ensayo convocado desde 2023 por CEU Ediciones, dotado con 15.000 euros y la publicación de la obra ganadora. En 2026, su tercera edición premió La nación sin autoestima, de Rafael Núñez Huesca, y concedió accésits a Coordenadas del Paraíso, de Javier Redondo Jordán, y Aventurar la libertad, de Ricardo Calleja Rovira. La cuarta convocatoria admitió obras inéditas en español de hasta 80.000 palabras hasta el 13 de septiembre de 2026."
     }
   ],
+  "manuscritos": {
+    "texto": "CEU Ediciones recibe propuestas de publicación que somete a evaluación externa antes de que su consejo editorial decida sobre su aceptación. Los originales deben ajustarse a las normas de publicación y al libro de estilo disponibles en la página oficial de la editorial. No establece un plazo fijo de respuesta.",
+    "url": "https://www.ceuediciones.es/editorial/"
+  },
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://www.ceuediciones.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
-    {
-      "titulo": "CEU Ediciones",
-      "url": "https://www.ceuediciones.es/"
-    },
     {
       "titulo": "La editorial - CEU Ediciones",
       "url": "https://www.ceuediciones.es/editorial/"
+    },
+    {
+      "titulo": "CEU Ediciones - Unión de Editoriales Universitarias Españolas",
+      "url": "https://www.une.es/UNE-Fundacion-Universitaria-San-Pablo-CEU"
+    },
+    {
+      "titulo": "CEU Ediciones - Historia editorial y catálogo en Torrossa",
+      "url": "https://www.torrossa.com/es/publishers/ceu-ediciones.html"
     },
     {
       "titulo": "Historia y Pensamiento - CEU Ediciones",
       "url": "https://www.ceuediciones.es/coleccion/pensamiento/"
     },
     {
-      "titulo": "Fundación Universitaria San Pablo CEU - Wikipedia",
-      "url": "https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Universitaria_San_Pablo_CEU"
+      "titulo": "Sapientia Cordis - CEU Ediciones",
+      "url": "https://www.ceuediciones.es/coleccion/sapientia-cordis/"
     },
     {
-      "titulo": "Todos los libros de Fundación Universitaria San Pablo CEU",
-      "url": "https://www.todostuslibros.com/editoriales/fundacion-universitaria-san-pablo-ceu_78290"
-    },
-    {
-      "titulo": "CEU Ediciones - Unión de Editoriales Universitarias Españolas",
-      "url": "https://www.une.es/UNE-Fundacion-Universitaria-San-Pablo-CEU"
+      "titulo": "Rafael Núñez Huesca, ganador del III Premio CEU Ediciones de Ensayo Sapientia Cordis",
+      "url": "https://www.ceuediciones.es/blog/rafael-nunez-huesca-ganador-del-iii-premio-ceu-ediciones-de-ensayo-sapientia-cordis-por-la-nacion-sin-autoestima/"
     }
   ],
-  "fecha_revision": "2026-12-26",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "copilot-web"
 }

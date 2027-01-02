@@ -1,63 +1,88 @@
 {
   "slug": "editorial-maxtor",
   "identificado": true,
-  "intro": "Editorial Maxtor es un sello editorial español con sede en Valladolid, vinculado a Editorial Gráficas Maxtor, fundado en 1999 y con raíces en una trayectoria de librería e imprenta de varias décadas. Publica principalmente reediciones de obras históricas y clásicas, ediciones facsímiles, ensayo, filosofía, derecho, religión y narrativa, con presencia en librerías y bases bibliográficas de España.",
-  "historia": "Editorial Maxtor nació en Valladolid en 1999 a partir de un proyecto ligado al comercio librero y a la reproducción de fondo, en continuidad con una actividad de librería, imprenta y edición asentada en el sector del libro español.\n\nSu estructura operativa se vincula con Editorial Gráficas Maxtor, que integra servicios de artes gráficas, impresión y edición en la provincia de Valladolid, facilitando tiradas cortas, recuperaciones documentales y ediciones bajo demanda. Esta articulación industrial ha permitido sostener un fondo amplio en catálogos españoles, con miles de referencias registradas en bases como TodosTusLibros.\n\nA lo largo de su evolución, el sello ha combinado la historia local y regional, especialmente de Valladolid y Castilla y León, con tratados jurídicos, obras de pensamiento, música y literatura clásica. Entre los títulos asociados a su catálogo figuran El Alma de La Toga de Ángel Ossorio, Discurso sobre el origen de la desigualdad entre los hombres de Jean-Jacques Rousseau, El libro de los condenados de Charles Fort, Historia de la música de Henri Lavoix y narraciones de Edgar Allan Poe como Las Aventuras de Arthur Gordon Pym y El Escarabajo de Oro y Otros Cuentos.",
+  "intro": "Editorial Maxtor es un sello editorial español fundado en 1999 en Valladolid, vinculado a Editorial Gráficas Maxtor. Está especializado en la recuperación de libros antiguos mediante ediciones facsímiles y reediciones de obras descatalogadas. Su catálogo abarca historia, filosofía, literatura clásica, derecho, religión, ciencias y tradiciones populares. Publica textos de autores como Edgar Allan Poe, Jean-Jacques Rousseau, Charles Fort y Ángel Ossorio. También edita estudios regionales y obras relacionadas con el patrimonio histórico de Castilla y León.",
+  "historia": "Editorial Maxtor inició su actividad editorial en 1999 en Valladolid, como continuación de un negocio dedicado al libro antiguo y de ocasión. Sus antecedentes se remontan a la venta de libros usados en el Pasaje Gutiérrez y a una librería situada posteriormente en la calle Gondomar. En 1989, el establecimiento se trasladó a la calle Fray Luis de León. Maximiano San José figura como gerente de Editorial Gráficas Maxtor. En 2001 comenzó la incorporación de maquinaria propia para producir ediciones facsímiles.\n\nLa editorial se especializó en recuperar obras antiguas, descatalogadas o difíciles de conseguir, reproduciendo sus características originales. Su catálogo reúne textos históricos, filosóficos, jurídicos, científicos, religiosos y literarios. Entre sus publicaciones figuran Discurso sobre el origen de la desigualdad entre los hombres, de Jean-Jacques Rousseau; El libro de los condenados, de Charles Fort; Diccionario infernal, de Jacques Collin de Plancy; El alma de la toga, de Ángel Ossorio; y obras narrativas de Edgar Allan Poe. También edita estudios sobre Valladolid, Castilla y León y otras regiones españolas.\n\nEn 2017, Gráficas Maxtor amplió sus servicios de impresión y encuadernación para otras editoriales y autores interesados en la autoedición. En septiembre de 2025, la gestión de la librería Máxtor pasó al equipo de Libros del Páramo, S.L., relacionado con las editoriales Páramo y Underdog Ventures y la distribuidora La Sombra de Caín. El establecimiento adoptó el nombre Máxtor-La Sombra de Caín, mientras que la actividad editorial y gráfica mantiene su identidad propia.",
   "fundacion": 1999,
   "colecciones": [
     {
-      "nombre": "General",
-      "descripcion": "Línea de fondo del sello en bases bibliográficas españolas que agrupa reediciones históricas, ensayos, obras clásicas y volúmenes de temática variada sin adscripción a una serie monográfica cerrada."
+      "nombre": "Edición facsímil",
+      "descripcion": "Recupera libros antiguos y descatalogados de historia, ciencias, filosofía, religión, artes y oficios mediante reproducciones que conservan las características de las ediciones originales."
     },
     {
-      "nombre": "Historia local y facsímiles",
-      "descripcion": "Conjunto de recuperaciones documentales, crónicas y estudios centrados en Valladolid, Castilla y León y el patrimonio escrito, orientados a investigadores, instituciones y lectores interesados en memoria histórica."
+      "nombre": "Maxtor Classics",
+      "descripcion": "Reúne reediciones de obras de literatura y pensamiento clásico de autores de distintas épocas y tradiciones culturales."
     },
     {
-      "nombre": "Clásicos, filosofía y derecho",
-      "descripcion": "Línea temática compuesta por tratados jurídicos, textos filosóficos, ensayos de pensamiento y narrativa clásica recuperados en ediciones accesibles para el mercado español."
+      "nombre": "Clásicos universales",
+      "descripcion": "Agrupa obras de autores clásicos de la literatura y el pensamiento, recuperadas para su lectura en nuevas ediciones."
+    },
+    {
+      "nombre": "Obras fundamentales de la filosofía",
+      "descripcion": "Colección dedicada a textos filosóficos de diferentes periodos históricos, con obras de pensadores clásicos y modernos."
+    },
+    {
+      "nombre": "Las mejores poesías de los mejores poetas",
+      "descripcion": "Reúne selecciones de poesía de autores de distintas épocas y tradiciones literarias."
+    },
+    {
+      "nombre": "Historia local y regional",
+      "descripcion": "Línea editorial dedicada a crónicas, monografías, documentos históricos y estudios sobre Valladolid, Castilla y León y otras localidades españolas."
     }
   ],
   "faq": [
     {
-      "pregunta": "¿A qué grupo o sociedad pertenece Editorial Maxtor?",
-      "respuesta": "Está vinculada a Editorial Gráficas Maxtor, proyecto editorial e impresor radicado en la provincia de Valladolid que combina artes gráficas, producción de libros y actividad de librería en el mercado español."
+      "pregunta": "¿A qué grupo editorial pertenece Editorial Maxtor?",
+      "respuesta": "Editorial Maxtor está vinculada a Editorial Gráficas Maxtor, empresa dedicada a la edición, impresión y encuadernación de libros en Valladolid. En 2025, la gestión de la librería Máxtor pasó a Libros del Páramo, S.L., pero este cambio corresponde al establecimiento librero y no implica una integración acreditada del sello editorial en ese grupo."
     },
     {
-      "pregunta": "¿Cuándo se fundó Editorial Maxtor y cuál es su origen?",
-      "respuesta": "Se constituyó como sello editorial en 1999 en Valladolid, apoyándose en una trayectoria previa vinculada a la librería y a la impresión de obras históricas y de fondo."
+      "pregunta": "¿Quién fundó Editorial Maxtor y cuándo comenzó a publicar?",
+      "respuesta": "Editorial Maxtor comenzó su actividad en 1999 en Valladolid, a partir de un negocio de librería especializado en libros antiguos y de ocasión. Maximiano San José figura como gerente de Editorial Gráficas Maxtor, empresa que desarrolló su actividad de impresión facsimilar desde 2001."
     },
     {
       "pregunta": "¿Qué tipo de libros publica Editorial Maxtor?",
-      "respuesta": "Su catálogo reúne reediciones de clásicos, facsímiles, estudios de historia local, ensayo, filosofía, derecho, religión y narrativa, con miles de títulos inventariados en bases de librerías españolas."
+      "respuesta": "Su especialidad son las ediciones facsímiles y las reediciones de libros antiguos o descatalogados. Publica obras de historia, filosofía, derecho, literatura, religión, medicina, música, ciencias y tradiciones populares, además de estudios históricos regionales."
     },
     {
-      "pregunta": "¿Qué autores destacan en su catálogo?",
-      "respuesta": "En su fondo aparecen figuras como Edgar Allan Poe, Jean-Jacques Rousseau, Charles Fort, Henri Lavoix y Ángel Ossorio, junto a cronistas y especialistas en historia de Valladolid."
+      "pregunta": "¿Qué autores y libros destacan en el catálogo de Editorial Maxtor?",
+      "respuesta": "Su fondo incluye a Edgar Allan Poe, con Las aventuras de Arthur Gordon Pym y El escarabajo de oro y otros cuentos; Jean-Jacques Rousseau, con Discurso sobre el origen de la desigualdad entre los hombres; Charles Fort, con El libro de los condenados; y Ángel Ossorio, con El alma de la toga. También publica obras de Jacques Collin de Plancy, Henri Lavoix y autores clásicos como Séneca y Cicerón."
+    },
+    {
+      "pregunta": "¿Qué relación existe entre Editorial Maxtor y la librería Máxtor-La Sombra de Caín?",
+      "respuesta": "Ambas proceden del proyecto librero iniciado en Valladolid décadas antes de la creación del sello editorial. En septiembre de 2025, Libros del Páramo, S.L. asumió la gestión de la librería, que pasó a denominarse Máxtor-La Sombra de Caín. Editorial Gráficas Maxtor mantiene su actividad de edición, impresión y encuadernación."
     }
   ],
+  "sede": "Valladolid",
+  "web_leida": {
+    "url": "https://maxtor.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "EDITORIAL MAXTOR - Maxtor - La Sombra de Caín",
+      "titulo": "Editorial Gráficas Maxtor - Historia de la editorial",
+      "url": "https://graficasmaxtor.es/la-editorial/"
+    },
+    {
+      "titulo": "Editorial Maxtor - Catálogo oficial",
       "url": "https://maxtor.es/editorial/editorial-maxtor/"
     },
     {
-      "titulo": "Nosotros - Maxtor - La Sombra de Caín",
+      "titulo": "Maxtor - La Sombra de Caín - Nosotros",
       "url": "https://maxtor.es/nosotros/"
     },
     {
-      "titulo": "Editorial Gráfica Maxtor - imprenta Gráfica en Valladolid",
-      "url": "https://graficasmaxtor.es/"
-    },
-    {
-      "titulo": "Todos los libros de Editorial Maxtor - TodosTusLibros",
+      "titulo": "Todos tus Libros - Editorial Maxtor",
       "url": "https://www.todostuslibros.com/editoriales/editorial-maxtor_160157"
     },
     {
-      "titulo": "Colección General de Editorial Maxtor - TodosTusLibros",
-      "url": "https://www.todostuslibros.com/editoriales/editorial-maxtor/coleccion/general_2414302"
+      "titulo": "Todos tus Libros - Colecciones de Editorial Maxtor",
+      "url": "https://www.todostuslibros.com/editoriales/editorial-maxtor_160157/colecciones"
+    },
+    {
+      "titulo": "EcoHabitar - Editorial Maxtor",
+      "url": "https://ecohabitar.org/editorial/editorial-maxtor/"
     }
   ],
-  "fecha_revision": "2026-12-28",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "copilot-web"
 }

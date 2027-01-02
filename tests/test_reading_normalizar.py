@@ -264,6 +264,29 @@ class FirmasPegadas(unittest.TestCase):
             self.assertEqual(n.normalizar_autores(libro), 0, f'{nombre} -> {libro}')
 
 
+class EditorialFirmante(unittest.TestCase):
+    """02/01/2027: 27 libros firmados por su autor y por su propia editorial (Txano y Óscar: «Xarpa Books»)."""
+
+    def test_se_quita(self):
+        for autores, editorial, bien in (
+            (['Xarpa Books', 'Patricia Pérez'], 'Xarpa Books', ['Patricia Pérez']),
+            (['Mark Twain', 'Susaeta Ediciones'], 'Susaeta Ediciones', ['Mark Twain']),
+        ):
+            libro = {'autores': autores, 'editorial': editorial}
+            self.assertEqual(n.normalizar_autores(libro), 1)
+            self.assertEqual(libro['autores'], bien)
+            self.assertEqual(n.normalizar_autores(libro), 0)
+
+    def test_se_queda(self):
+        for autores, editorial in (
+            (['Susaeta Ediciones'], 'Susaeta Ediciones'), (['Editorial Galbá', 'Varios autores'], 'Editorial Galbá'),
+            (['Canal de Isabel II', 'Ignacio de Marcos'], 'Canal de Isabel II'), (['DK', 'Robin Sherriff'], 'DK'),
+            (['Xarpa Books', 'Patricia Pérez'], 'Otra Editorial'), (['Mark Twain', 'Xarpa Books'], None),
+        ):
+            libro = {'autores': list(autores), 'editorial': editorial}
+            self.assertEqual(n.normalizar_autores(libro), 0, libro)
+
+
 class PalabraPartidaPorElGuion(unittest.TestCase):
     def test_se_une_y_la_raya_de_inciso_no(self):
         corpus = [{'sinopsis_completa': 'La historia de una red. Hay redes. Es la vida: vivir, vivirse, se.'} for _ in range(6)]
