@@ -6387,6 +6387,21 @@ def biography_source_line(a):
     return '<p class="catalogue-source">' + label + (' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '') + '</p>'
 
 
+def en_prueba_enlace(a):
+    """Mitad de los autores (fija por slug) a los que sus fichas de libro enlazan por su nombre y con lo que se busca junto
+    a él. Search Console, diciembre de 2026: lo más buscado de un autor es «X libros en orden» y sus páginas salen en los
+    puestos 8-12 enlazadas con un texto igual para todos. A los 28 días `scripts/medir_prueba_producto.py --prueba enlace`
+    compara las dos mitades; si gana, se quita esta función."""
+    return (zlib.crc32(a['slug'].encode()) >> 2) % 2 == 0
+
+
+def author_link_text(a):
+    """Texto del enlace de la ficha de libro a la de su autor. Solo promete el orden si esa página lo lleva."""
+    if en_prueba_enlace(a) and len((AUTHOR_TEXTS.get(a['slug']) or {}).get('obras') or ()) > 1:
+        return 'Todos los libros de ' + esc(a['nombre']) + ' en orden y por dónde empezar'
+    return 'Todos sus libros y por dónde empezar'
+
+
 def author_about(b):
     """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Sin texto
     propio, las de su nota biográfica, con la fuente a la vista; sin ninguna de las dos no sale."""
@@ -6401,7 +6416,7 @@ def author_about(b):
         return ''
     text = ' '.join(re.split(r'(?<=[.!?])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
-            + '</p>' + source + '<p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
+            + '</p>' + source + '<p><a href="' + author_url(a) + '">' + author_link_text(a) + '</a></p></div></section>')
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
