@@ -36,7 +36,7 @@ from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre 
 from reading_grupo_sello import grupo_para_mostrar
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
 from reading_intake_core import strip_shouting, decode_text_entities, credit_key, display_author_page, display_credits, display_publisher
-from reading_titles import display_title, etiqueta_paginas
+from reading_titles import display_title, etiqueta_paginas, sin_etiqueta_de_edicion
 from miles_es import miles
 from reparto import repartir  # las páginas, entre los núcleos de la máquina
 from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
@@ -1712,6 +1712,16 @@ def sin_wikidata_ajena(fuentes, qid):
             or (qid and re.search('/' + qid + r'(?:[/?#]|$)', f['url']))]
 
 
+def obras_sin_etiqueta(nodo, clave=''):
+    """El texto con los títulos de obra sin la etiqueta de la tienda: la IA los copió del catálogo cuando la llevaba y
+    «Por dónde empezar» decía «Arrugas [Español]» (02/01/2027, 12 autores). Las fuentes conservan el suyo: no son obras."""
+    if isinstance(nodo, dict):
+        return {k: v if k == 'fuentes' else obras_sin_etiqueta(v, k) for k, v in nodo.items()}
+    if isinstance(nodo, list):
+        return [obras_sin_etiqueta(v, clave) for v in nodo]
+    return sin_etiqueta_de_edicion(nodo) if clave in ('titulo', 'libros') else nodo
+
+
 def load_author_texts(root):
     """Fichas de autor validadas por scripts/reading-author-texts.py, una por slug. Un fichero roto se ignora con aviso
     y la ficha sigue con los datos de Wikidata y del catálogo."""
@@ -1727,6 +1737,7 @@ def load_author_texts(root):
         if not ok:
             print(f'::warning::{path.name}: texto de autor ignorado (slug distinto, incompleto o con fuentes no https)', flush=True)
             continue
+        t = obras_sin_etiqueta(t)
         t['fuentes'] = texto_fuentes.fuentes_utiles(sin_wikidata_ajena(t['fuentes'], qids.get(t['slug'])), nombres.get(t['slug']))
         if not t['fuentes']:
             print(f'::warning::{path.name}: texto de autor ignorado (ninguna fuente habla de él)', flush=True)
@@ -5534,14 +5545,6 @@ def regalos_de_mundo(autores):
     return ''
 
 
-def guia_de_idiomas(b):
-    # Solo la ruta principal: como ruta secundaria entran novelas y crónicas.
-    rutas = ordered_routes(b)
-    if rutas and 'aprendizaje-y-ensenanza-de-idiomas' in (rutas[0]['gen'] or ()):
-        return '<p class="catalogue-end"><a class="text-action" href="/recursos/aprender-idiomas-leyendo/">Cómo aprender un idioma leyendo</a></p>'
-    return ''
-
-
 @con_dueno(1)
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
@@ -5602,12 +5605,12 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     main+=ficha_pestanas(tabs)
     main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+places+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
-    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+guia_de_idiomas(b)+'</main>'
+    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
     propia=edition_offer(b,anchor)
-    schema={'@context':'https://schema.org','@graph':[{'@type':['Book','Product'] if propia and en_prueba_producto(b) else 'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':pais_de_autor(a)}} if pais_de_autor(a) and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if sello_real(b) else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{propia['precio_centimos']/100:.2f}",'priceCurrency':'EUR',**availability_schema(propia,b,anchor),'url':amazon_es(propia['url']),'seller':{'@type':'Organization','name':'Amazon.es'}}} if propia else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
+    schema={'@context':'https://schema.org','@graph':[{'@type':['Book','Product'] if propia and en_prueba_producto(b) else 'Book','@id':canonical+'#book','url':canonical,'name':shown,**work_props,**({'alternateName':b['titulo']} if shown!=b['titulo'] else {}),'description':schema_synopsis(b),'author':[{'@type':'Organization' if es_organizacion(_author_by_name(authors).get(name) or {'nombre':name}) else 'Person','name':name,**({'@id':SITE+author_url(a)+'#person','url':SITE+author_url(a),**({'nationality':{'@type':'Country','name':pais_de_autor(a)}} if pais_de_autor(a) and not es_organizacion(a) else {})} if (a:=_author_by_name(authors).get(name)) else {})} for name in b['autores']],**personas_jsonld(b),'image':SITE+b['portada_local'],'bookEdition':b['edicion'] if sello_real(b) else b['edicion'].split(' · ')[0],**({'publisher':{'@type':'Organization','name':b['editorial'],**({'url':SITE+'/recomendaciones/editoriales/'+book_publisher_slug(b)+'/'} if book_publisher_slug(b) else {})}} if sello_real(b) else {}),**({'inLanguage':b['idioma']} if b.get('idioma') else {}),**({'numberOfPages':b['numero_paginas']} if b.get('numero_paginas') else {}),**({'bookFormat':'https://schema.org/'+BOOK_FORMATS_SCHEMA[b['formato_edicion']]} if b.get('formato_edicion') else {}),**({'genre':g} if (g:=schema_genres(b) or [c['nombre'] for c in cats if c['tipo']=='genero']) else {}),**({'keywords':', '.join(k)} if (k:=[c['nombre'] for c in cats if c['tipo'] in ('tematica','epoca')]) else {}),**({'audience':{'@type':'PeopleAudience','audienceType':e[0]}} if (e:=[c['nombre'] for c in cats if c['tipo']=='edad']) else {}),**saga_schema(b,saga,canonical,amazon_coleccion(data,b),numero_en_saga(data,b,saga) if saga else None),**({'sameAs':mismas} if (mismas:=paginas_del_libro(b)) else {}),**({'isbn':b['isbn13']} if b.get('isbn13') else {}),**({'datePublished':d} if (d:=b.get('fecha_publicacion') or b.get('fecha_publicacion_parcial')) and d<=b['fecha_actualizacion'] else {}),**({'offers':{'@type':'Offer','@id':canonical+'#offer','price':f"{propia['precio_centimos']/100:.2f}",'priceCurrency':'EUR',**availability_schema(propia,b,anchor),'url':amazon_es(propia['url']),'seller':{'@type':'Organization','name':'Amazon.es'}}} if propia else {}),**format_examples(b,anchor)},{'@type':'WebPage','@id':canonical+'#page','url':canonical,'name':title,'description':description,'dateModified':b['fecha_actualizacion'],'mainEntity':{'@id':canonical+'#book'}},{'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i+1,'name':label,'item':SITE+href} for i,(label,href) in enumerate([('Inicio','/'),('Libros recomendados','/recomendaciones/'),*trail,(shown,url(b))])]}]+saga_order_schema(b,saga,canonical)}
     if places:
         schema['@graph'][0]['contentLocation']=lugares_libro.esquema(BOOK_PLACES[b['id']])
     if charlas:

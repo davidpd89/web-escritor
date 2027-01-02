@@ -326,6 +326,20 @@ class BuilderTest(unittest.TestCase):
                 json.dumps({'autores': [{'slug': 'ana-perez', 'wikidata': 'Q12'}]}), encoding='utf-8')
             self.assertEqual(builder.load_author_texts(Path(tmp))['ana-perez']['fuentes'], [otra, buena])
 
+    def test_los_titulos_citados_pierden_la_etiqueta_de_edicion_y_las_fuentes_no(self):
+        text, _ = rat.validate(PAYLOAD, answer(), year=2026)
+        fuente = {'titulo': 'La niebla [Idioma Inglés]', 'url': 'https://www.example.com/niebla'}
+        text = {**text, 'fuentes': [fuente], 'obras': [{'titulo': 'La niebla [Idioma Inglés]', 'anio': 2001}],
+                'sagas': [{'nombre': 'Sierra', 'libros': ['La niebla [Idioma Inglés]', 'El valle']}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.AUTHOR_TEXTS_DIR
+            folder.mkdir(parents=True)
+            (folder / 'ana-perez.json').write_text(json.dumps(text, ensure_ascii=False), encoding='utf-8')
+            leido = builder.load_author_texts(Path(tmp))['ana-perez']
+        self.assertEqual(leido['obras'][0]['titulo'], 'La niebla')
+        self.assertEqual(leido['sagas'][0]['libros'], ['La niebla', 'El valle'])
+        self.assertEqual(leido['fuentes'], [fuente])
+
     def test_sections_link_catalogue_books_and_amazon_with_tag(self):
         text, _ = rat.validate(PAYLOAD, answer(), year=2026)
         text['fecha_revision'] = '2026-11-23'
