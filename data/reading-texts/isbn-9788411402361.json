@@ -1,40 +1,45 @@
 {
   "id": "isbn-9788411402361",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niñas y niños desde los 8 años que siguen al Karasuno lo ven llegar a la final contra los campeones del Shiratorizawa. La fuerza demoledora de Ushijima se contrarresta con las recepciones de Nishinoya.",
+      "texto": "El tomo 18 de Haikyû!! continúa la final entre Karasuno y Shiratorizawa para lectores desde los 8 años. La fuerza ofensiva de Ushijima obliga al equipo a apoyarse en las recepciones de Nishinoya para generar oportunidades. Interesa especialmente a quienes siguen la evolución táctica de los partidos y las decisiones colectivas del equipo.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 8 años, este volumen presenta competición deportiva intensa, presión por el resultado y enfrentamientos entre equipos escolares. Karasuno disputa una final contra Shiratorizawa después de superar a Aoba Jôsai. La tensión procede de la dificultad del partido y del esfuerzo físico, sin que el conflicto se plantee como violencia entre los jugadores.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de 8 años, sus 192 páginas abren la final de la liguilla de la prefectura tras derrotar al Aoba Jôsai. Los de negro buscan la clave para alcanzar al Shiratorizawa de Ushijima.",
+      "modulo": "encaje_documentado",
+      "texto": "La final de la liguilla enfrenta a Karasuno con un Shiratorizawa que cuenta con la potencia de Ushijima. Las intervenciones defensivas de Nishinoya permiten crear nuevas opciones de ataque y modificar el desarrollo del encuentro. La historia se concentra en cómo un equipo intenta compensar la superioridad individual de un rival mediante recursos colectivos.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Haikyû!! nº 19/45 continúa la final en el segundo set, con la defensa de Tsukishima y Nishinoya dando frutos. Haikyû!! nº 21/45 cierra el partido en el quinto set, con Tsukishima lesionado.",
+      "texto": "Los tomos 17 y 19 de Haikyû!! acompañan esta fase de la competición de Karasuno. El volumen 18 se centra en la final contra Shiratorizawa, donde las recepciones de Nishinoya permiten responder a los ataques de Ushijima. Los tres comparten la tensión del voleibol competitivo, pero este desarrolla especialmente la importancia de la defensa colectiva.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9788411402378",
-        "isbn-9788411402392"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d02813f5b6d68332",
-  "origen": "meta-web"
+  "fuente_hash": "459032a483fb4500",
+  "origen": "copilot-web"
 }

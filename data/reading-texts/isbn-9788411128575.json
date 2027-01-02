@@ -1,41 +1,48 @@
 {
   "id": "isbn-9788411128575",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 9 años, el cuarto tomo interesa a quien sigue el ataque a la base de Tachikawa. Un gran grupo de Kaijus ataca desde el cielo a las Fuerzas de Defensa de su base.",
+      "texto": "El cuarto tomo de Kaiju 8 continúa un ataque de monstruos contra la base de Tachikawa para lectores desde los 9 años. Hoshina afronta a un enemigo que cambia de forma después de un combate aparentemente resuelto. La reacción de Kafka añade otra incógnita a una entrega centrada en la defensa militar y la evolución de las amenazas.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años, este manga presenta ataques masivos de criaturas, enfrentamientos militares y transformaciones monstruosas. Las Fuerzas de Defensa de Tachikawa combaten enemigos que llegan desde el aire, mientras Hoshina afronta una amenaza cada vez mayor. La tensión procede de la violencia fantástica y del peligro que corren los combatientes.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Sus 200 páginas en tapa blanda encajan a partir de los 9 años para su lector de la serie. Hoshina libera todo su poder y el Kaiju principal se transforma en un Kaiju abismal ante sus ojos.",
+      "modulo": "encaje_documentado",
+      "texto": "La base de Tachikawa resiste una ofensiva aérea de kaijus gracias a la actuación conjunta de sus defensores. Cuando Hoshina parece imponerse al enemigo principal, este adquiere una forma más peligrosa. La reacción sensorial de Kafka introduce un vínculo con la nueva amenaza y desplaza el conflicto desde la defensa inicial hacia un enfrentamiento de mayor alcance.",
       "evidencias": [
-        "numero_paginas",
-        "formatos_disponibles",
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Kaiju 8 nº 01 abre el manga que arrasa en todo el mundo según su presentación. Kaiju 8 nº 04 ya defiende la base de Tachikawa y despierta la capacidad sensorial de Kafka ante aquel ser.",
+      "texto": "Kaiju 8 nº 03 precede a este ataque contra Tachikawa, mientras Kaiju 8 nº 05 continúa las consecuencias de la ofensiva. El cuarto volumen destaca por la transformación del enemigo al que se enfrenta Hoshina y por la reacción de Kafka. Su posición dentro de la serie exige conocer las capacidades de los personajes y la amenaza de los kaijus.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788491748373"
+        "isbn-9788411402606",
+        "isbn-9788411128568"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "938557488d2ba71a",
-  "origen": "meta-web"
+  "fuente_hash": "dafee937312d4b01",
+  "origen": "copilot-web"
 }

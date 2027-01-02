@@ -1,47 +1,51 @@
 {
   "id": "isbn-9788497944076",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 10 años, Canción de navidad interesa a lectores de historias navideñas con fantasmas y enseñanzas morales. Ebenezer Scrooge recibe visitas sobrenaturales durante Nochebuena que cuestionan su egoísmo. La ambientación victoriana relaciona el cambio personal con la solidaridad.",
+      "texto": "A partir de 10 años, Ebenezer Scrooge recibe en Nochebuena a una serie de fantasmas que lo transforman. La novela corta de Charles Dickens, publicada en 1843, mezcla avaricia, pobreza y tradiciones navideñas victorianas.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "afines_catalogo"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Canción de navidad se presenta en esta colección de clásicos con encuadernación de tapa dura. El volumen contiene la historia de Ebenezer Scrooge, publicada originalmente en 1843, y mantiene el argumento de sus encuentros con fantasmas durante Nochebuena. La edición tiene 192 páginas.",
-      "evidencias": [
-        "edicion",
-        "titulo",
-        "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 10 años, las 192 páginas de Canción de navidad permiten abordar una narración clásica relativamente breve. Las apariciones fantasmales pueden inquietar a lectores sensibles, aunque el argumento se orienta hacia la transformación moral de Scrooge. La historia transcurre durante la Navidad.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Los 10 años son la edad recomendada para seguir la visita de los fantasmas a Scrooge. Pueden inquietar la avaricia del protagonista, la simpatía por los pobres y las experiencias humillantes de infancia que inspiraron a Dickens.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La transformación de un hombre avaro y egoísta ordena la lectura en una sola Nochebuena. El fondo victoriano, con árboles de Navidad y tarjetas de felicitación, sitúa el cuento entre costumbre antigua y nueva.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Clásicos selección reúne en 192 páginas la novela corta cuyo título original es A Christmas Carol. La edición de Edimat Libros la presenta también como Cuento de Navidad o El cántico de Navidad.",
+      "evidencias": [
+        "titulo",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Cuento de Navidad presenta la misma historia en una adaptación destinada a lectores de 10 a 12 años. Grandes Esperanzas comparte con Canción de navidad el interés de Charles Dickens por las experiencias humanas y los conflictos sociales, pero desarrolla una narración de mayor amplitud.",
+      "texto": "Cuento de Navidad nombra a Jacob Marley y a los tres espíritus de la Navidad pasada y siguientes. Cuentos de Navidad: Edición especial con cantos tintados subraya el objeto navideño, mientras aquí pesa la colección Clásicos selección.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "autores"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788415497516",
-        "isbn-9788419087874",
+        "isbn-9789361909955",
         "isbn-9791399221107",
+        "isbn-9791370093457",
         "isbn-9791370192709"
       ]
     }
@@ -49,6 +53,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3ef26feca64ec952",
-  "origen": "copilot-web"
+  "fuente_hash": "843b4b5a6d522718",
+  "origen": "meta-web"
 }

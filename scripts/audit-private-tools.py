@@ -42,6 +42,31 @@ CSP_META = re.compile(
 )
 
 
+# Guías editoriales que viven bajo herramientas/ (el glob del workflow las
+# incluye) pero no son herramientas de manuscrito: no reciben texto del
+# usuario, así que no prometen «el texto no sale del navegador» y llevan el
+# chrome normal del sitio (/script.js, analítica, vídeos de YouTube). Se
+# enumeran una a una con su motivo; no hay marca que una página pueda ponerse
+# sola para salir del contrato. Si una guía de esta lista incorpora un campo
+# donde el usuario pegue o suba texto, vuelve a auditarse como herramienta.
+EDITORIAL_GUIDES = {
+    "herramientas/piktochart/index.html": "guía de Piktochart (#3641): artículo con vídeos y enlaces, sin entrada de texto",
+}
+
+USER_TEXT_INPUT = re.compile(
+    r"<textarea\b|<input\b[^>]*\btype\s*=\s*[\"']?file\b|\bcontenteditable\b",
+    re.IGNORECASE,
+)
+
+
+def editorial_guide_key(path: Path) -> str | None:
+    posix = path.as_posix()
+    for key in EDITORIAL_GUIDES:
+        if posix == key or posix.endswith("/" + key):
+            return key
+    return None
+
+
 def line_for(text: str, pos: int) -> int:
     return text.count("\n", 0, pos) + 1
 
@@ -88,6 +113,10 @@ def audit_path(path: Path) -> list[str]:
         return [f"{path}: does not exist"]
     text = path.read_text(encoding="utf-8")
     suffix = path.suffix.lower()
+    if editorial_guide_key(path) and suffix in {'.html', '.htm'}:
+        if USER_TEXT_INPUT.search(text):
+            return [f"{path}: listed as editorial guide but accepts user text; audit it as a private tool"]
+        return []
     if suffix in {'.js', '.mjs'}:
         return audit_js(path, text)
     if suffix in {'.html', '.htm'}:

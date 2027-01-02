@@ -43,3 +43,118 @@ html.v1 .support-note__button{
 html.v1 .support-note__button::after{content:"→"}
 html.v1 .support-note__button:hover{background:var(--color-accent);color:#fff}
 html.v1 .support-note__button:focus-visible{outline:3px solid var(--color-accent);outline-offset:3px}
+
+/* Aspecto de las páginas interiores (02/01/2027): el mismo del índice de Herramientas — icono propio, una sola letra, el
+   formulario en una tarjeta y el botón principal azul. Cambiar las dos variables de letra aquí alcanza también a la hoja
+   propia de cada herramienta, que las usa. El color de cada grupo lo da data-grupo en la cabecera. */
+html.v1 main[data-family="tool"]{--font-reading:var(--font-ui);--font-display:var(--font-ui);--hta-linea:#dfe5ee;--hta-gris:#4a5363;--hta-sombra:0 1px 2px rgba(21,28,41,.05),0 6px 18px rgba(21,28,41,.05);font-family:var(--font-ui)}
+html.v1 main[data-family="tool"] :is(h2,h3){font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+html.v1 main[data-family="tool"] .eyebrow{font:600 .88rem/1.4 var(--font-ui);letter-spacing:0;text-transform:none}
+
+html.v1 main[data-family="tool"] .tool-hero{--tono:var(--color-accent);--tono-suave:#e8f0fb;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:1.4rem;max-width:none;padding:1.25rem 0 1.75rem;border-bottom:0}
+html.v1 main[data-family="tool"] .tool-hero[data-grupo="estructura"]{--tono:#7b2f63;--tono-suave:#f8eaf3}
+html.v1 main[data-family="tool"] .tool-hero[data-grupo="publicar"]{--tono:#835b00;--tono-suave:#fbf1d9}
+html.v1 main[data-family="tool"] .tool-hero[data-grupo="leer"]{--tono:#0c6650;--tono-suave:#e2f4ee}
+html.v1 main[data-family="tool"] .tool-hero>*{grid-column:2;min-width:0}
+html.v1 main[data-family="tool"] .tool-hero>.tool-hero__icono{display:grid;grid-column:1;grid-row:1/span 3;place-items:center;align-self:start;width:72px;height:72px;border-radius:16px;background:var(--tono-suave);color:var(--tono)}
+html.v1 main[data-family="tool"] .tool-hero__icono svg{display:block;width:40px;height:40px}
+html.v1 main[data-family="tool"] .tool-hero .eyebrow{margin:0;color:var(--tono)}
+html.v1 main[data-family="tool"] .tool-hero h1{max-width:26ch;margin:.2rem 0 .7rem;font-size:clamp(1.75rem,1.3rem + 1.8vw,2.6rem);font-weight:800;line-height:1.1}
+html.v1 main[data-family="tool"] .tool-hero__lead{max-width:72ch;color:#333c4a;font-size:1.05rem;line-height:1.6}
+html.v1 main[data-family="tool"] .tool-hero>.tool-note{margin:1rem 0 0}
+
+/* La herramienta en sí: una tarjeta. Lo explicativo (.tool-caveat) va debajo, sin caja. */
+html.v1 main[data-family="tool"]>.tool-panel:not(.tool-caveat){max-width:none;margin:0 0 1.5rem;padding:clamp(1.1rem,2.4vw,2rem);border:1px solid var(--hta-linea);border-radius:14px;background:#fff;box-shadow:var(--hta-sombra)}
+html.v1 main[data-family="tool"] .tool-field-label{font-size:.95rem;letter-spacing:0}
+html.v1 main[data-family="tool"] .tool-field-hint{color:var(--hta-gris);font-size:.9rem}
+html.v1 main[data-family="tool"] :is(.tool-textarea,.tool-select,.tool-input){border-color:#8d99ab;border-radius:8px}
+html.v1 main[data-family="tool"] .tool-textarea{line-height:1.6}
+html.v1 main[data-family="tool"] .tool-file{display:block;padding:.9rem 1rem;border:1.5px dashed #8d99ab;border-radius:10px;background:#f6f9fd}
+html.v1 main[data-family="tool"] .tool-file::file-selector-button{min-height:40px;margin-right:.9rem;padding:.45rem 1rem;border:1px solid var(--color-accent);border-radius:8px;background:#fff;color:var(--color-accent);font:700 .92rem/1.2 var(--font-ui);cursor:pointer}
+html.v1 main[data-family="tool"] .tool-check input{accent-color:var(--color-accent)}
+
+html.v1 main[data-family="tool"] .tool-actions{gap:.75rem}
+html.v1 main[data-family="tool"] .tool-actions :is(.primary-action,.text-action){display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.6rem 1.35rem;border:1px solid var(--color-accent);border-radius:8px;font:700 .98rem/1.2 var(--font-ui);letter-spacing:0;text-align:center;text-decoration:none;text-transform:none;cursor:pointer}
+html.v1 main[data-family="tool"] .tool-actions .primary-action{background:var(--color-accent);color:#fff}
+html.v1 main[data-family="tool"] .tool-actions .primary-action:is(:hover,:focus-visible){background:color-mix(in srgb,var(--color-accent) 78%,#000);color:#fff}
+html.v1 main[data-family="tool"] .tool-actions .text-action{border-color:#c9d3e2;background:#fff;color:#26303f}
+html.v1 main[data-family="tool"] .tool-actions .text-action:is(:hover,:focus-visible){border-color:var(--color-accent);color:var(--color-accent)}
+html.v1 main[data-family="tool"] .tool-actions :is(.primary-action,.text-action)[hidden]{display:none}
+html.v1 main[data-family="tool"] .tool-actions :is(.primary-action,.text-action):disabled{opacity:.55;cursor:not-allowed}
+
+/* Resultados */
+html.v1 main[data-family="tool"] .tool-results{max-width:none;padding:0;border:0}
+html.v1 main[data-family="tool"] form+.tool-results{margin-top:1.75rem;padding-top:1.75rem;border-top:1px solid var(--hta-linea)}
+html.v1 main[data-family="tool"] .tool-results h2{padding-top:0;border-top:0;font-size:1.5rem;font-weight:800}
+html.v1 main[data-family="tool"] .tool-summary{gap:.75rem;border:0;background:none}
+html.v1 main[data-family="tool"] .tool-summary>:is(div,article){border:1px solid var(--hta-linea);border-radius:12px;background:#f8fafd}
+html.v1 main[data-family="tool"] :is(.tool-summary dt,.tool-summary>div>span){color:var(--hta-gris);font-size:.86rem;letter-spacing:0;text-transform:none}
+html.v1 main[data-family="tool"] :is(.tool-summary dd,.tool-summary>div>strong){font-size:1.65rem;font-weight:800;font-variant-numeric:tabular-nums}
+html.v1 main[data-family="tool"] .tool-note{border-left:3px solid var(--color-accent);border-radius:0 10px 10px 0;background:#eef4fc}
+html.v1 main[data-family="tool"] .tool-findings-block :is(h2,h3){font-size:1.15rem;font-weight:700}
+html.v1 main[data-family="tool"] .tool-two-col{gap:1rem;border:0;background:none}
+html.v1 main[data-family="tool"] .tool-two-col article{border:1px solid var(--hta-linea);border-radius:12px}
+html.v1 main[data-family="tool"] .tool-aside{border:1px solid var(--hta-linea);border-radius:12px;background:#f8fafd}
+html.v1 main[data-family="tool"] .meta-code{border-radius:10px}
+html.v1 main[data-family="tool"] .tool-trust span{border-color:var(--hta-linea);border-radius:999px;color:#26303f;font-size:.86rem;letter-spacing:0;text-transform:none}
+
+/* Lo que mide, privacidad y demás explicaciones */
+html.v1 main[data-family="tool"] .tool-caveat{max-width:none;padding:1.5rem 0 2rem;border-bottom:0}
+html.v1 main[data-family="tool"] .tool-caveat>:is(p,ul,ol,dl,details){max-width:72ch}
+html.v1 main[data-family="tool"] .tool-caveat>h2{margin:1.6rem 0 .5rem;font-size:1.35rem;font-weight:700}
+html.v1 main[data-family="tool"] .tool-caveat>h2:first-child{margin-top:0}
+html.v1 main[data-family="tool"] :is(.tool-next,.publishing-next){max-width:none;padding:1.75rem 0;border-top:1px solid var(--hta-linea)}
+html.v1 main[data-family="tool"] .support-note{border:1px solid var(--hta-linea);border-radius:14px}
+
+/* Detalles que venían de cada herramienta */
+html.v1 main[data-family="tool"]{padding-top:0}
+html.v1 main[data-family="tool"]>.tool-panel .text-action:not(.tool-actions *){display:inline-flex;align-items:center;min-height:42px;padding:.45rem 1.1rem;border:1px solid #c9d3e2;border-radius:8px;background:#fff;color:var(--color-accent);font:700 .92rem/1.2 var(--font-ui);letter-spacing:0;text-decoration:none;text-transform:none}
+html.v1 main[data-family="tool"]>.tool-panel .text-action:not(.tool-actions *):is(:hover,:focus-visible){border-color:var(--color-accent)}
+html.v1 main[data-family="tool"] fieldset{border-color:var(--hta-linea)}
+html.v1 main[data-family="tool"] :is(.tool-aside legend,.map-filter-set legend){color:#26303f;font:700 1rem/1.35 var(--font-ui);letter-spacing:0;text-transform:none}
+html.v1 main[data-family="tool"] fieldset.tool-options{border:1px solid var(--hta-linea);border-radius:12px;background:#f8fafd}
+html.v1 main[data-family="tool"] .tool-options legend{font:700 1rem/1.35 var(--font-ui)}
+html.v1 main[data-family="tool"] .tool-note{max-width:78ch}
+html.v1 main[data-family="tool"] .map-canvas-wrap{border-color:var(--hta-linea);border-radius:12px}
+html.v1 main[data-family="tool"] .meta-card{border-color:var(--hta-linea);border-radius:12px}
+html.v1 main[data-family="tool"] .meta-card__label{font-size:.84rem;letter-spacing:0;text-transform:none}
+
+/* Hueco del resultado antes de generar nada */
+html.v1 main[data-family="tool"] .tool-espera{display:none}
+html.v1 main[data-family="tool"] .tool-espera:has(+[hidden]){display:grid;place-items:center;min-height:16rem;margin:0;padding:2rem;border:1.5px dashed #c9d3e2;border-radius:12px;background:#f8fafd;color:var(--hta-gris);text-align:center}
+html.v1 main[data-family="tool"] .tool-actions:has(+.tool-espera+[hidden]){display:none}
+
+@media(min-width:1000px){
+  html.v1 main[data-family="tool"] .tool-caveat:has(h2~h2):not(:has(table,details,form)){columns:2;column-gap:3.5rem}
+  html.v1 main[data-family="tool"] .tool-caveat:has(h2~h2):not(:has(table,details,form))>*{break-inside:avoid}
+  html.v1 main[data-family="tool"] .tool-caveat:has(h2~h2):not(:has(table,details,form))>h2{break-after:avoid}
+}
+html.v1 main[data-family="tool"] input:is([type="checkbox"],[type="radio"]){accent-color:var(--color-accent)}
+html.v1 main[data-family="tool"] .map-viewport{border-radius:10px;background:#f4f7fb}
+
+/* Resultados con datos de verdad */
+html.v1 main[data-family="tool"] .tool-summary{grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr))}
+html.v1 main[data-family="tool"] [data-mc-summary]{grid-template-columns:repeat(auto-fill,minmax(min(13rem,100%),1fr))}
+html.v1 main[data-family="tool"] [data-mc-summary]>div :is(strong,dd){font-size:1.1rem}
+html.v1 main[data-family="tool"] .pov-sequence{background:none}
+html.v1 main[data-family="tool"] .tool-results .tool-note{margin-top:1.25rem}
+html.v1 main[data-family="tool"] .tool-actions+.tool-espera+.tool-results:not([hidden]){margin-top:1.5rem}
+html.v1 main[data-family="tool"] .tool-aside>legend+.tool-options{margin-top:0}
+html.v1 main[data-family="tool"] .article-faq{padding-bottom:1.75rem}
+html.v1 main[data-family="tool"] .tool-results:not([hidden])+.tool-caveat{margin-top:2.25rem}
+
+@media(max-width:700px){
+  html.v1 main[data-family="tool"] .tool-hero{column-gap:.9rem;padding-top:.75rem}
+  html.v1 main[data-family="tool"] .tool-hero>.tool-hero__icono{grid-row:1/span 2;width:52px;height:52px;border-radius:12px}
+  html.v1 main[data-family="tool"] .tool-hero__icono svg{width:30px;height:30px}
+  html.v1 main[data-family="tool"] .tool-hero>:not(.tool-hero__icono,.eyebrow,h1){grid-column:1/-1}
+  html.v1 main[data-family="tool"] .tool-actions>:is(.primary-action,.text-action){flex:1 1 auto}
+  html.v1 main[data-family="tool"] .tool-summary{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.v1 main[data-family="tool"] .tool-summary>div :is(strong,dd){font-size:clamp(1.05rem,5vw,1.35rem)}
+  html.v1 main[data-family="tool"] :is(fieldset.tool-options,fieldset .tool-options){row-gap:.75rem}
+  html.v1 main[data-family="tool"] :is(fieldset.tool-options,fieldset .tool-options) .tool-check{margin-top:.5rem}
+}
+@media print{
+  html.v1 main[data-family="tool"]>.tool-panel:not(.tool-caveat){padding:0;border:0;box-shadow:none}
+  html.v1 main[data-family="tool"] :is(.tool-hero__icono,.tool-espera,.tool-espera:has(+[hidden])){display:none}
+}

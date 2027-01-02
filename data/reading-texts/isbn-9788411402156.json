@@ -1,44 +1,46 @@
 {
   "id": "isbn-9788411402156",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 9 años que siguen la secuela de Naruto en el tomo 18 de Boruto. Tras sobrevivir al combate contra Code, Boruto ve cómo Code se presenta ante Shikamaru y Amado.",
+      "texto": "El tomo 18 de Boruto continúa una historia de combates ninja y conspiraciones que conviene seguir desde sus entregas anteriores. Interesa a lectores desde los 9 años familiarizados con Naruto y con el conflicto contra Code. La supervivencia de Boruto y los planes de Shikamaru y Amado mantienen abiertas varias líneas de acción.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "edad_recomendada",
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, este manga shonen de 176 páginas continúa una historia ya avanzada. La traducción de Sandra Nogués Graell acompaña el plan de Shikamaru y la tensión que vuelve a la Villa.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de 9 años, este volumen presenta enfrentamientos ninja, amenazas y situaciones de peligro continuado. La tensión aumenta cuando Code reaparece ante Shikamaru y Amado después de su combate con Boruto. El contenido gira alrededor de la violencia fantástica propia de la serie, con personajes que afrontan consecuencias graves tras sus enfrentamientos.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "traduccion",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La Villa de la Hoja afronta las consecuencias del enfrentamiento entre Boruto y Code mientras sus responsables intentan decidir cómo actuar. El regreso inesperado de Code altera los planes de Shikamaru y sitúa a Amado en el centro de una nueva amenaza. Es una entrega de continuidad que desarrolla conflictos iniciados anteriormente.",
+      "evidencias": [
         "sinopsis_editorial",
-        "genero_amazon"
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Boruto nº 11/20 y Boruto nº 13/20 son entregas anteriores de la misma secuela y conviene leerlas antes. Este tomo 18 retoma el conflicto con Code después de su encarnizado combate contra Boruto.",
+      "texto": "Boruto nº 19 continúa inmediatamente los acontecimientos de esta entrega, por lo que mantiene los conflictos y personajes que aquí quedan en tensión. Boruto nº 11 pertenece a una etapa anterior de la misma serie. El tomo 18 se sitúa en un momento posterior al combate contra Code y desarrolla sus consecuencias en la Villa de la Hoja.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
       ],
-      "enlaces": [
-        "isbn-9788413416748",
-        "isbn-9788491747635"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "205337a98b35289e",
-  "origen": "meta-web"
+  "fuente_hash": "f9e6955f1c88be66",
+  "origen": "copilot-web"
 }

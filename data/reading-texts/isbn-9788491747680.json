@@ -1,38 +1,42 @@
 {
   "id": "isbn-9788491747680",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de ocho años, esta quinta entrega de Haikyu plantea en doscientas ocho páginas la antesala de las eliminatorias. La obra de Haruichi Furudate, traducida por Sandra Nogués Graell, conviene a lectores de manga deportivo.",
+      "texto": "El quinto volumen de Haikyû!! interesa a lectores desde los 8 años que ya siguen al equipo de Karasuno. La preparación de las eliminatorias introduce rivales concretos, como Aoba Jôsai y Date Industrial, y mantiene el foco en la competición escolar. Su posición dentro de la serie hace recomendable conocer los encuentros anteriores.",
       "evidencias": [
         "edad_recomendada",
         "saga_amazon",
-        "numero_paginas",
-        "autores",
-        "traduccion"
+        "sinopsis_editorial",
+        "titulo"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Pensado desde los 8 años, el volumen de doscientas ocho páginas en tapa blanda prioriza el dinamismo visual del torneo. Su formato ligero permite avanzar de un tirón entre entrenamientos y partidos.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "A partir de los 8 años, este manga presenta una competición de voleibol escolar marcada por la presión de ganar. Hinata y sus compañeros deben prepararse para enfrentarse a equipos como Aoba Jôsai y Date Industrial. La tensión procede de la rivalidad deportiva y de la importancia de los partidos, sin que la premisa describa amenazas ajenas al deporte.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Karasuno afronta una fase decisiva de preparación para las eliminatorias entre centros escolares. La presencia de Aoba Jôsai y Date Industrial convierte el avance del equipo en un desafío competitivo concreto. El conflicto se construye alrededor del entrenamiento colectivo, la dificultad de los adversarios y la necesidad de rendir durante los encuentros.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Haikyû!! nº 06/45: 6 comparte el cruce con el Date Industrial en el ciclo de Haruichi Furudate, pero este tomo añade la presión del Aoba Jôsai. Respecto a Haikyû!! nº 01/45: 1, parte de un equipo ya constituido.",
+      "texto": "Haikyû!! nº 04/45 comparte con esta entrega el esfuerzo colectivo y la amistad dentro del voleibol escolar, pero aquí Karasuno prepara las eliminatorias contra rivales como Aoba Jôsai y Date Industrial. Haikyû!! nº 06/45 continúa la serie y permite seguir la evolución deportiva del equipo. Las tres entregas mantienen una historia consecutiva en la que cada competición plantea nuevos desafíos.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788413426259",
+        "isbn-9788491747673",
         "isbn-9788491747697"
       ]
     }
@@ -40,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f5ef9a8b6914484b",
-  "origen": "gemini-web"
+  "fuente_hash": "b8b894fc3fce5a8e",
+  "origen": "copilot-web"
 }
