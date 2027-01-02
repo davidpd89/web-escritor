@@ -93,6 +93,12 @@ def author_key(name) -> str:
 EDITION_NOISE = re.compile(
     r'\([^)]*\)|\[[^\]]*\]|edicion (?:especial|limitada|de bolsillo|ilustrada|de coleccionista|exclusiva)[^.:]*'
     r'|coleccion especial|ediciones? iconicas?|con prologo de .*|incluye prologo.*|basado en la obra de .*')
+# El premio como coletilla tampoco distingue la obra: «La Bestia: Premio Planeta 2021» y «La Bestia: Edición limitada»
+# salían en dos tarjetas de Carmen Mola (02/01, 17 obras). Solo si el tramo EMPIEZA por el premio («Marie Curie. La
+# científica que ganó dos Premios Nobel» se queda) y hasta el siguiente corte, para no perder el número de colección.
+AWARD_TAIL = re.compile(
+    r'(?:\s*[.:;]\s*|\s[-–—]\s)(?:finalista (?:del )?|ganadora? del )?(?:(?:[ivxl]+|\d+) )?(?:premio|(?<=finalista )herralde)\b[^.:;]*'
+    r'|(?<!estuche) premio planeta \d{4}\s*$')
 _SUBTITLE = re.compile(r'\s*(?::|\s[-–—]\s)\s*.*$')
 # Título bilingüe «Las pruebas del Tarot / The Tarot Trials»: el tramo final tras « / » (con espacios a los dos lados)
 # es el título original en inglés y no distingue la obra. Solo si ese tramo lleva palabras vacías del inglés y
@@ -119,6 +125,7 @@ def work_key(title, *, subtitle=True) -> str:
     Con `subtitle=False` conserva lo que sigue a «:» (así lo usa la agrupación pública, que no debe fundir
     «Dune: Mesías» con «Dune»); con `subtitle=True` es la clave de MEDICIÓN de duplicados probables."""
     t = _strip_bilingual(re.sub(r'\s+', ' ', EDITION_NOISE.sub(' ', _plain(title or ''))).strip())
+    t = AWARD_TAIL.sub('', t).strip()
     if subtitle:
         t = _SUBTITLE.sub('', t)
     return re.sub(r'[^a-z0-9]+', ' ', t).strip() or str(title)
