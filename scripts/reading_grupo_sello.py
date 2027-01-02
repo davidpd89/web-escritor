@@ -115,7 +115,7 @@ MATRICES = {normalize_text(n) for n in (
 # Grupos que se llaman como uno de sus sellos: «Anaya» sí es de «Grupo Anaya».
 CON_SELLO_HOMONIMO = {normalize_text(n) for n in (
     'Grupo Anaya', 'Grupo Planeta', 'Grupo RBA', 'Grupo Océano', 'Grupo Editorial SM', 'Penguin Random House',
-    'Penguin Random House Grupo Editorial')}
+    'Penguin Random House Grupo Editorial', 'Urano World', 'Grupo Edebé')}
 OFICIO = KEY_TRADE_WORDS | {'i', 'e', 'd', 'ed', 'libreria', 'libros', 'publicacions', 'servicio', 'servei', 'grupo', 'sl',
                             'sa', 'sll', 'sccl'}
 
@@ -155,8 +155,10 @@ def grupo_en_texto(nombre, intro):
             continue
         grupo = CANONICO[m['grupo'].casefold()]
         propio = re.sub(r'^(?:grupo|grup) (?:editorial )?', '', grupo.casefold())
-        # «HarperCollins es el sello generalista de HarperCollins Publishers»: es la casa, no un sello de ella.
-        if nombre.strip().casefold() in {grupo.casefold(), propio}:
+        # «HarperCollins es el sello generalista de HarperCollins Publishers»: es la casa, no un sello de ella. En cambio
+        # «Edebé» sí es un sello de «Grupo Edebé».
+        homonimo = normalize_text(grupo) in CON_SELLO_HOMONIMO
+        if nombre.strip().casefold() in ({grupo.casefold()} if homonimo else {grupo.casefold(), propio}):
             return ''
         return grupo
     return ''
