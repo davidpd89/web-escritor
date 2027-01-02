@@ -54,7 +54,7 @@ class SellosDelDirectorioTest(unittest.TestCase):
             _, books, publishers = rpt.context(root, data)
             self.assertEqual([(p['slug'], p['grupo'], len(rpt.publisher_books(p, books))) for p in publishers],
                              [('sello-norte', 'Grupo Faro', 1), ('casa-sur', 'Grupo Faro', 2)])
-            books[-1]['autopublicado'] = True  # 31/12: sin libros con página no se pide el texto
+            books[-1].update(autopublicado=True, isbn13='9788409000005')  # 31/12: sin libros que enlacen al sello no se pide
             self.assertEqual([p['slug'] for p in rpt.pending(data, books, publishers, {}, root / 'out')], ['casa-sur'])
 
 
@@ -98,6 +98,14 @@ class WebDeLaEditorialTest(unittest.TestCase):
         self.assertEqual((errors, text['manuscritos'], text['sede'], text['web_leida']),
                          ([], ENVIO, 'Oviedo', {'url': WEB['url'], 'fecha': WEB['fecha']}))
         self.assertEqual(rpt.validate(PUB, text, year=2027)[0]['manuscritos'], ENVIO)  # al publicar ya no está lo leído
+
+    def test_el_enlace_de_manuscritos_sale_siempre_cifrado(self):
+        # 02/01: el «http://» del contacto de Rayo Verde puso en rojo «Check content indexes» de main.
+        suelto = {**ENVIO, 'url': ENVIO['url'].replace('https:', 'http:')}
+        self.assertEqual(rpt.validate(self.con, answer(manuscritos=suelto), year=2027)[0]['manuscritos'], ENVIO)
+        malos = [f.name for f in sorted((ROOT / builder.PUBLISHER_TEXTS_DIR).glob('*.json'))
+                 if (json.loads(f.read_text(encoding='utf-8')).get('manuscritos') or {}).get('url', 'https://').startswith('http://')]
+        self.assertEqual(malos, [])
 
     def test_sin_web_leida_o_con_enlace_ajeno_no_hay_manuscritos(self):
         self.assertNotIn('manuscritos', rpt.validate(PUB, answer(manuscritos=ENVIO, sede='Oviedo'), year=2027)[0])

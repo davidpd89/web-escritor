@@ -260,8 +260,9 @@ def validate(p, t, year=None):
     leida = p.get('web_oficial') or t.get('web_leida') or {}
     casa = editoriales_web.logos.editoriales_wikidata.host(leida.get('url') or '')
     envio = t.get('manuscritos') if isinstance(t.get('manuscritos'), dict) else {}
-    texto, donde = clean_text(envio.get('texto')), clean_text(envio.get('url'))
-    if texto and casa and re.fullmatch(r'https?://[^\s<>"]+', donde) and editoriales_web.logos.editoriales_wikidata.host(donde) == casa \
+    texto = clean_text(envio.get('texto'))
+    donde = re.sub('^http://', 'https://', clean_text(envio.get('url')))  # la web no publica enlaces sin cifrar
+    if texto and casa and re.fullmatch(r'https://[^\s<>"]+', donde) and editoriales_web.logos.editoriales_wikidata.host(donde) == casa \
             and not au._text_errors('', texto, 8, 90):
         out['manuscritos'] = {'texto': texto, 'url': donde}
     sede = clean_text(t.get('sede'))
