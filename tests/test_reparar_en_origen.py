@@ -76,7 +76,7 @@ class ClasificacionDelContrato(unittest.TestCase):
             self.assertTrue((ROOT / donde.split(':')[0]).is_file(), regla)
 
 
-def _libro_ebook_99():  # isbn-9791370093549 y otros 9: «precio sospechoso» en 10 de las últimas 14 cargas
+def _libro_ebook_99():  # isbn-9791370093549: oferta real del Kindle, de 4,33 € a 0,99 €
     return {'id': 'isbn-9791370093549', 'estado': 'publicado', 'precios_amazon_revision': '2026-12-12',
             'formatos_compra': [
                 {'fecha_verificacion': '2026-12-12', 'formato': 'tapa-dura', 'precio_centimos': 1515, 'precio_referencia_centimos': 1595},
@@ -110,15 +110,28 @@ def _libros_titulo_repetido():
 class CasosRealesDeCuarentena(unittest.TestCase):
     """Cada causa de las cuarentenas de las últimas 10+ cargas (scripts/cuarentenas_historicas.py) es un caso aquí."""
 
-    def test_ebook_a_99_centimos_pierde_el_precio_y_el_contrato_ya_no_lo_marca(self):
+    def test_un_kindle_a_99_centimos_conserva_su_precio(self):
+        # Hasta el 02/01/2027 el contrato pedía 1 € de mínimo y la entrada admitía 0,50 € en digital: la oferta real
+        # (0,99 € con referencia de 4,33 €) se borraba en cada carga.
         libro = _libro_ebook_99()
-        self.assertIn('precio sospechoso', origen.detecta_precios(libro, date(2026, 12, 14)))
-        self.assertEqual(origen.reparar([libro]).get('precios'), 1)
+        self.assertIsNone(origen.detecta_precios(libro, date(2026, 12, 14)))
+        self.assertIsNone(origen.reparar([libro]).get('precios'))
         ebook = next(o for o in libro['formatos_compra'] if o['formato'] == 'ebook')
-        self.assertNotIn('precio_centimos', ebook)
-        self.assertNotIn('precio_referencia_centimos', ebook)
-        self.assertEqual([o.get('precio_centimos') for o in libro['formatos_compra'] if o['formato'] != 'ebook'], [1515, 503])
-        self.assertIsNone(origen.detecta_precios(libro))
+        self.assertEqual((ebook['precio_centimos'], ebook['precio_referencia_centimos']), (99, 433))
+
+    def test_el_minimo_depende_del_formato(self):
+        def libro(formato, precio):
+            return {'id': 'x', 'precios_amazon_revision': '2026-12-13',
+                    'formatos_compra': [{'formato': formato, 'fecha_verificacion': '2026-12-13', 'precio_centimos': precio}]}
+        # 0,99 € de audiolibro es el alta en Audible; en papel, una lectura rota.
+        for formato, precio in (('ebook', 49), ('audiolibro', 99), ('tapa-blanda', 99), ('bolsillo', 99), ('tapa-dura', 99)):
+            with self.subTest(formato=formato):
+                malo = libro(formato, precio)
+                self.assertIn('precio sospechoso', origen.detecta_precios(malo, date(2026, 12, 15)))
+                self.assertEqual(origen.reparar([malo]).get('precios'), 1)
+                self.assertNotIn('precio_centimos', malo['formatos_compra'][0])
+        for formato, precio in (('ebook', 50), ('audiolibro', 100), ('tapa-blanda', 100)):
+            self.assertIsNone(origen.detecta_precios(libro(formato, precio), date(2026, 12, 15)), (formato, precio))
 
     def test_precio_de_vendedor_externo_se_retira_y_un_libro_caro_de_verdad_no(self):
         # 15/12/2026: «Culpa la tienes tú» a 531,00 € y «Magritte» (tapa blanda) a 1000,00 € en la ficha; los 700 € de

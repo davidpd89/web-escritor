@@ -11080,7 +11080,7 @@ def registry_entries(books):
     return [{"id": "reading-book-" + b["id"], "url": url(b), "label": b["titulo"], "shortLabel": b["titulo"], "type": "article", "territory": "recomendaciones", "parentId": "recommendations-hub", "hubId": "recommendations-hub", "discoverability": "secondary", "audience": ["reader"], "jobs": ["buscar-lecturas"], "sourceFile": url(b).lstrip('/') + 'index.html'} for b in books]
 
 
-RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-', 'reading-pantalla-', 'reading-premio-',
+RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-', 'reading-pantalla-', 'reading-premio-', 'reading-interview-',
              'reading-page-autor-', 'reading-page-editorial-',  # reparto_workers.reglas_continuaciones las lleva a su ficha
              *(f'reading-{o["id"]}-' for o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.values()))  # un oficio nuevo entra solo
 

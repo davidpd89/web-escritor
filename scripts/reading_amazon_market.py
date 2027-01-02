@@ -37,8 +37,17 @@ AMAZON_DAILY_LIMIT=8640
 # Same bounds build-reading-catalogue.py enforces on formatos_compra: an offer outside
 # them is dropped here, so one odd Amazon price cannot fail the whole publication.
 PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
-# Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
-DIGITAL_PRICE_MIN_CENTS=50
+# Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el ebook:
+# un audiolibro a 0,99 € es la oferta de alta en Audible, no el precio del libro.
+EBOOK_PRICE_MIN_CENTS=50
+
+
+def precio_minimo(formato):
+    """Mínimo creíble de un formato. Único sitio: lo usan la entrada, el reparador y, por él, el contrato de datos. Con
+    dos mínimos distintos (02/01/2027) Amazon traía el Kindle a 0,99 € y el reparador lo borraba en cada carga."""
+    return EBOOK_PRICE_MIN_CENTS if formato=='ebook' else PRICE_MIN_CENTS
+
+
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
           'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
@@ -532,7 +541,7 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
                 continue
             price=amazon_dict(listing.get('price'))
             cents=money_cents(price.get('money'))
-            if cents is None or not (DIGITAL_PRICE_MIN_CENTS if fmt in DIGITAL_FORMATS else PRICE_MIN_CENTS)<=cents<=PRICE_MAX_CENTS:
+            if cents is None or not precio_minimo(fmt)<=cents<=PRICE_MAX_CENTS:
                 continue
             offer={'libro_id':book['id'],'formato':fmt,'tipo':'compra','moneda':'EUR',
                    'precio_centimos':cents,'url':offer_url(item,asin,tag),'ean_exacto':bool(isbn_match),
