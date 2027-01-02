@@ -111,6 +111,11 @@ class EdicionEnOtraLengua(unittest.TestCase):
     def test_marca_explicita_en_el_titulo(self):
         self.assertEqual(idioma.lengua_del_titulo('Doraemon nº 07/15 (català): 7'), 'ca')
         self.assertEqual(idioma.lengua_del_titulo('Doraemon 05/15 (Catala) (Manga Kodomo)'), 'ca')
+        # Sin paréntesis: 41 mangas de Planeta Cómic en catalán publicados como castellanos (02/01/2027).
+        self.assertEqual(idioma.lengua_del_titulo('Naruto Català n. 50/72 (Manga Shonen)'), 'ca')
+        self.assertEqual(idioma.lengua_del_titulo('Bola de Drac Sèrie Vermella n. 274 (Manga Shonen)'), 'ca')
+        self.assertIsNone(idioma.lengua_del_titulo('La paloma de Ravensbrück. La vida de Neus Català'))
+        self.assertIsNone(idioma.lengua_del_titulo('Bola de Dragón Serie Roja n. 274 (Manga Shonen)'))
         self.assertEqual(idioma.lengua_del_titulo('Italica (Versión en inglés) (Arte y patrimonio)'), 'en')
 
     def test_la_misma_sinopsis_en_varias_lenguas_separadas_por_rayas(self):

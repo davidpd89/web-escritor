@@ -40,6 +40,7 @@ import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 import reading_titulos_tildes  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, precio_minimo, price_outliers, subir_revision  # noqa: E402
+from reading_formato_idioma import detecta_formato_en_otra_lengua, repara_formato_en_otra_lengua  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
@@ -684,6 +685,8 @@ REGLAS = {
                                  reading_sinopsis_librero.repara_sinopsis_de_librero),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
+    'formato_en_otra_lengua': Regla('formato_en_otra_lengua', detecta_formato_en_otra_lengua,
+                                    lambda b, ctx: repara_formato_en_otra_lengua(b)),
     'paginas_de_estuche': Regla('paginas_de_estuche', _detecta_con(reading_normalizar.normalizar_paginas),
                                 _repara_con(reading_normalizar.normalizar_paginas)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
@@ -708,6 +711,7 @@ REGLAS_DE_LOTE = {
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
 FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
                         'test_basura_fuente_smoke': 'basura_fuente',
+                        'test_formato_en_otra_lengua_smoke': 'formato_en_otra_lengua',
                         'test_sinopsis_repetida_smoke': 'sinopsis_repetida'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
