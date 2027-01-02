@@ -1393,6 +1393,11 @@ def edition_format(e):
     return (e.get('edicion') or '').split(' · ')[0].strip()
 
 
+def formato_corto(e):
+    """«Tapa dura sin sobrecubierta (cartoné)» → «Tapa dura»: en la tarjeta, el formato largo se comía la editorial."""
+    return edition_format(e).split(' (')[0].split(' sin ')[0]
+
+
 def edition_subtitle(e, editions):
     """Lo que el título de la edición añade al título común de la obra: «Cumbres borrascosas (edición especial
     conmemorativa)» → «Edición especial conmemorativa». '' si no añade nada."""
@@ -2608,11 +2613,54 @@ def author_page_url(a, number):
     return catalogue_page_url(number, author_url(a))
 
 
-def author_page_count(book_count):
-    """Páginas de la ficha de un autor: de CATALOGUE_PAGE_SIZE en CATALOGUE_PAGE_SIZE, como el catálogo y los sellos.
+def author_page_count(works_count):
+    """Páginas de la ficha de un autor con ese número de tarjetas: de CATALOGUE_PAGE_SIZE en CATALOGUE_PAGE_SIZE, como el catálogo y los sellos.
     «Varios autores» listaba 354 libros (649 KB) en producción y ~1100 con los datos del 21/12: la simulación de
     crecimiento (qa/reading-growth-simulation.py) fallaba con +0 libros porque la ficha crecía con el catálogo."""
-    return max(1, math.ceil(book_count / CATALOGUE_PAGE_SIZE))
+    return max(1, math.ceil(works_count / CATALOGUE_PAGE_SIZE))
+
+
+def juntar_ediciones(obras):
+    """Une las entradas que la ficha de libro ya da por ediciones de la misma obra (`OTRAS_EDICIONES`, que mira número de
+    colección, páginas y sinopsis): «Emma: 16 (Club Victoria)» y «Emma (Pocket)» tienen títulos distintos y son «Emma»."""
+    de, out = {}, []
+    for principal, otras in obras:
+        suyas = [principal, *otras]
+        casas = []
+        for b in suyas:
+            for e in OTRAS_EDICIONES.get(b['id'], ()):
+                casa = de.get(e['id'])
+                if casa is not None and not any(casa is c for c in casas):
+                    casas.append(casa)
+        casas.sort(key=lambda c: next(i for i, x in enumerate(out) if x is c))
+        casa = casas[0] if casas else []
+        if not casas:
+            out.append(casa)
+        for otra in casas[1:]:  # esta entrada une dos que iban aparte
+            casa.extend(otra)
+            out = [x for x in out if x is not otra]
+        casa.extend(suyas)
+        de.update((b['id'], casa) for b in casa)
+    return [(x[0], x[1:]) for x in out]
+
+
+def author_works(selected, anchor):
+    """(próximas, publicadas) de un autor, una entrada por obra: [(edición que se enseña, [las demás])]. 02/01 (David):
+    «Orgullo y prejuicio» salía 15 veces en la ficha de Jane Austen, una por edición. Próximas y publicadas se agrupan por
+    separado: la reedición que está por salir no esconde la que ya se puede comprar. Lo usan la ficha, el número de
+    páginas y la cuarentena, para que siempre cuenten lo mismo."""
+    today = (anchor or '')[:10]
+    ordered = catalogue_order(selected)
+    # Próximo = su primer día posible cae después de hoy: una fecha parcial del mes en curso sigue en la lista.
+    upcoming = sorted((b for b in ordered if today and release_lower_bound(b) > today), key=lambda b: (release_lower_bound(b), b['titulo']))
+    ids = {b['id'] for b in upcoming}
+    publicadas = [b for b in ordered if b['id'] not in ids]
+    return juntar_ediciones(group_editions(upcoming)), juntar_ediciones(group_editions(publicadas))
+
+
+def author_pages_total(selected, anchor):
+    """Páginas de la ficha de un autor con estos libros: una tarjeta por obra, CATALOGUE_PAGE_SIZE por página."""
+    return author_page_count(sum(map(len, author_works(selected, anchor))))
 
 
 def author_book_counts(books):
@@ -2900,7 +2948,7 @@ def byline(b):
     encuadernación: con la misma portada parecían el libro repetido (David, 31/12)."""
     pub = publisher_link(b)
     parts = [pub if pub.startswith('<') else ('<span class="catalogue-publisher">' + pub + '</span>' if pub else ''), ('<span class="catalogue-pages">' + esc(etiqueta_paginas(b['numero_paginas'])).replace(' ', ' ') + '</span>') if b.get('numero_paginas') else '']
-    formato = edition_format(b).split(' (')[0] if b['id'] in OTRAS_EDICIONES else ''
+    formato = formato_corto(b) if b['id'] in OTRAS_EDICIONES else ''
     if formato:
         parts.append(f'<span class="catalogue-pages">{esc(formato)}</span>')
     full = ' · '.join(x for x in (b.get('editorial') or '', etiqueta_paginas(b['numero_paginas']) if b.get('numero_paginas') else '', formato) if x)
@@ -5003,11 +5051,26 @@ def card_box(attrs, cover_link, cover, body, ficha, ficha_label, buy):
             f'<div class="catalogue-card__actions">' + ficha_link('catalogue-card__ficha', ficha, ficha_label) + buy + '</div></div></li>')
 
 
-def book_card(b, cats, anchor, lazy=True):
+def card_editions(editions, anchor):
+    """«6 ediciones» dentro de la tarjeta de una obra (ficha de autor): todas, también la que se enseña, cada una con su
+    enlace a la ficha, para elegir formato, editorial o precio. '' si solo hay una."""
+    if len(editions) < 2:
+        return ''
+    filas = []
+    for e in editions:
+        oferta = edition_price(e, anchor)
+        rasgos = ' · '.join(x for x in (formato_corto(e), e.get('editorial'), edition_date(e)[:4]) if x) or display_title(e['titulo'])
+        precio = ' <b>' + money(oferta['precio_centimos']) + '</b>' if oferta else ''
+        filas.append(f'<li><a href="{url(e)}" target="_blank" rel="noopener noreferrer">{esc(rasgos)}{precio}</a></li>')
+    return f'<details class="catalogue-card__ediciones"><summary>{len(editions)} ediciones</summary><ul>{"".join(filas)}</ul></details>'
+
+
+def book_card(b, cats, anchor, lazy=True, editions=()):
     """Tarjeta de libro del catálogo: la misma en el catálogo, sus géneros y vistas y en la ficha de cada sello.
 
     23/12 (David, «editoriales»): la ficha de sello pintaba su propia lista (list_book) y un libro se veía distinto
-    según desde dónde se llegara. Un solo componente: lo que cambie aquí cambia en todas."""
+    según desde dónde se llegara. Un solo componente: lo que cambie aquí cambia en todas.
+    `editions`: todas las ediciones de la obra, si la tarjeta la representa entera (ficha de autor)."""
     attrs = card_attrs(card_attr_pairs(b, cats, anchor))
     affiliate_link = amazon_destination(b)
     affiliate_cta = ('<a class="catalogue-buy-link catalogue-card__buy" href="' + esc(affiliate_link) + '" target="_blank" aria-label="' + esc(amazon_action_label(b)) + ': ' + esc(display_title(b["titulo"])) + ' (otra pestaña)" rel="sponsored nofollow noopener noreferrer">' + esc(amazon_action_label(b)) + ' <span aria-hidden="true">↗</span></a>') if affiliate_link else ''
@@ -5026,7 +5089,7 @@ def book_card(b, cats, anchor, lazy=True):
     formats = format_box(b, compact=True, anchor=anchor)
     synopsis_html = esc(card_synopsis(b, CARD_SYNOPSIS_FILAS.get(formats.count('<li') - formats.count('<li hidden'), CARD_SYNOPSIS)))
     return card_box(attrs, cover_link, f'<span class="catalogue-cover-box">{image(b,lazy,extra=format_cover_attrs(b))}{cover_badges(bestseller_badge(b), edition_badge(b), ribbon)}{idiomas_libro.en_portada(b)}</span>',
-                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description"><span>{synopsis_html}</span></p>{formats}',
+                    f'<p class="eyebrow catalogue-when">{release_line(b, ribbon=True)}{card_rating(b)}</p><h3><a {title_link}>{esc(card_title(b))}</a></h3><p class="catalogue-author">{card_author_links(b)}</p>{byline(b) or CARD_EMPTY_BYLINE}{card_tags(b, cats)}<p class="catalogue-card__description"><span>{synopsis_html}</span></p>{formats}{card_editions(editions, anchor)}',
                     url(b), display_title(b["titulo"]), affiliate_cta + share_button(b))
 
 
@@ -6610,15 +6673,22 @@ def edition_key(title):
 # Paréntesis que, enteros, dicen que el libro es OTRA cosa que el texto original: «Odisea (cómic)» no es una edición de
 # «Odisea». Solo el paréntesis completo: «(Mi primer cómic)» es una colección y «Austral Cómic» un sello.
 # También las colecciones que solo publican adaptaciones («Clásicos a Medida» de Anaya, «Clásicos en cómic» de SM).
-ADAPTATION_BRACKET = re.compile(r'\((?:(?:clasicos - )?clasicos a medida|clasicos en comic|pack con[^)]*|album ilustrado|edicion[^)]{0,30} adaptada|comic|novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
+ADAPTATION_BRACKET = re.compile(r'\((?:(?:clasicos - )?clasicos a medida|clasicos en comic|pack con[^)]*|album ilustrado|edicion[^)]{0,30} adaptada|(?:el )?comic(?: europeo| clasico)?|la novela original|(?:la )?novela grafica|manga|graphic novel|adaptad[ao][^)]{0,40}|'
                                 r'version (?:libre|juvenil|infantil)|resumen)\)')
+
+
+# Lo mismo tras dos puntos: «Soldados de Salamina: Novela Gráfica/ Graphic Novel» no es la novela de Cercas.
+ADAPTATION_SUBTITLE = re.compile(r':\s*(?:la )?(novela grafica)\b')
 
 
 @functools.lru_cache(maxsize=None)
 def adaptation_kind(title):
     """'comic', 'novela grafica'… si el título lo marca como adaptación; '' si es el texto de siempre."""
-    hit = ADAPTATION_BRACKET.search(_plain(title))
-    return hit.group(0).strip('()') if hit else ''
+    plain = _plain(title)
+    if hit := ADAPTATION_SUBTITLE.search(plain):
+        return hit[1]
+    hit = ADAPTATION_BRACKET.search(plain)
+    return hit.group(0).strip('()').removeprefix('la ').removeprefix('el ') if hit else ''
 
 
 def work_group_key(title):
@@ -7407,15 +7477,17 @@ def author_questions(a, faq, obras, premiado, context):
 
 
 def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1):  # skipcq: PY-R1000
-    """Ficha de autor. Con más de CATALOGUE_PAGE_SIZE libros sigue en .../pagina/N/ como los sellos: la página 1 no cambia
+    """Ficha de autor. Con más de CATALOGUE_PAGE_SIZE obras sigue en .../pagina/N/ como los sellos: la página 1 no cambia
     de URL y conserva todo lo editorial; las siguientes solo listan sus libros (próximos primero y luego publicados)."""
     selected=catalogue_order(list(libros_por(books, 'por-autor',lambda b:b['autores']).get(a['nombre'],())))
-    pages=author_page_count(len(selected))
+    anchor=anchor or data_anchor(books)
+    obras_proximas,obras_publicadas=author_works(selected,anchor)
+    obras=obras_proximas+obras_publicadas
+    pages=author_page_count(len(obras))
     require(type(page_number) is int and 1 <= page_number <= pages, 'Página de autor fuera de rango')
     first=page_number==1
     canonical=SITE+author_page_url(a,page_number)
     base=SITE+author_url(a)
-    anchor=anchor or data_anchor(books)
     topics={c['id']:c for b in selected for c in amazon_genres(b) or categories(data,b) if c['tipo'] in {'genero','tematica'}}
     genres=author_genres(data,selected)
     publishers={b.get('editorial_slug') or b.get('editorial'):b for b in selected if sello_real(b)}
@@ -7441,30 +7513,28 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
     # siguieran entre los 8 primeros de hoy borraba 29 de 63 al cambiar el catálogo (31/12).
     con_ficha=una_vez('autores-por-nombre',(all_authors,),lambda:{o['nombre']:o for o in all_authors}) if own else {}
     context+=amazon_author_line(a,selected)
-    today=(anchor or '')[:10]
-    # Próximo = su primer día posible cae después de hoy: una fecha parcial del mes en curso sigue en la lista.
-    upcoming=sorted((b for b in selected if today and release_lower_bound(b)>today),key=lambda b:(release_lower_bound(b),b['titulo']))
-    upcoming_ids={b['id'] for b in upcoming}
-    released=[b for b in selected if b['id'] not in upcoming_ids]
-    # Paginación: la secuencia es próximos + publicados (el orden en que se pintan) y cada página toma su tramo.
+    # Paginación: la secuencia es próximas + publicadas (el orden en que se pintan) y cada página toma su tramo de obras.
     offset=(page_number-1)*CATALOGUE_PAGE_SIZE
-    page_ids={b['id'] for b in (upcoming+released)[offset:offset+CATALOGUE_PAGE_SIZE]}
-    listed=selected if pages==1 else [b for b in selected if b['id'] in page_ids]
-    page_upcoming=[b for b in upcoming if b['id'] in page_ids]
-    page_released=[b for b in released if b['id'] in page_ids]
+    tramo=obras[offset:offset+CATALOGUE_PAGE_SIZE]
+    page_upcoming=[b for b,_ in obras_proximas[offset:offset+CATALOGUE_PAGE_SIZE]]
+    page_released=[b for b,_ in tramo[len(page_upcoming):]]
+    ediciones={b['id']:[b,*demas] for b,demas in tramo}
+    page_ids={e['id'] for todas in ediciones.values() for e in todas}
+    listed=[b for b in selected if b['id'] in page_ids]
     # 23/12 (David, «autores homogéneos con catálogo»): la misma tarjeta (book_card) y la misma rejilla que el catálogo
-    # y las fichas de sello, una por edición como en el catálogo; antes, una lista propia (list_book) con «Otras ediciones».
-    items=card_grid(page_released,data,anchor) if page_released else ''
-    position=('<p class="catalogue-count-line">Mostrando '+miles(offset+1)+'–'+miles(offset+len(page_ids))+' de '+miles(len(selected))+' libros.</p>') if pages>1 else ''
+    # y las fichas de sello. 02/01: una por obra, con sus ediciones dentro.
+    items=card_grid(page_released,data,anchor,ediciones) if page_released else ''
+    position=('<p class="catalogue-count-line">Mostrando '+miles(offset+1)+'–'+miles(offset+len(tramo))+' de '+miles(len(obras))+' obras.</p>') if pages>1 else ''
     pager=catalogue_pager(page_number,pages,author_url(a))
     # 27/12: la tarjeta del catálogo (con su fecha de salida), en una fila que se desliza en el móvil (ficha-perfil.css).
-    coming=card_grid(page_upcoming,data,anchor) if page_upcoming else ''
+    coming=card_grid(page_upcoming,data,anchor,ediciones) if page_upcoming else ''
     upcoming_html=ficha_fila('author-upcoming','Próximas ediciones',('' if items else position)+coming+('' if items else pager),'por salir','Próximas ediciones de '+a['nombre']) if coming else ''
     works=len(group_editions(selected))
     count_text=(str(count)+(' libro' if count==1 else ' libros')+' en el catálogo') if works==count else (str(count)+' ediciones · '+str(works)+(' obra' if works==1 else ' obras'))
     count_anchor='#author-books' if items else ('#author-upcoming' if coming else '')
     count_html=('<a href="'+count_anchor+'">'+count_text+'</a>') if count_anchor else count_text
-    breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(len(upcoming))+(' próxima edición' if len(upcoming)==1 else ' próximas ediciones')+'</span>') if upcoming else ''
+    por_salir=sum(1+len(demas) for _,demas in obras_proximas)
+    breakdown_html=('<span class="catalogue-author-breakdown"> · '+str(por_salir)+(' próxima edición' if por_salir==1 else ' próximas ediciones')+'</span>') if por_salir else ''
     life=life_line(a,birthplace=True) if person_like else ''
     chips=''.join('<li><a href="'+tag_href(g)+'"'+genre_attr([g])+'>'+esc(g['nombre'])+'</a></li>' for g in genres[:3])
     photo=author_photo(a,False) if person_like else ''
@@ -7731,12 +7801,14 @@ def _breadcrumb_schema(trail):
     return {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': label, 'item': SITE + href} for i, (label, href) in enumerate(trail)]}
 
 
-def card_grid(selected, data, anchor):
+def card_grid(selected, data, anchor, editions=None):
     """Rejilla de tarjetas del catálogo (book_card) para una ficha de sello o de autor: mismo marcado y CSS que el catálogo.
     Sin data-reading-catalogue en la página, el JS de filtros no la toca; data-pagefind-ignore la deja fuera de los
-    extractos de búsqueda como la lista anterior (ul.catalogue-author-books), para que el sello no se busque por sinopsis."""
+    extractos de búsqueda como la lista anterior (ul.catalogue-author-books), para que el sello no se busque por sinopsis.
+    `editions`: {id: ediciones de su obra} cuando cada tarjeta es una obra."""
+    editions = editions or {}
     return ('<ul class="catalogue-grid" data-pagefind-ignore>'
-            + ''.join(book_card(b, categories(data, b), anchor, i > 1) for i, b in enumerate(selected)) + '</ul>')
+            + ''.join(book_card(b, categories(data, b), anchor, i > 1, editions.get(b['id'], ())) for i, b in enumerate(selected)) + '</ul>')
 
 
 # Fichas finas (15/12): un sello con tan pocos libros, sin texto propio y sin próximos lanzamientos no ofrece nada que
@@ -11009,6 +11081,7 @@ def registry_entries(books):
 
 
 RETIRABLE = ('reading-book-', 'reading-author-', 'reading-publisher-', 'reading-saga-', 'reading-category-', 'reading-parecidos-', 'reading-pantalla-', 'reading-premio-',
+             'reading-page-autor-', 'reading-page-editorial-',  # reparto_workers.reglas_continuaciones las lleva a su ficha
              *(f'reading-{o["id"]}-' for o in {**oficios_libro.OFICIOS, **oficios_libro.PANTALLA}.values()))  # un oficio nuevo entra solo
 
 
@@ -11243,7 +11316,8 @@ def render_outputs(root, data):  # skipcq: PY-R1000 - heredada, refactor con has
     anchor = data_anchor(books)
     require(all(a['slug'] != 'pagina' for a in active_authors), 'Un autor con slug «pagina» chocaría con /recomendaciones/autores/pagina/N/')
     author_counts = author_book_counts(books)
-    author_pages_of = {a['slug']: author_page_count(author_counts.get(a['nombre'], 0)) for a in active_authors}
+    libros_de = libros_por(books, 'por-autor', lambda b: b['autores'])
+    author_pages_of = {a['slug']: author_pages_total(libros_de[a['nombre']], anchor) for a in active_authors}
     # El índice, los parecidos y el mapa llevan solo a los autores con algo que contar (author_is_thin).
     thin_authors = {a['slug'] for a in active_authors if author_is_thin(a, author_counts.get(a['nombre'], 0))}
     listed_authors = [a for a in active_authors if a['slug'] not in thin_authors]
