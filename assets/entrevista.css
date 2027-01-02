@@ -1,5 +1,5 @@
 /* La voz del libro: listado y página de entrevista. Todo cuelga de #contenido.solapa para ganar a los títulos globales. */
-#contenido.solapa{--azul:var(--color-accent);--cielo:#E3F1F6;--petroleo:#55798A;--tinta:#171412;max-width:74rem;margin-inline:auto;padding:var(--space-5) var(--page-gutter) var(--space-8);color:var(--tinta)}
+#contenido.solapa{--azul:var(--color-accent);--cielo:#E3F1F6;--petroleo:#4A6B7A;--tinta:#171412;max-width:74rem;margin-inline:auto;padding:var(--space-5) var(--page-gutter) var(--space-8);color:var(--tinta)}
 #contenido.solapa .solapa-etiqueta{margin:0 0 var(--space-2);font-family:var(--font-ui);font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--petroleo)}
 #contenido.solapa .solapa-aviso{margin:0 0 var(--space-4);padding:var(--space-3) var(--space-4);border-left:4px solid var(--azul);background:var(--cielo);font-size:var(--text-sm)}
 #contenido.solapa .solapa-rotulo{text-align:center;padding:var(--space-5) 0;border-bottom:3px double var(--azul);margin-bottom:var(--space-6)}

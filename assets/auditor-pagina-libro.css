@@ -10,7 +10,7 @@ html.v1 .audit-group h2{font:400 var(--text-2xl)/1.15 var(--font-display);margin
 html.v1 .audit-findings{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
 html.v1 .audit-finding{display:flex;gap:.9rem;align-items:flex-start;padding:.8rem 0;border-top:1px solid var(--color-border)}
 html.v1 .audit-finding__badge{flex:0 0 auto;font:600 .68rem/1.4 var(--font-ui);text-transform:uppercase;letter-spacing:.05em;padding:.2rem .55rem;border:1px solid currentColor}
-html.v1 .audit-finding--ok .audit-finding__badge{color:var(--dp-petrol)}
+html.v1 .audit-finding--ok .audit-finding__badge{color:var(--dp-petrol-ink)}
 html.v1 .audit-finding--review .audit-finding__badge{color:var(--color-accent-strong)}
 html.v1 .audit-finding--info .audit-finding__badge{color:var(--color-muted)}
 html.v1 .audit-finding--optional .audit-finding__badge{color:var(--color-muted);opacity:.75}
