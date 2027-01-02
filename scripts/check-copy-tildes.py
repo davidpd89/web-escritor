@@ -228,6 +228,25 @@ def named(text: str, word: str, names: set[str]) -> bool:
     return word in names and all(w[0].isupper() for w in re.findall(r"\b" + re.escape(word) + r"\b", text, re.IGNORECASE))
 
 
+def award_titles() -> set[str]:
+    """Títulos de obra del palmarés de los premios. Solo los de varias palabras: uno de una («Ultima») eximiría esa palabra en toda la web."""
+    path = ROOT / "data/reading-premios-palmares.json"
+    found: set[str] = set()
+
+    def walk(node) -> None:
+        if isinstance(node, dict):
+            if isinstance(node.get("obra"), str) and len(node["obra"].split()) > 1:
+                found.add(node["obra"])
+            node = list(node.values())
+        if isinstance(node, list):
+            for child in node:
+                walk(child)
+
+    if path.is_file():
+        walk(json.loads(path.read_text(encoding="utf-8")))
+    return found
+
+
 @functools.lru_cache(maxsize=1)
 def screen_names() -> dict[str, tuple[str, ...]]:
     """{«frances»: («Frances de la Tour»,)}: quienes salen en data/reading-pantalla.json con una palabra de la lista en el nombre.
@@ -237,7 +256,10 @@ def screen_names() -> dict[str, tuple[str, ...]]:
 
     28/12: y el título de cada banda sonora (`obras.*.musica[].titulo`), que es el nombre del producto en Amazon Music y se
     publica tal cual (obras_pantalla.leer no le pone tildes): «Alice In Wonderland Original Soundtrack (English Version)»
-    dejó «Check content indexes» en rojo con 199 «version» (run 52343182256)."""
+    dejó «Check content indexes» en rojo con 199 «version» (run 52343182256).
+
+    02/01: y el título de cada obra premiada (data/reading-premios-palmares.json), en su idioma: «L'ultimo arrivato» (Campiello
+    2012) lo dejó en rojo por «ultimo» (run 53241609620)."""
     path = ROOT / "data/reading-pantalla.json"
     found: dict[str, set[str]] = {}
     if path.is_file():
@@ -250,6 +272,9 @@ def screen_names() -> dict[str, tuple[str, ...]]:
             for name in names:
                 for word in WORD_RE.findall(name):
                     found.setdefault(word.lower(), set()).add(name)
+    for title in award_titles():
+        for word in WORD_RE.findall(title):
+            found.setdefault(word.lower(), set()).add(title)
     return {word: tuple(sorted(names)) for word, names in found.items()}
 
 

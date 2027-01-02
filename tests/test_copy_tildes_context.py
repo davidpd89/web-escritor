@@ -8,6 +8,15 @@ spec = importlib.util.spec_from_file_location('copy_tildes', ROOT / 'scripts/che
 tildes = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(tildes)
 
+class TitulosPremiadosTests(unittest.TestCase):
+    """02/01, run 53241609620: el palmarés de un premio cita las obras en su idioma."""
+
+    def test_el_titulo_premiado_no_es_falta_y_la_palabra_suelta_si(self):
+        self.assertIn("L'ultimo arrivato", tildes.award_titles())
+        self.assertEqual(tildes.flagged_words("«L'ultimo arrivato»"), [])
+        self.assertEqual(tildes.flagged_words('El ultimo premiado'), ['ultimo'])
+
+
 class SobreElAutorTests(unittest.TestCase):
     """26/12, run 51997642027: la ficha de libro repite la presentación del autor."""
 
