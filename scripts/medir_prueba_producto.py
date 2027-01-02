@@ -1,9 +1,10 @@
-"""Compara en Google las fichas de libro de una prueba y las de control, antes y después de publicarla.
+"""Compara en Google las páginas de una prueba y las de control, antes y después de publicarla.
 
     python scripts/medir_prueba_producto.py antes/gsc-rendimiento.json despues/gsc-rendimiento.json [--prueba respuesta]
 
-Pruebas: `producto` (la ficha se declara también `Product`; por defecto) y `respuesta` (título y descripción dicen sinopsis y
-edad). Usan bits distintos del mismo resumen del slug: cada una reparte por igual las mitades de la otra.
+Pruebas: `producto` (la ficha se declara también `Product`; por defecto), `respuesta` (título y descripción dicen sinopsis y
+edad) y `enlace` (las fichas de libro enlazan al autor por su nombre: se miran las páginas de autor y lo que cuenta es el
+puesto). Usan bits distintos del mismo resumen del slug: cada una reparte por igual las mitades de la otra.
 
 Los dos ficheros son el artefacto `gsc-rendimiento` de gsc-sitemaps.yml. El reparto es el del constructor: sale del slug,
 así que basta la dirección. Solo entran las páginas que Google enseñó en los dos periodos, para no comparar libros
@@ -18,20 +19,21 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 
-# Prueba → bit del resumen del slug; el mismo que en_prueba_producto y en_prueba_respuesta del constructor.
-PRUEBAS = {'producto': 0, 'respuesta': 1}
+# Prueba → bit del resumen del slug; el mismo que en_prueba_producto, en_prueba_respuesta y en_prueba_enlace del constructor.
+PRUEBAS = {'producto': 0, 'respuesta': 1, 'enlace': 2}
+SECCION = {'enlace': 'autores'}  # las demás, sobre las fichas de libro
 
 
 def en_prueba(slug, prueba='producto'):
     return (zlib.crc32(slug.encode()) >> PRUEBAS[prueba]) % 2 == 0
 
 
-def fichas(informe):
+def fichas(informe, seccion='libros'):
     """{slug: (clics, impresiones, puesto × impresiones)}; las anclas suman a su ficha."""
     suma = {}
     for fila in informe.get('todas_las_paginas') or []:
         partes = urlsplit(fila['keys'][0]).path.strip('/').split('/')
-        if len(partes) == 3 and partes[:2] == ['recomendaciones', 'libros']:
+        if len(partes) == 3 and partes[:2] == ['recomendaciones', seccion]:
             c, i, p = suma.get(partes[2], (0, 0, 0))
             vistas = fila['impressions']
             suma[partes[2]] = (c + fila['clicks'], i + vistas, p + fila['position'] * vistas)
@@ -45,14 +47,17 @@ def grupo(paginas, slugs):
 
 
 def comparar(antes, despues, cual='producto'):
-    a, d = fichas(antes), fichas(despues)
+    a, d = (fichas(x, SECCION.get(cual, 'libros')) for x in (antes, despues))
     comunes = a.keys() & d.keys()
     res = {}
     for nombre, prueba in ((cual, True), ('control', False)):
         slugs = [s for s in comunes if en_prueba(s, cual) is prueba]
         res[nombre] = {'antes': grupo(a, slugs), 'despues': grupo(d, slugs)}
     cambio = {n: r['despues']['ctr'] - r['antes']['ctr'] for n, r in res.items()}
+    # En negativo, sube en Google: el puesto 1 es el primero.
+    subida = {n: r['despues']['puesto'] - r['antes']['puesto'] for n, r in res.items()}
     res['efecto_ctr'] = cambio[cual] - cambio['control']
+    res['efecto_puesto'] = subida[cual] - subida['control']
     # Dos errores típicos de una proporción: por debajo, la diferencia es ruido.
     res['ruido'] = 2 * sum(g['ctr'] * (1 - g['ctr']) / g['impresiones'] for n in (cual, 'control')
                            for g in res[n].values() if g['impresiones']) ** 0.5
@@ -76,6 +81,7 @@ def main(argv=None):
                   f"CTR {g['ctr']:.2%} puesto {g['puesto']:.1f}")
     veredicto = 'supera el ruido' if abs(res['efecto_ctr']) > res['ruido'] else 'no se distingue del ruido'
     print(f"Efecto en el CTR: {res['efecto_ctr'] * 100:+.3f} puntos (ruido ±{res['ruido'] * 100:.3f}): {veredicto}")
+    print(f"Efecto en el puesto: {res['efecto_puesto']:+.2f} (negativo = sube)")
     return 0
 
 

@@ -131,5 +131,35 @@ class PruebaRespuesta(unittest.TestCase):
         self.assertIn('. Sale el 29 de abril de 2027. Antes de elegirlo: ', meta('2027-04-29', corta, 'edad_y_sensibilidad'))
 
 
+class PruebaEnlace(unittest.TestCase):
+    """El enlace de la ficha de libro a su autor lo nombra y dice lo que se busca, en la mitad de los autores (02/01/2027)."""
+
+    def enlace(self, prueba, obras):
+        slug = next(s for s in (f'autor-{n}' for n in range(50)) if base.builder.en_prueba_enlace({'slug': s}) is prueba)
+        with mock.patch.dict(base.builder.AUTHOR_TEXTS, {slug: {'obras': [{}] * obras}}, clear=True):
+            return base.builder.author_link_text({'slug': slug, 'nombre': 'Ana & Autora'})
+
+    def test_nombra_al_autor_solo_si_su_pagina_lleva_el_orden(self):
+        igual = 'Todos sus libros y por dónde empezar'
+        self.assertEqual(self.enlace(True, 2), 'Todos los libros de Ana &amp; Autora en orden y por dónde empezar')
+        for prueba, obras in ((True, 1), (True, 0), (False, 2)):
+            self.assertEqual(self.enlace(prueba, obras), igual)
+
+    def test_el_medidor_reparte_como_el_constructor(self):
+        for n in range(200):
+            self.assertEqual(base.builder.en_prueba_enlace({'slug': f'autor-{n}'}), medidor.en_prueba(f'autor-{n}', 'enlace'))
+
+    def test_mira_las_paginas_de_autor_y_el_puesto(self):
+        si, no = (next(s for s in (f'autor-{n}' for n in range(50)) if medidor.en_prueba(s, 'enlace') is x) for x in (True, False))
+
+        def informe(puesto_si, puesto_no):
+            filas = ((f'autores/{si}', puesto_si), (f'autores/{no}', puesto_no), (f'libros/{si}', 50))
+            return {'todas_las_paginas': [{'keys': [f'https://x.es/recomendaciones/{r}/'], 'clicks': 1, 'impressions': 100,
+                                           'position': p} for r, p in filas]}
+        res = medidor.comparar(informe(10, 10), informe(7, 9), 'enlace')
+        self.assertEqual((res['enlace']['despues']['fichas'], res['control']['despues']['fichas']), (1, 1))
+        self.assertAlmostEqual(res['efecto_puesto'], -2)
+
+
 if __name__ == '__main__':
     unittest.main()
