@@ -1,21 +1,28 @@
 {
   "id": "isbn-9788411077644",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La emigración de un joven asturiano a México en 1874 interesa a lectores de sagas familiares y memoria histórica. La reconstrucción emprendida por Gonzalo Celorio permite examinar el ascenso económico de una familia, la pérdida de su fortuna y las desigualdades entre generaciones.",
+      "texto": "La emigración de un joven asturiano a México en 1874 interesa a lectores de sagas familiares y memoria generacional. Gonzalo Celorio reconstruye el ascenso económico de Emeterio, el derroche de sus descendientes y las limitaciones impuestas a las mujeres de la familia. La pérdida de memoria convierte el pasado en una investigación personal.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La fortuna de Emeterio nace de sus negocios de bebidas alcohólicas en México, pero su continuidad depende de unos herederos que administran de manera desigual ese patrimonio. La novela recorre tres generaciones hasta llegar a Gonzalo Celorio, el nieto que intenta reconstruir lo sucedido cuando la memoria familiar comienza a desaparecer.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Tres lindas cubanas comparte el interés por la historia familiar y su relación con los desplazamientos geográficos. El metal y la escoria concentra esa mirada en las consecuencias de la emigración asturiana a México y en el esfuerzo de un descendiente por recuperar la memoria perdida.",
+      "texto": "Tres lindas cubanas comparte la estructura de saga familiar y el interés por relacionar las experiencias personales con los desplazamientos geográficos. El metal y la escoria concentra ese recorrido en la emigración asturiana a México, el desarrollo de una fortuna comercial y la reconstrucción de sus consecuencias durante tres generaciones.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788411077620"
@@ -25,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "92ace4587b1bd5af",
-  "origen": "chatgpt-web"
+  "fuente_hash": "00ce0ad41edfbd3d",
+  "origen": "copilot-web"
 }

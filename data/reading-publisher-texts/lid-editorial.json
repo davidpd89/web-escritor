@@ -2,7 +2,7 @@
   "slug": "lid-editorial",
   "identificado": true,
   "intro": "LID Editorial es un sello español especializado en empresa, economía y desarrollo profesional, integrado en AlmuzaraLibros, el grupo de Editorial Almuzara. Fundado en 1993, publica libros de gestión, estrategia, liderazgo, marketing, finanzas, innovación, nuevas tecnologías, pensamiento económico y biografía empresarial, además de títulos de formación personal y profesional dirigidos a directivos, emprendedores y lectores interesados en la actividad empresarial.",
-  "historia": "LID Editorial se fundó en 1993 como LID Editorial Empresarial. En sus primeros años publicó obras de consulta para el ámbito empresarial, entre ellas el Diccionario empresarial Stanford, dirigido por Marcelino Elosúa y editado en 1993 con términos en español, inglés y francés. La editorial desarrolló después un catálogo centrado en la gestión y la economía, con colecciones como Acción Empresarial e Historia Empresarial y con un comité editorial integrado por profesores, directivos y especialistas en empresa.\n\nDurante las décadas siguientes amplió sus líneas a liderazgo, estrategia, marketing, innovación, finanzas, tecnología y desarrollo personal y profesional. En su catálogo figuran autores españoles e internacionales como Philip Kotler, Hermawan Kartajaya, Carlos Rodríguez Braun, Dave Ulrich y Luis Pita, y títulos como Marketing 3.0, Marketing 4.0 y Ten peor coche que tu vecino. Actualmente forma parte de AlmuzaraLibros junto a sellos como Almuzara, Berenice, Arcopress, Sekotia, Guadalmazán, Toromítico y AlmuzaraUniversidad, y mantiene su especialización en libros de empresa y formación profesional.",
+  "historia": "LID Editorial se fundó en 1993 como LID Editorial Empresarial. En sus primeros años publicó obras de consulta para el ámbito empresarial, entre ellas el Diccionario empresarial Stanford, dirigido por Marcelino Elosúa y editado en 1993 con términos en español, inglés y francés. La editorial desarrolló después un catálogo centrado en la gestión y la economía, con colecciones como Acción Empresarial e Historia Empresarial y con un comité editorial integrado por profesores, directivos y especialistas en empresa.\n\nDurante las décadas siguientes amplió sus líneas a liderazgo, estrategia, marketing, innovación, finanzas, tecnología y desarrollo personal y profesional. En su catálogo figuran autores españoles e internacionales como Philip Kotler, Hermawan Kartajaya, Carlos Rodríguez Braun, Dave Ulrich y Luis Pita, y títulos como Marketing 3.0, Marketing 4.0, Marketing 5.0, Marketing 7.0 y Ten peor coche que tu vecino. Actualmente forma parte de AlmuzaraLibros junto a sellos como Almuzara, Berenice, Arcopress, Sekotia, Guadalmazán, Toromítico y AlmuzaraUniversidad, y mantiene su especialización en libros de empresa y formación profesional.",
   "fundacion": 1993,
   "colecciones": [
     {
@@ -18,18 +18,26 @@
       "descripcion": "Agrupa títulos de desarrollo personal y profesional, empleo y habilidades para la vida laboral."
     },
     {
-      "nombre": "Diccionarios especializados",
+      "nombre": "Diccionarios LID",
       "descripcion": "Comprende obras de consulta multilingües sobre terminología empresarial y económica."
+    },
+    {
+      "nombre": "Biografía empresarial",
+      "descripcion": "Publica biografías de empresarios y directivos."
+    },
+    {
+      "nombre": "Tecnología y empresa",
+      "descripcion": "Reúne títulos sobre tecnología aplicada a la gestión y a la actividad empresarial."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo pertenece LID Editorial?",
-      "respuesta": "Pertenece a AlmuzaraLibros, el grupo de Editorial Almuzara, junto a sellos como Berenice, Arcopress, Sekotia y AlmuzaraUniversidad."
+      "respuesta": "Pertenece a AlmuzaraLibros, el grupo de Editorial Almuzara, junto a sellos como Berenice, Arcopress, Sekotia, Guadalmazán, Toromítico y AlmuzaraUniversidad."
     },
     {
       "pregunta": "¿Cuándo se fundó LID Editorial?",
-      "respuesta": "Se fundó en 1993. Ese año publicó, entre otros títulos, el Diccionario empresarial Stanford dirigido por Marcelino Elosúa."
+      "respuesta": "Se fundó en 1993 como LID Editorial Empresarial. Ese año publicó, entre otros títulos, el Diccionario empresarial Stanford dirigido por Marcelino Elosúa."
     },
     {
       "pregunta": "¿Qué tipo de libros publica LID Editorial?",
@@ -37,27 +45,43 @@
     },
     {
       "pregunta": "¿Qué autores publica LID Editorial?",
-      "respuesta": "Su catálogo incluye a Philip Kotler, Hermawan Kartajaya, Carlos Rodríguez Braun, Dave Ulrich y Luis Pita, entre otros autores españoles e internacionales."
+      "respuesta": "Su catálogo incluye a Philip Kotler, Hermawan Kartajaya, Iwan Setiawan, Carlos Rodríguez Braun, Dave Ulrich y Luis Pita, entre otros autores españoles e internacionales."
     },
     {
-      "pregunta": "¿Cuáles son las colecciones de LID Editorial?",
-      "respuesta": "Entre sus colecciones figuran Acción Empresarial, Historia Empresarial y Viva, además de diccionarios especializados de terminología empresarial."
+      "pregunta": "¿Acepta LID Editorial manuscritos no solicitados?",
+      "respuesta": "Sí, admite propuestas físicas o digitales con nota biográfica, sinopsis y dosier de ventas, y contacta solo si la obra encaja en alguna de sus colecciones."
     }
   ],
+  "manuscritos": {
+    "texto": "Acepta propuestas editoriales en formato físico o digital, acompañadas de una nota biográfica, una sinopsis y un dosier con el argumentario de ventas y el público al que se dirige la obra. Solo se pone en contacto si el original encaja en alguna de sus colecciones y no devuelve los originales no solicitados.",
+    "url": "https://lidlibros.com/originales"
+  },
+  "web_leida": {
+    "url": "https://www.lidlibros.com/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
+    {
+      "titulo": "LID Editorial",
+      "url": "https://www.lidlibros.com/"
+    },
+    {
+      "titulo": "Colecciones · LID",
+      "url": "https://lidlibros.com/colecciones"
+    },
+    {
+      "titulo": "Envío de originales · LID",
+      "url": "https://lidlibros.com/originales"
+    },
     {
       "titulo": "LID Editorial Information",
       "url": "https://rocketreach.co/lid-editorial-profile_b5c77f70f42e0d62"
-    },
-    {
-      "titulo": "Publisher: AlmuzaraLibros - Publishing company profile",
-      "url": "https://www.publishersglobal.com/directory/publisher-profile/31505"
     },
     {
       "titulo": "LID Editorial company profile",
       "url": "https://akta.pro/company-profiles/00348fb/lid-editorial"
     }
   ],
-  "fecha_revision": "2026-12-26",
+  "fecha_revision": "2027-01-02",
   "origen": "meta-web"
 }

@@ -1,33 +1,42 @@
 {
   "slug": "editorial-alfabeto",
   "identificado": true,
-  "intro": "Editorial Alfabeto es un sello editorial independiente español, operado por Alfabeto Editorial S.L. con domicilio en Barcelona, que publica principalmente ensayo, crónica, divulgación científica, filosofía y geopolítica. En su catálogo figuran obras de no ficción y títulos como Petrocalipsis y Sin energía de Antonio Turiel, además de ediciones recientes como Cuatro fronteras o El yo digital.",
-  "historia": "Alfabeto Editorial comenzó a darse a conocer en 2019 como un proyecto editorial independiente vinculado en su origen al entorno de Plataforma Editorial, un espacio con el que se relacionan denominaciones previas en el ecosistema de sellos del grupo. Su actividad mercantil figura bajo la sociedad Alfabeto Editorial S.L., con sede en Barcelona y presencia en librerías físicas y digitales de España y América Latina.\n\nEn su evolución, el sello ha construido una identidad centrada en la no ficción de corte analítico y divulgativo, con especial atención a la transición energética, el cambio climático, la ecología y la historia. Entre sus títulos de mayor repercusión pública destacan Petrocalipsis y Sin energía, ambos firmados por Antonio Turiel, junto con obras como Nuestro reto climático de José Miguel Viñas y trabajos de análisis territorial o geopolítico como Cuatro fronteras de Sergi Lara.\n\nCon el paso de los años, las líneas principales del catálogo se han ampliado desde la divulgación científica y medioambiental hacia la filosofía, la neurociencia, la ética contemporánea y las ediciones breves o revisiones de clásicos. En esa etapa figuran propuestas como El yo digital de Vittorio Gallese, Anatomía del true crime de Ana Fernández Blázquez y lecturas vinculadas a autores como Stefan Zweig o Selma Lagerlöf, manteniendo la no ficción como eje de su política de publicación.",
+  "intro": "Editorial Alfabeto es un sello editorial español vinculado a Alfabeto Editorial, con sede en Barcelona y origen documentado en 2019. Publica principalmente obras de no ficción, como ensayo, crónica, divulgación científica, filosofía y geopolítica, junto con ediciones de clásicos y narrativa. En su catálogo figuran títulos como Petrocalipsis, Sin energía, El yo digital y Cuatro fronteras, además de novedades como El emperador de Portugalia.",
+  "historia": "Editorial Alfabeto comenzó a darse a conocer en 2019 como un proyecto editorial asociado en su origen al entorno de Plataforma Editorial y gestionado mercantilmente por Alfabeto Editorial S.L., con domicilio en Barcelona. Su catálogo ha tenido presencia en librerías físicas y digitales tanto en España como en América Latina.\n\nA lo largo de su trayectoria, el sello ha centrado su actividad en la no ficción de carácter analítico y divulgativo, con especial atención a la transición energética, el cambio climático, la ecología y la historia. Entre los títulos más conocidos de esta línea destacan Petrocalipsis y Sin energía de Antonio Turiel, junto con Nuestro reto climático de José Miguel Viñas y trabajos de análisis territorial como Cuatro fronteras de Sergi Lara.\n\nEn etapas más recientes, la oferta del sello ha incorporado filosofía, neurociencia, ética contemporánea y reediciones o adaptaciones vinculadas a autores como Stefan Zweig, Selma Lagerlöf, Marco Aurelio o Alexandre Dumas, manteniendo la no ficción como eje principal de su política de publicación.",
   "fundacion": 2019,
   "colecciones": [
     {
       "nombre": "Alfabeto",
-      "descripcion": "Línea principal del catálogo en la que se agrupan títulos de no ficción, ensayo y obras recientes de la editorial."
+      "descripcion": "Línea principal del catálogo que reúne títulos de no ficción, ensayo y novedades de la editorial."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo pertenece Editorial Alfabeto?",
-      "respuesta": "Opera como un sello independiente bajo la sociedad Alfabeto Editorial S.L., con domicilio en Barcelona. En su lanzamiento en 2019 se vinculó inicialmente al entorno de Editorial Plataforma."
+      "respuesta": "Opera bajo la sociedad Alfabeto Editorial S.L., con sede en Barcelona. En su lanzamiento en 2019 se vinculó inicialmente al entorno de Plataforma Editorial."
     },
     {
       "pregunta": "¿Qué tipo de libros publica Editorial Alfabeto?",
-      "respuesta": "Su núcleo editorial es la no ficción, con especial presencia de ensayo, crónica, divulgación científica, ecología, historia y análisis geopolítico."
+      "respuesta": "Su núcleo editorial es la no ficción, con presencia de ensayo, crónica, divulgación científica, ecología, historia y geopolítica, además de ediciones de clásicos."
     },
     {
-      "pregunta": "¿Qué autores forman parte de su catálogo?",
-      "respuesta": "Entre los autores vinculados a su catálogo figuran Antonio Turiel, José Miguel Viñas, Sergi Lara, Vittorio Gallese y Ana Fernández Blázquez."
+      "pregunta": "¿Qué autores aparecen en su catálogo?",
+      "respuesta": "Entre los autores presentes en su catálogo figuran Antonio Turiel, José Miguel Viñas, Sergi Lara, Vittorio Gallese, Ana Fernández Blázquez, Stefan Zweig y Selma Lagerlöf."
     },
     {
       "pregunta": "¿Acepta manuscritos Editorial Alfabeto?",
-      "respuesta": "Sí, indica en su web que valora propuestas de no ficción, en concreto ensayo y crónica, por correo electrónico, y señala que no valora manuscritos de ficción como novela, teatro, poesía o literatura infantil."
+      "respuesta": "Sí, evalúa propuestas de ensayo y crónica remitidas de forma digital con un resumen argumental y una semblanza del autor, descartando géneros de ficción."
     }
   ],
+  "manuscritos": {
+    "texto": "Recibe originales de no ficción centrados en ensayo y crónica a través de correo electrónico como documento editable con formato académico estándar, sin admitir copias en papel ni obras de ficción como novela, teatro, poesía o literatura infantil. Junto al archivo piden un resumen del proyecto y una nota biográfica, y suelen responder en torno a tres meses si el material encaja.",
+    "url": "https://www.editorialalfabeto.com/manuscritos/es/124-manuscritos/"
+  },
+  "sede": "Barcelona",
+  "web_leida": {
+    "url": "https://www.editorialalfabeto.com/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Editorial Alfabeto. Sobre nosotros",
@@ -54,6 +63,6 @@
       "url": "https://cuspide.com/editorial/alfabeto-editorial-sl/"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "gemini-web"
 }

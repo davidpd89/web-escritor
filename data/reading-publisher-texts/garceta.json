@@ -1,61 +1,78 @@
 {
   "slug": "garceta",
   "identificado": true,
-  "intro": "Garceta es un sello editorial español especializado en libros universitarios, manuales técnicos y publicaciones para profesionales. Pertenece a Ibergarceta Publicaciones SL, empresa fundada en Madrid en 2009 por profesionales del sector editorial. Su catálogo abarca ingeniería, matemáticas, física, informática, economía, contabilidad y normativa técnica. También publica materiales para ciclos formativos y obras sobre ciencia de datos, inteligencia artificial y aprendizaje automático. Mantiene colaboraciones editoriales con instituciones profesionales y académicas.",
-  "historia": "Garceta nació en Madrid en 2009 como proyecto de Ibergarceta Publicaciones SL, sociedad constituida el 18 de febrero de ese año. Su creación fue impulsada por profesionales con experiencia en editoriales educativas internacionales como McGraw-Hill, Prentice Hall, Pearson Educación, International Thomson y Cengage Learning. El objetivo inicial era desarrollar libros técnicos y universitarios en español para estudiantes, docentes y profesionales. Andrés Otero figura como director de Garceta Grupo Editorial.\n\nDesde sus primeros años, la editorial desarrolló líneas de ingeniería civil, aeronáutica, eléctrica, electrónica, mecánica y geológica, además de matemáticas, estadística, informática, economía y contabilidad. Estableció colaboraciones con el Colegio de Ingenieros de Caminos, Canales y Puertos de España para publicar obras de ingeniería civil, y con el Instituto de Microgravedad Ignacio Da Riva para contenidos de ingeniería aeronáutica. En el ámbito económico y contable también ha colaborado con el Registro de Economistas Auditores.\n\nPosteriormente amplió su catálogo hacia ciencia de datos, Big Data, aprendizaje automático e inteligencia artificial. Entre sus publicaciones figuran Control discreto, de Basil Mohammed Al-Hadithi; Principios de transferencia de calor, de Antonio Barrero Gil, y obras sobre economía española de Donato Fernández Navarrete. También edita reglamentos técnicos actualizados sobre instalaciones eléctricas, seguridad industrial y construcción. La editorial declara disponer de un catálogo activo de más de 300 títulos y mantiene su actividad desde Madrid, con publicaciones dirigidas tanto al mercado español como al latinoamericano.",
+  "intro": "Garceta es un sello editorial español especializado en libros universitarios, manuales técnicos y publicaciones para profesionales. Pertenece a Ibergarceta Publicaciones SL, sociedad constituida en 2009 que opera bajo Garceta Grupo Editorial. Su catálogo abarca ingeniería civil, aeronáutica, eléctrica, electrónica, mecánica y geológica, además de matemáticas, ciencias, informática, ciencia de datos, economía, contabilidad, normativa técnica y ciclos formativos, con obras orientadas tanto a la docencia como a la práctica profesional en España y Latinoamérica.",
+  "historia": "Garceta nació en 2009 como proyecto de Ibergarceta Publicaciones SL, sociedad constituida el 18 de febrero de ese año por profesionales procedentes de editoriales educativas internacionales como McGraw-Hill, Prentice Hall, Pearson Educación, International Thomson y Cengage Learning. Andrés Otero figura como director de Garceta Grupo Editorial.\n\nDesde sus primeros años desarrolló catálogos en ingeniería civil, aeronáutica, eléctrica, electrónica, mecánica y geológica, además de matemáticas, estadística, economía y contabilidad. En su trayectoria figuran colaboraciones con el Colegio de Ingenieros de Caminos, Canales y Puertos de España, el Instituto de Microgravedad Ignacio Da Riva y el Registro de Economistas Auditores.\n\nCon el tiempo incorporó títulos de informática, ciencia de datos, inteligencia artificial y reglamentos técnicos actualizados, junto con obras como Control discreto de Basil Mohammed Al-Hadithi, Principios de transferencia de calor de Antonio Barrero Gil, Introducción a la ingeniería aeroespacial de Sebastián Franchini y López y trabajos sobre economía española de Donato Fernández Navarrete.",
   "fundacion": 2009,
   "colecciones": [
     {
       "nombre": "Ingeniería Civil - Colegio de Ingenieros de Caminos, Canales y Puertos",
-      "descripcion": "Colección desarrollada en colaboración con el Colegio de Ingenieros de Caminos, Canales y Puertos de España, dedicada a estructuras, construcción, transportes, hidráulica, geotecnia e infraestructuras."
+      "descripcion": "Publicaciones técnicas sobre infraestructuras, construcción, transportes, hidráulica, geotecnia y mecánica."
     },
     {
       "nombre": "Ingeniería Industrial, Mecánica y Energética",
-      "descripcion": "Manuales universitarios y profesionales sobre mecánica, resistencia de materiales, termodinámica, transferencia de calor, máquinas, motores térmicos y procesos industriales."
+      "descripcion": "Manuales universitarios y profesionales sobre mecánica, estructuras, termodinámica, transferencia de calor y sistemas energéticos."
     },
     {
       "nombre": "Ingeniería Eléctrica, Electrónica y Automática",
-      "descripcion": "Publicaciones sobre circuitos eléctricos, electrónica, instrumentación, sistemas de control, automatización y aplicaciones informáticas para el análisis y diseño de sistemas técnicos."
+      "descripcion": "Obras sobre circuitos, instrumentación, control, automatización y aplicaciones de cálculo o simulación."
     },
     {
       "nombre": "Reglamentos y Normativas",
-      "descripcion": "Ediciones de reglamentos técnicos y sus instrucciones complementarias sobre instalaciones eléctricas, telecomunicaciones, seguridad contra incendios, instalaciones frigoríficas, eficiencia energética y edificación."
+      "descripcion": "Ediciones de reglamentos técnicos e instrucciones complementarias sobre instalaciones, seguridad y edificación."
     },
     {
       "nombre": "Informática, Ciencia de Datos e Inteligencia Artificial",
-      "descripcion": "Manuales de programación, arquitectura de computadores, bases de datos, análisis estadístico, Big Data, aprendizaje automático e inteligencia artificial, con aplicaciones mediante herramientas como Python, R y MATLAB."
+      "descripcion": "Libros sobre programación, bases de datos, análisis estadístico y aplicaciones con herramientas como Python, R y MATLAB."
     },
     {
       "nombre": "Economía, Empresa y Contabilidad",
-      "descripcion": "Libros universitarios y profesionales sobre teoría económica, economía española, contabilidad financiera, auditoría, análisis económico-financiero, valoración de empresas y gestión empresarial."
+      "descripcion": "Textos sobre teoría económica, economía española, contabilidad, auditoría y gestión empresarial."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Garceta?",
-      "respuesta": "Garceta pertenece a Ibergarceta Publicaciones SL, sociedad editorial española constituida en Madrid en 2009. Opera comercialmente como Garceta Grupo Editorial y está especializada en publicaciones técnicas, universitarias y profesionales."
+      "respuesta": "Pertenece a Ibergarceta Publicaciones SL, sociedad editorial española constituida en 2009 que opera comercialmente como Garceta Grupo Editorial."
     },
     {
       "pregunta": "¿Cuándo se fundó Editorial Garceta y quién la dirige?",
-      "respuesta": "Garceta comenzó su actividad en 2009 por iniciativa de profesionales procedentes de editoriales educativas internacionales. Andrés Otero figura como director de Garceta Grupo Editorial. La sociedad Ibergarceta Publicaciones SL se constituyó el 18 de febrero de 2009."
+      "respuesta": "Inició su actividad en 2009 a partir de profesionales del sector educativo y Andrés Otero figura como director de Garceta Grupo Editorial."
     },
     {
-      "pregunta": "¿Qué libros y autores publica Editorial Garceta?",
-      "respuesta": "Su catálogo incluye Control discreto, de Basil Mohammed Al-Hadithi; Principios de transferencia de calor, de Antonio Barrero Gil, y publicaciones de economía de Donato Fernández Navarrete. También edita manuales de ingeniería, informática, matemáticas, contabilidad y normativa técnica."
+      "pregunta": "¿Qué autores y materias publica Garceta?",
+      "respuesta": "Publica ingeniería, ciencias, informática, economía, contabilidad y normativa, con autores como Basil Mohammed Al-Hadithi, Antonio Barrero Gil, Donato Fernández Navarrete y Sebastián Franchini."
     },
     {
-      "pregunta": "¿Qué relación tiene Garceta con el Colegio de Ingenieros de Caminos, Canales y Puertos?",
-      "respuesta": "Garceta mantiene una colaboración editorial con el Colegio de Ingenieros de Caminos, Canales y Puertos de España. Esta cooperación comprende publicaciones técnicas relacionadas con ingeniería civil, construcción, infraestructuras, geología aplicada y mecánica."
+      "pregunta": "¿Qué colaboraciones institucionales mantiene el sello?",
+      "respuesta": "Ha desarrollado proyectos y coediciones vinculadas al Colegio de Ingenieros de Caminos, Canales y Puertos de España, al Instituto de Microgravedad Ignacio Da Riva y al Registro de Economistas Auditores."
     },
     {
-      "pregunta": "¿Editorial Garceta acepta propuestas de libros técnicos y universitarios?",
-      "respuesta": "Sí. La editorial invita a presentar proyectos dirigidos a asignaturas de grado y máster universitario o a profesionales de distintas áreas técnicas. Las propuestas pueden remitirse a info@garceta.es, según las indicaciones de su catálogo editorial."
+      "pregunta": "¿Acepta propuestas de proyectos editoriales?",
+      "respuesta": "Su web incluye la opción de presentar proyectos dirigidos a ámbitos técnicos, universitarios y profesionales."
     }
   ],
+  "manuscritos": {
+    "texto": "La web oficial contempla la presentación de proyectos editoriales en sus áreas técnicas y universitarias, sin especificar plazos de respuesta en el texto consultado.",
+    "url": "https://www.garceta.es/sobre-nosotros.php"
+  },
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://www.garceta.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "Editorial Garceta - Sobre nosotros e historia",
+      "titulo": "Editorial Garceta - Sobre nosotros",
       "url": "https://www.garceta.es/sobre-nosotros.php"
+    },
+    {
+      "titulo": "Editorial Garceta - Inicio",
+      "url": "https://www.garceta.es/"
+    },
+    {
+      "titulo": "Todos tus libros - Ibergarceta Publicaciones SL",
+      "url": "https://www.todostuslibros.com/editoriales/ibergarceta-publicaciones-s-l_79659/colecciones"
     },
     {
       "titulo": "Garceta - Catálogo editorial 2025-2026",
@@ -66,18 +83,10 @@
       "url": "https://www.garceta.es/material/catalogos/catalogos-file-7.pdf"
     },
     {
-      "titulo": "Ibergarceta Publicaciones SL - Información mercantil y fecha de constitución",
+      "titulo": "Ibergarceta Publicaciones SL - Información mercantil",
       "url": "https://www.axesor.es/Informes-Empresas/5613472/IBERGARCETA_PUBLICACIONES_SL.html"
-    },
-    {
-      "titulo": "Editorial Garceta - Control discreto, de Basil Mohammed Al-Hadithi",
-      "url": "https://www.garceta.es/catalogo/libro.php?ISBN=979-13-87803-24-7"
-    },
-    {
-      "titulo": "Casa del Libro - Principios de transferencia de calor, de Antonio Barrero Gil",
-      "url": "https://www.casadellibro.com/libro-principios-de-transferencia-calor/9788419034991/17946300"
     }
   ],
-  "fecha_revision": "2026-12-27",
-  "origen": "copilot-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "gemini-web"
 }

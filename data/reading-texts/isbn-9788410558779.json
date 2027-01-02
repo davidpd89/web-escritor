@@ -4,40 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Anna Manso Munné firma en Especial Liana. El regalo de invierno una historia fantástica de 192 páginas con ambientación invernal para público infantil. Editada por Ediciones SM en castellano, gira en torno a la figura de Liana y el motivo del regalo.",
+      "texto": "De 6 a 9 años, convence a lectores que disfrutan de acertijos en medio de un apuro. Liana y sus amigos tienen que resolver pruebas bajo el hielo para llegar a salvo.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "numero_paginas",
-        "idioma"
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Ediciones SM ofrece Especial Liana. El regalo de invierno únicamente en tapa dura, con 192 páginas en castellano. Al no figurar edición digital ni rústica en el catálogo, la cubierta rígida es la única opción de lectura.",
+      "modulo": "edad_y_formato",
+      "texto": "Con 192 páginas en tapa dura de Ediciones SM, ofrece un volumen compacto para lectores de 6 a 9 años. La trama invernal se resuelve en un solo arco de misterio y pruebas sin exigir continuidad previa.",
       "evidencias": [
-        "titulo",
-        "editorial",
         "numero_paginas",
-        "idioma",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de A bailar 6: Coppélia y el brujo, vinculada al universo de la danza y la numeración de serie, este título se presenta como un especial centrado en Liana. Con Amanda Black 1 - Una herencia peligrosa comparte el registro de ficción juvenil-infantil, pero mantiene un tono fantástico ligado al invierno.",
+      "texto": "A diferencia de La lista de cumpleaños, que gira en torno a un deseo cotidiano, esta entrega construye un recorrido de supervivencia y pistas. Con Telmo Lobo 3 comparte el ritmo de misión, pero reduce el enredo a un bosque helado.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410558595",
-        "isbn-9788417921378"
+        "isbn-9788467579949",
+        "isbn-9791387741259"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "412a73711ff964ba",
+  "encargo": 2,
+  "fuente_hash": "308b4ff4a7ab3874",
   "origen": "gemini-web"
 }

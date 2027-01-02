@@ -1,16 +1,20 @@
 {
   "slug": "editorial-culbuks",
   "identificado": true,
-  "intro": "Editorial Culbuks, conocida como CulBuks, es un sello editorial independiente con sede en Sevilla que opera bajo su propia marca. Publica obras de no ficción, manuales profesionales, formación y títulos vinculados a la cultura, como el ensayo Técnico vocal flamenca, además de prestar servicios de acompañamiento para la escritura y edición de libros.",
-  "historia": "Editorial Culbuks opera en España como un proyecto editorial independiente bajo la marca CulBuks, sin pertenecer a un gran grupo editorial externo. Su actividad se articula desde Sevilla como consultoría editorial y formación para la creación de libros, con titularidad registrada a nombre de Guiomar Sánchez Mill en su aviso legal, combinando la edición tradicional con programas de autoría guiada dirigidos a profesionales, directivos y emprendedores.\n\nEn su evolución reciente, el sello ha consolidado un catálogo con presencia en librerías y bases españolas que alcanza los 121 títulos registrados en TodosTusLibros, con 46 referencias con disponibilidad en librería. La propuesta operativa abarca mentorías de escritura, informes de lectura, corrección, diseño, maquetación, gestión de ISBN y distribución en formatos impreso y digital.\n\nSus líneas principales se orientan a la no ficción aplicada, los manuales prácticos, la productividad, la comunicación y la formación especializada, con espacio también para la divulgación cultural. Entre sus publicaciones recientes destaca Técnica vocal flamenca, de Alba Guerrero y Marina Garzón, editada en 2026 y reseñada en medios del sector como ExpoFlamenco por su enfoque técnico y práctico sobre el cante flamenco.",
+  "intro": "Editorial Culbuks, conocida como CulBuks, es un sello editorial independiente con sede en Sevilla que opera bajo su propia marca. Publica obras de no ficción, manuales profesionales, formación y títulos vinculados a la cultura, como Técnica vocal flamenca, además de prestar servicios de acompañamiento para la escritura y edición de libros dirigidos a profesionales, directivos y emprendedores.",
+  "historia": "Editorial Culbuks opera en España como un proyecto editorial independiente bajo la marca CulBuks, sin pertenecer a un gran grupo editorial externo. Su actividad se articula desde Sevilla como consultoría editorial y formación para la creación de libros, con titularidad registrada a nombre de Guiomar Sánchez Mill en su aviso legal, combinando la edición con programas de autoría guiada dirigidos a profesionales, directivos y emprendedores.\n\nEn su evolución reciente, el sello ha consolidado un catálogo con presencia en librerías y bases españolas que alcanza los 121 títulos registrados en TodosTusLibros, con 46 referencias con disponibilidad en librería. La propuesta operativa abarca mentorías de escritura, informes de lectura, corrección, diseño, maquetación, gestión de ISBN y distribución en formatos impreso y digital.\n\nSus líneas principales se orientan a la no ficción aplicada, los manuales prácticos, la productividad, la comunicación y la formación especializada, con espacio también para la divulgación cultural. Entre sus publicaciones recientes destaca Técnica vocal flamenca, de Alba Guerrero y Marina Garzón, editada en 2026 y reseñada en medios del sector como ExpoFlamenco por su enfoque técnico y práctico sobre el cante flamenco.",
   "colecciones": [
     {
-      "nombre": "Autoría individual y grupal",
-      "descripcion": "Programas de acompañamiento y mentoría editorial para redactar y publicar libros de experiencia profesional."
+      "nombre": "Autoría individual",
+      "descripcion": "Mentoría editorial personalizada, capítulo a capítulo, para profesionales, directivos y emprendedores que quieren convertir su experiencia y conocimiento en un libro de no ficción."
+    },
+    {
+      "nombre": "Autoría grupal",
+      "descripcion": "Programas colectivos de acompañamiento para escribir libros con varios autores, orientados a compartir experiencia profesional, formación especializada y conocimiento aplicado a un sector concreto."
     },
     {
       "nombre": "Edición y publicación",
-      "descripcion": "Línea de producción de manuscritos con corrección, diseño, gestión de ISBN y distribución en papel o ebook."
+      "descripcion": "Producción de manuscritos ya redactados con informe de lectura, corrección, diseño, maquetación, gestión de ISBN y distribución en formato impreso y digital."
     }
   ],
   "faq": [
@@ -29,8 +33,21 @@
     {
       "pregunta": "¿Qué autores figuran en su catálogo?",
       "respuesta": "Entre los autores registrados en su catálogo y bases de librerías aparecen Alba Guerrero, Marina Garzón y Esther Ruiz Casquel."
+    },
+    {
+      "pregunta": "¿Dónde tiene su sede Editorial Culbuks?",
+      "respuesta": "Tiene su sede en Sevilla, desde donde desarrolla su actividad de consultoría editorial, formación y edición de libros."
     }
   ],
+  "manuscritos": {
+    "texto": "Acepta proyectos de profesionales, directivos y emprendedores, tanto si el libro está por escribir como si el manuscrito ya está redactado. Ofrece mentoría de autoría y servicios de edición y publicación a través de su web.",
+    "url": "https://www.culbuks.com/"
+  },
+  "sede": "Sevilla",
+  "web_leida": {
+    "url": "https://www.culbuks.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "CulBuks — Convierte tu experiencia en un libro | Sevilla",
@@ -49,6 +66,6 @@
       "url": "https://expoflamenco.com/revista/2026-el-ano-del-libro-jondo/"
     }
   ],
-  "fecha_revision": "2026-12-27",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }

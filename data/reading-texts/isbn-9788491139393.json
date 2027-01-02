@@ -1,29 +1,31 @@
 {
   "id": "isbn-9788491139393",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El manual de cirugía de tejidos blandos en perros y gatos está pensado para estudiantes avanzados de Veterinaria y cirujanos clínicos. Cada intervención se explica mediante instrucciones detalladas e imágenes a color que muestran las técnicas. También incluye las indicaciones, el instrumental necesario, los cuidados posteriores y dieciocho vídeos sobre suturas y colgajos cutáneos.",
+      "texto": "La cirugía de tejidos blandos de perros y gatos se presenta como material de consulta para estudiantes avanzados de Veterinaria y cirujanos. Juan Morgaz Rodríguez y Juan Manuel Domínguez Pérez explican intervenciones habituales mediante secuencias técnicas ilustradas. El contenido cubre desde las indicaciones hasta el seguimiento posterior a la operación.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Los procedimientos quirúrgicos se organizan por sistemas y regiones anatómicas, desde el aparato digestivo hasta la cabeza y el cuello. Cada intervención incluye indicaciones, materiales, técnica y pronóstico. Los cuadros de consejos y los vídeos permiten relacionar la explicación escrita con la ejecución práctica de las maniobras.",
+      "modulo": "contenido_y_uso",
+      "texto": "El manual organiza las técnicas quirúrgicas en seis secciones, desde cirugía general hasta intervenciones de cabeza y cuello. Cada procedimiento incluye instrumental, indicaciones, ejecución y pronóstico, con fotografías en color y consejos clínicos. El acceso a 18 vídeos permite observar suturas y colgajos cutáneos como complemento de las explicaciones escritas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Manual clínico del perro y el gato también ofrece información práctica para estudiantes y profesionales de Veterinaria. Cirugía de tejidos blandos de pequeños animales se especializa en intervenciones quirúrgicas y su seguimiento. Los procedimientos paso a paso, las imágenes y los dieciocho vídeos de suturas distinguen su utilidad técnica.",
+      "texto": "Medicina interna en pequeños animales comparte el enfoque de consulta clínica para veterinarios, pero se ocupa de una especialidad distinta. Manual clínico del perro y el gato ofrece una referencia más general sobre la práctica veterinaria. Cirugía de tejidos blandos de pequeños animales profundiza en procedimientos operatorios concretos, con instrucciones ilustradas y vídeos técnicos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788413824826",
         "isbn-9788491138389"
       ]
     }
@@ -31,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ef90e208d733bbe8",
+  "fuente_hash": "80814c7d2acf7f2f",
   "origen": "copilot-web"
 }

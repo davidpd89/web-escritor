@@ -1,35 +1,33 @@
 {
   "id": "isbn-9788497403801",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Busca a quien lee La Celestina en una edición gruesa de 578 páginas y quiere la sociedad del siglo XV dentro. Calisto persigue un halcón, entra en el jardín de Melibea y se enamora de quien lo rechaza.",
+      "texto": "Quien lee teatro clásico español encuentra a Calisto enamorado de Melibea tras entrar persiguiendo un halcón en su jardín. El rechazo lo empuja a aliarse con Celestina, la vieja alcahueta que acaba dominando la obra.",
       "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Su loca pasión lo lleva a aliarse con una vieja alcahueta que avasalla toda la obra al entrar en escena. Celestina resume y liquida la tradición medieval y abre paso a tiempos nuevos, sin encubrir lo humano.",
+      "modulo": "encaje_documentado",
+      "texto": "La pasión de Calisto choca con las barreras sociales y se resuelve por mediación de Celestina. Esa trama refleja una sociedad conflictiva del siglo XV, entre la tradición medieval que se liquida y unos tiempos nuevos que se abren.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La Celestina: Tragicomedia de Calisto y Melibea en versión teatral de Luis García Montero moderniza el texto para escena. La Celestina RÚSTICA la pone junto a Romeo y Julieta como amor imposible; aquí manda la edición amplia de Castalia.",
+      "texto": "La Celestina en versión teatral de Luis García Montero moderniza el texto para la escena. Esta edición de Castalia Ediciones, con Marta Haro Cortés y Juan Carlos Conde junto a Fernando de Rojas, se presenta como lectura del clásico en 578 páginas.",
       "evidencias": [
         "afines_catalogo",
         "editorial",
+        "autores",
         "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788483106426",
         "isbn-9788490411964",
-        "isbn-9788483432761",
+        "isbn-9788483106426",
         "isbn-9788416827961"
       ]
     }
@@ -37,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "81582a51e7b96c1f",
+  "fuente_hash": "1f1bb6f787a48e73",
   "origen": "meta-web"
 }

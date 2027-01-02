@@ -1,44 +1,34 @@
 {
   "id": "isbn-9788420646732",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "San Manuel Bueno, Martir interesa a lectores de Unamuno que busquen una obra breve para acercarse a su literatura. La publicación de Alianza Cien reúne el texto en unas 64 páginas. Su extensión facilita una lectura concentrada y permite trabajar el lenguaje del autor sin abordar un volumen largo de sus escritos.",
+      "texto": "Quien busca a Unamuno en formato breve tiene San Manuel Bueno, Martir en Alianza Cien nº73. Son 64 páginas en rústica, una edición pequeña de Alianza Editorial fechada en Madrid en 1995 según sus datos.",
       "evidencias": [
-        "titulo",
-        "autores",
         "sinopsis_editorial",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "San Manuel Bueno, Martir forma parte de la producción literaria de Unamuno y se presenta en un volumen breve de Alianza Cien. La obra se relaciona con las preocupaciones religiosas y de conciencia características del autor. Su reducido formato favorece una aproximación concentrada a esas cuestiones desde la narración literaria.",
-      "evidencias": [
-        "titulo",
         "autores",
-        "sinopsis_editorial",
-        "numero_paginas"
+        "titulo",
+        "numero_paginas",
+        "editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Constelaciones de Lo Cotidiano reúne textos seleccionados de Walter Benjamin y comparte con San Manuel Bueno, Martir el interés por una lectura literaria de reflexión. El volumen de Unamuno presenta una obra concreta y breve, mientras que el de Benjamin se organiza como selección de escritos. La diferencia principal está en la unidad del texto frente a la recopilación.",
+      "texto": "Las Guerras de Nuestros Antepasados, de Miguel Delibes, comparte el territorio de la narrativa española en edición manejable. Este Unamuno se distingue por su brevedad extrema, 64 páginas frente a una novela de mayor recorrido.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "autores",
-        "sinopsis_editorial"
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9786076393376"
+        "isbn-9788423336845"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f584bf0fe7d19118",
-  "origen": "copilot-web"
+  "fuente_hash": "48e6607b6f611a24",
+  "origen": "meta-web"
 }

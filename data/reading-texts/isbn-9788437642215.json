@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788437642215",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Convence a quienes valoran la ingeniería teatral depurada por encima de los trucos repetidos. Pedro Calderón de la Barca muestra aquí un oficio maduro en una edición de 232 páginas.",
+      "texto": "Conviene a lectores atentos a la carpintería teatral del Siglo de Oro en una edición de 232 páginas. Calderón lleva al límite el enredo de capa y espada con soluciones que esquivan el molde repetido.",
       "evidencias": [
-        "titulo",
         "autores",
+        "numero_paginas",
         "sinopsis_editorial",
-        "numero_paginas"
+        "editorial",
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "La obra explora salidas ingeniosas a convenciones de capa y espada ya muy transitadas. Su interés reside en cómo desarma el cliché sin perder el pulso cómico de la intriga.",
+      "modulo": "encaje_documentado",
+      "texto": "El dispositivo de puertas, entradas y réplicas desarma un esquema conocido mediante variaciones de oficio. Sirve para observar cómo un dramaturgo maduro renueva el repertorio barroco sin perder la agilidad del enredo.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a A secreto agravio, secreta venganza, cambia el desenlace sangriento del honor por el virtuosismo de la comedia. Con El médico de su honra contrasta en temperatura dramática, aunque mantiene el rigor formal de Calderón.",
+      "texto": "Comparte argumento base con Casa con dos puertas mala es de guardar, pero cambia el aparato crítico y el sello de la edición. Con Peor está que estaba coincide en la eficacia del enredo, aunque allí el choque toma otro pulso.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437627311",
-        "isbn-9788437630069"
+        "isbn-9788498163988",
+        "isbn-9788491924470"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d2d52d1a58f6f644",
+  "fuente_hash": "652b77b83fd4aade",
   "origen": "gemini-web"
 }

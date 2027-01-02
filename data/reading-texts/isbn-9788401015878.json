@@ -1,21 +1,29 @@
 {
   "id": "isbn-9788401015878",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Satu abre la trastienda de la enfermería en su segundo libro para quien ya rio con La vida es suero. Las tiritas de dibujos, los camisones y la cafetería del hospital recorren la sanidad pública.",
+      "texto": "El segundo libro de Enfermera Saturada, tras La vida es suero, continúa sus historias de la sanidad pública. Satu recorre pasillos de hospital entre tiritas de dibujos, camisones, esparadrapo y la cafetería, a golpe de tuit.",
       "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon"
+        "saga_amazon",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Las anécdotas breves del día a día sostienen una lectura por escenas reconocibles del hospital. El turismo de oposición en busca de la plaza fija pone el conflicto laboral junto a los objetos menudos de la enfermería.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nosotras, enfermeras testimonia los días del coronavirus y de los aplausos de las ocho en España. El tiempo entre suturas se queda, en cambio, en el turismo de oposición y en los pasillos cotidianos.",
+      "texto": "Nosotras, enfermeras también parte de Enfermera Saturada, pero testimonia los días en que un virus paralizó el mundo. El tiempo entre suturas se mueve antes, en la rutina hospitalaria y en la búsqueda de plaza, con un tono de humor cotidiano.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788401025716"
@@ -25,6 +33,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3c5c2026678d4696",
+  "fuente_hash": "b0edc0c46cb32412",
   "origen": "meta-web"
 }
