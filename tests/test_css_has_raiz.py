@@ -88,7 +88,7 @@ def test_familias_sin_has_raiz():
         css = (ASSETS / hoja).read_text(encoding="utf-8")
         assert has_raiz(css) == [], hoja
         for marca, pagina, generador in marcas:
-            assert f"[{marca}]:is(html" in css, (hoja, marca)
+            assert re.search(rf"html[^\s{{,]*\[{marca}\]|\[{marca}\]:is\(html", css), (hoja, marca)
             if pagina:
                 etiqueta = re.search(r"<html\b[^>]*>", (ROOT / pagina).read_text(encoding="utf-8")).group(0)
                 assert marca in etiqueta, (pagina, marca)

@@ -157,7 +157,7 @@ TRACKED_ASSETS = {
     "entrevista-familiar.js": "1",
     "generador-evento-escritor.css": "1",
     "generador-evento-escritor.js": "1",
-    "herramientas-index.css": "2",
+    "herramientas-index.css": "3",
     "jsonld-escritores.css": "2",
     "jsonld-escritores.js": "2",
     "kit-prensa-escritor.css": "1",
