@@ -1,42 +1,48 @@
 {
   "id": "isbn-9788416816613",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Los aficionados de 10 a 12 años a los enfrentamientos entre héroes y villanos tienen aquí el tercer tomo de la colección. La amenaza contra All Might introduce un desafío que permite apreciar cómo reaccionan los estudiantes cuando sus capacidades deben ponerse a prueba ante un peligro real.",
+      "texto": "A los lectores de 10 a 12 años que siguen My Hero Academia les toca su tercer tomo de manga shonen. En él las clases ya han empezado y la Alianza de villanos viene a matar a All Might, con Deku en un aprieto y su grito de Plus ultra.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La franja de 10 a 12 años acompaña una amenaza directa contra All Might. El contenido delicado está en la violencia de la Alianza de villanos y en el tono de aplastar a quien se interponga.",
+      "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El conflicto con la Alianza de villanos imprime intensidad a las 192 páginas de este manga. Recomendado entre los 10 y los 12 años, combina la accesibilidad de la narración mediante viñetas con situaciones de peligro que pueden resultar más tensas que los ejercicios escolares.",
+      "modulo": "encaje_documentado",
+      "texto": "Las clases en la Academia de Héroes se rompen con la irrupción de los villanos. La lectura se apoya en el Plus ultra y en la defensa de All Might, más que en presentar el mundo desde cero.",
       "evidencias": [
-        "numero_paginas",
-        "edad_recomendada",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 05 mantiene el interés por las habilidades de los jóvenes héroes, aunque las presenta dentro de una competición entre compañeros. En el tercer volumen, esas capacidades adquieren otra función al ponerse al servicio de la defensa frente a una amenaza externa.",
+      "texto": "My Hero Academia nº 02 presenta la bienvenida a la Academia de Héroes, un paso antes de este ataque. My Hero Academia nº 04 continúa después, mientras este tomo concentra la llegada de la Alianza de villanos contra All Might.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491460961"
+        "isbn-9788416693511",
+        "isbn-9788491460954"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a4eb5a550385ea09",
-  "origen": "chatgpt-web"
+  "fuente_hash": "061a8339fed20794",
+  "origen": "meta-web"
 }

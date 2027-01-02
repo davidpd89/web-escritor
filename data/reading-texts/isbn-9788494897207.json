@@ -1,37 +1,30 @@
 {
   "id": "isbn-9788494897207",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El procesamiento de grandes volúmenes de datos interesa a programadores que quieren trabajar con Python y herramientas escalables. Rafael Caballero Roldán, Enrique Martín Martín y Adrián Riesco Rodríguez explican la recolección, el almacenamiento y el análisis. El manual incorpora MongoDB, Spark y ejemplos de código disponibles en un repositorio.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "El ciclo de vida de los datos se estudia desde su obtención hasta la visualización y extracción de conclusiones. Python sirve como lenguaje principal para explicar los procedimientos, mientras MongoDB y Spark permiten abordar conjuntos de mayor tamaño. Los ejemplos y las lecturas complementarias facilitan profundizar en cada etapa del análisis.",
+      "texto": "A los lectores que programan en Python y quieren trabajar con sus datos a gran escala les sirve este manual. En él aprenden a obtenerlos, a almacenarlos, a procesarlos y a visualizarlos, y entran en la base de datos MongoDB y en el entorno de procesamiento Spark con sus ejemplos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La enciclopedia del community manager también examina actividades profesionales transformadas por las tecnologías digitales, aunque se centra en la comunicación y las redes sociales. BIG DATA con PYTHON aborda el tratamiento técnico de la información mediante programación, almacenamiento y procesamiento. Sus ejemplos utilizan MongoDB y Spark para trabajar con datos a gran escala.",
+      "texto": "Operaciones auxiliares con tecnologías de la información y la comunicación forma en un módulo de sistemas microinformáticos. Revistas y diarios digitales en España estudia medios digitales, sin programar el análisis de datos con Python, MongoDB o Spark.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788423429240"
+        "isbn-9788499641638",
+        "isbn-9788491161561"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fa8ec906665d1572",
-  "origen": "copilot-web"
+  "fuente_hash": "688211f25a658c18",
+  "origen": "meta-web"
 }

@@ -1,40 +1,39 @@
 {
   "id": "isbn-9788499744094",
-  "familia": "no_ficcion",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los nueve años, esta obra de consulta cartográfica sirve a los estudiantes de primaria y secundaria y a las familias que buscan mapas y datos reunidos. Vox Editorial suma las ilustraciones de Jaume Farrés Ubach y el material fotográfico de archivo. Resulta útil para resolver sus dudas rápidas.",
+      "texto": "A partir de 9 años, este atlas sirve para estudiar geografía en primaria y secundaria y consultar información sobre países. Combina mapas físicos y políticos con estadísticas, fotografías y representaciones temáticas. Su organización permite relacionar la localización de los territorios con datos sobre sus características y su situación en el mundo.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "autores",
-        "otros_papeles"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Articula mapas físico-políticos y temáticos con esquemas, tablas, doscientas diez estadísticas estatales y veinte mil topónimos. El enfoque prioriza la actualización infográfica y el cruce entre territorio y demografía. Facilita la comparación entre países.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 9 años, el atlas ofrece información cartográfica adaptada al aprendizaje escolar y también al uso familiar. Reúne 110 fotografías, 155 recursos entre mapas, gráficos y tablas, y 210 estadísticas. Sus 20 000 topónimos facilitan localizar lugares concretos, mientras las ilustraciones y los esquemas apoyan la comprensión visual.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Dialoga con Los superpreguntones. Atlas XXL en el apoyo visual a la geografía, pero sustituye la divulgación introductoria de formato gigante por un repertorio sistemático de consulta. Frente a Los Superpreguntones. La ciencia del día a día, acota el contenido al espacio y los datos.",
+      "texto": "Los superpreguntones. Atlas XXL también recorre los continentes, pero está planteado como una introducción a la geografía para edades más tempranas. Atlas Actual de Geografía Universal Vox incorpora una consulta más detallada mediante estadísticas, cartografía física y política y miles de nombres geográficos. Su enfoque está vinculado al currículo de primaria y secundaria.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "edad_recomendada"
       ],
       "enlaces": [
-        "isbn-9788499744179",
-        "isbn-9788499743806"
+        "isbn-9788499744179"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "eccd1098b3fb4857",
-  "origen": "gemini-web"
+  "fuente_hash": "814ee901b07c2f03",
+  "origen": "copilot-web"
 }

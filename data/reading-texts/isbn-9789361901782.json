@@ -4,28 +4,27 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La lucha de un pescador cubano contra un enorme marlín concentra una historia breve sobre resistencia y dignidad. Interesa a lectores de aventuras marítimas narradas con un lenguaje directo y contenido. Después de ochenta y cuatro días sin capturas, el protagonista afronta en solitario una prueba que supera la simple necesidad de pescar.",
+      "texto": "Quien busca un clásico breve de 72 páginas seguirá a un viejo pescador cubano en el Golfo. Tras ochenta y cuatro días sin pescar nada, se enfrenta solo a un enorme marlín.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lucha es épica pero íntima: un hombre solo contra la naturaleza, sin más compañía que su perseverancia y su esperanza. El marlín exige fuerza, voluntad y alma, y convierte la pesca en una medida de la dignidad humana y del coraje silencioso. La prosa simple pero poderosa sostiene esa tensión en muy pocas páginas.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "El protagonista se interna solo en el Golfo después de una prolongada temporada sin conseguir pescado. El encuentro con un marlín de gran tamaño convierte la expedición en un enfrentamiento de resistencia física y voluntad. Hemingway utiliza ese desafío para reflexionar sobre la soledad, los límites personales y la perseverancia.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "autores"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Estuche Esencial Ernest Hemingway incluye El viejo y el mar junto a dos novelas marcadas por conflictos bélicos y sentimentales. The Old Man The Sea concentra toda la atención en la experiencia solitaria del pescador. Fiesta cambia el enfrentamiento con la naturaleza por las relaciones de un grupo de expatriados entre París y San Fermín.",
+      "texto": "Fiesta mueve a un grupo de jóvenes expatriados entre los cafés de París en los años veinte y el bullicio de San Fermín, buscando escapar en viajes y placeres. El viejo y el mar reduce todo a un pescador cubano solo en el Golfo frente a un marlín. Para quien lee, el cambio es de la vida social y festiva a la soledad y la perseverancia.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788466392303",
         "isbn-9788499089980"
       ]
     }
@@ -33,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f086dddbccd81104",
-  "origen": "copilot-web"
+  "fuente_hash": "40f174aee3ec0c9e",
+  "origen": "meta-web"
 }

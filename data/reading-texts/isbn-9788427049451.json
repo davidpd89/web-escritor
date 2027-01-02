@@ -1,33 +1,37 @@
 {
   "id": "isbn-9788427049451",
-  "familia": "practico",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta colección de estampas en 192 páginas está pensada para quienes digieren el humor negro y el cansancio de guardia en la UCI. Carlos Blasco publica la obra en Ediciones Martínez Roca.",
+      "texto": "A los lectores adultos que disfrutan del humor negro les espera la Unidad de Cuidados Intensivos de Charlie y de Meri. En sus turnos aparecen los heridos de bala, las sobredosis y los accidentes de tráfico, y Charlie gestiona su estrés y su depresión laboral haciendo sus memes.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los líos amorosos y los turnos de fin de semana conviven con el estrés y la depresión laboral de Charlie. La lectura alterna enredos disparatados, escenas tiernas y momentos tristes dentro del hospital.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a ¡Hola, superpapá!, centrado en los apuros domésticos de la paternidad, aquí la comedia nace del turno hospitalario. Con 50 sombras de mami comparte el desahogo irónico, pero cambia el hogar por los pasillos clínicos.",
+      "texto": "Guía de Superviviencia en UCI comparte el escenario, pero es un cuaderno de apuntes para empezar a trabajar allí. La mejor empleada del mundo se aleja de enfermeros y pacientes para contar un cambio radical en cinco minutos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788417858001",
-        "isbn-9788425373664"
+        "isbn-9788480184588",
+        "isbn-9788410293748"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e082c11619610bf4",
-  "origen": "gemini-web"
+  "fuente_hash": "86ed1fd9a66fce80",
+  "origen": "meta-web"
 }

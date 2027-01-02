@@ -1,38 +1,31 @@
 {
   "id": "isbn-9789875724181",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Esta guía teórico-práctica de 224 páginas está pensada para los estudiantes y los técnicos que necesitan resolver sus ejercicios paso a paso frente a un ordenador. Mónica Serna y Sandra Allende enlazan los conceptos de los sistemas con sus labores en Linux.",
+      "texto": "Linux se estudia mediante explicaciones teóricas y ejercicios de laboratorio resueltos paso a paso. El manual resulta útil para estudiantes de informática y personas que aprenden administración de sistemas operativos. Trabaja el acceso al sistema, la organización de archivos, las copias de seguridad y el control de procesos, con actividades pensadas para realizarse en un ordenador.",
       "evidencias": [
-        "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Cubre el acceso al sistema, los directorios, el respaldo y la compresión de ficheros, la protección y la gestión de procesos. El enfoque combina el fundamento conceptual con el laboratorio autocontenido.",
-      "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con Desarrollo de productos editoriales multimedia comparte la orientación docente y de resolución guiada, pero este manual se centra en la administración de Linux. Frente a Introducción a la matemática numérica, sustituye el cálculo formal por la práctica de consola.",
+      "texto": "Compendio de Geología comparte con Sistemas Operativos LINUX su carácter formativo y la explicación de fundamentos científicos, aunque pertenece a otra disciplina. El manual de Mónica Serna y Sandra Allende añade ejercicios informáticos resueltos y prácticas sobre archivos, seguridad y procesos. Su aprendizaje requiere aplicar los conceptos directamente en Linux.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ],
       "enlaces": [
-        "isbn-9783662741955"
+        "isbn-9781021229861"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bdcd428eb1e183b2",
-  "origen": "gemini-web"
+  "fuente_hash": "9397056c53b61504",
+  "origen": "copilot-web"
 }
