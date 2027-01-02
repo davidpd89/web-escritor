@@ -22,6 +22,7 @@ la entrada (la borra sola cuando el contrato deja de apartarlo).
 """
 from __future__ import annotations
 
+import copy
 import functools
 import json
 import re
@@ -40,9 +41,12 @@ import orden_sagas  # noqa: E402
 import reading_normalizar  # noqa: E402
 import reading_titulos_tildes  # noqa: E402
 from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, precio_minimo, price_outliers, subir_revision  # noqa: E402
+from reading_formato_idioma import detecta_formato_en_otra_lengua, repara_formato_en_otra_lengua  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
+import reading_sinopsis_indice  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
+from reading_signos import signos_por_letra  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
@@ -302,6 +306,25 @@ def repara_mojibake(book, ctx):
     return hechos
 
 
+def _con_letras(valor):
+    """El mismo valor con cada letra que la fuente cambió por un signo; las direcciones no se tocan."""
+    if isinstance(valor, str):
+        return valor if '://' in valor else signos_por_letra(valor)
+    if isinstance(valor, dict):
+        return {k: _con_letras(v) for k, v in valor.items()}
+    return [_con_letras(v) for v in valor] if isinstance(valor, list) else valor
+
+
+def detecta_letra_cambiada(book):
+    return next((f'letra cambiada por un signo en {clave}' for clave, texto in mojibake.textos(book) if _con_letras(texto) != texto), None)
+
+
+def repara_letra_cambiada(book):
+    cambios = {clave: bien for clave, valor in book.items() if (bien := _con_letras(valor)) != valor}
+    book.update(cambios)
+    return len(cambios)
+
+
 def detecta_dos_puntos(book):
     """Espacio antes de «:» en el título («tema :sub»). Mismo criterio que clean_title (_glue_colons): lo usa el
     contrato tests/test_titulo_dos_puntos.py, así que reparar y vetar nunca discrepan."""
@@ -361,6 +384,25 @@ def detecta_precios(book, hoy=None):
     for raro in price_outliers(book):
         return f'{book.get("id")}/{raro["formato"]}: precio de revendedor'
     return None
+
+
+def detecta_precio_en_borrador(book):
+    """Un libro que no está publicado no lleva precio (contrato test_market_catalogue_offer_references): el barrido solo
+    revisa publicados y el precio quedaría congelado. 02/01/2027: #3745 y #3751 retiraron a borrador
+    isbn-9788497429009 e isbn-9788415821168 fuera de la cuarentena (que sí lo quita: reading_quarantine.unprice) y
+    Contratos del catálogo quedó en rojo en main."""
+    if book.get('estado') in (None, 'publicado'):  # sin estado: una ficha a medias o de prueba, no una retirada
+        return None
+    formatos = [o.get('formato') for o in book.get('formatos_compra') or () if isinstance(o, dict) and 'precio_centimos' in o]
+    return f'{book.get("id")}: precio en {", ".join(map(str, formatos))} sin estar publicado' if formatos else None
+
+
+def repara_precio_en_borrador(book, ctx):
+    for opcion in book.get('formatos_compra') or ():
+        if isinstance(opcion, dict):
+            opcion.pop('precio_centimos', None)
+            opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
+    return 1
 
 
 def repara_precios(book, ctx, hoy=None):
@@ -654,6 +696,7 @@ REGLAS = {
     'ruta_en_bucle': Regla('ruta_en_bucle', detecta_ruta_en_bucle, repara_ruta_en_bucle),
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
+    'precio_en_borrador': Regla('precio_en_borrador', detecta_precio_en_borrador, repara_precio_en_borrador),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
@@ -668,6 +711,7 @@ REGLAS = {
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, repara_mojibake),
+    'letra_cambiada': Regla('letra_cambiada', detecta_letra_cambiada, lambda b, ctx: repara_letra_cambiada(b)),
     'titulo_largo': Regla('titulo_largo', _detecta_con(reading_normalizar.normalizar_titulo),
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),
@@ -682,8 +726,12 @@ REGLAS = {
                              reading_sinopsis_idioma.repara_sinopsis_idioma),
     'sinopsis_de_librero': Regla('sinopsis_de_librero', reading_sinopsis_librero.detecta_sinopsis_de_librero,
                                  reading_sinopsis_librero.repara_sinopsis_de_librero),
+    'sinopsis_indice': Regla('sinopsis_indice', reading_sinopsis_indice.detecta_sinopsis_indice,
+                             reading_sinopsis_indice.repara_sinopsis_indice),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
+    'formato_en_otra_lengua': Regla('formato_en_otra_lengua', detecta_formato_en_otra_lengua,
+                                    lambda b, ctx: repara_formato_en_otra_lengua(b)),
     'paginas_de_estuche': Regla('paginas_de_estuche', _detecta_con(reading_normalizar.normalizar_paginas),
                                 _repara_con(reading_normalizar.normalizar_paginas)),
     'fechas_urls': Regla('fechas_urls', _detecta_con(lambda b: reading_normalizar.normalizar_fechas(b) + reading_normalizar.normalizar_urls(b)),
@@ -706,8 +754,12 @@ REGLAS_DE_LOTE = {
                       'palabras que el catálogo escribe siempre con tilde); control: tests/test_reading_titulos_tildes.py',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
-FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios',
+                        'test_market_catalogue_offer_references': 'precio_en_borrador',
+                        'test_precio_en_borrador_smoke': 'precio_en_borrador',
+                        'test_fecha_publicacion_smoke': 'fecha_imposible',
                         'test_basura_fuente_smoke': 'basura_fuente',
+                        'test_formato_en_otra_lengua_smoke': 'formato_en_otra_lengua',
                         'test_sinopsis_repetida_smoke': 'sinopsis_repetida'}
 
 # Clasificación de CADA contrato de DATA_CONTRACTS (scripts/check-reading-data.py): regla que lo repara al entrar,
@@ -764,6 +816,31 @@ FAMILIAS = {
 }
 
 
+def _sin_tumbar(regla, libro, hacer):
+    """Una ficha con un tipo inesperado (un ASIN que es una lista, un ISBN con letras) no para el lote: esa regla se salta,
+    la ficha se queda como estaba y el contrato de datos la aparta (02/01/2027: dos casos en la misma regla nueva)."""
+    try:
+        return hacer()
+    except (TypeError, ValueError, AttributeError, KeyError, IndexError) as exc:
+        print(f'::warning::La regla {regla.id} no puede leer {libro.get("id", "?")}: {type(exc).__name__}: {exc}', flush=True)
+        return None
+
+
+def motivo_de(regla, libro):
+    return _sin_tumbar(regla, libro, lambda: regla.detecta(libro))
+
+
+def _repara(regla, libro, contexto):
+    if not regla.repara or not motivo_de(regla, libro):
+        return 0
+    antes = copy.deepcopy(libro)
+    hechos = _sin_tumbar(regla, libro, lambda: regla.repara(libro, contexto))
+    if hechos is None and libro != antes:  # a medias: vuelve a como estaba
+        libro.clear()
+        libro.update(antes)
+    return hechos or 0
+
+
 def reparar_uno_a_uno(libros, contexto=None):
     """Las reglas que miran un solo libro, sin las de lote: lo usa quien escribe unas pocas fichas fuera de la
     carga (publicación de Amazon). Devuelve {regla: libros reparados}."""
@@ -771,7 +848,7 @@ def reparar_uno_a_uno(libros, contexto=None):
     cuenta = {}
     for libro in libros:
         for regla in REGLAS.values():
-            if regla.repara and regla.detecta(libro) and regla.repara(libro, contexto):
+            if _repara(regla, libro, contexto):
                 cuenta[regla.id] = cuenta.get(regla.id, 0) + 1
     return cuenta
 
@@ -799,7 +876,7 @@ def reparar(libros, previos=None, recuperadores=()):
 
 def sin_reparar(libro):
     """Reglas que el libro sigue incumpliendo tras reparar: lo que de verdad va a cuarentena."""
-    return [(r.id, r.detecta(libro)) for r in REGLAS.values() if r.detecta(libro)]
+    return [(r.id, motivo) for r in REGLAS.values() if (motivo := motivo_de(r, libro))]
 
 
 # --- aprendizaje ---------------------------------------------------------------------------------------------------

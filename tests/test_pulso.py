@@ -779,7 +779,7 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
-                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
+                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco', 'max_mb', 'max_repo_gb',
                                                 'frescura', 'relanzar_despliegue', 'carga_publicada',
                                                 'relanzar_construccion',
                                                 'hueco_novedades', 'veredicto_main')), 1, c)
@@ -978,6 +978,16 @@ class PlazosDeWorkflowsProgramados(unittest.TestCase):
                 revisadas += 1
                 self.assertGreater(e['max_horas'], 3 * int(cada), f"{e['nombre']}: plazo corto para un cron cada {cada} h")
         self.assertGreater(revisadas, 0)
+
+
+class Tamano(unittest.TestCase):
+    def test_mira_el_repositorio_de_la_tarea_y_no_la_copia(self):
+        repo = str(Path(__file__).resolve().parents[1])
+        with unittest.mock.patch.dict(os.environ, AUTOREPAIR_REPO=repo), \
+                unittest.mock.patch.object(pulso, 'ROOT', Path(tempfile.gettempdir())):  # copia en %LOCALAPPDATA%
+            bien, texto = pulso.chequear_tamano({'max_repo_gb': 10000}, None)
+        self.assertTrue(bien)
+        self.assertIn('.git ocupa', texto)
 
 
 if __name__ == '__main__':

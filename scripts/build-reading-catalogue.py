@@ -1830,9 +1830,17 @@ def _entradas_completas(t):
                for k, campos in PUBLISHER_NESTED_KEYS.items())
 
 
+def a_https(url):
+    """El enlace que sale de una web leída se publica en https: un «http://» en la página es contenido mixto y tumba
+    check-public-html-safety (02/01: Rayo Verde citaba http://www.rayoverde.es/contacto/ y main quedó en rojo)."""
+    return re.sub(r'^http://', 'https://', url.strip(), flags=re.I) if isinstance(url, str) else url
+
+
 def _envio_valido(x):
+    if isinstance(x, dict) and 'url' in x:
+        x['url'] = a_https(x['url'])
     return isinstance(x, dict) and isinstance(x.get('texto'), str) and bool(x['texto'].strip()) \
-        and bool(re.fullmatch(r'https?://[^\s<>"]+', str(x.get('url') or '')))
+        and bool(re.fullmatch(r'https://[^\s<>"]+', str(x.get('url') or '')))
 
 
 def load_publisher_texts(root):
@@ -2610,9 +2618,7 @@ def con_grupo_del_texto(p):
 
 def book_publisher_slug(b):
     """Slug de la ficha de sello de un libro, venga del catálogo o del directorio. Un autopublicado no enlaza a ninguna."""
-    if reading_autopublicado.sin_sello(b):
-        return ''
-    return b.get('editorial_catalogo_slug') or b.get('editorial_slug') or ''
+    return reading_autopublicado.slug_ficha_editorial(b)
 
 
 def collection_modified(record, books):
@@ -2678,6 +2684,11 @@ def juntar_ediciones(obras):
             out = [x for x in out if x is not otra]
         casa.extend(suyas)
         de.update((b['id'], casa) for b in casa)
+    for x in out:
+        # La edición mexicana de «La hora antes del alba» salió después y tapaba la que se compra en España (02/01).
+        if extranjera(x[0]):
+            aqui = next((i for i, b in enumerate(x) if en_espana(b)), 0)
+            x.insert(0, x.pop(aqui))
     return [(x[0], x[1:]) for x in out]
 
 
@@ -6408,6 +6419,21 @@ def biography_source_line(a):
     return '<p class="catalogue-source">' + label + (' · Texto de Wikipedia con licencia CC BY-SA 4.0' if a.get('biografia_fuente_nombre') == 'Wikipedia' else '') + '</p>'
 
 
+def en_prueba_enlace(a):
+    """Mitad de los autores (fija por slug) a los que sus fichas de libro enlazan por su nombre y con lo que se busca junto
+    a él. Search Console, diciembre de 2026: lo más buscado de un autor es «X libros en orden» y sus páginas salen en los
+    puestos 8-12 enlazadas con un texto igual para todos. A los 28 días `scripts/medir_prueba_producto.py --prueba enlace`
+    compara las dos mitades; si gana, se quita esta función."""
+    return (zlib.crc32(a['slug'].encode()) >> 2) % 2 == 0
+
+
+def author_link_text(a):
+    """Texto del enlace de la ficha de libro a la de su autor. Solo promete el orden si esa página lo lleva."""
+    if en_prueba_enlace(a) and len((AUTHOR_TEXTS.get(a['slug']) or {}).get('obras') or ()) > 1:
+        return 'Todos los libros de ' + esc(a['nombre']) + ' en orden y por dónde empezar'
+    return 'Todos sus libros y por dónde empezar'
+
+
 def author_about(b):
     """«Sobre el autor»: foto, dos frases de nuestra presentación y enlace a su página, como en Penguin y Planeta. Sin texto
     propio, las de su nota biográfica, con la fuente a la vista; sin ninguna de las dos no sale."""
@@ -6422,7 +6448,7 @@ def author_about(b):
         return ''
     text = ' '.join(re.split(r'(?<=[.!?])(?<!\b[A-ZÁÉÍÓÚÑ]\.)\s+(?=[«¿¡A-ZÁÉÍÓÚÑ])', intro)[:2])
     return ('<section class="bk-caja bk-autor" aria-labelledby="sobre-autor">' + author_photo(a) + '<div><h2 id="sobre-autor">Sobre ' + esc(a['nombre']) + '</h2><p>' + esc(text)
-            + '</p>' + source + '<p><a href="' + author_url(a) + '">Todos sus libros y por dónde empezar</a></p></div></section>')
+            + '</p>' + source + '<p><a href="' + author_url(a) + '">' + author_link_text(a) + '</a></p></div></section>')
 
 
 # «Por dónde empezar» en la ficha (David, 23/12): qué leer primero de la saga o del autor de este libro. Solo con
@@ -7812,6 +7838,8 @@ def release_milestones(selected, anchor, own=None):
         if b:
             if b is not viene and own:
                 b, label = ultima_obra(past, own)
+            if b is not viene and extranjera(b):  # la misma obra, mejor en su edición de España (Isabel Allende, 02/01)
+                b = next((x for _, x in past if en_espana(x) and obra_de_edicion(x) == obra_de_edicion(b)), b)
             day = ' · '.join(x for x in (publication_date_label(b), 'edición de ' + extranjera(b) if extranjera(b) else '') if x)
             titulo = display_title(b['titulo'])
             if label in ('Última publicación', 'Próximo libro'):  # anuncia la obra; la edición se dice en su ficha

@@ -86,6 +86,31 @@ class Detector(unittest.TestCase):
             self.assertNotIn('editorial_catalogo_slug', suyo)
         self.assertEqual([builder.sello_real(b) for b in (suyo, vieja, {})], ['', 'RBA Libros', ''])
 
+    def test_autopublicado_con_sello_de_plataforma_no_enlaza_ficha(self):
+        # Forma de los libros que tumbaron la paridad de editoriales el 02/01 (run 53294439975): isbn-9788409923762,
+        # ISBN de autor-editor con `editorial_slug` 'autoedicion', y BoD con 'bod-books-on-demand' (isbn-9788410929999).
+        autor_editor = libro(id='isbn-9788409923762', isbn13='9788409923762', editorial='Autoedición',
+                             autopublicado=True, editorial_slug='autoedicion')
+        bod = libro(id='isbn-9788410929999', isbn13='9788410929999', editorial='BoD - Books on Demand',
+                    autopublicado=True, editorial_slug='bod-books-on-demand')
+        con_sello = libro(editorial_catalogo_slug='anagrama-cat', editorial_slug='anagrama')
+        self.assertEqual([auto.slug_ficha_editorial(b) for b in (autor_editor, bod, con_sello, None)],
+                         ['', '', 'anagrama-cat', ''])
+        self.assertEqual([builder.book_publisher_slug(b) for b in (autor_editor, bod, con_sello)], ['', '', 'anagrama-cat'])
+
+    def test_contratos_de_enlace_editorial_usan_la_regla_del_constructor(self):
+        # Clase del fallo del 02/01: un contrato con su propia copia de «qué ficha de sello enlaza el libro» deja de
+        # coincidir con el constructor. Todo contrato que compruebe ese enlace usa slug_ficha_editorial (o rotula antes).
+        copian = []
+        for path in sorted((ROOT / 'tests').glob('test*.py')):
+            text = path.read_text(encoding='utf-8')
+            if path.name == Path(__file__).name or 'editorial_slug' not in text:
+                continue
+            if ("'catalogue-publisher'" in text or "'/recomendaciones/editoriales/' +" in text) and not any(
+                    regla in text for regla in ('slug_ficha_editorial', 'rotular(', 'book_publisher_slug')):
+                copian.append(path.name)
+        self.assertEqual(copian, [])
+
     def test_los_textos_no_tratan_autopublicado_como_una_empresa(self):
         book = {'editorial': auto.ROTULO, 'formato_edicion': 'tapa-blanda', 'fecha_publicacion': '2024-01-02'}
         self.assertTrue(builder.edition_label(book).startswith('la autopublicada ('))

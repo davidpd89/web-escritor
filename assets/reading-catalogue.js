@@ -752,6 +752,8 @@ const readingOffers = (() => {
       fieldsOfCard.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
+    // «harry poter» es «Harry Potter», no un Harry que escribió «Hierro y poder»: con erratas manda tenerlo todo seguido en un campo (02/01).
+    if (fuzzy && terms[1] && fieldsOfCard.some(words => words.some((_, at) => terms.every(([term], k) => nearWord(term, words[at + k] || '', fuzzyMax(term)))))) score += 9;
     // El título sin subtítulo solo se mira si el título entero, con o sin su artículo, ya empieza por lo buscado.
     const title = asked && fieldsOfCard[1].join(' ');
     if (title && startsAsked(title, asked)) {

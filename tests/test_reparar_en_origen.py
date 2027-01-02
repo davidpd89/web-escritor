@@ -12,6 +12,7 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from datetime import date
 from pathlib import Path
 
@@ -493,6 +494,24 @@ class EtiquetaDeTienda(unittest.TestCase):
             self.assertEqual(origen.reparar([libro]).get('etiqueta_de_tienda'), 1)
             self.assertEqual((libro['titulo'], libro['descripcion_breve']), (titulo, breve))
             self.assertNotIn('etiqueta_de_tienda', origen.reparar([libro]))
+
+
+
+class UnaReglaQueFalla(unittest.TestCase):
+    """Una ficha que una regla no sabe leer no para el lote ni se queda a medias: las demás siguen."""
+
+    def test_la_regla_se_salta_y_el_resto_del_lote_se_repara(self):
+        def rompe(libro, _ctx):
+            libro['titulo'] = 'A medias'
+            raise TypeError('tipo inesperado')
+        mala, buena = {'id': 'isbn-9788466355513', 'titulo': 'Malo'}, {'id': 'isbn-9788433966742', 'titulo': 'Bueno'}
+        reglas = {'rota': origen.Regla('rota', lambda b: b['titulo'] == 'Malo', rompe),
+                  'sana': origen.Regla('sana', lambda b: 'visto' not in b, lambda b, _ctx: b.update(visto=1) or 1),
+                  'ciega': origen.Regla('ciega', lambda b: b['no_existe'], None)}
+        with mock.patch.object(origen, 'REGLAS', reglas):
+            self.assertEqual(origen.reparar_uno_a_uno([mala, buena]), {'sana': 2})
+            self.assertEqual(origen.sin_reparar(mala), [('rota', True)])
+        self.assertEqual(mala['titulo'], 'Malo')
 
 
 if __name__ == '__main__':

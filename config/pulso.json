@@ -212,6 +212,14 @@
    "minimo_gb": 10
   },
   {
+   "nombre": "ficheros de main lejos del tope de GitHub",
+   "max_mb": 80
+  },
+  {
+   "nombre": "tamano del .git local",
+   "max_repo_gb": 35
+  },
+  {
    "nombre": "cupo workers",
    "avisar": false,
    "_motivo": "Cupo diario que se restablece solo; conservar estado y registro.",

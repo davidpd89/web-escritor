@@ -78,6 +78,14 @@ class FichaAutorComoCatalogoTest(unittest.TestCase):
             _, obras = builder.author_works([uno, dos, suelta], '2026-12-23')
         self.assertEqual(sorted(sorted(b['id'] for b in [x, *demas]) for x, demas in obras), [['l1', 'l2'], ['l3']])
 
+    def test_manda_la_edicion_que_se_compra_en_espana(self):
+        espana = libro(1, '2024-03-01', isbn13='9788408328834')
+        mexico = libro(2, '2025-01-01', titulo='Libro 1', isbn13='9786073953238')
+        _, obras = builder.author_works([espana, mexico], '2026-12-23')
+        self.assertEqual([(b['id'], [x['id'] for x in demas]) for b, demas in obras], [('l1', ['l2'])])
+        _, solo = builder.author_works([mexico], '2026-12-23')
+        self.assertEqual([b['id'] for b, _ in solo], ['l2'])
+
     def test_el_formato_largo_no_se_come_la_editorial(self):
         self.assertEqual(builder.formato_corto({'edicion': 'Tapa dura sin sobrecubierta (cartoné) · Destino'}), 'Tapa dura')
 

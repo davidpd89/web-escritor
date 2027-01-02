@@ -5,8 +5,9 @@ import {readFileSync} from 'node:fs';
 const BASE=(process.env.QA_ORIGIN||process.env.SITE_BASE_URL||'http://127.0.0.1:4173').replace(/\/$/,'');
 const route='/recomendaciones/';
 const browser=await chromium.launch({headless:true});
+const pintado=page=>page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');return !!root&&!('cataloguePainting' in root.dataset);},null,{timeout:60000});
 // Las tarjetas de las páginas 2+ se rellenan al pintarlas (fetch de /pagina/N/): se espera a que todas las visibles tengan portada.
-const snapshot=async page=>{await page.waitForFunction(()=>{const v=[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);return v.length>0&&v.every(c=>c.querySelector('img')?.getAttribute('src'));},null,{timeout:15000}).catch(()=>{});return snapshotNow(page);};
+const snapshot=async page=>{await pintado(page);await page.waitForFunction(()=>{const v=[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden);return v.length>0&&v.every(c=>c.querySelector('img')?.getAttribute('src'));},null,{timeout:15000}).catch(()=>{});return snapshotNow(page);};
 const snapshotNow=page=>page.evaluate(()=>[...document.querySelectorAll('[data-catalogue-book]')].filter(c=>!c.hidden).map(c=>({id:c.dataset.bookId,cover:c.querySelector('img')?.getAttribute('src')||(c.querySelector('.pcover')?'provisional':'')})));
 try {
   const context=await browser.newContext();
@@ -14,7 +15,6 @@ try {
   // QA_LOCAL_JS=assets/reading-catalogue.js: sirve ese JS en lugar del publicado (probar un arreglo con datos reales).
   if(process.env.QA_LOCAL_JS){const body=readFileSync(process.env.QA_LOCAL_JS,'utf8');await context.route(/\/assets\/reading-catalogue\.js(\?|$)/,r=>r.fulfill({contentType:'application/javascript; charset=utf-8',body}));}
 
-  const pintado=page=>page.waitForFunction(()=>{const root=document.querySelector('[data-reading-catalogue]');return !!root&&!('cataloguePainting' in root.dataset);},null,{timeout:60000});
   // Antes del primer toque (QA 24/12): /kindle/ y /audiolibros/ no tenían paginador hasta tocar un control (48 libros
   // y nada más), y la página 1 decía «de 544» con 504 páginas en la vista. Sin forzar la hidratación: tal cual llega.
   for(const path of [route,route+'kindle/',route+'audiolibros/']){
