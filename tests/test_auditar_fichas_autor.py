@@ -57,6 +57,17 @@ class AuditDataTest(unittest.TestCase):
         self.assertEqual(data['firmas_sin_normalizar'], ['a'])
 
 
+    def test_tomo_firmado_por_otro(self):
+        """02/01/2027: «Yawara! nº 12/20» salía de Rumiko Takahashi en una serie de Naoki Urasawa."""
+        tomo = lambda n, autores: {**book(f'y{n}', f'Yawara! nº {n}/20 (Manga Seinen)', autores), 'editorial': 'Planeta'}  # noqa: E731
+        serie = [tomo('10', ['Naoki Urasawa']), tomo('11', ['N. Urasawa']), tomo('12', ['Rumiko Takahashi'])]
+        self.assertEqual(audit_data({'libros': serie}, [])['tomos_con_autor_ajeno'], ['y12'])
+        # Una antología (cada tomo de uno) o dos tomos sueltos no dicen de quién es la serie.
+        antologia = [tomo('1', ['Ana Sol']), tomo('2', ['Eva Mar']), tomo('3', ['Luis Gil'])]
+        self.assertEqual(audit_data({'libros': antologia}, [])['tomos_con_autor_ajeno'], [])
+        self.assertEqual(audit_data({'libros': serie[1:]}, [])['tomos_con_autor_ajeno'], [])
+
+
 class AuditPageTest(unittest.TestCase):
     def test_clean_page_has_no_failures(self):
         self.assertEqual(check(page()), [])

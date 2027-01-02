@@ -477,11 +477,12 @@ class AuthorSplitTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             textos = Path(tmp) / "data/reading-author-texts"
             textos.mkdir(parents=True)
-            for slug in ("sola", "con-texto", "nueva-2", "pareja"):
+            for slug in ("sola", "con-texto", "nueva-2", "pareja", "sello-books"):
                 module.write(textos / f"{slug}.json", {"slug": slug, "intro": slug})
-            bajas = {"sola": ["nueva"], "con-texto": ["nueva-2"], "pareja": ["nueva", "nueva-2"]}
+            bajas = {"sello-books": ["nueva"], "sola": ["nueva"], "con-texto": ["nueva-2"], "pareja": ["nueva", "nueva-2"]}
             module.write(Path(tmp) / "data/reading-author-retirements.json",
-                         {"retiradas": [{"url": url(v), "sustituidaPor": [url(h) for h in hs]} for v, hs in bajas.items()]})
+                         {"retiradas": [{"url": url(v), "nombre": v.replace("-", " "), "sustituidaPor": [url(h) for h in hs]}
+                                        for v, hs in bajas.items()]})
             autores = {"autores": [{"nombre": s, "slug": s} for s in ("nueva", "nueva-2")]}
             self.assertEqual(module.trasladar_textos(autores, Path(tmp)), {"sola": "nueva"})
             self.assertEqual(module.read(textos / "nueva.json"), {"slug": "nueva", "intro": "sola"})
