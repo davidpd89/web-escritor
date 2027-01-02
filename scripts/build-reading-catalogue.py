@@ -7806,6 +7806,8 @@ def release_milestones(selected, anchor, own=None):
         if b:
             if b is not viene and own:
                 b, label = ultima_obra(past, own)
+            if b is not viene and extranjera(b):  # la misma obra, mejor en su edición de España (Isabel Allende, 02/01)
+                b = next((x for _, x in past if en_espana(x) and obra_de_edicion(x) == obra_de_edicion(b)), b)
             day = ' · '.join(x for x in (publication_date_label(b), 'edición de ' + extranjera(b) if extranjera(b) else '') if x)
             titulo = display_title(b['titulo'])
             if label in ('Última publicación', 'Próximo libro'):  # anuncia la obra; la edición se dice en su ficha
