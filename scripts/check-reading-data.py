@@ -40,6 +40,7 @@ DATA_CONTRACTS = (
     'test_reading_title_editorial.EditorialEnElTitulo.test_tras_reparar_ningun_libro_del_catalogo_conserva_su_editorial_en_el_titulo',
     'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato',
     'test_reading_title_traduccion_inglesa.TraduccionInglesa.test_tras_reparar_ningun_titulo_publicado_lleva_su_traduccion_inglesa',
+    'test_reading_title_coleccion_cozy.ColeccionCozy.test_ningun_titulo_publicado_lleva_la_coleccion',
     'test_reading_title_campana.CampanaEnTitulo.test_tras_reparar_ningun_titulo_publicado_lleva_campana_ni_contiene_repetido',
     'test_reading_title_articulo_pospuesto.ArticuloPospuesto.test_tras_reparar_ningun_titulo_publicado_lo_lleva_detras',
     'test_reading_title_sentence_case.MayusculaTrasPunto.test_tras_reparar_ningun_titulo_publicado_sigue_en_minuscula_tras_punto',

@@ -52,6 +52,7 @@ from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_fin
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
+                            sin_coleccion_cozy,
                             titulo_legible)
 
 REGISTRO = 'data/reading-reglas-por-reparar.json'
@@ -156,6 +157,19 @@ def detecta_campana_en_titulo(book):
 
 def repara_campana_en_titulo(book, ctx):
     return cambiar_titulo(book, sin_campana_en_titulo(_titulo(book)))
+
+
+# --- colección «Cozy Mystery» entre el título y la serie, 02/01/2027 ------------------------------------------------
+def _sin_cozy(book):
+    return sin_coleccion_cozy(_titulo(book), (book.get('saga_amazon') or {}).get('numero'))
+
+
+def detecta_coleccion_cozy(book):
+    return f'colección de la editorial en el título: {_titulo(book)[:80]}' if _sin_cozy(book) != _titulo(book) else None
+
+
+def repara_coleccion_cozy(book, ctx):
+    return cambiar_titulo(book, _sin_cozy(book))
 
 
 # --- minúscula tras el punto que cierra frase en el título («Dc premiere. amanecer de dc»), 19/12/2026 -------------
@@ -705,6 +719,7 @@ REGLAS = {
     'etiqueta_edicion': Regla('etiqueta_edicion', detecta_etiqueta_edicion, repara_etiqueta_edicion),
     'traduccion_inglesa': Regla('traduccion_inglesa', detecta_traduccion_inglesa, repara_traduccion_inglesa),
     'campana_en_titulo': Regla('campana_en_titulo', detecta_campana_en_titulo, repara_campana_en_titulo),
+    'coleccion_cozy': Regla('coleccion_cozy', detecta_coleccion_cozy, repara_coleccion_cozy),
     'articulo_pospuesto': Regla('articulo_pospuesto', detecta_articulo_pospuesto, repara_articulo_pospuesto),
     'mayuscula_tras_punto': Regla('mayuscula_tras_punto', detecta_mayuscula_tras_punto, repara_mayuscula_tras_punto),
     'editorial_en_titulo': Regla('editorial_en_titulo', detecta_editorial_en_titulo, repara_editorial_en_titulo),
@@ -771,6 +786,7 @@ CONTRATOS = {
     'test_reading_title_edition_label.EtiquetaDeEdicion.test_tras_reparar_ningun_titulo_publicado_lleva_etiqueta_de_idioma_o_formato': 'etiqueta_edicion',
     'test_reading_title_traduccion_inglesa.TraduccionInglesa.test_tras_reparar_ningun_titulo_publicado_lleva_su_traduccion_inglesa': 'traduccion_inglesa',
     'test_reading_title_campana.CampanaEnTitulo.test_tras_reparar_ningun_titulo_publicado_lleva_campana_ni_contiene_repetido': 'campana_en_titulo',
+    'test_reading_title_coleccion_cozy.ColeccionCozy.test_ningun_titulo_publicado_lleva_la_coleccion': 'coleccion_cozy',
     'test_reading_title_articulo_pospuesto.ArticuloPospuesto.test_tras_reparar_ningun_titulo_publicado_lo_lleva_detras': 'articulo_pospuesto',
     'test_reading_title_sentence_case.MayusculaTrasPunto.test_tras_reparar_ningun_titulo_publicado_sigue_en_minuscula_tras_punto': 'mayuscula_tras_punto',
     'test_titulo_dos_puntos.DosPuntos.test_ningun_titulo_publicado_trae_espacio_antes_de_dos_puntos': 'dos_puntos',

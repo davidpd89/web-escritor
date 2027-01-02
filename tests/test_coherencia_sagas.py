@@ -164,6 +164,11 @@ class PreguntaDeLaFicha(unittest.TestCase):
         self.assertEqual(self.pregunta([8, 10, 12], 1), 'Obra 10 es el libro 10 de la saga «Serie». El anterior que tenemos en este catálogo es '
                          'Obra 8 (libro 8). El siguiente que tenemos en este catálogo es Obra 12 (libro 12).')
 
+    def test_un_tomo_no_se_llama_solo_como_la_saga(self):
+        for titulo, visto in (('Tom Gates: Festival de genialidades', 'Tom Gates: Festival de genialidades'), ('Tom Gates (Tom Gates 1)', 'Tom Gates'),
+                              ('El mundo: una historia (Otra 1)', 'El mundo')):
+            self.assertEqual(builder.titulo_en_saga({'titulo': titulo}, 'Tom Gates'), visto)
+
     def test_si_son_seguidos_se_dice_antes_y_despues(self):
         self.assertEqual(self.pregunta([8, 9, 10], 1),
                          'Obra 9 es el libro 9 de la saga «Serie». Antes va Obra 8 (libro 8). Después, Obra 10 (libro 10).')

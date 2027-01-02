@@ -3265,6 +3265,14 @@ def faq_title(b):
     return short if len(short) > 2 else title
 
 
+def titulo_en_saga(b, saga):
+    """`faq_title`, salvo si al cortar queda solo el nombre de la saga: «Tom Gates: Festival de genialidades» y los otros 20
+    salían todos como «Tom Gates» (02/01/2027)."""
+    corto, entero = faq_title(b), display_title(b['titulo']).split('(')[0].strip()
+    dice_mas = ':' in entero and any(c.isalpha() for c in entero.split(':', 1)[1])
+    return entero if dice_mas and orden_sagas.nombre_serie(corto) == orden_sagas.nombre_serie(saga) else corto
+
+
 SAGA_FAQ_MAX = 12  # con más entregas la respuesta sería una lista interminable: el orden está en la página de la saga
 
 
@@ -3273,13 +3281,13 @@ def saga_completa(entregas):
     return 1 < len(entregas) <= SAGA_FAQ_MAX and [str(n) for n, _ in entregas] == [str(i) for i in range(1, len(entregas) + 1)]
 
 
-def orden_de_lectura(entregas, hoy, mio=None, libro=None):
+def orden_de_lectura(entregas, hoy, nombre, mio=None, libro=None):
     """« 1. Uno; 2. Dos (sale el 3 de marzo de 2027).»: las entregas por su nombre; la de esta ficha, con su edición."""
     trozos = []
     for i, e in enumerate(entregas):
         x = libro if i == mio else _entrega(e, hoy)
         sale = '' if is_released(x, hoy) or not x.get('fecha_publicacion') else f' (sale {_on_date(life_date_label(x["fecha_publicacion"]))})'
-        trozos.append(f'{e[0]}. {faq_title(x)}{sale}')
+        trozos.append(f'{e[0]}. {titulo_en_saga(x, nombre)}{sale}')
     return 'Orden de lectura: ' + '; '.join(trozos) + '.'
 
 
@@ -3292,7 +3300,7 @@ def author_saga_faq(data, selected, own=None):
         if saga := saga_of(data, b):
             sagas[id(saga[1])] = saga
     dichas = [orden_sagas._plain(x['pregunta']) for x in (own or {}).get('faq') or [] if re.search('orden|cuantos', orden_sagas._plain(x['pregunta']))]
-    return [(f'¿Cuántos libros son y en qué orden se lee «{nombre}»?', f'En este catálogo son {len(entregas)} libros. ' + orden_de_lectura(entregas, hoy))
+    return [(f'¿Cuántos libros son y en qué orden se lee «{nombre}»?', f'En este catálogo son {len(entregas)} libros. ' + orden_de_lectura(entregas, hoy, nombre))
             for nombre, entregas, _ in sorted(sagas.values(), key=lambda s: (-len(s[1]), s[0]))
             if saga_completa(entregas) and not any(orden_sagas.nombre_serie(nombre) in d for d in dichas)][:3]
 
@@ -3305,11 +3313,11 @@ def saga_faq(b, data):
     if not entregas[mio][0] or len(entregas) < 2:
         return None
     hoy = ancla_publicados(data)
-    answer = f'{faq_title(b)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
-    titulo = lambda i: faq_title(b if i == mio else _entrega(entregas[i], hoy))
+    answer = f'{titulo_en_saga(b, nombre)} es el libro {entregas[mio][0]} de la saga «{nombre}».'
+    titulo = lambda i: titulo_en_saga(b if i == mio else _entrega(entregas[i], hoy), nombre)
     if saga_completa(entregas):
         return (f'¿Cuántos libros son y en qué orden se lee la saga «{nombre}»?',
-                answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, mio, b))
+                answer[:-1] + f', que en este catálogo tiene {len(entregas)}. ' + orden_de_lectura(entregas, hoy, nombre, mio, b))
     # Con un hueco en medio, el vecino es el de este catálogo, no el de la saga: del 8 al 10 falta el 9 (29/12)
     def seguidos(i):
         a, b_ = str(entregas[i][0]), str(entregas[i + 1][0])
@@ -3318,7 +3326,7 @@ def saga_faq(b, data):
         answer += (' Antes va' if seguidos(mio - 1) else ' El anterior que tenemos en este catálogo es') + f' {titulo(mio - 1)} (libro {entregas[mio - 1][0]}).'
     if mio + 1 < len(entregas) and entregas[mio + 1][0]:
         answer += (' Después,' if seguidos(mio) else ' El siguiente que tenemos en este catálogo es') + f' {titulo(mio + 1)} (libro {entregas[mio + 1][0]}).'
-    return f'¿Qué número de la saga «{nombre}» es {faq_title(b)}?', answer
+    return f'¿Qué número de la saga «{nombre}» es {titulo_en_saga(b, nombre)}?', answer
 
 
 def book_faq(b, data=None):
@@ -5139,7 +5147,7 @@ def book_card(b, cats, anchor, lazy=True, editions=()):
     if affiliate_link:
         amazon_attrs = f'href="{esc(affiliate_link)}" target="_blank" rel="sponsored nofollow noopener noreferrer"'
         cover_link = amazon_attrs + f' aria-label="{esc(display_title(b["titulo"]))} en Amazon (otra pestaña)"'
-        title_link = amazon_attrs + f' aria-label="{esc(accessible_name_with_visible(card_title(b), b["titulo"] + " en Amazon (otra pestaña)"))}"'
+        title_link = amazon_attrs + f' aria-label="{esc(accessible_name_with_visible(card_title(b), display_title(b["titulo"]) + " en Amazon (otra pestaña)"))}"'
     else:
         cover_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ficha de {esc(display_title(b["titulo"]))} (otra pestaña)"'
         title_link = f'href="{url(b)}" target="_blank" rel="noopener noreferrer" aria-label="Abrir ficha de {esc(display_title(b["titulo"]))} en otra pestaña"'
