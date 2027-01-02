@@ -313,6 +313,17 @@ class PrDirty(unittest.TestCase):
         bien, _, _ = self.vuelta([retenida], estado)
         self.assertTrue(bien)
 
+    def test_pr_de_dependabot_no_avisa(self):
+        # 02/01 lote 0824: #3680 de dependabot avisaba en DIRTY; dependabot la sustituyó solo (#3710).
+        dep = self.pr(3680, rama='dependabot/pip/scripts/pip-3ce164e789')
+        _, _, estado = self.vuelta([dep, self.pr(9)], {})
+        self.assertEqual(list(estado['dirty']), ['9'])
+        bien, texto, _ = self.vuelta([dep, self.pr(9)], estado)
+        self.assertFalse(bien)
+        self.assertNotIn('3680', texto)
+        bien, _, _ = self.vuelta([dep], {'dirty': {'3680': T.isoformat()}})
+        self.assertTrue(bien)
+
     def test_el_aviso_no_se_repite_si_nada_cambia(self):
         _, _, estado = self.vuelta([self.pr(7)], {})
         bien, texto, estado = self.vuelta([self.pr(7)], estado)
