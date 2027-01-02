@@ -144,6 +144,10 @@ def main() -> int:
     args = parser.parse_args()
     atrasadas = []
     for g in cargar():
+        # Los mismos límites que scripts/check-seo-meta-quality.py, que solo se ejecuta entero en main.
+        for campo, minimo, maximo in (('titulo', 20, 75), ('descripcion', 40, 175)):
+            if not minimo <= len(g[campo]) <= maximo:
+                sys.exit(f"{g['slug']}: {campo} de {len(g[campo])} caracteres (de {minimo} a {maximo})")
         salida = RAIZ / 'recursos' / g['slug'] / 'index.html'
         if args.check:
             # El armazón (cabecera y pie) lo vigila build-site-shell.py: aquí solo el contenido propio.
