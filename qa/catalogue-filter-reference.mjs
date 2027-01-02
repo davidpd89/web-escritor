@@ -81,6 +81,8 @@ export function filtrar(libros, consulta, ctx = {}) {
       fields.forEach((words, i) => { for (const w of words) { const s = w === term || w === flat ? 4 : w.startsWith(term) || (flat && w.startsWith(flat)) ? 2 : max && nearTerm(term, w, max) ? (nearWord(term, w, 1) ? 1.5 : 1) : 0; if (s * FIELD_WEIGHT[i] > best) best = s * FIELD_WEIGHT[i]; } });
       score += best;
     }
+    // Con erratas manda tener todas las palabras seguidas en un mismo campo: «harry poter» es «Harry Potter» (02/01).
+    if (fuzzy && terms.length > 1 && fields.some(words => words.some((_, at) => terms.every((term, k) => nearWord(term, words[at + k] || '', fuzzyMax(term)))))) score += 9;
     const asked = askedText, full = wordsOf(b.title || '').join(' '), whole = full === asked || full.replace(LEADING, '') === asked, head = wordsOf((b.title || '').split(/[:(.|]/)[0]).join(' ');
     const bare = head.replace(LEADING, '');
     if (asked && startsAsked(head)) score += series && !whole ? 2 : (head === asked ? 6 : bare === asked ? 5 : 2) + (whole ? 1 : 0);

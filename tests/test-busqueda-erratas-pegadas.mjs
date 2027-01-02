@@ -68,3 +68,9 @@ test('sin palabra parecida, lo pegado se conserva', () => {
   const sinAlana = LIBROS.filter(b => b.bookId !== 'alana');
   assert.deepEqual(filtrar(sinAlana, { q: 'alanna' }, { today: '2026-12-20' }).ids, ['pegada']);
 });
+
+test('con una errata, las palabras seguidas en un campo van antes que repartidas entre autor y título', () => {
+  // «harry poter» daba primero «Hierro y poder», de Harry Sidebottom (02/01).
+  const libros = [{ ...libro('poder', 'Hierro y poder', 'Harry Sidebottom'), published: '2026-01-01' }, libro('potter', 'Harry Potter y la piedra filosofal', 'J. K. Rowling')];
+  assert.deepEqual(filtrar(libros, { q: 'harry poter' }, { today: '2027-01-02' }).ids, ['potter', 'poder']);
+});
