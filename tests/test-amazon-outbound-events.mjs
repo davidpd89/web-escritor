@@ -44,6 +44,11 @@ test('no confundir Author Follow, otros dominios o subcadenas engañosas con com
   assert.equal(classify('https://www.casadellibro.com/'), null);
 });
 
+test('la página de autor de Amazon se mide aparte', () => {
+  assert.equal(classify('https://www.amazon.es/stores/author/B07KX5X24Y?tag=davidporto-21&language=es_ES', '/recomendaciones/autores/x/', false, true), 'amazon-pagina-autor');
+  assert.ok(names.has('amazon-pagina-autor'));
+});
+
 test('todos los eventos están en autoridad y modal de Samuel queda separado', () => {
   for (const name of [
     'comprar-amazon', 'comprar-amazon-header', 'comprar-amazon-home',
