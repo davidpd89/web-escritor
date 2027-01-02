@@ -49,7 +49,7 @@
   <link rel="stylesheet" href="/assets/v1-components.css?v=3" />
   <link rel="stylesheet" href="/assets/v1-families.css?v=2" />
   <link rel="stylesheet" href="/assets/v1-tools.css?v=8" />
-  <link rel="stylesheet" href="/assets/v1-tools-identity.css?v=4" />
+  <link rel="stylesheet" href="/assets/v1-tools-identity.css?v=5" />
   <link rel="stylesheet" href="/assets/v1-tools-publishing.css?v=1" />
   <link rel="stylesheet" href="/assets/club-session-builder.css?v=2" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Preparador de sesiones de club de lectura","url":"https://davidportodiaz.com/clubes-de-lectura/preparar-sesion/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","isAccessibleForFree":true,"inLanguage":"es","author":{"@id":"https://davidportodiaz.com/#author"}}</script>
@@ -165,7 +165,8 @@
       <ol><li><a href="/">Inicio</a></li><li><a href="/herramientas/">Herramientas</a></li><li aria-current="page">Preparar sesión de club</li></ol>
     </nav>
 
-    <header class="tool-hero">
+    <header class="tool-hero" data-grupo="publicar">
+      <span class="tool-hero__icono"><svg class="hta-icono" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8.5" r="3"/><path d="M3 19c.5-3.6 2.8-5.5 6-5.5s5.5 1.9 6 5.5M15.5 5.8a3 3 0 0 1 0 5.4M17.5 14c2 .7 3.2 2.4 3.5 5"/></svg></span>
       <p class="eyebrow">Herramienta gratuita · sin IA</p>
       <h1>Prepara una conversación, no un examen.</h1>
       <p class="tool-hero__lead">Elige duración, tipo de libro y tono del grupo. La herramienta compone una sesión con apertura, debate, actividad y cierre. Las preguntas son abiertas y se procesan completamente en tu navegador.</p>
@@ -195,6 +196,7 @@
             <button type="button" class="text-action" data-club-session-copy>Copiar</button>
             <button type="button" class="text-action" data-club-session-print>Imprimir</button>
           </div>
+          <p class="tool-espera">Elige las opciones y aquí aparecerá la sesión, lista para copiar o imprimir.</p>
           <section class="tool-results" data-club-session-output hidden aria-label="Sesión generada"></section>
         </div>
       </div>
