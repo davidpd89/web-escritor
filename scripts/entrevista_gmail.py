@@ -102,8 +102,9 @@ def responde(ctx, pg, direccion: str, nombre: str, html: str, marca: str | None,
     pg.locator(CAJA).last.press('Control+Enter')      # el botón puede quedar tapado por un aviso de Gmail
     pg.wait_for_timeout(9000)
     pg.goto(GMAIL + '#search/' + quote(f'in:sent to:({direccion}) newer_than:1d', safe=''), wait_until='commit')
-    pg.locator('tr.zA:visible').first.wait_for(timeout=60000)
-    print('ENVIADO:', pg.locator('tr.zA:visible').first.inner_text().replace('\n', ' | ')[:200])
+    fila = pg.locator('tr.zA:visible').filter(has_text=nombre).first      # Gmail deja filas vacías de la búsqueda anterior
+    fila.wait_for(timeout=60000)
+    print('ENVIADO:', fila.inner_text().replace('\n', ' | ')[:200])
 
 
 def main() -> None:
