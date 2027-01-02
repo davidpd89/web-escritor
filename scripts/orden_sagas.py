@@ -192,11 +192,42 @@ def saga_corregida(titulo, saga):
     return saga
 
 
+ES_EDICION = re.compile(r'^(?:edicion )?(?:especial|limitada|coleccionista) ')
+ENLACES = frozenset('de del la el los las y the of'.split())
+
+
+def _sin_enlaces(texto):
+    return frozenset(nombre_serie(texto).split()) - ENLACES
+
+
+def series_de_edicion(libros):
+    """{(autor, nombre de Amazon): nombre de la serie} cuando Amazon llama a la serie como a una edición de su primer tomo.
+
+    «Especial The Striker Dioses juego» eran los dos primeros tomos de «Dioses del juego» (02/01/2027): la ficha de la
+    autora enseñaba dos sagas. El nombre bueno es el que dicen los títulos, y todas sus palabras tienen que estar en el malo."""
+    malos = {}
+    for libro in libros:
+        nombre = (libro.get('saga_amazon') or {}).get('nombre') or ''
+        if libro.get('autores') and ES_EDICION.search(nombre_serie(nombre)):
+            malos.setdefault(libro['autores'][0], {}).setdefault(nombre, {})
+    for libro in libros:
+        for nombre, dichos in malos.get((libro.get('autores') or [None])[0], {}).items():
+            dicho = _dice(libro.get('titulo') or '')
+            if dicho and not ES_EDICION.search(dicho[0]) and _sin_enlaces(dicho[0]) and _sin_enlaces(dicho[0]) < _sin_enlaces(nombre):
+                visible = nombre_visible(dicho[2])
+                dichos[visible] = dichos.get(visible, 0) + 1
+    return {(autor, nombre): min(dichos, key=lambda d: (-dichos[d], d))
+            for autor, suyos in malos.items() for nombre, dichos in suyos.items() if dichos}
+
+
 def corrige_numeros(libros):
-    """Pasa `saga_corregida` a los libros ya guardados. Devuelve cuántos cambian."""
-    cambiados = 0
+    """Pasa `series_de_edicion` y `saga_corregida` a los libros ya guardados. Devuelve cuántos cambian."""
+    cambiados, series = 0, series_de_edicion(libros)
     for libro in libros:
         saga = libro.get('saga_amazon')
+        if saga and (buena := series.get(((libro.get('autores') or [None])[0], saga.get('nombre')))):
+            libro['saga_amazon'] = saga = {k: v for k, v in {**saga, 'nombre': buena}.items() if k != 'total'}  # contaba solo esa edición
+            cambiados += 1
         if saga and (nueva := saga_corregida(libro.get('titulo') or '', saga)) != saga:
             libro['saga_amazon'] = nueva
             cambiados += 1

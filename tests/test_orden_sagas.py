@@ -163,6 +163,25 @@ class NumeroImpreso(unittest.TestCase):
             saga = {'nombre': nombre, 'numero': 1, 'total': 3}
             self.assertEqual(orden_sagas.saga_corregida(titulo, saga), saga, titulo)
 
+    def test_una_edicion_especial_no_es_otra_saga(self):
+        """«Especial The Striker Dioses juego» eran tomos de «Dioses del juego» (Ana Huang, 02/01/2027)."""
+        amazon = {'nombre': 'Especial The Striker Dioses juego', 'total': 2}
+        libros = [{'titulo': 'Especial The Striker Dioses juego 1: Edición especial', 'autores': ['Ana Huang'], 'saga_amazon': {**amazon, 'numero': 1}},
+                  {'titulo': 'The Defender (Dioses del juego, 2) (Novela)', 'autores': ['Ana Huang'], 'saga_amazon': {**amazon, 'numero': 2}},
+                  {'titulo': 'Otra (Dioses del juego, 2)', 'autores': ['Otra'], 'saga_amazon': {**amazon, 'numero': 2}},
+                  {'titulo': 'Special Ops 1', 'autores': ['Ana Huang'], 'saga_amazon': {'nombre': 'Dragon Ball Color', 'numero': 1}}]
+        self.assertEqual(orden_sagas.corrige_numeros(libros), 3)
+        self.assertEqual([x['saga_amazon'] for x in libros],
+                         [{'nombre': 'Dioses del juego', 'numero': 1}, {'nombre': 'Dioses del juego', 'numero': 2},
+                          {'nombre': 'Dioses del juego', 'numero': 2}, {'nombre': 'Dragon Ball Color', 'numero': 1}])
+        self.assertEqual(orden_sagas.corrige_numeros(libros), 0)
+
+    def test_sin_titulo_que_nombre_la_serie_se_queda_el_de_amazon(self):
+        saga = {'nombre': 'Especial Navidad Bruma', 'numero': 1}
+        libros = [{'titulo': 'Nieve', 'autores': ['A'], 'saga_amazon': dict(saga)}, {'titulo': 'Lluvia (Costa 2)', 'autores': ['A']}]
+        self.assertEqual(orden_sagas.corrige_numeros(libros), 0)
+        self.assertEqual(libros[0]['saga_amazon'], saga)
+
 
 class Sagas(unittest.TestCase):
     def test_el_primero_sin_numero_entra_delante_y_el_orden_es_numerico(self):
