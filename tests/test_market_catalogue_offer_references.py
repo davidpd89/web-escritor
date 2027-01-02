@@ -22,8 +22,17 @@ class MarketCatalogueReferences(unittest.TestCase):
         self.assertTrue(priced(), 'reading-catalogue.json: no hay precios publicados')
         for book, option in priced():
             with self.subTest(book=book['id'], format=option['formato']):
-                self.assertEqual(book['estado'], 'publicado', f'{book["id"]}: precio para un libro en estado {book["estado"]!r}')
                 self.assertTrue(book.get('precios_amazon_revision'), f'{book["id"]}: precio sin fecha de revisión')
+
+    def test_un_borrador_con_precio_lo_limpia_la_entrada(self):
+        """Una PR retira el libro y otra le pone precio: git junta las dos y queda un borrador con precio
+        (isbn-9788497429009 e isbn-9788415821168, 02/01/2027). No se publica; lo limpia la carga y la auditoría."""
+        import reading_quarantine
+        book = {'id': 'x', 'titulo': 'Cuentos de la selva', 'estado': 'borrador',
+                'formatos_compra': [{'formato': 'ebook', 'precio_centimos': 94, 'precio_referencia_centimos': 99}]}
+        self.assertIn(reading_quarantine.repair_retire_non_reading, reading_quarantine.REPAIRS)
+        reading_quarantine.repair_retire_non_reading([book], ROOT, '2027-01-02')
+        self.assertEqual(book['formatos_compra'], [{'formato': 'ebook'}])
 
 if __name__ == '__main__':
     unittest.main()
