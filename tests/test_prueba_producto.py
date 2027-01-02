@@ -105,6 +105,31 @@ class PruebaRespuesta(unittest.TestCase):
         larga = 'Para quien busque ' + 'islas y ' * 12 + 'tormentas.'
         self.assertEqual(meta(True, larga), f'El faro, de Ana Autora. {larga}')
 
+    def test_un_proximo_libro_dice_cuando_sale_sin_pasarse_de_160(self):
+        def meta(fecha, frase, modulo='para_quien', **extra):
+            b = self.libro(True, fecha_publicacion=fecha, **extra)
+            texto = {'encargo': 2, 'bloques': [{'modulo': modulo, 'texto': frase}]}
+            with mock.patch.dict(base.builder.OWN_TEXTS, {'x1': texto}), mock.patch.object(base.builder, 'HOY', '2027-01-02'):
+                return base.builder._own_meta(b)
+        corta = 'Para quien busque una novela de islas, tormentas y secretos.'
+        edad = {'edad_recomendada': 'A partir de 16 años'}
+        self.assertEqual(meta('2027-04-29', corta), f'El faro, de Ana Autora. {corta} Sale el 29 de abril de 2027.')
+        self.assertEqual(meta('2027-04-29', corta, **edad),
+                         f'El faro, de Ana Autora. {corta} Sale el 29 de abril de 2027. Edad: a partir de 16 años.')
+        # Ya a la venta (hoy incluido) o sin fecha: igual que siempre.
+        for fecha in ('2027-01-02', '2026-04-29', ''):
+            self.assertEqual(meta(fecha, corta), f'El faro, de Ana Autora. {corta}')
+        # Si no caben las dos, cae la edad; si no cabe la fecha con letra, va en cifras; si tampoco, cae y queda el título.
+        media = 'Para quien busque ' + 'islas y ' * 8 + 'tormentas.'
+        self.assertEqual(meta('2027-04-29', media, **edad), f'El faro, de Ana Autora. {media} Sale el 29 de abril de 2027.')
+        larga = 'Para quien busque ' + 'islas y ' * 11 + 'tormentas.'
+        self.assertEqual(meta('2027-04-29', larga), f'El faro, de Ana Autora. {larga} Sale el 29/4/2027.')
+        larga = 'Para quien busque ' + 'islas y ' * 13 + 'tormentas.'
+        self.assertEqual(meta('2027-04-29', larga), f'El faro, de Ana Autora. {larga}')
+        self.assertNotIn('Sale el', meta('2027-04-29', 'Llega el 29 de abril, para quien busque novelas de islas y tormentas.'))
+        # Sin «Para quién es», la descripción de respaldo también la dice.
+        self.assertIn('. Sale el 29 de abril de 2027. Antes de elegirlo: ', meta('2027-04-29', corta, 'edad_y_sensibilidad'))
+
 
 if __name__ == '__main__':
     unittest.main()
