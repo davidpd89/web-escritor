@@ -164,3 +164,37 @@ test('«Sagas» apaga al irse el «Incluir próximamente» que puso ella, nunca 
   assert.equal(p.saga(true), 'todos', 'y volver a marcar Sagas lo enciende otra vez');
   assert.equal(p.saga(false), '');
 });
+
+test('con la página quieta el mercado no se revisa cada minuto: solo al adoptarlo o al vencer (o empezar) una entrada', () => {
+  const clock = {now: 1000};
+  const env = new Function('Date', `
+    let market = {offers: [], ratings: [], sales_ranks: []}, marketAdopted = 0;
+    const stamp = s => s ?? NaN;
+    ${/\n {2}let marketUntil = [^\n]*/.exec(src)[0]}${block('marketDue')}
+    return {due: marketDue, adopt: m => { market = m; marketAdopted++; }};`)({now: () => clock.now});
+  assert.equal(env.due(), true, 'la primera vez se revisa');
+  clock.now = 9e9;
+  assert.equal(env.due(), false, 'sin entradas no vuelve a hacer falta');
+  clock.now = 1000;
+  env.adopt({offers: [{actualizado_en: 500, caduca_en: 5000}], ratings: [{actualizado_en: 3000, caduca_en: 9000}], sales_ranks: []});
+  assert.equal(env.due(), true, 'al adoptarlo sí');
+  const seen = [];
+  for (let t = 2000; t <= 10000; t += 1000) { clock.now = t; if (env.due()) seen.push(t); }
+  assert.deepEqual(seen, [3000, 5000, 9000], 'después, solo cuando empieza o vence alguna');
+});
+
+test('el estado de las ofertas no avisa al catálogo cada minuto si no ha cambiado (avisar vuelve a filtrar todo)', () => {
+  const m = /\n {2}const state = [^\n]*\n {2}const refresh = [^\n]*/.exec(src);
+  assert.ok(m, 'no se encontró el aviso de readingOffers');
+  const env = new Function(`
+    const api = {pending: true, prune() {}}, listeners = []; let day = 1, calls = 0; const madridDay = () => day;
+    listeners.push(() => { calls++; });
+    ${m[0]}
+    return {api, refresh, calls: () => calls, nextDay: () => { day++; }};`)();
+  env.refresh(); env.refresh();
+  assert.equal(env.calls(), 0);
+  env.api.pending = false; env.refresh(); env.refresh();
+  assert.equal(env.calls(), 1, 'al llegar el estado se avisa una vez');
+  env.nextDay(); env.refresh(); env.refresh();
+  assert.equal(env.calls(), 2, 'al cambiar el día caducan ofertas: se avisa');
+});

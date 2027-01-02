@@ -202,7 +202,10 @@ const readingOffers = (() => {
   api.current = own => { const d = own || api.checked; return /^\d{4}-\d{2}-\d{2}$/.test(d || '') && (madridDay() - Date.parse(d)) / 864e5 <= MAX_DAYS; };
   api.prune = (scope = document) => { for (const badge of scope.querySelectorAll('.catalogue-format__off, .catalogue-format__papel')) badge.classList.toggle('is-current', api.current(badge.dataset.offerChecked)); };
   api.onChange = fn => listeners.push(fn);
-  const refresh = () => { api.prune(); for (const fn of listeners) fn(); };
+  // Se avisa solo si ha cambiado el estado de las ofertas o el día de Madrid: avisar cada minuto volvía a filtrar y a
+  // contar el catálogo entero con la página quieta (01/01).
+  const state = () => `${api.pending}|${madridDay()}`; let told = state();
+  const refresh = () => { api.prune(); const now = state(); if (now === told) return; told = now; for (const fn of listeners) fn(); };
   api.prune();
   fetch('/recomendaciones/ofertas-estado.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(p => { if (p?.schema_version === 1 && /^\d{4}-\d{2}-\d{2}$/.test(p.comprobado || '')) { api.checked = p.comprobado; } }).catch(() => {}).finally(() => { api.pending = false; refresh(); });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
@@ -2498,7 +2501,15 @@ const readingOffers = (() => {
 
   const warmMarket = () => inSlices(market.offers, o => once(o, offerShape)).then(() => inSlices(market.ratings, r => once(r, ratingShape)));
   const markReady = () => { if (ready && !restWait && !readingOffers.pending) paintDone.then(() => { root.dataset.catalogueReady = 'true'; }, () => { root.dataset.catalogueReady = 'true'; }); };
-  const refresh = () => { pruneOffers(); renderNovelty(); if (renderMarket() && ready) apply(false); };
+  // Lo que vale del mercado solo cambia al adoptarlo o cuando vence (o empieza) una entrada: hasta entonces no se revisa.
+  let marketUntil = 0, marketOf = -1;
+  const marketDue = () => {
+    const now = Date.now(); if (marketOf === marketAdopted && now < marketUntil) return false;
+    marketOf = marketAdopted; marketUntil = Infinity;
+    for (const list of Object.values(market)) for (const x of list) for (const t of [stamp(x.actualizado_en), stamp(x.caduca_en)]) if (t > now && t < marketUntil) marketUntil = t;
+    return true;
+  };
+  const refresh = () => { pruneOffers(); renderNovelty(); if (marketDue() && renderMarket() && ready) apply(false); };
   readingOffers.onChange(() => { renderMarket(); if (ready) { apply(false); markReady(); } });
   window.addEventListener('pageshow', refresh); document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); }); setInterval(() => { if (!document.hidden) refresh(); }, 60000);
   // Con el arranque en trozos (ceder) la carga de la página y el estado de ofertas pueden haber llegado antes que estos
