@@ -61,6 +61,7 @@ def guia(b) -> dict:
              'El electrónico deja consultar una palabra con un toque; el papel distrae menos. Vale el que te haga leer más.'),
         ],
         'relacionados': [
+            ('/recursos/traductor-autonomo-clientes-directos/', '¿Quieres dedicarte a traducir?'),
             ('/recomendaciones/audiolibros/', 'Audiolibros'),
             ('/recomendaciones/', 'Catálogo de libros'),
             ('/recursos/regalos-para-lectores/', 'Regalos para lectores'),

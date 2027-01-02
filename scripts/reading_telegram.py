@@ -28,6 +28,7 @@ import reading_catalogue_store as catalogue_store  # noqa: E402
 import reading_autopublicado  # noqa: E402
 from portada_provisional import en_la_web  # noqa: E402
 import canales_comunidad  # noqa: E402
+from mercado_edicion import en_espana  # noqa: E402
 
 
 def cover_url(book: dict, cover_root: Path | None = None) -> str | None:
@@ -181,6 +182,7 @@ def from_reading_catalogue(
             exact = False
         if (
             not en_la_web(book)  # sin portada real no hay ficha en la web
+            or (book.get("isbn13") and not en_espana(book))  # el aviso dice «en España»
             or not exact
             or not asin
             or not book.get("fuente_publicacion_url")

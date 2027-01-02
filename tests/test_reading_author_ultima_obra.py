@@ -14,7 +14,7 @@ spec.loader.exec_module(m)
 
 
 def libro(titulo, fecha, editorial='Sello'):
-    return {'id': titulo, 'slug': 's-' + fecha, 'titulo': titulo, 'fecha_publicacion': fecha, 'editorial': editorial}
+    return {'id': titulo, 'slug': 's-' + fecha, 'titulo': titulo, 'fecha_publicacion': fecha, 'editorial': editorial, 'isbn13': '9788412345674'}
 
 
 OWN = {'obras': [{'titulo': 'Dos', 'anio': 2025, 'saga': 'S'}, {'titulo': 'Uno', 'anio': 2025, 'saga': 'S'},

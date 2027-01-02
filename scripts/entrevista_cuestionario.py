@@ -146,9 +146,14 @@ def correo(dato, partes=NECESARIO + OPCIONAL):
     return salida
 
 
-NUMERO = re.compile(r'\s*\*?\s*(\d{1,2})\s*[.):-]+\s*\*?\s*(.*)$')
+NUMERO = re.compile(r'\s*\*?\s*(\d{1,2})\s*(?:[.):-]+|,(?!\d))\s*\*?\s*(.*)$')       # «1, La presentación…» también vale
 CITA = re.compile(r'^\s*(?:>\s?)+')
 CABECERA_CITA = re.compile(r'^\s*(?:El .{5,200}escribió:|On .{5,200}wrote:|Missatge de .{5,200}:|De: .+|-{3,} ?Mensaje original.*)\s*$')
+
+
+# Quien contesta con números suele dejar de numerar al llegar a los datos prácticos: estos arranques de párrafo los sitúan.
+SUELTOS = ((r'firmo (como|con)\b', 'firma'), (r'.*https? ', 'redes'), (r'si (puedes|tienes mi permiso)\b', 'permiso'),
+           (r'(se podria anadir|me gustaria anadir|podrias anadir) el\b', 'extras'), (r'te (adjunto|mando|envio)\b', None))
 
 
 def recordar(ruta, dato):
@@ -200,6 +205,14 @@ def leer(texto, dato=None):
             if numero and ultimo < int(numero[1]) and int(numero[1]) in por_numero:
                 ultimo = int(numero[1])
                 actual, cruda = por_numero[ultimo], numero[2]
+            elif not numero and ultimo and i > 1 and not lineas[i - 2].strip():      # párrafo aparte, sin número
+                plano = _llave(cruda)
+                if _llave(cruda) in por_texto:      # copió solo esa pregunta
+                    actual = por_texto[_llave(cruda)]
+                    continue
+                suelto = next((clave for patron, clave in SUELTOS if re.match(patron, plano)), False)
+                if suelto is not False:
+                    actual = suelto
         elif numero or '¿' in cruda:  # la pregunta del correo, quizá partida en varias líneas al citarla
             entera, encontrada = numero[2] if numero else cruda, False
             for extra in range(4):
@@ -305,6 +318,7 @@ def a_ficha(respuestas, propias=(), ya=''):
 def _recomendado(linea):
     """«Rebeca, Daphne du Maurier: por la casa» -> título, autor y motivo. Lo que no se entienda queda en el título, para revisarlo."""
     linea = re.sub(r'^\s*(?:[-•*]|\d+[.)])\s*', '', linea).strip()
+    linea = re.sub(r'^(?:yo )?(?:te |le |les )?(?:recomendar[íi]a|recomiendo)\s+', '', linea, flags=re.I).rstrip('.')
     cabeza, _, motivo = linea.partition(':')
     m = re.match(r'(.+?)\s*(?:,|\sde\s(?=[A-ZÁÉÍÓÚÑ][^,]*$)|\s[-–—]\s)\s*(.+)$', cabeza)
-    return {'titulo': (m[1] if m else cabeza).strip(' «»"'), 'autor': (m[2] if m else '').strip(), 'motivo': motivo.strip()}
+    return {'titulo': (m[1] if m else cabeza).strip(' «»"'), 'autor': re.sub(r'^de\s+', '', (m[2] if m else '').strip()), 'motivo': motivo.strip()}

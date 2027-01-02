@@ -1257,6 +1257,23 @@ def city_title(city: dict) -> str:
     return f"{city_name(city)} en los libros: novelas, autores y lugares"
 
 
+# Unión Europea: dentro, la tarifa de casa vale; fuera, la ciudad enlaza la guía de eSIM (afiliados, 02/01/2027).
+PAISES_UE = frozenset(("Alemania", "Austria", "Bélgica", "Bulgaria", "Chipre", "Croacia", "Dinamarca", "Eslovaquia",
+                       "Eslovenia", "España", "Estonia", "Finlandia", "Francia", "Grecia", "Hungría", "Irlanda", "Italia",
+                       "Letonia", "Lituania", "Luxemburgo", "Malta", "Países Bajos", "Polonia", "Portugal",
+                       "República Checa", "Rumanía", "Suecia"))
+
+
+def internet_fuera(city: dict) -> str:
+    if city.get("slug") == "madrid":
+        return ('<p>¿Te gusta la música de las historias? <a href="/recursos/conciertos-musica-de-cine-madrid/">'
+                'Conciertos de cine y clásica en Madrid</a>.</p>')
+    if not city.get("pais") or city["pais"] in PAISES_UE:
+        return ""
+    return (f'<p>¿Viajas a {esc(city_name(city))}? '
+            '<a href="/recursos/internet-movil-en-el-extranjero-esim/">Cómo tener internet en el móvil fuera de la UE</a>.</p>')
+
+
 def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
     canonical = f"{SITE}{city_url(city)}"
     name = city_name(city)
@@ -1295,7 +1312,7 @@ def render_city(atlas: Atlas, city: dict, cities: list[dict]) -> str:
         + (ficha_seccion("atlas-visitas", VISITS_TITLE, visits) if visits else "") + city_section(atlas, city, cities) + faq_block(faq) + "</div>"
         + f'<section class="atlas-tail"><p>Datos revisados el <time datetime="{esc(atlas.ed["verified"])}">{esc(fecha_es(atlas.ed["verified"]))}</time>. '
         + 'Si ves un error, escríbenos desde la <a href="/metodologia-editorial/">metodología editorial</a>.</p>'
-        + '<p><a href="/atlas-literario/">← Todas las ciudades</a></p></section></main>'
+        + internet_fuera(city) + '<p><a href="/atlas-literario/">← Todas las ciudades</a></p></section></main>'
     )
     return wrap(title, description, canonical, schema, main, css=CSS_CITY)
 
