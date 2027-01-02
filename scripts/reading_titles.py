@@ -506,6 +506,11 @@ ETIQUETA_EDICION = re.compile(
     r'|(?:ed(?:ici[oó]n|\.)\s*)?(?:en )?tapa (?:blanda|dura)|(?:edici[oó]n )?(?:de )?bolsillo|r[uú]stica'
     # «Permafrost (traducción en lengua española)» (23/12, 3 fichas): en un catálogo en español no distingue obra.
     r'|traducci[oó]n (?:en|a la) lengua (?:española|castellana))\s?\)'
+    # Entre corchetes (02/01/2027, 44 fichas): «Armada (Nova) [Idioma Inglés]», «Arrugas [Español]», «[ versión en
+    # español]», «[Spanish]». El idioma que dice ni siquiera es el del libro. El h1 ya lo quitaba al mostrarse, pero el
+    # <title> volvía al original cuando otra edición se llamaba igual.
+    r'|\s*\[\s*(?:idioma\s+\w+|(?:(?:versi[oó]n|edici[oó]n) en\s+)?(?:español|castellano)|spanish(?: edition)?'
+    r'|(?:edici[oó]n )?(?:en )?(?:tapa (?:blanda|dura)(?: con solapas?)?|cartoné|r[uú]stica|bolsillo))\s*\]'
     # Formato suelto, sin paréntesis, como segmento propio que cierra el título o va antes de «(», «:» o «/» (22/12,
     # 30 fichas): «Gilead- rústica (Narrativa)», «Manifestar - Tapa Blanda: 7 pasos…», «Bikinis creativos. Edición tapa
     # blanda: …», «…del Dr. Carabba: Edición en tapa blanda», «La bomba ED. Rustica: 1». Solo el formato pelado: «edición
@@ -538,6 +543,8 @@ def sin_etiqueta_de_edicion(titulo):
     if not isinstance(titulo, str):
         return titulo
     limpio = re.sub(r' {2,}', ' ', ETIQUETA_EDICION.sub('', titulo)).strip()
+    if limpio != titulo:
+        limpio = limpio.rstrip(' :')  # «…Letra grande: [edición cartoné]»
     return limpio if limpio.strip(' :.') else titulo
 
 
