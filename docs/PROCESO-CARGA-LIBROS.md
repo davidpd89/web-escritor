@@ -14,7 +14,7 @@ Documento maestro, acordado con David el 25/12/2026. Si el código y este docume
 
 ## Altas abiertas y cómo pausarlas
 
-Reabiertas el 26/12/2026 (David), tras completar los 30.000 libros publicados: ficha de Amazon leída en 30.940 de 31.037.
+Reabiertas el 26/12/2026 (David), tras completar los 30.000 libros publicados: ficha de Amazon leída en 30.940 de 31.037. Pausadas del 29/12/2026 al 02/01/2027; David autorizó una sola carga para la noche del 02/01 y el resto se decide con su resultado.
 
 - **Pausa:** añadir `amazon_catalogo.altas_en_pausa` (con el motivo) en `data/reading-intake-config.json` y reiniciar el lector. La respetan el lector y la carga: en pausa solo se leen libros publicados.
 - **Dato nuevo del extractor:** cada ficha leída guarda la versión del extractor (`FICHA_V`, en `scripts/reading_amazon_market.py`). Si se sube, cada libro publicado se relee una vez.
