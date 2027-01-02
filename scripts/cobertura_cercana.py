@@ -4,7 +4,8 @@
 Fuente independiente de la carga: los listados por fecha de todostuslibros (CEGAL, libros en castellano), los
 mismos que siembran la cola. De cada libro con fecha en [hoy, hoy+dias] dice si está en el catálogo y, si no,
 dónde está y por qué (estado de la rama `catalogo-estado`): en la cola de semillas esperando a Amazon,
-pendiente de algún dato, aplazado por el cupo de altas, descartado («Amazon no lo tiene»…), o sin explicar.
+pendiente de algún dato, aplazado por el cupo de altas, descartado («Amazon no lo tiene»…), fuera por norma, con
+otra edición de la obra ya publicada, ausente aunque Amazon lo lista, o sin explicar.
 
     python scripts/cobertura_cercana.py [--dia AAAA-MM-DD] [--dias 2] [--salida .ci/reading-intake/cobertura-cercana.json]
 
@@ -192,7 +193,7 @@ def recoger(fetch, listados, desde, hasta, aviso=lambda _texto: None):
 
 
 def estado_rama(ref):
-    """Cola, pendientes y descartados de la rama de estado; vacío si no se puede leer."""
+    """Cola, pendientes, descartados, rechazados y listados de Amazon de la rama de estado; vacío lo que no se lea."""
     def show(path):
         out = subprocess.run(['git', 'show', f'{ref}:{path}'], cwd=ROOT, capture_output=True)
         return out.stdout.decode('utf-8', errors='replace') if out.returncode == 0 else ''
@@ -205,7 +206,8 @@ def estado_rama(ref):
         except ValueError:
             continue
         descartados[row.get('isbn13') or row.get('asin')] = row.get('motivo', '')
-    return semillas, pendientes, descartados
+    return (semillas, pendientes, descartados, json.loads(show('rechazados.json') or '{}'),
+            json.loads(show('amazon-listados.json') or '{}'))
 
 
 def pendientes_por_isbn(pendientes):
@@ -213,12 +215,20 @@ def pendientes_por_isbn(pendientes):
     return {**pendientes, **{row['isbn13']: row for row in pendientes.values() if row.get('isbn13')}}
 
 
-def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarentena=None):
+def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarentena=None, rechazados=None, listados=None):
+    """(situación, motivo). La web va por obras: si falta esta edición pero otra de la misma obra está publicada es
+    `otra_edicion`, no un hueco. Sin rastro en la carga, `ausente_en_amazon` si los listados de Amazon lo han visto
+    (falta de verdad) y `sin_explicar` si no consta que Amazon lo tenga."""
     if isbn in publicados:
         return 'en_la_web', ''
     if cuarentena and isbn in cuarentena:
         return 'en_cuarentena', cuarentena[isbn]
     asin = isbn10(isbn) if isbn.startswith('978') else None
+    rechazo, visto = (rechazados or {}).get(isbn), (listados or {}).get(isbn)
+    publicada = next((i for i in [(rechazo or {}).get('obra'), *((visto or {}).get('otras_ediciones') or ())]
+                      if i in publicados), None)
+    if publicada:
+        return 'otra_edicion', f'la obra está en la web con {publicada}'
     # Lo activo antes que lo histórico: un descartado que volvió a la cola cuenta como pendiente.
     clave = isbn if isbn in pendientes else asin
     if clave and clave in pendientes:
@@ -233,7 +243,20 @@ def clasificar(isbn, publicados, semillas, pendientes, descartados, dia, cuarent
         # Amazon no tiene por ninguna vía). Va aparte para que `cobertura_amazon` mida lo que Amazon sí tiene.
         estado = 'no_en_amazon_aun' if row.get('intentos', 0) >= 1 else 'en_cola'
         return estado, f"intentos {row.get('intentos', 0)}, siguiente {cuando}"
+    if rechazo:
+        return 'fuera_por_norma', rechazo.get('motivo', '')
+    if visto is not None:
+        return 'ausente_en_amazon', f"Amazon lo lista (visto {visto.get('visto', '')}) y la carga no lo tiene"
     return 'sin_explicar', ''
+
+
+# Situaciones a las que solo se llega si Amazon ha devuelto el libro: disponibilidad confirmada.
+CONFIRMADOS = {'en_la_web', 'en_cuarentena', 'aplazado_por_cupo', 'pendiente_de_datos', 'fuera_por_norma',
+               'ausente_en_amazon'}
+
+
+def en_amazon(isbn, situacion, listados):
+    return situacion in CONFIRMADOS or isbn in listados
 
 
 def publicados_en_la_web(catalogo):
@@ -249,13 +272,18 @@ def autoedicion(isbn):
 
 
 def coberturas(detalle):
-    """Proporción en la web: de todo, de lo que Amazon ya tiene y de lo que sale de una editorial (sin autoediciones).
+    """Proporción en la web: de todo, de lo que consta que Amazon tiene y de lo que sale de una editorial (sin
+    autoediciones). `cobertura_obras`, de lo que Amazon tiene y cabe por norma, cuenta también la otra edición publicada.
     21/12: de 79 cercanos fuera de la web, 70 eran 978-84-09; la de editorial es la que mide el portal."""
-    def parte(filas):
-        return round(sum(d['situacion'] == 'en_la_web' for d in filas) / len(filas), 3) if filas else None
+    def parte(filas, dentro=('en_la_web',)):
+        return round(sum(d['situacion'] in dentro for d in filas) / len(filas), 3) if filas else None
     editorial = [d for d in detalle if not autoedicion(d['isbn13'])]
     return {'cobertura': parte(detalle),
-            'cobertura_amazon': parte([d for d in detalle if d['situacion'] != 'no_en_amazon_aun']),
+            'cobertura_amazon': parte([d for d in detalle if d['en_amazon']]),
+            'cobertura_obras': parte([d for d in detalle if d['situacion'] == 'otra_edicion'
+                                      or d['en_amazon'] and d['situacion'] != 'fuera_por_norma'],
+                                     ('en_la_web', 'otra_edicion')),
+            'sin_confirmar_en_amazon': sum(not d['en_amazon'] for d in detalle),
             'cobertura_editorial': parte(editorial),
             'autoediciones': len(detalle) - len(editorial)}
 
@@ -281,15 +309,16 @@ def main(argv=None):
                                                lambda texto: print(texto, file=sys.stderr, flush=True))
     catalogo = catalogue_store.load(ROOT / 'data/reading-catalogue.json')
     publicados = publicados_en_la_web(catalogo)
-    semillas, pendientes, descartados = estado_rama(args.estado)
+    semillas, pendientes, descartados, rechazados, vistos = estado_rama(args.estado)
     pendientes = pendientes_por_isbn(pendientes)
     cuarentena = {h.get('isbn'): h.get('causa') or h.get('motivo', '') for h in json.loads(
         (ROOT / 'data/reading-quarantine.json').read_text(encoding='utf-8')).get('libros', []) if h.get('isbn')}
     detalle = []
     for isbn, info in sorted(libros.items()):
-        situacion, causa = clasificar(isbn, publicados, semillas, pendientes, descartados, args.dia, cuarentena)
+        situacion, causa = clasificar(isbn, publicados, semillas, pendientes, descartados, args.dia, cuarentena,
+                                      rechazados, vistos)
         detalle.append({'isbn13': isbn, **info, 'situacion': situacion, 'motivo': causa,
-                        'autoedicion': autoedicion(isbn)})
+                        'autoedicion': autoedicion(isbn), 'en_amazon': en_amazon(isbn, situacion, vistos)})
     cuenta = Counter(d['situacion'] for d in detalle)
     informe = {'dia': args.dia, 'ventana': [desde, hasta], 'libros': len(detalle), 'situacion': dict(cuenta),
                **coberturas(detalle),

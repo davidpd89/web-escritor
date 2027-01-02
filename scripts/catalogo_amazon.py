@@ -16,7 +16,8 @@ comprobación, no la primera.
 
 Los huecos que Amazon rellena más tarde (editorial, fecha, autoría…) no tiran el libro: van a
 `.local/catalogo/pendientes.json` y la descarga de los días siguientes los vuelve a pedir con getItems.
-Si tras el último reintento siguen sin llegar, pasan a `descartados.jsonl`.
+Si tras el último reintento siguen sin llegar, pasan a `descartados.jsonl`. Lo que una norma deja fuera (otra edición,
+idioma, autopublicado…) va con su motivo a `rechazados.json` y vuelve a probarse cuando caduca.
 
 Los sellos grandes (Planeta, Random House…) llenan los 100 resultados de una búsqueda con preventas de
 dentro de un año y nunca llegan a las novedades del mes. Por eso las altas se descubren por ISBN y por FECHA,
@@ -722,13 +723,47 @@ def lineas_jsonl(path):
 
 
 def discarded_isbns():
-    if not discarded_path().exists():
-        return set()
     out = set()
-    for _, entry in lineas_jsonl(discarded_path()):
+    for _, entry in lineas_jsonl(discarded_path()) if discarded_path().exists() else ():
         if isinstance(entry, dict):
             out.add(entry.get('isbn13'))
+    today = date.today().isoformat()
+    out |= {isbn for isbn, row in read_json(rejected_path(), {}).items() if row.get('hasta', '') > today}
     return out - {None}
+
+
+# Rechazos definitivos al transformar. Amazon devolvió el libro, así que sale de la cola de semillas, pero una norma lo
+# deja fuera (otra edición de una obra del catálogo, idioma, autopublicado…). Hasta el 02/01/2027 el motivo solo iba al
+# informe del día: la noche siguiente el mismo listado lo volvía a encolar y a pedir, y la cobertura lo daba por «sin
+# explicar». No van a descartados.jsonl porque aquello no caduca y esto sí: la norma o el catálogo pueden cambiar.
+REJECT_DAYS = 30
+REJECT_DAYS_UNMAPPED = 7   # se arregla añadiendo el nodo a AMAZON_SUBJECTS: se mira antes
+NOT_A_REJECTION = ('ya en el catálogo', 'enlace para un libro del catálogo', 'mismo ISBN que otro candidato',
+                   'sale a más de seis meses')   # este entra solo al acercarse su fecha
+
+
+def rejected_path():
+    return WORK / 'rechazados.json'
+
+
+def final_rejection(failure):
+    return bool(failure.get('isbn13')) and not failure['motivo'].startswith(RETRYABLE + NOT_A_REJECTION)
+
+
+def record_rejections(day, failures, accepted):
+    """{isbn13: {motivo, dia, hasta, asin, obra}} de lo que una norma dejó fuera; caducado, se borra y vuelve a probarse.
+    `accepted` son los que hoy sí valen: si antes se rechazaron, su motivo ya no es cierto."""
+    rows = {isbn: row for isbn, row in read_json(rejected_path(), {}).items()
+            if row.get('hasta', '') > day and isbn not in accepted}
+    for f in failures:
+        if final_rejection(f) and f['isbn13'] not in accepted:
+            wait = REJECT_DAYS_UNMAPPED if f['motivo'] == 'materia sin mapear' else REJECT_DAYS
+            rows[f['isbn13']] = {'motivo': f['motivo'], 'dia': day, 'asin': f.get('asin'),
+                                 'hasta': (date.fromisoformat(day) + timedelta(days=wait)).isoformat()}
+            if f.get('obra'):
+                rows[f['isbn13']]['obra'] = f['obra']
+    write_json(rejected_path(), dict(sorted(rows.items())))
+    return len(rows)
 
 
 def item_isbns(item):
@@ -1849,7 +1884,7 @@ def transformar(day, catalogue, write_pending=True):
     # que «aplicar» les ponga formatos y precio (microcorrección, no alta).
     linkless = {b.get('isbn13') for b in catalogue['libros'] if b.get('estado') == 'publicado' and not b.get('formatos_compra')}
     links = defaultdict(list)
-    known_work = {work_key(b['titulo'], b['autores']) for b in catalogue['libros']}
+    known_work = {work_key(b['titulo'], b['autores']): b.get('isbn13') for b in catalogue['libros']}
     proper = proper_words(catalogue)
     by_work, failures, seen, complete = defaultdict(list), [], set(), set()
     total, best = 0, {}
@@ -1885,7 +1920,7 @@ def transformar(day, catalogue, write_pending=True):
                               categorias=entry.get('categorias') or [])
                 record['otras'] = amazon_list(entry.get('otras'))
         except Rejected as exc:
-            failures.append({'asin': asin, 'fase': 'transformar', 'motivo': str(exc)})
+            failures.append({'asin': asin, 'fase': 'transformar', 'motivo': str(exc)} | ({'isbn13': found} if found else {}))
             continue
         except UNEXPECTED as exc:
             failures.append({'asin': asin, 'fase': 'transformar', 'motivo': f'error inesperado: {type(exc).__name__}: {exc}'[:240]})
@@ -1911,7 +1946,8 @@ def transformar(day, catalogue, write_pending=True):
             continue
         work = work_key(record['titulo'], record['autores'])
         if work in known_work:
-            failures.append({'asin': asin, 'isbn13': record['isbn13'], 'fase': 'transformar', 'motivo': 'otra edición de una obra del catálogo'})
+            failures.append({'asin': asin, 'isbn13': record['isbn13'], 'fase': 'transformar',
+                             'motivo': 'otra edición de una obra del catálogo', 'obra': known_work[work]})
             continue
         by_work[work].append(record)
     candidates, chosen = [], set()
@@ -1930,8 +1966,12 @@ def transformar(day, catalogue, write_pending=True):
         candidates.append(main)
     write_json(WORK / f'candidatos-{day}.json', candidates)
     write_json(enlaces_path(day), links)
+    rejected = record_rejections(day, failures, chosen | known_isbn)
+    # Un rechazo definitivo también sale de la cola por ASIN: su fila no avanzaba y se volvía a pedir cada noche.
+    complete |= {f['asin'] for f in failures if final_rejection(f) and f.get('asin')}
     pending, popped = update_pending(day, failures, complete, write_pending)
     return {'leidos': total, 'candidatos': len(candidates), 'pendientes': len(pending), 'enlaces': len(links),
+            'rechazados': rejected,
             'fallos': failures, 'resueltos': popped, 'cola': pending}
 
 

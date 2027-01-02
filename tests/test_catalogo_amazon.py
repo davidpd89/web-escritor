@@ -242,6 +242,32 @@ class Transformar(unittest.TestCase):
         motives = sorted(f['motivo'] for f in out['fallos'])
         self.assertEqual(motives, ['idioma: ingles', 'ya en el catálogo'])
 
+    def test_un_rechazo_definitivo_deja_motivo_sale_de_la_cola_y_caduca(self):
+        # 02/01/2027: salían de la cola sin rastro y el mismo listado los volvía a pedir cada noche.
+        publicado, otra, ingles, vacia = (isbn(f'9788411111{n}') for n in (21, 22, 23, 24))
+        hoy = ca.date.today().isoformat()
+        rows = [item('A1', otra), item('A2', ingles, lang='Inglés', title='English'),
+                item('A3', vacia, binding='', title='Sin encuadernar')]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(ca, 'WORK', Path(tmp)):
+            (Path(tmp) / 'raw').mkdir()
+            (Path(tmp) / 'raw' / f'{hoy}.jsonl').write_text(
+                ''.join(json.dumps({'nodo': '1', 'ruta': [], 'item': r}) + chr(10) for r in rows), encoding='utf-8')
+            ca.write_json(ca.pending_path(), {'A2': {'motivo': 'sin materia', 'intentos': 1, 'siguiente': hoy}})
+            ca.write_json(ca.rejected_path(), {publicado: {'motivo': 'x', 'dia': '2026-01-01', 'hasta': '2026-01-31'}})
+            base = ca.to_record({'item': item('A9', publicado)}, hoy)
+            out = ca.transformar(hoy, {'libros': [
+                {'isbn13': publicado, 'titulo': base['titulo'], 'autores': base['autores']}]})
+            rechazados = ca.read_json(ca.rejected_path(), {})
+            self.assertEqual(set(rechazados), {otra, ingles})  # lo caducado se borra; lo reintentable no es rechazo
+            self.assertEqual(rechazados[otra]['obra'], publicado)
+            self.assertEqual(rechazados[ingles]['motivo'], 'idioma: ingles')
+            self.assertGreater(rechazados[ingles]['hasta'], hoy)
+            self.assertNotIn('A2', out['cola'])
+            self.assertLessEqual({otra, ingles}, ca.discarded_isbns())
+            self.assertNotIn(vacia, ca.discarded_isbns())
+            # Si más tarde sí vale, el motivo antiguo desaparece.
+            self.assertEqual(ca.record_rejections(hoy, [], {otra}), 1)
+
     def test_internal_amazon_roots_and_regional_literatures_are_not_subjects(self):
         internal = {'displayName': 'Self Service', 'ancestor': {'displayName': 'Special Features Stores',
                                                                 'ancestor': {'displayName': 'Arborist Merchandising Root'}}}
