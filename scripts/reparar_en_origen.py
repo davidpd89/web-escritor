@@ -46,6 +46,7 @@ import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
 import reading_sinopsis_indice  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
+from reading_signos import signos_por_letra  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
@@ -303,6 +304,25 @@ def repara_mojibake(book, ctx):
             book[clave] = bien
             hechos += 1
     return hechos
+
+
+def _con_letras(valor):
+    """El mismo valor con cada letra que la fuente cambió por un signo; las direcciones no se tocan."""
+    if isinstance(valor, str):
+        return valor if '://' in valor else signos_por_letra(valor)
+    if isinstance(valor, dict):
+        return {k: _con_letras(v) for k, v in valor.items()}
+    return [_con_letras(v) for v in valor] if isinstance(valor, list) else valor
+
+
+def detecta_letra_cambiada(book):
+    return next((f'letra cambiada por un signo en {clave}' for clave, texto in mojibake.textos(book) if _con_letras(texto) != texto), None)
+
+
+def repara_letra_cambiada(book):
+    cambios = {clave: bien for clave, valor in book.items() if (bien := _con_letras(valor)) != valor}
+    book.update(cambios)
+    return len(cambios)
 
 
 def detecta_dos_puntos(book):
@@ -671,6 +691,7 @@ REGLAS = {
     'titulo_vacio': Regla('titulo_vacio', detecta_titulo_vacio, repara_titulo_vacio,
                           'sin ficha previa ni otra fuente por ISBN no hay título que inventar'),
     'mojibake': Regla('mojibake', detecta_mojibake, repara_mojibake),
+    'letra_cambiada': Regla('letra_cambiada', detecta_letra_cambiada, lambda b, ctx: repara_letra_cambiada(b)),
     'titulo_largo': Regla('titulo_largo', _detecta_con(reading_normalizar.normalizar_titulo),
                           _repara_con(reading_normalizar.normalizar_titulo)),
     'autores': Regla('autores', _detecta_con(reading_normalizar.normalizar_autores),
