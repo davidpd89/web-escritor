@@ -266,7 +266,7 @@ def render(data, tools, directories):
   <footer class="site-footer"></footer>
 
   <script defer src="/assets/v1-shell.js?v=60"></script>
-  <script defer src="/script.js?v=202610-launch-38"></script>
+  <script defer src="/script.js?v=202610-launch-39"></script>
   <script src="/assets/herramientas-hub.js?v=20270102-1" defer></script>
 </body>
 </html>

@@ -100,7 +100,7 @@
     { "name": "visita-resenas-casa-manecillas", "action": "review_outbound", "context": "manecillas-casa", "note": "Clic a Casa del Libro de Manecillas; no confirma reseña publicada." }
   ],
   "enlaces_marcados": {
-    "note": "Enlaces con data-gc de las paginas generadas: script.js envia ese nombre tal cual en cada clic. Hasta el 01/01/2027 nadie los enviaba (salvo en el modal de Samuel), asi que no hay datos anteriores. Un clic no equivale a un alta ni a una venta. Aqui van las familias por prefijo; tests/test-amazon-outbound-events.mjs exige que todo data-gc de los generadores este cubierto.",
+    "note": "Enlaces con data-gc de las paginas generadas: script.js envia ese nombre tal cual en cada clic. Hasta el 01/01/2027 nadie los enviaba (salvo en el modal de Samuel), asi que no hay datos anteriores. Un clic no equivale a un alta ni a una venta. Aqui van las familias por prefijo; tests/test-amazon-outbound-events.mjs exige que todo data-gc de los generadores este cubierto. Desde el 02/01/2027 el referente de estos clics y de los comprar-amazon es la pagina donde se pulsa (antes, de donde venia el lector): lo lee scripts/clics_amazon_por_pagina.py. Las visitas conservan su referente real.",
     "prefijos": {
       "audible-prueba-": "Prueba gratis de Audible (bonus por alta).",
       "kindle-unlimited-": "Prueba o libro incluido en Kindle Unlimited (bonus por alta).",
@@ -114,7 +114,8 @@
       "viator-": "Visitas guiadas de Viator en el atlas.",
       "telegram-canal-": "Canal de Telegram del formato.",
       "vista-": "Cambio de vista del catalogo (Kindle, audiolibros, peliculas, musica).",
-      "saga-siguiente": "Siguiente libro de la saga, desde la ficha."
+      "saga-siguiente": "Siguiente libro de la saga, desde la ficha.",
+      "piktochart-": "Enlace de afiliado de la guia de Piktochart."
     },
     "siguen_en_comprar_amazon": ["audiolibro-castellano-ficha", "traduccion-ficha", "kindle-compra-vista", "audiolibro-compra-vista"]
   },

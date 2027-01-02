@@ -55,6 +55,8 @@ test('todos los eventos están en autoridad y modal de Samuel queda separado', (
   assert.match(script, /if \(!link \|\| link\.closest\("#buy-dialog"\)\) return;/);
   const body = script.slice(script.indexOf('// Delegación imprescindible:'), script.indexOf('// Leer fragmento gratis --'));
   assert.match(body, /if \(category\) _gcEvent\(category,/);
+  // La página del clic viaja como referente: sin ella no se sabe qué ficha da clics.
+  assert.match(body, /_gcEvent\(category, "[^"]+", window\.location\.pathname\)/);
   // Una emisión única para compra O reseña, y otra separada para Follow.
   assert.equal((body.match(/_gcEvent\(category,/g) || []).length, 1, 'Un solo evento para salida comercial/lectora');
   assert.equal((body.match(/_gcEvent\("seguir-autor-amazon",/g) || []).length, 1, 'Un solo evento de Follow');
