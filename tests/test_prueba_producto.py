@@ -2,6 +2,7 @@
 import importlib.util
 import sys
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -65,6 +66,44 @@ class MedidorTest(unittest.TestCase):
 
     def test_sin_paginas_no_falla(self):
         self.assertEqual(medidor.comparar({}, {})['efecto_ctr'], 0)
+
+
+class PruebaRespuesta(unittest.TestCase):
+    """Título y descripción con sinopsis y edad, en la mitad de las fichas (02/01/2027)."""
+
+    def libro(self, prueba, **extra):
+        slug = next(s for s in (f'libro-{n}' for n in range(50)) if base.builder.en_prueba_respuesta({'slug': s}) is prueba)
+        return {'id': 'x1', 'slug': slug, 'titulo': 'El faro', 'autores': ['Ana Autora'], 'sinopsis_breve': 'Una isla.', **extra}
+
+    def test_el_medidor_reparte_como_el_constructor_y_cruza_las_dos_pruebas(self):
+        cruce = {}
+        for n in range(4000):
+            slug = f'libro-{n}'
+            self.assertEqual(base.builder.en_prueba_respuesta({'slug': slug}), medidor.en_prueba(slug, 'respuesta'))
+            par = (medidor.en_prueba(slug), medidor.en_prueba(slug, 'respuesta'))
+            cruce[par] = cruce.get(par, 0) + 1
+        self.assertEqual(len(cruce), 4)
+        self.assertGreater(min(cruce.values()), 850)
+
+    def test_el_titulo_solo_promete_lo_que_la_ficha_tiene(self):
+        casos = [(True, {'edad_recomendada': 'A partir de 16 años'}, 'Sinopsis y edad'), (True, {}, 'Sinopsis y ficha'),
+                 (True, {'sinopsis_breve': ''}, 'Libros recomendados'), (False, {'edad_recomendada': 'Adultos'}, 'Libros recomendados')]
+        for prueba, extra, cola in casos:
+            self.assertEqual(base.builder.book_title(self.libro(prueba, **extra)), f'El faro · Ana Autora | {cola}')
+
+    def test_la_descripcion_dice_la_edad_si_cabe_y_no_la_repite(self):
+        def meta(prueba, frase, edad='A partir de 16 años'):
+            b = self.libro(prueba, edad_recomendada=edad)
+            texto = {'encargo': 2, 'bloques': [{'modulo': 'para_quien', 'texto': frase}]}
+            with mock.patch.dict(base.builder.OWN_TEXTS, {'x1': texto}):
+                return base.builder.meta_para_quien(b)
+        corta = 'Para quien busque una novela de islas, tormentas y secretos.'
+        self.assertEqual(meta(True, corta), f'El faro, de Ana Autora. {corta} Edad: a partir de 16 años.')
+        self.assertEqual(meta(False, corta), f'El faro, de Ana Autora. {corta}')
+        con_edad = 'Desde los 16 años, para quien busque una novela de islas y tormentas.'
+        self.assertEqual(meta(True, con_edad), f'El faro, de Ana Autora. {con_edad}')
+        larga = 'Para quien busque ' + 'islas y ' * 12 + 'tormentas.'
+        self.assertEqual(meta(True, larga), f'El faro, de Ana Autora. {larga}')
 
 
 if __name__ == '__main__':

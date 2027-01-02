@@ -461,9 +461,10 @@ class SinNavegador(unittest.TestCase):
 
 class Titulo(unittest.TestCase):
     def test_la_ficha_con_resena_lo_dice_en_el_titulo_de_google(self):
-        self.assertEqual(bc.book_title(LIBRO), 'El faro del norte · Ana Autora | Libros recomendados')
+        libro = {**LIBRO, 'slug': 'el-faro-del-norte'}  # del grupo de control de en_prueba_respuesta
+        self.assertEqual(bc.book_title(libro), 'El faro del norte · Ana Autora | Libros recomendados')
         with mock.patch.dict(bc.READER_REVIEWS, {LIBRO['id']: parrafos()}):
-            self.assertEqual(bc.book_title(LIBRO), 'El faro del norte · Ana Autora | Opiniones y reseña')
+            self.assertEqual(bc.book_title(libro), 'El faro del norte · Ana Autora | Opiniones y reseña')
 
 
 class Ficha(unittest.TestCase):
