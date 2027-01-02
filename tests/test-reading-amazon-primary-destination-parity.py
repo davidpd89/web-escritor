@@ -11,6 +11,8 @@ import portada_provisional  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 class Links(HTMLParser):
+    SOLO = ('a',)  # solo mira enlaces: sin trocear cada ficha entera (02/01: 900 s en Contratos del catálogo)
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.links = []

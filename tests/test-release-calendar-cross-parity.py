@@ -38,6 +38,8 @@ spec.loader.exec_module(builder)
 
 
 class AnchorCollector(HTMLParser):
+    SOLO = ('a',)  # solo mira enlaces: sin trocear cada ficha entera (02/01: 900 s en Contratos del catálogo)
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.anchors = []
