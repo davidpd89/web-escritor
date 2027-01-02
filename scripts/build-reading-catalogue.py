@@ -292,10 +292,6 @@ OFFER_MAX_DAYS = 3
 # Día del último barrido de precios (máxima fecha_verificacion con precio). Las ofertas reconfirmadas ese día
 # no llevan fecha en el HTML: el navegador la lee de ofertas-estado.json, así reconfirmar no reescribe fichas.
 OFFERS_SWEEP = ''
-# Rutas de las fichas de libro que se pintan en esta construcción. Los textos GPT de autor citan fichas propias por URL
-# y el slug cambia al reparar un título: una URL vieja «viva» en producción era enlace roto para check-internal-graph
-# (fornax, #2641, 22/12). None = sin construir (tests sueltos): se confía en reading-author-links.
-PUBLISHED_URLS = None
 OFFERS_STATE_PATH = 'recomendaciones/ofertas-estado.json'
 BOOK_FIELDS = set("id slug titulo autores descripcion_breve estado portada_local portada_fuente_url portada_edicion_verificada autorizacion_o_base_uso portada_fecha_revision portada_ancho portada_alto fuente_bibliografica_url fecha_verificacion descripcion_original_confirmada url_amazon_afiliada isbn13 edicion editorial fecha_publicacion anio_publicacion numero_paginas fuente_publicacion_url idioma edad_recomendada fuente_edad_url avisos_contenido lectura_personal_confirmada evidencia_lectura autoria_propia resenas fragmento_url fecha_actualizacion editorial_catalogo_slug pvp_centimos pvp_fecha_verificacion audio_descripcion audio_voz formatos_compra fragmento_texto fragmento_uso_autorizado fragmento_base_uso audio_fragmento".split())
 # «Bolsillo»: otra edición en tapa blanda que Amazon vende en la misma ficha; una fila más con su precio (David, 21/12).
@@ -747,10 +743,8 @@ def validate(data, root, actual):
     published = [b for b in books if portada_provisional.en_la_web(b)]
     # Toda forma de pintar pasa por aquí (render_outputs, tests que llaman a render_hub/render_book): fijar el
     # barrido solo en render_outputs dejaba al resto pintando sin él y el hub no casaba con el generado (#1873).
-    global OFFERS_SWEEP, PUBLISHED_URLS  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
+    global OFFERS_SWEEP  # skipcq: PYL-W0603 - derivado de los libros validados, antes de pintar
     OFFERS_SWEEP = offers_sweep(published)
-    # Aquí «url» es una variable local (enlace de Amazon): la ruta se escribe sin llamar a url().
-    PUBLISHED_URLS = {f"/recomendaciones/libros/{b['slug']}/" for b in published}
     # Igual que el barrido: el tramo de edad de Infantil y juvenil sale de aquí, así render_hub y los tests que
     # pintan una página suelta ven las mismas rutas que render_outputs (#2728 rojo por omitir set_route_ages).
     set_route_genres(data, books)
@@ -760,15 +754,6 @@ def validate(data, root, actual):
 
 def url(b):
     return f"/recomendaciones/libros/{b['slug']}/"
-
-
-def source_linkable(u):
-    """Fuente de un texto propio que se puede enlazar: una ficha de libro de la web solo si se pinta en esta
-    construcción; el resto, si reading-author-links la vio viva."""
-    path = u[len(SITE):] if u.startswith(SITE + '/') else None
-    if path and path.startswith('/recomendaciones/libros/') and PUBLISHED_URLS is not None:
-        return path in PUBLISHED_URLS
-    return third_party_links.alive(u)
 
 
 # Índice libro → categorías que main() activa solo mientras pinta: sin él, cada ficha recorre todas las relaciones
@@ -1883,13 +1868,6 @@ def saga_claves(saga):
         usadas[clave] += 1
         claves.append(clave if usadas[clave] == 1 else f'{clave}-{usadas[clave]}')
     return claves
-
-
-def fuentes_enlazadas(fuentes):
-    """Las páginas consultadas para un texto propio, separadas por puntos; sin enlace si ya no se puede enlazar."""
-    titulo = lambda f: re.sub(r'[\s.,·—–-]*\(?\bconsulta(?:d[oa])?\b[^()]*\d{4}\)?\.?$', '', f.get('titulo') or '', flags=re.I) or f['url']  # noqa: E731
-    return ' · '.join(('<a href="' + esc(f['url']) + '" target="_blank" rel="noopener noreferrer">' + esc(titulo(f)) + NEW_TAB + '</a>')
-                      if source_linkable(f['url']) else esc(titulo(f)) for f in fuentes)
 
 
 def publisher_text_parts(p, t):
@@ -7999,6 +7977,23 @@ def _saga_name_key(name):
     return re.sub(r'[^a-z0-9]+', ' ', _plain(name)).strip()
 
 
+def une_partidas(components):
+    """Los grupos de autoría de una misma serie, juntos si son trozos de una sola: Amazon les da el mismo total y ningún número
+    se repite. «Bernie Gunther» tenía dos páginas porque unos tomos los firma «Phillip Kerr», y «Txano y Óscar» otras dos
+    porque otros los firma la ilustradora (02/01/2027)."""
+    grupos = [(i, comp, {b['saga_amazon'].get('total') for b in comp}, {b['saga_amazon']['numero'] for b in comp}) for i, comp in components.items()]
+    juntos = []
+    for i, comp, totales, numeros in grupos:
+        total = next(iter(totales)) if len(totales) == 1 else None
+        destino = next((g for g in juntos if total and g[2] == total and not g[3] & numeros), None)
+        if destino:
+            destino[1].extend(comp)
+            destino[3].update(numeros)
+        else:
+            juntos.append((i, list(comp), total, set(numeros)))
+    return {i: comp for i, comp, _, _ in juntos}
+
+
 def build_amazon_sagas(books, anchor):
     """Sagas con página: [{'nombre', 'slug', 'autores', 'entregas': [{'numero', 'libro', 'ediciones'}]}].
 
@@ -8011,7 +8006,7 @@ def build_amazon_sagas(books, anchor):
         if b.get('estado') != 'publicado' or b.get('idioma') != 'es' or not isinstance(s, dict) or type(s.get('numero')) is not int:
             continue
         key = orden_sagas.nombre_serie(s.get('nombre') or '') or _saga_name_key(s.get('nombre') or '')
-        if key and id(b) not in sub and not orden_sagas.es_pack(b['titulo']):
+        if key and id(b) not in sub and not orden_sagas.es_genero(key) and not orden_sagas.es_pack(b['titulo']):
             groups.setdefault(key, []).append(b)
     by_title = {}
     for b in books:
@@ -8047,6 +8042,7 @@ def build_amazon_sagas(books, anchor):
         components = {}
         for i, b in enumerate(members):
             components.setdefault(root(i), []).append(b)
+        components = une_partidas(components)
         # Amazon pone a «Los héroes del Olimpo» (Riordan) en «Mile High» (Tomforde): entre homónimas, si los títulos de
         # una dicen la serie y los de otra no la nombran nunca, la que no la nombra no tiene página.
         says = {i: any(key in _saga_name_key(b['titulo']) for b in comp) for i, comp in components.items()}
@@ -8433,7 +8429,7 @@ def render_saga(saga, data, template):
     comparados = (motivos(((None, '<strong><a href="' + url(b) + '">' + esc(faq_title(b)) + '</a></strong>', estuche_frase(*x)) for b, *x in estuches), 'ul')
                   + '<p class="catalogue-source">Precios de Amazon; de cada tomo suelto, su edición más barata.</p>' + card_grid(en_estuche, data, anchor)) if estuches else ''
     argumento = ficha_seccion('saga-argumento', 'De qué trata ' + esc(name), ''.join('<p>' + esc(x.strip()) + '</p>' for x in propio['argumento'].split('\n\n') if x.strip())
-                              + '<h3>Para quién es</h3><p>' + esc(propio['para_quien']) + '</p><p class="catalogue-source">Fuentes: ' + fuentes_enlazadas(propio['fuentes']) + '.</p>',
+                              + '<h3>Para quién es</h3><p>' + esc(propio['para_quien']) + '</p>',
                               'bk-caja') if propio else ''
     chips = ''.join('<li><a href="' + tag_href(g) + '"' + genre_attr([g]) + '>' + esc(g['nombre']) + '</a></li>' for g in author_genres(data, shown)[:3])
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Primeros libros de ' + name) + '">'

@@ -432,7 +432,7 @@ AUTORES_UNIFICADOS = {
     # los que solo se parecen: Raúl Allén (Ninjak) y Raúl R. Allen, Amador y Ángel de los Ríos.
     'Patricia Cornwell': ('Patricia D. Cornwell',),
     'Jennifer L. Armentrout': ('Jennifer Armentrout',),
-    'Philip Kerr': ('Philip B. Kerr',),
+    'Philip Kerr': ('Philip B. Kerr', 'Phillip Kerr'),
     'Flor M. Salvador': ('Flor Salvador',),
     'Inocencio F. Arias': ('Inocencio Arias',),
     'Gary L. Friedman': ('Gary Friedman',),
