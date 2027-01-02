@@ -48,7 +48,7 @@ try {
       try {
         const d = JSON.parse(crudo);
         const nodos = Array.isArray(d['@graph']) ? d['@graph'] : [d];
-        libro = libro || nodos.find((n) => n['@type'] === 'Book');
+        libro = libro || nodos.find((n) => [].concat(n['@type']).includes('Book'));
       } catch (e) {
         aviso(`JSON-LD no válido: ${e.message}`);
       }

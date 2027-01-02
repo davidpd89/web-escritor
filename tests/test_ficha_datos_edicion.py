@@ -118,7 +118,7 @@ class FichaRenderizada(unittest.TestCase):
         self.assertIn(f'<div><dt>ISBN</dt><dd>{isbn}</dd></div>', page)
         self.assertEqual(visible_text(page).count(isbn), 1)
         ld = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', page)[1])
-        book = next(n for n in ld['@graph'] if n['@type'] == 'Book')
+        book = next(n for n in ld['@graph'] if n['@type'] in ('Book', ['Book', 'Product']))
         self.assertEqual(book['isbn'], isbn)
         self.assertIn(f'<meta property="book:isbn" content="{isbn}">', page)
 
@@ -222,7 +222,7 @@ class FichaRenderizada(unittest.TestCase):
         self.assertIn(f'href="{FRAGMENTO["url"]}"', page)
         self.assertNotIn('Guía de lectura', visible_text(page))
         libro = next(n for d in re.findall(r'<script type="application/ld[+]json"[^>]*>(.*?)</script>', page, re.S)
-                     for n in json.loads(d).get('@graph', []) if n.get('@type') == 'Book')
+                     for n in json.loads(d).get('@graph', []) if n.get('@type') in ('Book', ['Book', 'Product']))
         self.assertIn(PENGUIN, libro['sameAs'])
 
 

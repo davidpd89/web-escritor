@@ -33,7 +33,7 @@ class CatalogueGEO(unittest.TestCase):
     def graph(self, b):
         html = builder.render_book(self.data, b, self.template)
         block = next(x for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S) if '"Book"' in x)
-        return {n['@type']: n for n in json.loads(block)['@graph']}, html
+        return {n['@type'] if isinstance(n['@type'], str) else n['@type'][0]: n for n in json.loads(block)['@graph']}, html
 
     def test_book_schema_is_described_by_its_synopsis_and_the_page_by_its_meta(self):
         for b in self.books[:40]:

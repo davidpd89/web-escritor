@@ -209,7 +209,7 @@ def _problema_bloque(url, number, block):
     if not any(isinstance(c, str) and c.rstrip('/') in ('https://schema.org', 'http://schema.org') for c in contexts):
         return f'{url}: bloque {number} sin contexto Schema.org', []
     return None, [node for node in objects
-                  if node.get('@type') == 'Book' and any(p in node for p in PERSONAS_CON_FUENTE.values())]
+                  if node.get('@type') in ('Book', ['Book', 'Product']) and any(p in node for p in PERSONAS_CON_FUENTE.values())]
 
 
 def analizar_pagina(url):

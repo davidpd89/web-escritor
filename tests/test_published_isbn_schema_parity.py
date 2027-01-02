@@ -37,7 +37,7 @@ def books_in_schema(page):
     parser.feed(page.read_text(encoding='utf-8'))
     for document in parser.documents:
         for entity in document.get('@graph', [document]):
-            if entity.get('@type') == 'Book':
+            if entity.get('@type') in ('Book', ['Book', 'Product']):
                 yield entity
 
 class PublishedISBNParity(unittest.TestCase):

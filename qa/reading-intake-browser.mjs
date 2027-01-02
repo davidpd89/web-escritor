@@ -57,7 +57,7 @@ try {
     assert.equal(authors, b.autores.filter(name => authorPages.has(name)).length);
     for (const name of b.autores) assert((await page.locator('.catalogue-author').first().innerText()).includes(name));
     const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
-    assert.equal(ld['@graph'].find(x => x['@type'] === 'Book').isbn, b.isbn13);
+    assert.equal(ld['@graph'].find(x => [].concat(x['@type']).includes('Book')).isbn, b.isbn13);
     assert(!JSON.stringify(ld).includes('aggregateRating'));
     if (!b.autopublicado && (b.editorial_slug || b.editorial_catalogo_slug)) {  // los autopublicados no tienen sello
     // #2042: todo sello tiene ficha de catálogo; mismo orden que book_publisher_slug (catálogo primero).

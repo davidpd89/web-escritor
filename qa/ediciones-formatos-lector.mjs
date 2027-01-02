@@ -55,7 +55,7 @@ try {
       text: document.body.innerText,
       others: [...document.querySelectorAll('main a[href*="/recomendaciones/libros/"]')].filter(a => /Otras ediciones|también se publica/.test(a.closest('p')?.textContent || '')).map(a => a.getAttribute('href')),
     }));
-    const book = (info.ld.flatMap(x => x?.['@graph'] || [x]).find(n => n?.['@type'] === 'Book'));
+    const book = (info.ld.flatMap(x => x?.['@graph'] || [x]).find(n => [].concat(n?.['@type']).includes('Book')));
     if (!book) { bad(b, 'sin Book en JSON-LD'); continue; }
     if (b.isbn13 && book.isbn !== b.isbn13) bad(b, `isbn ${book.isbn} ≠ ${b.isbn13}`);
     if (b.numero_paginas && Number(book.numberOfPages) !== Number(b.numero_paginas)) bad(b, `páginas ${book.numberOfPages} ≠ ${b.numero_paginas}`);

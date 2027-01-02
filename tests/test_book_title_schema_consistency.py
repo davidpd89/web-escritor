@@ -46,7 +46,7 @@ class BookTitleConsistency(unittest.TestCase):
                 self.assertTrue(page.is_file(), f'{page}: ficha inexistente')
                 parser = JSONLD()
                 parser.feed(page.read_text(encoding='utf-8'))
-                entities = [item for item in parser.items if item.get('@type') == 'Book']
+                entities = [item for item in parser.items if item.get('@type') in ('Book', ['Book', 'Product'])]
                 self.assertEqual(len(entities), 1, f'{page}: entidad Book ausente o duplicada')
                 # 08/12: name es el título limpio y el original queda en alternateName cuando difiere.
                 shown = display_title(book['titulo'])

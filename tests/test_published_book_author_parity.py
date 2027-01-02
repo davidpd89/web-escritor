@@ -31,7 +31,7 @@ class BookEntities(HTMLParser):
     def handle_endtag(self, tag):
         if tag == 'script' and self.active:
             document = json.loads(''.join(self.buffer))
-            self.books.extend(e for e in document.get('@graph', [document]) if e.get('@type') == 'Book')
+            self.books.extend(e for e in document.get('@graph', [document]) if e.get('@type') in ('Book', ['Book', 'Product']))
             self.active = False
 
 class PublishedAuthorParity(unittest.TestCase):

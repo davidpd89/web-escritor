@@ -50,7 +50,7 @@ for entry in entries:
     assert parsed.path.startswith('/recomendaciones/libros/') and parsed.path.endswith('/'), f'{hub}: ruta bibliográfica inesperada {url!r}'
     path = ROOT / parsed.path.lstrip('/') / 'index.html'
     assert path.is_file(), f'{hub}: libro {item.get("name")!r} enlaza a ficha inexistente {path}'
-    books = [node for node in read_nodes(path) if node.get('@type') == 'Book' and node.get('url') == url]
+    books = [node for node in read_nodes(path) if node.get('@type') in ('Book', ['Book', 'Product']) and node.get('url') == url]
     assert len(books) == 1, f'{path}: Book canónico ausente o duplicado para {url}'
     assert books[0].get('name') == item.get('name'), f'{path}: título {books[0].get("name")!r} distinto del ItemList {item.get("name")!r}'
     checked += 1
