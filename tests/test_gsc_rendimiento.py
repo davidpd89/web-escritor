@@ -111,6 +111,22 @@ class GscRendimientoTest(unittest.TestCase):
             self.assertEqual(gsc.llamar('GET', gsc.API, 't', dormir=esperas.append), {'ok': 1})
         self.assertEqual(esperas, [1.0, 2.0])
 
+    def test_resultados_enriquecidos_por_tipo_de_pagina(self):
+        falta = {'issues': [{'issueMessage': 'Falta «image»', 'severity': 'ERROR'}]}
+        respuesta = {'inspectionResult': {'indexStatusResult': {'verdict': 'PASS', 'coverageState': 'Indexed'},
+                                          'richResultsResult': {'verdict': 'FAIL', 'detectedItems': [
+                                              {'richResultType': 'Breadcrumbs', 'items': [{'name': 'a'}]},
+                                              {'richResultType': 'Merchant listings', 'items': [falta, falta]}]}}}
+        with mock.patch.object(gsc, 'llamar', lambda *a, **k: respuesta):
+            i = gsc.inspeccionar('t', 'https://davidportodiaz.com/recomendaciones/libro-a/')
+        self.assertEqual(i['enriquecidos'], {
+            'Breadcrumbs': {'elementos': 1, 'problemas': []},
+            'Merchant listings': {'elementos': 2, 'problemas': ['ERROR: Falta «image»']}})
+        texto = gsc.informe([], [], [], [], [i])
+        self.assertIn('| Breadcrumbs | 1 | ninguno |', texto)
+        self.assertIn('| Merchant listings | 1 | ERROR: Falta «image» (1) |', texto)
+        self.assertNotIn('Resultados enriquecidos', gsc.informe([], [], [], [], [dict(i, enriquecidos={})]))
+
     def test_inspecciona_varias_a_la_vez_y_conserva_el_orden(self):
         juntas = threading.Barrier(4, timeout=10)  # si fueran de una en una, la barrera vencería
 

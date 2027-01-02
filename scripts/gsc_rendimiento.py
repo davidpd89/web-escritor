@@ -211,15 +211,31 @@ def muestra(urls, n, semilla):
     return fijas + elegidas
 
 
+def enriquecidos(resultado):
+    """Lo que Google reconoce para resultados enriquecidos: {tipo: {'elementos': n, 'problemas': ['ERROR: …']}}.
+    Sin `richResultsResult` (la página no tiene ninguno, o no está indexada) queda vacío."""
+    out = {}
+    for d in (resultado.get('richResultsResult') or {}).get('detectedItems') or []:
+        fila = out.setdefault(d.get('richResultType') or '?', {'elementos': 0, 'problemas': []})
+        for e in d.get('items') or []:
+            fila['elementos'] += 1
+            for p in e.get('issues') or []:
+                texto = f"{p.get('severity', '?')}: {p.get('issueMessage', '?')}"
+                if texto not in fila['problemas']:
+                    fila['problemas'].append(texto)
+    return out
+
+
 def inspeccionar(token, url):
     r = llamar('POST', INSPECCION, token, {'inspectionUrl': url, 'siteUrl': SITE, 'languageCode': 'es'})
-    idx = (r.get('inspectionResult') or {}).get('indexStatusResult') or {}
+    resultado = r.get('inspectionResult') or {}
+    idx = resultado.get('indexStatusResult') or {}
     return {'url': url, 'tipo': tipo_de_pagina(url), 'veredicto': idx.get('verdict', '?'),
             'cobertura': idx.get('coverageState', '?'), 'rastreo': (idx.get('lastCrawlTime') or '')[:10],
             'canonical_google': idx.get('googleCanonical', ''), 'canonical_propia': idx.get('userCanonical', ''),
             'indexacion': idx.get('indexingState', ''), 'robots': idx.get('robotsTxtState', ''),
             'descarga': idx.get('pageFetchState', ''), 'enlazada_desde': len(idx.get('referringUrls') or []),
-            'en_sitemap': len(idx.get('sitemap') or [])}
+            'en_sitemap': len(idx.get('sitemap') or []), 'enriquecidos': enriquecidos(resultado)}
 
 
 def inspeccionar_todas(token, urls, a_la_vez=8):
@@ -278,6 +294,24 @@ def por_tipo(inspecciones):
         if i.get('canonical_google') and i.get('canonical_propia') and i['canonical_google'] != i['canonical_propia']:
             fila['canónica distinta'] += 1
     return tabla
+
+
+def tabla_enriquecidos(inspecciones):
+    """Por tipo de página y de resultado enriquecido: en cuántas URL lo ve Google y qué problemas les pone."""
+    urls, problemas = Counter(), {}
+    for i in inspecciones:
+        for tipo, d in (i.get('enriquecidos') or {}).items():
+            clave = (i.get('tipo') or tipo_de_pagina(i['url']), tipo)
+            urls[clave] += 1
+            problemas.setdefault(clave, Counter()).update(d['problemas'])
+    if not urls:
+        return []
+    lineas = ['', '### Resultados enriquecidos que reconoce Google', '', '| Página | Resultado | URL | Problemas |',
+              '|---|---|---|---|']
+    for clave, n in sorted(urls.items()):
+        detalle = '; '.join(f'{p} ({k})' for p, k in problemas[clave].most_common(5)) or 'ninguno'
+        lineas.append(f"| {clave[0]} | {clave[1]} | {n} | {detalle.replace('|', '/')} |")
+    return lineas
 
 
 def oportunidades(filas, tope=25):
@@ -393,6 +427,7 @@ def informe(totales, consultas, paginas, opps, inspecciones, ia=None, superficie
         for tipo, fila in sorted(por_tipo(inspecciones).items()):
             estados = ', '.join(f'{k} {v}' for k, v in fila.most_common() if k != 'total')
             lineas.append(f"| {tipo} | {fila['total']} | {estados} |")
+        lineas += tabla_enriquecidos(inspecciones)
         no = [i for i in inspecciones if i['veredicto'] != 'PASS']
         if no:
             lineas += ['', '<details><summary>Sin indexar o con problemas</summary>', '']
