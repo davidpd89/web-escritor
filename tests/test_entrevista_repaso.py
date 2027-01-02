@@ -16,6 +16,21 @@ class Repaso(unittest.TestCase):
         self.assertEqual(entrevista_libro.centimos('29\n,\n95€'), 2995)
         self.assertEqual(entrevista_libro.centimos('Versión Kindle 5,99\xa0€ con un ahorro'), 599)
         self.assertIsNone(entrevista_libro.centimos(''))
+        self.assertEqual(entrevista_libro.centimos('Versión Kindle 0,00€ 0,00€ o 0,89 € para comprar'), 89)
+
+    def test_titulo_sin_coletillas_de_amazon(self):
+        largo = 'EL ORÁCULO DE YUGGOTH: Una novela corta (Colección Stellarum) (Spanish edition)'
+        self.assertEqual(entrevista_libro.titulo_limpio(largo), 'El oráculo de Yuggoth: Una novela corta')
+
+    def test_avatar_redondo_se_recorta_por_dentro(self):
+        import entrevista_alta
+        from PIL import ImageDraw
+        avatar = Image.new('RGB', (400, 400), 'white')
+        ImageDraw.Draw(avatar).ellipse((0, 0, 399, 399), fill=(40, 40, 40))
+        recorte = entrevista_alta.sin_circulo(avatar)
+        self.assertEqual(recorte.getpixel((0, 0)), (40, 40, 40))
+        liso = Image.new('RGB', (400, 400), 'white')
+        self.assertEqual(entrevista_alta.sin_circulo(liso).size, (400, 400))
 
     def test_fondo_transparente_va_en_azul(self):
         with tempfile.TemporaryDirectory() as carpeta:
@@ -37,6 +52,25 @@ class Repaso(unittest.TestCase):
         html = entrevistas.en_la_ficha_del_libro(item)
         self.assertIn('open.spotify.com', html)
         self.assertNotIn('x.es', html)
+
+
+class RespuestaConNumerosYSinEllos(unittest.TestCase):
+    def test_deja_de_numerar_en_los_datos(self):
+        import entrevista_cuestionario as c
+        dato = {'oficio': 'Escritura'}
+        numeros = {clave: n for _, grupo in c.correo(dato) for n, clave, _, _ in grupo}
+        texto = (f"{numeros['presentacion']}, Bien.\n\n{numeros['pregunta']}. De la mesa.\n\n{numeros['heredada']}. Una pregunta.\n\n"
+                 "Firmo como Ana.\n\nTe adjunto la portada.\n\nSe podría añadir este: https://www.threads.com/@ana\n\nSí puedes publicarlo.\n")
+        dichas, _, _ = c.leer(texto, dato)
+        self.assertEqual(dichas['presentacion'], 'Bien.')
+        self.assertEqual(dichas['heredada'], 'Una pregunta.')
+        self.assertEqual(dichas['firma'], 'Firmo como Ana.')
+        self.assertIn('threads.com/@ana', dichas['redes'])
+        self.assertTrue(dichas['permiso'].startswith('Sí puedes'))
+
+    def test_recomendaria_no_es_titulo(self):
+        import entrevista_cuestionario as c
+        self.assertEqual(c._recomendado('Recomendaría Lancolía, de Santiago Eximeno.')['titulo'], 'Lancolía')
 
 
 if __name__ == '__main__':
