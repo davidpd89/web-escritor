@@ -50,6 +50,15 @@ class GrupoDelTexto(unittest.TestCase):
             with self.subTest(nombre):
                 self.assertEqual(self.grupo(nombre, intro), grupo)
 
+    def test_un_sello_que_se_llama_como_su_grupo(self):
+        """02/01: Edebé y Urano salían como «Sello independiente» sobre un texto que nombraba su grupo."""
+        for nombre, intro, grupo in (
+                ('Edebé', 'Edebé es un sello infantil que forma parte del Grupo Edebé.', 'Grupo Edebé'),
+                ('Urano', 'Urano es un sello que forma parte de Urano World.', 'Urano World'),
+                ('Urano', 'Urano es un sello.', 'Urano')):
+            with self.subTest(intro):
+                self.assertEqual(self.grupo(nombre, intro), grupo)
+
     def test_no_lo_inventa(self):
         for nombre, intro in (
                 ('Acantilado', 'Acantilado es una editorial independiente que no pertenece a Grupo Planeta.'),
