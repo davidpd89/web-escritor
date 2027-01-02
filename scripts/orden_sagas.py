@@ -170,14 +170,27 @@ def del_titulo(titulo):
 # Un número tras «Nivel», «Parte» o «hasta que cumplas» no es el del tomo.
 OTRA_CUENTA = re.compile(r'\b(?:parte|nivel|cumplas)\W*$')
 
+# «My Hero Academia nº 01 (novela)» no es el tomo 1 del manga, ni «One Piece nº 02 (3 en 1)» el 2.
+OTRO_FORMATO = re.compile(r'\d\s*\((?:novela|\d+ en \d+)\)', re.I)
+
 
 def saga_corregida(titulo, saga):
     """`saga_amazon` con el número que lleva impreso el libro cuando su título nombra la misma serie y dice otro.
 
     Amazon numera por el orden en que tiene los tomos: «Vinland Saga nº 29» era el 28 y «Tomie» 1 y 2 iban cruzados (47
-    de 1.405 el 26/12/2026). «La era de Drácula: 127» es el número de la colección: tras dos puntos no cuenta."""
-    if not isinstance(saga, dict) or type(saga.get('numero')) is not int or es_pack(titulo):
+    de 1.405 el 26/12/2026). «La era de Drácula: 127» es el número de la colección: tras dos puntos no cuenta.
+
+    Si Amazon da la serie sin número («Los problemas de Emma (Emma 2)»), vale el del título: sin él, «Naruto», «Mafalda»
+    o «Diario de Nikki» no tenían página de saga (02/01/2027)."""
+    if not isinstance(saga, dict) or es_pack(titulo):
         return saga
+    if type(saga.get('numero')) is not int:
+        dicho = _dice(titulo)
+        if (not dicho or dicho[0] != nombre_serie(saga.get('nombre') or '') or dicho[1] < 1
+                or OTRA_CUENTA.search(_plain(dicho[2])) or OTRO_FORMATO.search(titulo)
+                or titulo.split(dicho[2], 1)[1].lstrip().startswith(':')):
+            return saga
+        return {**saga, 'numero': dicho[1]}
     for patron in (PARENTESIS, TOMO):
         for m in patron.finditer(titulo):
             if nombre_serie(m.group(1)) != nombre_serie(saga.get('nombre') or ''):

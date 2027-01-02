@@ -149,6 +149,16 @@ class EntregaDelTitulo(unittest.TestCase):
 
 
 class NumeroImpreso(unittest.TestCase):
+    def test_el_titulo_da_el_numero_que_amazon_no_da(self):
+        """«Naruto» y «Diario de Nikki» no tenían página de saga: Amazon las nombra sin número (02/01/2027)."""
+        for titulo, nombre, numero in (('Los problemas de Emma (Emma 2)', 'Emma', 2), ('Naruto nº 03/72', 'Naruto', 3),
+                                       ('The Defender (Dioses del juego, 2) (Novela)', 'Dioses del juego', 2)):
+            self.assertEqual(orden_sagas.saga_corregida(titulo, {'nombre': nombre}), {'nombre': nombre, 'numero': numero})
+        for titulo, nombre in (('My Hero Academia nº 01 (novela): 1 (Manga Shonen)', 'My Hero Academia'),
+                               ('One Piece nº 02 (3 en 1)', 'One Piece'), ('La era de Drácula: 127', 'La era de Drácula'),
+                               ('Casa de cielo (Ciudad Medialuna 2)', 'Otra serie'), ('Sin número', 'Sin número')):
+            self.assertEqual(orden_sagas.saga_corregida(titulo, {'nombre': nombre}), {'nombre': nombre}, titulo)
+
     def test_el_numero_del_titulo_corrige_el_de_amazon_en_la_misma_serie(self):
         corrige = orden_sagas.saga_corregida
         self.assertEqual(corrige('Vinland Saga nº 29 (Manga Seinen)', {'nombre': 'Vinland Saga', 'numero': 28, 'total': 28}),
