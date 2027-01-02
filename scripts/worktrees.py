@@ -223,6 +223,12 @@ def worktrees(repo: Path = REPO) -> list[dict]:
     return res
 
 
+def sigue_igual(wt: dict, repo: Path) -> bool:
+    """El worktree sigue como se listó (rama, punta y candado). La pasada dura decenas de minutos: el 02/01 quitó uno
+    que entre tanto había cambiado de rama, mirando la PR ya fusionada de la anterior."""
+    return wt in worktrees(repo)
+
+
 def slug(repo: Path) -> str:
     """owner/nombre del remoto origin ('' si no es GitHub): `gh -R` explícito, el cwd no basta fuera del repo."""
     url = git('remote', 'get-url', 'origin', cwd=repo, check=False).stdout.strip()
@@ -383,7 +389,9 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                                           cwd=path, check=False).stdout.split('\0') if c]
                 print(f"{'fuera ' if borrar else 'fuera?'} {path.name:24} {rama:42} {estado} (abandonado"
                       f"{', a medias' if a_medias else ''}, {len(cambios)} cambio(s); respaldo en refs/respaldo/wt/)")
-                if borrar and respaldar(path, repo, cambios):
+                if borrar and not sigue_igual(wt, repo):
+                    print('   ha cambiado durante la pasada: se queda')
+                elif borrar and respaldar(path, repo, cambios):
                     if a_medias:
                         git('worktree', 'unlock', str(path), cwd=repo, check=False)
                     anotar_resto(path)
@@ -413,7 +421,9 @@ def limpiar(borrar: bool, repos: list[Path] | None = None, presion: bool = False
                     else ' (commits tras la PR)' if nuevo_commit else ' (abierta, ya en origin)' if apto and en_origin
                     else ' (sin PR, ya en main)' if apto and huerfana else '')
             print(f"{'fuera ' if apto else 'queda '} {path.name:24} {rama:42} {estado}{nota}")
-            if apto and borrar:
+            if apto and borrar and not sigue_igual(wt, repo):
+                print('   ha cambiado durante la pasada: se queda')
+            elif apto and borrar:
                 anotar_resto(path)
                 r = git('worktree', 'remove', '--force', str(path), cwd=repo, check=False)
                 if r.returncode and (path / '.git').exists():
