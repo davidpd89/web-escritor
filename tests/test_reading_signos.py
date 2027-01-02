@@ -31,13 +31,30 @@ ROTOS = {
     'una campa a contra el estr s y la depresi n': 'una campaña contra el estrés y la depresión',
     'El cat  logo ilustrado': 'El catálogo ilustrado',
     'CAT LOGO DEL C LEBRE': 'CATÁLOGO DEL CÉLEBRE',
+    # La letra con tilde convertida en otro signo (02/01/2027), con textos reales del catálogo.
+    'las monarqu¡as de los pa¡ses, la Misi¢n': 'las monarquías de los países, la Misión',
+    'su hechicer¡a y el cap¡tulo': 'su hechicería y el capítulo',  # la segunda, demostrada, asegura la primera
+    'la cafeter¡a': 'la cafetería',
+    'Muñecos animatr¾nicos': 'Muñecos animatrónicos',
+    'peque?os espa?oles, a?o a a?o': 'pequeños españoles, año a año',
+    'el me?dico ra?pido y la cro?nica': 'el médico rápido y la crónica',
+    'sin vergu?enza': 'sin vergüenza',
+    'V?ctor Garc?a': 'Víctor García',
+    'MONTA?A DEL DISE?O': 'MONTAÑA DEL DISEÑO',
+    'una re?exión de las super?cies': 'una reflexión de las superficies',
+    'des\xacgranan identi\xacficar': 'desgranan identificar',
+    'los cientí\xaccos': 'los científicos',
+    'Spiderman n? 06': 'Spiderman nº 06',
 }
 SANOS = ('¡Mamááá! ¿Dónde está?', '¡TA-RÁÁÁ! La niña', '¡Oééé, oé!', 'J.R.R. Tolkien y S.A.', 'reserva en Booking.Com o www.Planeta.es',
          'la Entidad.Exe', 'Wolf.E (Los Soldados)', 'D.Juan/El Rey', 'Dirá Él que sí', 'está Ana',
          'Ihya `ulum ad-din', '`El discurso´ de', 'al-Ghabra`a', 'Kobayashi´s', 'Expo´29',
          'EVOLUCIO´N', 'UN DI´A',
          'volver a casa, dar a luz y tiran a matar', 'L O A O', 'Pe a pa', 'Marca m s en la talla', 'Plan a o plan b',
-         'el miedo campa a sus anchas', 'animar a tu peque a comer de todo')
+         'el miedo campa a sus anchas', 'animar a tu peque a comer de todo',
+         # Aquí el «?» es un guion, una raya, un apóstrofo o el final de una frase: no se adivina.
+         'la obra?siendo la primera', 'D?Artagnan', 'Nobody?s', 'AMERICANO¡Un libro', 'del atlante¿y tú', 'Tic?s', 'Konichi¡guau',
+         'O¿neil', 'Autíc?ko', '¿Qué? ¡Nada!', 'D. Miguel (¿1547?)', '10 £ y 5 ¢')
 
 
 class SignosDeFuenteTest(unittest.TestCase):

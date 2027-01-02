@@ -6,6 +6,8 @@ clases (y la tilde suelta, medida aparte) se deshacen sin adivinar nada; un text
 
 La cuarta, vista recorriendo la web ese mismo día: la letra con tilde se perdió y dejó un hueco («cat logo», «Colecci N»).
 Solo se une cuando las dos mitades no son palabras y con una única letra dan una del vocabulario de las sinopsis.
+
+La quinta, del 02/01/2027: la letra llegó convertida en otro signo («pa¡ses», «espa?ol»). Medido: 165 fichas, 34 en el título.
 """
 import functools
 import re
@@ -144,10 +146,64 @@ def letras_perdidas(texto):
     return ''.join(salida) + texto[desde:]
 
 
+# La quinta (02/01/2027): la letra con tilde llega convertida en otro signo. CP850 leído como Latin-1 («pa¡ses», «Misi¢n»),
+# Mac («Nikol‡i») o, si la fuente no supo escribirla, un «?» («espa?ol», «ra?pido»). Cada signo tiene sus letras posibles y
+# solo se cambia cuando una única de ellas da una palabra del vocabulario: «obra?siendo» o «D?Artagnan» se quedan.
+LETRAS_DE_SIGNO = {'¡': 'í', '¢': 'ó', '£': 'ú', '¤': 'ñ', '¥': 'ñ', '¾': 'ó', '¸': 'í', '±': 'ñ', '¿': 'ñ', '‡': 'á',
+                   '?': (*'áéíóúüñ', 'fi', 'fl'),  # también la ligadura: «cali?cativo», «re?exión»
+                   '\xac': ('', 'fi', 'fl')}  # guion de final de renglón («des¬granan») o ligadura («cientí¬cos»)
+CON_SIGNO = re.compile(r'[^\W\d_]+(?:[¡¢£¤¥¾¸±¿‡?\xac][^\W\d_]+)+')
+SIGNO = re.compile('[¡¢£¤¥¾¸±¿‡?\xac]')
+FINAL_EN_IA = re.compile(f'(?<=[{_MINUSCULA}]{{2}}[b-df-hj-np-tv-zñ])¡(?=(?:as?|an|amos|os?)\\b)')  # «cafeter¡a», «supon¡an»
+GUION_BLANDO = re.compile(r'(?<=[^\W\d_])\xac(?=[^\W\d_])')
+NUMERO = re.compile(r'\b([nN])\? ?(?=\d)')                     # «Spiderman n? 06»
+# La tilde, la diéresis o la virgulilla que quedó detrás de su letra.
+SUELTAS = {'a': 'á', 'e': 'é', 'i': 'í', 'o': 'ó', 'u': 'úü', 'n': 'ñ'}
+ENTRE_MINUSCULAS = re.compile(f'(?<=[{_MINUSCULA}])[¡¢£¤¥¾¸±‡](?=[{_MINUSCULA}])')
+# Lo que se ha visto roto y el vocabulario, hecho con sinopsis, no trae: nombres de las firmas y palabras poco frecuentes.
+RARAS = frozenset('argüelles barragán garcía ibáñez maría nikolái olañeta ramírez rodríguez salmerón víctor afinidades anales animatrónicos '
+                  'autoafirmación calificativo clasificarlas coscorrón definiciones desengaño emprenderán eólica epiléptica '
+                  'escaparán especificidad férrea fósil huérfanos puertorriqueña sinvergüenza vergüenzas'.split())
+
+
+def _palabra_con_signo(m, seguro=False):
+    """La palabra con su letra, o la misma si no es seguro cuál es. `seguro`: el texto ya tiene otra rota y demostrada;
+    entonces basta con que el signo esté entre minúsculas («hechicer¡a»), salvo «?» y «¿», que también separan frases."""
+    rota = m.group()
+    formas = {''}
+    i = 0
+    while i < len(rota):
+        c = rota[i]
+        if c in LETRAS_DE_SIGNO:
+            formas = {f + letra for f in formas for letra in LETRAS_DE_SIGNO[c]}
+        elif c.lower() in SUELTAS and rota[i + 1:i + 2] == '?':
+            # «ra?pido»: la tilde quedó detrás de su vocal; «Mu?oz»: la letra perdida es la siguiente.
+            formas = {f + x for f in formas for x in (*SUELTAS[c.lower()], *(c.lower() + n for n in LETRAS_DE_SIGNO['?']))}
+            i += 1
+        else:
+            formas = {f + c.lower() for f in formas}
+        i += 1
+    buenas = formas & (_mitades()[0] | RARAS)
+    if len(buenas) != 1:
+        return ENTRE_MINUSCULAS.sub(lambda s: LETRAS_DE_SIGNO[s[0]], rota) if seguro else rota
+    buena = buenas.pop()
+    if SIGNO.sub('', rota).isupper():
+        return buena.upper()
+    return buena.capitalize() if rota[0].isupper() else buena
+
+
+def signos_por_letra(texto):
+    if not SIGNO.search(texto):
+        return texto
+    seguro = bool(ENTRE_MINUSCULAS.search(texto)) and any(_palabra_con_signo(m) != m[0] for m in CON_SIGNO.finditer(texto))
+    texto = CON_SIGNO.sub(lambda m: _palabra_con_signo(m, seguro), texto)
+    return NUMERO.sub(r'\1º ', GUION_BLANDO.sub('', FINAL_EN_IA.sub('í', texto)))
+
+
 def reparar_signos(texto):
-    """El texto con las cuatro clases deshechas."""
+    """El texto con las cinco clases deshechas."""
     texto = tildes_sueltas(controles_de_windows(texto))  # antes que la «á» de relleno: «pasara´ádesatará»
     if 'á' in texto:
         for patron, bien in ESPACIO_COMO_A:
             texto = patron.sub(bien, texto)
-    return letras_perdidas(frases_pegadas(texto))
+    return letras_perdidas(frases_pegadas(signos_por_letra(texto)))
