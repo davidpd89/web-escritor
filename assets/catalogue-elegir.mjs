@@ -68,7 +68,7 @@ const uniq = list => [...new Set(list)];
 
 // Respuestas -> filtros del catálogo.
 export function criterios(r) {
-  const c = {grupo: uniq(r.grupos || []), formato: [], pantalla: r.pantalla || [], saga: [], edicion: r.edicion || [],
+  const c = {grupo: uniq(r.grupos || []), formato: [], pantalla: r.pantalla || [], saga: [], edicion: (r.subedicion?.length ? r.subedicion : r.edicion) || [],
     suscripcion: r.ku ? ['kindle-unlimited'] : [], paginas: r.paginas || '', precio_max: r.precio || '', desde: r.desde || '',
     sin: '', solo: ''};
   const medios = r.medios || [];
@@ -101,8 +101,8 @@ function preguntas(r) {
   ]});
   if ((r.medios || []).includes('papel')) list.push({id: 'tapa', titulo: '¿Qué tipo de tapa?', clave: ['tapas'], opciones: () =>
     [['Tapa blanda', 'tapa-blanda'], ['Tapa dura', 'tapa-dura'], ['Bolsillo', 'bolsillo']].map(([label, f]) => ({label, add: x => { x.tapas = [...(x.tapas || []), f]; }}))});
-  if ((r.edicion || []).length) list.push({id: 'edicion', titulo: '¿Qué edición especial?', clave: ['edicion'], unica: true, opciones: () =>
-    [['Limitada', 'edicion-limitada'], ['Ilustrada', 'edicion-ilustrada'], ['Coleccionista', 'edicion-coleccionista']].map(([label, e]) => ({label, add: x => { x.edicion = [e]; }}))});
+  if ((r.edicion || []).length) list.push({id: 'edicion', titulo: '¿Qué edición especial?', clave: ['subedicion'], unica: true, opciones: () =>
+    [['Limitada', 'edicion-limitada'], ['Ilustrada', 'edicion-ilustrada'], ['Coleccionista', 'edicion-coleccionista']].map(([label, e]) => ({label, add: x => { x.subedicion = [e]; }}))});
   for (const g of grupos) {
     const suyo = grupos.length > 1 ? NOMBRE[g] + ': ' : '';
     const dim = (id, titulo, signo, campo) => list.push({id: id + '-' + g, titulo: suyo + titulo, clave: ['solo'], signo: g + signo, dinamica: {g, campo}});
@@ -228,7 +228,7 @@ export function abrirTest(listo) {
     d.close();
     if (history.state?.elegir) history.back(); else aplicar();
   };
-  const volver = () => { const prev = pasos.pop(); if (!prev) return; respuestas = prev.respuestas; indice = prev.indice; pintar(); };
+  const volver = () => { const prev = pasos.pop(); if (!prev) return; respuestas = prev.respuestas; indice = prev.indice; pintar(prev.marcas); };
 
   function siguienteUtil() {
     for (; indice < preguntas(respuestas).length; indice++) {
@@ -293,7 +293,11 @@ export function abrirTest(listo) {
     cuerpo.append(igualFila.row);
     // Lo marcado mientras llegaban los libros sigue marcado.
     if (previas) { opciones.forEach((o, i) => { if (previas.has(o.label)) marcadas.add(i); }); igual = previas.has(igualFila.row.textContent); }
-    const guardar = () => { pasos.push({respuestas: structuredClone(respuestas), indice}); respuestas = conMarcadas(); };
+    const guardar = () => {
+      const marcas = new Set([...marcadas].map(i => opciones[i].label));
+      if (igual) marcas.add(igualFila.row.textContent);
+      pasos.push({respuestas: structuredClone(respuestas), indice, marcas}); respuestas = conMarcadas();
+    };
     siguiente.addEventListener('click', () => { guardar(); indice++; pintar(); });
     ver.onclick = null;
     ver.addEventListener('click', () => { respuestas = conMarcadas(); }, {capture: true});

@@ -4377,7 +4377,7 @@ def route_chips(counts, categories=()):
     return f'<div class="quick-genres quick-genres--rutas">{row}{sheet}</div>' if sheet else row
 
 
-ELEGIR_JS = '/assets/catalogue-elegir.js?v=1'
+ELEGIR_JS = '/assets/catalogue-elegir.mjs?v=1'
 # Los grupos que se pueden quitar a la vista (David, 02/01); el resto, en «Ver más».
 HIDE_ROW = (('Novela', 'novela'), ('Cómic y manga', 'comic'), ('Infantil y juvenil', 'infantil juvenil'), ('Manuales', 'manuales'))
 

@@ -70,6 +70,18 @@ assert.equal(await numero(), prometido, '«Aplicar» enseña los libros que anun
 await foto('5-aplicado');
 await page.evaluate(() => localStorage.removeItem('catalogo-sin'));
 
+// Con la lista ordenada por precio salen menos libros: el botón anuncia esos.
+await abrir('#orden=precio_ebook');
+const conPrecio = await numero();
+await page.locator('.catalogue-hide__more').click();
+await hoja.locator('.elegir-op', {hasText: 'Cocina'}).first().click();
+const anunciados = Number((await hoja.locator('.elegir-boton').textContent()).match(/[\d.]+/)[0].replace(/\./g, ''));
+assert.ok(anunciados <= conPrecio, `con orden por precio anuncia ${anunciados} de ${conPrecio}`);
+await hoja.locator('.elegir-boton').click();
+await page.waitForTimeout(800);
+assert.equal(await numero(), anunciados, '«Aplicar» con orden por precio');
+await page.evaluate(() => localStorage.removeItem('catalogo-sin'));
+
 // 3. El test: recorridos al azar (semilla fija). Nunca cero y siempre el número anunciado.
 let semilla = 7;
 const azar = n => { semilla = (semilla * 48271) % 2147483647; return semilla % n; };
@@ -120,6 +132,7 @@ await hoja.locator('.elegir-op').first().click();
 await hoja.getByRole('button', {name: 'Siguiente', exact: true}).click();
 await page.goBack();
 assert.equal(await hoja.locator('h2').textContent(), '¿Qué te traes entre manos?');
+assert.equal(await hoja.locator('.elegir-op input').first().isChecked(), true, '«atrás» conserva lo marcado');
 await page.goBack();
 await hoja.waitFor({state: 'detached'});
 assert.ok(page.url().startsWith(BASE));

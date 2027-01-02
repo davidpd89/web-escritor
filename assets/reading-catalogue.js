@@ -2846,7 +2846,8 @@ const readingOffers = (() => {
   if (hiddenField) {
     const blank = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, ''])), orden: 'editorial', ...Object.fromEntries(FACETS.map(k => [k, []]))});
     const full = c => ({...blank(), ...c});
-    const matching = c => cards.filter(matcher(full(c)));
+    // Con orden por precio la lista solo enseña lo que tiene ese precio: se cuenta igual.
+    const matching = c => { const q = full(c), list = cards.filter(matcher(q)); return catalogueRules.priceSortFormat(q) ? list.filter(card => catalogueRules.pricedForSort(card.dataset, q)) : list; };
     window.catalogueElegir = {
       preparar: () => addRest(),
       libros: matching,
@@ -2861,6 +2862,7 @@ const readingOffers = (() => {
       generos: g => { const list = matching({grupo: [g]}); return [...count(list.flatMap(card => facetRoute(card, 'tipo')))].filter(([id, n]) => id !== 'universitarios' && n >= list.length * .01).map(([id, n]) => ({id, n, nombre: ROUTE_NAMES.tipo.get(id) || id})).sort((a, b) => b.n - a.n); },
       aplicar: c => {
         for (const f of fields) if (f.dataset.filter !== 'orden') setField(f, c[f.dataset.filter] || '');
+        else if (!c.orden && catalogueRules.priceSortFormat(values())) setField(f, 'editorial');
         for (const box of boxes) box.checked = catalogueRules.pick(c[box.dataset.facet]).includes(box.value);
         touched = true; fitMode(); applyStep();
         const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
@@ -2904,7 +2906,7 @@ const readingOffers = (() => {
   let busy = false, modulo = null;
   const traer = button => {
     const src = button.dataset.src || '';
-    if (!/^\/assets\/catalogue-elegir\.js\?v=[A-Za-z0-9_.-]+$/.test(src)) return Promise.reject(new Error('Ruta no válida'));
+    if (!/^\/assets\/catalogue-elegir\.mjs\?v=[A-Za-z0-9_.-]+$/.test(src)) return Promise.reject(new Error('Ruta no válida'));
     return modulo || (modulo = import(src).catch(error => { modulo = null; throw error; }));
   };
   // Su código (8 KB) se trae en reposo: pedido al pulsar, quedaba detrás de la carga del índice y la ventana

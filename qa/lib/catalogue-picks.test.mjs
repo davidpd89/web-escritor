@@ -44,3 +44,9 @@ test('«sin sagas» quita los libros de saga', () => {
 test('una ficha mal escrita en la dirección no rompe ni filtra', () => {
   assert.equal(reglas.picksOk(libro('novela'), {solo: '<script>|novela:'}, terror), true);
 });
+
+test('sin concretar la edición especial, sigue pidiendo edición especial', async () => {
+  const {criterios} = await import('../../assets/catalogue-elegir.mjs');
+  assert.deepEqual(criterios({edicion: ['edicion-especial']}).edicion, ['edicion-especial']);
+  assert.deepEqual(criterios({edicion: ['edicion-especial'], subedicion: ['edicion-limitada']}).edicion, ['edicion-limitada']);
+});
