@@ -72,7 +72,7 @@ RUIDO_EXTRACTOS = ("a.skip-link", "[data-release-label]", "a.catalogue-calendar"
 AJENO_A_LA_PAGINA = (".catalogue-related", ".catalogue-community__panel", ".catalogue-formats",
                      # Listados: repiten en autor, editorial, categoría y paginación los libros que ya tienen su ficha
                      # (926 páginas de paginación con 6.600 palabras cada una), y bloques de plantilla.
-                     "ul.catalogue-grid", "ul.bk-ranking", "ol.catalogue-author-works", ".catalogue-author-start",
+                     "ul.catalogue-grid", "ul.bk-ranking", "table.catalogue-author-works", ".catalogue-author-start",
                      "div.bk-preguntas")
 EXCLUDE_SELECTORS = ", ".join(
     ("header.site-header", "dialog.explore-dialog", "footer.site-footer", "ul.catalogue-author-books", *AJENO_A_LA_PAGINA,

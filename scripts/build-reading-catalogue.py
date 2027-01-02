@@ -6714,7 +6714,7 @@ def group_editions(selected):
 
 
 NUMERO_COLECCION = re.compile(r':\s*(\d{1,4})\s*(?=\(|$)')  # «Al este del Edén: 496 (Andanzas)»
-CORTE_TITULO = re.compile(r'\s*(?:[:(\[]|\.\s+(?=(?:nueva |primera |esta )?edicion\b))')
+CORTE_TITULO = re.compile(r'(?:[:(\[]|\.\s+(?=(?:nueva |primera |esta )?edicion\b))')
 
 
 def partes_titulo(titulo):
@@ -6723,7 +6723,7 @@ def partes_titulo(titulo):
     plano = _plain(titulo)
     numero = NUMERO_COLECCION.search(plano)
     plano = NUMERO_COLECCION.sub(' ', plano)
-    base, resto = CORTE_TITULO.split(plano, 1)[0], ''
+    base, resto = CORTE_TITULO.split(plano, 1)[0].rstrip(), ''
     if len(base) < len(plano):
         resto = plano[len(base):]
     parentesis = {k for k in (_bracket_key(a or b) for a, b in BRACKETS.findall(resto) if not EDITION_WORDS.search(a or b)) if k}
@@ -7065,6 +7065,18 @@ def libro_de_autor(nombre, books):
     return una_vez('libro-de-autor:' + nombre, (books,), compute)
 
 
+def tabla_obras(obras, link):
+    """Obras de un autor por año, una por fila: el año, el título y, debajo, su título original y su saga (David, 02/01:
+    en dos columnas con viñetas no se leía)."""
+    def fila(w):
+        detalle = [x for x in (w.get('titulo_original') and '<i>' + esc(w['titulo_original']) + '</i>', w.get('saga') and esc(w['saga'])) if x]
+        return ('<tr><th scope="row">' + work_year_label(w['anio']) + '</th><td>' + link(w['titulo'])
+                + ('<small>' + ' · '.join(detalle) + '</small>' if detalle else '') + '</td></tr>')
+    return ('<table class="catalogue-author-works"><caption id="orden">Año de la primera edición original.</caption>'
+            '<thead><tr><th scope="col">Año</th><th scope="col">Libro</th></tr></thead><tbody>'
+            + ''.join(map(fila, obras)) + '</tbody></table>')
+
+
 def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=False, portadas=None, data=None):
     """Bloques del texto propio de un autor: {clave: (ancla, rótulo ya escapado, cuerpo en HTML)}, solo los que tienen algo.
 
@@ -7083,10 +7095,7 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
         ((by_key.get(edition_key(x['titulo'])) or sin_ficha(x['titulo'], a['nombre']), '<strong>' + link(x['titulo']) + '</strong>',
           (start_reason(x['motivo'], rest=True) or first_work_note(x['titulo'], t)) if start_shown and not i else x['motivo'])
          for i, x in enumerate(t['por_donde_empezar'])), 'ol')),
-             'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', '<p id="orden">Año de la primera edición original.</p><ol class="catalogue-author-works">'
-                       + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
-                                 + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
-                                 + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in obras_en_orden(t)) + '</ol>')}
+             'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', tabla_obras(obras_en_orden(t), link))}
     if sagas := author_saga_rows(a, t, by_key, filas):
         parts['sagas'] = ('sagas', 'Sagas', saga_carousels(sagas, full=True, data=data))
     paragraphs = [p.strip() for p in t['biografia'].split('\n\n') if p.strip()]
