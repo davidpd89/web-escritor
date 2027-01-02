@@ -631,7 +631,11 @@ def sin_traduccion_inglesa(titulo):
 # queda «: Edición limitada», que sigue distinguiendo la ficha de la edición normal de la misma obra. «Contiene:
 # contiene: …» (la fuente repite la etiqueta del pack) queda en un solo «Contiene:». Un detector, dos usos: tidy_title
 # al entrar y el reparador de entrada (reparar_en_origen.campana_en_titulo). La dirección (slug) no cambia.
-CAMPANA_PRECIO = re.compile(r'(?<=edici[oó]n limitada) a precio especial\b', re.I)
+# 02/01/2027: lo mismo con «Black Friday» (21 fichas): «La Ciudad de las Bestias (Black Friday) (Memorias… 1)» pierde el
+# paréntesis y «Gomorra (edición limitada · Black Friday): …» queda en «(edición limitada)». «(Campaña | Black Friday)»
+# al final no se toca: ya no se enseña (display_title) y el dato lo conserva como señal.
+CAMPANA_PRECIO = re.compile(r'(?<=edici[oó]n limitada) a precio especial\b|(?<=limitada)\s*[·|–-]?\s*black\s?friday\b'
+                            r'|\s*\(\s*(?:(?:campaña|edici[oó]n)\s+)?black\s?friday\s*\)', re.I)
 CONTIENE_REPETIDO = re.compile(r'\b(contiene)(\s*:\s*contiene\b)+', re.I)
 
 
