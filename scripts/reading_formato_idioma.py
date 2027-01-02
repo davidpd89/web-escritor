@@ -45,7 +45,7 @@ def idiomas_creibles(book, entradas):
 
 def _formatos_ajenos(book):
     propia = book.get('idioma') or 'es'
-    otros = {x.get('asin') for x in idiomas_creibles(book, _entradas(book)) if x.get('idioma') != propia}
+    otros = {x['asin'] for x in idiomas_creibles(book, _entradas(book)) if x.get('idioma') != propia and isinstance(x.get('asin'), str)}
     return sorted(otros & _asins_de_compra(book))
 
 

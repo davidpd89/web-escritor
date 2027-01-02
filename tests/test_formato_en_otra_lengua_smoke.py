@@ -42,6 +42,13 @@ class FormatoEnOtraLengua(unittest.TestCase):
             reparar_en_origen.reparar([book, libro('9788466355513', [], [('bolsillo', '8466355510')])])
             self.assertEqual(self.asins(book), ['8466355510'])
 
+    def test_un_asin_que_no_es_texto_no_tumba_el_lote(self):
+        for malo in ([], {}, None, 7):
+            with self.subTest(malo=malo):
+                book = libro('9788466355513', [('en', malo), ('en', 'B004GUS9DS')], [('bolsillo', '8466355510'), ('ebook', 'B004GUS9DS')])
+                reparar_en_origen.reparar([book])
+                self.assertEqual(self.asins(book), ['8466355510'])
+
     def test_un_isbn_hispano_en_otra_lengua_solo_es_creible_si_es_peninsular(self):
         # Rebeca 8475309380 («francés») y La Silla del Águila 9681912020 («inglés») son ediciones en castellano;
         # Choque de reyes 8420409812 sí es la edición catalana.
