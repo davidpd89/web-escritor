@@ -547,8 +547,11 @@ if (IS_ANALYTICS_PRODUCTION_HOST) (function () {
 
 // GoatCounter custom event tracking: send immediately when GC is ready so
 // navigation clicks are not lost; fall back to a background retry otherwise.
-function _gcEvent(path, title) {
+// `page`: página del clic, guardada como referente. Sin ella GoatCounter guarda
+// de dónde llegó el lector («Google») y no se sabe qué ficha dio el clic.
+function _gcEvent(path, title, page) {
   const payload = { path, title, event: true };
+  if (page) payload.referrer = page;
   // count() runs GoatCounter's own filter() first, which reads localStorage --
   // so a blocked-storage browser turns any event call into an uncaught
   // SecurityError inside whatever click handler asked for it. The loader above
@@ -709,7 +712,7 @@ document.addEventListener("click", (event) => {
         Boolean(link.closest(".header-buy")),
         _catalogueClickPosition(link) || false
       );
-  if (category) _gcEvent(category, "Clic de lector (no implica compra, alta ni reseña)");
+  if (category) _gcEvent(category, "Clic de lector (no implica compra, alta ni reseña)", window.location.pathname);
   // «Ver ficha» de tarjetas y listas: se compara con los clics a Amazon de esa misma tarjeta.
   if (link.matches("a.catalogue-card__ficha")) _gcEvent("ver-ficha-tarjeta", "Clic interno: Ver ficha en una tarjeta");
   else if (link.matches("a.catalogue-list-ficha")) _gcEvent("ver-ficha-lista", "Clic interno: Ver ficha en una lista");
