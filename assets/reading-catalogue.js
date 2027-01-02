@@ -186,7 +186,42 @@ const catalogueRules = (() => {
   const categories = d => (d.categories || '').split(' ');
   // Texto donde busca el buscador: `search` del índice o, sin él (índice v2, #2744), título, autor, editorial e ISBN.
   const searchSource = (d, isbn = '') => d.search || `${d.title} ${d.author} ${d.publisher || ''} ${d.isbn || isbn || ''}`;
-  return {searchSource, byDeadline, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
+  // «Quita lo que NO quieras ver» y el test (David, 02/01). `sin`: «comic» (todo el tipo), «novela:terror», «saga».
+  // `solo`: «novela:fantasia» deja en novela solo eso, sin tocar los demás tipos. Signos: «:» y «@» miran el tipo de
+  // libro de la ruta (@ son las edades, que se piden a la vez que el género); «>» el género.
+  const picksMemo = new Map();
+  const picks = (sin, solo) => {
+    const key = (sin || '') + '\n' + (solo || '');
+    let out = picksMemo.get(key);
+    if (out) return out;
+    out = {grupos: new Set(), saga: false, sin: [], solo: new Map()};
+    const ficha = t => /^([a-z]+)([:@>])([a-z0-9-]+)$/.exec(t);
+    for (const t of (sin || '').split('|')) {
+      const m = ficha(t);
+      if (m) out.sin.push({grupo: m[1], nivel: m[2] === '>' ? 'gen' : 'tipo', valor: m[3]});
+      else if (t === 'saga') out.saga = true;
+      else if (t) out.grupos.add(t);
+    }
+    for (const t of (solo || '').split('|')) {
+      const m = ficha(t);
+      if (!m) continue;
+      const dims = out.solo.get(m[1]) || new Map(), dim = dims.get(m[2]) || {nivel: m[2] === '>' ? 'gen' : 'tipo', valores: new Set()};
+      dim.valores.add(m[3]); dims.set(m[2], dim); out.solo.set(m[1], dims);
+    }
+    if (picksMemo.size > 200) picksMemo.clear();
+    picksMemo.set(key, out);
+    return out;
+  };
+  const picksOk = (d, v, routes) => {
+    if (!v.sin && !v.solo) return true;
+    const p = picks(v.sin, v.solo), own = groups(d);
+    if (own.some(g => p.grupos.has(g))) return false;
+    if (p.saga && categories(d).includes('de-saga')) return false;
+    const tiene = (nivel, valor) => routes.some(r => r[nivel].includes(valor));
+    if (p.sin.some(x => own.includes(x.grupo) && tiene(x.nivel, x.valor))) return false;
+    return own.every(g => [...(p.solo.get(g)?.values() || [])].every(dim => [...dim.valores].some(x => tiene(dim.nivel, x))));
+  };
+  return {picks, picksOk, searchSource, byDeadline, pick, exactDay, ageDays, inWeek, bounds, dates, releasedBy, upcomingBy, freshBy, view, viewOk, inView, coverOk, priceSortFormat, formatPrices, priceOf, pricedForSort, ROUTE_KEYS, routeTable, routesOf, routeOk, routesMatch, routeValues, groups, categories};
 })();
 // </reglas-catalogo>
 
@@ -222,6 +257,13 @@ const readingOffers = (() => {
 
   const BASE = /^\/[a-z0-9/-]*\/$/.test(root.dataset.catalogueBase || '') ? root.dataset.catalogueBase : '/recomendaciones/';
   const NOUN = [root.dataset.nounOne || 'libro', root.dataset.nounMany || 'libros'];
+  const HIDDEN_KEY = 'catalogo-sin';
+  if (root.querySelector('[data-filter="sin"]') && location.pathname === BASE && !location.hash) {
+    try {
+      const kept = localStorage.getItem(HIDDEN_KEY);
+      if (kept) history.replaceState(history.state, '', BASE + location.search + '#' + new URLSearchParams({sin: kept}));
+    } catch {   }
+  }
   const fmt = n => String(n).split('').map((c, i, a) => (i && (a.length - i) % 3 === 0 ? '.' : '') + c).join(''), noun = n => fmt(n) + ' ' + (n === 1 ? NOUN[0] : NOUN[1]);
 
   const staticNav = root.querySelector('[data-catalogue-static-pagination]');
@@ -1255,6 +1297,18 @@ const readingOffers = (() => {
   const groupBox = (value, facet = 'grupo') => boxesOf(facet).find(b => b.value === value);
   const chipBox = s => groupBox(s.value, s.dataset.facetFor || 'grupo');
   const syncShowOnly = () => { for (const s of showOnly) { const b = chipBox(s); s.checked = Boolean(b?.checked); } };
+  const hideBoxes = [...root.querySelectorAll('input[data-ocultar]')], hiddenField = root.querySelector('[data-filter="sin"]');
+  function syncHidden(v) {
+    const off = new Set((v.sin || '').split('|'));
+    for (const box of hideBoxes) box.checked = !box.value.split(' ').every(g => off.has(g));
+  }
+  for (const box of hideBoxes) box.addEventListener('change', () => {
+    const own = box.value.split(' '), off = (hiddenField.value || '').split('|').filter(t => t && !own.includes(t));
+    hiddenField.value = [...off, ...(box.checked ? [] : own)].join('|');
+    touched = true;
+    if (hydrated) applyStep(); else previewState();
+  });
+  root.querySelector('[data-catalogue-filters]')?.addEventListener('reset', () => { for (const f of root.querySelectorAll('[data-filter="sin"], [data-filter="solo"]')) f.value = ''; });
   // Categorías en cascada, como en Pasajes (David, 22/12; árbol D6 23/12, ADR 0012)
   const tiposDe = new Map();
   for (const r of routeTable) for (const g of r.grande) { if (!tiposDe.has(g)) tiposDe.set(g, new Set()); r.tipo.forEach(t => tiposDe.get(g).add(t)); }
@@ -1702,7 +1756,7 @@ const readingOffers = (() => {
   const hasTerm = (card, term, flat) => { const rows = flat ? rowsWith(flat) : null; return rows ? rows[card.order] === 1 : searchOf(card).includes(term) || Boolean(flat && compactOf(card).includes(flat)); };
   const textMatch = (card, v) => !v.q || queryOf(v).every(([term, flat]) => hasTerm(card, term, flat) || (v.q === fuzzyQuery && fuzzyTerm(card, term)));
   // Sin portada real (portada provisional) no sale en el listado salvo al buscar por texto: la ficha sigue y vuelve sola al llegar la portada.
-  const baseMatch = (card, v) => catalogueRules.coverOk(card.dataset, v) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
+  const baseMatch = (card, v) => catalogueRules.coverOk(card.dataset, v) && (!(v.sin || v.solo) || catalogueRules.picksOk(card.dataset, v, cardRoutes(card))) && textMatch(card, v) && estadoOk(card, v) && (!v.paginas || v.paginas === rangeOf(card)) && (!v.desde || (boundsOf(card).upper && boundsOf(card).upper >= v.desde)) && (!v.hasta || (lowerOf(card) && lowerOf(card) <= v.hasta)) && ratingOk(card, v) && priceOk(card, v) && (!v.descuento || matchingOffers(card, v).length > 0);
   // Rutas de Amazon: un libro casa si alguna de sus rutas cumple a la vez todo lo marcado en tipo, género, subgénero y
   // grupo. Así las opciones dependen unas de otras en los dos sentidos (Cocina → sus géneros; Acampada → sus tipos).
   const cardRoutes = card => { const m = memoFor(card); return m.routes || (m.routes = catalogueRules.routesOf(card.dataset, routeTable)); };
@@ -2035,6 +2089,8 @@ const readingOffers = (() => {
   function apply(save = true) {
     sagaLeft();
     const v = values(), wait = ++textWait;
+    if (save && root.querySelector('[data-filter="sin"]')) try { if (v.sin) localStorage.setItem(HIDDEN_KEY, v.sin); else localStorage.removeItem(HIDDEN_KEY); } catch {   }
+    syncHidden(v);
     // Llegando la versión nueva: lo marcado queda en la dirección y se filtra con ella (resync llama a apply al acabar).
     if (syncing) { if (save) saveUrl(v, pushNext); paintJob++; facetJob++; setBusy('version', true); syncShowOnly(); previewCascade(v); return; }
     if (v.q && textsMissing) {
@@ -2187,6 +2243,14 @@ const readingOffers = (() => {
     for (const f of fields) {
       const k = f.dataset.filter, value = fieldValue(f);
       if (!value || f.disabled || k === 'orden') continue;
+      if (k === 'sin' || k === 'solo') {
+        const list = value.split('|').filter(Boolean);
+        for (const token of list) {
+          const rest = list.filter(t => t !== token).join('|');
+          out.push({text: pickName(k, token), clear: () => { setField(f, (f.value || '').split('|').filter(t => t !== token).join('|')); }, without: s => ({...s, [k]: rest})});
+        }
+        continue;
+      }
 
       if (k === 'precio_formato' && !v.precio_min && !v.precio_max) continue;
       const name = textOf(f.closest('label')?.firstChild || f);
@@ -2211,6 +2275,13 @@ const readingOffers = (() => {
   }
 
 
+
+  function pickName(kind, token) {
+    const m = /^([a-z]+)([:@>])([a-z0-9-]+)$/.exec(token), group = g => textOf(boxesOf('grupo').find(b => b.value === g)?.nextElementSibling) || g;
+    if (!m) return token === 'saga' ? 'Sin sagas' : 'Sin ' + group(token);
+    const name = ROUTE_NAMES[m[2] === '>' ? 'gen' : 'tipo']?.get(m[3]) || m[3];
+    return (kind === 'sin' ? 'Sin ' + name + ' en ' : name + ' en ') + group(m[1]);
+  }
 
   let relaxToken = 0;
   function renderRelax(v, visible) {
@@ -2486,6 +2557,7 @@ const readingOffers = (() => {
     // El buscador está fuera del fieldset (form="…"): se habilita y deshabilita aparte.
     for (const search of fields) if (search.dataset.filter === 'q') search.disabled = !on;
     for (const s of showOnly) { const bs = groupBoxes(s); s.disabled = !on || Boolean(bs.length && bs.every(b => b.disabled) && !s.checked); }
+    for (const c of root.querySelectorAll('input[data-ocultar], button[data-elegir]')) c.disabled = !on;
     const viewsNav = root.querySelector('[data-catalogue-views]'); if (viewsNav) viewsNav.toggleAttribute('data-ready', on);
   };
   // Lista = lo pedido en la dirección ya está en la página. Con un filtro que espera al resto del índice se anunciaba antes,
@@ -2769,6 +2841,41 @@ const readingOffers = (() => {
   const quizBox = root.querySelector('.catalogue-quiz');
   if (quizBox?.open) quizBox.dispatchEvent(new Event('toggle'));
   ready = true; markReady();
+  if (hiddenField) {
+    const blank = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, ''])), orden: 'editorial', ...Object.fromEntries(FACETS.map(k => [k, []]))});
+    const full = c => ({...blank(), ...c});
+    const matching = c => cards.filter(matcher(full(c)));
+    const count = list => { const out = new Map(); for (const x of list) out.set(x, (out.get(x) || 0) + 1); return out; };
+    const SECCION = {novela: ['novela'], comic: ['comic-y-manga'], infantil: ['infantil-y-juvenil'], juvenil: ['infantil-y-juvenil'],
+      poesia: ['poesia', 'teatro'], ensayo: ['historia-y-ensayo'], historia: ['historia-y-ensayo'], crecimiento: ['salud-y-crecimiento'],
+      psicologia: ['salud-y-crecimiento'], cocina: ['cocina'], ocio: ['ocio-y-viajes'], viajes: ['ocio-y-viajes'], manuales: ['estudio-y-trabajo']};
+    window.catalogueElegir = {
+      preparar: () => addRest(),
+      libros: matching,
+      contar: c => matching(c).length,
+      info: card => ({grupo: cardGroups(card)[0], tipos: facetRoute(card, 'tipo'), gens: facetRoute(card, 'gen')}),
+      nombre: (nivel, valor) => ROUTE_NAMES[nivel]?.get(valor) || valor,
+      opciones: name => [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value).map(o => ({label: o.textContent, value: o.value})),
+      haceDias: daysAgo,
+      actual: values,
+      grupos: () => { const n = count(matching({}).map(card => cardGroups(card)[0])); return boxesOf('grupo').map(b => ({id: b.value, n: n.get(b.value) || 0})).filter(g => g.n).sort((a, b) => b.n - a.n); },
+      generos: g => { const list = matching({grupo: [g]}); return [...count(list.flatMap(card => facetRoute(card, 'tipo')))].filter(([id, n]) => id !== 'universitarios' && n >= list.length * .01).map(([id, n]) => ({id, n, nombre: ROUTE_NAMES.tipo.get(id) || id})).sort((a, b) => b.n - a.n); },
+      aplicar: c => {
+        for (const f of fields) if (f.dataset.filter !== 'orden') setField(f, c[f.dataset.filter] || '');
+        for (const box of boxes) box.checked = catalogueRules.pick(c[box.dataset.facet]).includes(box.value);
+        touched = true; fitMode(); applyStep();
+        const heading = root.querySelector('.catalogue-results-head h2, [data-catalogue-count]');
+        if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
+      },
+    };
+    // Cada ficha está en varias secciones de Amazon: sus géneros son los de la sección de su tipo de libro (sin
+    // esto Cocina ofrecía «Universitarios»). Las edades valen de cualquiera.
+    function facetRoute(card, k) {
+      const own = SECCION[cardGroups(card)[0]];
+      return [...new Set(cardRoutes(card).flatMap(r => !own || r.grande.some(x => own.includes(x)) ? r[k] : r[k].filter(x => x.startsWith('edad-'))))];
+    }
+    document.dispatchEvent(new Event('catalogue-elegir-lista'));
+  }
   // Con el primer resultado ya pintado se traen los textos
   if (textsMissing && HUB) root.querySelector('[data-filter="q"]')?.addEventListener('focus', () => readTexts().catch(() => {}), {once: true});
   else if (textsMissing && !navigator.connection?.saveData) paintDone.then(() => setTimeout(() => addRest().catch(() => {}).then(() => addTexts()).catch(() => {}), 300)).catch(() => {});
@@ -2796,6 +2903,26 @@ const readingOffers = (() => {
       if (error?.name === 'AbortError') return;
       say('No se pudo compartir');
     }
+  });
+})();
+
+// Test y «Ver más» de lo que se quita: su código solo se descarga al pedirlo.
+(() => {
+  let busy = false;
+  document.addEventListener('click', async event => {
+    const button = event.target.closest?.('button[data-elegir]');
+    if (!button || busy) return;
+    busy = true; button.setAttribute('aria-busy', 'true');
+    try {
+      const src = button.dataset.src || '';
+      if (!/^\/assets\/catalogue-elegir\.js\?v=[A-Za-z0-9_.-]+$/.test(src)) throw new Error('Ruta no válida');
+      if (!window.catalogueElegir) await new Promise((resolve, reject) => { const t = setTimeout(reject, 30000); document.addEventListener('catalogue-elegir-lista', () => { clearTimeout(t); resolve(); }, {once: true}); });
+      const [module] = await Promise.all([import(src), window.catalogueElegir.preparar()]);
+      if (button.dataset.elegir === 'test') module.abrirTest(); else module.abrirOcultar();
+    } catch {
+      const line = document.querySelector('[data-reading-catalogue] [data-catalogue-count]');
+      if (line) line.textContent = 'No se pudo abrir. Vuelve a intentarlo.';
+    } finally { busy = false; button.removeAttribute('aria-busy'); }
   });
 })();
 

@@ -250,6 +250,8 @@ jobs:
             "$q node qa/catalogue-device-matrix.mjs"                              # 27 s
             "$perfiles=estable"                                                   # 25 s
             'node qa/reading-type-selector-browser.mjs'                           # 23 s
+            "$q node qa/catalogue-elegir-browser.mjs 12"                          # quitar tipos y test
+            'node --test qa/lib/catalogue-picks.test.mjs'                         # 5 s
             'python tests/test-reading-static-pagination.py'                      # 20 s
             "$q node qa/catalogo-version-nueva.mjs"                               # 20 s
             "$q node qa/catalogo-primer-toque-al-momento.mjs"                   # 60 s
