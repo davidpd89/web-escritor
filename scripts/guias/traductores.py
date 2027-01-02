@@ -16,7 +16,7 @@ def guia(b) -> dict:
         'descripcion': ('Cómo empezar como traductor autónomo y conseguir clientes directos: especialidad, muestras, tarifas, '
                         'contacto y el papel de la inteligencia artificial.'),
         'frase': 'Saber dos idiomas es la mitad. La otra mitad es que te encuentre quien necesita traducir.',
-        'retrato': None,
+        'retrato': ('traductores/carteles', 'Persona de espaldas ante una calle llena de carteles en japonés'),
         'acciones': '<a class="solapa-boton" href="#pasos">Los pasos</a><a class="solapa-boton pk-boton2" href="#curso">El curso</a>',
         'entradilla': ('La agencia pone el cliente y se queda una parte. Buscar clientes propios cuesta más al principio y '
                        'da más margen y más control.'),
