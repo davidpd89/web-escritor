@@ -2901,17 +2901,31 @@ const readingOffers = (() => {
 
 // Test y «Ver más» de lo que se quita: su código solo se descarga al pedirlo.
 (() => {
-  let busy = false;
+  let busy = false, modulo = null;
+  const traer = button => {
+    const src = button.dataset.src || '';
+    if (!/^\/assets\/catalogue-elegir\.js\?v=[A-Za-z0-9_.-]+$/.test(src)) return Promise.reject(new Error('Ruta no válida'));
+    return modulo || (modulo = import(src).catch(error => { modulo = null; throw error; }));
+  };
+  // Su código (8 KB) se trae en reposo: pedido al pulsar, quedaba detrás de la carga del índice y la ventana
+  // tardaba 10 s en un móvil lento.
+  const enReposo = () => { const button = document.querySelector('button[data-elegir]'); if (button && !navigator.connection?.saveData) traer(button).catch(() => {}); };
+  const programar = () => (window.requestIdleCallback ? requestIdleCallback(enReposo, {timeout: 3000}) : setTimeout(enReposo, 1500));
+  if (document.readyState === 'complete') programar(); else window.addEventListener('load', programar, {once: true});
   document.addEventListener('click', async event => {
     const button = event.target.closest?.('button[data-elegir]');
     if (!button || busy) return;
     busy = true; button.setAttribute('aria-busy', 'true');
     try {
-      const src = button.dataset.src || '';
-      if (!/^\/assets\/catalogue-elegir\.js\?v=[A-Za-z0-9_.-]+$/.test(src)) throw new Error('Ruta no válida');
-      if (!window.catalogueElegir) await new Promise((resolve, reject) => { const t = setTimeout(reject, 30000); document.addEventListener('catalogue-elegir-lista', () => { clearTimeout(t); resolve(); }, {once: true}); });
-      const [module] = await Promise.all([import(src), window.catalogueElegir.preparar()]);
-      if (button.dataset.elegir === 'test') module.abrirTest(); else module.abrirOcultar();
+      // La ventana se abre ya; los libros llegan mientras se lee la primera pregunta (11 s en un móvil lento).
+      const listo = (async () => {
+        if (!window.catalogueElegir) await new Promise((resolve, reject) => { const t = setTimeout(reject, 90000); document.addEventListener('catalogue-elegir-lista', () => { clearTimeout(t); resolve(); }, {once: true}); });
+        await window.catalogueElegir.preparar();
+      })();
+      listo.catch(() => {});
+      const module = await traer(button);
+      if (button.dataset.elegir === 'test') module.abrirTest(listo); else module.abrirOcultar(listo);
+      await listo;
     } catch {
       const line = document.querySelector('[data-reading-catalogue] [data-catalogue-count]');
       if (line) line.textContent = 'No se pudo abrir. Vuelve a intentarlo.';

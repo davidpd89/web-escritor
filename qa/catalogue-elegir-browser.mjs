@@ -79,6 +79,8 @@ for (let r = 0; r < RECORRIDOS; r++) {
   await page.evaluate(() => localStorage.removeItem('catalogo-sin'));
   await page.locator('.catalogue-elegir-test').click();
   await hoja.waitFor();
+  // La primera pregunta sale antes que los libros; el recorrido empieza cuando ya se puede avanzar.
+  await hoja.getByRole('button', {name: 'Siguiente', exact: true}).waitFor({timeout: 60000});
   let pasos = 0, ultimo = 0;
   for (;;) {
     const siguiente = hoja.getByRole('button', {name: 'Siguiente', exact: true});

@@ -896,3 +896,4 @@ html.v1 .reading-catalogue button.catalogue-hide__more{min-height:40px;margin:0;
 
 @media print{html.v1 .catalogue-elegir-test,html.v1 .catalogue-hide{display:none!important;}}
 @media (min-width:901px){html.v1 button.catalogue-elegir-test{max-width:40rem;}}
+html.v1 button.catalogue-elegir-test[aria-busy]{opacity:.55;cursor:progress;}

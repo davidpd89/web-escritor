@@ -205,7 +205,7 @@ const titulo = (text, negativa) => {
   return h;
 };
 
-export function abrirTest() {
+export function abrirTest(listo) {
   const d = hoja('elegir-hoja--test', 'Test: qué leer');
   let respuestas = {}, indice = 0;
   const pasos = [];
@@ -240,7 +240,7 @@ export function abrirTest() {
     return null;
   }
 
-  function pintar() {
+  function pintar(previas) {
     const total = preguntas(respuestas).length;
     const actual = siguienteUtil();
     const barra = el('div', 'elegir-barra'), atras = el('button', 'elegir-txt', '← Volver'), cerrar = el('button', 'elegir-txt', '✕');
@@ -291,6 +291,8 @@ export function abrirTest() {
     });
     igualFila = casilla(p.negativa ? 'Nada, me vale todo' : 'Me da igual', false, on => { igual = on; if (on) marcadas.clear(); refrescar(); });
     cuerpo.append(igualFila.row);
+    // Lo marcado mientras llegaban los libros sigue marcado.
+    if (previas) { opciones.forEach((o, i) => { if (previas.has(o.label)) marcadas.add(i); }); igual = previas.has(igualFila.row.textContent); }
     const guardar = () => { pasos.push({respuestas: structuredClone(respuestas), indice}); respuestas = conMarcadas(); };
     siguiente.addEventListener('click', () => { guardar(); indice++; pintar(); });
     ver.onclick = null;
@@ -300,11 +302,33 @@ export function abrirTest() {
     d.replaceChildren(barra, linea, h, cuerpo, pie);
     refrescar(); h.focus();
   }
-  pintar();
+
+  // La primera pregunta no necesita datos: se enseña ya y se cuenta cuando estén los libros.
+  const marcadas = new Set();
+  const barra = el('div', 'elegir-barra'), cerrar = el('button', 'elegir-txt', '✕'), cuerpo = el('div', 'elegir-cuerpo'), pie = el('div', 'elegir-pie');
+  cerrar.type = 'button'; cerrar.setAttribute('aria-label', 'Cerrar el test'); cerrar.addEventListener('click', () => d.close());
+  barra.append(el('span'), el('span', '', 'Pregunta 1'), cerrar);
+  const primera = preguntas({})[0];
+  for (const label of [...primera.opciones().map(o => o.label), 'Me da igual']) {
+    const f = casilla(label, false, on => { if (on) marcadas.add(label); else marcadas.delete(label); f.row.classList.toggle('es-marcada', on); });
+    cuerpo.append(f.row);
+  }
+  const espera = el('button', 'elegir-boton', 'Cargando los libros…'); espera.type = 'button'; espera.disabled = true;
+  pie.append(espera);
+  const h = titulo(primera.titulo);
+  const vacia = el('progress', 'elegir-linea'); vacia.value = 0;
+  d.replaceChildren(barra, vacia, h, cuerpo, pie);
+  h.focus();
+  listo.then(() => { if (d.open) pintar(marcadas); }, () => { espera.textContent = 'No se pudo cargar. Cierra y vuelve a probar.'; });
 }
 
-export function abrirOcultar() {
+export async function abrirOcultar(listo) {
   const d = hoja('elegir-hoja--ocultar', 'Quita lo que no quieras ver');
+  const aviso = el('p', '', 'Cargando los libros…'), fuera = el('button', 'elegir-sec', 'Cerrar');
+  fuera.type = 'button'; fuera.addEventListener('click', () => d.close());
+  d.replaceChildren(titulo('Quita lo que NO quieras ver', true), aviso, fuera);
+  try { await listo; } catch { aviso.textContent = 'No se pudo cargar. Cierra y vuelve a probar.'; return; }
+  if (!d.open) return;
   const actual = api().actual();
   const ocultos = new Set((actual.sin || '').split('|').filter(Boolean));
   const grupos = tiposConLibros();
