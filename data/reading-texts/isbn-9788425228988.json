@@ -1,41 +1,40 @@
 {
   "id": "isbn-9788425228988",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una puerta de entrada de 320 páginas para quienes buscan una base completa de la figura humana antes de especializarse. Abre Anatomía artística con cerca de mil dibujos de Michel Lauricella repartidos en sus seis capítulos.",
+      "texto": "El primer volumen de Anatomía artística, de seis, sirve a quien dibuja el cuerpo humano y quiere entender su estructura. Michel Lauricella lo plantea de forma práctica y visual, con el écorché como vía de entrada a la morfología.",
       "evidencias": [
-        "numero_paginas",
         "saga_amazon",
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Integra encaje, proporciones, écorché y vistas tridimensionales desde el detalle hasta el cuerpo entero. Traducido por Rubén Martín Giráldez, plantea la anatomía como recurso compositivo y creativo.",
+      "modulo": "contenido_y_uso",
+      "texto": "Cerca de mil ilustraciones se reparten en seis capítulos, de la cabeza y el cuello al cuerpo entero. Trabaja composición, proporciones y encaje, y baja de la musculatura a la osamenta para mirar la figura desde todos los ángulos.",
       "evidencias": [
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el repertorio de láminas con Anatomía artística 10, pero abarca el esqueleto completo en lugar de detenerse en el retrato. Frente a Anatomía artística: Antología, funciona como manual troncal de iniciación.",
+      "texto": "Anatomía artística 4. Grasas y Pliegues de la Piel continúa la serie tras el écorché, la esquematización y el esqueleto. Este primer tomo es más general, porque recorre todo el cuerpo antes de detenerse en una zona o un tejido concreto.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788425236440",
-        "isbn-9788425235245"
+        "isbn-9788425232022",
+        "isbn-9788425236440"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f2a0641568cd1367",
-  "origen": "gemini-web"
+  "fuente_hash": "0a05f71f91060a71",
+  "origen": "meta-web"
 }

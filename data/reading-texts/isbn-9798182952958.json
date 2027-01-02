@@ -1,46 +1,36 @@
 {
   "id": "isbn-9798182952958",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Samara Reed titula Indelible una novela en castellano de 262 páginas, publicada por Samara Reed. Esa extensión y un título ligado a lo que no se borra apuntan a una historia de vínculos y tensión sostenida, no a un relato corto.",
+      "texto": "Meredith, convertida en objetivo tras caer el complejo familiar, marca una lectura de suspense romántico. James vuelve para protegerla y la convivencia reaviva una atracción separada durante años.",
       "evidencias": [
-        "autores",
-        "titulo",
-        "idioma",
-        "numero_paginas",
-        "editorial"
+        "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Indelible, de Samara Reed, consta en tapa blanda y en castellano, con fecha 2026-10-21. Son 262 páginas en papel, sin edición en Kindle ni audiolibro entre los formatos disponibles.",
+      "modulo": "encaje_documentado",
+      "texto": "El peligro que llega al refugio de Meredith obliga a convivir con James bajo amenaza. El conflicto es doble: quién se hace con el control y qué están dispuestos a sacrificar ellos dos.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "idioma",
-        "fecha_publicacion",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cicatrices comparte con Indelible un título de una sola palabra ligado a una marca que permanece. Cada tarde a las ocho, en cambio, pone el acento en una hora repetida, mientras Samara Reed titula con lo indeleble.",
+      "texto": "Él me dijo que era martes parte de cómo cambia una vida sin que nadie recuerde el momento exacto. Indelible arranca, en cambio, con dirigentes desaparecidos, una heredera en peligro y un protector que reaparece.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
-        "autores"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412957297",
-        "isbn-9791387973131"
+        "isbn-9788412842036"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "4ae072e76089fe1d",
+  "encargo": 2,
+  "fuente_hash": "f628cad8ea85fd0a",
   "origen": "meta-web"
 }

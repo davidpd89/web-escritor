@@ -1,49 +1,52 @@
 {
   "id": "isbn-9788415821977",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Niños y niñas de 10 a 14 años que siguen el examen de grado medio ven el efecto del sello sobre Sasuke. Orochimaru desaparece, los ninjas de la Villa del Sonido retroceden y queda la duda de qué busca.",
+      "texto": "El séptimo tomo de Naruto interesa a lectores de 10 a 14 años que ya siguen la serie y sus exámenes ninja. La historia continúa el conflicto provocado por Orochimaru y el poder que ha despertado en Sasuke. Su posición dentro de una serie de 72 entregas hace recomendable conocer los acontecimientos anteriores.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "titulo",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 10 y los 14 años se sitúa la recomendación de lectura de este tomo de Naruto. El conflicto incluye enfrentamientos entre ninjas, una marca maligna que altera las capacidades de Sasuke y la amenaza que representa Orochimaru. Son elementos de violencia fantástica y tensión que conviene tener presentes para lectores sensibles.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "mas_vendidos_amazon"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "como_se_utiliza",
-      "texto": "La lectura se sigue como tramo del examen para ascender a ninja de grado medio, no como caso cerrado. Conviene enlazar la desaparición de Orochimaru con el poder que el sello maléfico da a Sasuke.",
+      "modulo": "encaje_documentado",
+      "texto": "La intervención de Orochimaru introduce un peligro que va más allá de las pruebas para ascender de rango. El poder adquirido por Sasuke modifica el equilibrio entre los participantes y provoca la retirada de los ninjas de la Villa del Sonido. La lectura combina combates, rivalidad y preguntas sobre las intenciones del antagonista.",
       "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "El margen de 10 a 14 años acompaña a un tomo en tapa blanda y Kindle de 192 páginas. La prueba de grado medio y la retirada de la Villa del Sonido piden venir del examen ya empezado.",
-      "evidencias": [
-        "edad_recomendada",
-        "formatos_disponibles",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Naruto Jump Remix nº 03/24 reúne tres tomos en una edición nueva del ninja rubio. Naruto nº 21/72 muestra a Sasuke huyendo de la Villa Oculta de la Hoja, frente a su sello recién activado aquí.",
+      "texto": "Naruto comparte con el tomo anterior, Naruto nº 06/72, la continuidad de las pruebas ninja y el conflicto entre los participantes. El siguiente, Naruto nº 08/72, avanza hacia una fase de selección del examen. Este séptimo volumen se concentra en las consecuencias del sello de Orochimaru sobre Sasuke y en la amenaza que supone ese poder.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788411613088",
-        "isbn-9788415866213"
+        "isbn-9788415821953",
+        "isbn-9788415821991"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "57bad5b6dbe590b9",
-  "origen": "meta-web"
+  "fuente_hash": "192379d1fcf45241",
+  "origen": "copilot-web"
 }

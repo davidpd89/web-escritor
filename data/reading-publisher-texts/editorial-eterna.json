@@ -1,23 +1,45 @@
 {
   "slug": "editorial-eterna",
   "identificado": true,
-  "intro": "Editorial Eterna es un sello editorial independiente español con sede en Alcalá de Henares, Madrid, integrado en su propia estructura homónima. Publica obras de ficción, novela histórica, narrativa juvenil, aventuras y romance, con presencia en el catálogo de librerías en España.",
-  "historia": "Editorial Eterna figura en el circuito librero español con domicilio registrado en Alcalá de Henares (Madrid) y catálogos activos en distribuidoras y librerías nacionales. Su catálogo se vincula de forma destacada a la autora Emma Kelsen, de quien edita títulos en español desde 2021.\n\nEntre las obras publicadas bajo el sello aparecen Pintaré tu alma. En cada estrella, El árbol de las almas olvidadas, Una vez en un sueño, Trenzas de papel y Grimm y el secreto de Hamelin, además de ediciones recientes como Biblioteca de Damas y Brujas. Sus registros cubren registros juveniles, históricos, de aventuras y de romance.",
-  "colecciones": [],
+  "intro": "Editorial Eterna es un sello editorial español independiente, con sede en Alcalá de Henares, que opera bajo su propia denominación y no forma parte de un grupo editorial mayor. Publica ficción en español, con títulos de narrativa juvenil, novela histórica, romance y aventuras. Su catálogo conocido en librerías españolas se concentra en obras aparecidas desde 2021, entre ellas varias novelas de Emma Kelsen, como Pintaré tu alma. En cada estrella, El árbol de las almas olvidadas y Una vez en un sueño.",
+  "historia": "Editorial Eterna figura en el circuito librero español con domicilio en Alcalá de Henares, en la Comunidad de Madrid, y con una web propia en editorialeterna.com. Opera bajo su propia denominación como sello independiente, sin integración conocida en un grupo editorial mayor. Sus ediciones constan en catálogos de librerías y distribuidoras de España con ISBN español, y los títulos localizados de forma continuada comienzan en 2021.\n\nEse año concentró buena parte de su catálogo conocido, vinculado a Emma Kelsen: Trenzas de papel y Una vez en un sueño aparecieron en junio de 2021, y Pintaré tu alma. En cada estrella y El árbol de las almas olvidadas también se editaron en 2021. A esa línea se suma Grimm y el secreto de Hamelin, de Irene Llorente Garoz, editado por Eterna Editorial. La actividad posterior del entorno de la autora incluye Biblioteca de Damas y Brujas, de Emma Kelsen, fechada en 2024.\n\nSus líneas principales son la narrativa juvenil, el romance, la novela histórica y las aventuras. Los libros se clasifican en categorías juveniles de historia europea y novela romántica histórica, así como en ficción histórica y romance de ambientación renacentista, con tramas dirigidas en buena parte a lectores jóvenes.",
+  "colecciones": [
+    {
+      "nombre": "Narrativa juvenil",
+      "descripcion": "Novelas dirigidas a lectores jóvenes, con protagonistas y conflictos propios de esa edad, entre ellas Trenzas de papel y Una vez en un sueño, de Emma Kelsen."
+    },
+    {
+      "nombre": "Romance histórico",
+      "descripcion": "Historias románticas ambientadas en épocas pasadas, incluidas clasificaciones de romance renacentista e histórico, como Pintaré tu alma. En cada estrella y El árbol de las almas olvidadas."
+    },
+    {
+      "nombre": "Novela histórica y de aventuras",
+      "descripcion": "Ficción de ambientación histórica europea y componente de aventura, línea en la que se sitúan títulos juveniles del catálogo y Grimm y el secreto de Hamelin."
+    }
+  ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Editorial Eterna?",
-      "respuesta": "Opera bajo su propia denominación como sello independiente, con dirección en Alcalá de Henares, Madrid."
+      "respuesta": "Opera bajo su propia denominación como sello independiente, con sede en Alcalá de Henares, Madrid."
     },
     {
       "pregunta": "¿Qué autores publica Editorial Eterna?",
-      "respuesta": "En su catálogo español destaca Emma Kelsen, con títulos como Pintaré tu alma. En cada estrella, El árbol de las almas olvidadas, Una vez en un sueño y Grimm y el secreto de Hamelin."
+      "respuesta": "En su catálogo español destaca Emma Kelsen, con Trenzas de papel, Pintaré tu alma. En cada estrella, El árbol de las almas olvidadas y Una vez en un sueño. También ha editado a Irene Llorente Garoz."
     },
     {
-      "pregunta": "¿Qué géneros abarca su catálogo?",
-      "respuesta": "Incluye narrativa juvenil, novela histórica, romance, aventuras y ficción en español."
+      "pregunta": "¿Qué géneros publica Editorial Eterna?",
+      "respuesta": "Publica ficción en español, sobre todo narrativa juvenil, novela histórica, romance y aventuras."
+    },
+    {
+      "pregunta": "¿Dónde está la sede de Editorial Eterna?",
+      "respuesta": "Su sede consta en Alcalá de Henares, en la Comunidad de Madrid."
     }
   ],
+  "sede": "Alcalá de Henares",
+  "web_leida": {
+    "url": "https://www.editorialeterna.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Editorial Eterna",
@@ -36,6 +58,6 @@
       "url": "https://www.casadellibro.com/libro-grimm-y-el-secreto-de-hamelin/9788412387759/16762721"
     }
   ],
-  "fecha_revision": "2026-12-31",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }

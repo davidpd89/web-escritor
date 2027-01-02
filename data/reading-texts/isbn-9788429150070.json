@@ -1,31 +1,22 @@
 {
   "id": "isbn-9788429150070",
-  "familia": "no_ficcion",
+  "familia": "practico",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Técnicos y estudiantes con nociones básicas de cálculo que desean incorporar métodos de fiabilidad sin estadística avanzada. Bertram L. Amstadter expone fundamentos y prácticas en 448 páginas.",
+      "texto": "Quien solo maneja el cálculo básico puede entrar en la teoría de la fiabilidad sin gran preparación estadística. Bertram L. Amstadter orienta el texto a conocer los métodos y, sobre todo, a aplicarlos.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Ordena procedimientos operativos para trasladar la teoría a problemas reales de ingeniería o control. Disponible en Editorial Reverté en tapa blanda y Kindle, evita el formalismo excesivo.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "editorial",
-        "formatos_disponibles"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Álgebra, no busca profundizar en ecuaciones generales sino en aplicaciones de fiabilidad. Frente a Análisis matemático, acota el temario a un campo instrumental concreto.",
+      "texto": "Análisis matemático, de Tom M. Apostol, también es un texto universitario de espíritu riguroso, pero su programa se ocupa de los fundamentos generales de su disciplina. Matemáticas de la fiabilidad se concentra en su campo concreto y en la aplicación de sus métodos, y solo pide a su lector los conocimientos básicos del cálculo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
         "isbn-9788429150049"
@@ -35,6 +26,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e718f2687d67566f",
-  "origen": "gemini-web"
+  "fuente_hash": "fc8b45fd0f726f78",
+  "origen": "meta-web"
 }

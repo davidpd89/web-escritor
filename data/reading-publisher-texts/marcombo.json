@@ -1,83 +1,92 @@
 {
   "slug": "marcombo",
   "identificado": true,
-  "intro": "Marcombo es una editorial española independiente de carácter familiar, fundada en Barcelona en 1945 y especializada en publicaciones técnicas, científicas y de formación. Constituye la empresa matriz de sellos como Editorial Sentir, Editorial Satafi y Artcombo. Su catálogo abarca informática, inteligencia artificial, electrónica, ingeniería, matemáticas, gestión empresarial y divulgación científica. Sus publicaciones se dirigen a profesionales, estudiantes, docentes y lectores interesados en el aprendizaje autodidacta.",
-  "historia": "Marcombo nació en Barcelona en 1945 por iniciativa de José María Boixareu Ginesta, Manuel Marín y Carlos Comas. Su denominación procede de la combinación de los apellidos de los tres fundadores. Su primera publicación fue Memento radio 1945, destinada a un público interesado en la radioelectricidad. En 1950 adquirió la Librería Hispano Americana e inició su expansión comercial hacia América Latina. En 1967, la familia Boixareu asumió la totalidad de la propiedad de la editorial.\n\nDurante las décadas siguientes amplió su catálogo mediante colecciones de aprendizaje técnico como ¡Pero si es muy fácil! e Iníciese en... En 1981 publicó el Diccionario de términos científicos y técnicos, dirigido por Gabriel Ferraté. José María Boixareu Vilaplana, representante de la segunda generación familiar, recibió el premio Homenaje LIBER en 2010. Desde 2005, Jeroni Boixareu dirige la empresa como integrante de la tercera generación.\n\nLa editorial ha incorporado materias como programación, robótica, inteligencia artificial, energías renovables y administración empresarial. Entre sus autores figuran Camilo Chacón Sartori, Adrián González Sánchez y Eric Sarrion. Su actividad editorial internacional incluye acuerdos de coedición con Alfaomega Grupo Editor en México, Colombia, Argentina y Chile. La Federación de Gremios de Editores de España concede el Premio Boixareu Ginesta al mejor librero del año, denominado así en recuerdo de su fundador.",
+  "intro": "Marcombo es una editorial española independiente de carácter familiar, fundada en Barcelona en 1945 y especializada en libros técnicos, científicos y de formación. No pertenece a un grupo editorial externo: constituye la empresa matriz de sellos como Editorial Sentir, Editorial Satafi y Artcombo. Su catálogo comprende informática, inteligencia artificial, programación, electrónica, ingeniería, matemáticas, empresa y divulgación científica. Publica manuales y obras especializadas para profesionales, estudiantes, docentes y lectores interesados en el aprendizaje autodidacta.",
+  "historia": "Marcombo nació en Barcelona el 1 de noviembre de 1945, cuando José María Boixareu Ginesta, Manuel Marín y Carlos Comas acordaron crear Ediciones Técnicas Marcombo. El nombre combina las primeras letras de sus apellidos. Su primera publicación fue Memento radio 1945, dedicada a la radioelectricidad. En marzo de 1950 adquirió la Librería Hispano Americana y en julio se constituyó Marcombo, S.A. Ese mismo año inició su expansión latinoamericana mediante un acuerdo de coedición con la editorial argentina HASA. En 1967, la familia Boixareu adquirió las participaciones de los demás socios.\n\nDurante los años sesenta desarrolló colecciones de aprendizaje técnico como ¡Pero si es muy fácil! e Iníciese en..., esta última inaugurada en 1967 con Iníciese en electricidad. En 1981 publicó el Diccionario de términos científicos y técnicos, dirigido por Gabriel Ferraté. Posteriormente amplió su catálogo hacia la informática, la automatización y la gestión empresarial. En 1989, CEP Communication adquirió el 49 % del accionariado de Marcombo y Boixareu Editores. José María Boixareu Vilaplana dirigió la empresa como segunda generación familiar hasta 2005, cuando le sucedió Jeroni Boixareu. En 2010 recibió el premio Homenaje LIBER.\n\nLa editorial ha extendido sus publicaciones a programación, robótica, inteligencia artificial y energías renovables. Entre sus autores actuales figuran Camilo Chacón Sartori, Adrián González Sánchez, Eric Sarrion y Miquel Capó Dolz. Mantiene acuerdos de coedición con Alfaomega Grupo Editor en México, Colombia, Argentina y Chile. También es propietaria de Editorial Sentir, Editorial Satafi, Artcombo y las librerías Hispano Americana y Herrero. La Federación de Gremios de Editores de España concede el Premio Boixareu Ginesta al mejor librero del año, denominado en recuerdo de su fundador.",
   "fundacion": 1945,
   "colecciones": [
     {
       "nombre": "Informática y programación",
-      "descripcion": "Manuales sobre desarrollo de software, lenguajes de programación, inteligencia artificial, bases de datos y sistemas informáticos."
+      "descripcion": "Manuales sobre lenguajes de programación, desarrollo de software, inteligencia artificial, aprendizaje automático, bases de datos y sistemas informáticos."
     },
     {
       "nombre": "Electricidad y electrónica",
-      "descripcion": "Publicaciones sobre circuitos eléctricos, componentes electrónicos, automatización, microcontroladores y sistemas de control."
+      "descripcion": "Libros sobre instalaciones eléctricas, circuitos, componentes electrónicos, automatización, microcontroladores y sistemas de control."
     },
     {
       "nombre": "Ingeniería y tecnología",
-      "descripcion": "Libros especializados en mecánica, robótica, telecomunicaciones, fabricación industrial y tecnologías energéticas."
+      "descripcion": "Publicaciones especializadas en mecánica, robótica, telecomunicaciones, fabricación industrial, impresión 3D y energías renovables."
     },
     {
-      "nombre": "Instalaciones",
-      "descripcion": "Manuales profesionales dedicados a instalaciones eléctricas, climatización, calefacción, fontanería y mantenimiento técnico."
+      "nombre": "Instalaciones y mantenimiento",
+      "descripcion": "Manuales profesionales sobre fontanería, calefacción, climatización, instalaciones eléctricas y mantenimiento técnico."
     },
     {
-      "nombre": "Empresa",
-      "descripcion": "Publicaciones sobre administración empresarial, marketing, dirección de proyectos y aplicación profesional de nuevas tecnologías."
+      "nombre": "Empresa y formación profesional",
+      "descripcion": "Materiales para ciclos formativos y certificados profesionales, junto con libros sobre marketing, administración empresarial, dirección de proyectos y gestión tecnológica."
     },
     {
       "nombre": "Ciencia y divulgación",
-      "descripcion": "Libros de matemáticas, astronomía y otras disciplinas científicas destinados al aprendizaje y la divulgación."
+      "descripcion": "Obras de matemáticas, astronomía, psicología, divulgación científica y resolución de problemas destinadas a estudiantes y lectores interesados en estas disciplinas."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Marcombo?",
-      "respuesta": "Marcombo es una empresa editorial familiar que opera bajo su propia estructura empresarial. Es propietaria de Editorial Sentir, Editorial Satafi, Artcombo, Librería Hispano Americana y Librería Herrero."
+      "respuesta": "Marcombo es una empresa editorial familiar independiente, dirigida por la familia Boixareu. No pertenece a un gran grupo editorial externo y es propietaria de Editorial Sentir, Editorial Satafi, Artcombo, Librería Hispano Americana y Librería Herrero."
     },
     {
-      "pregunta": "¿Quién fundó la editorial Marcombo?",
-      "respuesta": "José María Boixareu Ginesta, Manuel Marín y Carlos Comas fundaron Marcombo en Barcelona en 1945. El nombre de la editorial combina los apellidos de sus tres socios originales."
+      "pregunta": "¿Quién fundó la editorial Marcombo y de dónde procede su nombre?",
+      "respuesta": "José María Boixareu Ginesta, Manuel Marín y Carlos Comas fundaron Marcombo en Barcelona el 1 de noviembre de 1945. Su denominación combina las primeras letras de los apellidos Marín, Comas y Boixareu."
     },
     {
       "pregunta": "¿Qué autores y libros de inteligencia artificial publica Marcombo?",
-      "respuesta": "Su catálogo incluye autores como Camilo Chacón Sartori, Adrián González Sánchez y Juan Ignacio Sellés Rodenas. Entre sus publicaciones figuran CriterIA: Piense antes de pedirle a la IA, Gestión de proyectos de inteligencia artificial e Inteligencia artificial con Python."
+      "respuesta": "Su catálogo incluye autores como Camilo Chacón Sartori, Adrián González Sánchez, Juan Ignacio Sellés Rodenas, Eric Sarrion e Iván Rodríguez. Entre sus publicaciones figuran CriterIA: Piense antes de pedirle a la IA, Gestión de proyectos de inteligencia artificial, Inteligencia artificial con Python y Asistentes y agentes empresariales con IA."
     },
     {
       "pregunta": "¿Qué diferencia hay entre Marcombo, Artcombo y Editorial Sentir?",
-      "respuesta": "Marcombo concentra su actividad en tecnología, ciencia y formación profesional. Artcombo está especializado en ilustración, libros de arte y aprendizaje artístico, mientras que Editorial Sentir publica obras relacionadas con la psicología, la salud y la educación infantil."
+      "respuesta": "Marcombo publica principalmente libros de tecnología, ciencia, ingeniería y formación. Artcombo se especializa en arte, ilustración y aprendizaje artístico, mientras que Editorial Sentir publica obras de psicología, salud y educación infantil. Ambos sellos pertenecen a Marcombo."
     },
     {
-      "pregunta": "¿Marcombo acepta propuestas de nuevos autores?",
-      "respuesta": "Sí. Dispone de un formulario para presentar proyectos editoriales en el que solicita información sobre la temática, el público destinatario, el índice previsto, los libros competidores y la extensión estimada de la obra."
+      "pregunta": "¿Marcombo acepta manuscritos y propuestas de nuevos autores?",
+      "respuesta": "Sí. Marcombo dispone de un formulario para presentar proyectos de libros técnicos, científicos y formativos. Solicita información sobre el contenido, el público destinatario, el índice, las obras competidoras, la extensión y la fecha prevista de entrega."
     }
   ],
+  "manuscritos": {
+    "texto": "Marcombo acepta propuestas editoriales de autores especializados en materias técnicas, científicas y de formación. Los proyectos se presentan mediante el formulario de su web, indicando el tema, el público destinatario, el índice resumido, las obras competidoras, la extensión, el número de capítulos y la fecha prevista de entrega. La editorial estudia las propuestas recibidas, pero no establece un plazo concreto de respuesta.",
+    "url": "https://www.marcombo.com/autores/"
+  },
+  "sede": "Barcelona",
+  "web_leida": {
+    "url": "https://www.marcombo.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Marcombo - La empresa",
       "url": "https://www.marcombo.com/sobre-nosotros/"
     },
     {
-      "titulo": "Universitat de Barcelona - Òrbites llibresques. Història de l’editorial Marcombo",
+      "titulo": "Universitat de Barcelona - Òrbites llibresques. Història de l'editorial Marcombo",
       "url": "https://fima.ub.edu/edl/orbites-llibresques-historia-de-leditorial-marcombo/"
-    },
-    {
-      "titulo": "Gremi d’Editors de Catalunya - Història de l’edició a Catalunya",
-      "url": "https://www.gremieditors.cat/arxiu/Historia-Edicio-de-Catalunya/5-L-edicio-a-Catalunya-el-segle-XX-1939-1975-ISBN-84-932300-9-X.pdf#page=148"
     },
     {
       "titulo": "Federación de Gremios de Editores de España - Marcombo, S.L.",
       "url": "https://federacioneditores.org/editoriales/marcombo-s-l/"
     },
     {
-      "titulo": "Marcombo - Catálogo de tecnología, ciencia y formación 2024",
-      "url": "https://marketing.marcombo.com/contenidosadicionales/Catalogo_Marcombo_2024_nacional.pdf"
-    },
-    {
       "titulo": "Marcombo - ¿Quieres ser autor?",
       "url": "https://www.marcombo.com/autores/"
+    },
+    {
+      "titulo": "Universidad de Granada - Órbitas librescas: Historia de una editorial técnica y científica",
+      "url": "https://granatensis.ugr.es/discovery/fulldisplay/alma991014874564004990/34CBUA_UGR:VU1"
+    },
+    {
+      "titulo": "Marcombo - Quiénes somos",
+      "url": "https://marcombo.wordpress.com/quienes-somos/"
     }
   ],
-  "fecha_revision": "2026-12-25",
-  "origen": "chatgpt-web-instant"
+  "fecha_revision": "2027-01-02",
+  "origen": "copilot-web"
 }

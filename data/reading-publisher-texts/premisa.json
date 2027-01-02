@@ -1,31 +1,53 @@
 {
   "slug": "premisa",
   "identificado": true,
-  "intro": "Premisa es un sello editorial cuya producción puede encontrarse en España a través de Libros Premisa, plataforma especializada en la comercialización y distribución de libros. Su catálogo incluye narrativa contemporánea y publicaciones profesionales sobre psicología, psicoanálisis, educación, medicina y logopedia. Entre sus títulos figuran El perdedor, de Erwin Contreras, y la serie Vocología Aplicada, de Rodrigo Maximiliano Jerez. No se puede establecer una fecha de fundación a partir de la documentación consultada.",
-  "historia": "Premisa aparece en los registros bibliográficos como entidad editorial y cuenta con publicaciones identificadas bajo ese nombre. Su actividad editorial se relaciona con obras de distintos ámbitos, entre ellos la narrativa y los manuales especializados. Entre los títulos asociados al sello se encuentra El perdedor, de Erwin Contreras, publicado en 2026, así como Vocología Aplicada Volumen IIIA. Introducción al Entrenamiento y la Rehabilitación de la Voz, de Rodrigo Maximiliano Jerez. Esta última obra forma parte de una serie dedicada al estudio, entrenamiento y rehabilitación de la voz profesional.\n\nEn España, Libros Premisa mantiene una plataforma de venta de libros especializados y desarrolla actividad de distribución editorial. Su catálogo comercial comprende publicaciones de psicología clínica, psicoanálisis, psiquiatría, educación, medicina y logopedia, además de obras de narrativa y divulgación. La distribución incluye libros de diferentes editoriales y sellos, entre ellos publicaciones de psicología y ciencias de la salud. Esta actividad comercial permite acceder en España a obras publicadas originalmente en otros mercados hispanohablantes, como Argentina. Conviene distinguir la actividad editorial identificada como Premisa de la distribución y venta realizadas por Libros Premisa.",
-  "colecciones": [],
+  "intro": "Premisa es un sello editorial cuya actividad en España se vincula a Libros Premisa, una plataforma comercial y distribuidora con sede en Las Rozas, Madrid. Su catálogo reúne narrativa contemporánea, manuales formativos y publicaciones especializadas en psicología, psicoanálisis, educación, medicina y logopedia. Entre sus títulos asociados figuran El perdedor, de Erwin Contreras, y obras de la serie Vocología aplicada, de Rodrigo Maximiliano Jerez.",
+  "historia": "Premisa aparece vinculada en el mercado español a Libros Premisa, espacio de venta y distribución especializado en psicología clínica, psicoanálisis, psiquiatría, educación, ciencias de la salud y divulgación. En su catálogo comercial conviven publicaciones propias o asociadas al sello con títulos de otras editoriales hispanohablantes, entre ellas obras procedentes de Argentina y de otros ámbitos de la edición técnica.\n\nEn el registro de títulos relacionados con el sello se encuentran obras de ficción y manuales profesionales. Entre ellas figuran El perdedor, de Erwin Contreras, editada en 2026, y Vocología aplicada vol. 3 - introducción al entrenamiento y rehabilitación de la voz, de Rodrigo Maximiliano Jerez, dentro de una línea centrada en el estudio, la evaluación y la recuperación vocal.\n\nLa actividad de distribución en España facilita el acceso a fondos especializados y a ediciones de distintas procedencias dentro del ámbito hispanohablante, con presencia física y en línea a través de la estructura de Libros Premisa.",
+  "colecciones": [
+    {
+      "nombre": "Psicología y psicoanálisis",
+      "descripcion": "Publicaciones clínicas, teóricas y de divulgación sobre psicoterapia, salud mental y práctica profesional."
+    },
+    {
+      "nombre": "Medicina y logopedia",
+      "descripcion": "Manuales y obras técnicas sobre voz, audición, lenguaje, neurociencia y rehabilitación."
+    },
+    {
+      "nombre": "Educación",
+      "descripcion": "Materiales formativos, metodologías docentes y recursos para el aula y la intervención."
+    },
+    {
+      "nombre": "Narrativa contemporánea",
+      "descripcion": "Obras de ficción y relatos de autores actuales."
+    }
+  ],
   "faq": [
     {
       "pregunta": "¿Qué tipo de libros publica Premisa?",
-      "respuesta": "Su catálogo incluye narrativa contemporánea y obras profesionales y formativas relacionadas con la psicología, el psicoanálisis, la educación, la medicina y la logopedia. También aparecen publicaciones especializadas sobre entrenamiento y rehabilitación vocal."
+      "respuesta": "Publica narrativa contemporánea y obras profesionales y formativas de psicología, psicoanálisis, educación, medicina y logopedia."
     },
     {
-      "pregunta": "¿Qué relación tiene Premisa con Libros Premisa?",
-      "respuesta": "Libros Premisa es la plataforma comercial especializada que ofrece publicaciones de Premisa y de otras editoriales. También desarrolla actividad de distribución de libros en España."
+      "pregunta": "¿Qué autores figuran en su catálogo?",
+      "respuesta": "Entre los autores asociados a sus títulos figuran Erwin Contreras y Rodrigo Maximiliano Jerez, con obras de ficción y de ciencias de la voz."
     },
     {
-      "pregunta": "¿Qué libros de Rodrigo Maximiliano Jerez están relacionados con Premisa?",
-      "respuesta": "Entre ellos se encuentra Vocología Aplicada Volumen IIIA. Introducción al Entrenamiento y la Rehabilitación de la Voz. La serie también incluye los volúmenes dedicados a la producción y evaluación de la voz."
-    },
-    {
-      "pregunta": "¿Qué autores aparecen en el catálogo de Premisa?",
-      "respuesta": "Entre los autores asociados a las publicaciones disponibles figuran Erwin Contreras y Rodrigo Maximiliano Jerez. Sus títulos abarcan la narrativa contemporánea y la formación especializada en ciencias de la voz."
+      "pregunta": "¿Dónde se ubica su actividad en España?",
+      "respuesta": "La operativa comercial y de distribución de Libros Premisa se sitúa en Las Rozas, en la Comunidad de Madrid."
     }
   ],
+  "sede": "Las Rozas",
+  "web_leida": {
+    "url": "https://librospremisa.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "Libros Premisa - Catálogo editorial y comercial",
+      "titulo": "Libros Premisa - Editorial de psicología, psicoanálisis y educación",
       "url": "https://librospremisa.com/"
+    },
+    {
+      "titulo": "Distribuidora - Libros Premisa",
+      "url": "https://librospremisa.com/22-distribuidora"
     },
     {
       "titulo": "Vocología Aplicada Volumen IIIA - Introducción al Entrenamiento y la Rehabilitación de la Voz",
@@ -42,12 +64,8 @@
     {
       "titulo": "Premisa - IberLibro",
       "url": "https://www.iberlibro.com/buscar-libro/editorial/premisa"
-    },
-    {
-      "titulo": "Rugby mental: Radiografía psicológica del juego y su entorno - Agapea",
-      "url": "https://www.agapea.com/libros/Rugby-mental-Radiografia-psicologica-del-juego-y-su-entorno-9789874733238-i.htm"
     }
   ],
-  "fecha_revision": "2026-12-27",
-  "origen": "chatgpt-web-instant"
+  "fecha_revision": "2027-01-02",
+  "origen": "gemini-web"
 }

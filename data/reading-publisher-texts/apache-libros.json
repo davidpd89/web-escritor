@@ -1,29 +1,33 @@
 {
   "slug": "apache-libros",
   "identificado": true,
-  "intro": "Apache Libros es una editorial española independiente fundada en 2016 por José Luis del Río. No pertenece a un grupo editorial y está especializada en literatura fantástica, con un catálogo de ciencia ficción, fantasía y terror en novela, novela corta, relato y antología. También publica ensayo y proyectos colectivos sobre cultura musical, como Heavy-y-Metal y Rock en Progresión, además de títulos de autores españoles contemporáneos del género.",
-  "historia": "Apache Libros fue fundada en 2016 por José Luis del Río, graduado en Publicidad y Marketing con trayectoria en edición, gestión cultural, formación y promoción de la literatura. Nació como editorial independiente especializada en literatura fantástica, ciencia ficción y terror, con la intención declarada de contribuir a la profesionalización y al reconocimiento de estos géneros en España.\n\nSu catálogo combina novela y narrativa breve de autores españoles con antologías temáticas y recuperaciones de obras del fantástico. Entre los títulos y autores asociados al sello figuran Fractura, de Dioni Arroyo, nominada al Premio Ignotus a la mejor novela en 2017, Ora Pro nobis y Memento mori, de Rafael Marín, y obras de David Jasso, Ada Menéndez, Daniel Tejero, Víctor Conde o Eduardo Vaquerizo. También ha publicado antologías como Clima futuro, dedicada a la ficción climática, y recopilaciones de relatos de ciencia ficción, fantasía y terror.\n\nAdemás de la ficción de género, Apache Libros ha abierto líneas de ensayo y proyectos colectivos, entre ellos Heavy-y-Metal, centrado en el estudio académico del heavy metal, y Rock en Progresión, dedicado al rock progresivo. Su web organiza el catálogo por apartados de ciencia ficción, terror y otros títulos, e informa sobre la recepción de manuscritos, cuyo plazo consta cerrado en la página oficial de envío.",
-  "fundacion": 2016,
+  "intro": "Apache Libros es una editorial española independiente, sin grupo editorial, creada en 2014 y especializada en literatura fantástica. Publica ciencia ficción, fantasía y terror en novela, novela corta, relato y antología, además de recuperar obras descatalogadas de estos géneros. Su catálogo incluye también cómic, librojuego y proyectos de ensayo sobre cultura musical.",
+  "historia": "Apache Libros nace en 2014 con sede en la sierra de Guadarrama, en Madrid, y con una línea centrada en la literatura fantástica en español. José Luis del Río figura como editor del sello. La editorial pertenece a la Asociación de Editores de Madrid y a CEDRO.\n\nSu catálogo combina autores españoles contemporáneos con antologías temáticas y recuperaciones. Entre los nombres publicados están Rafael Marín, con Ora Pro nobis y Memento mori, David Jasso, Ada Menéndez, Daniel Tejero, Víctor Conde, Eduardo Vaquerizo, Dioni Arroyo y Regina Salcedo. También ha editado antologías como Clima futuro, de ficción climática, y volúmenes colectivos de relatos de terror, fantasía y ciencia ficción.\n\nApache Libros coedita con la Universitat Politècnica de Catalunya las obras ganadoras del Premio Miquel Barceló UPC de ciencia ficción, dentro de la colección Biblioteca de Ciencia Ficción en Español. Entre esos títulos están Éxodo, de David Luna, Gutterson, de Francisco Guerrero, y Cielos clausurados, de Alberto Rodríguez Andrés. Fuera de la ficción de género ha publicado proyectos colectivos sobre música como Heavy-y-Metal y Rock en Progresión.",
+  "fundacion": 2014,
   "colecciones": [
     {
       "nombre": "Ciencia ficción",
-      "descripcion": "Novelas, novelas cortas, relatos y antologías de ciencia ficción de autores contemporáneos y del fantástico español."
+      "descripcion": "Novelas, novelas cortas y relatos de ciencia ficción."
+    },
+    {
+      "nombre": "Fantasía",
+      "descripcion": "Narrativa de fantasía en novela y relato."
     },
     {
       "nombre": "Terror",
-      "descripcion": "Narrativa de terror y horror en novela, relato y antología, incluida narrativa gótica y sobrenatural."
+      "descripcion": "Novelas y relatos de terror y horror."
     },
     {
-      "nombre": "Antologías Apache",
-      "descripcion": "Volúmenes colectivos temáticos de relatos de ciencia ficción, fantasía y terror."
+      "nombre": "Antologías DeLuxe",
+      "descripcion": "Antologías temáticas colectivas de relatos fantásticos, de terror y de ciencia ficción."
     },
     {
-      "nombre": "Heavy-y-Metal",
-      "descripcion": "Proyecto editorial académico y colectivo sobre la cultura del heavy metal desde distintas perspectivas."
+      "nombre": "Biblioteca de Ciencia Ficción en Español",
+      "descripcion": "Colección en coedición con la UPC que incluye las obras ganadoras del Premio Miquel Barceló UPC."
     },
     {
-      "nombre": "Rock en Progresión",
-      "descripcion": "Proyecto editorial académico sobre el rock progresivo, su historia y sus lecturas actuales."
+      "nombre": "Kiowa",
+      "descripcion": "Línea del catálogo de Apache Libros diferenciada en su tienda en línea."
     }
   ],
   "faq": [
@@ -32,26 +36,42 @@
       "respuesta": "Apache Libros es una editorial independiente. No forma parte de un grupo editorial."
     },
     {
-      "pregunta": "¿Quién fundó Apache Libros y cuándo?",
-      "respuesta": "La fundó José Luis del Río en 2016. Su especialización inicial fue la literatura fantástica, la ciencia ficción y el terror."
+      "pregunta": "¿Cuándo se fundó Apache Libros?",
+      "respuesta": "Se fundó en 2014. Tiene su sede en la sierra de Guadarrama, en Madrid."
+    },
+    {
+      "pregunta": "¿Qué géneros publica Apache Libros?",
+      "respuesta": "Publica ciencia ficción, fantasía y terror, en novela, novela corta, relato y antología."
     },
     {
       "pregunta": "¿Qué autores publica Apache Libros?",
-      "respuesta": "En su catálogo figuran autores como Rafael Marín, David Jasso, Dioni Arroyo, Ada Menéndez, Daniel Tejero, Víctor Conde y Eduardo Vaquerizo, entre otros de ciencia ficción, fantasía y terror."
+      "respuesta": "En su catálogo figuran Rafael Marín, David Jasso, Ada Menéndez, Daniel Tejero, Víctor Conde, Eduardo Vaquerizo, Dioni Arroyo y Regina Salcedo, entre otros."
     },
     {
       "pregunta": "¿Apache Libros acepta manuscritos?",
-      "respuesta": "La editorial tiene una página oficial de envío de manuscritos. En ella consta que el plazo de envío está cerrado."
-    },
-    {
-      "pregunta": "¿Qué publica Apache Libros además de ficción?",
-      "respuesta": "Publica ensayo y proyectos colectivos sobre música, como Heavy-y-Metal, sobre heavy metal, y Rock en Progresión, sobre rock progresivo."
+      "respuesta": "Su página de envío de manuscritos indica que el plazo está cerrado. Cuando está abierto, busca novelas y novelas cortas de ciencia ficción, fantasía y terror."
     }
   ],
+  "manuscritos": {
+    "texto": "El plazo de envío de manuscritos consta cerrado en su web y la editorial remite a sus redes sociales para conocer la reapertura. Busca novelas cortas de 20.000 a 40.000 palabras y novelas de 40.000 a 110.000 palabras de ciencia ficción, fantasía y terror, y señala que, si le interesa una propuesta, se pondrá en contacto antes de doce meses.",
+    "url": "https://apachelibros.com/content/7-envio-de-manuscrito"
+  },
+  "web_leida": {
+    "url": "https://apachelibros.com/",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Apache Libros",
       "url": "https://apachelibros.com/"
+    },
+    {
+      "titulo": "¿Quiénes somos? - Apache Libros",
+      "url": "https://apachelibros.com/content/4-quienes-somos"
+    },
+    {
+      "titulo": "Envío de manuscrito - Apache Libros",
+      "url": "https://apachelibros.com/content/7-envio-de-manuscrito"
     },
     {
       "titulo": "José Luis del Río - PARIX",
@@ -62,6 +82,6 @@
       "url": "https://www.suigenerismadrid.com/taller-por-que-rechazamos-tu-manuscrito-confesiones-de-un-editor/"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "meta-web"
 }

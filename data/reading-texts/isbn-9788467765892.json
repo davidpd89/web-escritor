@@ -1,20 +1,29 @@
 {
   "id": "isbn-9788467765892",
-  "familia": "practico",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Taller guiado para los lectores desde 10 años que disfrutan transformando piedras en piezas decorativas con pautas paso a paso. Katie Cameron detalla ocho motivos metalizados en 24 páginas.",
+      "texto": "A partir de 10 años, encaja con los chavales que disfrutan pintando a mano. Katie Cameron propone ocho diseños sobre la piedra con sus explicaciones breves y los materiales incluidos en la caja.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "autores",
-        "numero_paginas"
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Con 24 páginas en tapa blanda, la extensión es mínima y funciona como taller puntual. El formato acompaña bien la franja desde los 10 años al centrarse en pautas directas.",
+      "evidencias": [
+        "numero_paginas",
+        "formatos_disponibles",
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el oficio decorativo y la autoría de Katie Cameron con Mandalas en piedra, pero acota el acabado a destellos metálicos. Difiere de Animales en piedra al centrarse en el patrón ornamental y no en figuras de fauna.",
+      "texto": "Comparte el enfoque práctico de Mandalas en piedra, pero especifica acabados metálicos sobre los cantos. Frente a Animales en piedra, prescinde de figuras figurativas para centrarse en patrones geométricos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -28,6 +37,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9705bd343bf45ab8",
+  "fuente_hash": "79132a7497f8b572",
   "origen": "gemini-web"
 }

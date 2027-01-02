@@ -1,59 +1,76 @@
 {
   "slug": "fundacion-banco-santander",
   "identificado": true,
-  "intro": "Fundación Banco Santander es el sello editorial y la fundación cultural de Grupo Santander, creada en 1992 con sede en Madrid. Su actividad editorial publica libros de literatura, historia, biografías, filosofía y arte, con especial atención a la recuperación de archivos, epistolarios y ediciones académicas o de divulgación vinculadas a sus programas culturales.",
-  "historia": "La Fundación Banco Santander nació en 1992 como institución cultural del Grupo Santander en Madrid, ampliando con el tiempo su patronato y líneas de mecenazgo hacia la música, la historia, la literatura, la ciencia, el medio ambiente y la acción social. Desde 2009 cuenta con Borja Baselga como director gerente.\n\nDentro de su programa cultural, el sello edita volúmenes vinculados a exposiciones, patrimonio y estudios históricos, además de rescates de textos y correspondencia. Entre sus publicaciones figuran títulos como Sebastián Martínez: Más que el amigo de Goya, de José Juan Ruiz y Lesley Crewdson, y La fábula mística: Textos esenciales: 57, de Vicente Fatone, junto a trabajos sobre figuras literarias como Vicente Aleixandre y antologías de escritoras del exilio.\n\nSu catálogo se articula en líneas de investigación, biografía y literatura que conviven con otras iniciativas de la entidad, como la Cátedra vinculada a la Fundación Albéniz, programas de conservación marina o convocatorias de premios de patrimonio y territorio.",
+  "intro": "Fundación Banco Santander es la fundación cultural de Grupo Santander, creada en 1992 con sede en Madrid. Como sello editorial publica libros de literatura en español, historia de España e Iberoamérica de los siglos XVI al XVIII, biografías, filosofía y arte, vinculados a sus programas de cultura, educación y acción social.",
+  "historia": "La Fundación Banco Santander se creó en 1992 como fundación cultural de Grupo Santander, con sede en Madrid. Desde 2009 la dirige Borja Baselga. Su actividad se organiza en tres líneas, cultura, educación y acción social, y dentro de la primera desarrolla programas de música, artes visuales, literatura e historia y patrimonio.\n\nEn literatura, en 1995 puso en marcha la Colección Obra Fundamental para recuperar obras de autores en español de finales del siglo XIX y del siglo XX difíciles de encontrar en librerías. En 2012 la amplió con los Cuadernos de Obra Fundamental, textos breves de cualquier género, entre ellos la correspondencia entre Carmen Laforet y Elena Fortún recogida en De corazón y alma. El catálogo incluye autores como Vicente Aleixandre, Gabriela Mistral, Ernestina de Champourcin y Vicente Fatone, además de volúmenes colectivos como Doce filosofías para un nuevo mundo, de 2024.\n\nEn 2021 creó la Colección Historia Fundamental, dedicada a episodios, personajes y escritos de la realidad española e iberoamericana entre los siglos XVI y XVIII. Su primer volumen fue Espejos de príncipes y avisos a princesas, de Alfredo Alvar Ezquerra. De esa línea deriva Biografías de Historia Fundamental, con títulos como Sebastián Martínez. Más que el amigo de Goya, de José Juan Ruiz y Lesley Crewdson.",
   "fundacion": 1992,
   "colecciones": [
     {
       "nombre": "Colección Obra Fundamental",
-      "descripcion": "Reúne ediciones literarias, recuperaciones de textos y estudios críticos promovidos por la fundación."
+      "descripcion": "Recupera obras olvidadas o descatalogadas de autores en español de finales del siglo XIX y del siglo XX."
+    },
+    {
+      "nombre": "Cuadernos de Obra Fundamental",
+      "descripcion": "Publica desde 2012 textos breves de cualquier género, como cartas, diarios y ensayos, de autores de ese mismo ámbito."
     },
     {
       "nombre": "Colección Historia Fundamental",
-      "descripcion": "Publica obras de investigación histórica y divulgación, incluyendo estudios sobre patrimonio y poder."
+      "descripcion": "Reúne estudios sobre hechos, temas y personajes de España e Iberoamérica entre los siglos XVI y XVIII."
     },
     {
       "nombre": "Colección Biografías de Historia Fundamental",
-      "descripcion": "Dedica volúmenes monográficos a personajes históricos, políticos y culturales."
+      "descripcion": "Dedica volúmenes monográficos a personajes históricos de los siglos XVI al XVIII."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo pertenece Fundación Banco Santander?",
-      "respuesta": "Pertenece a Grupo Santander como su fundación cultural, con sede en Madrid."
+      "respuesta": "Es la fundación cultural de Grupo Santander, con sede en Madrid."
     },
     {
-      "pregunta": "¿Cuándo se fundó y quién dirige la institución?",
-      "respuesta": "La Fundación Banco Santander fue fundada en 1992 y cuenta con Borja Baselga como director gerente desde 2009."
+      "pregunta": "¿Cuándo se fundó Fundación Banco Santander y quién la dirige?",
+      "respuesta": "Se fundó en 1992 y desde 2009 la dirige Borja Baselga."
     },
     {
-      "pregunta": "¿Qué tipo de libros publica el sello?",
-      "respuesta": "Edita principalmente obras de historia, biografías, filosofía, literatura y catálogos o estudios vinculados al patrimonio cultural."
+      "pregunta": "¿Qué es la Colección Obra Fundamental?",
+      "respuesta": "Es su colección literaria, creada en 1995 para recuperar obras de autores en español de finales del siglo XIX y del siglo XX difíciles de encontrar. Desde 2012 se complementa con los Cuadernos de Obra Fundamental."
     },
     {
-      "pregunta": "¿Qué colecciones tiene registradas su catálogo?",
-      "respuesta": "Entre sus líneas figuran Colección Obra Fundamental, Colección Historia Fundamental y Colección Biografías de Historia Fundamental."
+      "pregunta": "¿Qué publica la Colección Historia Fundamental?",
+      "respuesta": "Estudios y biografías sobre España e Iberoamérica entre los siglos XVI y XVIII. Empezó en 2021 con Espejos de príncipes y avisos a princesas, de Alfredo Alvar Ezquerra."
+    },
+    {
+      "pregunta": "¿Qué autores ha publicado Fundación Banco Santander?",
+      "respuesta": "Entre otros, Vicente Aleixandre, Gabriela Mistral, Ernestina de Champourcin, Carmen Laforet, Elena Fortún y Vicente Fatone, además de historiadores como Alfredo Alvar Ezquerra y José Luis Villacañas."
     }
   ],
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://www.fundacionbancosantander.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Fundación Banco Santander - Wikipedia",
       "url": "https://es.wikipedia.org/wiki/Fundaci%C3%B3n_Banco_Santander"
     },
     {
+      "titulo": "Literatura en Fundación Banco Santander",
+      "url": "https://www.fundacionbancosantander.com/en/culture/literature"
+    },
+    {
+      "titulo": "Historia y Patrimonio de Fundación Banco Santander",
+      "url": "https://www.fundacionbancosantander.com/en/culture/historia"
+    },
+    {
+      "titulo": "Nace la Colección Historia Fundamental",
+      "url": "https://www.fundacionbancosantander.com/en/press/2021/nace-la-coleccion-historia-fundamental"
+    },
+    {
       "titulo": "Fundación Banco Santander - Todos tus libros",
       "url": "https://www.todostuslibros.com/editoriales/fundacion-banco-santander_179813"
-    },
-    {
-      "titulo": "Colección Obra Fundamental de Fundación Banco Santander",
-      "url": "https://www.fundacionbancosantander.com/es/fundacion/memorias/memoria-online-2021/cultura/literatura/cof"
-    },
-    {
-      "titulo": "Colección Historia Fundamental de Fundación Banco Santander 2021",
-      "url": "https://www.fundacionbancosantander.com/es/fundacion/memorias/memoria-online-2021/cultura/historia-y-patrimonio/chf"
     }
   ],
-  "fecha_revision": "2026-12-27",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }

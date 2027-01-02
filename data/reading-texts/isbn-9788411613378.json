@@ -1,52 +1,42 @@
 {
   "id": "isbn-9788411613378",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Decimocuarto volumen de Inuyasha para quienes buscan la continuidad de la campaña y los secretos de linaje. Rumiko Takahashi, traducida por Daruma Serveis Lingüistics S.L., aprieta el cerco de Naraku sobre el grupo.",
+      "texto": "Desde los 9 años, Inuyasha continúa una aventura de fantasía que requiere conocer los acontecimientos anteriores de la serie. Este volumen sigue la búsqueda de la Joya de las Cuatro Almas y aumenta la presión de Naraku sobre el grupo. Las revelaciones sobre Inuyasha y Sesshomaru añaden conflictos familiares a los enfrentamientos.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Inuyasha está recomendado a partir de 9 años y este tomo reúne 336 páginas de manga shōnen. Su posición como volumen 14 exige seguir una historia ya avanzada, con personajes y rivalidades establecidos. La traducción de Daruma Serveis Lingüistics S.L. acompaña una entrega centrada en combates y revelaciones del pasado.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "numero_paginas",
+        "genero_amazon",
         "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de 9 años, los choques con esbirros y las pruebas personales de Sango y Miroku piden cierta madurez lectora. Sus 336 páginas en rústica sostienen un bloque largo de continuidad.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La recuperación de los fragmentos de la Joya de las Cuatro Almas se complica con nuevas revelaciones sobre Inuyasha y Sesshomaru. Naraku intensifica el choque de sus esbirros mientras Sango y Miroku afrontan sus propios dilemas. Es una entrega de desgaste coral que cruza la urgencia de la misión con los límites de cada aliado.",
-      "evidencias": [
-        "sinopsis_editorial",
-        "saga_amazon",
-        "titulo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Prepara el terreno para Inuyasha nº 16/30 en la presión de Naraku, pero conserva un reparto de escaramuzas más abierto. Respecto a Inuyasha nº 05/30, abandona el arranque de viaje para profundizar en el pasado de los hermanos.",
+      "texto": "Inuyasha nº 13 precede directamente a este volumen y mantiene la continuidad de las aventuras de Inuyasha y Kagome. Inuyasha nº 15 prolonga la misma historia de fantasía y romance. El tomo 14 ocupa el tramo intermedio, marcado por la intervención de Naraku y los nuevos datos sobre el pasado de Inuyasha y Sesshomaru.",
       "evidencias": [
         "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial"
       ],
-      "enlaces": [
-        "isbn-9788411617826",
-        "isbn-9788411402842"
-      ]
+      "enlaces": []
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "eaef84665955dadd",
-  "origen": "gemini-web"
+  "fuente_hash": "ec550d586c3ead1d",
+  "origen": "copilot-web"
 }
