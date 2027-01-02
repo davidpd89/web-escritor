@@ -42,15 +42,25 @@ def falsa(metodo, url, token, cuerpo=None):
                           'impressions': 70, 'ctr': 0.0286}]}
     if not dims:
         return {'rows': [{'clicks': 10, 'impressions': 900, 'ctr': 0.011, 'position': 12.3}]}
-    clave = 'libros | autores' if dims == ['query'] else 'https://davidportodiaz.com/recomendaciones/libro-a/'
-    return {'rows': [dict(FILA, keys=[clave]), dict(FILA, keys=['lejos'], position=35)]}
+    claves = {'query': 'libros | autores', 'page': 'https://davidportodiaz.com/recomendaciones/libro-a/'}
+    return {'rows': [dict(FILA, keys=[claves.get(d, d) for d in dims]),
+                     dict(FILA, keys=['lejos' for _ in dims], position=35)]}
 
 
 class GscRendimientoTest(unittest.TestCase):
     def test_oportunidades_solo_posicion_5_a_20_por_impresiones(self):
-        filas = [dict(FILA, keys=['a'], impressions=10), dict(FILA, keys=['b'], impressions=90),
-                 dict(FILA, keys=['c'], position=2), dict(FILA, keys=['d'], position=21)]
-        self.assertEqual([f['keys'][0] for f in gsc.oportunidades(filas)], ['b', 'a'])
+        filas = [dict(FILA, keys=['a', '/a/'], impressions=10), dict(FILA, keys=['b', '/b/'], impressions=90, clicks=0),
+                 dict(FILA, keys=['c', '/c/'], position=2), dict(FILA, keys=['d', '/d/'], position=21)]
+        self.assertEqual([f['keys'][0] for f in gsc.oportunidades(filas)], ['/b/', '/a/'])
+
+    def test_oportunidades_junta_las_busquedas_de_una_pagina(self):
+        filas = [dict(FILA, keys=[q, '/reset/'], impressions=n, clicks=1, position=p)
+                 for q, n, p in (('reset libro', 100, 6), ('reset', 300, 10), ('reset roca', 50, 6), ('reset pdf', 50, 6))]
+        [o] = gsc.oportunidades(filas + [dict(FILA, keys=['otra', '/otra/'], impressions=400)], tope=1)
+        self.assertEqual((o['impressions'], o['clicks'], o['total_consultas']), (500, 4, 4))
+        self.assertAlmostEqual(o['position'], 8.4)
+        self.assertEqual(o['consultas'], ['reset', 'reset libro', 'reset pdf'])
+        self.assertIn('| /reset/ — reset, reset libro, reset pdf y 1 más | 4 | 500 |', gsc.informe([], [], [], [o], []))
 
     def test_muestra_incluye_fijas_y_es_reproducible(self):
         urls = [f'https://davidportodiaz.com/r/{i}/' for i in range(50)]
@@ -164,7 +174,8 @@ class GscRendimientoTest(unittest.TestCase):
             self.assertEqual(rc, 0)
             self.assertEqual(fuera, 2)
             datos = json.loads(salida.read_text(encoding='utf-8'))
-            self.assertEqual([f['keys'][0] for f in datos['oportunidades']], ['libros | autores'])
+            self.assertEqual([(f['keys'], f['consultas']) for f in datos['oportunidades']],
+                             [(['https://davidportodiaz.com/recomendaciones/libro-a/'], ['libros | autores'])])
             texto = resumen.read_text(encoding='utf-8')
             self.assertIn('Clics 10', texto)
             self.assertIn(r'libros \| autores', texto)
