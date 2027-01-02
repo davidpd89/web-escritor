@@ -130,6 +130,11 @@ class Fuentes(unittest.TestCase):
             self.assertEqual((r['web'], r['ia']), ({'clics': 1}, None))
             self.assertIn('pendiente', r)
             self.assertNotIn('pendiente', v.leer_gsc(dt.date(2026, 5, 9), dt.date(2026, 5, 15)))
+            fallan.clear()
+            fallan.add('discover')
+            r = v.leer_gsc(dt.date(2026, 12, 19), dt.date(2026, 12, 25))
+            self.assertEqual((r['web'], r['image'], r['discover']), ({'clics': 1}, {'clics': 1}, None))
+            self.assertIn('Discover', r['pendiente'])
             fallan.add(None)
             with self.assertRaises(v.SinDatos):
                 v.leer_gsc(dt.date(2026, 12, 19), dt.date(2026, 12, 25))

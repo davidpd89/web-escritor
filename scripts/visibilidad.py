@@ -160,6 +160,12 @@ def leer_gsc(a, b):
             out['ia'] = bloque('generativeAi')
         except SinDatos as e:
             out['pendiente'] = f'funciones de IA: {e}'  # se guarda la web y la semana se vuelve a pedir
+    for tipo, nombre in gsc.SUPERFICIES.items():
+        try:
+            out[tipo] = bloque(tipo)
+        except SinDatos as e:
+            out[tipo] = None
+            out['pendiente'] = '; '.join(filter(None, (out.get('pendiente'), f'{nombre}: {e}')))
     return out
 
 
@@ -659,7 +665,8 @@ def _informe_google(h):
     d = h['semanas'][s]['gsc']
     out = [f'## Google: aparición y clics ({_rango(s)})', '']
     filas = []
-    for clave, nombre in (('web', 'Búsqueda web'), ('ia', 'Funciones de IA (AI Overviews, AI Mode)')):
+    for clave, nombre in (('web', 'Búsqueda web'), ('ia', 'Funciones de IA (AI Overviews, AI Mode)'),
+                          *gsc.SUPERFICIES.items()):
         b = d.get(clave)
         if not b:
             continue
