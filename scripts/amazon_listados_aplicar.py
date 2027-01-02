@@ -17,7 +17,7 @@ from datetime import date
 
 import amazon_listados
 from reparar_en_origen import fecha_publicacion_imposible
-from reading_amazon_market import EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, isbn10, key
+from reading_amazon_market import asin_from_url, EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, isbn10, key
 from reading_taxonomy import CHILD_ID, CHILD_ROOTS, normalize_text
 
 PORTADA = 'https://m.media-amazon.com/images/I/{}.jpg'
@@ -184,12 +184,13 @@ def unir(ficha, listado):
     junto['amazon'] = {**listado['amazon'], **(ficha.get('amazon') or {})}
     datos = dict(ficha.get('ficha') or {})
     # El precio más reciente de los dos, con su fecha y solo si es el mismo ASIN (el listado no da precio de audiolibro).
+    # Cada precio conserva su propia fecha: se une más de una vez (fila del listado y repesca por ASIN).
     dia = str(ficha.get('fecha') or '')[:10]
     precios = dict(datos.get('precios') or {})
-    fechas = {f: dia for f in precios}
+    fechas = {f: (datos.get('precios_fecha') or {}).get(f, dia) for f in precios}
     for fmt, centimos in listado['ficha']['precios'].items():
         visto = listado['ficha']['precios_fecha'][fmt]
-        if fmt not in precios or (visto > dia and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
+        if fmt not in precios or (visto > fechas[fmt] and listado['amazon'].get(fmt) == junto['amazon'].get(fmt)):
             precios[fmt], fechas[fmt] = centimos, visto
     datos.update(precios=precios, precios_fecha=fechas)
     nueva = listado['ficha'].get('fecha_publicacion')
@@ -267,7 +268,14 @@ def aplicar_categorias(book, record):
     return puestos
 
 
-def combinar(fichas, filas, libros, arbol=None):
+def registro_de_precio(fmt, oferta):
+    """Precio de una oferta preguntada por su ASIN (amazon_lotes) con la forma de un registro del listado."""
+    asin, visto = oferta['asin'], oferta['visto']
+    return {'estado': 'ok', 'asin': asin, 'fecha': visto + 'T00:00:00', 'fuente': 'listado', 'amazon': {fmt: asin},
+            'ficha': {'precios': {fmt: oferta['precio_centimos']}, 'precios_fecha': {fmt: visto}}}
+
+
+def combinar(fichas, filas, libros, arbol=None, precios=None):
     """Registros de la ficha por id de libro + los del listado de los libros del catálogo (por ISBN-13)."""
     por_isbn = {b['isbn13']: b['id'] for b in libros if b.get('isbn13') and b.get('id')}
     junto = dict(fichas)
@@ -275,6 +283,16 @@ def combinar(fichas, filas, libros, arbol=None):
         if (bid := por_isbn.get(isbn)) and (nuevo := registro(fila, arbol)):
             con_fecha(nuevo, fila, isbn)
             junto[bid] = unir(junto.get(bid), nuevo)
+    if precios is None:
+        precios = amazon_listados._leer(amazon_listados.PRECIOS_ASIN, {})
+    # Solo para el ASIN que la oferta del libro tiene hoy: si cambió desde que se preguntó, ese precio es de otra edición.
+    actuales = {b.get('id'): {(o.get('formato'), asin_from_url(o.get('fuente_url') or o.get('url')))
+                              for o in b.get('formatos_compra') or []} for b in libros}
+    for isbn, ofertas in precios.items():
+        if bid := por_isbn.get(isbn):
+            for fmt, oferta in ofertas.items():
+                if oferta.get('precio_centimos') and (fmt, oferta.get('asin')) in actuales[bid]:
+                    junto[bid] = unir(junto.get(bid), registro_de_precio(fmt, oferta))
     return junto
 
 

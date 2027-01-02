@@ -66,8 +66,10 @@ class Lotes(unittest.TestCase):
         self.assertEqual({i: f['asin'] for i, f in filas.items()}, {A: '8408000004', C: 'B0AAAAAAA1', D: 'B0AAAAAAA2'})
         self.assertNotIn('nodos', filas[A])
         # Ni los vistos ni el que Amazon no enseñó se vuelven a pedir hasta que toque.
-        self.assertEqual(lotes.poner_cola(libros, '2026-12-26'), 0)
-        self.assertEqual(lotes.poner_cola(libros, '2026-12-27'), 4)
+        lotes.poner_cola(libros, '2026-12-26')
+        self.assertEqual(len(lotes.cola), 0)  # la oferta sin precio va por la repesca, no otra vez por ISBN
+        lotes.poner_cola(libros, '2026-12-27')
+        self.assertEqual(len(lotes.cola), 4)
 
     def test_lo_ya_visto_no_se_pide_y_una_fila_sin_tarjeta_si(self):
         with open(amazon_listados.FONDO, 'w', encoding='utf-8') as f:
@@ -115,6 +117,58 @@ class Lotes(unittest.TestCase):
         propia = amazon_lotes.repartir({A: fila}, {}, {B: libro(B, 'Uno')})[B]
         self.assertEqual(propia['asin'], '8408000012')
         self.assertNotIn('imagen', propia)
+
+
+def oferta(formato, asin, **mas):
+    return {'formato': formato, 'fuente_url': f'https://www.amazon.es/dp/{asin}', **mas}
+
+
+class Repesca(unittest.TestCase):
+    def setUp(self):
+        Lotes.setUp(self)
+        antes = amazon_listados.PRECIOS_ASIN
+        amazon_listados.PRECIOS_ASIN = amazon_listados.FONDO.with_name('precios-asin.json')
+        self.addCleanup(setattr, amazon_listados, 'PRECIOS_ASIN', antes)
+
+    def test_solo_las_ofertas_sin_precio_y_nunca_el_audiolibro(self):
+        libros = [{**libro(A, 'Uno'), 'formatos_compra': [
+            oferta('tapa-blanda', '8408000004', precio_centimos=1000, fecha_verificacion='2027-01-02'),
+            oferta('ebook', 'B0AAAAAAA1'), oferta('audiolibro', 'B0AAAAAAA2'),
+            oferta('tapa-dura', '8408000012', precio_centimos=2000, fecha_verificacion='2026-12-20')]}]
+        trozos = amazon_lotes.sin_precio(libros, {}, '2027-01-02', set())
+        self.assertEqual(trozos, [('digital-text', [('B0AAAAAAA1', A, 'ebook')]), ('stripbooks', [('8408000012', A, 'tapa-dura')])])
+        self.assertEqual(amazon_lotes.sin_precio(libros, {}, '2027-01-02', {A}), [])
+
+    def test_guarda_aparte_no_toca_el_fondo_y_no_repregunta(self):
+        libros = [{**libro(A, 'Uno'), 'formatos_compra': [oferta('ebook', 'B0AAAAAAA1'), oferta('ebook', 'B0AAAAAAA2')]}]
+        libros.append({**libro(B, 'Dos'), 'formatos_compra': [oferta('ebook', 'B0AAAAAAA3')]})
+        pagina = {'tarjetas': [{'asin': 'B0AAAAAAA1', 'formatos': [{'asin': 'B0AAAAAAA1', 'precio': '4,99'}]},
+                               {'asin': 'B0AAAAAAA9', 'formatos': [{'asin': 'B0AAAAAAA9', 'precio': '1,00'}]}]}
+        lotes = amazon_lotes.Lotes(Lector([pagina]), pausa=(0, 0))
+        lotes.repesca = amazon_lotes.sin_precio(libros, {}, '2027-01-02', set())
+        self.assertTrue(lotes.pendiente())
+        self.assertEqual(lotes.turno('2027-01-02'), 'lote')
+        self.assertIn('i=digital-text', lotes.lector.urls[0])
+        self.assertFalse(amazon_listados.FONDO.exists())
+        guardado = amazon_listados._leer(amazon_listados.PRECIOS_ASIN, {})
+        self.assertEqual(guardado[B]['ebook'], {'asin': 'B0AAAAAAA3', 'visto': '2027-01-02'})
+        self.assertEqual(amazon_lotes.sin_precio(libros[1:], guardado, '2027-01-20', set()), [])  # sin precio: un mes
+        self.assertTrue(amazon_lotes.sin_precio(libros[1:], guardado, '2027-02-05', set()))
+
+    def test_el_precio_llega_al_registro_sin_pisar_uno_mas_nuevo(self):
+        libros = [{'id': 'x', 'isbn13': A, 'formatos_compra': [oferta('ebook', 'B0AAAAAAA1')]}]
+        ficha = {'estado': 'ok', 'fecha': '2026-12-20', 'amazon': {'ebook': 'B0AAAAAAA1'}, 'ficha': {'precios': {'ebook': 900}}}
+        nuevo = {A: {'ebook': {'asin': 'B0AAAAAAA1', 'visto': '2027-01-02', 'precio_centimos': 499}}}
+        junto = aplicar.combinar({'x': ficha}, {}, libros, precios=nuevo)['x']['ficha']
+        self.assertEqual((junto['precios'], junto['precios_fecha']), ({'ebook': 499}, {'ebook': '2027-01-02'}))
+        fila = {'asin': 'B0AAAAAAA1', 'visto': '2027-01-03', 'formatos': [
+            {'asin': 'B0AAAAAAA1', 'nombre': 'Versión Kindle', 'precio_centimos': 299}]}
+        junto = aplicar.combinar({'x': ficha}, {A: fila}, libros, precios=nuevo)['x']['ficha']
+        self.assertEqual(junto['precios'], {'ebook': 299})
+        solo = aplicar.combinar({}, {}, libros, precios=nuevo)['x']
+        self.assertEqual((solo['amazon'], solo['fuente']), ({'ebook': 'B0AAAAAAA1'}, 'listado'))
+        cambiado = [{**libros[0], 'formatos_compra': [oferta('ebook', 'B0AAAAAAA9')]}]  # la oferta cambió de ASIN
+        self.assertEqual(aplicar.combinar({}, {}, cambiado, precios=nuevo), {})
 
 
 class PrecioReciente(unittest.TestCase):
