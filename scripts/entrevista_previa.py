@@ -71,7 +71,7 @@ def fotografia(slug: str, puerto: int, salida: Path) -> None:
                     pagina.evaluate(f'scrollTo(0,{y})')
                     pagina.wait_for_timeout(100)
                 if pagina.get_by_text('Ahora no').count() and pagina.get_by_text('Ahora no').first.is_visible():
-                    pagina.get_by_text('Ahora no').first.click()
+                    pagina.get_by_text('Ahora no').first.dispatch_event('click')
                 pagina.evaluate('scrollTo(0,0)')
                 pagina.wait_for_timeout(1500)
                 pie = pagina.evaluate("Math.round(document.querySelector('main').getBoundingClientRect().bottom)")
