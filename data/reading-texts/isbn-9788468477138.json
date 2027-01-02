@@ -1,47 +1,43 @@
 {
   "id": "isbn-9788468477138",
-  "familia": "narrativa",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a lectoras y lectores de manga a partir de los 9 años que siguen a Detective Conan en su tomo 15. Los detectives infantiles conocen en la policía a la detective Miwako Seto y al detective Takagi.",
+      "texto": "A partir de los 9 años, el tomo 15 de Detective Conan continúa la serie con nuevos casos de asesinato. La investigación de un robo bancario deriva en una muerte misteriosa y después llega otra visita de Hatori. Es una lectura para quienes ya siguen las pesquisas de Conan y conocen a sus compañeros.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial",
-        "titulo"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 9 años hay un robo a una sucursal del banco de Tokio en Haido y una mujer atacada mientras su marido habla con ella por teléfono. Cuando llegan a la vivienda, ella ya está muerta en unas circunstancias muy misteriosas.",
-      "evidencias": [
-        "edad_recomendada",
+        "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Resuelto ese enigma, Hatori, el mejor detective juvenil de Osaka, llega a Tokio para una boda con su amiga Kazuha. Tras el turismo, los chicos van a la mansión de los futuros esposos con Conan, Ran y Mouri.",
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 9 años, este volumen reúne material de los números 29 y 30 de Meitantei conan. Sus 392 páginas permiten seguir varios casos dentro de una misma entrega, con interrogatorios policiales y una víctima mortal. El formato manga shōnen combina la investigación detectivesca con una narración gráfica continuada.",
       "evidencias": [
+        "edad_recomendada",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Detective Conan nº 13 también lleva a Conan, Ran y Mouri a vérselas con un asesino en serie durante su visita a Osaka. Este tomo 15 trae a Hatori a Tokio y arranca en la comisaría con el robo del banco.",
+      "texto": "Detective Conan - New Edition 14 y Detective Conan nº 16 pertenecen a la misma serie de Gosho Aoyama. El primero ofrece una entrega anterior y el segundo continúa después de este volumen. Aquí destacan la investigación de una muerte vinculada a un banco de Tokio y la llegada de Hatori para asistir a una boda.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788416401338"
+        "isbn-9788468477107",
+        "isbn-9788468477299"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f8ecba18a5bf32cb",
-  "origen": "meta-web"
+  "fuente_hash": "e1973c6bcdb0bcc7",
+  "origen": "copilot-web"
 }

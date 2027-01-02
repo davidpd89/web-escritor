@@ -4,38 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Recomendable para lectores a partir de 14 años interesados en los clásicos del terror gótico y en los dilemas éticos de la ciencia. La novela sigue el intento de un estudiante de medicina de crear vida artificial y las consecuencias que desencadena su experimento.",
+      "texto": "A partir de 14 años y en 256 páginas ilustradas, este clásico de Mary Shelley convence a quienes buscan horror gótico con dilema moral. Plantea el coste de fabricar vida en tapa dura, tapa blanda, Kindle o audiolibro. Resulta idóneo para releer el mito con apoyo visual.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "edad_recomendada",
+        "numero_paginas",
+        "formatos_disponibles",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La edad recomendada es a partir de 14 años. El argumento contiene elementos de terror, creación de vida a partir de restos humanos y consecuencias trágicas derivadas de la experimentación científica.",
+      "texto": "Recomendada desde los 14 años, expone las consecuencias devastadoras de un experimento médico sin freno y el rechazo de su criatura. La inquietud nace más de la culpa y la ética científica que del sobresalto fácil. Sus 256 páginas sostienen un clima sombrío continuo.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "genero_amazon"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La obra plantea un conflicto entre la ambición científica y la responsabilidad sobre las consecuencias de crear vida. El experimento del protagonista da lugar a una criatura cuya existencia desencadena el núcleo trágico de la narración.",
+      "texto": "Nacida del reto literario junto al lago Ginebra, la novela sigue a un joven estudiante de medicina desbordado por su obra. El conflicto enfrenta ambición científica y responsabilidad.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frankenstein o el moderno Prometeo presenta la historia original de la criatura y su creador, por lo que comparte el argumento de esta novela. Frankenstein (Novela gráfica) conserva el conflicto científico y la creación de vida, pero lo traslada al lenguaje narrativo de la novela gráfica.",
+      "texto": "Frente a Frankenstein (Novela gráfica), ofrece la extensión literaria ilustrada en vez de la síntesis en viñetas. Con Frankenstein: Ilustrado por Fernando Vicente comparte el formato de clásico acompañado.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491056355",
         "isbn-9788418260179",
         "isbn-9788410043985",
         "isbn-9788483088203"
@@ -45,6 +46,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "43d35d693a700703",
-  "origen": "chatgpt-web"
+  "fuente_hash": "3cc7438687fc3930",
+  "origen": "gemini-web"
 }

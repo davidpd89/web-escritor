@@ -4,45 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Pensada para quienes buscan una entrada abreviada y modernizada a las andanzas del hidalgo. Comprime el arco desde la salida del pueblo hasta Barcelona en 320 páginas, conservando el humor y la ironía de Cervantes. Funciona si prefieres una selección coherente en tapa blanda o audiolibro.",
-      "evidencias": [
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Recomendada a partir de 16 años, conserva la ironía y el desenlace triste de la derrota sin exigir el volumen completo. La lengua suavizada reduce parte del escollo sintáctico original.",
+      "texto": "A partir de los 16 años, esta selección permite leer las aventuras principales de Don Quijote como una historia completa. El relato sigue al hidalgo desde su salida del pueblo hasta su regreso derrotado de Barcelona. La modernización parcial del lenguaje facilita el acceso al humor y a los contrastes entre fantasía y realidad.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación comienza a los 16 años y el volumen tiene 320 páginas. La selección conserva episodios representativos y modifica ligeramente el lenguaje para hacerlo más accesible. La ironía y los cambios de perspectiva requieren atención, especialmente cuando la imaginación caballeresca del protagonista choca con las consecuencias de sus actos.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Selecciona episodios nucleares para sostener una curva cerrada de principio a fin. El interés descansa en el juego de puntos de vista y en la distancia afectiva hacia el protagonista.",
+      "texto": "Don Quijote abandona su pueblo para convertir sus fantasías caballerescas en experiencias reales. La selección enlaza sus aventuras hasta la derrota final en Barcelona y conserva una trayectoria narrativa completa. El humor surge de las diferencias entre lo que el protagonista cree vivir y las interpretaciones que ofrecen los demás personajes.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Frente a Los cuentos del Quijote, privilegia un hilo continuo de aventuras antes que piezas sueltas. Con La española inglesa comparte el pulso narrativo de la prosa cervantina, pero sustituye la intriga marítima por la sátira caballeresca.",
+      "texto": "El Quijote comparte la historia del hidalgo y su relación conflictiva con la realidad, mientras esta selección organiza los episodios principales en 320 páginas. La española inglesa también combina aventuras, peligros y encuentros inesperados, pero desarrolla una narración independiente. Don Quijote añade una ironía constante sobre la interpretación de los acontecimientos.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9788483437544",
-        "isbn-9788467585995",
-        "isbn-9788478446216"
+        "isbn-9788467585995"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "8ad8f66557791a99",
-  "origen": "gemini-web"
+  "fuente_hash": "f26729dca0c3a848",
+  "origen": "copilot-web"
 }

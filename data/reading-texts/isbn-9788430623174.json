@@ -1,18 +1,24 @@
 {
   "id": "isbn-9788430623174",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A quien le intriga la razón por la que confiamos en la persona que nos engaña le conviene el libro de Malcolm Gladwell. El autor compara el caso del espía del Pentágono con la confianza de Neville Chamberlain en Adolf Hitler y con los engaños de Bernie Madoff.",
+      "texto": "Un espía años sin detectar en el Pentágono interesa a quien disfruta los ensayos de Malcolm Gladwell con casos cruzados. Neville Chamberlain ante Adolf Hitler, Bernie Madoff, Amanda Knox, Sylvia Plath y Friends sirven para pensar cómo leemos a desconocidos.",
       "evidencias": [
-        "sinopsis_editorial",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Las pistas endebles con que juzgamos intenciones se examinan desde la historia, la psicología y la sociología. Gladwell entrevista, acumula ejemplos contraintuitivos y datos, y busca explicar por qué se nos da tan mal leer entre líneas a un extraño.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El clan de los bombarderos cuenta la Segunda Guerra Mundial desde el aire y sus dilemas tecnológicos. Sin conciencia estudia a los psicópatas que nos rodean; aquí el problema es leer pistas endebles sobre cualquier desconocido.",
+      "texto": "El clan de los bombarderos mantiene a Gladwell en la Segunda Guerra Mundial, contada desde el aire y sin desconocidos como eje. Sin conciencia se acerca al engaño desde los psicópatas de Robert D. Hare, un foco clínico frente a casos sociales variados.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -26,6 +32,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "76cb39e00efd2876",
+  "fuente_hash": "c7ae8f23914fa7e0",
   "origen": "meta-web"
 }

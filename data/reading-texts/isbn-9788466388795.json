@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El regreso de Miren Triggs interesa a seguidores de La chica de nieve y aficionados a los casos antiguos sin resolver. La investigación conecta la desaparición de Daniel Miller con un hallazgo criminal posterior, mediante una reconstrucción que recupera las consecuencias familiares del suceso.",
+      "texto": "Seguidores de Miren Triggs que vienen de La chica de nieve retoman aquí a la periodista del Manhattan Press. Junto a Jim Schmoer ayuda a Ben Miller a reconstruir la desaparición de Daniel.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Staten Island, 1981, y una investigación desarrollada en 2011 proporcionan los dos marcos temporales del misterio. La bicicleta abandonada y el cadáver con los labios sellados constituyen indicios separados que obligan a examinar nuevamente una desaparición del pasado.",
+      "texto": "Staten Island en 1981 y un cadáver de labios sellados en 2011 sostienen el enigma central. La bicicleta abandonada de Daniel Miller conecta dos casos separados por treinta años de silencio.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "La investigación de Miren Triggs se presenta en una edición limitada de Penguin Bolsillo con 448 páginas. El volumen incorpora una nueva historia del universo narrativo compartido con La chica de nieve y El juego del alma, en formato compacto.",
+      "texto": "Penguin Bolsillo recupera la novela de Javier Castillo en formato de bolsillo, también en tapa dura, tapa blanda, Kindle y audiolibro. Es la vía manejable para seguir el universo de Miren Triggs.",
       "evidencias": [
-        "titulo",
         "edicion",
-        "numero_paginas",
-        "sinopsis_editorial"
+        "formatos_disponibles",
+        "saga_amazon",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La continuidad del universo de Miren Triggs relaciona La grieta del silencio con El juego del alma. Ambos títulos forman parte del recorrido narrativo de la periodista, con una investigación específica en este volumen que enlaza una desaparición infantil y un asesinato posterior.",
+      "texto": "La chica de nieve abre el recorrido de Miren Triggs y El juego del alma lo continúa. Esta entrega vuelve a ella con un niño desaparecido en 1981 y un padre ex inspector del FBI.",
       "evidencias": [
-        "titulo",
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788466359184",
+        "isbn-9788491297420",
         "isbn-9788466393867"
       ]
     }
@@ -42,6 +44,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "beb716a581832691",
-  "origen": "chatgpt-web"
+  "fuente_hash": "56337c22a24fee79",
+  "origen": "meta-web"
 }

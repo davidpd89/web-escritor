@@ -4,35 +4,43 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a estudiosos del Borges joven que buscan textos de 1919 a 1929 en 462 páginas. La edición al cuidado de Sara Luisa del Carril se ofrece de segunda mano, con posibles marcas.",
+      "texto": "Interesa especialmente a lectores de Jorge Luis Borges que quieran conocer sus primeros años de escritura y seguir la evolución de su pensamiento literario. El volumen recupera materiales publicados entre 1919 y 1929, algunos de ellos dispersos o ausentes de recopilaciones posteriores. Su variedad permite acercarse tanto a la poesía como a la actividad periodística, crítica y ensayística del escritor.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "La recopilación reúne materiales escritos entre 1919 y 1929 que habían quedado dispersos o fuera de publicaciones posteriores. Incluye poemas, relatos, artículos periodísticos, traducciones, reseñas, prólogos, cartas y entrevistas. La disposición cronológica permite seguir el desarrollo de las primeras búsquedas literarias del autor durante esa década.",
+      "evidencias": [
+        "edicion",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "temas_y_enfoque",
-      "texto": "El arco 1919-1929 delimita una etapa anterior a la madurez cuentística más citada. Tapa dura con sobrecubierta ilustrada y formato de 24 cm lo acercan a consulta y colección.",
+      "texto": "La formación de una voz literaria ocupa el centro de estos textos tempranos. Borges reflexiona sobre las vanguardias, la metáfora, la poesía criolla, los barrios y las particularidades del idioma argentino. El conjunto permite observar cómo dialogan la búsqueda de nuevas formas expresivas y el interés por una tradición cultural propia.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Antología de la literatura fantástica reúne a Adolfo Bioy Casares, Jorge Luis Borges y Silvia Ocampo como antólogos. Textos Recobrados 1919-1929 se centra solo en Borges y en su primera década de escritura.",
+      "texto": "Poesía completa reúne la producción poética de Borges en un solo volumen, mientras Textos Recobrados ofrece una selección mucho más variada de materiales tempranos, entre ellos artículos, cartas, traducciones y relatos. El oro de los tigres representa otra aproximación a su escritura, pero este volumen tiene un interés particular para quienes quieren seguir cronológicamente la formación del autor y conocer textos que quedaron fuera de otras recopilaciones.",
       "evidencias": [
         "afines_catalogo",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788435017947"
+        "isbn-9788466345811",
+        "isbn-9791387846169"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d70f063fe785bd00",
-  "origen": "meta-web"
+  "fuente_hash": "9de6a78135b28421",
+  "origen": "chatgpt-web"
 }

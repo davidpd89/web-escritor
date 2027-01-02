@@ -4,32 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Indicado para lectores desde 9 años que empiezan a memorizar versos: Juan Ramón Jiménez, Federico García Lorca y Rafael Alberti suman 48 poemas en 112 páginas. Anaya Infantil y Juvenil lo edita en tapa blanda y bolsillo.",
+      "texto": "A partir de 9 años, esta antología permite a los lectores infantiles descubrir la poesía a través de cuarenta y ocho composiciones de tres autores. Los poemas tratan elementos cercanos, como el mar, las flores, los árboles y las estaciones. La sencillez de los versos y su facilidad para memorizarse favorecen tanto la lectura individual como el acercamiento acompañado a la poesía.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
-        "sinopsis_editorial",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Recomendado desde los 9 años, reúne 48 poemas en 112 páginas y se presenta en tapa blanda. La selección permite alternar lecturas breves y memorizar versos sin enfrentarse a una narración extensa. Su organización temática facilita escoger poemas relacionados con la naturaleza y los cambios de las estaciones.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "formatos_disponibles"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Federico Garcia Lorca para Niños comparte el acercamiento lírico a la infancia, pero se ciñe a un solo poeta y a capítulos temáticos. Poemas para niños chicos mantiene el tono lúdico con una selección más acotada.",
+      "texto": "Federico García Lorca para niños y jóvenes comparte el propósito de acercar la poesía de este autor al público infantil. La diferencia es que aquella selección se concentra en Lorca, mientras Mi primer libro de poemas reúne composiciones de tres escritores y amplía los temas a distintos elementos de la naturaleza. Federico Garcia Lorca para Niños también organiza sus poemas mediante apartados temáticos, pero mantiene un único autor.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788430593026",
-        "isbn-9788418753169"
+        "isbn-9788479607135",
+        "isbn-9788430593026"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b360b3f91e26b40f",
-  "origen": "gemini-web"
+  "fuente_hash": "3ba02dc76a7ca7ea",
+  "origen": "chatgpt-web"
 }

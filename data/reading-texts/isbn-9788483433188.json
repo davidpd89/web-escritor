@@ -4,17 +4,19 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, interesa a quienes leen los clásicos universales de misterio: Hyde entra en casa del doctor Jekyll. Robert Louis Stevenson llega en la traducción de Juan Antonio Molina Foix para Editorial Bambú.",
+      "texto": "A partir de 12 años y en Clásicos Universales, esta entrega de 144 páginas encaja con jóvenes que entran en el misterio gótico. Cuenta con traducción de Juan Antonio Molina Foix.",
       "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial",
+        "edad_recomendada",
+        "saga_amazon",
         "traduccion",
-        "genero_amazon"
+        "numero_paginas",
+        "autores"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "A partir de los 12 años, Hyde es capaz de cometer los crímenes más atroces y resulta repugnante para quien lo ve. La duda sobre lo que Jekyll oculta sostiene la inquietud de la lectura juvenil.",
+      "texto": "Pensada a partir de 12 años, gira en torno a la sospecha sobre un personaje capaz de crímenes atroces. Puede incomodar a lectores jóvenes sensibles a la violencia implícita.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -22,26 +24,27 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Un ser tan repugnante como Hyde parece amigo del respetable y ejemplar doctor Jekyll. Investigar a Hyde y su relación con el médico es el motor de este clásico de Robert Louis Stevenson.",
+      "texto": "Arranca con la extraña presencia de Hyde en casa del médico y plantea si la reputación de Jekyll oculta una complicidad. Sostiene la lectura mediante la duda investigativa.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La isla del tesoro se publicó por entregas entre 1881 y 1882 en la revista Young Folks. El extraño caso del Dr. Jekyll y Mr. Hyde se encierra en la relación del médico con Hyde.",
+      "texto": "Con El extraño caso del doctor Jekyll y el señor Hyde comparte la sospecha inicial del abogado Utterson, pero aquí el relato se enmarca en una colección juvenil. Frente a Dr. Jekyll y Mr. Hyde, esta edición ofrece un mayor desarrollo narrativo.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788494416019"
+        "isbn-9788414073346",
+        "isbn-9788484839507"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e091d0f49950e78c",
-  "origen": "meta-web"
+  "fuente_hash": "08febb8916dac551",
+  "origen": "gemini-web"
 }

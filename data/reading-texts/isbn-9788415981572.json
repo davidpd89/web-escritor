@@ -4,37 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El primer episodio de En órbitas extrañas ofrece a lectores juveniles una entrada breve en la ciencia ficción espacial. La protagonista es una astrobióloga de diez años cuyo viaje para reunirse con su madre acaba convirtiéndose en una experiencia de supervivencia lejos de su hogar.",
+      "texto": "Se recomienda a lectores jóvenes de ciencia ficción que empiezan una serie española por su primera entrega. Tanit, genio de diez años y astrobióloga más joven, viaja a la colonia de Thuis.",
       "evidencias": [
         "saga_amazon",
-        "sinopsis_editorial",
-        "genero_amazon"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "La expedición hacia una colonia situada a cincuenta años luz de la Tierra introduce el escenario científico de la aventura. Un acontecimiento inesperado transforma el viaje familiar en un conflicto de supervivencia que obliga a Tanit a desenvolverse sin la protección prevista.",
-      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Thuis está a cincuenta años-luz de la Tierra, donde su madre se fue dos años atrás. Algo horrible hará que Tanit tenga que cuidarse sola en un universo hostil, en solo 40 páginas.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "En orbitas extrañas: Volumen 1 contiene este mismo episodio dentro de una recopilación de la saga protagonizada por Tanit. La niña perdida permite comenzar la historia mediante una entrega independiente de 40 páginas, mientras que el volumen recopilatorio ofrece una lectura más extensa de sus aventuras.",
+      "texto": "En orbitas extrañas: Volumen 1 recopila este episodio con otros de la serie de Tanit. La niña perdida se lee suelta como primera entrega; En órbitas extrañas - Volumen 4 la sitúa perdida a 15,000 años-luz de su hogar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo",
-        "numero_paginas"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415981121"
+        "isbn-9788415981121",
+        "isbn-9788415981329",
+        "isbn-9788415981794",
+        "isbn-9788415981480",
+        "isbn-9788415981930"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "46a447ef4d22b515",
-  "origen": "chatgpt-web"
+  "fuente_hash": "03cd7e390663209f",
+  "origen": "meta-web"
 }

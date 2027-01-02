@@ -1,40 +1,42 @@
 {
   "id": "isbn-9788416489695",
-  "familia": "narrativa",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cautivará a quienes buscan un recorrido visual de autor por espacios marginales y escenas cotidianas cargadas de simbolismo. Ricardo Cavolo reúne sus estampas con un tono de reivindicación cercana.",
+      "texto": "Periferias interesa a quienes siguen la ilustración de Ricardo Cavolo y su manera de representar realidades poco visibles. El autor reúne distintas periferias para mostrar sus particularidades y defender su reconocimiento. La lectura combina imágenes con una mirada personal sobre los espacios y las culturas situados fuera del centro de atención.",
       "evidencias": [
-        "autores",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "titulo",
+        "autores"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La premisa consiste en mirar las periferias como territorios propios antes que como decorado secundario. Sus 272 páginas funcionan como galería personal más que como relato lineal.",
+      "modulo": "temas_y_enfoque",
+      "texto": "Las periferias aparecen como lugares y realidades con una identidad propia que merece ser conocida. Ricardo Cavolo adopta una posición explícita de defensa y reconocimiento, en lugar de observarlas desde la distancia. Su enfoque busca cambiar la percepción de aquello que suele quedar apartado de los relatos dominantes.",
       "evidencias": [
         "sinopsis_editorial",
-        "numero_paginas"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Comparte el trazo reconocible de Poeta en Nueva York, pero prescinde del poemario base para levantar un universo autónomo. Difiere de Don Quijote de la Mancha I, ligado a la ilustración de un clásico narrativo.",
+      "texto": "Romancero gitano y Poeta en Nueva York comparten la intervención visual de Ricardo Cavolo. En esos libros, sus ilustraciones reinterpretan la poesía de Federico García Lorca; en Periferias, el punto de partida es su propia visión de distintas realidades marginales. Los tres relacionan la imagen con una interpretación cultural, aunque parten de materiales diferentes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788410378124",
+        "isbn-9788417858407",
+        "isbn-9788419466242",
         "isbn-9791388220272",
-        "isbn-9788419466242"
+        "isbn-9791388220265"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "ba597d3c70fd47fd",
-  "origen": "gemini-web"
+  "fuente_hash": "01e986e25264024d",
+  "origen": "copilot-web"
 }

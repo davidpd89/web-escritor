@@ -4,36 +4,37 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Scarlett, joven dama sureña, interesa a quien acepta una novela muy larga de amor tormentoso. Margaret Mitchell ocupa 1060 páginas en esta edición de Círculo de Lectores.",
-      "evidencias": [
-        "afines_catalogo",
-        "numero_paginas",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Scarlett concentra una historia de amor tormentosa que Hollywood convirtió en un melodrama romántico, según cuenta el afín de la misma obra. La extensión de 1060 páginas marca el tipo de lectura: una dama sureña caprichosa sostiene el relato amoroso durante un recorrido muy largo.",
+      "texto": "Se recomienda a los lectores de novelas largas que quieren seguir la historia de Scarlett, la joven y caprichosa dama sureña de Margaret Mitchell. Sus 1060 páginas piden una lectura pausada y de fondo.",
       "evidencias": [
         "afines_catalogo",
         "numero_paginas"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Lo que el viento se llevó en nueva edición remite a la misma Scarlett y al Premio Pulitzer 1937. Tao Te King, de Lao-Tse, queda lejos: no comparte ni dama sureña ni melodrama romántico.",
+      "modulo": "encaje_documentado",
+      "texto": "Hollywood la convirtió en un melodrama romántico, pero su tormentosa historia de amor sostiene el volumen. La edición de Círculo de Lectores la presenta en tapa dura con sobrecubierta, de 22x14 cm.",
       "evidencias": [
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "Lo que el viento se llevó en su nueva edición subraya el Pulitzer de 1937 y a Scarlett. Esta edición de Círculo de Lectores suma 1060 páginas en tapa dura, mientras que La madre naturaleza ofrece otra novela de Emilia Pardo Bazán.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791387599553",
-        "isbn-9788467231892"
+        "isbn-9788422655060"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "26a0c40ea43b0fbb",
+  "fuente_hash": "b3259bd0c2aac19e",
   "origen": "meta-web"
 }

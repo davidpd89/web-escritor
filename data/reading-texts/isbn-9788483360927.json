@@ -4,31 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "560 páginas ocupa Rojo y negro-grandes clasicos-alba (Sin coleccion), de Stendhal, en Libsa. Su clasificación editorial reúne clásicos e historia junto a narrativa contemporánea, una combinación que lo sitúa como novela extensa de fondo histórico.",
+      "texto": "Recomendable para lectores adultos y jóvenes a partir de 14 años interesados en las novelas psicológicas sobre ambición, deseo y diferencias sociales. Julián Sorel intenta superar las limitaciones de su origen humilde mediante el talento, la adaptación y una voluntad de ascenso que entra en conflicto con sus sentimientos. La narración combina relaciones amorosas, aspiraciones personales y observación de las jerarquías sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "genero_amazon"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La recomendación editorial sitúa la lectura a partir de los 14 años. La novela contiene relaciones amorosas, deseo, ambición, conflictos de clase y tensiones vinculadas al poder social y religioso. Su extensión de 560 páginas y la profundidad psicológica del protagonista pueden exigir mayor experiencia lectora que una novela juvenil breve.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "lecturas_afines",
-      "texto": "Napoleón: Vida Y Momorias comparte autor, Stendhal, con Rojo y negro-grandes clasicos-alba (Sin coleccion). Frente a esa coincidencia de firma, Amok (Clásicos), de Stefan Zweig, cambia de autor y mantiene la referencia a Clásicos en su denominación.",
+      "modulo": "encaje_documentado",
+      "texto": "Julián Sorel procede de una familia humilde y aspira a alcanzar una posición social superior en una sociedad marcada por las diferencias de clase. Su entrada en una casa acomodada como preceptor inicia una trayectoria en la que las relaciones sentimentales y las oportunidades de promoción se mezclan. El paso por el seminario y su posterior relación con una familia aristocrática intensifican el conflicto entre sus deseos y las normas sociales.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "lecturas_afines",
+      "texto": "La cartuja de Parma comparte con Rojo y negro el interés de Stendhal por la novela realista y los conflictos humanos. Sin embargo, Rojo y negro desarrolla específicamente la ambición de un joven que intenta superar las barreras de su nacimiento y analiza las tensiones entre las distintas clases sociales. Napoleón: Vida y Momorias ofrece un contrapunto biográfico centrado en una figura histórica que también despierta la admiración del protagonista de Rojo y negro.",
+      "evidencias": [
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491054108",
-        "isbn-9791387833510"
+        "isbn-9788413374383",
+        "isbn-9788491054108"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "1a6b24b9d3c1fb31",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "2cec5d4f6571ce18",
+  "origen": "chatgpt-web"
 }

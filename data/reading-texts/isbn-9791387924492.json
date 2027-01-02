@@ -4,43 +4,45 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Una elección para lectores de comedia romántica que disfrutan de las rivalidades profesionales y los malentendidos sentimentales. La ambientación entre librerías añade un conflicto especialmente reconocible para quienes se interesan por las diferencias entre gustos literarios y formas de entender el negocio del libro.",
+      "texto": "Desde los 16 años, gustará a lectoras de comedia romántica con rivalidad laboral. Josie defiende la literatura seria y Ryan vende romance en la misma calle de Boston, y ambos compiten por quedarse tras la fusión de sus librerías.",
       "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La editorial recomienda esta novela desde los 16 años. Su conflicto gira alrededor de la competencia laboral, la incertidumbre ante una posible pérdida del empleo y una relación digital cuya identidad desconocen ambos protagonistas, dentro de un planteamiento de comedia romántica.",
+      "texto": "La recomendación empieza a los 16 años. El conflicto es amable: competencia por un ascenso, choques de carácter y una amistad anónima en un foro, sin violencia ni temas especialmente delicados en la premisa.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un enemies to lovers de oficina y libros: dos gerentes opuestos deben vender más que el otro durante un verano. A la rivalidad visible se suma el anonimato digital, porque cada uno confía en la misma persona sin saber quién es.",
+      "evidencias": [
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "La fusión de dos librerías obliga a Josie y Ryan a competir por conservar su puesto durante el verano. Mientras sus diferencias profesionales alimentan la rivalidad presencial, ambos desarrollan una amistad anónima por internet sin sospechar con quién están hablando.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "31 días para enamorarte comparte el marco estival y presenta las cartas como elemento distintivo de su propuesta romántica. La guerra de las librerías utiliza en cambio las conversaciones anónimas en un foro literario y una competición comercial para desarrollar el acercamiento sentimental.",
+      "texto": "El amor pende de un hilo comparte el romance contemporáneo de tono ligero y mucha circulación entre lectoras. Fairydale, en cambio, se anuncia como dark romance; esta novela se mueve en el extremo opuesto, con librerías, eventos y una competencia veraniega.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408312604"
+        "isbn-9788466676731",
+        "isbn-9788415955528"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9d2ec0e4dd9bf9e3",
-  "origen": "chatgpt-web"
+  "fuente_hash": "b87dcd7e7d616dc1",
+  "origen": "meta-web"
 }

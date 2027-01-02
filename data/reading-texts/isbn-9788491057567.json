@@ -4,33 +4,38 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La última novela de Jane Austen reúne 304 páginas para quienes busquen un tono más sombrío y contenido en su narrativa. Una mujer madura afronta el regreso de quien amó tras haber cedido a consejos ajenos. Conviene a lectores atentos al matiz psicológico.",
+      "texto": "Es para lectoras de Jane Austen que prefieren su novela más madura y crítica. Una mujer menospreciada reencuentra al hombre al que rechazó por persuasión ajena y debe luchar por una segunda oportunidad.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "autores"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada va de los 7 a los 10 años, aunque su protagonista es una mujer madura y su conflicto es amoroso y social. Lo delicado está en el desprecio familiar y en el despecho del hombre que reaparece.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El conflicto gira en torno a la reconstrucción de un vínculo roto cuando el reencuentro expone orgullo y resentimiento. La protagonista asume una iniciativa poco habitual en la época para reclamar su lugar. El relato pesa más por su melancolía que por el enredo coral.",
+      "texto": "La lectura es un romance de madurez y de sociedad: ella cedió una vez a la persuasión y ahora él vuelve rico, honorable y aún herido. La crítica a su época oscurece el tono frente a otras Austen.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Penguin Clásicos ofrece este bolsillo con introducción de Gillian Beer, cronología de la autora y la traducción de Manuel Ortega y Gasset. Aporta aparato crítico y contexto biográfico sobre una novela póstuma. Resulta útil para lecturas con anotaciones.",
+      "texto": "La edición icónica de bolsillo trae introducción de Gillian Beer, cronología detallada de la autora y traducción de Manuel Ortega y Gasset. Ese aparato ayuda a situar la novela póstuma de 1818 en la trayectoria de Austen.",
       "evidencias": [
         "edicion",
-        "editorial",
-        "traduccion",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "traduccion"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de Orgullo y prejuicio, aquí el cortejo inicial ya quedó frustrado años atrás y la tensión nace de la memoria y el reproche. Frente a Sentido y sensibilidad, reduce la amplitud familiar para centrarse en una espera más íntima.",
+      "texto": "La novela Orgullo y prejuicio, también en edición icónica, es la Austen más celebrada desde 1813, y Sentido y sensibilidad fue su primera publicada. Persuasión cierra su obra con una heroína madura y una segunda oportunidad más difícil.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -44,6 +49,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7afa1281e98b2bc1",
-  "origen": "gemini-web"
+  "fuente_hash": "4d55387296cc2e2f",
+  "origen": "meta-web"
 }

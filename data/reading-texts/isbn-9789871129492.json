@@ -4,48 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 7 a 10 años, niños que se acercan a Julio Verne tienen aquí su viaje submarino en edición juvenil. La presentación recuerda sus Voyages extraordinaires y obras como Cinco semanas en globo.",
+      "texto": "De 7 a 10 años, esta edición de Veinte mil leguas de viaje submarino ofrece una aproximación infantil a Julio Verne. Sus 126 páginas y la traducción de Vicente Guimeré presentan una de las aventuras vinculadas a los Voyages extraordinaires. La colección permite acercarse a la narrativa científica del autor francés mediante un volumen de extensión contenida.",
       "evidencias": [
         "edad_recomendada",
-        "autores",
+        "numero_paginas",
+        "traduccion",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Veinte mil leguas de viaje submarino aparece en la colección Clásicos para la Juventud con traducción de Vicente Guimeré. El volumen reúne 126 páginas y figura como una edición destinada a lectores de 7 a 10 años. La presentación utiliza un título bilingüe, con la denominación española y su equivalente inglés.",
+      "evidencias": [
+        "titulo",
+        "traduccion",
+        "edad_recomendada",
+        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "La recomendación de 7 a 10 años sitúa este volumen entre las lecturas infantiles de aventuras clásicas. Sus 126 páginas ofrecen una extensión menor que la de muchas ediciones completas de Julio Verne. La colección Clásicos para la Juventud identifica su orientación hacia lectores que comienzan a acercarse a obras tradicionales.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "titulo",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Cinco Ediciones y Contenidos lo publica en tapa dura dentro de Clasicos para la Juventud, con traducción de Vicente Guimeré. La redacción corre a cargo de Edinson Saguez en esta versión de 126 páginas.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "titulo",
-        "traduccion",
-        "otros_papeles",
-        "numero_paginas"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Entre los 7 y los 10 años, sus 126 páginas presentan el viaje submarino de Julio Verne en formato juvenil. La edición en tapa dura de Cinco Ediciones y Contenidos incluye traducción de Vicente Guimeré.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "titulo",
-        "autores",
-        "edicion",
-        "editorial",
-        "traduccion",
-        "afines_catalogo"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Mi biblioteca Julio Verne reúne en estuche Vuelta al mundo en 80 días y Veinte mil leguas de viaje submarino. Este volumen ofrece solo el viaje submarino, en la colección Clasicos para la Juventud.",
+      "texto": "Veinte mil leguas de viaje submarino, en Alfaguara Clásicos, presenta una edición íntegra ilustrada por Samuel Castaño. Esta versión de Clásicos para la Juventud tiene 126 páginas y una orientación infantil de 7 a 10 años. Mi biblioteca Julio Verne también acerca las aventuras del autor a lectores pequeños mediante un estuche con dos historias.",
       "evidencias": [
         "afines_catalogo",
+        "edad_recomendada",
+        "numero_paginas",
         "titulo"
       ],
       "enlaces": [
+        "isbn-9788420433615",
         "isbn-9788427256972"
       ]
     }
@@ -53,6 +53,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "fe21f37c645901ff",
-  "origen": "meta-web"
+  "fuente_hash": "58e734e8551da088",
+  "origen": "copilot-web"
 }

@@ -4,43 +4,42 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Desde los 12 años, se recomienda a lectores de fantasía clásica que disfruten de aventuras con significado moral. La amistad entre un niño de origen humilde y una personificación del viento permite explorar la bondad y el destino mediante situaciones extraordinarias.",
+      "texto": "Diamante y el Viento del Norte protagonizan una fantasía clásica recomendada desde los 12 años. El Londres victoriano sirve de punto de partida para un viaje sobrenatural en el que la amistad conduce a preguntas sobre la bondad y el destino. La historia combina episodios de aventura con reflexiones morales.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Los cantos pintados distinguen esta edición limitada de Más allá del viento del norte, presentada en tapa dura. La traducción corresponde a Joan Eloi Roca y las ilustraciones a Arthur Hughes. El volumen reúne el relato de Diamante y sus encuentros con el Viento del Norte en una presentación destinada a conservarse como edición ilustrada.",
+      "evidencias": [
+        "edicion",
+        "titulo",
+        "traduccion",
+        "otros_papeles",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Desde los 12 años, la historia de Diamante combina aventuras fantásticas y cuestiones sobre la generosidad y el destino. Sus 400 páginas permiten desarrollar el viaje y la relación con el Viento del Norte. La ambientación victoriana y el carácter simbólico de algunos episodios requieren una lectura atenta.",
+      "evidencias": [
+        "edad_recomendada",
+        "numero_paginas",
         "sinopsis_editorial",
         "genero_amazon"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Los cantos pintados y la encuadernación en tapa dura distinguen esta tirada limitada de la novela de George MacDonald. Incorpora las ilustraciones de Arthur Hughes y la traducción de Joan Eloi Roca, elementos relevantes para quienes buscan una presentación de colección.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "edicion",
-        "otros_papeles",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_formato",
-      "texto": "Recomendada desde los 12 años, sus 400 páginas permiten abordar una aventura fantástica de extensión considerable. La encuadernación rígida y las ilustraciones acompañan una lectura que puede repartirse en varias sesiones, tanto individuales como compartidas.",
-      "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "edicion",
-        "otros_papeles",
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La princesa y los trasgos comparte el protagonismo infantil dentro de un entorno fantástico, aunque parte de la vida de una princesa en un castillo. Más allá del viento del norte comienza en la precariedad del Londres victoriano y convierte el encuentro con el viento en una aventura de aprendizaje moral.",
+      "texto": "La princesa y los trasgos comparte con Más allá del viento del norte la fantasía clásica de George MacDonald y sus protagonistas jóvenes. La primera utiliza un castillo y criaturas subterráneas; la segunda parte del Londres victoriano y de una figura sobrenatural asociada al viento. Lilith desarrolla una fantasía más vinculada al misterio de una biblioteca y una mansión.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788412726244",
         "isbn-9788478447343"
       ]
     }
@@ -48,6 +47,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "6139f4f6779075f7",
-  "origen": "chatgpt-web"
+  "fuente_hash": "78bf946d4ecfe189",
+  "origen": "copilot-web"
 }

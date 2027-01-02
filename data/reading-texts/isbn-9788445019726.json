@@ -4,35 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Organizada como compilación cronológica de 396 páginas, convoca a lectores avanzados de la Tierra Media que ya conocen sus apéndices. Brian Sibley ensambla textos de J. R. R. Tolkien sobre Númenor.",
+      "texto": "Compilación cronológica de la Segunda Edad, conviene a lectores desde los 14 años que ya conocen la mitología de la Tierra Media. Brian Sibley ordena textos de J. R. R. Tolkien, con traducción de Martin Simonson y Ramón Ibero.",
       "evidencias": [
-        "numero_paginas",
+        "edad_recomendada",
         "sinopsis_editorial",
-        "autores"
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años ayudan a sostener un relato de tono solemne, guerras prolongadas y decadencia moral. No busca el susto inmediato, pero expone la soberbia humana y el colapso de un reino entero.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reconstruye la prosperidad insular, la soberbia de los númenóreanos y la Última Alianza hasta el choque con Sauron. La traducción de Martin Simonson y Ramón Ibero sostiene el registro crónico.",
+      "texto": "Reconstruye el recorrido de Númenor desde su fundación hasta la Última Alianza siguiendo la cronología de los apéndices. La lectura funciona como mosaico documental antes que como novela de personaje único.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Esta edición reúne pasajes dispersos bajo un mismo hilo temporal e incorpora las acuarelas y los dibujos a lápiz de Alan Lee. Además, la traducción de Martin Simonson y Ramón Ibero unifica los materiales procedentes de sus diversas publicaciones póstumas.",
       "evidencias": [
         "sinopsis_editorial",
         "traduccion"
       ]
     },
     {
-      "modulo": "esta_edicion",
-      "texto": "Booket edita este bolsillo de 396 páginas con nuevas ilustraciones en acuarela y lápiz de Alan Lee. Permite consultar el ciclo de la Segunda Edad en un formato ligero frente a la tapa dura.",
-      "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "formatos_disponibles"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "Se enlaza con La Caída de Gondolin en la recuperación póstuma de mitos, pero aquí abarca el arco completo de un reino y no un único asedio. De El Señor de los Anillos se aparta por su forma de mosaico documental.",
+      "texto": "Comparte la vocación de archivo mítico con La Caída de Gondolin, aunque abarca un arco histórico más amplio en lugar de centrarse en un solo asedio. Respecto a El Señor de los Anillos, prescinde de la aventura en marcha para ofrecer antecedentes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -45,6 +49,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "017d6f206806840c",
+  "fuente_hash": "6a2a890002c77190",
   "origen": "gemini-web"
 }
