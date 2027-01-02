@@ -82,19 +82,19 @@ def main() -> None:
     item = json.loads(ficha.read_text(encoding='utf-8'))
     dadas = dict(x.split('=', 1) for x in a.imagen)
     faltan = []
-    for libro in item.get('estanteria', []):
-        if tiene_portada(libro):
+    for recomendado in item.get('estanteria', []):
+        if tiene_portada(recomendado):
             continue
-        url = direccion_portada(libro, dadas)
+        url = direccion_portada(recomendado, dadas)
         if not url:
-            faltan.append(libro['titulo'])
+            faltan.append(recomendado['titulo'])
             continue
         imagen = Image.open(io.BytesIO(_bajar(url))).convert('RGB')
         imagen.thumbnail((400, 600), Image.LANCZOS)
-        ruta = f'/assets/entrevistas/{a.slug}-{llano(libro["titulo"]).replace(" ", "-")[:40].strip("-")}.webp'
+        ruta = f'/assets/entrevistas/{a.slug}-{llano(recomendado["titulo"]).replace(" ", "-")[:40].strip("-")}.webp'
         imagen.save(ROOT / ruta[1:], 'WEBP', quality=86, method=6)
-        libro['portada'] = ruta
-        print(f'{libro["titulo"]}: {url}')
+        recomendado['portada'] = ruta
+        print(f'{recomendado["titulo"]}: {url}')
     ficha.write_text(json.dumps(item, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
     if faltan:
         raise SystemExit(f'Sin portada (pásala con --imagen "Título=url"): {faltan}')
