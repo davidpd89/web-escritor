@@ -204,6 +204,23 @@ class NumeroImpreso(unittest.TestCase):
         for nombre, visto in (('Re:Zero', 'Re:Zero'), ('La batalla del grial (II)', 'La batalla del grial'), ('Bernie Gunther', 'Bernie Gunther')):
             self.assertEqual(orden_sagas.nombre_visible(nombre), visto)
 
+    def test_un_genero_solo_deja_paso_a_una_serie_probada(self):
+        def tras(*titulos):
+            libros = [{'titulo': t, 'autores': ['A'], 'saga_amazon': {'nombre': 'Juvenil', 'numero': i}} for i, t in enumerate(titulos, 1)]
+            orden_sagas.corrige_numeros(libros)
+            return [x['saga_amazon']['nombre'] for x in libros]
+        # El título de la entrega no es la serie, ni repetido en dos ediciones.
+        self.assertEqual(tras('La batalla del grial (II): 2 (Juvenil)', 'La batalla del grial (II) (Juvenil)'), ['Juvenil'] * 2)
+        self.assertEqual(tras('Girls Channel. Amigas al rescate: Libro 4 (Juvenil)'), ['Juvenil'])
+        # Lo es si la llevan dos números o si el título dice algo más.
+        self.assertEqual(tras('Costa 1', 'Costa 2'), ['Costa'] * 2)
+        # Y el libro suelto del mismo autor no la hereda.
+        self.assertEqual(tras('El faro (Costa 1)', 'Un verano distinto'), ['Costa', 'Juvenil'])
+
+    def test_la_coletilla_no_separa_el_nombre_de_su_clave(self):
+        for nombre in ('EL REY DE INTERNET (3 VOLÚMENES)', 'AKIRA COLOR (NUEVO PVP)', 'En órbitas extrañas - Volúmenes'):
+            self.assertEqual(orden_sagas.nombre_serie(nombre), orden_sagas.nombre_serie(orden_sagas.nombre_visible(nombre)), nombre)
+
     def test_sin_titulo_que_nombre_la_serie_se_queda_el_de_amazon(self):
         saga = {'nombre': 'Especial Navidad Bruma', 'numero': 1}
         libros = [{'titulo': 'Nieve', 'autores': ['A'], 'saga_amazon': dict(saga)}, {'titulo': 'Lluvia (Costa 2)', 'autores': ['A']}]
