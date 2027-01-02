@@ -118,6 +118,7 @@ def datos(qid='Q10', foto=FOTO):
 def fotos_de_prueba(request, monkeypatch):
     if 'tmp_path' not in request.fixturenames:
         monkeypatch.setattr(m, 'personas_fotos', lambda data: data['fotos'])
+        monkeypatch.setattr(m, 'oficios_fotos', lambda data: data.get('oficios', {}))
 
 
 def nodo(monkeypatch, p, data):
@@ -167,3 +168,50 @@ def test_el_comprobador_de_identidades_admite_al_tocayo_declarado():
     assert vistos == []
     ids.walk({'@graph': [persona]}, vistos)
     assert vistos == [('John Williams', 'https://x/#persona')]
+
+
+# 02/01/2027: 1.880 personas que traducen, ilustran o narran salían sin cara.
+SAENZ = {'miguel-saenz': {'nombre': 'Miguel Sáenz', 'oficios': ['traductores', 'narradores'], 'libros': 9}}
+
+
+def retrato(persona, oficio, nombre='Miguel Sáenz'):
+    return {'l': nombre, 'p': persona, 'img': 'http://commons.wikimedia.org/wiki/Special:FilePath/Miguel%20S.jpg', 'ol': oficio}
+
+
+def test_de_los_oficios_entra_quien_es_unico_y_tiene_ese_oficio():
+    filas = [retrato('Q10', 'translator'), retrato('Q10', 'military officer')]
+    assert fp.candidatas_de_oficio(SAENZ, filas, [{'l': 'Miguel Sáenz', 'p': 'Q10'}]) == {'miguel-saenz': ('Q10', 'Miguel S.jpg', ['traductores'])}
+
+
+def test_de_los_oficios_no_entra_quien_tiene_un_tocayo_ni_quien_se_dedica_a_otra_cosa():
+    assert fp.candidatas_de_oficio(SAENZ, [retrato('Q10', 'translator')], [{'l': 'Miguel Sáenz', 'p': 'Q11'}]) == {}
+    assert fp.candidatas_de_oficio(SAENZ, [retrato('Q10', 'association football player')], []) == {}
+
+
+def libros_de(nombre, n=3):
+    return [{'id': f'{nombre}-{i}', 'titulo': f'Libro {i} de {nombre}', 'autores': [f'Autora Única{i}'], 'traductores': [nombre]} for i in range(n)]
+
+
+def test_un_nombre_corriente_no_se_busca():
+    corrientes = [b for a in ('Pérez', 'Gómez', 'Ruiz', 'Sanz') for p in ('Ana', 'Luis', 'Juan', 'Eva') for b in libros_de(f'{p} {a}')]
+    gente = fp.gente_de_oficio([*libros_de('Kirsti Baggethun'), *corrientes], set())
+    assert 'kirsti-baggethun' in gente and 'ana-perez' not in gente
+    assert fp.gente_de_oficio([*libros_de('Kirsti Baggethun'), *corrientes], {'kirsti-baggethun'}).get('kirsti-baggethun') is None
+
+
+def test_la_pasada_de_oficios_guarda_aparte_y_la_del_cine_no_la_borra(raiz):
+    filas = ([retrato('Q20', 'translator', 'Kirsti Baggethun')], [])
+    pedidas = []
+    fp.run_oficios([*libros_de('Kirsti Baggethun'), *libros_de('Ana Pérez'), *libros_de('Luis Ruiz')], raiz, hoy=HOY, filas=filas, bajar=lambda f, s, r: pedidas.append(s) or FOTO)
+    suya = {'nombre': 'Kirsti Baggethun', 'qid': 'Q20', 'foto': FOTO, 'oficios': ['traductores']}
+    assert pedidas == ['oficio-kirsti-baggethun'] and fp.leer(raiz)['oficios'] == {'kirsti-baggethun': suya}
+    fp.run(raiz, hoy=HOY, filas=FILAS, bajar=lambda *_: FOTO)
+    assert fp.leer(raiz)['oficios'] == {'kirsti-baggethun': suya} and 'john-williams' in fp.leer(raiz)['fotos']
+
+
+def test_la_foto_de_un_oficio_solo_sale_en_ese_oficio_y_manda_la_de_autor():
+    data = {**datos(), 'oficios': {'john-williams': {'oficios': ['traductores'], 'foto': FOTO}}}
+    traductor = {**MUSICO, 'oficio': 'traductores'}
+    assert m.foto_de_persona(traductor, data, {}) is FOTO
+    assert m.foto_de_persona({**MUSICO, 'oficio': 'narradores'}, data, {}) is None
+    assert m.foto_de_persona(traductor, data, {'John Williams': AUTOR}) is AUTOR['foto']

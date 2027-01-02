@@ -76,6 +76,15 @@ class CategoriasEnTodo(unittest.TestCase):
         self.assertEqual(m.book_trail({'id': 'solo-uni'}, {}, []), [])
         self.assertEqual(m.book_trail({'id': 'sin-ruta'}, {}, []), [])
 
+    def test_el_tramo_juvenil_no_contradice_la_edad_del_libro(self):
+        """La ficha de un libro marcado desde 16 años decía «Juvenil (desde 12 años)» en la miga y en las etiquetas."""
+        routes = {'names': {**NAMES, 'tipo': [('edad-juvenil', 'Juvenil (desde 12 años)')]}, 'routes': [], 'order': {},
+                  'heredadas': frozenset(), 'values': [ruta('infantil-y-juvenil', 'edad-juvenil')], 'books': {'romance': [0]}}
+        pagina = {('infantil-y-juvenil', 'edad-juvenil'): '/recomendaciones/categorias/infantil-y-juvenil/edad-juvenil/'}
+        with mock.patch.object(m, 'amazon_routes', lambda: routes), mock.patch.object(m, 'category_links', lambda data, books: pagina):
+            self.assertEqual([t for t, _ in m.book_trail({'id': 'romance'}, {}, [])], ['Juvenil'])
+            self.assertEqual(re.findall('>([^<]+)</a>', m.amazon_tags({'id': 'romance'}, links=pagina)), ['Infantil y juvenil', 'Juvenil'])
+
     def test_genre_del_json_ld(self):
         self.assertEqual(m.schema_genres({'id': 'fisica'}), ['Ciencia y tecnología', 'Física', 'Universitarios'])
         self.assertEqual(m.schema_genres({'id': 'infantil'}), ['Infantil y juvenil', 'Fantasía y ciencia ficción',

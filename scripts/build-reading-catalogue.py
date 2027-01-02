@@ -4136,6 +4136,12 @@ def category_links(data, books):
     return cached(data, 'category_links', compute)
 
 
+def nombre_en_ficha(slug, nombre):
+    """Nombre de un tramo de edad dentro de la ficha de un libro. «Juvenil (desde 12 años)» explica el tramo en su página y
+    en los filtros, pero en la ficha de un libro marcado desde 16 años contradecía su propia edad."""
+    return nombre.split(' (')[0] if slug == 'edad-juvenil' else nombre
+
+
 def book_trail(b, data, books):
     """Miga de la ficha entre «Libros recomendados» y el título: tipo de libro y género de su categoría principal, solo los
     que tienen página (nunca un fragmento ni un 404)."""
@@ -4146,7 +4152,7 @@ def book_trail(b, data, books):
     grande, genre = routes[0]['grande'][0], (routes[0]['tipo'] or [None])[0]
     trail = [(names['grande'][grande], links.get((grande, None)))]
     if genre:
-        trail.append((names['tipo'][genre], links.get((grande, genre))))
+        trail.append((nombre_en_ficha(genre, names['tipo'][genre]), links.get((grande, genre))))
     seen, out = set(), []
     for label, href in trail:
         if href and href not in seen:
@@ -4182,7 +4188,7 @@ def amazon_tags(b, limit=None, links=None):
             if not slugs:
                 break
             for s in slugs:
-                label = names[k][s]
+                label = nombre_en_ficha(s, names[k][s])
                 # «Edad sin indicar» sirve para filtrar; en la ficha no dice nada y se contradecía con «A partir de 9 años».
                 if label.casefold() not in seen and not label.casefold().endswith('sin indicar'):
                     seen.add(label.casefold())
@@ -9206,11 +9212,18 @@ def publisher_logos(data, root=ROOT):
 def personas_fotos(data, root=ROOT):
     """{slug: {nombre, qid, foto}} de quienes actúan, dirigen o ponen música (scripts/fotos_personas.py). Una foto sin su
     fichero en el almacén no se enseña, como las de autor."""
-    def leer():
-        ruta = root / 'data/reading-personas-fotos.json'
-        fotos = json.loads(ruta.read_text(encoding='utf-8'))['fotos'] if ruta.is_file() else {}
-        return {s: x if cover_store.exists(x['foto']['url'], root) else {**x, 'foto': None} for s, x in fotos.items()}
-    return cached(data, 'personas_fotos', leer)
+    return cached(data, 'personas_fotos', lambda: _fotos_guardadas('fotos', root))
+
+
+def oficios_fotos(data, root=ROOT):
+    """Lo mismo de quienes traducen, ilustran o narran, con los `oficios` que Wikidata les reconoce."""
+    return cached(data, 'oficios_fotos', lambda: _fotos_guardadas('oficios', root))
+
+
+def _fotos_guardadas(clave, root):
+    ruta = root / 'data/reading-personas-fotos.json'
+    fotos = json.loads(ruta.read_text(encoding='utf-8')).get(clave, {}) if ruta.is_file() else {}
+    return {s: x if cover_store.exists(x['foto']['url'], root) else {**x, 'foto': None} for s, x in fotos.items()}
 
 
 def autor_de_persona(p, data, autores):
@@ -9224,9 +9237,13 @@ def autor_de_persona(p, data, autores):
 
 
 def foto_de_persona(p, data, autores):
-    """El retrato de quien traduce, narra, actúa…: en el cine, el suyo; si no, el de su ficha de autor."""
-    propia = (personas_fotos(data).get(p.get('slug')) or {}).get('foto') if p.get('oficio') in oficios_libro.PANTALLA else None
-    return propia or (autor_de_persona(p, data, autores) or {}).get('foto')
+    """El retrato de quien traduce, narra, actúa…: en el cine, el suyo; en los libros, el de su ficha de autor y,
+    si no lo tiene, el que da Wikidata a quien tiene ese oficio."""
+    de_autor = (autor_de_persona(p, data, autores) or {}).get('foto')
+    if p.get('oficio') in oficios_libro.PANTALLA:
+        return (personas_fotos(data).get(p.get('slug')) or {}).get('foto') or de_autor
+    suya = oficios_fotos(data).get(p.get('slug')) or {}
+    return de_autor or (suya.get('foto') if p.get('oficio') in suya.get('oficios', ()) else None)
 
 
 def persona_foto_credito(p, data, autores):
