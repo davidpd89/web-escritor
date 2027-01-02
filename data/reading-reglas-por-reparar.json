@@ -2,15 +2,9 @@
   "schema_version": 1,
   "reglas": [
     {
-      "regla": "botón de la vista",
-      "ejemplo": "isbn-9781808003448: contrato de datos botón de la vista: pantalla:con-adaptacion: la tarjeta no sale con el botón y el destino de su vista",
-      "veces": 26,
-      "desde": "2027-01-02"
-    },
-    {
       "regla": "enlace a la editorial desde la ficha",
-      "ejemplo": "isbn-9780557033164: contrato de datos enlace a la editorial desde la ficha: destino editorial inexistente: /recomendaciones/editoriales/lulu-press/",
-      "veces": 827,
+      "ejemplo": "isbn-9780244016340: contrato de datos enlace a la editorial desde la ficha: destino editorial inexistente: /recomendaciones/editoriales/lulu-press/",
+      "veces": 2202,
       "desde": "2027-01-02"
     },
     {
@@ -18,18 +12,6 @@
       "ejemplo": "isbn-9788433974662: isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
       "veces": 2,
       "desde": "2026-12-26"
-    },
-    {
-      "regla": "test_prices_belong_to_published_books",
-      "ejemplo": "isbn-9798177513492: contrato de datos test_prices_belong_to_published_books (book='isbn-9798177513492', format='ebook'): AssertionError: None is not true : isbn-9798177513492: precio sin fecha de revisión",
-      "veces": 2,
-      "desde": "2027-01-02"
-    },
-    {
-      "regla": "vista de pantalla sin obra",
-      "ejemplo": "isbn-9781808003448: contrato de datos vista de pantalla sin obra: pantalla:con-adaptacion: sin enlace directo a la obra",
-      "veces": 26,
-      "desde": "2027-01-02"
     }
   ]
 }
