@@ -8,8 +8,8 @@ Formato de datos: `data/entrevistas/README.md`. Ejemplo (inventado, `noindex`): 
 | Qué | Orden |
 | --- | --- |
 | Qué ha entrado | `entrevista_gmail.py bandeja` |
-| Enviar preguntas, segundo correo o «publicada» | `entrevista_gmail.py enviar <slug> <paso> --si` (sin `--si`, borrador) |
-| Invitar a quien nos escribió | `entrevista_gmail.py invitar <correo> <Nombre> "en noviembre sobre «Título»" --si` |
+| Enviar preguntas, segundo correo o «publicada» | `entrevista_gmail.py enviar <slug> <paso>` (deja el borrador) |
+| Invitar a quien nos escribió | `entrevista_gmail.py invitar <correo> <Nombre> "en noviembre sobre «Título»"` |
 | Bajar sus respuestas y ficheros | `entrevista_bajar.py <slug> --de <correo>` |
 | ¿Publicado ya en otro sitio? | `entrevista_duplicados.py <slug>` |
 | Portadas de la estantería | `entrevista_estante.py <slug>` (la de nuestra ficha o Apple Books; una prueba no deja publicar sin ellas) |
@@ -19,7 +19,7 @@ A mano queda solo el criterio: investigar a la persona, escribir su presentació
 
 ## Recorrido
 
-Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositorio. Envía el agente (delegado por David el 01/01), con las comprobaciones de `entrevista_gmail.py`.
+Los datos de cada persona viven en `~/Entrevistas/<slug>/`, fuera del repositorio. Todo queda **en borradores**: envía David (02/01). El agente no envía nada ni escribe correos fuera de los pasos (sin acuses).
 
 1. Llega un correo con el asunto «Entrevista» (nombre, profesión, libros o trabajos).
 2. `python scripts/entrevista_correo.py nueva <slug>` crea `persona.json`. Se investiga a la persona (ver «La investigación») y se

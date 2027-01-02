@@ -81,14 +81,49 @@ def libro(lienzo, portada, x, y, alto):
     lienzo.paste(ImageOps.expand(imagen, 6, CIELO), (x - 6, y - 6))
 
 
+def centrado(cara: tuple[int, int] | None, ancho: int, alto: int, hueco_ancho: int, hueco_alto: int) -> float:
+    """Dónde cortar en vertical (0 = arriba) para que la cara (arriba, abajo) quede entera en el hueco."""
+    ventana = round(ancho * hueco_alto / hueco_ancho)
+    if ventana >= alto:
+        return .5      # no sobra altura: no se corta por arriba ni por abajo
+    if cara is None:
+        return .15     # sin cara detectada, en un retrato suele estar arriba
+    arriba, abajo = cara
+    margen = round((abajo - arriba) * .45)      # pelo y frente, que el detector deja fuera
+    corte = min((arriba + abajo) // 2 - round(ventana * .42), arriba - margen)
+    corte = max(corte, min(abajo + margen // 2 - ventana, arriba))      # y la barbilla con aire, sin perder la frente
+    return max(0, min(corte, alto - ventana)) / (alto - ventana)
+
+
+def busca_cara(foto: Image.Image) -> tuple[int, int] | None:
+    """(arriba, abajo) de la cara mayor. Sin OpenCV instalado, None: se usa el corte de reserva."""
+    try:
+        import cv2
+        import numpy
+    except ImportError:
+        return None
+    gris = numpy.array(foto.convert('L'))
+    detector = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    caras = detector.detectMultiScale(gris, scaleFactor=1.1, minNeighbors=5, minSize=(foto.width // 10, foto.width // 10))
+    if not len(caras):
+        return None
+    _, y, _, h = max(caras, key=lambda c: c[2] * c[3])
+    return int(y), int(y + h)
+
+
+def recorte(foto: Image.Image, hueco: tuple[int, int], fijado: float | None = None) -> Image.Image:
+    alto = centrado(busca_cara(foto), foto.width, foto.height, *hueco) if fijado is None else fijado
+    return ImageOps.fit(foto.convert('RGB'), hueco, centering=(.5, alto))
+
+
 def tarjeta(item: dict, foto: Image.Image, portada: Image.Image | None = None, forma: str = 'enlace') -> Image.Image:
     ancho, alto = {'enlace': (1200, 630), 'publicacion': (1080, 1350), 'historia': (1080, 1920)}[forma]
     lienzo = Image.new('RGB', (ancho, alto), AZUL)
     d = ImageDraw.Draw(lienzo)
     nombre, frase, titulo = item['nombre'], f'«{item["frase"]}»', item['libro']
-    encuadre = (.5, item.get('encuadre', .3))  # 0 = conserva la parte de arriba de la foto
+    encuadre = item.get('encuadre')  # solo si hay que mandar: 0 = conserva la parte de arriba de la foto
     if forma == 'enlace':
-        lienzo.paste(ImageOps.fit(foto.convert('RGB'), (470, 630), centering=encuadre), (730, 0))
+        lienzo.paste(recorte(foto, (470, 630), encuadre), (730, 0))
         d.rectangle((712, 0, 730, 630), fill=CIELO)
         rotulo(d, 56, 40, 78)
         d.line((56, 158, 660, 158), fill=CIELO, width=2)
@@ -103,7 +138,7 @@ def tarjeta(item: dict, foto: Image.Image, portada: Image.Image | None = None, f
     medio, arriba = ancho // 2, 150 if historia else 44
     rotulo(d, medio, arriba, 110 if historia else 96, centro=True)
     y_foto, alto_foto = (arriba + 200, 850) if historia else (arriba + 160, 640)
-    lienzo.paste(ImageOps.fit(foto.convert('RGB'), (ancho - 120, alto_foto), centering=encuadre), (60, y_foto))
+    lienzo.paste(recorte(foto, (ancho - 120, alto_foto), encuadre), (60, y_foto))
     d.rectangle((60, y_foto + alto_foto, ancho - 60, y_foto + alto_foto + 10), fill=CIELO)
     libro(lienzo, portada, 780 if portada else 0, y_foto + alto_foto - 250, 330)
     y = y_foto + alto_foto + (70 if historia else 36)
