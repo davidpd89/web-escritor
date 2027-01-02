@@ -134,6 +134,8 @@ class DisplayTitleTest(unittest.TestCase):
     def test_quita_numero_de_coleccion_de_dos_cifras_y_la_etiqueta_de_idioma(self):
         # 01/01/2027: 299 títulos con página acababan así, todos número de colección; por debajo de 20 es un tomo.
         casos = {'Carta al padre: 34': 'Carta al padre', 'Romancero gitano: 53': 'Romancero gitano',
+                 # 02/01/2027: el cero es «sin número».
+                 'Rosa parks: 0': 'Rosa parks', 'Los Futbolísimos 18: El misterio: 0': 'Los Futbolísimos 18: El misterio',
                  'Frankenstein (kalafate): 26': 'Frankenstein (kalafate)',
                  'Armada (Nova) [Idioma Inglés]': 'Armada',
                  'Como dos extraños (Los Ravenel 4) [Idioma Inglés]': 'Como dos extraños (Los Ravenel 4)',

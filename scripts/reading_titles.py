@@ -17,7 +17,8 @@ def key(value: str) -> str:
 ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', re.I)
 # El mismo artículo pospuesto cuando detrás sigue algo: «Hobbit, el. Edición especial», «Monje, el (Nueva biblioteca…)»,
 # «Catilinarias, Las (Narrativa)». Con ARTICLE_AT_END solo se veía al final del título (24/12/2026, 50 fichas).
-ARTICULO_POSPUESTO = re.compile(r'^([^:(.,]+), (el|la|los|las|lo|un|una|unos|unas)(?=$|[:(.]| \()', re.I)
+# Pegado a la coma («Capote,El», «Arte de la guerra,El -Sun Tzu»; 14 fichas el 02/01/2027) solo en mayúscula.
+ARTICULO_POSPUESTO = re.compile(r'^([^:(.,]+),(?: |(?=(?-i:[ELU])))(el|la|los|las|lo|un|una|unos|unas)(?=$|[:(.]| \(| -)', re.I)
 ROMAN = re.compile(r'^(?=[ivxlc]+$)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$', re.I)
 SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
 # «!» y «?» cierran frase solo con espacio detrás: pegados a letras son una «ñ» o una tilde perdida («Espa?a» no
@@ -94,7 +95,8 @@ NUMERO_REPETIDO = re.compile(r'(\d{1,4})\s*:\s*(\d{1,4})$')
 # 1945». «ISO 9001:2015» tampoco, porque tras «:» no hay espacio.
 # 01/01/2027: también de 20 a 99 («Carta al padre: 34», «Romancero gitano: 53»). De los 299 libros con página que se
 # mostraban así, ninguno era un tomo. Por debajo de 20 sí lo suelen ser («El Capitán Calzoncillos…: 8») y se quedan.
-NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=[\w)\].?!»"”])\s*:\s+(?!(?:19|20)\d\d$)(?:[2-9]\d|\d{3,4})$')
+# 02/01/2027: el cero es «sin número» («Rosa Parks: 0»); en los 31 que se veían así ninguno era un tomo cero.
+NUMERO_DE_COLECCION_SUELTO = re.compile(r'(?<=[\w)\].?!»"”])\s*:\s+(?!(?:19|20)\d\d$)(?:0|[2-9]\d|\d{3,4})$')
 # Etiqueta de idioma que Amazon pega al final y que a menudo ni acierta: «Armada (Nova) [Idioma Inglés]».
 IDIOMA_FINAL = re.compile(r'\s*\[\s*(?:idioma\s+\w+|(?:versión en\s+)?(?:español|castellano))\s*\]$', re.I)
 
