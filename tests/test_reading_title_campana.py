@@ -29,6 +29,15 @@ CASOS = (  # títulos reales del catálogo publicado el 24/12/2026
     ('Estuche Parque Jurásico: Contiene: contiene: Parque jurásico | El mundo perdido',
      'Estuche Parque Jurásico: Contiene: Parque jurásico | El mundo perdido'),
     ('Pack Forsyth (contiene: Contiene: Odessa | La venganza de Odessa)', 'Pack Forsyth (contiene: Odessa | La venganza de Odessa)'),
+    # Black Friday (02/01/2027)
+    ('La Ciudad de las Bestias (Black Friday) (Memorias del Águila y del Jaguar 1)',
+     'La Ciudad de las Bestias (Memorias del Águila y del Jaguar 1)'),
+    ('La villa de las telas (edición Black Friday) (La villa de las telas 1)', 'La villa de las telas (La villa de las telas 1)'),
+    ('Piso para dos (Campaña Black Friday): Tiffy y Leon comparten cama', 'Piso para dos: Tiffy y Leon comparten cama'),
+    ('Enigma (edición limitada · Black Friday): Una historia de amor oscuro (Campaña | Black Friday)',
+     'Enigma (edición limitada): Una historia de amor oscuro (Campaña | Black Friday)'),
+    ('El líder que no tenía cargo (edición especial limitada Black Friday): Una fábula',
+     'El líder que no tenía cargo (edición especial limitada): Una fábula'),
 )
 
 INTACTOS = (
@@ -78,7 +87,9 @@ class CampanaEnTitulo(unittest.TestCase):
         origen.reparar(publicados)
         malos = [f'{b["id"]}: {b["titulo"]}' for b in publicados if campana_en_titulo(b['titulo'])]
         self.assertEqual(malos[:5], [], f'{len(malos)} títulos siguen con campaña o «contiene» repetido tras el reparador')
-        cambiados = {b['id'] for b in publicados if campana_en_titulo(antes[b['id']])}
+        # Solo «a precio especial», donde queda «: Edición limitada» a la vista. Con «(… Black Friday)» la ficha ya se enseñaba
+        # con el título de la obra, igual que cualquier otra edición: el formato, el ISBN y el precio la distinguen (02/01/2027).
+        cambiados = {b['id'] for b in publicados if 'precio especial' in (campana_en_titulo(antes[b['id']]) or '')}
         vistos = collections.defaultdict(list)
         for b in publicados:
             vistos[(key(display_title(b['titulo'])), tuple(b.get('autores') or ()))].append(b['id'])
