@@ -2060,11 +2060,11 @@ def meta_para_quien(b, ident=''):
         return None
     quien = b['autores'][0] + (' y otros' if len(b['autores']) > 1 else '') if b['autores'] else ''
     entradas = [f'{name}, de {quien}. ' for name in short_titles(display_title(b['titulo']))] if quien else []
-    edad = edad_en_meta(b, texto)
-    # La edad nunca quita el título de delante: si con ella no cabe, se prueba sin ella.
+    edad, salidas = edad_en_meta(b, texto), salida_en_meta(b, texto)
+    # Ni la edad ni la fecha de salida quitan el título de delante: si con ellas no cabe, cae antes la edad y luego la fecha.
     for grupo in (entradas, ['']):
-        for dato in dict.fromkeys((edad, '')):
-            cola = ''.join(f' {x}.' for x in (dato, ident) if x)
+        for datos in dict.fromkeys((s, e) for s in (*salidas, '') for e in (edad, '')):
+            cola = ''.join(f' {x}.' for x in (*datos, ident) if x)
             for entrada in grupo:
                 for n in (2, 1):
                     if len(meta := entrada + ' '.join(frases[:n]) + cola) <= 160 and meta.endswith('.'):
@@ -2086,6 +2086,18 @@ def edad_en_meta(b, texto):
     if not edad or 'años' in texto or not en_prueba_respuesta(b):
         return ''
     return 'Edad: ' + edad[0].lower() + edad[1:]
+
+
+def salida_en_meta(b, texto=''):
+    """Formas, de larga a corta, de decir en la descripción cuándo sale un libro que aún no está a la venta: «Sale el 29 de abril
+    de 2027» y «Sale el 29/4/2027». Ninguna si ya ha salido o el texto lo dice.
+
+    La ficha lo enseñaba, pero Google no: en diciembre de 2026 las fichas de próximos libros sumaron 55.705 impresiones."""
+    fecha = b.get('fecha_publicacion') or ''
+    if fecha <= (HOY or site_clock.site_today().isoformat()) or not (dicha := fecha_es(fecha)):
+        return ()
+    a, m, d = fecha.split('-')
+    return () if dicha.rsplit(' de ', 1)[0] in texto else (f'Sale el {dicha}', f'Sale el {int(d)}/{int(m)}/{a}')
 
 
 def cola_titulo(b):
@@ -2119,14 +2131,16 @@ def _own_meta(b, ident=''):
     # El hueco se calcula con el tema que lleva de verdad: con «para quién es» fijo, los temas más largos se pasaban de 160.
     tema = MODULE_TITLES[t['bloques'][0]['modulo']].lower()
     stages += [(who, [clip_words(plain[-1], 160 - len(f", de {who}. Antes de elegirlo: {tema}.") - (len(ident) + 2 if ident else 0))]) for who in authors[-1:]]
-    for who, names in stages:
+    salidas = salida_en_meta(b)
+    # En cada etapa, primero con la fecha de salida: pesa más que el formato o las páginas, menos que título y autoría.
+    for who, names, sale in ((who, names, sale) for who, names in stages for sale in (*salidas, '')):
         # El identificador de edición (solo si hay choque con otra ficha) no cae nunca.
         for parts in ((ident, fmt, pages, age), (ident, fmt, age), (ident, age), (ident,)):
             facts = ', '.join(f for f in parts if f)
             for name in names:
                 for n in (2, 1):
                     topics = ' y '.join(MODULE_TITLES[x['modulo']].lower() for x in t['bloques'][:n])
-                    text = f"{name}, de {who}" + (': ' + facts if facts else '') + '. Antes de elegirlo: ' + topics + '.'
+                    text = f"{name}, de {who}" + (': ' + facts if facts else '') + (f'. {sale}' if sale else '') + '. Antes de elegirlo: ' + topics + '.'
                     if len(text) <= 160:
                         return text
     return text
