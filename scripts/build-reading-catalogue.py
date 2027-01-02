@@ -36,7 +36,7 @@ from cerrojo_build_pesado import cerrojo  # un solo build pesado a la vez entre 
 from reading_grupo_sello import grupo_para_mostrar
 from reading_catalogue_publishers import NOMBRE_MAX as PUBLISHER_NAME_MAX, publisher_key
 from reading_intake_core import strip_shouting, decode_text_entities, credit_key, display_author_page, display_credits, display_publisher
-from reading_titles import display_title, etiqueta_paginas, sin_etiqueta_de_edicion
+from reading_titles import display_title, etiqueta_paginas, sin_campana_en_titulo, sin_etiqueta_de_edicion
 from miles_es import miles
 from reparto import repartir  # las páginas, entre los núcleos de la máquina
 from panel_catalogo import ID_CASILLA, date_fields, facet_group, filter_panel, filter_section, search_box, sort_select, view_switch
@@ -1712,14 +1712,26 @@ def sin_wikidata_ajena(fuentes, qid):
             or (qid and re.search('/' + qid + r'(?:[/?#]|$)', f['url']))]
 
 
+# «Edición limitada (a precio especial)» al final es la edición de ese día, no la obra; a veces llega cortado («a precio espe»).
+EDICION_LIMITADA_FINAL = re.compile(r'(?<=[\w?!])[\s:.,·–-]+\(?edici[oó]n limitada(?: a precio espe\w*)?\)?\s*$', re.I)
+
+
+def titulo_de_obra(titulo):
+    """El título de la obra sin la etiqueta de la tienda, la campaña ni la edición limitada."""
+    if not isinstance(titulo, str):
+        return titulo
+    return EDICION_LIMITADA_FINAL.sub('', sin_campana_en_titulo(sin_etiqueta_de_edicion(titulo)))
+
+
 def obras_sin_etiqueta(nodo, clave=''):
     """El texto con los títulos de obra sin la etiqueta de la tienda: la IA los copió del catálogo cuando la llevaba y
-    «Por dónde empezar» decía «Arrugas [Español]» (02/01/2027, 12 autores). Las fuentes conservan el suyo: no son obras."""
+    «Por dónde empezar» decía «Arrugas [Español]» (02/01/2027, 12 autores) o «Aquitania: Edición limitada a precio
+    especial» (unas 70 obras). Las fuentes conservan el suyo: no son obras."""
     if isinstance(nodo, dict):
         return {k: v if k == 'fuentes' else obras_sin_etiqueta(v, k) for k, v in nodo.items()}
     if isinstance(nodo, list):
         return [obras_sin_etiqueta(v, clave) for v in nodo]
-    return sin_etiqueta_de_edicion(nodo) if clave in ('titulo', 'libros') else nodo
+    return titulo_de_obra(nodo) if clave in ('titulo', 'libros') else nodo
 
 
 def load_author_texts(root):

@@ -369,6 +369,23 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('Filemón: 94</a>', link('La libertad cristiana: De Pablo a Filemón: 94', a, by_key))
         self.assertIn('Amazon 2: 3', link('Amazon 2: 3', a, {}))  # fuera del catálogo no se sabe: se deja
 
+    def test_la_obra_no_lleva_la_campana_ni_la_edicion_limitada(self):
+        """02/01: «Por dónde empezar» de Eva García Sáenz decía «Aquitania: Edición limitada a precio especial»."""
+        for titulo, obra in {
+                'Aquitania: Edición limitada a precio especial': 'Aquitania',
+                'Los Once 1. El delantero que volaba al atardecer. Edición limitada a precio espe':
+                    'Los Once 1. El delantero que volaba al atardecer',
+                'Romper el hielo · edición limitada': 'Romper el hielo',
+                'Viajes a Kerguelen Edición Limitada': 'Viajes a Kerguelen',
+                '¿Envejeces o rejuveneces?: Edición limitada': '¿Envejeces o rejuveneces?',
+                'Marfil (edición limitada · Black Friday)': 'Marfil',
+                'SHI 5. Black Friday': 'SHI 5. Black Friday',
+                'Vida limitada': 'Vida limitada',
+                'Odisea. Edición limitada con cantos decorados': 'Odisea. Edición limitada con cantos decorados'}.items():
+            with self.subTest(titulo):
+                texto = builder.obras_sin_etiqueta({'obras': [{'titulo': titulo}], 'fuentes': [{'titulo': titulo}]})
+                self.assertEqual(texto, {'obras': [{'titulo': obra}], 'fuentes': [{'titulo': titulo}]})
+
     def test_ancient_work_shows_bc_label(self):
         text, _ = rat.validate(PAYLOAD, answer(obras=[{'titulo': 'Tao Te King', 'anio': -400}], sagas=[]), year=2026)
         before = builder.author_text_parts({'nombre': 'Ana Pérez', 'slug': 'ana-perez'}, text, [], {})['obras'][2]
