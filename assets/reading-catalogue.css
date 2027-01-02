@@ -437,8 +437,8 @@ html.v1 .catalogue-sort-sheet::backdrop,html.v1 dialog.catalogue-refine::backdro
   html.v1 .catalogue-layout{grid-template-columns:minmax(0,1fr);gap:1rem;}
   html.v1 .catalogue-layout .catalogue-sidebar{position:static;}
   html.v1 .reading-catalogue .catalogue-refine{position:fixed;inset:auto 0 0;height:86vh;height:86dvh;max-height:86vh;max-height:86dvh;width:100%;padding:.5rem max(1rem,env(safe-area-inset-right)) calc(1rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left));overflow:auto;overscroll-behavior:contain;border:0;border-radius:20px 20px 0 0;scroll-padding-top:4.75rem;}
-  /* Alto fijo (24/12, aprobado por David): pegado abajo y con max-height, el panel cambiaba de alto al cambiar desde/hasta o páginas (el número de filtros cambia) y su borde de arriba saltaba */
-  /* scroll-padding-top (24/12): al llevar el foco o el desplazamiento a una casilla, que no quede bajo la cabecera fija («Filtros · Ver N libros») */
+  /* Alto fijo: con max-height el panel saltaba al cambiar el número de filtros */
+  /* scroll-padding-top: que una casilla con foco no quede bajo la cabecera fija */
   html.v1 .catalogue-panel-head{position:sticky;top:-.5rem;z-index:2;background:#fff;padding:.75rem .25rem;}
   html.v1 .catalogue-panel-head [data-catalogue-fold]{display:none;}
   html.v1 .reading-catalogue .catalogue-panel-head .catalogue-panel-apply{display:block;min-height:42px;padding:0 1rem;background:var(--color-accent);color:#fff;font-size:.9rem;letter-spacing:0;text-transform:none;}
@@ -540,7 +540,7 @@ html.v1 .catalogue-daily .catalogue-channel{color:var(--color-accent);}
 /* ---------- Tarjeta de libro sin caja (maqueta aprobada el 11/12/2026) ---------- */
 html.v1 .catalogue-grid:has(>.catalogue-card[data-card="libro"]){grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:2.75rem 1.25rem;}
 html.v1 .catalogue-card[data-card="libro"]{position:relative;display:flex;flex-direction:column;gap:0;padding:.4rem .6rem .75rem;border:0;border-top:0;background:none;box-shadow:none;contain-intrinsic-size:auto 800px;}
-/* Alto estimado de la tarjeta de libro (medido el 31/12: 767-838 px en 390 y 822-895 px en 768-1366; si se aleja de la real, el navegador entra y sale de pintarlas) */
+/* Alto medido de la tarjeta: 767-838 px en 390 y 822-895 px en 768-1366 */
 @media(min-width:768px){html.v1 .catalogue-card[data-card="libro"]{contain-intrinsic-size:auto 1000px;}}
 html.v1 .catalogue-card[data-card="libro"]>div{flex:1;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{position:relative;z-index:2;display:flex;flex-shrink:0;aspect-ratio:2/3;max-height:none;margin-bottom:1rem;}
@@ -647,12 +647,12 @@ html.v1 .catalogue-author-books a .pcover,html.v1 .catalogue-author-books a .pco
 html.v1 .catalogue-author-books li>a>span:last-child{display:block;margin-top:.5rem;color:#171412;font-family:var(--font-ui);font-weight:700;font-size:1.05rem;line-height:1.2;text-decoration:none;}
 html.v1 .catalogue-author-books li>a:hover>span:last-child{color:var(--color-accent-hover);text-underline-offset:.2em;}
 html.v1 .catalogue-author-books .catalogue-when{margin:.45rem 0 0;font-size:.68rem;letter-spacing:.06em;color:#6b4a00;}
-html.v1 .catalogue-author-books li>p:not(.catalogue-when):not(.catalogue-index__bio){margin:.3rem 0 0;color:#171412;font:600 .8125rem/1.4 var(--font-ui);}
+html.v1 .catalogue-author-books li>p:not(.catalogue-when){margin:.3rem 0 0;color:#171412;font:600 .8125rem/1.4 var(--font-ui);}
 
 html.v1 .catalogue-author-books li>a{text-decoration:none!important;background-image:none!important;}
 html.v1 .catalogue-author-books li>a:hover>span:last-child{text-decoration:underline!important;}
 
-/* petición de David 14/12 (móvil): cabecera en una fila, buscador azul sin etiqueta repetida, barra inferior azul, descuento en rojo */
+/* Móvil (David, 14/12): cabecera en una fila, buscador y barra azules */
 html.v1 .reading-catalogue .catalogue-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.25rem .75rem;}
 html.v1 .reading-catalogue .catalogue-heading .catalogue-shortcuts{display:flex;align-items:center;gap:.25rem;margin:0;}
 html.v1 .reading-catalogue .catalogue-heading .catalogue-views__week{min-height:44px;margin:0 .25rem 0 0;font:500 .8rem/1.3 var(--font-ui);color:var(--color-muted);text-decoration:none;}
@@ -688,7 +688,7 @@ html.v1 .catalogue-card[data-card="libro"] button.catalogue-share{grid-column:2;
 html.v1 .catalogue-card[data-card="libro"] button.catalogue-share svg{width:20px;height:20px;display:block;}
 @media(max-width:700px){html.v1 .catalogue-mobile-tools{left:.5rem;right:.5rem;transform:none;width:fit-content;max-width:calc(100vw - 1rem);margin-inline:auto;justify-content:center;box-sizing:border-box;}html.v1 .reading-catalogue .catalogue-mobile-tools button{flex:1 1 auto;min-width:0;}}
 
-/* Tarjetas (14/12/2026): filas de igual altura, portada en proporción fija, precios de papel en una línea, editorial/páginas en una línea. */
+/* Tarjetas: filas de igual altura y portada en proporción fija */
 html.v1 .catalogue-card[data-card="libro"] .catalogue-card__cover{align-items:center;justify-content:center;min-height:0;background:transparent;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)){display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:0;box-shadow:none;}
 html.v1 .catalogue-card[data-card="libro"] .catalogue-cover-box:not(:has(.pcover-box)) img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(23,20,18,.22));}
@@ -875,7 +875,7 @@ html.v1 .catalogue-translations h2{margin:0 0 .4rem;color:var(--catalogue-blue);
 html.v1 .catalogue-formats .catalogue-translations ul{display:flex;flex-wrap:wrap;gap:.15rem 1rem;}
 html.v1 .catalogue-translations a{display:inline-flex;align-items:center;gap:.4rem;min-height:28px;font:500 .85rem/1.3 var(--font-ui);}
 html.v1 .lang-flag--gl{background-position:0 -13px;}html.v1 .lang-flag--eu{background-position:0 -26px;}html.v1 .lang-flag--en{background-position:0 -39px;}html.v1 .lang-flag--fr{background-position:0 -52px;}html.v1 .lang-flag--it{background-position:0 -65px;}html.v1 .lang-flag--de{background-position:0 -78px;}html.v1 .lang-flag--pt{background-position:0 -91px;}html.v1 .lang-flag--nl{background-position:0 -104px;}html.v1 .lang-flag--pl{background-position:0 -117px;}html.v1 .lang-flag--ro{background-position:0 -130px;}html.v1 .lang-flag--ru{background-position:0 -143px;}html.v1 .lang-flag--uk{background-position:0 -156px;}html.v1 .lang-flag--zh{background-position:0 -169px;}html.v1 .lang-flag--ja{background-position:0 -182px;}html.v1 .lang-flag--ko{background-position:0 -195px;}html.v1 .lang-flag--tr{background-position:0 -208px;}html.v1 .lang-flag--el{background-position:0 -221px;}html.v1 .lang-flag--sv{background-position:0 -234px;}html.v1 .lang-flag--da{background-position:0 -247px;}html.v1 .lang-flag--no{background-position:0 -260px;}html.v1 .lang-flag--fi{background-position:0 -273px;}html.v1 .lang-flag--cs{background-position:0 -286px;}html.v1 .lang-flag--sk{background-position:0 -299px;}html.v1 .lang-flag--hu{background-position:0 -312px;}html.v1 .lang-flag--bg{background-position:0 -325px;}html.v1 .lang-flag--hr{background-position:0 -338px;}html.v1 .lang-flag--sr{background-position:0 -351px;}html.v1 .lang-flag--sl{background-position:0 -364px;}html.v1 .lang-flag--bs{background-position:0 -377px;}html.v1 .lang-flag--he{background-position:0 -390px;}html.v1 .lang-flag--hi{background-position:0 -403px;}html.v1 .lang-flag--vi{background-position:0 -416px;}html.v1 .lang-flag--th{background-position:0 -429px;}html.v1 .lang-flag--id{background-position:0 -442px;}html.v1 .lang-flag--et{background-position:0 -455px;}html.v1 .lang-flag--lv{background-position:0 -468px;}html.v1 .lang-flag--lt{background-position:0 -481px;}html.v1 .lang-flag--is{background-position:0 -494px;}html.v1 .lang-flag--cy{background-position:0 -507px;}html.v1 .lang-flag--sco{background-position:0 -520px;}html.v1 .lang-flag--af{background-position:0 -533px;}
-/* Botones entre oficios (autores, traductores, voces, reparto): fila propia bajo el título; en móvil la cabecera es una rejilla. */
+/* Botones entre oficios: fila propia bajo el título */
 html.v1 .reading-catalogue .catalogue-heading>.oficios-nav{flex-basis:100%;grid-column:1/-1;margin:.25rem 0 0;}
 html.v1 .oficios-nav a{min-height:36px;padding:.25rem .75rem;font-size:.8125rem;}
 html.v1 .reading-catalogue .catalogue-tags.catalogue-tags--compact.oficios-nav a[aria-current="page"]{background:var(--color-accent);border-color:transparent;color:#fff;}
