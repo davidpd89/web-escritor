@@ -13,14 +13,15 @@ const script = read('script.js').replace(/\r\n/g, '\n');
 const registry = JSON.parse(read('data/analytics-events.json'));
 const byName = new Map(registry.events.map(x => [x.name, x]));
 
-function isolatedFunction(name, closingComment) {
+function isolatedFunction(name) {
   const start = script.indexOf('function ' + name + '(');
-  const end = script.indexOf('\n}\n\n' + closingComment, start);
+  const end = script.indexOf('\n}\n', start);
   assert.ok(start !== -1 && end > start, 'Función pura no localizable: ' + name);
   return vm.runInNewContext('(' + script.slice(start, end + 2) + ')', { URL });
 }
-const review = isolatedFunction('_readerReviewOutboundCategory', '// Enlaces de compra');
-const amazon = isolatedFunction('_amazonOutboundCategory', '// Delegación imprescindible:');
+const review = isolatedFunction('_readerReviewOutboundCategory');
+const amazon = isolatedFunction('_amazonOutboundCategory');
+const marked = isolatedFunction('_markedLinkEvent');
 
 const links = {
   amazonSamuel: 'https://www.amazon.es/dp/B0GB6LGQFH#customerReviews',
@@ -98,6 +99,7 @@ test('listener real emite un solo evento por clic saliente de opiniones', () => 
     },
     _readerReviewOutboundCategory: review,
     _amazonOutboundCategory: amazon,
+    _markedLinkEvent: marked,
     window: { location: { pathname: '/libros/samuel-entre-mundos/' } },
     URL,
     _gcEvent(name) { emitted.push(name); }
@@ -123,6 +125,12 @@ test('listener real emite un solo evento por clic saliente de opiniones', () => 
   assert.deepEqual(click('https://www.amazon.es/dp/B0GB6LGQFH', undefined, 'samuel'), ['comprar-amazon-samuel']);
   assert.deepEqual(click('https://www.amazon.es/dp/B0GB6LGQFH', undefined, 'samuel', false, true), []);
   assert.deepEqual(click('https://www.amazon.es/stores/author/B0GZFP1JV3', undefined, 'samuel', true), ['seguir-autor-amazon']);
+});
+
+test('un enlace con nombre propio lo emite, salvo los que venden el propio libro', () => {
+  const event = gc => marked({ dataset: { gc } });
+  assert.equal(event('audible-prueba'), 'audible-prueba');
+  for (const gc of [undefined, 'Con Espacios', 'samuel-compra-vista', 'traduccion-ficha']) assert.equal(event(gc), null);
 });
 
 test('evento de seguimiento de la PR hermana se mantiene y no se solapa', () => {

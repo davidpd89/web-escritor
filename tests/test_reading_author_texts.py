@@ -361,6 +361,13 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('400 a. C.', before)
         self.assertNotIn('-400', before)
 
+    def test_obras_en_tabla_con_original_y_saga_debajo_del_titulo(self):
+        obras = [{'titulo': 'Lo santo', 'anio': 1917, 'titulo_original': 'Das <Heilige>', 'saga': 'Ensayos'}, {'titulo': 'Suelta', 'anio': 1920}]
+        tabla = builder.tabla_obras(obras, str.upper)
+        self.assertIn('<caption id="orden">', tabla)
+        self.assertIn('<tr><th scope="row">1917</th><td>LO SANTO<small><i>Das &lt;Heilige&gt;</i> · Ensayos</small></td></tr>', tabla)
+        self.assertIn('<td>SUELTA</td>', tabla)
+
     def test_tabs_link_only_the_sections_that_exist(self):
         """Autor con solo próximas ediciones: las pestañas no enlazan #author-books (pa11y 10/12, Javier González Alcázar).
         Desde el 27/12 las pestañas (ficha_pestanas, como en la ficha de libro) salen de los bloques que se pintan."""

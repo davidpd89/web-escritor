@@ -180,6 +180,16 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
+  // `no-cache` means the page wants a revalidated copy (market prices, sweep
+  // date, catalogue fragments). stale-while-revalidate would hand back the old
+  // one first, so the network answers (ETag -> 304 in the HTTP cache) and the
+  // stored copy is only the offline fallback. Kept after the navigation branch:
+  // a page reload also arrives as `no-cache` and has its own offline page.
+  if (request.cache === "no-cache") {
+    event.respondWith(networkFirstStatic(request, url.pathname.startsWith("/assets/") ? STATIC_CACHE : PAGE_CACHE));
+    return;
+  }
+
   // Most /assets/ URLs are deliberately human-readable rather than content-
   // hashed. Cache-first would therefore keep the first bytes forever until a
   // manual CACHE_VERSION bump. That already caused a real stale-video incident.
@@ -235,8 +245,8 @@ async function networkFirstPage(request) {
   return response;
 }
 
-async function networkFirstStatic(request) {
-  const cache = await caches.open(STATIC_CACHE);
+async function networkFirstStatic(request, cacheName = STATIC_CACHE) {
+  const cache = await caches.open(cacheName);
   try {
     const response = await fetch(request);
     await putIfCacheable(cache, request, response);

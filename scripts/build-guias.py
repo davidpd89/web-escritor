@@ -118,6 +118,13 @@ def datos(g: dict) -> str:
     return ''.join(f'<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>\n' for d in bloques)
 
 
+def al_dia(texto: str, g: dict) -> str:
+    """Solo lo que es de la guía: contenido y datos estructurados. La tarjeta de compartir, las huellas de CSS y el
+    armazón los ponen otros pasos y se conservan."""
+    texto = re.sub(r'(?:<script type="application/ld\+json">.*?</script>\n)+', lambda _: datos(g), texto, count=1, flags=re.S)
+    return re.sub(r'<main\b.*?</main>', lambda _: principal(g), texto, count=1, flags=re.S)
+
+
 def pagina(g: dict) -> str:
     url = f'{SITIO}/recursos/{g["slug"]}/'
     texto = (RAIZ / 'herramientas' / 'index.html').read_text(encoding='utf-8').replace(' data-herramientas-page', '')
@@ -144,6 +151,10 @@ def main() -> int:
     args = parser.parse_args()
     atrasadas = []
     for g in cargar():
+        # Los mismos límites que scripts/check-seo-meta-quality.py, que solo se ejecuta entero en main.
+        for campo, minimo, maximo in (('titulo', 20, 75), ('descripcion', 40, 175)):
+            if not minimo <= len(g[campo]) <= maximo:
+                sys.exit(f"{g['slug']}: {campo} de {len(g[campo])} caracteres (de {minimo} a {maximo})")
         salida = RAIZ / 'recursos' / g['slug'] / 'index.html'
         if args.check:
             # El armazón (cabecera y pie) lo vigila build-site-shell.py: aquí solo el contenido propio.
@@ -151,7 +162,8 @@ def main() -> int:
                 atrasadas.append(g['slug'])
             continue
         salida.parent.mkdir(parents=True, exist_ok=True)
-        salida.write_text(pagina(g), encoding='utf-8', newline='\n')
+        contenido = al_dia(salida.read_text(encoding='utf-8'), g) if salida.exists() else pagina(g)
+        salida.write_text(contenido, encoding='utf-8', newline='\n')
         print(salida.relative_to(RAIZ).as_posix())
     if atrasadas:
         print(f'guías desactualizadas ({", ".join(atrasadas)}): python scripts/build-guias.py', file=sys.stderr)

@@ -97,10 +97,10 @@ def page_data(page):
             attrs = {k: htmllib.unescape(v) for k, v in re.findall(r'data-([\w-]+)="([^"]*)"', card)}
             attrs['seccion'] = section
             out['cards'].append(attrs)
-    works = re.search(r'<ol class="catalogue-author-works">(.*?)</ol>', page, re.S)
+    works = re.search(r'<table class="catalogue-author-works">.*?<tbody>(.*?)</tbody>', page, re.S)
     out['obras'] = []
-    for li in re.findall(r'<li>(.*?)</li>', works.group(1) if works else '', re.S):
-        year = re.search(r'catalogue-author-works__year">(\d{4})', li)
+    for li in re.findall(r'<tr>(.*?)</tr>', works.group(1) if works else '', re.S):
+        year = re.search(r'<th scope="row">(\d{4})', li)
         a = re.search(r'<a [^>]*>(.*?)</a>', li, re.S)
         out['obras'].append({'anio': int(year.group(1)) if year else None, 'titulo': strip_tags(a.group(1)).rstrip('↗ ').strip() if a else strip_tags(li)})
     out['count_text'] = (re.search(r'catalogue-author-count"><a[^>]*>(\d+) libros? en el cat', page) or [None, None])[1]

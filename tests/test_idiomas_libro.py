@@ -52,7 +52,7 @@ class Banderas(unittest.TestCase):
         self.assertEqual(alto, 39 * len(idiomas_libro.BANDERAS))
         css = (ROOT / 'assets/reading-catalogue.css').read_text(encoding='utf-8')
         for i, c in enumerate(idiomas_libro.BANDERAS[1:], 1):
-            self.assertIn(f'.lang-flag--{c}{{background-position:0 -{13 * i}px;}}', css)
+            self.assertIn(f'.lang-flag--{c}{{--y:-{13 * i}px}}', css)
 
 
 class Filtros(unittest.TestCase):

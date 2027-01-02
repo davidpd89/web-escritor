@@ -26,7 +26,7 @@ def guia(b) -> dict:
         'titulo': 'Regalos para lectores: libros, Harry Potter, Tolkien y viajes',
         'h1': 'Regalos para lectores que no sean otro marcapáginas',
         'descripcion': ('Ideas de regalo para quien lee: ediciones especiales, detalles de Harry Potter y la Tierra Media, y '
-                        'mapas de madera para lectores viajeros, con precios orientativos y lo que conviene saber antes.'),
+                        'mapas de madera para lectores viajeros, con precios.'),
         'frase': 'Libros, la Tierra Media, Hogwarts y mapas para quien viaja leyendo.',
         'retrato': ('regalos/hp-maqueta', 'Maqueta de Hogwarts de Enjoy the Wood iluminada sobre una cómoda'),
         'acciones': '<a class="solapa-boton" href="#harry-potter">Harry Potter</a><a class="solapa-boton pk-boton2" href="#libros">Libros</a>',

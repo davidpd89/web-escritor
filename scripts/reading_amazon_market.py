@@ -37,8 +37,17 @@ AMAZON_DAILY_LIMIT=8640
 # Same bounds build-reading-catalogue.py enforces on formatos_compra: an offer outside
 # them is dropped here, so one odd Amazon price cannot fail the whole publication.
 PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
-# Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
-DIGITAL_PRICE_MIN_CENTS=50
+# Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el ebook:
+# un audiolibro a 0,99 € es la oferta de alta en Audible, no el precio del libro.
+EBOOK_PRICE_MIN_CENTS=50
+
+
+def precio_minimo(formato):
+    """Mínimo creíble de un formato. Único sitio: lo usan la entrada, el reparador y, por él, el contrato de datos. Con
+    dos mínimos distintos (02/01/2027) Amazon traía el Kindle a 0,99 € y el reparador lo borraba en cada carga."""
+    return EBOOK_PRICE_MIN_CENTS if formato=='ebook' else PRICE_MIN_CENTS
+
+
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
           'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',
@@ -532,7 +541,7 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
                 continue
             price=amazon_dict(listing.get('price'))
             cents=money_cents(price.get('money'))
-            if cents is None or not (DIGITAL_PRICE_MIN_CENTS if fmt in DIGITAL_FORMATS else PRICE_MIN_CENTS)<=cents<=PRICE_MAX_CENTS:
+            if cents is None or not precio_minimo(fmt)<=cents<=PRICE_MAX_CENTS:
                 continue
             offer={'libro_id':book['id'],'formato':fmt,'tipo':'compra','moneda':'EUR',
                    'precio_centimos':cents,'url':offer_url(item,asin,tag),'ean_exacto':bool(isbn_match),
@@ -543,11 +552,26 @@ def select_offers(book,payload,tag,now,mismatches=None,family=None,strays=None):
                 offer['precio_centimos']=cents=reference  # el precio sin suscripción; el de socio no es el del libro
             elif reference and reference>cents:
                 offer['precio_referencia_centimos']=reference
+            if (estado:=disponibilidad_schema(availability,book,now.date().isoformat())):
+                offer['disponibilidad']=estado
             # Con el título idéntico no se cambia por uno parecido más barato: el parecido es el último recurso.
             if fmt not in offers or (relaxed,cents)<(relaxed_fmt[fmt],offers[fmt]['precio_centimos']):
                 offers[fmt]=offer
                 relaxed_fmt[fmt]=relaxed
     return list(offers.values())
+
+
+# Lo que Amazon dice de una oferta -> ItemAvailability de schema.org. «Quedan 2» es en venta (distinguirlo reescribiría
+# fichas cada noche). LEADTIME («se envía en N semanas») no tiene equivalente exacto: no se declara.
+DISPONIBILIDAD_AMAZON={'INSTOCK':'InStock','INSTOCKSCARCE':'InStock','PREORDER':'PreOrder'}
+
+
+def disponibilidad_schema(tipo,book,today):
+    """InStock, PreOrder o BackOrder según el `availability.type` de Amazon; None si no dice ninguna de las tres."""
+    tipo=tipo.replace('_','')
+    if tipo=='AVAILABLEDATE':  # con fecha de llegada: preventa si el libro no ha salido; si ya salió, reposición
+        return 'PreOrder' if (book.get('fecha_publicacion') or '')>today else 'BackOrder'
+    return DISPONIBILIDAD_AMAZON.get(tipo)
 
 
 class NotFound(RuntimeError):
@@ -791,6 +815,7 @@ def store_prices(book,offers,day):
             offer={k:v for k,v in offer.items() if k!='precio_referencia_centimos'}  # Kindle «versión impresa», no descuento
         price_drop(current,offer,day)
         current.update(url=offer['url'],precio_centimos=offer['precio_centimos'],fecha_verificacion=day)
+        anotar_disponibilidad(current,offer.get('disponibilidad'))
     order=list(FORMAT_ORDER)
     book['formatos_compra']=sorted(options,key=lambda o:order.index(o['formato']))
     reconcile_edition_binding(book)  # The own ASIN may have just been priced for the first time.
@@ -839,6 +864,14 @@ def print_prices(book):
         if o.get('formato') not in ('ebook','audiolibro'):
             out|={o.get('precio_centimos'),o.get('precio_referencia_centimos')}
     return out-{None}
+
+
+def anotar_disponibilidad(option,estado):
+    """La disponibilidad es la de la misma lectura que el precio: si esta no la dice, la anterior se borra."""
+    if estado:
+        option['disponibilidad']=estado
+    else:
+        option.pop('disponibilidad',None)
 
 
 def price_drop(current,offer,day):
@@ -2068,6 +2101,9 @@ def apply_audit(book,record,tag):
     # (#2689) dejó 54 libros con «precio posterior a la última revisión» y uno «sospechoso», y el contrato la tumbó.
     from reparar_en_origen import precio_fuera_de_rango  # noqa: PLC0415 - reparar_en_origen importa este módulo
     fechas=(record.get('ficha') or {}).get('precios_fecha') or {}
+    # La ficha solo afirma la preventa; un precio sin más texto no demuestra que haya ejemplares.
+    preventa={e.get('asin') for e in (record.get('ficha') or {}).get('disponibilidad_formatos') or ()
+              if isinstance(e,dict) and e.get('estado')=='preventa'}
     for option in options:
         cents=prices.get(option['formato'])
         if not isinstance(cents,int) or cents<=0 or precio_fuera_de_rango(cents,option['formato']):
@@ -2076,6 +2112,7 @@ def apply_audit(book,record,tag):
         if option.get('precio_centimos') and not precio_mas_reciente(option,found_formats.get(option['formato']),cents,visto):
             continue
         option.update(precio_centimos=cents,fecha_verificacion=visto)
+        anotar_disponibilidad(option,'PreOrder' if asin_from_url(option['url']) in preventa else None)
         if (option.get('precio_referencia_centimos') or cents+1)<=cents:
             option.pop('precio_referencia_centimos')  # ya no hay rebaja que enseñar
         if book.get('precios_amazon_revision') and book['precios_amazon_revision']<visto:

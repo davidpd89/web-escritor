@@ -16,7 +16,7 @@ def guia(b) -> dict:
         'descripcion': ('Conciertos de música de cine y clásica en el Auditorio Nacional de Madrid: Morricone, Zimmer, '
                         'Williams o Beethoven, qué sala elegir y cómo sacar las entradas.'),
         'frase': 'Morricone, Zimmer o Williams con orquesta, y los clásicos que suenan en tantas novelas.',
-        'retrato': None,
+        'retrato': ('conciertos/auditorio', 'Solista y orquesta de Excelentia saludando en el Auditorio Nacional'),
         'acciones': ir('conciertos-cabecera', 'Ver programa y entradas'),
         'entradilla': ('Hay bandas sonoras que se recuerdan tanto como el libro del que salió la película. La Fundación '
                        'Excelentia, sin ánimo de lucro, programa conciertos así en el Auditorio Nacional de Madrid.'),

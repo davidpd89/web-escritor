@@ -16,7 +16,7 @@ def guia(b) -> dict:
         'descripcion': ('Cómo embalar libros, cuánto cabe en una caja sin pasarte de peso y cómo enviar maletas y cajas puerta '
                         'a puerta para una mudanza pequeña o un Erasmus.'),
         'frase': 'Los libros son lo que más pesa de cualquier mudanza. Así no te rompen la espalda ni la maleta.',
-        'retrato': None,
+        'retrato': ('mudanza/maletas', 'Viajera sentada junto a tres maletas apiladas'),
         'acciones': ir('mudanza-cabecera', 'Calcular un envío') + '<a class="solapa-boton pk-boton2" href="#embalar">Cómo embalar</a>',
         'entradilla': ('Veinte libros pesan como una maleta pequeña. Antes de facturarlos o cargarlos por el metro, echa cuentas.'),
         'secciones': [

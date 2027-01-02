@@ -315,9 +315,29 @@ def tabla_enriquecidos(inspecciones):
 
 
 def oportunidades(filas, tope=25):
-    """Consultas en posición 5-20 ordenadas por impresiones: las que más clics ganan subiendo unos puestos."""
-    utiles = [f for f in filas if 5 <= float(f.get('position') or 0) <= 20 and int(f.get('impressions') or 0) > 0]
-    return sorted(utiles, key=lambda f: -int(f.get('impressions') or 0))[:tope]
+    """Páginas con más impresiones en posición 5-20, cada una con las búsquedas que se las dan.
+
+    `filas` es el cruce entero (consulta, página). Hasta el 02/01/2027 se elegía entre las 1.000 consultas con más
+    clics: las de cero clics, que son las que más tienen que ganar, no salían (7 de las 25 primeras, «gege akutami»
+    con 2.812 impresiones entre ellas), y una misma página ocupaba hasta cuatro puestos."""
+    grupos = {}
+    for f in filas:
+        if 5 <= float(f.get('position') or 0) <= 20 and int(f.get('impressions') or 0) > 0:
+            grupos.setdefault(f['keys'][1], []).append(f)
+    out = []
+    for pagina, suyas in grupos.items():
+        suyas.sort(key=lambda f: (-int(f['impressions']), f['keys'][0]))
+        impresiones = sum(int(f['impressions']) for f in suyas)
+        clics = sum(int(f.get('clicks') or 0) for f in suyas)
+        out.append({'keys': [pagina], 'consultas': [f['keys'][0] for f in suyas[:3]], 'total_consultas': len(suyas),
+                    'clicks': clics, 'impressions': impresiones, 'ctr': clics / impresiones,
+                    'position': sum(float(f['position']) * int(f['impressions']) for f in suyas) / impresiones})
+    return sorted(out, key=lambda o: (-o['impressions'], o['keys'][0]))[:tope]
+
+
+def _oportunidad(o):
+    resto = o['total_consultas'] - len(o['consultas'])
+    return f"{o['keys'][0].replace(ORIGEN, '')} — {', '.join(o['consultas'])}" + (f' y {resto} más' if resto else '')
 
 
 class _SinSeguir(HTTPRedirectHandler):
@@ -401,7 +421,7 @@ def informe(totales, consultas, paginas, opps, inspecciones, ia=None, superficie
     lineas += ['', '### Páginas con más clics', '']
     lineas += _tabla(paginas[:20], 'Página', lambda f: f['keys'][0].replace(ORIGEN, ''))
     lineas += ['', '### Oportunidades (posición 5-20, por impresiones)', '']
-    lineas += _tabla(opps, 'Consulta', lambda f: f['keys'][0])
+    lineas += _tabla(opps, 'Página y búsquedas', _oportunidad)
     if ia is not None:
         ti = ia['totales'][0] if ia['totales'] else {}
         lineas += ['', '### Funciones de IA de Google (AI Overviews, AI Mode)', '',
@@ -472,7 +492,7 @@ def main(argv=None):
     except HTTPError as e:
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
-    opps = oportunidades(consultas)
+    opps = oportunidades(cruce)
     texto = informe(totales, consultas, paginas, opps, inspecciones, ia, superficies)
     if tandas:
         texto += tabla_de_tandas(tandas, inspecciones + nuevas)

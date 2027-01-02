@@ -22,6 +22,11 @@ LEIDO = {'titulo': 'El faro', 'formato': 'Formato: Tapa blanda', 'portada': 'htt
 
 
 class Herramientas(unittest.TestCase):
+    def test_adjunto_con_nombre_interminable_cabe_en_windows(self):
+        import entrevista_bajar
+        largo = entrevista_bajar.nombre_seguro('61bw' * 80 + '.jpg', set())
+        self.assertTrue(largo.endswith('.jpg') and len(largo) <= 80)
+
     def test_las_tres_imagenes_salen_a_su_medida(self):
         foto, portada = Image.new('RGB', (800, 1000), 'gray'), Image.new('RGB', (500, 800), 'red')
         for forma, medida in (('enlace', (1200, 630)), ('publicacion', (1080, 1350)), ('historia', (1080, 1920))):
@@ -40,7 +45,7 @@ class Herramientas(unittest.TestCase):
         b = libro.libro_de('B000000000', 'Ana Prueba', leido, '2027-01-01', kindle='B000000001', tapa_dura='B000000002')
         self.assertIsNone(libro.reparar_en_origen.detecta_precios(b, date(2027, 1, 1)))
         self.assertEqual([(o['formato'], o.get('precio_centimos')) for o in b['formatos_compra']],
-                         [('tapa-blanda', 1790), ('tapa-dura', 2490), ('ebook', None)])
+                         [('tapa-blanda', 1790), ('tapa-dura', 2490), ('ebook', 89)])
         self.assertIn('tag=davidporto-21', b['url_amazon_afiliada'])
 
     def test_busca_una_frase_larga_y_compara_tramos(self):

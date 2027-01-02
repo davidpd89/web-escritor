@@ -132,6 +132,11 @@ class PrecioReciente(unittest.TestCase):
         self.assertEqual(book['precios_amazon_revision'], '2026-12-25')
         self.assertNotIn('precio_referencia_centimos', self.aplicar('tapa-blanda', 1900, 2000, precio_referencia_centimos=2000)[0])
 
+    def test_un_precio_de_la_ficha_no_hereda_la_disponibilidad_del_barrido(self):
+        self.assertNotIn('disponibilidad', self.aplicar('tapa-blanda', 2000, 1900, disponibilidad='InStock')[0])
+        sin_novedad = self.aplicar('ebook', 900, 500, visto='2026-12-12', disponibilidad='InStock')[0]
+        self.assertEqual(sin_novedad['disponibilidad'], 'InStock')  # el precio guardado sigue siendo el del barrido
+
     def test_lo_que_no_se_toca(self):
         for caso in (dict(formato='tapa-blanda', viejo=1000, nuevo=3000), dict(formato='audiolibro', viejo=1970, nuevo=1379),
                      dict(formato='ebook', viejo=900, nuevo=500, asin='B0AAAAAAA9'), dict(formato='ebook', viejo=900, nuevo=500, visto='2026-12-12')):

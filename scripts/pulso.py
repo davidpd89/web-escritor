@@ -21,7 +21,7 @@ no el código de salida:
   4-5 h y no llegan al run anterior de un flujo que corre cada 12 h. El 25/12 cinco contratos de
   run-python-contracts.sh (main-contratos.yml y la batería nocturna de required-merge-gate.yml) llevaron horas
   rojos en main sin aviso; solo se vieron cuando una PR de Atlas usó la comprobación amplia (#3009).
-- `pr_dirty`: PR abierta (no borrador ni «NO FUSIONAR») en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
+- `pr_dirty`: PR abierta (no borrador, ni «NO FUSIONAR», ni de dependabot) en DIRTY en dos vueltas seguidas del pulso: se avisa con número y rama.
 - `pr_atascada`: PR abierta con auto-merge activado desde hace más de `max_min` (60) minutos y en DIRTY o BLOCKED.
 - `bugs_web`: la cola de issues `bug-web` abiertas crece `dias` (3) días seguidos (scripts/bugs_web.py, jefe16).
 - `frescura`: libros publicados con un campo de fecha (`precios_amazon_revision`) más viejo que `max_dias`: el job de
@@ -385,13 +385,16 @@ def chequear_pr_dirty(c, t, previo, prs=None):
     El texto no lleva minutos, para que no cambie entre vueltas y el aviso no se repita sin cambios.
     Una PR retenida a propósito («NO FUSIONAR: <motivo>» en el cuerpo) no avisa: su conflicto se resuelve
     cuando se desbloquee, y el aviso no pedía nada mientras tanto (27/12, lote 0519: #3268 esperando a David).
+    Tampoco las de dependabot (rama `dependabot/...`): dependabot las rebasa o las cierra y abre otra él solo
+    (02/01, lote 0824: #3680 cerrada y sustituida por #3710 ya fusionada; el aviso no pedía nada).
     """
     try:
         lista = (prs or prs_abiertas)(c.get('repo', 'davidpd89/web-escritor'))
     except RuntimeError as e:  # incluye Truncada
         return None, f'gh no responde: {e}', previo
     vistas = {str(pr['number']): pr for pr in lista if not pr.get('isDraft') and pr.get('mergeStateStatus') == 'DIRTY'
-              and 'NO FUSIONAR' not in (pr.get('body') or '').upper()}
+              and 'NO FUSIONAR' not in (pr.get('body') or '').upper()
+              and not (pr.get('headRefName') or '').startswith('dependabot/')}
     antes = previo.get('dirty', {})
     nuevo = {'dirty': {n: antes.get(n) or t.isoformat() for n in vistas}}
     paradas = sorted((int(n), vistas[n].get('headRefName', '?')) for n in vistas if n in antes)
