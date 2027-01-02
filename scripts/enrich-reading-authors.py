@@ -257,11 +257,12 @@ DE_WIKIDATA = ('wikidata', 'wikidata_descripcion', 'identificadores', 'nacimient
                'lugar_nacimiento')
 _ANIO = r'(1\d{3}|20[0-2]\d)'
 # Entre «nacido» y su año no puede empezar otra cosa: «nacido en Alemania y nacionalizado estadounidense en 1940» (28/12: Einstein).
-_HASTA_SU_ANIO = r'(?:(?!nacionaliz|vinculad|afincad|residente|desde|became)[^.;()0-9]){0,60}'
+_HASTA_SU_ANIO = r'(?:(?!nacionaliz|vinculad|afincad|residente|desde|became|década)[^.;()0-9]){0,60}'
 _NACIDO = re.compile(rf'\bnaci(?:ó|d[oa])\b{_HASTA_SU_ANIO}(?:\d{{1,2}} de \w+ de )?{_ANIO}\b')
 _NACIDO_ENTRE_PARENTESIS = re.compile(rf'\((?:[^()0-9]{{2,40}}, {_ANIO}|{_ANIO}\s*[-–]\s*\d{{4}})\)')
 _NO_CONFUNDIR = re.compile(r'(?:no debe|sin) confundir(?:se|lo|la)? con ([^.;]{3,240})', re.I)
 MARGEN_NACIMIENTO = 10  # años: por debajo suele ser la misma persona con la fecha mal en una de las dos fuentes
+MARGEN_CON_OTRO_LUGAR = 1  # salvo que tampoco cuadre el sitio: otro año y otro lugar son otra persona
 
 
 def _raices(text: str) -> set[str]:
@@ -301,7 +302,11 @@ def es_homonimo(author: dict, text: str) -> bool:
     # biografía dice luego «nació en Madrid el 23 de octubre de 1945» (26/12: Ana María Romero Yebra perdía su Q-id).
     # Basta una mención que cuadre con el enlazado para que sea la misma persona.
     anios = anios_de_nacimiento(text)
-    if anios and enlazado.isdigit() and all(abs(a - int(enlazado)) > MARGEN_NACIMIENTO for a in anios):
+    # 02/01: con menos de diez años de diferencia, el lugar decide. Mikel Alonso (Bilbao, 1973), investigador, llevaba los
+    # datos del futbolista de Tolosa de 1980; 26 fichas así. Francesco Patrizi (1528 o 1529) es el mismo.
+    lugar = norm(author.get('lugar_nacimiento') or '')
+    margen = MARGEN_CON_OTRO_LUGAR if lugar and lugar not in norm(text) else MARGEN_NACIMIENTO
+    if anios and enlazado.isdigit() and enlazado not in text and all(abs(a - int(enlazado)) > margen for a in anios):
         return True
     aviso = _NO_CONFUNDIR.search(text)
     if not aviso:
@@ -360,10 +365,19 @@ def contradice_amazon(author: dict) -> bool:
     return bool(anio and enlazado.isdigit() and abs(anio - int(enlazado)) > MARGEN_NACIMIENTO and enlazado not in text)
 
 
+def restos_de_identidad(author: dict, entry: dict) -> list[str]:
+    """Campos de Wikidata que siguen en una ficha cuyo Q-id ya se soltó por ser de otra persona.
+
+    02/01: 38 fichas conservaban el país y el lugar del homónimo (se soltaron antes de que esos campos existieran)."""
+    if author.get('wikidata') or not (entry or {}).get('descartados'):
+        return []
+    return [key for key in DE_WIKIDATA if key in author]
+
+
 def soltar_identidad(author: dict, report: dict, today: dt.date, motivo: str = 'homónimo') -> None:
     """Quita de la ficha lo que vino de un Q-id ajeno y lo deja descartado: ninguna pasada posterior lo vuelve a elegir."""
     entry = report.get(author['slug']) or {}
-    descartados = sorted({*entry.get('descartados', ()), author['wikidata']})
+    descartados = sorted({*entry.get('descartados', ()), *filter(None, [author.get('wikidata')])})
     for key in DE_WIKIDATA:
         author.pop(key, None)
     if urllib.parse.urlparse((author.get('foto') or {}).get('fuente_url') or '').hostname == 'commons.wikimedia.org':
@@ -378,6 +392,10 @@ def soltar_homonimos(payload: dict, report: dict, root: Path, today: dt.date) ->
     sueltos = 0
     for author in payload['autores']:
         entry = report.get(author['slug']) or {}
+        if restos_de_identidad(author, entry):
+            soltar_identidad(author, report, today, entry.get('motivo') or 'homónimo')
+            sueltos += 1
+            continue
         if author.get('wikidata') and author['wikidata'] in (entry.get('descartados') or ()):
             # Un QID ya descartado que vuelve a la ficha se suelta siempre, sin mirar textos ni tipo: una carga de una
             # rama anterior a la corrección lo reintroduce al trasladar sus datos (26/12: #3054 devolvió Q583076 a

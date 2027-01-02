@@ -135,6 +135,29 @@ class ValidateTest(unittest.TestCase):
         for frase in ('Su catálogo incluye cuentos ilustrados.', 'Amplió su catálogo con una colección infantil.', 'Publica en el catálogo de Grijalbo.'):
             self.assertFalse(rat.SOBRE_LA_WEB.search(frase), frase)
 
+    def test_no_se_publican_identificadores_internos(self):
+        """02/01: «figura vinculado al identificador de Wikidata Q19628629», leído en la ficha de un periodista."""
+        for frase in ('En el registro de partida aparece como guionista francés.', 'Está registrado en Wikidata.', 'Corresponde a Q580367.',
+                      'Figura en los catálogos BNE XX1655989 y VIAF 19929877.'):
+            text, errors = rat.validate(PAYLOAD, answer(intro=INTRO + ' ' + frase), year=2026)
+            self.assertTrue(errors or frase not in text['intro'], frase)
+            self.assertTrue(rat.habla_de_la_web({'faq': [{'pregunta': '¿Quién es?', 'respuesta': frase}]}), frase)
+        self.assertFalse(rat.habla_de_la_web({'intro': 'Su obra está en la Biblioteca Nacional. Es un punto de partida.'}))
+
+    def test_un_texto_escrito_con_otra_identidad_no_se_copia(self):
+        """02/01: al soltar un homónimo se borró su biografía ajena; la copia guardada por el trabajador la habría devuelto."""
+        autor = {'slug': 'david-fernandez', 'nombre': 'David Fernández', 'nacimiento': '1967', 'wikidata': 'Q580367', 'pais': ''}
+        guardado = {'fuente_hash': rat.source_hash(autor)}
+        self.assertTrue(rat.misma_identidad(autor, guardado))
+        self.assertTrue(rat.misma_identidad(autor, {}))
+        self.assertFalse(rat.misma_identidad({'slug': 'david-fernandez', 'nombre': 'David Fernández'}, guardado))
+
+    def test_ningun_texto_publicado_cita_identificadores_internos(self):
+        carpeta = rat.ROOT / rat.PUBLISHED
+        malos = [f.stem for f in carpeta.glob('*.json') if (crudo := f.read_text(encoding='utf-8')) and rat.DATOS_INTERNOS.search(crudo)
+                 and any(rat.DATOS_INTERNOS.search(x) for x in rat.textos_visibles(rat.json.loads(crudo)))]
+        self.assertEqual(malos, [], 'textos de autor que citan datos internos del encargo')
+
     def test_ninguna_parte_visible_habla_de_la_web(self):
         malo = {'pregunta': '¿Qué libro suyo figura en la web?', 'respuesta': 'La niebla, publicada en 2019 por la editorial Destino en Barcelona.'}
         text, _ = rat.validate(PAYLOAD, answer(faq=[malo, *answer()['faq']]), year=2026)

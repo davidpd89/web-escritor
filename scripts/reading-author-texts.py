@@ -300,6 +300,8 @@ SHOP_QUESTION = re.compile(r'compr|amazon|precio|descarg|pdf|gratis', re.I)
 
 # 25/12 (t23): unos 160 textos de autor hablan de la web o de sus fichas («en el catálogo español», «según las fichas de
 # autor», «catálogo facilitado»): describen el proceso, no al autor. «Su catálogo» (el del sello) sí es contenido.
+# 02/01: 36 textos citaban el encargo («el identificador de Wikidata Q19628629», «en el registro de partida»).
+DATOS_INTERNOS = re.compile(r'\bwikidata\b|\bQ\d{4,}\b|\b(?:VIAF|BNE XX|GND) ?\d{4,}|\b(?:registros?|datos) de partida\b', re.I)
 SOBRE_LA_WEB = re.compile(
     r'\ben el cat[aá]logo (?:español|bibliográfico|de referencia|disponible|de la web)|'
     r'\bcat[aá]logo (?:facilitado|verificado|consultado|disponible en la web)|\ben (?:esta|su) ficha\b|\bde esta ficha\b|'
@@ -313,6 +315,11 @@ SOBRE_LA_WEB = re.compile(
     r'(?: en| de)? la web\b(?! (?:de|del|oficial|personal|propia|www|literaria|profesional)\b)', re.I)
 
 
+def habla_del_proceso(text):
+    """La expresión que habla de la web, de sus fichas o de los datos del encargo, no del autor."""
+    return SOBRE_LA_WEB.search(text) or DATOS_INTERNOS.search(text)
+
+
 def textos_visibles(t):
     # Todo lo que se lee en la ficha de un autor o de un sello.
     yield from (t.get(k) or '' for k in ('intro', 'biografia', 'historia'))
@@ -321,7 +328,7 @@ def textos_visibles(t):
 
 
 def habla_de_la_web(t):
-    return any(SOBRE_LA_WEB.search(x) for x in textos_visibles(t))
+    return any(habla_del_proceso(x) for x in textos_visibles(t))
 
 
 def habla_de_fuentes(text):
@@ -330,7 +337,7 @@ def habla_de_fuentes(text):
 
 
 def frase_prohibida(text):
-    return any(r.search(text) for r in (rt.OPINION, rt.AI_TELLS, SOBRE_LA_WEB)) or habla_de_fuentes(text)
+    return any(r.search(text) for r in (rt.OPINION, rt.AI_TELLS, SOBRE_LA_WEB, DATOS_INTERNOS)) or habla_de_fuentes(text)
 
 
 # «En el catálogo español figura…» sobra entero: sin él la frase dice lo mismo (3 de las 12 primeras correcciones con motivo, 27/12).
@@ -359,7 +366,7 @@ def _text_errors(label, text, minimum, maximum):
         errors.append(f'{label}: habla de las fuentes o de datos ausentes («{fuente}»)')
     if rt.AI_TELLS.search(text):
         errors.append(f'{label}: muletilla («{rt.AI_TELLS.search(text).group(0)}»)')
-    if web := SOBRE_LA_WEB.search(text):
+    if web := habla_del_proceso(text):
         errors.append(f'{label}: habla de la web o de sus fichas («{web.group(0)}»): describe al autor, no el catálogo de la web')
     return errors
 
@@ -470,7 +477,7 @@ def validate(p, t, year=None):
         if not isinstance(x, dict):
             continue
         q, r = clean_text(x.get('pregunta')), sin_numero_de_coleccion(clean_text(x.get('respuesta')))
-        if q.endswith('?') and r and not SHOP_QUESTION.search(q) and not SOBRE_LA_WEB.search(q) and not _text_errors('', r, 4, 90):
+        if q.endswith('?') and r and not SHOP_QUESTION.search(q) and not habla_del_proceso(q) and not _text_errors('', r, 4, 90):
             faq.append({'pregunta': q if q.startswith('¿') else '¿' + q, 'respuesta': r})
     out['faq'] = faq[:5]
     if len(out['faq']) < 2:
@@ -832,6 +839,10 @@ def _loop(args, state, result):
 
 # ---------------------------------------------------------------- publicación (la llama reading-texts.py publish)
 
+def misma_identidad(a, record):
+    return record.get('fuente_hash') in (None, source_hash({k: v for k, v in a.items() if v}))
+
+
 def copy_valid(tree, out=OUT):
     """Copia a `tree/data/reading-author-texts` los textos que pasan el validador con los datos de `tree`."""
     if not out.exists():
@@ -844,6 +855,9 @@ def copy_valid(tree, out=OUT):
     for path in textos_ya_publicados.por_revisar(out, target, out.parent / 'ya-publicados.json'):
         a = by_slug.get(path.stem)
         record = read_json(path)
+        # Escrito con otra identidad (un homónimo que ya se soltó): `pending` lo vuelve a encargar; copiarlo devolvía la biografía ajena.
+        if a and record and not misma_identidad(a, record):
+            continue
         # Los parecidos se eligieron entre los candidatos del día del encargo (validate lo comprobó al guardar): aquí basta
         # con que sigan teniendo ficha. Exigir los candidatos de hoy los borraba cada vez que cambiaba la lista.
         text = publishable(payload(a, data, books, authors)
