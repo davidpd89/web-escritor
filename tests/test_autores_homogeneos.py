@@ -43,22 +43,48 @@ class FichaAutorComoCatalogoTest(unittest.TestCase):
         for patch in (mock.patch.dict(builder.AUTHOR_TEXTS, {}, clear=True), mock.patch.object(builder, 'image', return_value='')):
             patch.start()
             self.addCleanup(patch.stop)
-        # Dos ediciones del mismo título y un próximo: antes, la segunda edición iba en «Otras ediciones» sin tarjeta.
+        # Dos ediciones del mismo título (una obra, una tarjeta) y un próximo.
         self.books = [libro(1, '2024-03-01'), libro(2, '2025-06-01'), libro(3, '2025-06-01', titulo='Libro 2 (Edición especial)'),
                       libro(4, '2099-01-01')]
 
     def page(self):
         return builder.render_author(AUTORA, self.data, self.books, self.template, [AUTORA], '2026-12-23')
 
-    def test_cada_edicion_publicada_es_la_tarjeta_del_catalogo_en_su_orden(self):
+    def test_cada_obra_publicada_es_una_tarjeta_del_catalogo_en_su_orden(self):
+        """02/01 (David): cada obra una vez, con sus ediciones dentro para elegir."""
         page = self.page()
-        publicados = builder.catalogue_order([b for b in self.books if b['id'] != 'l4'])
-        cards = [builder.book_card(b, builder.categories(self.data, b), '2026-12-23', i > 1) for i, b in enumerate(publicados)]
+        _, obras = builder.author_works(self.books, '2026-12-23')
+        self.assertEqual([1 + len(demas) for _, demas in obras], [2, 1])
+        cards = [builder.book_card(b, builder.categories(self.data, b), '2026-12-23', i > 1, [b, *demas] if demas else ())
+                 for i, (b, demas) in enumerate(obras)]
         for card in cards:
             self.assertIn(card, page)
         self.assertEqual([page.index(c) for c in cards], sorted(page.index(c) for c in cards))
         self.assertIn(builder.book_card(self.books[3], [], '2026-12-23', False), page)  # el próximo, en su sección
-        self.assertEqual(page.count('data-card="libro"'), 4)
+        self.assertEqual(page.count('data-card="libro"'), 3)
+        self.assertEqual(page.count('<summary>2 ediciones</summary>'), 1)
+        desplegable = page.split('<details class="catalogue-card__ediciones">')[1].split('</details>')[0]
+        for b in self.books[1:3]:  # también la que se enseña: se comparan todas juntas
+            self.assertEqual(desplegable.count(f'href="{builder.url(b)}"'), 1)
+
+    def test_la_reedicion_por_salir_no_esconde_la_que_se_vende(self):
+        proximas, publicadas = builder.author_works([libro(1, '2024-03-01'), libro(2, '2099-01-01', titulo='Libro 1')], '2026-12-23')
+        self.assertEqual(([b['id'] for b, _ in proximas], [b['id'] for b, _ in publicadas]), (['l2'], ['l1']))
+
+    def test_las_ediciones_que_reconoce_la_ficha_de_libro_son_una_obra(self):
+        """«Emma: 496 (Club Victoria)» y «Emma (Pocket)»: la ficha de libro ya las daba por la misma obra."""
+        suelta, uno, dos = libro(3, '2024-01-01'), libro(1, '2024-03-01', titulo='Emma (Pocket)'), libro(2, '2025-01-01', titulo='Emma: 496 (Club Victoria)')
+        with mock.patch.dict(builder.OTRAS_EDICIONES, {'l1': [dos], 'l2': [uno]}, clear=True):
+            _, obras = builder.author_works([uno, dos, suelta], '2026-12-23')
+        self.assertEqual(sorted(sorted(b['id'] for b in [x, *demas]) for x, demas in obras), [['l1', 'l2'], ['l3']])
+
+    def test_el_formato_largo_no_se_come_la_editorial(self):
+        self.assertEqual(builder.formato_corto({'edicion': 'Tapa dura sin sobrecubierta (cartoné) · Destino'}), 'Tapa dura')
+
+    def test_el_comic_y_la_novela_son_obras_distintas(self):
+        for aparte in ('Libro 1 (Cómic europeo)', 'Libro 1 (Cómic clásico)', 'Libro 1 (Cómic)', 'Libro 1 (la novela gráfica)', 'Libro 1: Novela Gráfica/ Graphic Novel'):
+            _, obras = builder.author_works([libro(1, '2024-03-01'), libro(2, '2025-01-01', titulo=aparte)], '2026-12-23')
+            self.assertEqual(len(obras), 2, aparte)
 
     def test_sin_la_lista_propia(self):
         page = self.page()
@@ -75,7 +101,7 @@ class FichaAutorComoCatalogoTest(unittest.TestCase):
     def test_el_auditor_lee_la_rejilla(self):
         facts = auditar.page_facts(self.page())
         # Primero «Próximas ediciones» y después los publicados, como en la página.
-        self.assertEqual(facts.book_links, [builder.url(b) for b in [self.books[3], *builder.catalogue_order(self.books[:3])]])
+        self.assertEqual(facts.book_links, [builder.url(b) for b, _ in sum(builder.author_works(self.books, '2026-12-23'), [])])
         self.assertEqual(facts.dates, sorted(facts.dates, reverse=True))
 
 
