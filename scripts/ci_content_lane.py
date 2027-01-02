@@ -65,6 +65,7 @@ CONTENT_GLOBS = (
     'data/reading-author-links.json',
     'data/reading-authors-wikidata.json',
     'data/reading-premios.json',
+    'data/reading-premios-palmares.json',
     'data/reading-amazon-audit.json',
     'data/reading-classification-gpt.json',
     'data/reading-classification-verdicts.json',

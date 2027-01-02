@@ -9001,10 +9001,12 @@ def premios(data, autores=None, root=ROOT):
     if autores is None:
         return (catalogue_cache(data) or {}).get('premios') or vacio
     conf, de = premios_libros.lista(root), libros_por(published_books(data), 'por-autor', lambda b: b['autores'])
-    ganadores = premios_libros.palmares(conf, premios_libros.leer(root), autores, lambda a, obra: (
-        libro_premiado(obra, de.get(a['nombre'], ())) is not None, len(de.get(a['nombre'], ()))))
+    firma = lambda a, obra: (libro_premiado(obra, de.get(a['nombre'], ())) is not None, len(de.get(a['nombre'], ())))  # noqa: E731
+    ganadores, completo = premios_libros.palmares(conf, premios_libros.leer(root), autores, firma), premios_libros.leer_palmares(root)
     premios_libros.obras_del_titulo(conf, ganadores, de)
-    paginas = premios_libros.con_pagina(conf, ganadores)
+    premios_libros.manda_el_palmares(conf, ganadores, completo['premios'], autores, de, firma)
+    paginas = [{**p, 'entero': completo['premios'].get(p['slug'], []) if p.get('palmares') is not None else [], 'fecha': completo['fecha']}
+               for p in premios_libros.con_pagina(conf, ganadores)]
     hechos = {'paginas': paginas, 'de_autor': premios_libros.de_cada_autor(conf, ganadores, paginas)}
     if (cache := catalogue_cache(data)) is not None:
         cache['premios'] = hechos
@@ -9024,8 +9026,28 @@ def premios_autor_html(filas):
         + ' <small>' + f['anio'] + (f', por «{esc(f["obra"])}»' if f['obra'] else '') + '</small></li>' for f in filas) + '</ul>'
 
 
-PREMIOS_FUENTE = ('<p class="catalogue-source">Los premios y los años salen de <a href="https://www.wikidata.org/" rel="noopener noreferrer" target="_blank">Wikidata<span class="sr-only"> (otra pestaña)</span></a>; la obra premiada, de ahí o de la cubierta del libro. '
+WIKIDATA_ENLACE = '<a href="https://www.wikidata.org/" rel="noopener noreferrer" target="_blank">Wikidata<span class="sr-only"> (otra pestaña)</span></a>'
+PREMIOS_FUENTE = ('<p class="catalogue-source">Los premios y los años salen de ' + WIKIDATA_ENLACE + '; la obra premiada, de ahí o de la cubierta del libro. '
                   'Solo figuran los autores con libros en este catálogo: no es el palmarés completo.</p>')
+PALMARES_VISTA = 12  # ganadores del palmarés entero a la vista; los demás, plegados
+
+
+def palmares_entero_html(p, libro_de):
+    """Todos los ganadores de un premio, estén o no en el catálogo: enlaza a los autores y las obras que sí. `libro_de`: {id de la fila: libro}."""
+    def fila(x):
+        aqui = x.get('aqui')
+        quien = '<a href="' + author_url(aqui['autor']) + '">' + esc(aqui['autor']['nombre']) + '</a>' if aqui else esc(x['nombre'])
+        obra, libro = aqui['obra'] if aqui else x.get('obra'), libro_de.get(id(aqui)) if aqui else None
+        titulo = '«' + esc(obra or '') + '»'
+        return ('<li><span><b>' + x['anio'] + '</b> ' + quien + '</span>'
+                + ('<small>' + ('<a href="' + url(libro) + '">' + titulo + '</a>' if libro else titulo) + '</small>' if obra else '') + '</li>')
+
+    lista = lambda xs: '<ol class="bk-ranking bk-ranking--papel">' + ''.join(map(fila, xs)) + '</ol>'  # noqa: E731
+    filas, faltan = p['entero'], premios_libros.sin_ganador(p['entero'])
+    resto = filas[PALMARES_VISTA:]
+    return (lista(filas[:PALMARES_VISTA])
+            + ('<details class="bk-caja bk-plegada"><summary><h3>Ganadores de ' + resto[0]['anio'] + ' a ' + resto[-1]['anio'] + '</h3></summary>' + lista(resto) + '</details>' if resto else '')
+            + ('<p>Sin ganador en la lista: ' + _spanish_list(faltan) + '. Esos años quedó desierto, no se convocó o no consta.</p>' if faltan else ''))
 
 
 def render_premio(p, data, template):
@@ -9035,12 +9057,17 @@ def render_premio(p, data, template):
     filas = [{**f, 'libros': de[f['autor']['nombre']]} for f in p['filas']]
     for f in filas:
         f['libro'] = libro_premiado(f['obra'], f['libros'])
+    entero, libro_de = p.get('entero') or [], {id(antes): f['libro'] for antes, f in zip(p['filas'], filas)}
     # Una tarjeta por fila: la obra premiada si está; si no, el libro más vendido de quien lo ganó.
     tarjetas = list({b['id']: b for b in (f['libro'] or best_selling_works(f['libros'], 1)[0] for f in filas)}.values())
     ultimo, premiadas = filas[0], sum(1 for f in filas if f['libro'])
     por = lambda f: f', por «{f["obra"]}»' if f['obra'] else ''  # noqa: E731
-    intro = (f'{p["que"]} {miles(p["autores"])} de sus ganadores tienen libros en este catálogo; el más reciente, '
-             f'{ultimo["autor"]["nombre"]} ({ultimo["anio"]}{por(ultimo)}).')
+    if entero:  # quién lo ganó el último año, tenga o no libros aquí
+        ganaron = _spanish_list([x['nombre'] + por({'obra': (x.get('aqui') or x).get('obra')}) for x in entero if x['anio'] == entero[0]['anio']]) + '.'
+        intro = f'{p["nombre"]} {entero[0]["anio"]}: {ganaron} {p["que"]} {miles(p["autores"])} de sus ganadores tienen libros en este catálogo.'
+    else:
+        intro = (f'{p["que"]} {miles(p["autores"])} de sus ganadores tienen libros en este catálogo; el más reciente, '
+                 f'{ultimo["autor"]["nombre"]} ({ultimo["anio"]}{por(ultimo)}).')
     if premiadas:
         intro += ' También está la obra premiada de uno de ellos.' if premiadas == 1 else f' También están {miles(premiadas)} obras premiadas.'
     cover = ('<ul class="bk-abanico" aria-label="' + esc('Libros de ganadores: ' + p['nombre']) + '">'
@@ -9058,22 +9085,26 @@ def render_premio(p, data, template):
             obra = '<a href="' + url(f['libro']) + '">' + obra + '</a>'
         return f['libro'] or best_selling_works(f['libros'], 1)[0], '<strong>' + firmas + '</strong><p>' + f['anio'] + (', por ' + obra if f['obra'] else '') + '</p>', ''
 
-    faq = [('¿Quién es el último ganador con libros en el catálogo?', f'{ultimo["autor"]["nombre"]}, premiado en {ultimo["anio"]}{por(ultimo)}.')]
-    veces = Counter(f['autor']['nombre'] for f in filas)
+    faq = [(f'{p["nombre"]}: ¿quién ganó en {entero[0]["anio"]}?', ganaron)] if entero else []
+    if not entero or 'aqui' not in entero[0]:
+        faq.append(('¿Quién es el último ganador con libros en el catálogo?', f'{ultimo["autor"]["nombre"]}, premiado en {ultimo["anio"]}{por(ultimo)}.'))
+    veces = Counter(x['aqui']['autor']['nombre'] if 'aqui' in x else x['nombre'] for x in entero) if entero else Counter(f['autor']['nombre'] for f in filas)
     if repiten := [f'{a} ({n} veces)' for a, n in veces.most_common(6) if n > 1]:
-        faq.append(('¿Quién lo ha ganado más de una vez?', 'De los autores del catálogo, ' + _spanish_list(repiten) + '.'))
+        faq.append(('¿Quién lo ha ganado más de una vez?', ('' if entero else 'De los autores del catálogo, ') + _spanish_list(repiten) + '.'))
     trail = [('Inicio', '/'), ('Libros recomendados', '/recomendaciones/'), ('Premios literarios', premios_libros.BASE), (p['nombre'], p['url'])]
     crumbs = ''.join('<li><a href="' + href + '">' + esc(label) + '</a></li>' for label, href in trail[:-1]) + '<li aria-current="page">' + esc(p['nombre']) + '</li>'
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
             + ficha_cabecera(cover, heading, buy, '<p>' + esc(intro) + '</p>')
-            + ficha_pestanas([('premio-ganadores', 'Ganadores'), ('premio-libros', 'Libros'), ('premio-faq', 'Preguntas')])
+            + ficha_pestanas([('premio-ganadores', 'Ganadores'), *([('premio-palmares', 'Año a año')] if entero else []), ('premio-libros', 'Libros'), ('premio-faq', 'Preguntas')])
             + ficha_seccion('premio-ganadores', 'Ganadores con libros aquí', motivos(map(fila, filas[:FILA_FICHAS]))
                             + ('<details class="bk-caja bk-plegada"><summary><h3>Otros ' + miles(len(filas) - FILA_FICHAS) + ' ganadores, hasta ' + filas[-1]['anio'] + '</h3></summary>'
                                + motivos(map(fila, filas[FILA_FICHAS:])) + '</details>' if len(filas) > FILA_FICHAS else ''))
+            + (ficha_seccion('premio-palmares', 'Todos los ganadores, año a año', palmares_entero_html(p, libro_de)) if entero else '')
             + ficha_seccion('premio-libros', 'Libros de los ganadores', card_grid(tarjetas[:OFICIO_TARJETAS], data, anchor))
-            + ficha_preguntas('premio-faq', 'Preguntas sobre los ganadores', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq)) + PREMIOS_FUENTE
+            + ficha_preguntas('premio-faq', 'Preguntas sobre los ganadores', ''.join(detail_question(q, '<p>' + esc(r) + '</p>') for q, r in faq))
+            + ('<p class="catalogue-source">Ganadores, años y obras: ' + WIKIDATA_ENLACE + ' y Wikipedia, consultadas el ' + fecha_es(p['fecha']) + '.</p>' if entero else PREMIOS_FUENTE)
             + '<div class="catalogue-end"><a class="text-action" href="' + premios_libros.BASE + '">Todos los premios literarios</a></div></main>')
-    title = title_that_fits([f'{p["nombre"]}: ganadores y sus libros', f'{p["nombre"]}: ganadores', p['nombre']])
+    title = title_that_fits([*([f'{p["nombre"]}: todos los ganadores, año a año'] if entero else []), f'{p["nombre"]}: ganadores y sus libros', f'{p["nombre"]}: ganadores', p['nombre']])
     autores = list({f['autor']['slug']: f['autor'] for f in filas}.values())
     schema = {'@context': 'https://schema.org', '@graph': [
         {'@type': 'CollectionPage', '@id': canonical, 'url': canonical, 'name': title, 'description': intro, 'inLanguage': 'es', 'dateModified': anchor, 'mainEntity': {'@id': canonical + '#lista'}},
@@ -9092,12 +9123,13 @@ def render_premios_indice(paginas, data, template, root=ROOT):
     de, usados = libros_por(books, 'por-autor', lambda b: b['autores']), set()
 
     def fila(p):
-        ultimo = p['filas'][0]
+        primera = (p.get('entero') or p['filas'])[0]
+        ultimo = (primera.get('aqui') or primera).get('autor', primera)['nombre']
         suyos = [b for f in p['filas'][:12] if (b := libro_premiado(f['obra'], de[f['autor']['nombre']]) or libro_de_autor(f['autor']['nombre'], books))]
         b = next((x for x in suyos if x['id'] not in usados), suyos[0] if suyos else None)
         usados.add(b and b['id'])
         return (b, '<strong><a href="' + p['url'] + '">' + esc(p['nombre']) + '</a></strong>',
-                f'{miles(p["autores"])} ganadores; el último, {ultimo["autor"]["nombre"]} ({ultimo["anio"]})')
+                f'{miles(p["autores"])} ganadores con libros aquí; el último{" premiado" if p.get("entero") else ""}, {ultimo} ({primera["anio"]})')
 
     grupos = [(g, [p for p in paginas if p['grupo'] == g['id']]) for g in premios_libros.lista(root)['grupos']]
     main = ('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">' + ficha_migas(crumbs)
