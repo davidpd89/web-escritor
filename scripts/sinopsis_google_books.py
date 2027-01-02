@@ -62,13 +62,12 @@ def volumen_del_isbn(respuesta, isbn):
 def sinopsis_de(texto):
     """(breve, completa) válidas para el builder, o None; mismos limpiadores que la ficha editorial."""
     texto = sin_cola(texto)  # «…una verdadera joya.» + aviso legal en inglés del facsímil
-    if anuncio_de_librero(texto):
-        return None  # «Barcelona. 24 cm. 462 p. […] Este libro es de segunda mano»: lo escribe el vendedor, no la editorial
-    if indice_de_capitulos(texto):
-        return None  # «Prólogo Introducción Capítulo 1: …»: es la tabla de contenidos
     completa = editorial_synopsis(texto) if texto else ''
     completa = completa if isinstance(completa, str) else '\n\n'.join(completa or [])
     completa = unir_renglones(completa)
+    # Se miran también ya limpias: con «<p>» delante el arranque no se reconoce y la cuarentena la quitaría después.
+    if any(anuncio_de_librero(t) or indice_de_capitulos(t) for t in (texto, completa)):
+        return None  # «Barcelona. 24 cm. […] segunda mano» (vendedor) o «Prólogo Introducción Capítulo 1: …» (índice)
     if not 60 <= len(completa) <= 4500:
         return None
     breve = editorial_excerpt(texto)

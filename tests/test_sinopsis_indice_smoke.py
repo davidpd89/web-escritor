@@ -54,6 +54,7 @@ class SinopsisIndice(unittest.TestCase):
     def test_la_puerta_comun_no_lo_acepta(self):
         for ident, texto in INDICES.items():
             self.assertIsNone(gb.sinopsis_de(texto), ident)
+            self.assertIsNone(gb.sinopsis_de(f'<p>{texto}</p>'), ident)  # Google Books la da en HTML
 
     def test_el_resumen_propio_no_se_toca(self):
         b = libro(INDICES['isbn-9786316521590'], tipo='resumen_propio')

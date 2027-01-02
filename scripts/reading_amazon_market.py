@@ -1447,7 +1447,8 @@ def apply_format_covers(book,record,root,fetch_bytes,convert,day):
 
 
 def isbn10(value):
-    if not str(value).startswith('978'):
+    # Un ISBN defectuoso («97884123456X0») no tiene ISBN-10: lanzar aquí tumbaría el lote antes de la cuarentena.
+    if not re.fullmatch(r'978[0-9]{10}',str(value)):
         return None
     body=str(value)[3:12]
     check=(11-sum((10-i)*int(d) for i,d in enumerate(body))%11)%11
