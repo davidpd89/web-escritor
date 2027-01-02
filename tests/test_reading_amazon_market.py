@@ -39,6 +39,24 @@ class AmazonPriceTests(unittest.TestCase):
         self.assertEqual(offers[0]['url'],'https://www.amazon.es/dp/8498382378?tag=contrato-21')
         self.assertEqual(offers[0]['caduca_en'],'2026-10-22T10:00:00Z')
 
+    def test_la_disponibilidad_es_la_que_dice_amazon(self):
+        for kind,salida,expected in [('IN_STOCK','2020-01-01','InStock'),('IN_STOCK_SCARCE','2020-01-01','InStock'),
+                                     ('PREORDER','2027-05-01','PreOrder'),('AVAILABLE_DATE','2027-05-01','PreOrder'),
+                                     ('AVAILABLE_DATE','2020-01-01','BackOrder'),('LEADTIME','2020-01-01',None)]:
+            payload=response(); payload['searchResult']['items'][0]['offersV2']['listings'][0]['availability']['type']=kind
+            offers=select_offers(dict(BOOK,fecha_publicacion=salida),payload,'contrato-21',NOW)
+            with self.subTest(kind,salida=salida):
+                self.assertEqual([o.get('disponibilidad') for o in offers],[expected])
+
+    def test_la_disponibilidad_de_ayer_no_acompana_al_precio_de_hoy(self):
+        payload=response()
+        book=dict(BOOK,formatos_compra=[])
+        store_prices(book,select_offers(BOOK,payload,'contrato-21',NOW),'2026-10-21')
+        self.assertEqual(book['formatos_compra'][0]['disponibilidad'],'InStock')
+        payload['searchResult']['items'][0]['offersV2']['listings'][0]['availability']['type']='LEADTIME'
+        store_prices(book,select_offers(BOOK,payload,'contrato-21',NOW),'2026-10-22')
+        self.assertNotIn('disponibilidad',book['formatos_compra'][0])
+
     def test_creators_scarce_stock_spelling_keeps_the_price(self):
         # Creators escribe IN_STOCK_SCARCE («solo quedan 2»): ~10 % de las ofertas de una descarga real.
         for kind,expected in [('IN_STOCK_SCARCE',1),('INSTOCKSCARCE',1),('OUT_OF_STOCK',0),('UNAVAILABLE',0)]:
