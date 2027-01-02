@@ -46,6 +46,17 @@ class HuellaAssets(unittest.TestCase):
         self.assertEqual(self.r('index.html'), f'<link href="/css/site.css?v={v}"><link href="css/site.css?v={v}">')
         self.assertEqual(self.r('a/b.html'), f'<link href="../css/site.css?v={v}">')
 
+    def test_sprite_sin_version_la_recibe(self):
+        self.w('assets/iconos.svg', '<svg/>')
+        self.w('a/b.html', '<svg><use href="/assets/iconos.svg#i1"/></svg><svg><use xlink:href="../assets/iconos.svg?v=2#i2"/></svg>'
+                           '<svg><use href="#local"/></svg><a href="/assets/iconos.svg#i1">x</a>')
+        ha.aplicar(self.dist)
+        v = h(b'<svg/>')
+        esperado = (f'<svg><use href="/assets/iconos.svg?v={v}#i1"/></svg><svg><use xlink:href="../assets/iconos.svg?v={v}#i2"/></svg>'
+                    '<svg><use href="#local"/></svg><a href="/assets/iconos.svg#i1">x</a>')
+        self.assertEqual(self.r('a/b.html'), esperado)
+        self.assertEqual(ha.aplicar(self.dist)['ficheros'], 0)
+
     def test_idempotente(self):
         self.w('css/site.css', 'body{}')
         self.w('js/app.js', 'x("/css/site.css?v=1")')
