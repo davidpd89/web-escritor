@@ -980,5 +980,15 @@ class PlazosDeWorkflowsProgramados(unittest.TestCase):
         self.assertGreater(revisadas, 0)
 
 
+class Tamano(unittest.TestCase):
+    def test_mira_el_repositorio_de_la_tarea_y_no_la_copia(self):
+        repo = str(Path(__file__).resolve().parents[1])
+        with unittest.mock.patch.dict(os.environ, AUTOREPAIR_REPO=repo), \
+                unittest.mock.patch.object(pulso, 'ROOT', Path(tempfile.gettempdir())):  # copia en %LOCALAPPDATA%
+            bien, texto = pulso.chequear_tamano({'max_repo_gb': 10000}, None)
+        self.assertTrue(bien)
+        self.assertIn('.git ocupa', texto)
+
+
 if __name__ == '__main__':
     unittest.main()

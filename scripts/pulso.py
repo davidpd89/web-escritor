@@ -736,7 +736,7 @@ def chequear_tamano(c, t, repo=None):
     """GitHub rechaza un fichero de 100 MB y la publicación entera con él: ninguno de main puede acercarse
     (data/reading-amazon-audit.json iba por 61 MB el 02/01/2027, ~1,2 KB por libro). Y el .git local, que llegó a
     26 GB sin mantenimiento automático."""
-    repo = repo or ROOT
+    repo = repo or os.environ.get('AUTOREPAIR_REPO') or ROOT  # la tarea ejecuta una copia en %LOCALAPPDATA%
     def git(*args):
         return subprocess.run(['git', '-C', str(repo), *args], capture_output=True, text=True, encoding='utf-8',
                               check=True, timeout=300).stdout
