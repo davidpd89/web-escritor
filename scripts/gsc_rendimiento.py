@@ -7,6 +7,7 @@ Complementa a gsc_sitemaps.py con lo que dice qué hacer después:
 - Indexación (URL Inspection) de una muestra del sitemap: estado de cobertura por URL y recuento por estado.
 - Funciones de IA de Google (AI Overviews, AI Mode): `scope: generativeAi` de Search Analytics (12/2026). Da clics,
   impresiones y CTR por página, sin posición ni consultas. Si la API no lo acepta, se avisa y el resto sigue.
+- Google Imágenes y Discover (02/01/2027): `type: image` y `type: discover`, que no entran en los totales de la búsqueda web.
 
 Informativo: sale con 0 aunque haya páginas sin indexar; solo un fallo de la API sale con 1 para que se vea. Deja
 el resumen en GITHUB_STEP_SUMMARY y el detalle en JSON (--salida). Solo biblioteca estándar.
@@ -76,11 +77,21 @@ def llamar(metodo, url, token, cuerpo=None, dormir=time.sleep, reintentos=8):
     raise AssertionError('inalcanzable')
 
 
+# Superficies que Google cuenta aparte de la búsqueda web: {type de la API: nombre}. Discover no da consultas ni posición.
+SUPERFICIES = {'image': 'Google Imágenes', 'discover': 'Discover'}
+
+
+def _filtro(alcance):
+    """Lo que se añade al cuerpo: una superficie va en `type`; lo demás es un `scope` de la búsqueda web."""
+    if not alcance:
+        return {}
+    return {'type': alcance} if alcance in SUPERFICIES else {'type': 'web', 'scope': alcance}
+
+
 def consultar(token, inicio, fin, dimensiones, filas=250, alcance=None):
     url = API + quote(SITE, safe='') + '/searchAnalytics/query'
-    cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': dimensiones, 'rowLimit': filas, 'dataState': 'all'}
-    if alcance:
-        cuerpo.update(type='web', scope=alcance)
+    cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': dimensiones, 'rowLimit': filas, 'dataState': 'all',
+              **_filtro(alcance)}
     return llamar('POST', url, token, cuerpo).get('rows') or []
 
 
@@ -92,9 +103,7 @@ def todas_las_paginas(token, inicio, fin, lote=25000, dimensiones=('page',), alc
     filas = []
     while True:
         cuerpo = {'startDate': inicio, 'endDate': fin, 'dimensions': list(dimensiones), 'rowLimit': lote,
-                  'startRow': len(filas), 'dataState': 'all'}
-        if alcance:
-            cuerpo.update(type='web', scope=alcance)
+                  'startRow': len(filas), 'dataState': 'all', **_filtro(alcance)}
         tanda = llamar('POST', url, token, cuerpo).get('rows') or []
         filas += tanda
         if len(tanda) < lote:
@@ -111,6 +120,20 @@ def rendimiento_ia(token, inicio, fin):
     except HTTPError as e:
         print(f'Search Console (generativeAi) respondió {e.code}; sigue sin esa sección', file=sys.stderr)
         return None
+
+
+def rendimiento_superficies(token, inicio, fin):
+    """{superficie: totales, páginas y consultas (solo Imágenes)}; None en la que la API no dé (no tumba el informe)."""
+    out = {}
+    for tipo, nombre in SUPERFICIES.items():
+        try:
+            out[tipo] = {'totales': consultar(token, inicio, fin, [], 1, tipo),
+                         'paginas': consultar(token, inicio, fin, ['page'], 250, tipo),
+                         'consultas': consultar(token, inicio, fin, ['query'], 250, tipo) if tipo == 'image' else []}
+        except HTTPError as e:
+            print(f'Search Console ({nombre}) respondió {e.code}; sigue sin esa sección', file=sys.stderr)
+            out[tipo] = None
+    return out
 
 
 def _tabla_ia(filas):
@@ -334,7 +357,7 @@ def _tabla(filas, cabecera, clave):
     return out
 
 
-def informe(totales, consultas, paginas, opps, inspecciones, ia=None):
+def informe(totales, consultas, paginas, opps, inspecciones, ia=None, superficies=None):
     t = totales[0] if totales else {}
     lineas = ['## Search Console: rendimiento (28 días)', '',
               f"Clics {int(t.get('clicks') or 0)} · impresiones {int(t.get('impressions') or 0)} · "
@@ -351,6 +374,17 @@ def informe(totales, consultas, paginas, opps, inspecciones, ia=None):
                    f"Clics {int(ti.get('clicks') or 0)} · impresiones {int(ti.get('impressions') or 0)} · "
                    f"CTR {float(ti.get('ctr') or 0):.1%} (sin posición: la API no la da en este alcance)", '']
         lineas += _tabla_ia(ia['paginas'][:20])
+    for tipo, s in (superficies or {}).items():
+        if s is None:
+            continue
+        ts = s['totales'][0] if s['totales'] else {}
+        lineas += ['', f'### {SUPERFICIES[tipo]}', '',
+                   f"Clics {int(ts.get('clicks') or 0)} · impresiones {int(ts.get('impressions') or 0)} · "
+                   f"CTR {float(ts.get('ctr') or 0):.1%}", '']
+        if s['paginas']:
+            lineas += _tabla_ia(s['paginas'][:20])
+        if s['consultas']:
+            lineas += ['', *_tabla(s['consultas'][:20], 'Consulta', lambda f: f['keys'][0])]
     if inspecciones:
         recuento = Counter(i['cobertura'] for i in inspecciones)
         lineas += ['', f'## Indexación de una muestra ({len(inspecciones)} URL)', '', '| Estado | URL |', '|---|---|']
@@ -389,6 +423,7 @@ def main(argv=None):
         paginas = todas[:250]
         cruce = todas_las_paginas(token, inicio, fin, dimensiones=('query', 'page'))
         ia = rendimiento_ia(token, inicio, fin)
+        superficies = rendimiento_superficies(token, inicio, fin)
         _avance('Search Analytics hecho; sitemap publicado')
         todas_las_urls = urls_del_sitemap() if args.muestra >= 0 else []
         urls = muestra(todas_las_urls, args.muestra, hoy.isocalendar()[:2]) if args.muestra >= 0 else []
@@ -403,7 +438,7 @@ def main(argv=None):
         print(f'Search Console respondió {e.code}: {e.read()[:300].decode("utf-8", "replace")}', file=sys.stderr)
         return 1
     opps = oportunidades(consultas)
-    texto = informe(totales, consultas, paginas, opps, inspecciones, ia)
+    texto = informe(totales, consultas, paginas, opps, inspecciones, ia, superficies)
     if tandas:
         texto += tabla_de_tandas(tandas, inspecciones + nuevas)
     perdidas = paginas_perdidas(todas, todas_las_urls)
@@ -424,7 +459,7 @@ def main(argv=None):
         salida = args.salida.resolve()
         salida.write_text(json.dumps({'desde': inicio, 'hasta': fin, 'totales': totales, 'consultas': consultas,
                                            'paginas': paginas, 'oportunidades': opps, 'inspecciones': inspecciones, 'inspecciones_altas': nuevas,
-                                           'ia': ia, 'todas_las_paginas': todas, 'consultas_paginas': cruce, 'perdidas': perdidas},
+                                           'ia': ia, 'superficies': superficies, 'todas_las_paginas': todas, 'consultas_paginas': cruce, 'perdidas': perdidas},
                                           ensure_ascii=False, indent=1), encoding='utf-8')
     return 0
 

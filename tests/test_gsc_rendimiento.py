@@ -30,6 +30,10 @@ def falsa(metodo, url, token, cuerpo=None):
             'verdict': 'PASS' if indexada else 'NEUTRAL',
             'coverageState': 'Submitted and indexed' if indexada else 'Discovered - currently not indexed'}}}
     dims = cuerpo['dimensions']
+    if cuerpo.get('type') in gsc.SUPERFICIES:
+        assert 'scope' not in cuerpo and not (cuerpo['type'] == 'discover' and 'query' in dims), cuerpo
+        fila = {'clicks': 4, 'impressions': 80, 'ctr': 0.05}
+        return {'rows': [dict(fila, keys=[f'https://davidportodiaz.com/en-{cuerpo["type"]}/'] if dims else [])]}
     if cuerpo.get('scope') == 'generativeAi':
         assert cuerpo.get('type') == 'web' and 'query' not in dims, cuerpo
         if not dims:
@@ -155,6 +159,21 @@ class GscRendimientoTest(unittest.TestCase):
             self.assertEqual(datos['ia']['totales'][0]['impressions'], 70)
             # Todas las páginas de IA (paginadas), para sumarlas por grupo en scripts/seo_grupos.py.
             self.assertEqual(datos['ia']['todas_las_paginas'][0]['impressions'], 70)
+
+    def test_imagenes_y_discover_salen_aparte_y_si_una_falla_sigue_la_otra(self):
+        def sin_discover(metodo, url, token, cuerpo=None):
+            if cuerpo and cuerpo.get('type') == 'discover':
+                raise HTTPError('u', 400, 'type', {}, io.BytesIO(b'invalid'))
+            return falsa(metodo, url, token, cuerpo)
+        for llamar, discover in ((falsa, True), (sin_discover, False)):
+            salida = io.StringIO()
+            with mock.patch.dict('os.environ', {'GSC_TOKEN': 'x', 'GITHUB_STEP_SUMMARY': ''}), \
+                    mock.patch.object(gsc, 'llamar', llamar), mock.patch('sys.stdout', salida), \
+                    mock.patch('sys.stderr', io.StringIO()):
+                self.assertEqual(gsc.main(['--muestra', '-1']), 0)
+            self.assertIn('### Google Imágenes', salida.getvalue())
+            self.assertIn('| /en-image/ | 4 | 80 |', salida.getvalue())
+            self.assertEqual('| /en-discover/ | 4 | 80 |' in salida.getvalue(), discover)
 
     def test_generative_ai_rechazado_no_tumba_el_informe(self):
         def sin_ia(metodo, url, token, cuerpo=None):
