@@ -3,7 +3,7 @@
 
 Uso: python scripts/entrevista_previa.py <slug> [--puerto 9297] [--guardar]
 
-Escribe en el escritorio (`entrevista-<slug>/`) las dos capturas y la imagen para mandársela («asi-va-tu-pagina.jpg», sin
+Escribe en ~/Entrevistas/<slug>/previa/ (nunca en el escritorio) las dos capturas y la imagen para mandársela («asi-va-tu-pagina.jpg», sin
 el pie de la web). Con --guardar mueve después su ficha y sus imágenes a ~/Entrevistas/<slug>/borrador/: el repositorio es
 público y hasta que esté aprobada no se sube. Si ya están allí, las trae, hace la previa y las devuelve.
 Las portadas del almacén externo salen en blanco en local: el despliegue reescribe sus direcciones.
@@ -97,7 +97,7 @@ def main() -> None:
     if traida and not mueve(a.slug, borrador, ROOT):
         raise SystemExit(f'No hay ficha de {a.slug} ni en el repo ni en {borrador}')
     try:
-        fotografia(a.slug, a.puerto, Path.home() / 'Desktop' / f'entrevista-{a.slug}')
+        fotografia(a.slug, a.puerto, CARPETA / a.slug / 'previa')
     finally:
         if a.guardar or traida:
             mueve(a.slug, ROOT, borrador)
