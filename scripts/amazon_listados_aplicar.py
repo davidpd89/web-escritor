@@ -17,7 +17,7 @@ from datetime import date
 
 import amazon_listados
 from reparar_en_origen import fecha_publicacion_imposible
-from reading_amazon_market import EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, isbn10, key
+from reading_amazon_market import asin_from_url, EDGE_SKIP, FORMAT_COVER_FORMATS, FORMAT_ORDER, POCKET, edge_format, isbn10, key
 from reading_taxonomy import CHILD_ID, CHILD_ROOTS, normalize_text
 
 PORTADA = 'https://m.media-amazon.com/images/I/{}.jpg'
@@ -285,10 +285,13 @@ def combinar(fichas, filas, libros, arbol=None, precios=None):
             junto[bid] = unir(junto.get(bid), nuevo)
     if precios is None:
         precios = amazon_listados._leer(amazon_listados.PRECIOS_ASIN, {})
+    # Solo para el ASIN que la oferta del libro tiene hoy: si cambió desde que se preguntó, ese precio es de otra edición.
+    actuales = {b.get('id'): {(o.get('formato'), asin_from_url(o.get('fuente_url') or o.get('url')))
+                              for o in b.get('formatos_compra') or []} for b in libros}
     for isbn, ofertas in precios.items():
         if bid := por_isbn.get(isbn):
             for fmt, oferta in ofertas.items():
-                if oferta.get('precio_centimos'):
+                if oferta.get('precio_centimos') and (fmt, oferta.get('asin')) in actuales[bid]:
                     junto[bid] = unir(junto.get(bid), registro_de_precio(fmt, oferta))
     return junto
 

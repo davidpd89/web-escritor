@@ -156,7 +156,7 @@ class Repesca(unittest.TestCase):
         self.assertTrue(amazon_lotes.sin_precio(libros[1:], guardado, '2027-02-05', set()))
 
     def test_el_precio_llega_al_registro_sin_pisar_uno_mas_nuevo(self):
-        libros = [{'id': 'x', 'isbn13': A}]
+        libros = [{'id': 'x', 'isbn13': A, 'formatos_compra': [oferta('ebook', 'B0AAAAAAA1')]}]
         ficha = {'estado': 'ok', 'fecha': '2026-12-20', 'amazon': {'ebook': 'B0AAAAAAA1'}, 'ficha': {'precios': {'ebook': 900}}}
         nuevo = {A: {'ebook': {'asin': 'B0AAAAAAA1', 'visto': '2027-01-02', 'precio_centimos': 499}}}
         junto = aplicar.combinar({'x': ficha}, {}, libros, precios=nuevo)['x']['ficha']
@@ -167,6 +167,8 @@ class Repesca(unittest.TestCase):
         self.assertEqual(junto['precios'], {'ebook': 299})
         solo = aplicar.combinar({}, {}, libros, precios=nuevo)['x']
         self.assertEqual((solo['amazon'], solo['fuente']), ({'ebook': 'B0AAAAAAA1'}, 'listado'))
+        cambiado = [{**libros[0], 'formatos_compra': [oferta('ebook', 'B0AAAAAAA9')]}]  # la oferta cambió de ASIN
+        self.assertEqual(aplicar.combinar({}, {}, cambiado, precios=nuevo), {})
 
 
 class PrecioReciente(unittest.TestCase):
