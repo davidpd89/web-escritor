@@ -153,6 +153,7 @@ LETRAS_DE_SIGNO = {'¡': 'í', '¢': 'ó', '£': 'ú', '¤': 'ñ', '¥': 'ñ', '
                    '?': (*'áéíóúüñ', 'fi', 'fl'),  # también la ligadura: «cali?cativo», «re?exión»
                    '\xac': ('', 'fi', 'fl')}  # guion de final de renglón («des¬granan») o ligadura («cientí¬cos»)
 CON_SIGNO = re.compile(r'[^\W\d_]+(?:[¡¢£¤¥¾¸±¿‡?\xac][^\W\d_]+)+')
+MAX_SIGNOS = 3  # cada «?» multiplica por diez las formas: con más, la palabra se deja como está y no agota la memoria
 SIGNO = re.compile('[¡¢£¤¥¾¸±¿‡?\xac]')
 FINAL_EN_IA = re.compile(f'(?<=[{_MINUSCULA}]{{2}}[b-df-hj-np-tv-zñ])¡(?=(?:as?|an|amos|os?)\\b)')  # «cafeter¡a», «supon¡an»
 GUION_BLANDO = re.compile(r'(?<=[^\W\d_])\xac(?=[^\W\d_])')
@@ -170,7 +171,7 @@ def _palabra_con_signo(m, seguro=False):
     """La palabra con su letra, o la misma si no es seguro cuál es. `seguro`: el texto ya tiene otra rota y demostrada;
     entonces basta con que el signo esté entre minúsculas («hechicer¡a»), salvo «?» y «¿», que también separan frases."""
     rota = m.group()
-    formas = {''}
+    formas = {''} if len(SIGNO.findall(rota)) <= MAX_SIGNOS else set()
     i = 0
     while i < len(rota):
         c = rota[i]

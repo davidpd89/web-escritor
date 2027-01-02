@@ -69,6 +69,10 @@ class SignosDeFuenteTest(unittest.TestCase):
             with self.subTest(texto=texto):
                 self.assertEqual(reparar_signos(texto), texto)
 
+    def test_una_palabra_llena_de_signos_no_agota_la_memoria(self):
+        for rota in ('a?' * 200 + 'a', 'o?' * 7 + 'n', 'b?' * 30 + 'c'):
+            self.assertEqual(reparar_signos(rota), rota)
+
     def test_la_entrada_lo_aplica_a_quien_ilustra_y_a_los_demas_papeles(self):
         libro = {'ilustradores': ['Alejandro O´Keeffe'], 'traductores': ['Josefina D´Alessio'],
                  'otros_papeles': [{'papel': 'Ilustrador', 'nombre': 'Alejandro O´Keeffe'}]}
