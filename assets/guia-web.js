@@ -171,8 +171,8 @@
       id: 'herramientas',
       ruta: /^\/herramientas\/?$/,
       pasos: [
-        ['header.v1-masthead', 'Herramientas gratuitas', 'Para escribir, revisar un manuscrito, publicar y preparar actividades de lectura.'],
-        ['section.tool-finder', '¿Qué necesitas hacer?', 'Filtra por tarea o quédate solo con las que funcionan en tu navegador.'],
+        ['header.hta-cabecera', 'Herramientas gratuitas', 'Para escribir, revisar un manuscrito, publicar y preparar actividades de lectura.'],
+        ['section.hta-buscador', '¿Qué necesitas hacer?', 'Filtra por tarea o quédate solo con las que funcionan en tu navegador.'],
         ['section[data-tool-section]', 'Antes de abrir una', 'Cada tarjeta explica para qué sirve y si procesa los datos solo en tu navegador.'],
       ],
     },
