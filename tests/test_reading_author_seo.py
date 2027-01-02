@@ -72,6 +72,22 @@ class AuthorSeoTest(unittest.TestCase):
             with mock.patch.object(b, 'saga_page_of', lambda data, x, s=datos: s):
                 self.assertEqual(b.author_saga_names({}, {'nombre': 'Ana Prueba'}, [libro]), esperado)
 
+    def test_un_genero_sale_una_vez_aunque_venga_de_amazon_y_del_catalogo(self):
+        nuestro = {'id': 'infantil', 'nombre': 'Infantil y juvenil', 'tipo': 'genero'}
+        de_amazon = {'id': 'infantil-y-juvenil', 'nombre': 'Infantil y juvenil', 'tipo': 'genero'}
+        with mock.patch.object(b, 'amazon_genres', lambda x: x['amazon']), mock.patch.object(b, 'categories', lambda data, x: [nuestro]), \
+                mock.patch.object(b, 'public', lambda cats: cats):
+            self.assertEqual(b.author_genres({}, [{'amazon': [de_amazon]}, {'amazon': []}]), [de_amazon])
+
+    def test_la_saga_mas_leida_va_primero_aunque_tenga_menos_libros(self):
+        """Eloy Moreno, 02/01: el título de Google llevaba una colección de cuentos y no «Invisible»."""
+        sagas = {'larga': {'nombre': 'Cuentos', 'slug': 'cuentos', 'autores': ['Ana Prueba'], 'entregas': [1, 2, 3, 4]},
+                 'leida': {'nombre': 'Mareas', 'slug': 'mareas', 'autores': ['Ana Prueba'], 'entregas': [1, 2]}}
+        libros = [{**book(i), 'id': i} for i in sagas]
+        with mock.patch.object(b, 'saga_page_of', lambda data, x: sagas[x['id']]), \
+                mock.patch.object(b, 'audit_ratings', lambda: {'larga': (4.8, 90), 'leida': (4.5, 9000)}):
+            self.assertEqual(b.author_saga_names({}, {'nombre': 'Ana Prueba'}, libros), [('Mareas', 2), ('Cuentos', 4)])
+
 
 if __name__ == '__main__':
     unittest.main()

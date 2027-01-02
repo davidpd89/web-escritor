@@ -6478,12 +6478,13 @@ def _years_phrase(selected):
 
 
 def author_genres(data, selected):
-    """Géneros del autor por número de libros (los temas no cuentan como «escribe»)."""
+    """Géneros del autor por número de libros (los temas no cuentan como «escribe»). Se cuentan por nombre: la categoría de
+    Amazon y la propia se llaman igual y Eloy Moreno salía con «Infantil y juvenil» dos veces (02/01)."""
     counted = {}
     for b in selected:
         for c in amazon_genres(b) or public(categories(data, b)):
             if c['tipo'] == 'genero':
-                counted.setdefault(c['id'], [c, 0])[1] += 1
+                counted.setdefault(c['nombre'].casefold(), [c, 0])[1] += 1
     return [c for c, _ in _dominant(sorted(counted.values(), key=lambda t: (-t[1], t[0]['nombre'])), len(selected))]
 
 
@@ -7014,7 +7015,7 @@ def author_text_parts(a, t, selected, related_by_name, filas=(), start_shown=Fal
         ((by_key.get(edition_key(x['titulo'])) or sin_ficha(x['titulo'], a['nombre']), '<strong>' + link(x['titulo']) + '</strong>',
           (start_reason(x['motivo'], rest=True) or first_work_note(x['titulo'], t)) if start_shown and not i else x['motivo'])
          for i, x in enumerate(t['por_donde_empezar'])), 'ol')),
-             'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', '<p>Año de la primera edición original.</p><ol class="catalogue-author-works">'
+             'obras': ('obras', 'Libros de ' + name + ' en orden de publicación', '<p id="orden">Año de la primera edición original.</p><ol class="catalogue-author-works">'
                        + ''.join('<li><span class="catalogue-author-works__year">' + work_year_label(w['anio']) + '</span> ' + link(w['titulo'])
                                  + (' <span class="catalogue-author-works__original">(' + esc(w['titulo_original']) + ')</span>' if w.get('titulo_original') else '')
                                  + (' · <span>' + esc(w['saga']) + '</span>' if w.get('saga') else '') + '</li>' for w in obras_en_orden(t)) + '</ol>')}
@@ -7170,14 +7171,16 @@ def _join_titles(titles, last=' y '):
 
 
 def author_saga_names(data, a, selected):
-    """[(saga, entregas)] del autor para su título en Google, de más a menos libros. Solo sagas con página y de una o dos firmas:
-    Amazon llama saga también a colecciones de editorial («Andanzas», «Contraluz»), donde firman muchos."""
-    count = {}
+    """[(saga, entregas)] del autor para su título en Google, primero la más leída: por número de libros, Eloy Moreno salía
+    con «Cuentos para entender el mundo» y no con «Invisible» (02/01). Solo sagas con página y de una o dos firmas: Amazon
+    llama saga también a colecciones de editorial («Andanzas», «Contraluz»), donde firman muchos."""
+    count, votos = {}, cached(data, 'votos_amazon', audit_ratings)
     for b in selected:
         s = saga_page_of(data, b)
         if s and len(s['autores']) <= 2 and a['nombre'] in s['autores'] and _saga_name_key(s['nombre']) != _saga_name_key(a['nombre']):
-            count[s['slug']] = (s['nombre'].strip(), len(s['entregas']))
-    return sorted(count.values(), key=lambda x: (-x[1], x[0]))
+            leida = max([(votos.get(b['id']) or (0, 0))[1], *(count[s['slug']][:1] if s['slug'] in count else ())])
+            count[s['slug']] = (leida, s['nombre'].strip(), len(s['entregas']))
+    return [x[1:] for x in sorted(count.values(), key=lambda x: (-x[0], -x[2], x[1]))]
 
 
 def author_seo(a, selected, own, genres, has_bio, person_like, sagas=()):
@@ -7315,6 +7318,12 @@ def author_photo_credit_line(a):
     return '<p class="catalogue-source"><a href="'+PHOTO_CREDITS_URL+'#'+esc(a['slug'])+'">Créditos de la foto</a></p>'
 
 
+def ver_orden(a):
+    """Enlace de la lista de libros (por fecha de edición) a la de publicación, plegada entre las preguntas. Va a un elemento
+    de dentro: el navegador abre el <details> que contiene el ancla, pero no el que la lleva él mismo."""
+    return '<p class="bk-ver-todo"><a href="#orden">Ver los libros de ' + esc(a['nombre']) + ' en orden de publicación</a></p>'
+
+
 def author_questions(a, faq, obras, premiado, context):
     """Todas las preguntas de un autor en un solo bloque: las suyas, el orden de publicación, los premios y su obra aquí.
     Si una de las suyas ya pregunta por el orden o por los premios, la lista va dentro de esa y no se pregunta dos veces."""
@@ -7432,7 +7441,8 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         photo=faq_html=''
         parts={}
     crumbs=''.join('<li><a href="'+href+'">'+esc(label)+'</a></li>' for label,href in trail[:-1])+'<li aria-current="page">'+esc(trail[-1][0])+'</li>'
-    books_html=upcoming_html+(ficha_seccion('author-books','Libros de '+esc(a['nombre']),position+items+pager) if items else '')
+    books_html=upcoming_html+(ficha_seccion('author-books','Libros de '+esc(a['nombre']),position+items+pager
+                                            +(ver_orden(a) if parts.get('obras') else '')) if items else '')
     if first:
         # Cabecera de la ficha de libro (bk-firma): foto redonda, nombre, fechas y país, géneros, recuento y Amazon.
         # Remate 2: fechas, lugar de nacimiento (#3272) y país en una sola línea; el país no se repite si ya va en el lugar.
@@ -7450,7 +7460,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         presentacion=('<h2 id="'+vida[0]+'" class="sr-only">'+vida[1]+'</h2>' if person_like else '')+clamped('bio-entera',9,[bio,*re.findall('<p>(.*?)</p>',vida[2])],'<p>'+esc(bio)+'</p>'+vida[2])
         hero=ficha_cabecera(photo,heading,'<div class="bk-compra" data-barra="'+esc('Libros de '+a['nombre']+' en Amazon')+'">'+buy+'</div>' if buy else '',presentacion+biography_source+links)
         sagas='<div id="sagas">'+(parts['sagas'][2] if 'sagas' in parts else saga_carousels(filas,full=True,data=data))+'</div>' if 'sagas' in parts or filas else ''
-        visible=[(i,t) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('sagas','Sagas',sagas),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),
+        visible=[(i,t) for i,t,on in (('empezar','Por dónde empezar',parts.get('empezar')),('sagas','Sagas',sagas),('author-upcoming','Próximas',upcoming_html),('author-books','Libros',items),('orden','En orden',parts.get('obras')),
                                           ('parecidos','Si te gusta',parts.get('parecidos')),('author-faq','Preguntas',faq_html)) if on]
         tabs=ficha_pestanas(visible) if len(visible)>=3 else ''
         # David, 31/12: sagas y parecidos, con portadas como en la ficha de libro; y el orden de publicación, los premios y

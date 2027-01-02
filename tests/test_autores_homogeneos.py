@@ -127,6 +127,11 @@ class FichaAutorSinListasPlanasTest(unittest.TestCase):
         self.assertEqual(sum('orden' in q for q in preguntas), 1, preguntas)
         self.assertEqual(self.page.count('id="obras"'), 1)
         self.assertLess(self.page.index('id="author-faq"'), self.page.index('id="obras"'))
+        # Plegada no se veía: la pestaña y el enlace de la lista la abren (el navegador despliega el <details> que
+        # contiene el ancla; si la lleva el propio <details>, no: visto en Edge el 02/01).
+        self.assertIn('<a href="#orden">En orden</a>', self.trozo('<nav class="bk-pestanas"', '</nav>'))
+        self.assertIn('<a href="#orden">Ver los libros de Autora Sur en orden de publicación</a>', self.page)
+        self.assertIn('id="orden"', self.trozo('<details id="obras"', '</details>').split('</summary>')[1])
 
     def test_la_biografia_va_entera_en_la_cabecera(self):
         """David, 01/01: ni caja plegada aparte, ni «Fuentes… Revisado», ni enlaces que se llevan al lector."""
