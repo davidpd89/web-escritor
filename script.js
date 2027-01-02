@@ -681,6 +681,9 @@ function _amazonOutboundCategory(href, pathname, inHeader, inCatalogue) {
     // #customerReviews conduce a opiniones, no es un clic comercial.
     // Incluso sin data-reader-review, no debe contaminar comprar-amazon.
     if (destination.hash.toLowerCase() === "#customerreviews") return null;
+    // Página de un autor en Amazon (fichas y tarjetas): sale con nuestro identificador y no contaba en ninguna serie.
+    // La de David no entra: su clic es «Seguir» (seguir-autor-amazon).
+    if (/^\/stores\/author\/(?!B0GZFP1JV3)[A-Z0-9]+(?:\/|$)/i.test(destination.pathname)) return "amazon-pagina-autor";
     const product = /^\/(?:[^/]+\/)?(?:dp|gp\/product)\/[A-Z0-9]{10}(?:\/|$)/i.test(destination.pathname);
     const isbnSearch = destination.pathname === "/s";
     if (!product && !isbnSearch) return null;
