@@ -1163,6 +1163,11 @@ def autores_refresh():
         stats['fotos_personas'] = fotos_personas.run(ROOT, stop=plazo, log=lambda m: print(m, flush=True))
     except Exception as exc:  # Wikidata caída: se repite en la próxima pasada
         print(f'::warning::Fotos de personas fallidas: {type(exc).__name__}: {exc}', flush=True)
+    try:  # quienes traducen, ilustran o narran, con nombre poco corriente y ese oficio en Wikidata
+        publicados = [b for b in catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros'] if b.get('estado', 'publicado') == 'publicado']
+        stats['fotos_oficios'] = fotos_personas.run_oficios(publicados, ROOT, stop=plazo, log=lambda m: print(m, flush=True))
+    except Exception as exc:
+        print(f'::warning::Fotos de traductores, ilustradores y voces fallidas: {type(exc).__name__}: {exc}', flush=True)
     try:
         stats['logos_editoriales'] = editoriales_logos.run(ROOT, maximo=60, log=lambda m: print(m, flush=True))
     except Exception as exc:  # sin red: se repite en la próxima pasada

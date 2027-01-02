@@ -5,6 +5,9 @@ dirección o la música de sus mismas películas, y de ahí sale su retrato (P18
 de portadas, como las fotos de autor. El QID guardado dice también si es
 la misma persona que un autor del catálogo con ese nombre.
 
+Quien traduce, ilustra o narra no tiene películas con las que comprobarlo (Wikidata no liga traductores a ediciones): entra solo
+si su nombre es poco corriente, es de una única persona en Wikidata y esa persona tiene ese oficio. Va aparte (`oficios`).
+
 python scripts/fotos_personas.py [--maximo N]
 """
 import argparse
@@ -21,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 import libros_en_pantalla  # noqa: E402
 import oficios_libro  # noqa: E402
+import reading_catalogue_store  # noqa: E402
 import reading_cover_store as cover_store  # noqa: E402
 
 _spec = util.spec_from_file_location('fotos_personas_autores', ROOT / 'scripts/enrich-reading-authors.py')
@@ -66,6 +70,11 @@ DESCARTADAS = frozenset((
     'Байкове кладовище (діячі кіно) 08.jpg',
 ))
 REPASO_DIAS = 90  # quien no tenía foto se vuelve a mirar
+# Medido el 02/01/2027: de 1.880 sin foto, 142 dan con una sola persona con retrato y 84 pasan las tres condiciones.
+OFICIO_DE_LIBRO = {'traductores': 'translat', 'ilustradores': 'illustrat|comic|cartoon|graphic|draughts|drafts',
+                   'narradores': 'actor|actress|voice|narrat|dub|announc'}
+TOCAYOS_MAXIMO = 0.5  # oficios_libro.homonimos_esperados: «Pablo Martín Sánchez», 3,7; «Miguel Sáenz», 0,27
+LOTE_NOMBRES = 350
 
 
 def leer(root=ROOT):
@@ -123,6 +132,97 @@ def guardar(datos, root=ROOT):
     (root / DATOS).write_text(json.dumps(datos, ensure_ascii=False, indent=1, sort_keys=True) + '\n', encoding='utf-8', newline='')
 
 
+def _bajar_fotos(orden, halladas, fotos, sin_foto, prefijo, cuenta, root, hoy, maximo, stop, log, bajar):
+    with cover_store.lote(root):
+        for slug, p in orden:
+            if stop() or (maximo is not None and cuenta['miradas'] >= maximo):
+                break
+            cuenta['miradas'] += 1
+            qid, fichero = halladas.get(slug, (None, ''))
+            try:
+                foto = bajar('File:' + fichero, prefijo + slug, root) if qid and es_retrato(fichero) else None
+            except Exception as exc:  # noqa: BLE001 - una descarga caída se repite en la siguiente pasada
+                cuenta['errores'] += 1
+                log(f'Foto de {slug}: {type(exc).__name__}: {exc}')
+                continue
+            if foto and min(foto['ancho'], foto['alto']) >= LADO_MINIMO:
+                fotos[slug] = {'nombre': p['nombre'], 'qid': qid, 'foto': foto, **({'oficios': p['oficios']} if 'oficios' in p else {})}
+                sin_foto.pop(slug, None)
+                cuenta['fotos'] += 1
+            else:
+                sin_foto[slug] = hoy.isoformat()
+
+
+def gente_de_oficio(books, con_foto=frozenset()):
+    """{slug: {'nombre', 'oficios', 'libros'}} de quienes traducen, ilustran o narran y no tienen foto en su ficha de autor."""
+    gente, tocayos = {}, oficios_libro.homonimos_esperados(books)
+    for oficio in oficios_libro.OFICIOS:
+        for p in oficios_libro.personas(books, oficio, lambda b: (b['titulo'], (b['autores'] or [''])[0])):
+            if p['slug'] not in con_foto and tocayos(p['slug']) <= TOCAYOS_MAXIMO:
+                x = gente.setdefault(p['slug'], {'nombre': p['nombre'], 'oficios': [], 'libros': 0})
+                x['oficios'].append(oficio)
+                x['libros'] += len(p['libros'])
+    return gente
+
+
+def candidatas_de_oficio(gente, con_retrato, tocayos):
+    """{slug: (QID, fichero, oficios)}. `con_retrato`: filas {l, p, img, ol}; `tocayos`: {l, p} de toda persona con ese nombre."""
+    quienes, fichero, trabajos = defaultdict(set), {}, defaultdict(set)
+    for fila in [*con_retrato, *tocayos]:
+        quienes[oficios_libro.llave(fila['l'])].add(fila['p'])
+    for fila in con_retrato:
+        nombre = urllib.parse.unquote(fila['img'].rsplit('/', 1)[-1]).replace('_', ' ')
+        fichero[fila['p']] = min(nombre, fichero.get(fila['p'], nombre))
+        trabajos[fila['p']].add(fila['ol'])
+    salida = {}
+    for slug, p in gente.items():
+        if len(quienes[slug]) != 1 or (qid := next(iter(quienes[slug]))) not in fichero:
+            continue
+        suyos = [o for o in p['oficios'] if any(re.search(OFICIO_DE_LIBRO[o], t, re.I) for t in trabajos[qid])]
+        if suyos:
+            salida[slug] = (qid, fichero[qid], suyos)
+    return salida
+
+
+def _valores(nombres, idiomas):
+    return ' '.join(f'{json.dumps(n, ensure_ascii=False)}@{i}' for n in nombres for i in idiomas)
+
+
+def preguntar_oficios(gente):
+    """(con retrato y oficio, todos los que se llaman igual). Lo segundo, solo de quienes salen en lo primero."""
+    nombres, filas = sorted({p['nombre'] for p in gente.values()}), []
+    for i in range(0, len(nombres), LOTE_NOMBRES):
+        filas += libros_en_pantalla.consulta(
+            f'SELECT DISTINCT ?l ?p ?img ?ol WHERE {{ VALUES ?l {{ {_valores(nombres[i:i + LOTE_NOMBRES], ("es", "en", "mul"))} }} '
+            '?p rdfs:label ?l . ?p wdt:P31 wd:Q5 . ?p wdt:P18 ?img . ?p wdt:P106 ?o . ?o rdfs:label ?ol . FILTER(LANG(?ol) = "en") }')
+    vistos = sorted({f['l'] for f in filas})
+    return filas, libros_en_pantalla.consulta(
+        f'SELECT DISTINCT ?l ?p WHERE {{ VALUES ?l {{ {_valores(vistos, ("es", "en", "mul", "ca", "gl", "pt"))} }} '
+        '?p rdfs:label ?l . ?p wdt:P31 wd:Q5 . }') if vistos else []
+
+
+def run_oficios(books, root=ROOT, *, hoy=None, maximo=None, stop=lambda: False, log=print, filas=None, bajar=None):
+    """Como `run`, para quien traduce, ilustra o narra. Primero, quien tiene más libros."""
+    hoy, bajar, datos = hoy or dt.date.today(), bajar or autores.photo_file, leer(root)
+    suyos = {'fotos': datos.get('oficios', {}), 'sin_foto': datos.get('sin_foto_oficios', {})}
+    fichas = root / 'data/reading-authors.json'
+    con_foto = {oficios_libro.llave(a['nombre']) for a in json.loads(fichas.read_text(encoding='utf-8'))['autores'] if a.get('foto')} if fichas.is_file() else set()
+    gente = gente_de_oficio(books, con_foto)
+    for slug in [s for s, x in suyos['fotos'].items() if not cover_store.exists(x['foto']['url'], root)]:
+        del suyos['fotos'][slug]
+    faltan = pendientes(gente, suyos, hoy)
+    cuenta = Counter(personas=len(gente), pendientes=len(faltan))
+    if not faltan or stop():
+        return dict(cuenta)
+    halladas = candidatas_de_oficio(faltan, *(preguntar_oficios(faltan) if filas is None else filas))
+    for slug, (_, _, oficios) in halladas.items():
+        faltan[slug] = {**faltan[slug], 'oficios': oficios}
+    orden = sorted(faltan.items(), key=lambda t: (-t[1]['libros'], t[0]))
+    _bajar_fotos(orden, {s: x[:2] for s, x in halladas.items()}, suyos['fotos'], suyos['sin_foto'], 'oficio-', cuenta, root, hoy, maximo, stop, log, bajar)
+    guardar({**datos, 'oficios': suyos['fotos'], 'sin_foto_oficios': suyos['sin_foto']}, root)
+    return dict(cuenta)
+
+
 def run(root=ROOT, *, hoy=None, maximo=None, stop=lambda: False, log=print, filas=None, bajar=None):
     """Una pasada: pregunta por los que faltan, baja sus fotos (primero quien sale en más películas) y guarda."""
     hoy, bajar, datos = hoy or dt.date.today(), bajar or autores.photo_file, leer(root)
@@ -134,24 +234,8 @@ def run(root=ROOT, *, hoy=None, maximo=None, stop=lambda: False, log=print, fila
     if not faltan or stop():
         return dict(cuenta)
     halladas = candidatas(faltan, preguntar({q for p in faltan.values() for q in p['piezas']}) if filas is None else filas)
-    with cover_store.lote(root):
-        for slug, p in sorted(faltan.items(), key=lambda t: (-len(t[1]['piezas']), t[0])):
-            if stop() or (maximo is not None and cuenta['miradas'] >= maximo):
-                break
-            cuenta['miradas'] += 1
-            qid, fichero = halladas.get(slug, (None, ''))
-            try:
-                foto = bajar('File:' + fichero, 'persona-' + slug, root) if qid and es_retrato(fichero) else None
-            except Exception as exc:  # noqa: BLE001 - una descarga caída se repite en la siguiente pasada
-                cuenta['errores'] += 1
-                log(f'Foto de {slug}: {type(exc).__name__}: {exc}')
-                continue
-            if foto and min(foto['ancho'], foto['alto']) >= LADO_MINIMO:
-                datos['fotos'][slug] = {'nombre': p['nombre'], 'qid': qid, 'foto': foto}
-                datos['sin_foto'].pop(slug, None)
-                cuenta['fotos'] += 1
-            else:
-                datos['sin_foto'][slug] = hoy.isoformat()
+    orden = sorted(faltan.items(), key=lambda t: (-len(t[1]['piezas']), t[0]))
+    _bajar_fotos(orden, halladas, datos['fotos'], datos['sin_foto'], 'persona-', cuenta, root, hoy, maximo, stop, log, bajar)
     guardar(datos, root)
     return dict(cuenta)
 
@@ -159,5 +243,8 @@ def run(root=ROOT, *, hoy=None, maximo=None, stop=lambda: False, log=print, fila
 if __name__ == '__main__':
     opciones = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     opciones.add_argument('--maximo', type=int)
-    print(json.dumps(run(maximo=opciones.parse_args().maximo), ensure_ascii=False))
+    tope = opciones.parse_args().maximo
+    print(json.dumps(run(maximo=tope), ensure_ascii=False))
+    libros = reading_catalogue_store.load(ROOT / 'data/reading-catalogue.json')['libros']
+    print(json.dumps(run_oficios([b for b in libros if b.get('estado', 'publicado') == 'publicado'], maximo=tope), ensure_ascii=False))
     print('Subidas al almacén:', cover_store.flush('Fotos de personas'))
