@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://davidportodiaz.com'
 
 class Links(HTMLParser):
+    SOLO = ('a',)  # solo mira enlaces: sin trocear cada ficha entera (02/01: 900 s en Contratos del catálogo)
+
     def __init__(self):
         super().__init__()
         self.links = []

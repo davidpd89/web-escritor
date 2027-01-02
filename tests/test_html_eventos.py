@@ -181,6 +181,26 @@ class Trinquete(unittest.TestCase):
                 and fuera.search(t)]
         self.assertEqual(usan, [])
 
+    def test_contratos_de_fichas_que_solo_miran_enlaces_declaran_solo(self):
+        """02/01: cinco contratos troceaban cada ficha de libro entera para leer sus `<a>` y en «Contratos del
+        catálogo» uno distinto se pasaba de 900 s en cada run. Quien recorre las fichas y solo compara `tag` con
+        'a' declara `SOLO = ('a',)`."""
+        fichas = re.compile(r"recomendaciones/libros|'recomendaciones'\s*/\s*'libros'")
+        etiquetas = re.compile(r"\btag\s*(?:==|!=)\s*'([a-z0-9]+)'|\btag\s+(?:not\s+)?in\s+\(([^)]*)\)")
+        faltan = []
+        for p in sorted((ROOT / 'tests').glob('test*.py')):
+            t = p.read_text(encoding='utf-8')
+            if p.name == Path(__file__).name or 'contratos_html' not in t and 'html_eventos' not in t:
+                continue
+            if not fichas.search(t) or re.search(r'^\s+SOLO\s*=', t, re.M):
+                continue
+            vistas = set()
+            for uno, varios in etiquetas.findall(t):
+                vistas |= {uno} if uno else set(re.findall(r"'([a-z0-9]+)'", varios))
+            if vistas == {'a'}:
+                faltan.append(p.name)
+        self.assertEqual(faltan, [], "declarar SOLO = ('a',) en el parser")
+
 
 
 class SoloEtiquetas(unittest.TestCase):
