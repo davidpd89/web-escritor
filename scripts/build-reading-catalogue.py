@@ -2618,9 +2618,7 @@ def con_grupo_del_texto(p):
 
 def book_publisher_slug(b):
     """Slug de la ficha de sello de un libro, venga del catálogo o del directorio. Un autopublicado no enlaza a ninguna."""
-    if reading_autopublicado.sin_sello(b):
-        return ''
-    return b.get('editorial_catalogo_slug') or b.get('editorial_slug') or ''
+    return reading_autopublicado.slug_ficha_editorial(b)
 
 
 def collection_modified(record, books):

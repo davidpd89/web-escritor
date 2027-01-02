@@ -8,6 +8,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import reading_catalogue_store as catalogue_store  # noqa: E402
 import portada_provisional  # noqa: E402
+import reading_autopublicado  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -33,7 +34,8 @@ for book in catalogue['libros']:
     if not portada_provisional.en_la_web(book):
         continue
     # 09/12: los sellos del directorio también tienen ficha de catálogo; el del catálogo manda si hay los dos.
-    slug = book.get('editorial_catalogo_slug') or book.get('editorial_slug')
+    # 02/01: la misma regla que el constructor (un autopublicado no enlaza a ninguna ficha de sello), no una copia.
+    slug = reading_autopublicado.slug_ficha_editorial(book)
     if not slug:
         continue
     expected = '/recomendaciones/editoriales/' + slug + '/'

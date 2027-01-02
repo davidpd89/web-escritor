@@ -366,6 +366,25 @@ def detecta_precios(book, hoy=None):
     return None
 
 
+def detecta_precio_en_borrador(book):
+    """Un libro que no está publicado no lleva precio (contrato test_market_catalogue_offer_references): el barrido solo
+    revisa publicados y el precio quedaría congelado. 02/01/2027: #3745 y #3751 retiraron a borrador
+    isbn-9788497429009 e isbn-9788415821168 fuera de la cuarentena (que sí lo quita: reading_quarantine.unprice) y
+    Contratos del catálogo quedó en rojo en main."""
+    if book.get('estado') in (None, 'publicado'):  # sin estado: una ficha a medias o de prueba, no una retirada
+        return None
+    formatos = [o.get('formato') for o in book.get('formatos_compra') or () if isinstance(o, dict) and 'precio_centimos' in o]
+    return f'{book.get("id")}: precio en {", ".join(map(str, formatos))} sin estar publicado' if formatos else None
+
+
+def repara_precio_en_borrador(book, ctx):
+    for opcion in book.get('formatos_compra') or ():
+        if isinstance(opcion, dict):
+            opcion.pop('precio_centimos', None)
+            opcion.pop('precio_referencia_centimos', None)  # una referencia sin precio no se puede mostrar
+    return 1
+
+
 def repara_precios(book, ctx, hoy=None):
     """Un precio que no es de fiar se retira (la oferta sigue, sin precio, hasta que el barrido traiga otro) y las
     fechas se acotan: verificación ≤ revisión ≤ hoy, subiendo la revisión (el precio se comprobó ese día: bajar su fecha
@@ -657,6 +676,7 @@ REGLAS = {
     'ruta_en_bucle': Regla('ruta_en_bucle', detecta_ruta_en_bucle, repara_ruta_en_bucle),
     'dos_puntos': Regla('dos_puntos', detecta_dos_puntos, repara_dos_puntos),
     'precios': Regla('precios', detecta_precios, repara_precios),
+    'precio_en_borrador': Regla('precio_en_borrador', detecta_precio_en_borrador, repara_precio_en_borrador),
     'fecha_imposible': Regla('fecha_imposible', detecta_fecha_imposible, repara_fecha_imposible),
     'gritos': Regla('gritos', detecta_gritos, repara_gritos),
     'basura_fuente': Regla('basura_fuente', detecta_basura_fuente, repara_basura_fuente),
@@ -713,7 +733,10 @@ REGLAS_DE_LOTE = {
                       'palabras que el catálogo escribe siempre con tilde); control: tests/test_reading_titulos_tildes.py',
 }
 # Contratos sueltos de una familia que sí tienen reparador (el resto de la familia sigue en FAMILIAS).
-FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios', 'test_fecha_publicacion_smoke': 'fecha_imposible',
+FAMILIAS_ESPECIFICAS = {'test_market_published_offer_chronology': 'precios',
+                        'test_market_catalogue_offer_references': 'precio_en_borrador',
+                        'test_precio_en_borrador_smoke': 'precio_en_borrador',
+                        'test_fecha_publicacion_smoke': 'fecha_imposible',
                         'test_basura_fuente_smoke': 'basura_fuente',
                         'test_formato_en_otra_lengua_smoke': 'formato_en_otra_lengua',
                         'test_sinopsis_repetida_smoke': 'sinopsis_repetida'}

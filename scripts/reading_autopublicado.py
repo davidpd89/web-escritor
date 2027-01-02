@@ -100,6 +100,16 @@ def sin_sello(book) -> bool:
     return isinstance(book, dict) and book.get(CAMPO) is True and motivo(book) is not None
 
 
+def slug_ficha_editorial(book) -> str:
+    """Slug de la ficha de sello a la que enlaza el libro, o '' si no enlaza a ninguna (autopublicado o sin sello).
+
+    Regla única del constructor y de los contratos que comprueban el enlace (02/01: #3741 publicó los autopublicados,
+    el constructor ya no les ponía enlace y el contrato de paridad lo seguía exigiendo con su propia copia de la regla)."""
+    if not isinstance(book, dict) or sin_sello(book):
+        return ''
+    return book.get('editorial_catalogo_slug') or book.get('editorial_slug') or ''
+
+
 def editorial_visible(book) -> str:
     """La editorial que se lee en la web y en los canales."""
     return ROTULO if sin_sello(book) else str(book.get('editorial') or '')
