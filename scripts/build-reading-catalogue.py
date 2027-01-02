@@ -2686,6 +2686,11 @@ def juntar_ediciones(obras):
             out = [x for x in out if x is not otra]
         casa.extend(suyas)
         de.update((b['id'], casa) for b in casa)
+    for x in out:
+        # La edición mexicana de «La hora antes del alba» salió después y tapaba la que se compra en España (02/01).
+        if extranjera(x[0]):
+            aqui = next((i for i, b in enumerate(x) if en_espana(b)), 0)
+            x.insert(0, x.pop(aqui))
     return [(x[0], x[1:]) for x in out]
 
 

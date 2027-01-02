@@ -155,6 +155,22 @@ class EdicionesDeLaMismaObra(unittest.TestCase):
         self.assertNotEqual(k('No-cosas'), k('No-cosas / Infocracia / Vida Contemplativa'))
         self.assertEqual(k('Será por dinero'), k('Será por dinero (Nuevos Tiempos / Policiaca)'))
 
+    def test_el_premio_del_titulo_no_hace_otra_obra(self):
+        k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
+        for obra, con_premio in (('La bestia', 'La Bestia: Premio Planeta 2021'),
+                                 ('Aquitania', 'Aquitania. Premio Planeta 2020'),
+                                 ('La añoranza', 'La añoranza: Finalista Premio Planeta 2026'),
+                                 ('Paraíso', 'Paraíso. Premio Nobel de Literatura 2021')):
+            self.assertEqual(k(obra), k(con_premio), con_premio)
+
+    def test_el_premio_que_es_parte_del_titulo_se_queda(self):
+        k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
+        for titulo, corto in (('Marie Curie. La científica que ganó dos Premios Nobel', 'Marie Curie'),
+                              ('El gran premio: una carrera', 'El gran'), ('El premio', 'El'),
+                              ('La maldición del ganador: paradojas', 'La maldición del'),
+                              ('Estuche Premio Planeta 2026', 'Estuche')):
+            self.assertNotEqual(k(titulo), k(corto), titulo)
+
     def test_volumenes_y_obras_distintas_siguen_separados(self):
         k = lambda t: names.work_key(t, subtitle=False)  # noqa: E731
         self.assertNotEqual(k('As the Gods Will 1'), k('As the Gods Will 2'))
