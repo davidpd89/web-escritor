@@ -181,3 +181,39 @@ def nombre_de_lugar(etiqueta):
     """Etiqueta de Wikidata como se lee en la ficha: «Imperio aleman (1871-1949)» → «Imperio alemán». Sin esto la revisión de
     tildes apartaba los libros de Lou Andreas-Salomé (25/12). Idempotente."""
     return _ALEMAN.sub(r'\1lemán', _ANIOS_DE_LUGAR.sub('', etiqueta))
+
+# Nacionalidad que la descripción de Wikidata da con todas las letras («escritora chilena») → país que se enseña.
+_GENTILICIOS = {
+    'Alemania': 'alem[aá]n|alemana', 'Argentina': 'argentin[oa]', 'Australia': 'australian[oa]', 'Austria': 'austr[ií]ac[oa]',
+    'Bélgica': 'belga', 'Bolivia': 'bolivian[oa]', 'Brasil': 'brasileñ[oa]', 'Canadá': 'canadiense', 'Chile': 'chilen[oa]',
+    'Colombia': 'colombian[oa]', 'Corea del Sur': 'surcorean[oa]', 'Costa Rica': 'costarricense', 'Cuba': 'cuban[oa]',
+    'Dinamarca': 'danés|danesa', 'Ecuador': 'ecuatorian[oa]', 'El Salvador': 'salvadoreñ[oa]', 'España': 'español|española',
+    'Estados Unidos': 'estadounidense|norteamerican[oa]', 'Finlandia': 'finlandés|finlandesa', 'Francia': 'francés|francesa',
+    'Grecia': 'grieg[oa]', 'Guatemala': 'guatemaltec[oa]', 'Honduras': 'hondureñ[oa]', 'Hungría': 'húngar[oa]',
+    'Irlanda': 'irlandés|irlandesa', 'Israel': 'israelí', 'Italia': 'italian[oa]', 'Japón': 'japonés|japonesa',
+    'México': 'mexican[oa]', 'Nicaragua': 'nicaragüense', 'Noruega': 'norueg[oa]', 'Panamá': 'panameñ[oa]',
+    'Paraguay': 'paraguay[oa]', 'Países Bajos': 'neerlandés|neerlandesa|holandés|holandesa', 'Perú': 'peruan[oa]',
+    'Polonia': 'polac[oa]', 'Portugal': 'portugués|portuguesa', 'Puerto Rico': 'puertorriqueñ[oa]',
+    'Reino Unido': 'británic[oa]|inglés|inglesa|escocés|escocesa|galés|galesa', 'República Checa': 'chec[oa]',
+    'República Dominicana': 'dominican[oa]', 'Rumania': 'ruman[oa]', 'Rusia': 'rus[oa]', 'Sudáfrica': 'sudafrican[oa]',
+    'Suecia': 'suec[oa]', 'Suiza': 'suiz[oa]', 'Turquía': 'turc[oa]', 'Ucrania': 'ucranian[oa]', 'Uruguay': 'uruguay[oa]',
+    'Venezuela': 'venezolan[oa]',
+}
+_GENTILICIO = {pais: re.compile(rf'\b(?:{formas})\b', re.I) for pais, formas in _GENTILICIOS.items()}
+# Cuando el gentilicio no es (solo) la nacionalidad de la persona: lengua, origen, doble nacionalidad o materia que estudia.
+_GENTILICIO_DUDOSO = re.compile(r'lengua|idioma|origen|nacid|nacional|ascendencia|\w-\w|hispan|naturaliz|residente|afincad| al '
+                                r'| en (?:español|inglés|alemán|francés|italiano)'
+                                r'|\b(?:de|del|sobre)\b.*(?:literatura|historia|arte|cine|cultura)', re.I)
+
+
+def pais_de_autor(author):
+    """País que se enseña del autor. Manda la nacionalidad de su descripción de Wikidata si nombra una sola; si no, la
+    ciudadanía guardada (P27). Wikidata lista TODAS las ciudadanías, sin orden de importancia, y tomar la primera ponía a
+    Isabel Allende en Estados Unidos, a Leonardo Padura en España, a Cortázar en México y a Dante en la República de
+    Florencia (391 autores, 02/01/2027)."""
+    descripcion = author.get('wikidata_descripcion') or ''
+    if not _GENTILICIO_DUDOSO.search(descripcion):
+        paises = [pais for pais, patron in _GENTILICIO.items() if patron.search(descripcion)]
+        if len(paises) == 1:
+            return paises[0]
+    return nombre_de_lugar(author.get('pais') or '')
