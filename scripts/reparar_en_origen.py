@@ -43,6 +43,7 @@ from reading_amazon_market import drop_price_outliers, precio_de_socio_audible, 
 from reading_formato_idioma import detecta_formato_en_otra_lengua, repara_formato_en_otra_lengua  # noqa: E402
 import reading_sinopsis_corte  # noqa: E402
 import reading_sinopsis_idioma  # noqa: E402
+import reading_sinopsis_indice  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
 from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
@@ -683,6 +684,8 @@ REGLAS = {
                              reading_sinopsis_idioma.repara_sinopsis_idioma),
     'sinopsis_de_librero': Regla('sinopsis_de_librero', reading_sinopsis_librero.detecta_sinopsis_de_librero,
                                  reading_sinopsis_librero.repara_sinopsis_de_librero),
+    'sinopsis_indice': Regla('sinopsis_indice', reading_sinopsis_indice.detecta_sinopsis_indice,
+                             reading_sinopsis_indice.repara_sinopsis_indice),
     'isbn': Regla('isbn', _detecta_con(reading_normalizar.normalizar_isbn),
                   _repara_con(reading_normalizar.normalizar_isbn)),
     'formato_en_otra_lengua': Regla('formato_en_otra_lengua', detecta_formato_en_otra_lengua,

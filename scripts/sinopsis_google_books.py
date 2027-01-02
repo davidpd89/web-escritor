@@ -22,6 +22,7 @@ import fecha_cercana
 from reading_editorial_sources import editorial_excerpt, editorial_synopsis
 from reading_sinopsis_corte import unir_renglones
 from reading_sinopsis_idioma import sin_cola
+from reading_sinopsis_indice import indice_de_capitulos
 from reading_sinopsis_librero import anuncio_de_librero
 
 API = 'https://www.googleapis.com/books/v1/volumes'
@@ -63,6 +64,8 @@ def sinopsis_de(texto):
     texto = sin_cola(texto)  # «…una verdadera joya.» + aviso legal en inglés del facsímil
     if anuncio_de_librero(texto):
         return None  # «Barcelona. 24 cm. 462 p. […] Este libro es de segunda mano»: lo escribe el vendedor, no la editorial
+    if indice_de_capitulos(texto):
+        return None  # «Prólogo Introducción Capítulo 1: …»: es la tabla de contenidos
     completa = editorial_synopsis(texto) if texto else ''
     completa = completa if isinstance(completa, str) else '\n\n'.join(completa or [])
     completa = unir_renglones(completa)
