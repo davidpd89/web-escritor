@@ -27,7 +27,7 @@ AUTHOR_URL = '/recomendaciones/autores/{}/'
 sys.path.insert(0, str(ROOT / 'scripts'))
 
 from amazon_autores import quitar_id_compartido  # noqa: E402
-from reading_intake_core import _name_words, persona_unica, author_index, canonical_authors, display_author, grafia_de_ficha, separar_homonimos, split_authors, unify_spellings  # noqa: E402
+from reading_intake_core import _name_words, persona_unica, author_index, canonical_authors, display_author, grafia_de_ficha, NOMBRE_DE_SELLO, separar_homonimos, sin_editorial_firmante, split_authors, unify_spellings  # noqa: E402
 from reading_intake_fetch import write_if_changed  # noqa: E402
 from reading_intake_pipeline import alta_autores, update_authors  # noqa: E402
 from reading_normalizar import firma_limpia  # noqa: E402
@@ -93,7 +93,8 @@ def trasladar_textos(authors, root=ROOT):
     movidos = {}
     for baja in read(registro)['retiradas']:
         vieja, herederas = baja['url'].strip('/').split('/')[-1], baja['sustituidaPor']
-        if len(herederas) != 1 or vieja in vivas:
+        # El texto de un sello que firmaba por error no es la biografía de la persona que lo sustituye (02/01: Xarpa Books).
+        if len(herederas) != 1 or vieja in vivas or NOMBRE_DE_SELLO.search(baja.get('nombre', '')):
             continue
         nueva = herederas[0].strip('/').split('/')[-1]
         origen, destino = carpeta / f'{vieja}.json', carpeta / f'{nueva}.json'
@@ -443,6 +444,7 @@ def normalizar():
     taken = collections.Counter(work_key(b, b['autores']) for b in catalogue['libros'])
     for book in catalogue['libros']:
         fixed = separar_homonimos(book['id'], canonical_authors(split_authors(book['autores']), indice))
+        fixed = sin_editorial_firmante(fixed, book.get('editorial'))
         if fixed != book['autores']:
             # Como en `unify_variants`: si la grafía de la ficha dejara dos ediciones con el mismo título y autores,
             # esta se queda como estaba (el contrato las pide en una ficha; lo decide la carga). 14/12: isbn-9788419356871.
