@@ -1,53 +1,68 @@
 {
   "slug": "libros-corrientes",
   "identificado": true,
-  "intro": "Libros Corrientes es un sello editorial independiente con sede en Madrid, activo al menos desde 2018 y sin pertenencia a un gran grupo editorial, que publica ensayo, historia, sociología, política, narrativa y correspondencias. Su catálogo reúne ediciones de textos históricos, documentos sociales y obras vinculadas a las artes y la cultura, con presencia en librerías españolas y más de medio centenar de referencias registradas.",
-  "historia": "Libros Corrientes aparece documentado en Madrid a partir de 2018 como un proyecto editorial independiente que opera bajo su propia denominación, sin integración en un grupo editorial mayor. Desde sus inicios, su evolución se ha apoyado en un catálogo de dimensiones contenidas pero sostenidas, con decenas de títulos activos en librerías y una estructura organizada en series temáticas y numeradas.\n\nEn el plano editorial, el sello ha consolidado líneas centradas en la historia política, los movimientos sociales, el pensamiento crítico, la arquitectura y las artes visuales. Dentro de este recorrido figuran ediciones como La historia truncada del Partido Comunista de España, de Pelai Pagès, así como publicaciones sobre prensa gráfica y cultura popular, entre ellas Artistas semanales. El oficio de caricaturista en el sexenio revolucionario, de Blanca Redondo González, y Pequeña anatomía del flamenco, de Carlos García Simón.\n\nA estas propuestas se suman recuperaciones de textos históricos, ensayos y correspondencias vinculados a figuras como Manuel de Falla, Federico García Lorca, Ramón Gómez de la Serna y César Vallejo, articulando un fondo que combina investigación documental y lectura crítica.",
-  "fundacion": 2018,
+  "intro": "Libros Corrientes es una editorial española independiente, sin pertenencia a un grupo editorial mayor, con títulos publicados al menos desde 2018. Su catálogo se organiza en colecciones y reúne ensayo, historia, narrativa, correspondencias y textos sobre sociedad, política, música, ilustración y cultura. Publica tanto obras de autores contemporáneos como ediciones documentales y recuperaciones de textos históricos, entre ellos trabajos relacionados con Manuel de Falla, Federico García Lorca, César Vallejo y Ramón Gómez de la Serna.",
+  "historia": "Libros Corrientes se presenta como un proyecto creado por personas con experiencia previa trabajando para otras editoriales, con la intención de mantener una estructura laboral sostenible y desarrollar el catálogo a largo plazo. Desde el inicio planteó una organización por colecciones, incluidas ediciones de correspondencias completas, bibliotecas temáticas y trabajos de carácter crítico y documental.\n\nEntre sus líneas iniciales figuraron Acuse de Recibo, dedicada a epistolarios; De lo Social, dividida en series como Narrativas y Ensayo; Biblioteca de Ilustradores, centrada en la historia de la ilustración de libros, y Pereza Activa. Su catálogo posterior ha incorporado también los Ensayos completos de César Vallejo y títulos numerados dentro de De lo Social.\n\nEntre los libros publicados se encuentran La historia truncada del Partido Comunista de España, de Pelai Pagès; Contra el flamenco, historia documental del Concurso de Cante Jondo de Granada de 1922 editada por Samuel Llano y Carlos García Simón; Pequeña anatomía del flamenco, de Carlos García Simón, y Artistas semanales, de Blanca Redondo González. También ha editado obras de Friedrich Engels, Karl Marx, Andrés Carranque de Ríos y Theodore Draper.",
   "colecciones": [
     {
       "nombre": "De lo Social. Narrativas",
-      "descripcion": "Reúne narrativas vinculadas a procesos históricos, sociales y culturales."
+      "descripcion": "Publica textos narrativos relacionados con procesos históricos, sociales y culturales."
     },
     {
       "nombre": "De lo Social. Ensayo",
-      "descripcion": "Publica ensayos sobre historia, política, sociología y movimientos sociales."
+      "descripcion": "Reúne ensayos sobre historia, política, sociedad, música y movimientos sociales."
     },
     {
       "nombre": "Acuse de Recibo. Correspondencias",
-      "descripcion": "Ediciones centradas en cartas, crónicas epistolares y documentos cruzados."
+      "descripcion": "Edita epistolarios completos y, cuando procede, textos afines que ayudan a situar el intercambio."
+    },
+    {
+      "nombre": "Biblioteca de Ilustradores",
+      "descripcion": "Recupera en pequeños volúmenes nombres y muestras de la historia de la ilustración de libros."
     },
     {
       "nombre": "Pereza Activa",
-      "descripcion": "Línea editorial del sello orientada a textos breves y de reflexión."
+      "descripcion": "Acoge textos breves de reflexión y falsa diletancia."
+    },
+    {
+      "nombre": "Ensayos completos de César Vallejo",
+      "descripcion": "Reúne la obra ensayística de César Vallejo en varios volúmenes."
     }
   ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Libros Corrientes?",
-      "respuesta": "Opera como sello propio bajo la denominación Libros Corrientes, sin constar integración en un gran grupo editorial."
+      "respuesta": "Es una editorial independiente que opera bajo su propia denominación, sin pertenencia a un grupo editorial mayor."
     },
     {
-      "pregunta": "¿Qué tipo de autores y obras publica Libros Corrientes?",
-      "respuesta": "Edita ensayo, historia, política, sociología, narrativa y correspondencias, con autores y figuras como Blanca Redondo González, Carlos García Simón, Manuel de Falla, Federico García Lorca y Friedrich Engels."
+      "pregunta": "¿Qué publica Libros Corrientes?",
+      "respuesta": "Publica ensayo, historia, narrativa, correspondencias y textos sobre política, sociedad, música, ilustración y cultura, tanto de autores contemporáneos como en ediciones documentales de obras históricas."
     },
     {
       "pregunta": "¿Qué colecciones tiene Libros Corrientes?",
-      "respuesta": "Entre sus líneas figuran De lo Social. Narrativas, De lo Social. Ensayo, Acuse de Recibo. Correspondencias y Pereza Activa."
+      "respuesta": "Entre sus colecciones figuran De lo Social, en sus series Narrativas y Ensayo; Acuse de Recibo. Correspondencias; Biblioteca de Ilustradores; Pereza Activa y los Ensayos completos de César Vallejo."
     },
     {
-      "pregunta": "¿En qué ciudad desarrolla su actividad?",
-      "respuesta": "Sus registros de catálogo y colecciones sitúan su actividad editorial en Madrid."
+      "pregunta": "¿Qué autores ha publicado Libros Corrientes?",
+      "respuesta": "Su catálogo incluye obras de Pelai Pagès, Blanca Redondo González, Carlos García Simón, César Vallejo, Friedrich Engels, Karl Marx, Andrés Carranque de Ríos y Theodore Draper, además de ediciones documentales sobre Manuel de Falla y Federico García Lorca."
     }
   ],
+  "web_leida": {
+    "url": "https://www.libroscorrientes.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "Libros corrientes - Web oficial",
-      "url": "https://www.libroscorrientes.es/"
+      "titulo": "Quiénes somos - Libros Corrientes",
+      "url": "https://www.libroscorrientes.es/quienes-somos/"
     },
     {
-      "titulo": "CATÁLOGO - Libros corrientes",
-      "url": "https://www.libroscorrientes.es/sobre-mi/"
+      "titulo": "Colecciones - Libros Corrientes",
+      "url": "https://www.libroscorrientes.es/colecciones/"
+    },
+    {
+      "titulo": "Libros Corrientes - Web oficial",
+      "url": "https://www.libroscorrientes.es/"
     },
     {
       "titulo": "Todos los libros de Libros Corrientes - TodosTusLibros",
@@ -58,6 +73,6 @@
       "url": "https://www.marcialpons.es/editoriales/libros-corrientes/6653/"
     }
   ],
-  "fecha_revision": "2026-12-29",
-  "origen": "gemini-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }

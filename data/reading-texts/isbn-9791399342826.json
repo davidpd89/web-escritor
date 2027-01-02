@@ -4,22 +4,28 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Con 892 páginas, La llave II: Los Siete: 2 exige seguir la fantasía de Vanessa Aguilar en un volumen mucho más largo que el anterior. Ediciones la Llave lo publica en castellano dentro de la misma serie numerada.",
+      "texto": "Quien ya leyó Los buscadores de almas tiene en Los Siete la segunda parte de Vanessa Aguilar. Son 892 páginas, una continuación larga que presupone conocer el arranque de la saga.",
       "evidencias": [
         "titulo",
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "genero_amazon",
-        "sinopsis_editorial"
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Los Siete desplaza el foco hacia ese grupo que da nombre al tomo, tras la búsqueda inicial. Como segunda entrega, la lectura es de continuidad: retoma lo abierto antes y lo desarrolla a gran escala.",
+      "evidencias": [
+        "titulo",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La llave I: Los buscadores de almas: 1 comparte autora y serie con este segundo volumen. La diferencia práctica está en las 892 páginas de Los Siete frente al arranque de la secuencia.",
+      "texto": "La llave I: Los buscadores de almas es el paso previo y mucho más breve, con 456 páginas. Este segundo volumen casi duplica esa extensión, así que el cambio principal es de ritmo y de compromiso de lectura.",
       "evidencias": [
         "afines_catalogo",
-        "numero_paginas",
-        "titulo"
+        "numero_paginas"
       ],
       "enlaces": [
         "isbn-9791399342802"
@@ -28,6 +34,7 @@
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "43742c2c2f0f185f",
+  "encargo": 2,
+  "fuente_hash": "3f022c69f9b712b9",
   "origen": "meta-web"
 }

@@ -1,44 +1,43 @@
 {
   "id": "isbn-9788491050438",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con quienes buscan un drama de corte sombrío donde el cotejo con el inglés importa tanto como la intriga. La aparición del espectro del rey en Elsinor activa la sospecha contra Claudio.",
+      "texto": "Quienes estudian el teatro de Shakespeare encontrarán una tragedia sobre la venganza, la traición y las consecuencias del poder. La aparición del espectro del antiguo rey de Dinamarca desencadena el conflicto de Hamlet, que debe enfrentarse al crimen cometido por su tío Claudio.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La obra combina el misterio de una muerte con un conflicto familiar y político que plantea cuestiones sobre la justicia y la responsabilidad. El enfrentamiento de Hamlet con Claudio sitúa la venganza en el centro de una tragedia donde también pesa la relación entre el protagonista y la memoria de su padre.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Acompaña la versión y el epílogo de Tomás Segovia con una introducción de Alan Sinfield. El cotejo bilingüe permite revisar matices de dicción que otras ediciones en bolsillo omiten.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "temas_y_enfoque",
-      "texto": "Articula la usurpación del trono y el matrimonio fratricida como un dilema de conciencia pública. El texto sostiene la tensión nocturna entre la exigencia filial y la prudencia política.",
+      "texto": "Esta edición bilingüe permite consultar el texto de Shakespeare junto a la versión española de Tomás Segovia, acompañada de su epílogo. Incorpora además una introducción de Alan Sinfield, profesor emérito de la Universidad de Sussex, que aporta contexto para abordar la tragedia.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Difiere de Romeo y Julieta en su atmósfera espectral y palaciega, lejos del impulso amoroso juvenil. Frente a Mucho ruido y pocas nueces, cambia el enredo verbal por una deuda de sangre.",
+      "texto": "Macbeth comparte con Hamlet el núcleo trágico del poder y las consecuencias de los actos de sus protagonistas, aunque su conflicto se articula alrededor de la ambición y el ascenso al trono. En Hamlet, la muerte del antiguo rey y la búsqueda de justicia desencadenan la acción.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788437632513",
-        "isbn-9788420608945"
+        "isbn-9788491050421"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7dc11ab9e0bb10e5",
-  "origen": "gemini-web"
+  "fuente_hash": "e8380b129f4fb957",
+  "origen": "chatgpt-web"
 }

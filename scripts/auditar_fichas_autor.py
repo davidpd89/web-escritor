@@ -67,6 +67,7 @@ def audit_data(catalogue, authors):
     out['firmas_sin_normalizar'] = [b['id'] for b in books if canonical_authors(split_authors(b['autores'])) != b['autores']]
     out['firmas_con_coma_apellido_nombre'] = sorted(n for n in by_author
                                                      if re.fullmatch(r"[^,()]+, [^,()]+", n) and len(n.split()) <= 4)
+    out['tomos_con_autor_ajeno'] = tomos_con_autor_ajeno(books)
     out['fichas_con_bio'] = sum(1 for a in authors if a.get('biografia_breve') or a.get('tipo') != 'bibliografico')
     out['fichas_con_foto'] = sum(1 for a in authors if a.get('foto'))
     out['fichas_foto_sin_licencia'] = sorted(a['nombre'] for a in authors
@@ -74,6 +75,29 @@ def audit_data(catalogue, authors):
     out['autores_con_ediciones_repetidas'] = sum(1 for n, bs in by_author.items() if _repeated_titles(bs))
     out['fichas_con_libros_2plus'] = sum(1 for a in authors if len(by_author.get(a['nombre'], [])) >= 2)
     return out
+
+
+NUMERO_DE_TOMO = re.compile(r'\b(\d{1,3})(?:/\d{1,3})?$')
+
+
+def tomos_con_autor_ajeno(books):
+    """Tomos numerados cuyo autor no comparte ni un apellido con los demás de su serie, que sí lo comparten entre ellos.
+
+    Aviso para mirar la portada, no una corrección: una serie puede cambiar de autor de verdad. Lo confirmado va a
+    `HOMONIMOS` (02/01/2027: «Yawara! nº 12/20» de Rumiko Takahashi y «Mafalda 3» de Davis)."""
+    series = defaultdict(list)
+    for b in books:
+        titulo = b['titulo'].split(' (')[0].strip()
+        if b.get('editorial') and (tomo := NUMERO_DE_TOMO.search(titulo)):
+            series[_fold(titulo[:tomo.start()]), _fold(b['editorial'])].append(
+                (b['id'], {_fold(p) for a in b['autores'] for p in a.split() if len(p) > 2}))
+    ajenos = []
+    for tomos in series.values():
+        for ident, firma in tomos:
+            resto = [f for i, f in tomos if i != ident]
+            if len(resto) > 1 and set.intersection(*resto) and not firma & set.union(*resto):
+                ajenos.append(ident)
+    return sorted(ajenos)
 
 
 def _repeated_titles(books):

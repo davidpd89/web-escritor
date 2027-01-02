@@ -1,45 +1,49 @@
 {
   "id": "isbn-9788419868909",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De los 11 a los 16 años, El ladrón del rayo es una buena entrada para lectores que desean descubrir la saga Percy Jackson. La primera novela combina mitología griega y aventura contemporánea mediante el descubrimiento de una identidad extraordinaria y una misión destinada a evitar un conflicto entre dioses.",
+      "texto": "De 11 a 16 años, El ladrón del rayo es la puerta de entrada a la saga Percy Jackson y los dioses del olimpo. Rick Riordan combina la mitología griega con la vida de un estudiante expulsado de varios colegios. La narración incorpora humor, amistad y una misión que enfrenta a Percy con los conflictos de los dioses.",
       "evidencias": [
         "edad_recomendada",
-        "titulo",
+        "saga_amazon",
         "sinopsis_editorial",
-        "saga_amazon"
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "La edad recomendada comprende de los 11 a los 16 años. El volumen tiene 288 páginas, está publicado en tapa blanda y cuenta con traducción de Libertad Aguilera Ballester. Su condición de primera entrega permite comenzar la serie sin conocimientos previos de sus personajes.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es de 11 a 16 años, con una aventura que incluye amenazas sobrenaturales y el peligro de una guerra entre dioses. Percy afronta situaciones de riesgo junto a Grover y Annabeth, mientras descubre una identidad que desconocía. La tensión procede principalmente de los enfrentamientos mitológicos y de la responsabilidad que asume.",
       "evidencias": [
         "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
-        "titulo",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Percy Jackson descubre que su origen está relacionado con los dioses griegos después de una trayectoria escolar conflictiva. La novela transforma ese descubrimiento en una misión para impedir un enfrentamiento divino. El conflicto combina búsqueda de identidad, cooperación entre amigos y peligros propios de la mitología trasladada al mundo actual.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mar de los monstruos continúa la historia y traslada la aventura hacia una misión para proteger el Campamento Mestizo. El ladrón del rayo introduce la identidad de Percy y el mundo de los semidioses. La batalla del laberinto pertenece a una etapa posterior de la serie y plantea nuevas dificultades para el protagonista.",
+      "texto": "El mar de los monstruos continúa las aventuras de Percy dentro del mundo secreto de los dioses griegos, mientras que El ladrón del rayo presenta su origen y establece el conflicto inicial. La versión en novela gráfica de El ladrón del rayo cuenta ese mismo comienzo mediante viñetas. La diferencia principal está entre seguir la serie y cambiar de formato narrativo.",
       "evidencias": [
-        "sinopsis_editorial",
-        "afines_catalogo"
+        "afines_catalogo",
+        "saga_amazon",
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788419868893",
-        "isbn-9788419868923"
+        "isbn-9788498386103"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4a8fbacd0d470c7a",
+  "fuente_hash": "c3a846fa8d939c45",
   "origen": "copilot-web"
 }

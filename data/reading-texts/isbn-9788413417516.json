@@ -1,45 +1,54 @@
 {
   "id": "isbn-9788413417516",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 10 a 12 años, la tercera novela de My Hero Academia se dirige a seguidores interesados en su vertiente narrativa. Es una opción para lectores familiarizados con la colección que desean acercarse a su universo mediante un libro en formato de novela.",
+      "texto": "De 10 a 12 años, My Hero Academia nº 03 se presenta como una novela del universo de Kohei Horikoshi. Sin embargo, la historia descrita gira alrededor del Nankatsu de Tsubasa y un torneo de fútbol contra el Meiwa FC. Esa discrepancia impide establecer con seguridad el argumento de la novela y conviene resolverla antes de elegirla.",
       "evidencias": [
         "edad_recomendada",
+        "sinopsis_editorial",
         "titulo",
-        "saga_amazon",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "Con 210 páginas, este volumen propone una lectura narrativa de extensión intermedia para el tramo de 10 a 12 años. Su identificación expresa como novela permite distinguirlo de los tomos gráficos de My Hero Academia y elegir el formato según los hábitos del lector.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada es de 10 a 12 años. El argumento facilitado menciona una lesión deportiva, la presión de un campeonato y la rivalidad entre equipos de fútbol, sin describir escenas especialmente delicadas. No obstante, esos acontecimientos corresponden a personajes ajenos al universo anunciado de My Hero Academia, por lo que no permiten valorar el contenido real con fiabilidad.",
       "evidencias": [
-        "numero_paginas",
         "edad_recomendada",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "My Hero Academia nº 03 figura como una novela vinculada al universo de Kohei Horikoshi, pero la descripción desarrolla un partido entre Nankatsu y Meiwa FC. Wakabayashi, Tsubasa y Kojirô Hyûga aparecen en ese argumento deportivo. La contradicción entre la identificación del libro y los personajes descritos impide determinar qué conflicto narrativo contiene realmente.",
+      "evidencias": [
         "titulo",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 01 (novela) comparte con esta tercera entrega el desarrollo literario del universo creado por Kohei Horikoshi. My Hero Academia nº 04 (novela) prolonga esa modalidad de lectura y permite continuar la colección sin cambiar al formato del manga.",
+      "texto": "My Hero Academia nº 01 es también una novela del universo creado por Kohei Horikoshi, mientras que My Hero Academia nº 02 pertenece a la línea de manga de la Academia de Héroes. El volumen 03 se identifica como novela, aunque su descripción corresponde a una competición futbolística. La relación narrativa exacta con las otras entregas queda sin aclarar.",
       "evidencias": [
-        "titulo",
-        "saga_amazon",
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo",
+        "autores"
       ],
       "enlaces": [
+        "isbn-9788416693511",
         "isbn-9788413410982",
-        "isbn-9788491747321"
+        "isbn-9788413416229"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "d444f925b2e07413",
-  "origen": "chatgpt-web"
+  "fuente_hash": "8ec9bbf409cb9578",
+  "origen": "copilot-web"
 }

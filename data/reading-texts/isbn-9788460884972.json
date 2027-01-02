@@ -1,29 +1,38 @@
 {
   "id": "isbn-9788460884972",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Jugadores que crecieron con PC Fútbol pueden repasar más de diez años de la saga de Dinamic Multimedia. El libro recuerda cómo un equipo modesto podía aspirar a la gloria frente a Barça y Madrid.",
+      "texto": "Quien jugó a PC Fútbol en los noventa reconocerá la frase de Michael Robinson sobre la edición 4.0. Jaume Esteve repasa más de diez años de la saga de Dinamic Multimedia y de su mezcla de base de datos, mánager y simulador.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El fútbol español de Barça y Madrid crecientes convive aquí con equipos modestos que podían sublevarse. El enfoque mira también la industria española del videojuego, entonces por los suelos, y el trabajo de Gaby Ruiz o Maldini en los datos.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El mundo de Minecraft recorre la historia de un videojuego influyente a escala global. Promanager se concentra en un fenómeno español de los noventa, entre base de datos, mánager y simulador.",
+      "texto": "Super Mario. Todo empezó con Mario se ocupa de otro videojuego legendario, pero desde una saga japonesa de plataformas. Promanager se queda en España, en un mánager de fútbol y en cómo Dinamic Multimedia lo convirtió en pasatiempo de los noventa.",
       "evidencias": [
+        "afines_catalogo",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788410645660"
+        "isbn-9788411498791"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e36cfd438832c2ec",
+  "fuente_hash": "27cd495510a145fa",
   "origen": "meta-web"
 }

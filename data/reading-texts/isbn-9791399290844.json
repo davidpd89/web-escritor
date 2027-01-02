@@ -1,46 +1,41 @@
 {
   "id": "isbn-9791399290844",
-  "familia": "residual",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Soy un gato, de Natsume Soseki, encaja con quien busca humor narrado desde una mirada distinta a la humana. Sus 588 páginas piden una lectura pausada, así que no conviene a quien busque chistes breves o humor de consumo rápido.",
+      "texto": "Interesa a lectores de novela clásica dispuestos a sostener 588 páginas de sátira doméstica. La mirada de un gato fiscaliza el choque entre usos tradicionales y novedades occidentales en el Japón moderno.",
       "evidencias": [
+        "numero_paginas",
+        "sinopsis_editorial",
         "titulo",
-        "autores",
-        "categorias",
-        "numero_paginas"
+        "afines_catalogo"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Soy un gato, de Natsume Soseki, en la edición en castellano de Ediciones Mi-lla, suma 588 páginas, así que la tapa dura conviene para leer en casa por capítulos y releer sin que el volumen se deteriore. Para leer en trayectos o por ratos fuera de casa, el Kindle permite llevar el texto completo en el móvil sin cargar con el libro. Si es para regalo, la tapa dura de esta edición, publicada el 2026-10-20, se presenta mejor en la estantería.",
+      "modulo": "encaje_documentado",
+      "texto": "El hogar y su entorno inmediato actúan como observatorio de las contradicciones humanas ante el cambio de época. La intriga avanza por retratos de costumbres y desplazamientos mentales más que por un argumento lineal.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "editorial",
-        "idioma",
-        "numero_paginas",
-        "formatos_disponibles",
-        "fecha_publicacion"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanshiro (N.Ed.) (Los Aerolitos), de Natsume Soseki, comparte autor y mirada sobre la vida cotidiana, pero cambia de narrador y de historia. Los recovecos del corazón: Y otros relatos: 214 (CENTELLAS), de Natsume Soseki, también es del mismo autor, aunque se organiza en relatos y no en una novela larga.",
+      "texto": "Con Sanshiro comparte el pulso de una sociedad que cambia de piel, pero cambia el tono: allí manda el aprendizaje juvenil y aquí el distanciamiento irónico. Frente a Los recovecos del corazón, alarga el retrato coral en vez de concentrarlo en el relato breve.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791399285086",
-        "isbn-9791387641511"
+        "isbn-9791387641511",
+        "isbn-9791399285086"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "8c1bc06186f3cbb0",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "ed5f2332b8152df5",
+  "origen": "gemini-web"
 }

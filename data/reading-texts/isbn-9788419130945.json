@@ -1,10 +1,18 @@
 {
   "id": "isbn-9788419130945",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Se recomienda a los lectores de neurociencia aplicada a hábitos, creencias y autoconocimiento. Mikel Alonso parte de que el cerebro no está diseñado para la felicidad, pero su plasticidad permite construirla.",
+      "texto": "La plasticidad cerebral sirve aquí para explicar cómo modificar hábitos, creencias y respuestas emocionales. Mikel Alonso plantea una aplicación de la neurociencia al bienestar cotidiano, especialmente para personas interesadas en comprender sus patrones de estrés y pesimismo y trabajar sobre ellos mediante el autoconocimiento.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "La evolución biológica explica por qué el cerebro prioriza la supervivencia sobre el bienestar emocional. Mikel Alonso examina cómo la plasticidad cerebral permite trabajar sobre comportamientos y creencias adquiridos. Su enfoque combina explicaciones neurológicas con propuestas de cambio personal relacionadas con los hábitos, el autoconocimiento y la gestión del estrés.",
       "evidencias": [
         "sinopsis_editorial",
         "autores"
@@ -12,19 +20,20 @@
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "En La memoria y la vida, José María Ruiz Vargas adentra en los misterios de la memoria como capacidad humana. En El cerebro optimista, Alonso reorganiza la programación básica para transformar estrés, pesimismo y rutina en autoestima.",
+      "texto": "Educa tu cerebro comparte el interés por la capacidad de modificar el funcionamiento cerebral para mejorar la experiencia cotidiana. El cerebro optimista concentra esa aplicación en el estrés, el pesimismo y la autoestima, mientras que Ser humanos plantea una explicación más amplia de los conocimientos científicos sobre el cerebro.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788419399724"
+        "isbn-9788449338441",
+        "isbn-9788425365621"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "882f73ae7fab4fc9",
-  "origen": "meta-web"
+  "fuente_hash": "d9472a6277386395",
+  "origen": "copilot-web"
 }

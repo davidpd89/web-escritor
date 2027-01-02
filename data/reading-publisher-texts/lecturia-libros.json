@@ -2,16 +2,16 @@
   "slug": "lecturia-libros",
   "identificado": true,
   "intro": "Lecturia Libros es una editorial española independiente fundada en 2022 por Javier Alcázar, especializada en adaptar literatura clásica y contemporánea a Lectura Fácil. Su catálogo incluye novelas, relatos, literatura juvenil, narrativa histórica y novela negra. Publica versiones adaptadas de obras de Franz Kafka, Benito Pérez Galdós, F. Scott Fitzgerald, Edith Wharton, Washington Irving y autores actuales como Nando López, Inma Chacón y Lorenzo Silva. Sus ediciones están dirigidas a personas con dificultades de comprensión lectora.",
-  "historia": "Lecturia Libros nació en 2022 como un proyecto editorial independiente impulsado por Javier Alcázar, profesional formado en biblioteconomía, documentación y trabajo social. Antes de crear la editorial trabajó como librero y profesor de personas adultas con discapacidad intelectual. Su experiencia docente le llevó a desarrollar un catálogo de literatura adaptada mediante la metodología Lectura Fácil, que modifica el lenguaje, la estructura y la presentación de los textos para facilitar su comprensión.\n\nLa editorial comenzó publicando adaptaciones de obras clásicas. En 2023 incorporó títulos como Trafalgar, de Benito Pérez Galdós; Cuentos de la Alhambra, de Washington Irving; El gran Gatsby, de F. Scott Fitzgerald; Las hermanas Bunner, de Edith Wharton; y Mendel, el de los libros, de Stefan Zweig. Posteriormente amplió su catálogo con literatura contemporánea. Entre sus publicaciones figuran La edad de la ira, de Nando López, y Tierra sin hombres, de Inma Chacón, ambas editadas en 2024.\n\nEn 2025 añadió Carmilla, de Sheridan Le Fanu; Hamlet, de William Shakespeare; El manuscrito de Calderón, de José Calvo Poyato; y El lejano país de los estanques, de Lorenzo Silva. En 2026 incorporó La metamorfosis, de Franz Kafka, y El baile, de Irène Némirovsky. Sus ediciones combinan textos adaptados, ilustraciones y un diseño orientado a facilitar la lectura. La editorial también desarrolla materiales destinados a estudiantes de español y personas que necesitan apoyos para comprender textos escritos. Mantiene una relación editorial con Albo & Zarco.",
+  "historia": "Lecturia Libros nació en 2022 como un proyecto editorial independiente impulsado por Javier Alcázar, profesional formado en biblioteconomía, documentación y trabajo social. Antes de crear la editorial trabajó como librero y profesor de personas adultas con discapacidad intelectual. Su experiencia docente le llevó a desarrollar un catálogo de literatura adaptada mediante la metodología Lectura Fácil, que modifica el lenguaje, la estructura y la presentación de los textos para facilitar su comprensión.\n\nLa editorial comenzó publicando adaptaciones de obras clásicas. En 2023 incorporó títulos como Trafalgar, de Benito Pérez Galdós; Cuentos de la Alhambra, de Washington Irving; El gran Gatsby, de F. Scott Fitzgerald; Las hermanas Bunner, de Edith Wharton; y Mendel, el de los libros, de Stefan Zweig. Posteriormente amplió su catálogo con literatura contemporánea. Entre sus publicaciones figuran La edad de la ira, de Nando López, y Tierra sin hombres, de Inma Chacón, ambas editadas en 2024.\n\nEn 2025 añadió Carmilla, de Sheridan Le Fanu; Hamlet, de William Shakespeare; El manuscrito de Calderón, de José Calvo Poyato; y El lejano país de los estanques, de Lorenzo Silva. En 2026 incorporó La metamorfosis, de Franz Kafka, y El baile, de Irène Némirovsky. Sus ediciones combinan textos adaptados, ilustraciones y un diseño orientado a facilitar la lectura. La editorial también desarrolla materiales destinados a estudiantes de español y personas que necesitan apoyos para comprender textos escritos. Mantiene una relación editorial con Albo & Zarco, sello dedicado a recuperar clásicos de aventuras, historia, misterio y fantasía.",
   "fundacion": 2022,
   "colecciones": [
     {
       "nombre": "Clásicos",
-      "descripcion": "Reúne adaptaciones a Lectura Fácil de obras de la literatura española y universal, como Trafalgar, El gran Gatsby, Cuentos de la Alhambra y La metamorfosis."
+      "descripcion": "Reúne adaptaciones a Lectura Fácil de obras de la literatura española y universal de distintas épocas, como Trafalgar, El gran Gatsby, Cuentos de la Alhambra, Hamlet, Carmilla y La metamorfosis, con textos reescritos e ilustrados para facilitar la comprensión lectora."
     },
     {
       "nombre": "Contemporánea",
-      "descripcion": "Publica adaptaciones de novelas actuales, con títulos de Nando López, Inma Chacón, Lorenzo Silva y José Calvo Poyato."
+      "descripcion": "Publica adaptaciones a Lectura Fácil de novelas actuales de autores españoles, entre ellos Nando López, Inma Chacón, Lorenzo Silva y José Calvo Poyato, con títulos de narrativa juvenil, histórica y policiaca dirigidos a lectores que necesitan apoyos de comprensión."
     }
   ],
   "faq": [
@@ -36,10 +36,18 @@
       "respuesta": "Están pensados para personas con dificultades de comprensión lectora, incluidas aquellas con discapacidad intelectual, trastornos del aprendizaje o dificultades relacionadas con la edad. También pueden utilizarse en la enseñanza del español y en programas educativos de fomento de la lectura."
     }
   ],
+  "web_leida": {
+    "url": "https://lecturia.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Lecturia Editorial - Web oficial y catálogo",
       "url": "https://lecturia.es/"
+    },
+    {
+      "titulo": "Lecturia Editorial - Sobre nosotros",
+      "url": "https://lecturia.es/sobre-nosotros/"
     },
     {
       "titulo": "Javier Alcázar, fundador de Lecturia - Titularísimos",
@@ -56,12 +64,8 @@
     {
       "titulo": "Javier Alcázar sobre la editorial Lecturia - Perú21",
       "url": "https://peru21.pe/cultura/fil-javier-alcazar-sobre-la-editorial-lecturia-ayuda-todos-los-que-tienen-dificultades-de-comprension/"
-    },
-    {
-      "titulo": "Lecturia Libros - Perfil de empresa",
-      "url": "https://es.linkedin.com/company/lecturia-libros"
     }
   ],
-  "fecha_revision": "2026-12-28",
-  "origen": "copilot-web"
+  "fecha_revision": "2027-01-02",
+  "origen": "meta-web"
 }
