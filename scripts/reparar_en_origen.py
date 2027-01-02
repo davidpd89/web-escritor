@@ -48,7 +48,7 @@ import reading_sinopsis_indice  # noqa: E402
 import reading_sinopsis_librero  # noqa: E402
 from reading_signos import signos_por_letra  # noqa: E402
 from reading_intake_core import _glue_colons  # noqa: E402
-from reading_titles import (articulo_delante, basura_de_fuente, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
+from reading_titles import (articulo_delante, basura_de_fuente, cabecera_gritada, cortas_sin_grito, editorial_al_final, fix_mojibake, grita_al_inicio, is_shouting, mayuscula_tras_punto,  # noqa: E402
                             sin_basura_de_fuente, etiqueta_de_tienda, sin_etiqueta_de_tienda,
                             sin_editorial_en_titulo, sin_etiqueta_de_edicion, etiqueta_de_edicion, tidy_title,
                             sin_traduccion_inglesa, traduccion_inglesa, campana_en_titulo, sin_campana_en_titulo,
@@ -92,7 +92,7 @@ def cambiar_titulo(book, nuevo):
 # --- gritos --------------------------------------------------------------------------------------------------------
 def detecta_gritos(book):
     titulo = _titulo(book)
-    if grita_al_inicio(titulo) or is_shouting(titulo):
+    if grita_al_inicio(titulo) or is_shouting(titulo) or cabecera_gritada(titulo) or cortas_sin_grito(titulo) != titulo:
         return f'título gritado: {titulo[:60]}'
     breve = book.get('descripcion_breve')
     if isinstance(breve, str) and grita_al_inicio(breve):

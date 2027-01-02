@@ -20,7 +20,14 @@ ARTICLE_AT_END = re.compile(r'^(.+?),\s*(el|la|los|las|lo|un|una|unos|unas)$', r
 # Pegado a la coma («Capote,El», «Arte de la guerra,El -Sun Tzu»; 14 fichas el 02/01/2027) solo en mayúscula.
 ARTICULO_POSPUESTO = re.compile(r'^([^:(.,]+),(?: |(?=(?-i:[ELU])))(el|la|los|las|lo|un|una|unos|unas)(?=$|[:(.]| \(| -)', re.I)
 ROMAN = re.compile(r'^(?=[ivxlc]+$)c{0,3}(?:xc|xl|l?x{0,3})(?:ix|iv|v?i{0,3})$', re.I)
-SHORT_WORDS = set('de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
+SHORT_WORDS = set('fe de la el en un mi tu su se no lo le al es me te si ya yo ni os ha he oh ay ti da ve va'.split())
+# Al bajar un título gritado, estas palabras de dos letras se tomaban por sigla y quedaban a voces en mitad de un título
+# sano: «Un año de TÉ y magia», «La FE armada», «The prince OF tennis» (02/01/2027). Fuera las que también son sigla o marca
+# (IT, AI, US, LA, YA, NO), «ÉL» (Dios) y el juego «Finales IN esperados».
+CORTAS = frozenset('fe tú té sé dí di mí sí un el de en of in to up on am my be by at'.split())
+SHORT_WORDS |= CORTAS
+CORTA_GRITADA = re.compile(r'(?<![\w&+/.·-])(?:' + '|'.join(sorted(w.upper() for w in CORTAS)) + r')(?![\w&+/.·-]| esperad)')
+VECINA_GRITADA = re.compile(r'[A-ZÁÉÍÓÚÑ]{2,}|^[YEOU]$')
 # «!» y «?» cierran frase solo con espacio detrás: pegados a letras son una «ñ» o una tilde perdida («Espa?a» no
 # es «Espa?A»; 15 fichas publicadas el 23/12/2026). reading_normalizar.reparar_sustitucion rehace la letra.
 SENTENCE_START = re.compile(r'(^|[.:¡¿«"(]\s*|[!?]\s+)(\w)')
@@ -36,6 +43,35 @@ SHOUT_INICIO = re.compile(r"^(?:\S*[A-ZÁÉÍÓÚÑ]{2,}\S*\s+){3}")
 
 def grita_al_inicio(text):
     return bool(SHOUT_INICIO.match(text))
+
+
+def cabecera_gritada(titulo):
+    """Letras que ocupa el arranque gritado que cierra en «:» («FE Y TRABAJO: Cómo movilizar…»), o 0. `SHOUT_INICIO`
+    pide tres palabras seguidas con dos mayúsculas, y una «Y», una «A» o un número por medio la cortaban: 67 títulos
+    publicados el 02/01/2027. Dos palabras solas («PINK FLOYD: …») pueden ser una marca y no cuentan."""
+    fin = titulo.find(':') if isinstance(titulo, str) else -1
+    cabeza = titulo[:fin] if fin > 0 else ''
+    palabras = [w for w in cabeza.split() if any(c.isalpha() for c in w)]
+    largas = sum(is_shouted(w) for w in palabras)
+    return fin if len(palabras) >= 3 and largas >= 2 and sum(map(str.isalpha, cabeza)) >= 5 and cabeza == cabeza.upper() else 0
+
+
+def cortas_sin_grito(titulo):
+    """«La FE armada» → «La fe armada», solo si sus vecinas no gritan también («TÚ Y YO», «LOS DE ABAJO» son una racha) y
+    fuera de los paréntesis, donde va la colección («(EN FORMA)»)."""
+    if not isinstance(titulo, str) or not CORTA_GRITADA.search(titulo):
+        return titulo
+
+    def baja(m):
+        antes, despues = titulo[:m.start()], titulo[m.end():]
+        if antes.count('(') > antes.count(')'):
+            return m.group(0)
+        previa, siguiente = (antes.split() or [''])[-1], (despues.split() or [''])[0]
+        if any(VECINA_GRITADA.search(v) and not CORTA_GRITADA.fullmatch(v) for v in (previa, siguiente)):
+            return m.group(0)
+        palabra = m.group(0).lower()
+        return palabra.capitalize() if not antes.strip(' ¿¡«"') or previa[-1:] in {':', '.', '?', '!'} else palabra
+    return CORTA_GRITADA.sub(baja, titulo)
 
 
 def titulo_legible(title):
@@ -240,6 +276,7 @@ def proper_words(catalogue):
         title = book.get('titulo', '').split(' / ')[0]
         if title.upper() == title or is_shouting(title):
             continue
+        title = title[cabecera_gritada(title):]  # «LUA Y KAEL: …» hacía de «KAEL» una sigla
         words = re.findall(r'(?<=[\w,;] )\w+', title)
         if title_case(words):
             continue
@@ -368,6 +405,11 @@ def tidy_title(title, proper=None):
     title = OPEN_TAIL.sub('', SELLER_NOTE.sub('', SELLER_MARKS.sub('', title)).rstrip()).rstrip() or title
     title = sin_campana_en_titulo(sin_traduccion_inglesa(sin_etiqueta_de_edicion(title)))
     entero = is_shouting(title)
+    cabecera = 0 if entero else cabecera_gritada(title)
+    if cabecera:
+        title, entero, cola = title[:cabecera], True, title[cabecera:]
+    else:
+        cola = ''
     if entero or grita_al_inicio(title):
         words = []
         parts = title.split(' ')
@@ -376,6 +418,9 @@ def tidy_title(title, proper=None):
 
         def known(i):
             return 0 <= i < len(cores) and cores[i] and key(cores[i]) in proper
+
+        def vecino(i, paso):  # «MARÍA Y ELENA»: la conjunción no separa dos nombres
+            return known(i + paso * (2 if 0 <= i + paso < len(cores) and cores[i + paso] in {'Y', 'E'} else 1))
 
         for i, (word, core) in enumerate(zip(parts, cores)):
             if not entero and core and not (core.isupper() or is_shouted(core)):
@@ -388,21 +433,21 @@ def tidy_title(title, proper=None):
                 words.append(word)
             elif len(core) == 2 and core.isalpha() and core.lower() not in SHORT_WORDS:
                 words.append(word)  # sigla: IA, UE, TV
-            elif known(i) and (key(core) not in names or known(i - 1) or known(i + 1)):
+            elif known(i) and (key(core) not in names or vecino(i, -1) or vecino(i, 1)):
                 form = proper[key(core)]
                 if form.lower() != core.lower():
                     form = core[:1] + core[1:].lower()  # las tildes de la fuente: «AGUSTÍN», no «Agustin»
                 words.append(word.replace(core, form))
             else:
                 words.append(word.lower())
-        title = SENTENCE_START.sub(lambda m: m.group(1) + m.group(2).upper(), ' '.join(words))
+        title = SENTENCE_START.sub(lambda m: m.group(1) + m.group(2).upper(), ' '.join(words)) + cola
     moved = ARTICLE_AT_END.match(title)
     if moved:
         rest = moved.group(1)
         if key(rest.split(' ')[0]) not in proper:
             rest = rest[:1].lower() + rest[1:]
         title = moved.group(2).capitalize() + ' ' + rest
-    title = articulo_delante(title, proper)
+    title = articulo_delante(cortas_sin_grito(title), proper)
     title = PUNTO_PEGADO.sub('. ', SIGLA_DC.sub('DC', title))
     title = enlaces_en_minuscula(mayuscula_tras_punto(SUBTITULO_NULO.sub('', title).rstrip() or title))
     return LOWER_START.sub(lambda m: m.group(1).upper(), title)
