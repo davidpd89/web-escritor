@@ -2250,7 +2250,8 @@
     "formatos_amazon_buscados": "2026-12-18",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8494898337",
         "precio_centimos": 2270,
@@ -2264,7 +2265,8 @@
         "url": "https://www.amazon.es/dp/0876122829?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2026-12-28",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/B0HLSMMJ77",
         "precio_centimos": 1135,
@@ -2272,14 +2274,16 @@
         "url": "https://www.amazon.es/dp/B0HLSMMJ77?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-28",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0FDKZ2FLN",
         "precio_centimos": 142,
         "url": "https://www.amazon.es/dp/B0FDKZ2FLN?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-28",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0BZ8XZBQ4",
         "precio_centimos": 1970,
@@ -2339,7 +2343,7 @@
         "portada_local": "/assets/reading-covers/isbn-9791388147838-ebook-v93b90104.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2390,
     "pvp_fecha_verificacion": "2027-01-01",
     "recursos_oficiales": [
@@ -3451,8 +3455,8 @@
     "portada_fecha_revision": "2026-11-09",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HNNZGQRX",
     "portada_local": "/assets/reading-covers/isbn-9791399139167-v88a8c8b3.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-09",
@@ -3593,8 +3597,8 @@
     "portada_fecha_revision": "2026-11-09",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HMHJWH9N",
     "portada_local": "/assets/reading-covers/isbn-9791399079487-vb756608e.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-09",
@@ -3702,7 +3706,7 @@
     "portada_fecha_revision": "2026-11-10",
     "portada_fuente_url": "https://www.amazon.es/dp/9509509507",
     "portada_local": "/assets/reading-covers/isbn-9789509509504-v0e704212.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 950,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -4415,8 +4419,8 @@
     "portada_fecha_revision": "2026-11-12",
     "portada_fuente_url": "https://www.amazon.es/dp/B0H8F4DCDY",
     "portada_local": "/assets/reading-covers/isbn-9791399229158-va10410ba.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-12",
@@ -4574,7 +4578,7 @@
     "portada_fecha_revision": "2026-11-12",
     "portada_fuente_url": "https://www.amazon.es/dp/8420132853",
     "portada_local": "/assets/reading-covers/isbn-9788420132853-vb7eeeab9.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1000,
     "pvp_fecha_verificacion": "2026-12-23",
@@ -5369,7 +5373,9 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Economía y empresa > Economía"
+      "Economía y empresa > Economía",
+      "Salud, familia y desarrollo personal > Desarrollo personal y autoayuda",
+      "Sociedad y ciencias sociales"
     ],
     "descripcion_breve": "Te pagaron en humo: Tu tiempo es finito, el dinero no, de Ramón Merino. Edición de Editorial Tiempo Finito en castellano, en tapa blanda. Consta de 100 páginas. La editorial la incluye en autoayuda, economía, ensayo. Publicación editorial: 2026-11-11.",
     "descripcion_original_confirmada": true,
@@ -5389,25 +5395,28 @@
     "formatos_amazon_buscados": "2026-12-26",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8409916916",
         "precio_centimos": 1299,
-        "url": "https://www.amazon.es/dp/8409916916?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409916916?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8409919176",
         "precio_centimos": 2199,
-        "url": "https://www.amazon.es/dp/8409919176?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409919176?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HN2VCWJP",
         "precio_centimos": 499,
-        "url": "https://www.amazon.es/dp/B0HN2VCWJP?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/B0HN2VCWJP?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -5460,7 +5469,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788409916917-ebook-va481f7e9.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-14",
@@ -5663,8 +5672,8 @@
     "portada_fecha_revision": "2026-11-14",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HR9W5GZQ",
     "portada_local": "/assets/reading-covers/isbn-9791388613388-va07434b8.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-14",
@@ -6184,11 +6193,12 @@
     "formatos_amazon_buscados": "2026-12-26",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/6073878869",
         "precio_centimos": 1756,
-        "url": "https://www.amazon.es/dp/6073878869?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/6073878869?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2027-01-01",
@@ -6251,7 +6261,7 @@
         "portada_local": "/assets/reading-covers/isbn-9786073878869-ebook-v33d11635.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-15",
@@ -6818,7 +6828,7 @@
     "portada_local": "/assets/reading-covers/isbn-9788478857524-vfac71f9d.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-18",
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-15",
@@ -7846,7 +7856,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51Ba91cF6OL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9786073873444.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-16",
@@ -8095,8 +8105,8 @@
     "portada_fecha_revision": "2026-11-16",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HN8GXZ81",
     "portada_local": "/assets/reading-covers/isbn-9791388586675-v43862a92.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-16",
@@ -9199,8 +9209,8 @@
     "portada_fecha_revision": "2026-11-19",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HQJDGJKD",
     "portada_local": "/assets/reading-covers/isbn-9791388508585-v423275c0.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-19",
@@ -9444,7 +9454,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/31lI0o4r2YL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788411680448.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-19",
@@ -9793,8 +9803,8 @@
     "portada_fecha_revision": "2026-11-19",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HR9FKSCV",
     "portada_local": "/assets/reading-covers/isbn-9791388613869-v44152944.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-19",
@@ -10382,7 +10392,7 @@
     "fecha_publicacion": "2023-07-18",
     "fecha_verificacion": "2026-11-23",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-12-26",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [],
     "formatos_pagina_buscados": "2027-01-02",
     "fuente_bibliografica_url": "https://www.amazon.es/dp/1021273236",
@@ -10405,7 +10415,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41YEijoU14L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9781021273239.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-23",
@@ -10465,8 +10475,8 @@
     "portada_fecha_revision": "2026-11-23",
     "portada_fuente_url": "https://www.amazon.es/dp/8468582115",
     "portada_local": "/assets/reading-covers/isbn-9788468582115-v4d380bda.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-23",
@@ -10964,21 +10974,23 @@
     "fecha_publicacion": "2026-11-16",
     "fecha_verificacion": "2026-11-26",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-12-11",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8409951045",
         "precio_centimos": 623,
-        "url": "https://www.amazon.es/dp/8409951045?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409951045?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HS3GJ2PV",
         "precio_centimos": 99,
-        "url": "https://www.amazon.es/dp/B0HS3GJ2PV?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HS3GJ2PV?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -11030,7 +11042,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788409951048-ebook-v87141598.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-26",
@@ -11279,7 +11291,7 @@
     "portada_fecha_revision": "2026-11-27",
     "portada_fuente_url": "https://www.amazon.es/dp/8428408858",
     "portada_local": "/assets/reading-covers/isbn-9788428408851-v03c0b1ce.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -12197,7 +12209,8 @@
         "url": "https://www.amazon.es/dp/840971843X?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-28",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/B0HDZF3856",
         "precio_centimos": 1985,
@@ -12291,7 +12304,7 @@
         "portada_local": "/assets/reading-covers/isbn-9791387936525-ebook-v34976760.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-27",
@@ -13083,8 +13096,8 @@
     "portada_fecha_revision": "2026-11-27",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HN7RKMYF",
     "portada_local": "/assets/reading-covers/isbn-9791388586712-v24459360.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-27",
@@ -13362,7 +13375,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41BDuZBgAwL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9791399038118.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-27",
@@ -13651,8 +13664,8 @@
     "portada_fecha_revision": "2026-11-27",
     "portada_fuente_url": "https://www.amazon.es/dp/8412287436",
     "portada_local": "/assets/reading-covers/isbn-9788412287431-ve08ed509.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-27",
@@ -13937,7 +13950,7 @@
     "portada_fecha_revision": "2026-11-27",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HLX6WC1F",
     "portada_local": "/assets/reading-covers/isbn-9791399256987-vf952401e.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -16534,7 +16547,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61+gilt1baL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788467906394.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "resenas": [
       {
@@ -16911,7 +16924,7 @@
     "portada_fecha_revision": "2026-11-28",
     "portada_fuente_url": "https://www.amazon.es/dp/6073878958",
     "portada_local": "/assets/reading-covers/isbn-9786073878951-vf130a75a.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -17283,11 +17296,12 @@
     "formatos_amazon_buscados": "2026-12-18",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2026-12-03",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0HSCCFP9Y",
         "precio_centimos": 1400,
-        "url": "https://www.amazon.es/dp/B0HSCCFP9Y?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/B0HSCCFP9Y?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-02",
@@ -17304,8 +17318,8 @@
     "portada_fecha_revision": "2026-11-28",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HSCCFP9Y",
     "portada_local": "/assets/reading-covers/isbn-9791370192709-vebd8048a.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-28",
@@ -20088,7 +20102,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51KHj3jqlhL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788483469606.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-28",
@@ -21287,7 +21301,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41o4U50GRDL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9781021209283.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-29",
@@ -21399,6 +21413,7 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
+      "Libros universitarios y de estudios superiores > Humanidades > Historia > Europa",
       "Historia > Edad moderna hasta el siglo XX"
     ],
     "descripcion_breve": "Los horrores de la Guerra Civil: Testimonios y vivencias de los dos bandos (Best Seller | Ficción), de José María Zavala. Edición de Penguin Bolsillo en castellano, en libro de bolsillo. Consta de 416 páginas. La editorial la incluye en ensayo, historia, poder y política. Publicación editorial: 2026-07-09.",
@@ -21416,16 +21431,8 @@
     "fecha_publicacion": "2026-07-09",
     "fecha_verificacion": "2026-11-29",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-11-28",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
-      {
-        "fecha_verificacion": "2026-12-13",
-        "formato": "tapa-blanda",
-        "fuente_url": "https://www.amazon.es/dp/8466392637",
-        "precio_centimos": 1230,
-        "precio_referencia_centimos": 1295,
-        "url": "https://www.amazon.es/dp/8466392637?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
-      },
       {
         "fecha_verificacion": "2026-12-23",
         "formato": "tapa-dura",
@@ -21433,11 +21440,22 @@
         "url": "https://www.amazon.es/dp/8401378621?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "bolsillo",
+        "fuente_url": "https://www.amazon.es/dp/8466392637",
+        "precio_centimos": 1230,
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8466392637?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0062XC1XS",
         "precio_centimos": 759,
-        "url": "https://www.amazon.es/dp/B0062XC1XS?tag=davidporto-21"
+        "precio_referencia_centimos": 799,
+        "url": "https://www.amazon.es/dp/B0062XC1XS?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -21487,7 +21505,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788466392631-ebook-v6c3f2f0e.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1295,
     "pvp_fecha_verificacion": "2026-12-23",
     "recursos_oficiales": [
@@ -22496,7 +22514,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51tXVX4kIIL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9781021283986.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-29",
@@ -23650,8 +23668,8 @@
     "portada_fecha_revision": "2026-11-30",
     "portada_fuente_url": "https://www.amazon.es/dp/8487494773",
     "portada_local": "/assets/reading-covers/isbn-9788487494772-va257da99.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-30",
@@ -23714,8 +23732,8 @@
     "portada_fecha_revision": "2026-11-30",
     "portada_fuente_url": "https://www.amazon.es/dp/8410544954",
     "portada_local": "/assets/reading-covers/isbn-9788410544956-v964fb9bc.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-11-30",
@@ -24819,8 +24837,12 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
+      "Infantil > Literatura y ficción > Primeras lecturas y lectores > Libros estructurados en capítulos",
+      "Infantil > Literatura y ficción > Acción y aventura",
+      "Infantil > Literatura y ficción > Clásicos",
       "Policíaca, negra y suspense > Misterio > Detectives tradicionales",
-      "Policíaca, negra y suspense > Misterio > Investigadores privados"
+      "Policíaca, negra y suspense > Misterio > Investigadores privados",
+      "Infantil > Misterios y detectives"
     ],
     "descripcion_breve": "Sherlock Holmes (pack con: Estudio en Escarlata | Las aventuras de Sherlock Holmes | Las memorias de Sherlock Homes): 27001, de Arthur Conan Doyle. Edición de Penguin Clásicos en castellano, en libro de bolsillo. Consta de 960 páginas. La editorial la incluye en clásicos, misterio, narrativa contemporánea. Publicación editorial: 2023-09-14.",
     "descripcion_original_confirmada": true,
@@ -24837,16 +24859,8 @@
     "fecha_publicacion": "2023-09-14",
     "fecha_verificacion": "2026-12-01",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-11-30",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
-      {
-        "fecha_verificacion": "2026-12-13",
-        "formato": "tapa-blanda",
-        "fuente_url": "https://www.amazon.es/dp/8491055142",
-        "precio_centimos": 3405,
-        "precio_referencia_centimos": 3585,
-        "url": "https://www.amazon.es/dp/8491055142?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
-      },
       {
         "fecha_verificacion": "2026-12-25",
         "formato": "tapa-dura",
@@ -24854,11 +24868,22 @@
         "url": "https://www.amazon.es/dp/8427214928?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "bolsillo",
+        "fuente_url": "https://www.amazon.es/dp/8491055142",
+        "precio_centimos": 3406,
+        "precio_referencia_centimos": 3585,
+        "url": "https://www.amazon.es/dp/8491055142?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B07YPYS118",
         "precio_centimos": 759,
-        "url": "https://www.amazon.es/dp/B07YPYS118?tag=davidporto-21"
+        "precio_referencia_centimos": 799,
+        "url": "https://www.amazon.es/dp/B07YPYS118?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -24992,7 +25017,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788491055143-ebook-v6a05a023.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 3585,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -26421,21 +26446,23 @@
     "fecha_publicacion": "2026-12-03",
     "fecha_verificacion": "2026-12-06",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-12-13",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8409954192",
         "precio_centimos": 1734,
-        "url": "https://www.amazon.es/dp/8409954192?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409954192?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HN4FRC4T",
         "precio_centimos": 799,
-        "url": "https://www.amazon.es/dp/B0HN4FRC4T?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/B0HN4FRC4T?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-12-23",
@@ -26485,7 +26512,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788409954193-ebook-v5426e295.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-06",
@@ -26673,6 +26700,7 @@
       12.5,
       1.6
     ],
+    "duracion_audiolibro_min": 328,
     "edicion": "Tapa dura · Penguin Random House Grupo Editorial",
     "editorial": "Penguin Random House Grupo Editorial",
     "estado": "publicado",
@@ -26680,14 +26708,32 @@
     "fecha_publicacion": "2027-04-20",
     "fecha_verificacion": "2026-12-06",
     "formato_edicion": "tapa-dura",
-    "formatos_amazon_buscados": "2026-12-12",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/6073882343",
         "precio_centimos": 1832,
         "url": "https://www.amazon.es/dp/6073882343?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B01IS0AZZ8",
+        "precio_centimos": 474,
+        "precio_referencia_centimos": 499,
+        "url": "https://www.amazon.es/dp/B01IS0AZZ8?tag=davidporto-21&linkCode=osi&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "audiolibro",
+        "fuente_url": "https://www.amazon.es/dp/B084GBMRBL",
+        "precio_centimos": 1599,
+        "url": "https://www.amazon.es/dp/B084GBMRBL?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-12-23",
@@ -26696,16 +26742,21 @@
     "id": "isbn-9786073882347",
     "idioma": "es",
     "isbn13": "9786073882347",
+    "narradores": [
+      "Anamar Orihuela",
+      "Gabriela Ramírez"
+    ],
     "numero_paginas": 192,
     "peso_g": 567,
     "portada_alto": 500,
     "portada_ancho": 327,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-06",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/41ghSR5HzzL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9786073882347.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41kwZ0bF9HL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9786073882347-v854d5604.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-06",
@@ -26916,7 +26967,7 @@
     "portada_fecha_revision": "2026-12-06",
     "portada_fuente_url": "https://www.amazon.es/dp/8426742718",
     "portada_local": "/assets/reading-covers/isbn-9788426742711-ve7d8443d.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 3195,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -27212,7 +27263,7 @@
     "portada_fecha_revision": "2026-12-06",
     "portada_fuente_url": "https://www.amazon.es/dp/B0FJ8NF8TD",
     "portada_local": "/assets/reading-covers/isbn-9791399017922-v894789d1.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -27389,7 +27440,8 @@
     "formatos_amazon_buscados": "2026-12-26",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8417890068",
         "url": "https://www.amazon.es/dp/8417890068?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
@@ -27408,8 +27460,8 @@
     "portada_fecha_revision": "2026-12-06",
     "portada_fuente_url": "https://www.amazon.es/dp/8417890068",
     "portada_local": "/assets/reading-covers/isbn-9788417890063-ve57bd37d.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-06",
@@ -27543,7 +27595,7 @@
     "portada_fecha_revision": "2026-12-07",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HTVCH5GC",
     "portada_local": "/assets/reading-covers/isbn-9791388349973-v5aa2ead4.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -28350,6 +28402,9 @@
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788488688866&tag=davidporto-21",
     "anio_publicacion": 1995,
+    "asin_ajenos": [
+      "8488688164"
+    ],
     "autores": [
       "Bonifacio Martín Escurín"
     ],
@@ -28357,7 +28412,9 @@
     "categorias_amazon": [
       "Deportes y aire libre > Excursionismo y actividades al aire libre > Acampada",
       "Deportes y aire libre > Excursionismo y actividades al aire libre > Escalada y montañismo",
-      "Deportes y aire libre > Excursionismo y actividades al aire libre > Excursionismo y senderismo"
+      "Deportes y aire libre > Excursionismo y actividades al aire libre > Excursionismo y senderismo",
+      "Literatura y ficción > Historias cortas y antologías > Antologías",
+      "Lengua, lingüística y redacción"
     ],
     "descripcion_breve": "Por el Pirineo oscense a caballo, de Bonifacio Martín Escurín. Edición de Mira Editores, S.a. en castellano, en tapa blanda. Consta de 113 páginas. La editorial la incluye en tiempo libre. Publicación editorial: 1 de marzo de 1995.",
     "descripcion_original_confirmada": true,
@@ -28376,14 +28433,6 @@
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8488688865",
         "url": "https://www.amazon.es/dp/8488688865?tag=davidporto-21"
-      },
-      {
-        "fecha_verificacion": "2027-01-01",
-        "formato": "tapa-dura",
-        "fuente_url": "https://www.amazon.es/dp/8488688164",
-        "precio_centimos": 949,
-        "precio_referencia_centimos": 999,
-        "url": "https://www.amazon.es/dp/8488688164?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -28401,7 +28450,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51nLWIw3g9L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788488688866.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-07",
@@ -28718,7 +28767,7 @@
     "portada_local": "/assets/reading-covers/isbn-9798890988867-v36e8ad88.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-26",
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-07",
@@ -30823,7 +30872,7 @@
     "portada_fecha_revision": "2026-12-08",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HTVPJ9XB",
     "portada_local": "/assets/reading-covers/isbn-9791399101089-v525556c5.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1400,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -31381,7 +31430,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41Y+ohNdWLL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788418809118.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1250,
     "pvp_fecha_verificacion": "2026-12-25",
     "resenas": [
@@ -32694,7 +32743,7 @@
     "portada_fecha_revision": "2026-12-10",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HV26VNJT",
     "portada_local": "/assets/reading-covers/isbn-9791399047523-v57b8724d.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
@@ -32762,7 +32811,7 @@
     "portada_fecha_revision": "2026-12-10",
     "portada_fuente_url": "https://www.amazon.es/dp/841979757X",
     "portada_local": "/assets/reading-covers/isbn-9788419797575-v6dcd4770.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2000,
     "pvp_fecha_verificacion": "2026-12-26",
@@ -33400,7 +33449,9 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Salud, familia y desarrollo personal > Mente, cuerpo y espiritualidad",
-      "Sociedad y ciencias sociales > Psicología"
+      "Sociedad y ciencias sociales > Psicología",
+      "Economía y empresa",
+      "Hogar, manualidades y estilos de vida"
     ],
     "descripcion_breve": "El camino del alquimista interior: Un nuevo paradigma para transformar el estrés, recuperar tu esencia y crear una vida desde el SER. (Hommo luminus), de Sra Mónica Jacqueline Grossoni Calvo. Edición de Lumen en castellano, en tapa blanda. Consta de 563 páginas. La editorial la incluye en economía, psicología, ensayo. Publicación editorial: 6 de diciembre de 2026.",
     "descripcion_original_confirmada": true,
@@ -33420,18 +33471,20 @@
     "formatos_amazon_buscados": "2026-12-26",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8409955830",
         "precio_centimos": 3016,
-        "url": "https://www.amazon.es/dp/8409955830?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409955830?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HTKJZNNM",
         "precio_centimos": 750,
-        "url": "https://www.amazon.es/dp/B0HTKJZNNM?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/B0HTKJZNNM?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-12-27",
@@ -33480,7 +33533,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788409955831-ebook-v44b11696.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -33612,8 +33665,8 @@
     "portada_fecha_revision": "2026-12-11",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HV86NPMS",
     "portada_local": "/assets/reading-covers/isbn-9791388158957-v084822b6.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -35305,15 +35358,16 @@
     "fecha_publicacion": "2026-06-25",
     "fecha_verificacion": "2026-12-11",
     "formato_edicion": "tapa-blanda",
-    "formatos_amazon_buscados": "2026-12-12",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/841916920X",
         "precio_centimos": 1230,
         "precio_referencia_centimos": 1295,
-        "url": "https://www.amazon.es/dp/841916920X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/841916920X?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2026-12-25",
@@ -35353,7 +35407,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61zikLlzIyL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788419169204.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 1295,
     "pvp_fecha_verificacion": "2026-12-23",
@@ -37742,7 +37796,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51qd4v2vcaL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788408269502.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-11",
@@ -39728,8 +39782,8 @@
     "portada_fecha_revision": "2026-12-12",
     "portada_fuente_url": "https://www.amazon.es/dp/8419408670",
     "portada_local": "/assets/reading-covers/isbn-9788419408679-vc9494a84.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-12",
@@ -40653,8 +40707,6 @@
     "portada_local": "/assets/reading-covers/isbn-9798874345143.webp",
     "portada_sustituida": true,
     "precios_amazon_revision": "2027-01-02",
-    "pvp_centimos": 1099,
-    "pvp_fecha_verificacion": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-13",
@@ -41456,7 +41508,7 @@
     "portada_fecha_revision": "2026-12-18",
     "portada_fuente_url": "https://www.amazon.es/dp/B0GSW78G89",
     "portada_local": "/assets/reading-covers/isbn-9791387535353.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2000,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -41635,7 +41687,7 @@
     "portada_local": "/assets/reading-covers/isbn-9788466939942-v1b0a04cc.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-26",
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-18",
@@ -41950,7 +42002,7 @@
     "portada_fecha_revision": "2026-12-18",
     "portada_fuente_url": "https://www.amazon.es/dp/B0HW7VQGKC",
     "portada_local": "/assets/reading-covers/isbn-9791387937249.webp",
-    "portadas_amazon_buscadas": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 990,
     "pvp_fecha_verificacion": "2026-12-25",
@@ -46614,13 +46666,15 @@
     "fecha_publicacion": "2026-12-11",
     "fecha_verificacion": "2026-12-23",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8409923157",
         "precio_centimos": 1097,
-        "url": "https://www.amazon.es/dp/8409923157?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/8409923157?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -46674,7 +46728,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/411RZP0PJFL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788409923151.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "resenas": [
       {
@@ -46720,20 +46774,23 @@
     "fecha_publicacion": "2026-12-05",
     "fecha_verificacion": "2026-12-23",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/6120336060",
         "precio_centimos": 974,
-        "url": "https://www.amazon.es/dp/6120336060?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+        "url": "https://www.amazon.es/dp/6120336060?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HTKJV588",
         "precio_centimos": 558,
-        "url": "https://www.amazon.es/dp/B0HTKJV588?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HTKJV588?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -46767,7 +46824,7 @@
         "portada_local": "/assets/reading-covers/isbn-9786120336069-ebook-vad6fa6b2.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-23",
@@ -47915,13 +47972,15 @@
     "fecha_publicacion": "2027-01-25",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8410677784",
         "precio_centimos": 1750,
-        "url": "https://www.amazon.es/dp/8410677784?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8410677784?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -47931,14 +47990,15 @@
     "idioma": "es",
     "isbn13": "9788410677784",
     "numero_paginas": 168,
-    "portada_alto": 1200,
-    "portada_ancho": 764,
+    "portada_alto": 500,
+    "portada_ancho": 318,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-26",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/616G+In51xL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788410677784.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41q6le1dVfL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788410677784-vec8efb11.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-26",
@@ -47983,7 +48043,8 @@
     "formatos_amazon_buscados": "2027-01-01",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/0655247696",
         "precio_centimos": 818,
@@ -48014,7 +48075,7 @@
     "portada_local": "/assets/reading-covers/isbn-9780655247692-vb70533c3.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2027-01-01",
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "resenas": [
       {
@@ -48034,7 +48095,8 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Política > Ideologías políticas > Fascismo"
+      "Política > Ideologías políticas > Fascismo",
+      "Política > Relaciones internacionales y globalización"
     ],
     "descripcion_breve": "Epidemia ultra: Del fascismo europeo a Silicon Valley: anatomía de un fenómeno que está conquistando el mundo (Actualidad), de Franco Delle Donne. Edición de Booket en castellano, en libro de bolsillo. Consta de 368 páginas. La editorial la incluye en poder y política. Publicación editorial: 10 de marzo de 2027.",
     "descripcion_original_confirmada": true,
@@ -48046,13 +48108,25 @@
     "fecha_publicacion": "2027-03-10",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "bolsillo",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8411006042",
         "precio_centimos": 1040,
-        "url": "https://www.amazon.es/dp/8411006042?tag=davidporto-21"
+        "precio_referencia_centimos": 1095,
+        "url": "https://www.amazon.es/dp/8411006042?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "ebook",
+        "fuente_url": "https://www.amazon.es/dp/B0FRRPJJXG",
+        "precio_centimos": 1044,
+        "precio_referencia_centimos": 1990,
+        "url": "https://www.amazon.es/dp/B0FRRPJJXG?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -48063,14 +48137,15 @@
     "isbn13": "9788411006040",
     "numero_paginas": 368,
     "peso_g": 505,
-    "portada_alto": 1215,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 329,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-26",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/71gBxjwZ5vL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788411006040.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41Hmqmi-M4L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788411006040-v976e7b71.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1095,
     "pvp_fecha_verificacion": "2027-01-01",
     "resenas": [
@@ -50861,21 +50936,24 @@
     "fecha_publicacion": "2024-03-06",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8411611205",
         "precio_centimos": 1610,
         "precio_referencia_centimos": 1695,
-        "url": "https://www.amazon.es/dp/8411611205?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8411611205?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0GGDSG818",
         "precio_centimos": 1044,
-        "url": "https://www.amazon.es/dp/B0GGDSG818?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0GGDSG818?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -50943,7 +51021,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788411611206-ebook-v4759213a.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 1695,
     "pvp_fecha_verificacion": "2026-12-26",
@@ -51330,7 +51408,8 @@
     "formatos_amazon_buscados": "2026-12-28",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8491016902",
         "precio_centimos": 940,
@@ -51390,7 +51469,7 @@
     "portada_local": "/assets/reading-covers/isbn-9788491016908-v17dec4f6.webp",
     "portada_sustituida": true,
     "portadas_amazon_buscadas": "2026-12-28",
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 990,
     "pvp_fecha_verificacion": "2026-12-26",
@@ -51886,21 +51965,24 @@
     "fecha_publicacion": "2024-07-03",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8408157582",
         "precio_centimos": 944,
         "precio_referencia_centimos": 995,
-        "url": "https://www.amazon.es/dp/8408157582?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8408157582?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B09993Q3RH",
         "precio_centimos": 379,
-        "url": "https://www.amazon.es/dp/B09993Q3RH?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B09993Q3RH?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -51984,7 +52066,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788408157588-ebook-v206d908e.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 995,
     "pvp_fecha_verificacion": "2026-12-26",
     "recursos_oficiales": [
@@ -55114,13 +55196,14 @@
     "fecha_publicacion": "2020-10-07",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8433999087",
         "precio_centimos": 1890,
-        "url": "https://www.amazon.es/dp/8433999087?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8433999087?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-30",
@@ -55130,11 +55213,12 @@
         "url": "https://www.amazon.es/dp/B0HTKK8THR?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B08PJT85TQ",
         "precio_centimos": 1437,
-        "url": "https://www.amazon.es/dp/B08PJT85TQ?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B08PJT85TQ?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -55201,7 +55285,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51KFN0d1BWL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788433999085.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1890,
     "pvp_fecha_verificacion": "2026-12-26",
     "resenas": [
@@ -55932,21 +56016,24 @@
     "fecha_publicacion": "2022-08-23",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8416517843",
         "precio_centimos": 1853,
         "precio_referencia_centimos": 1950,
-        "url": "https://www.amazon.es/dp/8416517843?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8416517843?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0B6JLYFHZ",
         "precio_centimos": 569,
-        "url": "https://www.amazon.es/dp/B0B6JLYFHZ?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0B6JLYFHZ?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -55988,7 +56075,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/815zJKrSxKL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788416517848.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1950,
     "pvp_fecha_verificacion": "2026-12-26",
     "resenas": [
@@ -56507,28 +56594,32 @@
     "fecha_publicacion": "2015-01-29",
     "fecha_verificacion": "2026-12-26",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8416256462",
         "precio_centimos": 2080,
         "precio_referencia_centimos": 2190,
-        "url": "https://www.amazon.es/dp/8416256462?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8416256462?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B01IBOTKKM",
         "precio_centimos": 1044,
-        "url": "https://www.amazon.es/dp/B01IBOTKKM?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B01IBOTKKM?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0GR6B7PJX",
         "precio_centimos": 1599,
-        "url": "https://www.amazon.es/dp/B0GR6B7PJX?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0GR6B7PJX?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -56574,7 +56665,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61r2j0va3GL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788416256464.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2190,
     "pvp_fecha_verificacion": "2026-12-26",
     "resenas": [
@@ -56947,13 +57038,15 @@
     "fecha_publicacion": "2027-01-12",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0H3JZ2YGQ",
         "precio_centimos": 1143,
-        "url": "https://www.amazon.es/dp/B0H3JZ2YGQ?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0H3JZ2YGQ?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -56971,7 +57064,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81q3BGm4n5L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9798896805489.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "resenas": [
       {
@@ -58424,7 +58517,11 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Historia > Siglo de oro y edad moderna temprana"
+      "Historia > Siglo de oro y edad moderna temprana",
+      "Literatura y ficción > Ficción clásica",
+      "Literatura y ficción > Ficción contemporánea",
+      "Literatura y ficción > Ficción por género",
+      "Literatura y ficción > Literaria"
     ],
     "descripcion_breve": "El viaje del elefante (60.º aniversario de Alfaguara) (Hispánica), de José Saramago. Edición de Alfaguara en castellano, en tapa blanda. Consta de 256 páginas. La editorial la incluye en narrativa contemporánea, historia. Publicación editorial: 14 de noviembre de 2024.",
     "descripcion_original_confirmada": true,
@@ -58444,12 +58541,12 @@
     "formato_edicion": "tapa-blanda",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8420478946",
         "precio_centimos": 1701,
         "precio_referencia_centimos": 1790,
-        "url": "https://www.amazon.es/dp/8420478946?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8420478946?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-26",
@@ -58464,18 +58561,21 @@
         "url": "https://www.amazon.es/dp/8490628785?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B00634MAC8",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B00634MAC8?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B00634MAC8?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B07Z5H17JQ",
         "precio_centimos": 1501,
-        "url": "https://www.amazon.es/dp/B07Z5H17JQ?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B07Z5H17JQ?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -58544,14 +58644,15 @@
       }
     ],
     "peso_g": 318,
-    "portada_alto": 1300,
-    "portada_ancho": 795,
+    "portada_alto": 500,
+    "portada_ancho": 306,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/61Ii+f5P8UL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788420478944.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/31t-VvxHlkL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788420478944-v2ac646c9.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1790,
     "pvp_fecha_verificacion": "2026-12-26",
     "recursos_oficiales": [
@@ -58874,34 +58975,42 @@
     "fecha_publicacion": "2024-01-25",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419743720",
         "precio_centimos": 2175,
         "precio_referencia_centimos": 2290,
-        "url": "https://www.amazon.es/dp/8419743720?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8419743720?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-25",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8410197146",
-        "url": "https://www.amazon.es/dp/8410197146?tag=davidporto-21"
+        "precio_centimos": 1230,
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8410197146?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0CP6JPD2H",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B0CP6JPD2H?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B0CP6JPD2H?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0DF2FTJPD",
         "precio_centimos": 1899,
-        "url": "https://www.amazon.es/dp/B0DF2FTJPD?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DF2FTJPD?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -58960,7 +59069,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81dYT+VXIlL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788419743725.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2290,
     "pvp_fecha_verificacion": "2026-12-26",
     "recursos_oficiales": [
@@ -59368,6 +59477,7 @@
     "fecha_publicacion": "2023-04-06",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -59522,20 +59632,22 @@
     "fecha_publicacion": "2016-01-01",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8416290628",
         "precio_centimos": 2390,
-        "url": "https://www.amazon.es/dp/8416290628?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8416290628?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-25",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B08773QC9C",
         "precio_centimos": 1139,
-        "url": "https://www.amazon.es/dp/B08773QC9C?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B08773QC9C?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -59601,7 +59713,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71ngiTBnTWL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788416290628.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -61540,7 +61652,8 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Sociedad y ciencias sociales > Antropología > Cultural",
-      "Sociedad y ciencias sociales > Sociedad y cultura"
+      "Sociedad y ciencias sociales > Sociedad y cultura",
+      "Sociedad y ciencias sociales > Sociología"
     ],
     "descripcion_breve": "La cultura en el mundo de la modernidad líquida (Sociología), de Zygmunt Bauman. Edición de Fond1|#fondo de Cultura Económica en castellano, en tapa blanda. Consta de 101 páginas. La editorial la incluye en ensayo. Publicación editorial: 23 de febrero de 2017.",
     "descripcion_original_confirmada": true,
@@ -61556,6 +61669,7 @@
     "fecha_publicacion": "2017-02-23",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -61615,14 +61729,15 @@
       }
     ],
     "peso_g": 162,
-    "portada_alto": 1050,
-    "portada_ancho": 681,
+    "portada_alto": 500,
+    "portada_ancho": 324,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/5168XjU53KL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788437506975.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41GQInDXeCL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788437506975-v412652f1.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2026-12-31",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1300,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -61958,10 +62073,13 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Literatura y ficción > Ficción por género > Ficción histórica > Historia alternativa",
+      "Literatura y ficción > Ficción por género > Ficción histórica > Militar",
       "Literatura y ficción > Acción y aventura > Militar y bélica",
       "Literatura y ficción > Ficción histórica > Historia alternativa",
       "Literatura y ficción > Ficción histórica > Militar",
-      "Literatura y ficción > Ficción por género > Bélica"
+      "Literatura y ficción > Ficción por género > Bélica",
+      "Historia > Historia del siglo XX y XXI",
+      "Literatura y ficción > Literaria"
     ],
     "descripcion_breve": "El haiku de las palabras perdidas (CAMPAÑAS), de Andrés Pascual. Edición de Debolsillo en castellano, en libro de bolsillo. Consta de 544 páginas. La editorial la incluye en aventuras, novela histórica. Publicación editorial: 17 de mayo de 2012.",
     "descripcion_original_confirmada": true,
@@ -61978,13 +62096,14 @@
     "fecha_publicacion": "2012-05-17",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "bolsillo",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/9506442487",
         "precio_centimos": 19400,
-        "url": "https://www.amazon.es/dp/9506442487?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/9506442487?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-25",
@@ -61993,18 +62112,20 @@
         "url": "https://www.amazon.es/dp/8401352134?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8499897940",
         "precio_centimos": 15600,
-        "url": "https://www.amazon.es/dp/8499897940?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8499897940?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0089EHRUA",
         "precio_centimos": 474,
-        "url": "https://www.amazon.es/dp/B0089EHRUA?tag=davidporto-21"
+        "precio_referencia_centimos": 499,
+        "url": "https://www.amazon.es/dp/B0089EHRUA?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -62039,13 +62160,14 @@
     ],
     "peso_g": 400,
     "portada_alto": 768,
-    "portada_ancho": 505,
+    "portada_ancho": 499,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/51Hsma8W1xL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788499897943.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51-BFi0FhmL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788499897943-v440de0a1.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -62253,28 +62375,32 @@
     "fecha_publicacion": "2018-01-03",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8417114521",
         "precio_centimos": 1795,
         "precio_referencia_centimos": 1890,
-        "url": "https://www.amazon.es/dp/8417114521?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8417114521?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0792CMKRF",
         "precio_centimos": 807,
-        "url": "https://www.amazon.es/dp/B0792CMKRF?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0792CMKRF?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0DYP9X6H2",
         "precio_centimos": 1899,
-        "url": "https://www.amazon.es/dp/B0DYP9X6H2?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DYP9X6H2?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -62313,7 +62439,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61v73uP2INL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788417114527.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1890,
     "pvp_fecha_verificacion": "2026-12-26",
     "resenas": [
@@ -62339,7 +62465,9 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Juvenil > Ciencia ficción y fantasía > Fantasía y terror > Fantasía épica",
-      "Juvenil > Novelas y ficción literaria > Acción y aventura > Fantasía"
+      "Juvenil > Ciencia ficción y fantasía > Fantasía y terror > Magos y brujas",
+      "Juvenil > Novelas y ficción literaria > Acción y aventura > Fantasía",
+      "Juvenil > Misterio y suspense > Fantasía y supernatural"
     ],
     "descripcion_breve": "Murtagh (Ciclo el legado/ Inheritance Cycle), de Christopher Paolini. Edición de Roca Editorial en castellano, en tapa blanda. Consta de 637 páginas. La editorial la incluye en fantasía, aventuras, narrativa contemporánea, novela juvenil. Publicación editorial: 5 de diciembre de 2023.",
     "descripcion_original_confirmada": true,
@@ -62360,11 +62488,11 @@
     "formato_edicion": "tapa-blanda",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419743488",
-        "precio_centimos": 2926,
-        "url": "https://www.amazon.es/dp/8419743488?tag=davidporto-21"
+        "precio_centimos": 2603,
+        "url": "https://www.amazon.es/dp/8419743488?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-25",
@@ -62379,18 +62507,21 @@
         "url": "https://www.amazon.es/dp/8418850833?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0CC5VX3C6",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B0CC5VX3C6?tag=davidporto-21"
+        "precio_referencia_centimos": 999,
+        "url": "https://www.amazon.es/dp/B0CC5VX3C6?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0CW3Q9YT1",
         "precio_centimos": 2142,
-        "url": "https://www.amazon.es/dp/B0CW3Q9YT1?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0CW3Q9YT1?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -62452,14 +62583,15 @@
       }
     ],
     "peso_g": 567,
-    "portada_alto": 1024,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 391,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/81qpN09gL7L.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788419743480.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41K+8HqtG9L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788419743480-v46a0570e.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -62492,7 +62624,15 @@
       "isbn-9788419498564",
       "isbn-9788408326861"
     ],
-    "titulo": "Murtagh (Ciclo el legado/ Inheritance Cycle)"
+    "titulo": "Murtagh (Ciclo el legado/ Inheritance Cycle)",
+    "traductores": [
+      "Jorge Rizzo Tortuero"
+    ],
+    "traductores_fuente": {
+      "fecha": "2027-01-02",
+      "origen": "amazon_api",
+      "url": "https://www.amazon.es/dp/8419743283"
+    }
   },
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788417922962&tag=davidporto-21",
@@ -62686,34 +62826,42 @@
     "fecha_publicacion": "2021-09-09",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/842046029X",
         "precio_centimos": 2080,
         "precio_referencia_centimos": 2190,
-        "url": "https://www.amazon.es/dp/842046029X?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/842046029X?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-27",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8466364218",
-        "url": "https://www.amazon.es/dp/8466364218?tag=davidporto-21"
+        "precio_centimos": 1230,
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8466364218?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B099MQZL2T",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B099MQZL2T?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B099MQZL2T?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B09QRPN4GS",
         "precio_centimos": 1899,
-        "url": "https://www.amazon.es/dp/B09QRPN4GS?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B09QRPN4GS?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -62769,7 +62917,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51ihm45Nd-L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788420460291.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2190,
     "pvp_fecha_verificacion": "2026-12-26",
     "recursos_oficiales": [
@@ -63254,28 +63402,32 @@
     "fecha_publicacion": "2024-02-05",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419702137",
         "precio_centimos": 1705,
         "precio_referencia_centimos": 1795,
-        "url": "https://www.amazon.es/dp/8419702137?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8419702137?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0CRVMS21S",
         "precio_centimos": 664,
-        "url": "https://www.amazon.es/dp/B0CRVMS21S?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0CRVMS21S?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0F2GP15P6",
         "precio_centimos": 1889,
-        "url": "https://www.amazon.es/dp/B0F2GP15P6?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0F2GP15P6?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -63330,7 +63482,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71FStnFiEHL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788419702135.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1795,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -63877,9 +64029,14 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
+      "Fantasía y ciencia ficción > Fantasía > Mitos y leyendas > Europeo > Artúrico",
+      "Fantasía y ciencia ficción > Fantasía > Paranormal y urbana > Paranormal",
       "Literatura y ficción > Ficción por género > Ficción histórica > Fantasía",
+      "Fantasía y ciencia ficción > Fantasía > Acción y aventura",
+      "Fantasía y ciencia ficción > Fantasía > Antologías",
+      "Fantasía y ciencia ficción > Fantasía > Dragones y criaturas míticas",
       "Fantasía y ciencia ficción > Fantasía > Gaslamp",
-      "Literatura y ficción > Ficción histórica > Fantasía"
+      "Fantasía y ciencia ficción > Fantasía > Militar"
     ],
     "descripcion_breve": "Que entierren nuestros huesos en la medianoche: La novela novela de la autora best seller de La vida invisible de Addie LaRue, de V. E. Schwab. Edición de Umbriel en castellano, en tapa dura. Consta de 576 páginas. La editorial la incluye en fantasía, novela histórica. Publicación editorial: 10 de junio de 2025.",
     "descripcion_original_confirmada": true,
@@ -63896,6 +64053,7 @@
     "fecha_publicacion": "2025-06-10",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-26",
@@ -63904,19 +64062,22 @@
         "url": "https://www.amazon.es/dp/612489789X?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8410085623",
         "precio_centimos": 2470,
         "precio_referencia_centimos": 2600,
-        "url": "https://www.amazon.es/dp/8410085623?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8410085623?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0F7LH747F",
         "precio_centimos": 1234,
-        "url": "https://www.amazon.es/dp/B0F7LH747F?tag=davidporto-21"
+        "precio_referencia_centimos": 1299,
+        "url": "https://www.amazon.es/dp/B0F7LH747F?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -63985,7 +64146,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81vxkbLsryL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788410085626.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2600,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -64180,28 +64341,33 @@
     "fecha_publicacion": "2003-10-24",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "bolsillo",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8497599292",
         "precio_centimos": 1230,
         "precio_referencia_centimos": 1295,
-        "url": "https://www.amazon.es/dp/8497599292?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8497599292?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0062XE92E",
         "precio_centimos": 664,
-        "url": "https://www.amazon.es/dp/B0062XE92E?tag=davidporto-21"
+        "precio_referencia_centimos": 699,
+        "url": "https://www.amazon.es/dp/B0062XE92E?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0FC366YMP",
         "precio_centimos": 1713,
-        "url": "https://www.amazon.es/dp/B0FC366YMP?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0FC366YMP?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -64273,7 +64439,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81CuSEOFVJL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788497599290.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1295,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -64950,7 +65116,10 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Literatura y ficción > Acción y aventura > Misterio, thriller y suspense",
-      "Policíaca, negra y suspense > Misterio > Procedimientos policíacos"
+      "Policíaca, negra y suspense > Misterio > Procedimientos policíacos",
+      "Literatura y ficción > Ficción contemporánea",
+      "Literatura y ficción > Ficción por género",
+      "Literatura y ficción > Literaria"
     ],
     "descripcion_breve": "El chino: 674 (Andanzas), de Henning Mankell. Edición de Tusquets Editores en castellano, en tapa blanda. Consta de 480 páginas. La editorial la incluye en misterio, aventuras. Publicación editorial: 1 de noviembre de 2008.",
     "descripcion_original_confirmada": true,
@@ -64967,14 +65136,16 @@
     "fecha_publicacion": "2008-11-01",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8483830957",
         "precio_centimos": 1900,
         "precio_referencia_centimos": 2000,
-        "url": "https://www.amazon.es/dp/8483830957?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8483830957?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-25",
@@ -64983,17 +65154,22 @@
         "url": "https://www.amazon.es/dp/B00B5XL21W?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2026-12-25",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8483835541",
-        "url": "https://www.amazon.es/dp/8483835541?tag=davidporto-21"
+        "precio_centimos": 1229,
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8483835541?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B00ARNR4UY",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B00ARNR4UY?tag=davidporto-21"
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/B00ARNR4UY?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -65059,14 +65235,15 @@
       }
     ],
     "peso_g": 590,
-    "portada_alto": 1050,
-    "portada_ancho": 698,
+    "portada_alto": 500,
+    "portada_ancho": 332,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/51rNM+--M7L.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788483830956.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41-IML7ScNL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788483830956-ve5bac4b6.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2000,
     "pvp_fecha_verificacion": "2026-12-26",
     "recursos_oficiales": [
@@ -65102,7 +65279,8 @@
     "categorias_amazon": [
       "Literatura y ficción > Acción y aventura > Misterio, thriller y suspense > Misterio",
       "Policíaca, negra y suspense > Misterio > Detectives tradicionales",
-      "Policíaca, negra y suspense > Misterio > Procedimientos policíacos"
+      "Policíaca, negra y suspense > Misterio > Procedimientos policíacos",
+      "Literatura y ficción > Ficción por género"
     ],
     "descripcion_breve": "La musica del adiós: Serie John Rebus XVII: 17 (Serie Negra), de Ian Rankin. Edición de RBA Libros en castellano, en tapa dura. Consta de 496 páginas. La editorial la incluye en misterio, aventuras. Publicación editorial: 8 de junio de 2017.",
     "descripcion_original_confirmada": true,
@@ -65128,25 +65306,28 @@
         "url": "https://www.amazon.es/dp/8498673372?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8490568030",
         "precio_centimos": 2290,
-        "url": "https://www.amazon.es/dp/8490568030?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8490568030?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B071WPWQN2",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B071WPWQN2?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B071WPWQN2?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B09SPY6TSR",
         "precio_centimos": 1799,
-        "url": "https://www.amazon.es/dp/B09SPY6TSR?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B09SPY6TSR?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -65207,14 +65388,15 @@
       }
     ],
     "peso_g": 745,
-    "portada_alto": 1220,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 331,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/61CyqZZGiML.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788490568033.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41cVZYwJn8L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788490568033-v5000174f.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -65382,6 +65564,7 @@
     "fecha_publicacion": "2018-01-10",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -65788,33 +65971,40 @@
     "fecha_publicacion": "2019-03-07",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8466665358",
         "precio_centimos": 3579,
-        "url": "https://www.amazon.es/dp/8466665358?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8466665358?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-25",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8413141273",
-        "url": "https://www.amazon.es/dp/8413141273?tag=davidporto-21"
+        "precio_centimos": 1325,
+        "precio_referencia_centimos": 1395,
+        "url": "https://www.amazon.es/dp/8413141273?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B07NCZHXJ2",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B07NCZHXJ2?tag=davidporto-21"
+        "precio_referencia_centimos": 999,
+        "url": "https://www.amazon.es/dp/B07NCZHXJ2?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0B5NGTTS6",
         "precio_centimos": 1899,
-        "url": "https://www.amazon.es/dp/B0B5NGTTS6?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0B5NGTTS6?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -65856,7 +66046,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81o6RH3kU8L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788466665353.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -67032,7 +67222,8 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Infantil > Literatura y ficción > Primeras lecturas y lectores > Lectores intermedios y avanzados"
+      "Infantil > Literatura y ficción > Primeras lecturas y lectores > Lectores intermedios y avanzados",
+      "Infantil > Actividades, manualidades y juegos > Juegos"
     ],
     "descripcion_breve": "Misión Jaque Mate: Aprende a jugar como los grandes maestros (No ficción), de David Escobar Domínguez, Daniel Escobar Domínguez. Edición de Plick Books en castellano, en tapa dura. Consta de 128 páginas. La editorial la incluye en infantil. Publicación editorial: 25 de febrero de 2027.",
     "descripcion_original_confirmada": true,
@@ -67045,14 +67236,16 @@
     "fecha_publicacion": "2027-02-25",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/B0HSSFH41N",
         "precio_centimos": 1516,
         "precio_referencia_centimos": 1595,
-        "url": "https://www.amazon.es/dp/B0HSSFH41N?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HSSFH41N?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -67078,14 +67271,15 @@
       }
     ],
     "peso_g": 257,
-    "portada_alto": 1135,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 352,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/71sxXw3UraL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9791388493249.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/517Vn-LJ-1L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9791388493249-v28555f22.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 1595,
     "pvp_fecha_verificacion": "2026-12-27",
@@ -67209,14 +67403,16 @@
     "fecha_publicacion": "2026-11-30",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0HSYYRJHL",
         "precio_centimos": 5790,
         "precio_referencia_centimos": 6094,
-        "url": "https://www.amazon.es/dp/B0HSYYRJHL?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HSYYRJHL?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -67234,7 +67430,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51kmjIqgprL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9791388510731.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 6094,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -67276,20 +67472,23 @@
     "fecha_publicacion": "2026-11-09",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8412717724",
         "precio_centimos": 2548,
-        "url": "https://www.amazon.es/dp/8412717724?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8412717724?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HQ8P44YP",
         "precio_centimos": 1117,
-        "url": "https://www.amazon.es/dp/B0HQ8P44YP?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HQ8P44YP?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -67333,7 +67532,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788412717723-ebook-v26447d03.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -67485,14 +67684,16 @@
     "fecha_publicacion": "2026-10-14",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0HL9JQ881",
         "precio_centimos": 2790,
         "precio_referencia_centimos": 2937,
-        "url": "https://www.amazon.es/dp/B0HL9JQ881?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HL9JQ881?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -67516,14 +67717,15 @@
     },
     "numero_paginas": 246,
     "peso_g": 420,
-    "portada_alto": 613,
-    "portada_ancho": 800,
+    "portada_alto": 383,
+    "portada_ancho": 500,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/51VC0lFG1QL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9791388510175.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/31cF9wE9aOL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9791388510175-ve119f6a1.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2937,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -67566,20 +67768,24 @@
     "fecha_publicacion": "2026-02-18",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8468377295",
         "precio_centimos": 1282,
-        "url": "https://www.amazon.es/dp/8468377295?tag=davidporto-21"
+        "precio_referencia_centimos": 1350,
+        "url": "https://www.amazon.es/dp/8468377295?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HBS3GRQQ",
         "precio_centimos": 1044,
-        "url": "https://www.amazon.es/dp/B0HBS3GRQQ?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HBS3GRQQ?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -67621,7 +67827,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81npcH1xuWL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788468377292.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1350,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -67693,6 +67899,14 @@
         "fuente_url": "https://www.amazon.es/dp/B07RPQ83GT",
         "precio_centimos": 94,
         "url": "https://www.amazon.es/dp/B07RPQ83GT?tag=davidporto-21"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "audiolibro",
+        "fuente_url": "https://www.amazon.es/dp/B07Z5GJTSK",
+        "precio_centimos": 818,
+        "url": "https://www.amazon.es/dp/B07Z5GJTSK?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -68299,21 +68513,24 @@
     "fecha_publicacion": "1976-01-01",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8429171320",
         "precio_centimos": 2500,
         "precio_referencia_centimos": 5210,
-        "url": "https://www.amazon.es/dp/8429171320?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8429171320?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0HR7K1N3S",
         "precio_centimos": 3989,
-        "url": "https://www.amazon.es/dp/B0HR7K1N3S?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0HR7K1N3S?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -68331,7 +68548,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71+cqDEy0OL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788429171327.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 5210,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -68539,7 +68756,9 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Literatura y ficción > Literatura mundial > Europea > Británica e irlandesa",
-      "Literatura y ficción > Historias cortas y antologías > Antologías"
+      "Literatura y ficción > Historias cortas y antologías > Antologías",
+      "Literatura y ficción > Ficción por género",
+      "Literatura y ficción > Literaria"
     ],
     "descripcion_breve": "Cartas desde el cigarral. Memoria: Memoria, exilio y sororidad, de Rosa María Ballesteros García. Edición de Editorial Ledoria en castellano, en tapa blanda. Consta de 180 páginas. La editorial la incluye en relatos. Publicación editorial: 28 de septiembre de 2026.",
     "descripcion_original_confirmada": true,
@@ -68556,13 +68775,15 @@
     "fecha_publicacion": "2026-09-28",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419887757",
         "precio_centimos": 1500,
-        "url": "https://www.amazon.es/dp/8419887757?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8419887757?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -68573,14 +68794,15 @@
     "isbn13": "9788419887757",
     "numero_paginas": 180,
     "peso_g": 450,
-    "portada_alto": 1120,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 357,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/61HHourqiNL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788419887757.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41W7k9vPWPL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788419887757-v034f96de.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -68599,7 +68821,8 @@
     ],
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
-      "Lengua, lingüística y redacción > Retórica y oratoria"
+      "Lengua, lingüística y redacción > Retórica y oratoria",
+      "Religión > Cristianismo"
     ],
     "descripcion_breve": "Hablar La Palabra: El Arte de la Entrega Espontánea de Un Sermón, de Dr Larry Trotter. Edición de B&H Español en castellano, en tapa blanda. Consta de 192 páginas. La editorial la incluye en ensayo. Publicación editorial: 15 de abril de 2027.",
     "descripcion_original_confirmada": true,
@@ -68616,13 +68839,15 @@
     "fecha_publicacion": "2027-04-15",
     "fecha_verificacion": "2026-12-27",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/B0GZ9BFNHN",
         "precio_centimos": 1554,
-        "url": "https://www.amazon.es/dp/B0GZ9BFNHN?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0GZ9BFNHN?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -68633,14 +68858,15 @@
     "isbn13": "9798384552260",
     "numero_paginas": 192,
     "peso_g": 218,
-    "portada_alto": 1236,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 324,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-27",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/61d97iFYgrL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9798384552260.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/31Wdxzx4b7L.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9798384552260-v59e040ba.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-27",
@@ -68838,7 +69064,10 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Juvenil > Novelas y ficción literaria > Asuntos sociales y familiares > Valores y virtudes",
-      "Juvenil > Novelas y ficción literaria > Clásicos"
+      "Juvenil > Novelas y ficción literaria > Acción y aventura",
+      "Juvenil > Novelas y ficción literaria > Clásicos",
+      "Literatura y ficción > Ficción clásica",
+      "Libros de texto"
     ],
     "descripcion_breve": "Don Quijote de la Mancha (Selección de aventuras), de Miguel de Cervantes. Edición de Editorial Bruño en castellano, en tapa blanda. Consta de 320 páginas. La editorial la incluye en clásicos, narrativa contemporánea, novela juvenil. Publicación editorial: 31 de mayo de 2011.",
     "descripcion_original_confirmada": true,
@@ -68859,12 +69088,13 @@
     "formato_edicion": "tapa-blanda",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8421690329",
         "precio_centimos": 1135,
         "precio_referencia_centimos": 1195,
-        "url": "https://www.amazon.es/dp/8421690329?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8421690329?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-28",
@@ -68873,18 +69103,20 @@
         "url": "https://www.amazon.es/dp/8466236643?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0GQZSKXFG",
         "precio_centimos": 84,
-        "url": "https://www.amazon.es/dp/B0GQZSKXFG?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0GQZSKXFG?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0H7BT7665",
-        "precio_centimos": 2524,
-        "url": "https://www.amazon.es/dp/B0H7BT7665?tag=davidporto-21"
+        "precio_centimos": 2587,
+        "url": "https://www.amazon.es/dp/B0H7BT7665?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -68923,14 +69155,15 @@
     ],
     "numero_paginas": 320,
     "peso_g": 339,
-    "portada_alto": 1009,
-    "portada_ancho": 700,
+    "portada_alto": 500,
+    "portada_ancho": 347,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-28",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/51hia4gtyQL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788421690321.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/411c1N2uWpL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788421690321-v489f8b37.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1195,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -69791,6 +70024,7 @@
       2.44,
       23.65
     ],
+    "duracion_audiolibro_min": 358,
     "edicion": "Tapa dura · Random House",
     "editorial": "Random House",
     "editorial_slug": "random-house",
@@ -69799,21 +70033,33 @@
     "fecha_publicacion": "2019-05-16",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8439734964",
         "precio_centimos": 2365,
         "precio_referencia_centimos": 2490,
-        "url": "https://www.amazon.es/dp/8439734964?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8439734964?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B07Q649QN4",
         "precio_centimos": 1234,
-        "url": "https://www.amazon.es/dp/B07Q649QN4?tag=davidporto-21"
+        "precio_referencia_centimos": 1299,
+        "url": "https://www.amazon.es/dp/B07Q649QN4?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
+      },
+      {
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
+        "formato": "audiolibro",
+        "fuente_url": "https://www.amazon.es/dp/B08CJTG8RH",
+        "precio_centimos": 1887,
+        "url": "https://www.amazon.es/dp/B08CJTG8RH?tag=davidporto-21&linkCode=osi&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -69847,6 +70093,9 @@
         }
       ]
     },
+    "narradores": [
+      "Yotzmit Ramírez"
+    ],
     "numero_paginas": 240,
     "otros_papeles": [
       {
@@ -69862,7 +70111,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71BS7dWptlL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788439734963.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2490,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -69937,6 +70186,7 @@
     "fecha_publicacion": "2021-03-02",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -70210,28 +70460,33 @@
     "fecha_publicacion": "2025-03-05",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8411075958",
         "precio_centimos": 1986,
         "precio_referencia_centimos": 2090,
-        "url": "https://www.amazon.es/dp/8411075958?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8411075958?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8411078779",
         "precio_centimos": 1230,
-        "url": "https://www.amazon.es/dp/8411078779?tag=davidporto-21"
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8411078779?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0DVWZHRGV",
         "precio_centimos": 1234,
-        "url": "https://www.amazon.es/dp/B0DVWZHRGV?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DVWZHRGV?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -70280,7 +70535,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61FnBu0SYqL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788411075954.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2090,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -70661,28 +70916,33 @@
     "fecha_publicacion": "2025-10-15",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8423368459",
         "precio_centimos": 2080,
         "precio_referencia_centimos": 2190,
-        "url": "https://www.amazon.es/dp/8423368459?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8423368459?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "PreOrder",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8423371522",
         "precio_centimos": 1230,
-        "url": "https://www.amazon.es/dp/8423371522?tag=davidporto-21"
+        "precio_referencia_centimos": 1295,
+        "url": "https://www.amazon.es/dp/8423371522?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0FTZ6Y63Z",
         "precio_centimos": 1044,
-        "url": "https://www.amazon.es/dp/B0FTZ6Y63Z?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0FTZ6Y63Z?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -70721,7 +70981,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61rt3lUHR2L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788423368457.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2190,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -70796,28 +71056,34 @@
     "fecha_publicacion": "2023-03-01",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8411072436",
         "precio_centimos": 2175,
         "precio_referencia_centimos": 2290,
-        "url": "https://www.amazon.es/dp/8411072436?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8411072436?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8411074366",
         "precio_centimos": 1325,
-        "url": "https://www.amazon.es/dp/8411074366?tag=davidporto-21"
+        "precio_referencia_centimos": 1395,
+        "url": "https://www.amazon.es/dp/8411074366?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0BRKWPZG8",
         "precio_centimos": 1234,
-        "url": "https://www.amazon.es/dp/B0BRKWPZG8?tag=davidporto-21"
+        "precio_referencia_centimos": 1395,
+        "url": "https://www.amazon.es/dp/B0BRKWPZG8?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -70856,7 +71122,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51UBU4Sn5aL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788411072434.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2290,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -71015,6 +71281,7 @@
     "fecha_publicacion": "2020-02-11",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -71429,20 +71696,24 @@
     "fecha_publicacion": "2018-02-15",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8420432318",
         "precio_centimos": 1890,
-        "url": "https://www.amazon.es/dp/8420432318?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8420432318?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B077VWKN7G",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B077VWKN7G?tag=davidporto-21"
+        "precio_referencia_centimos": 999,
+        "url": "https://www.amazon.es/dp/B077VWKN7G?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -71481,7 +71752,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81TxOsN2QtL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788420432311.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "recursos_oficiales": [
       {
         "ambito": "edicion",
@@ -71658,6 +71929,7 @@
     "fecha_publicacion": "2003-04-23",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "bolsillo",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-28",
@@ -71666,19 +71938,22 @@
         "url": "https://www.amazon.es/dp/B0079UCJJY?tag=davidporto-21"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8497594177",
         "precio_centimos": 1420,
         "precio_referencia_centimos": 1495,
-        "url": "https://www.amazon.es/dp/8497594177?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8497594177?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0078XF264",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B0078XF264?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B0078XF264?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -71724,14 +71999,15 @@
       }
     ],
     "peso_g": 218,
-    "portada_alto": 1216,
-    "portada_ancho": 800,
+    "portada_alto": 383,
+    "portada_ancho": 250,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-28",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/91kuwc8KKiL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788497594172.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41EHQ+uALbL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788497594172-v5d42ca52.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1495,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -71930,21 +72206,24 @@
     "fecha_publicacion": "2022-02-16",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8408254375",
         "precio_centimos": 2080,
         "precio_referencia_centimos": 2190,
-        "url": "https://www.amazon.es/dp/8408254375?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8408254375?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B09QGSZZCR",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B09QGSZZCR?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B09QGSZZCR?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -72001,7 +72280,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61n+oUoLnVL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788408254379.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2190,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -72069,28 +72348,34 @@
     "fecha_publicacion": "2019-01-31",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8498389054",
         "precio_centimos": 1710,
         "precio_referencia_centimos": 1800,
-        "url": "https://www.amazon.es/dp/8498389054?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8498389054?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8418796936",
         "precio_centimos": 1135,
-        "url": "https://www.amazon.es/dp/8418796936?tag=davidporto-21"
+        "precio_referencia_centimos": 1195,
+        "url": "https://www.amazon.es/dp/8418796936?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B081P3LHNZ",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B081P3LHNZ?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B081P3LHNZ?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -72127,7 +72412,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61E4ugf3kfL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788498389050.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1800,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -72182,8 +72467,11 @@
     "autorizacion_o_base_uso": "Cubierta de la edición tomada de su ficha de Amazon.es para su identificación bibliográfica",
     "categorias_amazon": [
       "Infantil > Desarrollo y cuestiones personales y sociales > Amistad, situaciones sociales y vida escolar > Autoestima y amor propio",
+      "Infantil > Desarrollo y cuestiones personales y sociales > Amistad, situaciones sociales y vida escolar > Emociones y sentimientos",
+      "Infantil > Literatura y ficción > Desarrollo y cuestiones personales y sociales > Emociones y sentimientos",
       "Infantil > Literatura y ficción > Desarrollo y cuestiones personales y sociales > Valores",
-      "Infantil > Lugares y culturas > Emigrantes, inmigrantes y refugiados"
+      "Infantil > Lugares y culturas > Emigrantes, inmigrantes y refugiados",
+      "Infantil > Aprendizaje temprano"
     ],
     "descripcion_breve": "El mapa de los buenos momentos, de Fran Nuño. Edición de Cuento de Luz en castellano, en tapa dura. Consta de 24 páginas. La editorial la incluye en infantil, autoayuda. Publicación editorial: 1 de octubre de 2016.",
     "descripcion_original_confirmada": true,
@@ -72201,6 +72489,7 @@
     "fecha_publicacion": "2016-10-01",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2026-12-28",
@@ -72274,13 +72563,14 @@
       }
     ],
     "peso_g": 397,
-    "portada_alto": 991,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 404,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-28",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/81BkWF4tDkL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788416147786.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51pfKPvDauL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788416147786-v24298350.webp",
     "portada_sustituida": true,
+    "portadas_amazon_buscadas": "2027-01-02",
     "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 1490,
@@ -72339,14 +72629,16 @@
     "fecha_publicacion": "2015-11-16",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8496886476",
         "precio_centimos": 1330,
         "precio_referencia_centimos": 1400,
-        "url": "https://www.amazon.es/dp/8496886476?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8496886476?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -72404,7 +72696,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/714fJT1bmoL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788496886476.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1400,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -72542,6 +72834,9 @@
   {
     "amazon_busqueda_isbn": "https://www.amazon.es/s?k=9788419638519&tag=davidporto-21",
     "anio_publicacion": 2024,
+    "asin_ajenos": [
+      "0805082158"
+    ],
     "autores": [
       "Jacqueline Winspear"
     ],
@@ -72569,25 +72864,22 @@
     "formato_edicion": "tapa-blanda",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/841963851X",
         "precio_centimos": 2080,
         "precio_referencia_centimos": 2190,
-        "url": "https://www.amazon.es/dp/841963851X?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/841963851X?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
-        "formato": "tapa-dura",
-        "fuente_url": "https://www.amazon.es/dp/0805082158",
-        "url": "https://www.amazon.es/dp/0805082158?tag=davidporto-21"
-      },
-      {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0CP9QPMDD",
         "precio_centimos": 759,
-        "url": "https://www.amazon.es/dp/B0CP9QPMDD?tag=davidporto-21"
+        "precio_referencia_centimos": 799,
+        "url": "https://www.amazon.es/dp/B0CP9QPMDD?tag=davidporto-21&linkCode=ogi&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-31",
@@ -72634,13 +72926,14 @@
       }
     ],
     "peso_g": 386,
-    "portada_alto": 1211,
-    "portada_ancho": 800,
+    "portada_alto": 500,
+    "portada_ancho": 330,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-28",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/91pl32M8DZL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788419638519.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/51YHoWarJzL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788419638519-v69c31062.webp",
     "portada_sustituida": true,
+    "portadas_amazon_buscadas": "2027-01-02",
     "portadas_formato": {
       "audiolibro": {
         "alto": 800,
@@ -72659,7 +72952,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788419638519-ebook-vd9c06f27.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2190,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -72710,6 +73003,7 @@
     "fecha_publicacion": "2022-09-07",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -73217,21 +73511,24 @@
     "fecha_publicacion": "2016-04-07",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-dura",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/8469808885",
         "precio_centimos": 1325,
         "precio_referencia_centimos": 1395,
-        "url": "https://www.amazon.es/dp/8469808885?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8469808885?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B01DLXHU0K",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B01DLXHU0K?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B01DLXHU0K?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -73285,7 +73582,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61T4rehUe-L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788469808887.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "publico_amazon": "infantil",
     "pvp_centimos": 1395,
     "pvp_fecha_verificacion": "2026-12-27",
@@ -73570,13 +73867,14 @@
     "fecha_publicacion": "1972-01-01",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8423901432",
         "precio_centimos": 19500,
-        "url": "https://www.amazon.es/dp/8423901432?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8423901432?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
         "fecha_verificacion": "2026-12-28",
@@ -73615,14 +73913,15 @@
         "idioma": "fr"
       }
     ],
-    "portada_alto": 1254,
-    "portada_ancho": 800,
+    "portada_alto": 470,
+    "portada_ancho": 286,
     "portada_edicion_verificada": true,
-    "portada_fecha_revision": "2026-12-28",
-    "portada_fuente_url": "https://m.media-amazon.com/images/I/718QXynd1yL.jpg",
-    "portada_local": "/assets/reading-covers/isbn-9788423901432.webp",
+    "portada_fecha_revision": "2027-01-02",
+    "portada_fuente_url": "https://m.media-amazon.com/images/I/41akBUsOWJL.jpg",
+    "portada_local": "/assets/reading-covers/isbn-9788423901432-v752a86d2.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "portadas_amazon_buscadas": "2027-01-02",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-28",
@@ -73659,27 +73958,32 @@
     "fecha_publicacion": "2024-08-13",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419941190",
         "precio_centimos": 1890,
-        "url": "https://www.amazon.es/dp/8419941190?tag=davidporto-21"
+        "precio_referencia_centimos": 1990,
+        "url": "https://www.amazon.es/dp/8419941190?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0DD3KCY9N",
         "precio_centimos": 299,
-        "url": "https://www.amazon.es/dp/B0DD3KCY9N?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DD3KCY9N?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0DQ634M4W",
         "precio_centimos": 1799,
-        "url": "https://www.amazon.es/dp/B0DQ634M4W?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DQ634M4W?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -73721,7 +74025,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71Zxa6rNO0L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788419941190.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1990,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -73765,28 +74069,32 @@
     "fecha_publicacion": "2024-11-13",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8410640902",
         "precio_centimos": 565,
-        "precio_referencia_centimos": 2090,
-        "url": "https://www.amazon.es/dp/8410640902?tag=davidporto-21"
+        "precio_referencia_centimos": 595,
+        "url": "https://www.amazon.es/dp/8410640902?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0DHV4CC16",
         "precio_centimos": 949,
-        "url": "https://www.amazon.es/dp/B0DHV4CC16?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DHV4CC16?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-31",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0DNR2MZBY",
         "precio_centimos": 1899,
-        "url": "https://www.amazon.es/dp/B0DNR2MZBY?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0DNR2MZBY?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -73834,7 +74142,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71dYJKo1W4L.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788410640900.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2090,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -73892,20 +74200,23 @@
     "fecha_publicacion": "2016-03-01",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8468777986",
         "precio_centimos": 1295,
-        "url": "https://www.amazon.es/dp/8468777986?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8468777986?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B01AUPYI5W",
         "precio_centimos": 569,
-        "url": "https://www.amazon.es/dp/B01AUPYI5W?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B01AUPYI5W?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -73961,7 +74272,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/714rp98dqYL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788468777986.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "resenas": [
       {
         "fecha_verificacion": "2026-12-28",
@@ -74294,6 +74605,7 @@
     "fecha_publicacion": "2014-09-04",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -74661,21 +74973,24 @@
     "fecha_publicacion": "2022-01-25",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8417954600",
         "precio_centimos": 855,
         "precio_referencia_centimos": 900,
-        "url": "https://www.amazon.es/dp/8417954600?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8417954600?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B08KGYBDP6",
         "precio_centimos": 529,
-        "url": "https://www.amazon.es/dp/B08KGYBDP6?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B08KGYBDP6?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -74713,7 +75028,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81qoFW4mwTL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788417954604.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 900,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -74845,21 +75160,24 @@
     "fecha_publicacion": "2023-05-24",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8449340977",
         "precio_centimos": 1514,
         "precio_referencia_centimos": 1595,
-        "url": "https://www.amazon.es/dp/8449340977?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8449340977?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0BYT5R6LS",
         "precio_centimos": 759,
-        "url": "https://www.amazon.es/dp/B0BYT5R6LS?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0BYT5R6LS?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -74898,7 +75216,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81IbqTwfnYL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788449340970.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1595,
     "pvp_fecha_verificacion": "2026-12-27",
     "recursos_oficiales": [
@@ -74974,20 +75292,24 @@
     "fecha_publicacion": "2022-12-05",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8419115088",
         "precio_centimos": 1895,
-        "url": "https://www.amazon.es/dp/8419115088?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8419115088?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B095VS72S9",
         "precio_centimos": 379,
-        "url": "https://www.amazon.es/dp/B095VS72S9?tag=davidporto-21"
+        "precio_referencia_centimos": 399,
+        "url": "https://www.amazon.es/dp/B095VS72S9?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -75026,7 +75348,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/71YoyxsiywL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788419115089.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "recursos_oficiales": [
       {
         "ambito": "edicion",
@@ -75090,21 +75412,24 @@
     "fecha_publicacion": "2019-06-06",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8491815902",
         "precio_centimos": 902,
         "precio_referencia_centimos": 950,
-        "url": "https://www.amazon.es/dp/8491815902?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8491815902?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B07S5BTHX7",
         "precio_centimos": 237,
-        "url": "https://www.amazon.es/dp/B07S5BTHX7?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B07S5BTHX7?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -75148,7 +75473,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61T0-WuAhnL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788491815907.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 950,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -75199,21 +75524,24 @@
     "fecha_publicacion": "2020-05-29",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8412018885",
         "precio_centimos": 2175,
         "precio_referencia_centimos": 2290,
-        "url": "https://www.amazon.es/dp/8412018885?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8412018885?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B089DHZR96",
         "precio_centimos": 999,
-        "url": "https://www.amazon.es/dp/B089DHZR96?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B089DHZR96?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -75258,7 +75586,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/81CzTSAkabL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788412018882.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 2290,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -75309,28 +75637,33 @@
     "fecha_publicacion": "2022-09-08",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8418226730",
         "precio_centimos": 1795,
         "precio_referencia_centimos": 1890,
-        "url": "https://www.amazon.es/dp/8418226730?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8418226730?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B0B69R3D3L",
         "precio_centimos": 854,
-        "url": "https://www.amazon.es/dp/B0B69R3D3L?tag=davidporto-21"
+        "precio_referencia_centimos": 899,
+        "url": "https://www.amazon.es/dp/B0B69R3D3L?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2026-12-28",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "audiolibro",
         "fuente_url": "https://www.amazon.es/dp/B0CST7GXFH",
         "precio_centimos": 1370,
-        "url": "https://www.amazon.es/dp/B0CST7GXFH?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0CST7GXFH?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -75390,7 +75723,7 @@
         "portada_local": "/assets/reading-covers/isbn-9788418226731-ebook-vbb1d8723.webp"
       }
     },
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1890,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -75774,28 +76107,33 @@
     "fecha_publicacion": "2019-01-17",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "bolsillo",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8408175335",
         "precio_centimos": 1795,
-        "url": "https://www.amazon.es/dp/8408175335?tag=davidporto-21"
+        "precio_referencia_centimos": 1890,
+        "url": "https://www.amazon.es/dp/8408175335?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "bolsillo",
         "fuente_url": "https://www.amazon.es/dp/8408201743",
         "precio_centimos": 1135,
         "precio_referencia_centimos": 1195,
-        "url": "https://www.amazon.es/dp/8408201743?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8408201743?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B073YHPTFV",
         "precio_centimos": 474,
-        "url": "https://www.amazon.es/dp/B073YHPTFV?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B073YHPTFV?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -75834,7 +76172,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/61xVJDU5eBL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788408201748.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1195,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -75885,6 +76223,7 @@
     "fecha_publicacion": "2019-08-12",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -76308,14 +76647,16 @@
     "fecha_publicacion": "2016-12-12",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8416188270",
         "precio_centimos": 855,
         "precio_referencia_centimos": 900,
-        "url": "https://www.amazon.es/dp/8416188270?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/8416188270?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_pagina_buscados": "2027-01-01",
@@ -76364,7 +76705,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/51DeWQ52FUL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788416188277.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 900,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -76579,28 +76920,31 @@
     "fecha_publicacion": "2017-10-08",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-blanda",
         "fuente_url": "https://www.amazon.es/dp/8494634410",
-        "precio_centimos": 1295,
-        "precio_referencia_centimos": 1494,
-        "url": "https://www.amazon.es/dp/8494634410?tag=davidporto-21"
+        "precio_centimos": 1494,
+        "url": "https://www.amazon.es/dp/8494634410?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "tapa-dura",
         "fuente_url": "https://www.amazon.es/dp/B0948LPP68",
         "precio_centimos": 1499,
-        "url": "https://www.amazon.es/dp/B0948LPP68?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B0948LPP68?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       },
       {
-        "fecha_verificacion": "2027-01-01",
+        "disponibilidad": "InStock",
+        "fecha_verificacion": "2027-01-02",
         "formato": "ebook",
         "fuente_url": "https://www.amazon.es/dp/B076KY75CV",
         "precio_centimos": 399,
-        "url": "https://www.amazon.es/dp/B076KY75CV?tag=davidporto-21"
+        "url": "https://www.amazon.es/dp/B076KY75CV?tag=davidporto-21&linkCode=ogv&th=1&psc=1"
       }
     ],
     "formatos_en_suscripcion": {
@@ -76642,7 +76986,7 @@
     "portada_fuente_url": "https://m.media-amazon.com/images/I/41eaGnPquVL.jpg",
     "portada_local": "/assets/reading-covers/isbn-9788494634413.webp",
     "portada_sustituida": true,
-    "precios_amazon_revision": "2027-01-01",
+    "precios_amazon_revision": "2027-01-02",
     "pvp_centimos": 1494,
     "pvp_fecha_verificacion": "2026-12-27",
     "resenas": [
@@ -76685,6 +77029,7 @@
     "fecha_publicacion": "2024-12-04",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-02",
@@ -76789,6 +77134,7 @@
     "fecha_publicacion": "2014-05-07",
     "fecha_verificacion": "2026-12-28",
     "formato_edicion": "tapa-blanda",
+    "formatos_amazon_buscados": "2027-01-02",
     "formatos_compra": [
       {
         "fecha_verificacion": "2027-01-01",
