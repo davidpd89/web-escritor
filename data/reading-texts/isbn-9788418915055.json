@@ -1,38 +1,46 @@
 {
   "id": "isbn-9788418915055",
-  "familia": "no_ficcion",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 12 años, quien mira la Luna cambiante y misteriosa tiene una guía ilustrada de astrología. Erica Noemí Facen conecta sus ciclos con el cosmos y la naturaleza.",
+      "texto": "Pensado a partir de 12 años para lectores curiosos por la astrología. Erica Noemí Facen reúne ilustraciones y lecturas simbólicas sobre las fases lunares y su vínculo con las emociones.",
+      "evidencias": [
+        "edad_recomendada",
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Su franja recomendada empieza en los 12 años y no advierte pasajes duros ni escenas explícitas. El tono es contemplativo y poético, más cercano al imaginario simbólico que a la astronomía técnica.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "El disco luminoso y la sutil sonrisa lunar se leen como ritmo cíclico, predecible y salvaje. Enamorados, curiosos, canciones, teorías y estudios de sabios muestran su prestigio a lo largo de milenios.",
+      "modulo": "encaje_documentado",
+      "texto": "Plantea un recorrido visual por los ritmos de la Luna a lo largo del tiempo. Combina referencias a creencias antiguas con una lectura personal de los cambios de ánimo.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Nubes enseña a identificar las formas fugaces de la naturaleza que cautivaron a científicos y artistas. Todas tus lunas mira más arriba y ordena la guía alrededor de la Luna, sus ciclos y sus misterios.",
+      "texto": "Continúa el mismo universo de Tus lunas negras y blancas, aunque Todas tus lunas se centra en el satélite y sus ciclos frente al enfoque más amplio sobre los astros. Con Astrología, profecía y adivinación comparte la ilustracion, pero cambia hacia un panorama histórico.",
       "evidencias": [
-        "sinopsis_editorial",
         "afines_catalogo",
         "titulo"
       ],
       "enlaces": [
-        "isbn-9788410380141"
+        "isbn-9788419191878"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "3e3b24656e7b5110",
-  "origen": "meta-web"
+  "fuente_hash": "7674613c22009b1f",
+  "origen": "gemini-web"
 }

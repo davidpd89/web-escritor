@@ -1,30 +1,39 @@
 {
   "id": "isbn-9788429164619",
-  "familia": "practico",
+  "familia": "no_ficcion",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a los nadadores de aguas abiertas y a los lectores de hazañas deportivas tardías. Antonio Argüelles completó los Siete Mares a los 58 años tras nadar de Irlanda del Norte a Escocia.",
+      "texto": "Interesa a lectores de crónicas deportivas y trayectorias de resistencia. Antonio Argüelles reconstruye su cruce de 35 kilómetros entre Irlanda del Norte y Escocia junto a décadas de vida.",
+      "evidencias": [
+        "autores",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "Vincula la prueba física con una biografía atravesada por fracasos y cambios de rumbo. Recorre su infancia, su paso por Stanford, la llegada de Speedo a México y secuelas de violencia política.",
       "evidencias": [
         "sinopsis_editorial",
-        "autores"
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La otra orilla recorre cuatro décadas de Jaime Lomelín Gavaldón en la natación en aguas abiertas. Travesía interminable une las travesías de Argüelles con su infancia hiperactiva, Stanford y la política mexicana.",
+      "texto": "Se emparenta con La otra orilla por la pasión por las aguas abiertas, aunque Travesía interminable amplía el arco hacia la política y la gestión deportiva. Con Solo en la pared comparte el riesgo extremo, pero cambia la roca por el mar.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9786076933695"
+        "isbn-9786076933695",
+        "isbn-9788498294583"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "4b314afcf1d5e5dd",
-  "origen": "meta-web"
+  "fuente_hash": "e386914d3ece9035",
+  "origen": "gemini-web"
 }

@@ -4,42 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Cierra Scarlet Luck para lectores a partir de 14 años interesados en romances de reconciliación tras una crisis. Mona Kasten entrega 448 páginas en Booket con traducción de María José Díez Pérez.",
+      "texto": "A partir de 14 años, quien siguió a Rosie y Adam puede cerrar Scarlet Luck con este segundo tomo. Han pasado tres meses desde la carta de despedida y sin contacto entre ambos.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "edad_recomendada",
-        "autores",
-        "numero_paginas",
-        "editorial",
-        "traduccion"
-      ]
-    },
-    {
-      "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años resulta comprensible su tratamiento de la recuperación tras una clínica de rehabilitación. El duelo por el silencio y la distancia emocional pesan más que la acción.",
-      "evidencias": [
-        "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad recomendada es a partir de 14 años para este desenlace de Scarlet Luck. Adam viene de una clínica de rehabilitación y Rosie arrastra el dolor del silencio, temas delicados en clave romántica juvenil.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "saga_amazon"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "Retoma a Adam y Rosie tres meses después de una carta de despedida, cuando el programa de entrevistas ya no basta para olvidar. El desenlace depende de reconciliar dos trayectorias desiguales.",
+      "texto": "Rosie se vuelca en su programa de entrevistas mientras Adam intenta no enamorarse tras rehabilitarse. El conflicto no es un nuevo flechazo, sino si dos mundos distintos pueden volver a unirse tras la carta.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Continúa el arco abierto en Lonely Heart. Escucha a tu corazón, sustituyendo el deslumbramiento inicial por el desgaste de la vuelta. Coincide en desenlace con Fragile Heart. Conecta con tu corazón: 2 en su edición de Booket.",
+      "texto": "Lonely Heart. Escucha a tu corazón abre Scarlet Luck y presenta el acercamiento de Rosie a Adam. Fragile Heart. Conecta con tu corazón lo retoma tras tres meses separados, ya como desenlace de los dos volúmenes.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial",
-        "editorial"
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408284543",
         "isbn-9788408283638",
+        "isbn-9788408284543",
         "isbn-9788408271123"
       ]
     }
@@ -47,6 +45,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "cf798af9fbb2bbd4",
-  "origen": "gemini-web"
+  "fuente_hash": "ab160551428a4fdf",
+  "origen": "meta-web"
 }

@@ -1,40 +1,50 @@
 {
   "id": "isbn-9788491461432",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "De 10 a 16 años, el octavo tomo enfrenta a los alumnos con sus propios profesores en el examen final. Midoi y su archienemigo Bakugo deben intentar vencer a All Mighty en pareja.",
+      "texto": "De 10 a 16 años, el tomo 8 de My Hero Academia continúa la formación de sus estudiantes de superhéroes. Conviene leer los volúmenes anteriores para entender la rivalidad entre Midoi y Bakugo. Su examen final los obliga a colaborar contra All Mighty, convirtiendo el conflicto entre compañeros en parte de la prueba.",
+      "evidencias": [
+        "edad_recomendada",
+        "saga_amazon",
+        "sinopsis_editorial",
+        "titulo"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Entre los 10 y los 16 años, este manga presenta enfrentamientos de entrenamiento entre estudiantes y profesores. La prueba final exige combatir contra adultos con poderes superiores, lo que genera tensión y situaciones de riesgo. La rivalidad entre Midoi y Bakugo añade conflictos de cooperación y confianza.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "El rango de 10 a 16 años acompaña un tomo de 192 páginas en tapa blanda o Kindle. La parte práctica del examen concentra la acción en combates contra los profesores.",
+      "modulo": "encaje_documentado",
+      "texto": "El examen final enfrenta a los alumnos con sus propios profesores en lugar de limitarse a una prueba académica. Midoi debe formar equipo con Bakugo, pese a su rivalidad, para superar a All Mighty. El conflicto combina estrategia de combate y dificultades de colaboración entre compañeros.",
       "evidencias": [
-        "edad_recomendada",
-        "numero_paginas",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "My Hero Academia nº 05 cierra la primera ronda del torneo entre alumnos. Este nº 08 cambia el rival y pone a Midoi y Bakugo, enemigos entre sí, frente a All Mighty.",
+      "texto": "My Hero Academia nº 07 es la lectura anterior dentro de la misma serie. El tomo 8 desarrolla la prueba práctica contra los profesores y la colaboración forzada entre Midoi y Bakugo. My Hero Academia nº 09 continúa después con un campamento de verano amenazado por villanos, de modo que los tres forman una secuencia de lectura.",
       "evidencias": [
+        "afines_catalogo",
+        "saga_amazon",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788491460961"
+        "isbn-9788491461425",
+        "isbn-9788491467267"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "22584a57befb6726",
-  "origen": "meta-web"
+  "fuente_hash": "b1f2fc9aa09081a3",
+  "origen": "copilot-web"
 }
