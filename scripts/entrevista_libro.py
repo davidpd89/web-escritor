@@ -23,6 +23,7 @@ from pathlib import Path
 import reading_autopublicado
 import reading_catalogue_store as almacen
 import reading_cover_store as portadas
+import reparar_en_origen
 from reading_intake_core import normalize_text
 from reading_intake_pipeline import amazon_cover_bytes
 
@@ -129,6 +130,9 @@ def libro_de(asin: str, autor: str, leido: dict, hoy: str, kindle: str = '', tap
             raise SystemExit('--tapa-dura va con el ASIN principal en tapa blanda, y la ficha debe enseñar su precio')
         libro['formatos_compra'].insert(1, oferta(tapa_dura, 'tapa-dura', de_dura, hoy))
     libro['url_amazon_afiliada'] = f'{url}?tag=davidporto-21'
+    # Los precios entran con su fecha de revisión y por las mismas reglas que la carga (02/01: tres altas sin ella en rojo).
+    libro['precios_amazon_revision'] = hoy
+    reparar_en_origen.repara_precios(libro, None, date.fromisoformat(hoy))
     if reading_autopublicado.motivo(libro) is None:
         raise SystemExit('No parece autopublicado: ese libro no se da de alta a mano')
     return libro

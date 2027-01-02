@@ -3,6 +3,7 @@ import json
 import sys
 import tempfile
 import unittest
+from datetime import date
 from pathlib import Path
 
 from PIL import Image
@@ -32,6 +33,14 @@ class Herramientas(unittest.TestCase):
         self.assertEqual((b['id'], b['autopublicado'], b['fecha_publicacion'], b['idioma']), ('isbn-9798000000002', True, '2026-09-29', 'es'))
         self.assertEqual(b['formatos_compra'][0]['precio_centimos'], 1790)
         self.assertEqual(b['sinopsis_tipo'], 'extracto_editorial')
+        self.assertEqual(b['precios_amazon_revision'], '2027-01-01')
+
+    def test_los_precios_del_alta_cumplen_el_contrato_del_catalogo(self):
+        leido = {**LEIDO, 'kindle': 'Versión Kindle 0,00€ o 0,89 € para comprar', 'dura': 'Tapa dura 24,90 €'}
+        b = libro.libro_de('B000000000', 'Ana Prueba', leido, '2027-01-01', kindle='B000000001', tapa_dura='B000000002')
+        self.assertIsNone(libro.reparar_en_origen.detecta_precios(b, date(2027, 1, 1)))
+        self.assertEqual([(o['formato'], o.get('precio_centimos')) for o in b['formatos_compra']],
+                         [('tapa-blanda', 1790), ('tapa-dura', 2490), ('ebook', None)])
         self.assertIn('tag=davidporto-21', b['url_amazon_afiliada'])
 
     def test_busca_una_frase_larga_y_compara_tramos(self):
