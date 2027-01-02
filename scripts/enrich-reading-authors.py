@@ -455,12 +455,22 @@ def choose(name: str, found: dict) -> tuple[str | None, str]:
     return None, f'ambiguo ({len(writers)})'
 
 
+def falta_confirmar(name: str, entity: dict) -> bool:
+    """Un nombre de una sola palabra no identifica a nadie aunque hoy Wikidata conozca a un único escritor que se llame así.
+
+    02/01: «Disney» era un director de cine indio; «Perilla» (A Business Proposal), una poeta romana, y «Turner», Tina
+    Turner. Salvo que sea muy conocido (Platón, Quino), hace falta un libro del catálogo que lo una a esa persona."""
+    return len(norm(name).split()) == 1 and len(entity.get('sitelinks', {})) < 10
+
+
 def life(entity: dict, prop: str) -> str | None:
     for v in values(entity, prop):
         if not isinstance(v, dict) or not str(v.get('time', '')).startswith('+'):
             continue  # fechas antes de Cristo o sin valor
         stamp, precision = v['time'][1:], v.get('precision', 0)
         year = stamp[:4]
+        if prop == 'P569' and year < '1000' and not values(entity, 'P570'):
+            continue  # quien solo publica el día de su cumpleaños consta con un año inventado (02/01: Miman, «0007»)
         if precision >= 11 and stamp[5:10] != '00-00':
             return stamp[:10]
         if precision >= 9:
@@ -912,7 +922,7 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
     premios_antes = [(k, r.get('premios')) for k, r in report.items()]
     stats['premios'] = premios_de_autores(payload, report, root, today, only, stop, log)
     stats['lugares'] = lugares(lambda: False)  # unas decenas de consultas por lotes de 50: sin plazo, como las fotos de Amazon
-    titles = {key: fila['titulos'] for key, fila in catalogo.items()} if photos else {}
+    titles = {key: fila['titulos'] for key, fila in catalogo.items()}
     vistos: set[str] = set()
     gasto_bucle = dict(CONTADOR)
 
@@ -932,7 +942,9 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
         return previo.get('qid') if previo.get('motivo') in VERIFICADO else None
 
     def casar(author: dict, previo: dict, found: dict, descartados: list, *, lote: bool) -> dict | None:
-        """choose() entre los candidatos y los datos que trae la entidad (sin red). Devuelve la entidad casada."""
+        """choose() entre los candidatos y los datos que trae la entidad . Devuelve la entidad casada.
+
+        Sin red, salvo para confirmar de uno en uno un nombre de una sola palabra."""
         qid, why = choose(author['nombre'], found)
         conocido = verificado(previo)
         if conocido and 'missing' in found.get(conocido, {}):  # borrado en Wikidata (30/12: Gianni Palitta)
@@ -944,13 +956,16 @@ def run(root: Path = ROOT, *, limit: int = 0, only: set[str] | frozenset = froze
             # cambiado borraban el respaldo del informe y la ficha seguía enlazando el QID (30/12: Andreas Fels, Marco
             # Itri y SAGAR; sameAs en rojo). A un homónimo lo sueltan las pruebas de soltar_homonimos().
             qid, why = conocido, previo['motivo']
+        sin_confirmar = bool(qid) and not conocido and falta_confirmar(author['nombre'], found[qid])
+        if sin_confirmar and (lote or not same_person(found[qid], titles.get(norm(author['nombre']), []))):
+            qid, why = None, 'una palabra sin obra que lo confirme'
         entry = {'qid': qid, 'motivo': why, 'fecha': today.isoformat(), **({'descartados': descartados} if descartados else {})}
         # El lote solo ve nombres exactos: si no halla ningún humano con ese nombre, falta la búsqueda de uno en uno
         # (tildes, mayúsculas o una etiqueta en otro idioma; 3 de 200 casados el 26/12). Con homónimos a la vista
         # («ambiguo», «sin oficio») el lote ya decidió. Se apunta y no se repite cada noche: si una búsqueda de uno en
         # uno anterior tampoco encontró nada, el «no» del lote vale hasta la próxima rebúsqueda.
         ya_buscado = bool(previo) and not previo.get('qid') and bool(previo.get('motivo')) and previo.get('busqueda') != 'lote'
-        if lote and why == 'sin candidato' and not ya_buscado:
+        if lote and (sin_confirmar or why == 'sin candidato') and not ya_buscado:
             entry['busqueda'] = 'lote'
         report[author['slug']] = entry
         if not qid:

@@ -245,6 +245,29 @@ class Pasada(unittest.TestCase):
         self.assertEqual(tamanos, [2, 2, 1])
         self.assertEqual(stats['lotes'], 3)
 
+    def test_una_sola_palabra_necesita_una_obra_que_la_confirme(self):
+        """02/01: «Disney» casaba con un director indio, «Perilla» con una poeta romana y «Turner» con Tina Turner."""
+        conocida = {f'w{i}wiki': {'title': 'Quino'} for i in range(10)}
+        found = {'Q1': human('Q1', 'Disney'), 'Q2': human('Q2', 'Uketsu'), 'Q3': human('Q3', 'Quino', sitelinks=conocida)}
+        self.preparar([{'slug': s, 'nombre': s.title()} for s in ('disney', 'uketsu', 'quino')])
+        with patch.object(enrich, 'candidatos_lote', return_value={'Disney': ['Q1'], 'Uketsu': ['Q2'], 'Quino': ['Q3']}), \
+                patch.object(enrich, 'entities', side_effect=lambda ids: {q: found[q] for q in ids}), \
+                patch.object(enrich, 'search', side_effect=lambda n: {'Disney': ['Q1'], 'Uketsu': ['Q2']}[n]), \
+                patch.object(enrich, 'same_person', side_effect=lambda e, t: e['id'] == 'Q2'):
+            enrich.run(self.root, photos=False, today=HOY, log=lambda m: None)
+        informe = self.leer('reading-authors-wikidata.json')
+        self.assertEqual({s: informe[s]['qid'] for s in informe}, {'disney': None, 'uketsu': 'Q2', 'quino': 'Q3'})
+        self.assertNotIn('busqueda', informe['disney'])  # ya se buscó: no se repite cada noche
+
+    def test_una_sola_palabra_ya_verificada_se_conserva(self):
+        self.preparar([{'slug': 'liniers', 'nombre': 'Liniers', 'wikidata': 'Q5'}],
+                      {'liniers': {'qid': 'Q5', 'motivo': 'escritor', 'fecha': '2026-11-01'}})
+        with patch.object(enrich, 'candidatos_lote', return_value={'Liniers': ['Q5']}), \
+                patch.object(enrich, 'entities', return_value={'Q5': human('Q5', 'Liniers')}), \
+                patch.object(enrich, 'same_person', return_value=False):
+            enrich.run(self.root, photos=False, today=HOY, log=lambda m: None)
+        self.assertEqual(self.leer('reading-authors-wikidata.json')['liniers']['qid'], 'Q5')
+
 
 class TiempoGarantizado(unittest.TestCase):
     """27/12: con una carga esperando, el job cedía antes del primer lote y miró 0 de 23.136 autores."""

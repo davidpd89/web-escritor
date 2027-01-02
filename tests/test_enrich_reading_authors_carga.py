@@ -208,6 +208,20 @@ class Homonimos(unittest.TestCase):
         self.assertEqual(enrich.choose('Masashi K', {'Q1993': ent}), ('Q1993', 'escritor'))
         self.assertEqual(enrich.choose('Quino', {'Q1': human('Q1', 'Quino')}), ('Q1', 'escritor'))
 
+    def test_un_cumpleanos_sin_anio_no_es_una_fecha_de_nacimiento(self):
+        """02/01: Miman, Jyanome, Yuki Shiwasu y Ranmaru Kotone «nacieron» en los años 7, 12, 7 y 17."""
+        def fecha(valor):
+            return [{'mainsnak': {'snaktype': 'value', 'datavalue': {'value': {'time': valor, 'precision': 11}}}}]
+        ent = human('Q1', 'Miman')
+        ent['claims']['P569'] = fecha('+0007-04-09T00:00:00Z')
+        self.assertIsNone(enrich.life(ent, 'P569'))
+        ent['claims']['P570'] = fecha('+0065-04-12T00:00:00Z')  # un autor antiguo de verdad lleva su muerte
+        self.assertEqual(enrich.life(ent, 'P569'), '0007-04-09')
+        raiz = Path(__file__).resolve().parents[1]
+        autores = json.loads((raiz / 'data/reading-authors.json').read_text(encoding='utf-8'))['autores']
+        self.assertEqual([a['slug'] for a in autores
+                          if (a.get('nacimiento') or '9') < '1000' and not a.get('fallecimiento')], [])
+
 
 class Descripcion(unittest.TestCase):
     def test_spanish_short_description_only(self):
