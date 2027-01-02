@@ -59,15 +59,15 @@ class PortadaDelCatalogoTest(unittest.TestCase):
         self.assertEqual(loaded["libros"][0]["autores"], ["Miguel de Cervantes"], "la firma también es la de ahora")
 
     def test_autor_sin_libros_en_la_web_no_se_enlaza(self) -> None:
-        """27/12 (#3331): Letra Minúscula pasó a autopublicado y Londres seguía enlazando a Chesterton sin ficha."""
+        """27/12 (#3331): un libro dejó de tener página y Londres seguía enlazando a Chesterton sin ficha."""
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "data"
             (root / "atlas").mkdir(parents=True)
             (root / "reading-catalogue" / "libros").mkdir(parents=True)
             vivo = {"slug": "orlando", "titulo": "Orlando", "estado": "publicado", "autores": ["Virginia Woolf"]}
-            auto = {"slug": "ortodoxia", "titulo": "Ortodoxia", "estado": "publicado", "autopublicado": True,
-                    "autores": ["Gilbert Keith Chesterton"]}
-            (root / "reading-catalogue" / "libros" / "00.json").write_text(json.dumps([vivo, auto]), encoding="utf-8")
+            sin_pagina = {"slug": "ortodoxia", "titulo": "Ortodoxia", "estado": "publicado",
+                          "autorizacion_o_base_uso": "Portada tipográfica propia", "autores": ["Gilbert Keith Chesterton"]}
+            (root / "reading-catalogue" / "libros" / "00.json").write_text(json.dumps([vivo, sin_pagina]), encoding="utf-8")
             woolf = {"nombre": "Virginia Woolf", "slug": "virginia-woolf", "relaciones": ["nació allí"], "libros": 28}
             gkc = {"nombre": "Gilbert Keith Chesterton", "slug": "gilbert-keith-chesterton", "relaciones": ["nació allí"], "libros": 2}
             city = {"slug": "londres", "libros": [], "autores": [woolf, gkc],

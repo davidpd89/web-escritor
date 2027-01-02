@@ -48,14 +48,14 @@ class PendientesPorTramos(unittest.TestCase):
         return [b['id'] for b in rows], salida.getvalue()
 
     def test_books_without_a_page_do_not_take_turns(self):
-        """26/12: una de cada cuatro fichas escritas era de un autopublicado o de un libro sin portada real."""
+        """26/12: una de cada cuatro fichas escritas era de un libro sin página. Los autopublicados sí la tienen (02/01)."""
         libros = [dict(b) for b in BOOKS]
         libros[1]['autopublicado'] = True
         libros[2]['autorizacion_o_base_uso'] = 'Portada tipográfica propia'
         libros[3].update(autorizacion_o_base_uso='Portada tipográfica propia', portada_sustituida='2026-12-26')
         with mock.patch.object(texts, 'published', lambda data: libros):
             rows, _ = self.pending()
-        self.assertEqual(sorted(rows), ['sint-0', 'sint-3', 'sint-4', 'sint-5'])
+        self.assertEqual(sorted(rows), ['sint-0', 'sint-1', 'sint-3', 'sint-4', 'sint-5'])
 
     def test_a_killed_run_leaves_its_work_for_the_next_one(self):
         self.muere_en = 'sint-4'
