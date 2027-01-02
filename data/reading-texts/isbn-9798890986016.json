@@ -4,43 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con lectores juveniles que buscan narrativa contemporánea y novela juvenil de Markus Zusak, según la clasificación de Lumen para esta edición. El título la identifica como Edición 20º Aniversario / 20th Anniversary Edition, un dato relevante para quien ya conoce La ladrona de libros / The Book Thief. No encaja con quien espera una lectura infantil o breve, porque son 576 páginas.",
+      "texto": "La edición del 20º aniversario se dirige a las lectoras jóvenes y a los lectores jóvenes de las novelas de guerra contadas por la muerte. Su niña alemana de nueve años es dada en adopción y crece hasta el final de la II Guerra Mundial.",
       "evidencias": [
         "titulo",
-        "autores",
-        "editorial",
-        "categorias",
-        "numero_paginas",
+        "sinopsis_editorial",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura sigue a la niña que quería leer, al hombre que tocaba el acordeón y al joven judío que escribía sus cuentos para escapar del horror. Ella se convierte en la ladrona que robaba los libros y regalaba las palabras.",
+      "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "que_formato_elegir",
-      "texto": "La edición de Lumen consta en tapa dura y reúne 576 páginas en castellano. La cubierta rígida protege mejor un volumen grueso pensado como Edición 20º Aniversario / 20th Anniversary Edition, también si se compra para regalar. A cambio, llevarlo a diario en la mochila resulta más pesado que una edición flexible del mismo texto.",
-      "evidencias": [
-        "titulo",
-        "editorial",
-        "formatos_disponibles",
-        "numero_paginas",
-        "idioma"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "La comparación inmediata es La ladrona de libros (edición especial por el 20º aniversario) (Narrativa), también de Markus Zusak. Otra opción del mismo autor es Tres perros salvajes (Narrativa), que se diferencia ya en el título y no se presenta como edición de aniversario.",
+      "texto": "La novela Cartas cruzadas pregunta si conocemos de verdad a la gente que más nos quiere, en la obra de Markus Zusak. La ladrona de libros pone su historia en la voz de la muerte y en su pueblo de noches largas.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788426432698",
-        "isbn-9788426431738"
+        "isbn-9788499899640"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "b5e8528f88aa1134",
+  "encargo": 2,
+  "fuente_hash": "7739bdd80e29f443",
   "origen": "meta-web"
 }

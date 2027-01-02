@@ -4,31 +4,34 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de los 16 años, interesa a estudiantes y lectores jóvenes que quieran conocer el clásico mediante una versión más accesible que la novela íntegra. La selección elimina episodios secundarios y digresiones, pero conserva buena parte del vocabulario y la construcción de las frases originales. Es una opción para familiarizarse con la historia antes de abordar otras ediciones más extensas.",
+      "texto": "Desde los 16 años, esta versión abreviada de Don Quijote de la Mancha facilita el acceso a la novela de Cervantes. Conserva buena parte del lenguaje original, pero elimina relatos secundarios y algunas aventuras. Interesa a lectores juveniles que quieren seguir el recorrido principal del hidalgo sin afrontar toda la extensión de la obra.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "La recomendación editorial sitúa la lectura a partir de los 16 años. Entre sus contenidos figuran enfrentamientos, golpes, situaciones absurdas y conflictos derivados de la distancia entre los ideales del protagonista y la realidad que encuentra. Estos episodios pueden resultar intensos para lectores sensibles a la violencia o a las situaciones de peligro.",
+      "texto": "La recomendación comienza a los 16 años y el volumen reúne 360 páginas. El texto conserva gran parte del vocabulario y la construcción de frases de Cervantes, por lo que requiere cierta familiaridad con la lengua clásica. La reducción de episodios secundarios facilita seguir la historia principal, aunque mantiene el humor y las referencias de época.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "afines_catalogo"
+        "numero_paginas"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La historia sigue a un hidalgo que decide vivir según los ideales de los libros de caballerías y se enfrenta a un mundo que interpreta de manera muy distinta. El contraste entre sus aspiraciones y la mirada práctica de su acompañante genera situaciones humorísticas y episodios de aventura. La narración conserva el núcleo de las peripecias del protagonista y su escudero.",
+      "texto": "Don Quijote de la Mancha conserva las aventuras principales del hidalgo y prescinde de algunos relatos secundarios que interrumpían su recorrido. La narración mantiene el contraste entre sus ideales caballerescos y las situaciones que afronta. El texto respeta buena parte del vocabulario y de la construcción de las frases de Cervantes, aunque reduce la extensión del original.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El Quijote presenta la misma historia central y sus personajes, mientras que esta edición se distingue por ofrecer una selección abreviada. De pasos y entremeses reúne piezas teatrales breves, entre ellas una obra de Cervantes, y propone una experiencia centrada en el humor escénico frente a la narración de aventuras de esta novela.",
+      "texto": "El Quijote comparte la historia del hidalgo y su mezcla de locura aparente y lucidez, aunque esta edición de Don Quijote de la Mancha reduce episodios para facilitar la lectura. De pasos y entremeses también permite conocer el humor de Cervantes, pero mediante piezas teatrales breves como El retablo de las maravillas.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
@@ -36,13 +39,14 @@
       "enlaces": [
         "isbn-9788498459135",
         "isbn-9788467585995",
-        "isbn-9788483432952"
+        "isbn-9788483432952",
+        "isbn-9788423365166"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "f76bd3a8e7a7ae7f",
-  "origen": "chatgpt-web"
+  "fuente_hash": "0ba7afaf8d3a48ec",
+  "origen": "copilot-web"
 }

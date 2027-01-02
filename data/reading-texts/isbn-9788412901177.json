@@ -4,32 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Presentación de colección para quienes quieren el relato de Antoine de Saint-Exupéry en un catálogo amplio de formatos. Reúne 128 páginas centradas en el diálogo del aviador, la rosa y el zorro.",
+      "texto": "A partir de 6 años, resulta cercana para lecturas compartidas que combinan fábula breve y preguntas sobre el afecto. La traducción de Silvia Iriso acompaña el encuentro entre el aviador varado y el viajero.",
       "evidencias": [
-        "saga_amazon",
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial",
+        "traduccion"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Ciento veintiocho páginas en tapa dura o blanda dan un volumen manejable para niños desde 6 años. Su extensión permite alternar capítulos cortos con conversación sobre el vínculo y la ausencia.",
+      "evidencias": [
+        "edad_recomendada",
+        "formatos_disponibles",
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El principito: Incluye las acuarelas del autor prioriza el respaldo gráfico de origen de la obra, frente a este volumen de Gribaudo Kids. Mi primer Principito reduce el planteamiento a un álbum adaptado para lectores iniciales.",
+      "texto": "Frente a Susaeta - El ratoncito Pérez, abandona el cuento costumbrista para construir una parábola sobre planetas y separaciones. Con El principito. Bookigami comparte el motivo del viaje, pero prescinde del montaje desplegable.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788408317449",
-        "isbn-9788469607923",
-        "isbn-9788418797453",
-        "isbn-9788498386707"
+        "isbn-9788408306597",
+        "isbn-9788418797453"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "87a4913a35a4ff31",
+  "fuente_hash": "b2ac4aebddbd73e6",
   "origen": "gemini-web"
 }

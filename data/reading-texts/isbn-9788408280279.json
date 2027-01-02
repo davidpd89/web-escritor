@@ -1,43 +1,30 @@
 {
   "id": "isbn-9788408280279",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Encaja con bebés y niños muy pequeños a los que se les lee antes de dormir, con el búho como protagonista del título. Sus 6 páginas lo alejan de lectores que ya buscan cuentos largos con texto.",
+      "texto": "El pequeño Búho acompaña los primeros momentos de descanso del bebé mediante un libro de tela pensado para abrazar. Sus superficies suaves, bordados y cintas permiten explorar diferentes sensaciones táctiles. La combinación de colores discretos y materiales blandos está orientada a favorecer la relajación antes de dormir.",
       "evidencias": [
-        "titulo",
-        "numero_paginas",
-        "categorias"
-      ]
-    },
-    {
-      "modulo": "que_formato_elegir",
-      "texto": "Buenas noches pequeño Búho (Libro dudú), de YOYO, figura en tapa dura, pero la edición de Yoyo es un libro de tela de solo 6 páginas. Ese material blando se puede agarrar, apretar y llevar a la cama sin esquinas rígidas, pensado para manos muy pequeñas. No es un álbum para leer sentado a la mesa, sino un objeto de manipulación y rutina de buenas noches.",
-      "evidencias": [
-        "titulo",
-        "autores",
-        "formatos_disponibles",
-        "edicion",
-        "editorial",
-        "numero_paginas"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Se compara con Buenas noches pequeña Oveja (Libro dudú), de YOYO, por compartir colección y planteamiento de buenas noches. La diferencia está en el animal del título, oveja frente a búho.",
+      "texto": "Buenas noches pequeño Oso comparte con Buenas noches pequeño Búho el formato de libro dudú destinado al descanso y la exploración sensorial. Ambos utilizan tejidos suaves y elementos táctiles. La diferencia está en el animal que identifica cada propuesta, mientras la función de acompañar la rutina del sueño permanece.",
       "evidencias": [
-        "titulo",
-        "autores",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial",
+        "titulo"
       ],
       "enlaces": [
-        "isbn-9788408280286"
+        "isbn-9788408280293"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "bf07ccdd9b1ddd57",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "f15949b4d192b2c8",
+  "origen": "copilot-web"
 }

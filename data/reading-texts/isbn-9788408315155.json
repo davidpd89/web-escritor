@@ -4,39 +4,49 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a las lectoras y a los lectores de Louisa May Alcott que quieren su versión íntegra. Meg, Jo, Beth y Amy crecen con el amor de su madre mientras su padre sirve como capellán.",
+      "texto": "De los 12 a los 16 años, se dirige a las lectoras jóvenes y a los lectores jóvenes de las hermanas March. Meg, Jo, Beth y Amy crecen con el amor de su madre mientras su padre sirve como capellán en la Guerra Civil Americana.",
       "evidencias": [
-        "autores",
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada va de los 12 a los 16 años, en la franja juvenil desde los 12 años. Lo delicado está en la pobreza de su familia, en las cartas desde el frente y en las adversidades que sobrellevan las cuatro hijas.",
+      "evidencias": [
+        "edad_recomendada",
+        "genero_amazon",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Las cartas desde el frente de la Guerra Civil Americana emocionan a su esposa y a sus hijas. Su condición de familia pobre acarrea adversidades que las cuatro hermanas sobrellevan juntas.",
+      "texto": "La lectura es una saga de vida familiar con la versión íntegra de la novela de Louisa May Alcott. Sus cuatro hijas leen las cartas de su padre y tratan de salir adelante en su condición pobre.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Meg, Jo, Beth y Amy, con su padre capellán en la Guerra Civil Americana, llegan en edición limitada con cantos decorados y detalles florales. Su tapa dura de Austral Editorial presenta la versión íntegra en 688 páginas, traducida por Gloria Méndez Seijido.",
+      "texto": "La edición limitada en tapa dura trae sus cantos decorados, sus detalles florales y sus acabados de lujo para la biblioteca. Su traducción de Gloria Méndez Seijido acompaña la versión íntegra de sus 688 páginas.",
       "evidencias": [
-        "sinopsis_editorial",
         "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "traduccion"
+        "sinopsis_editorial",
+        "traduccion",
+        "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Aquellas mujercitas también sigue a las hermanas March, ya en su paso a la vida adulta, entre sus sueños, su amor y sus caminos separados. Mujercitas se queda antes, con Meg, Jo, Beth y Amy pobres, leyendo las cartas de su padre desde el frente.",
+      "texto": "La continuación Aquellas mujercitas sigue los caminos de las hermanas March hacia su vida adulta, y Cumbres borrascosas comparte la misma edición de cantos decorados. Mujercitas se queda en su crecimiento con su madre y con las cartas del frente.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
+        "isbn-9788497944618",
+        "isbn-9788475618364",
         "isbn-9788414065259"
       ]
     }
@@ -44,6 +54,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "7fc29c319adb6d39",
+  "fuente_hash": "6719cf2af6ab4805",
   "origen": "meta-web"
 }

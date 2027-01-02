@@ -3,41 +3,52 @@
   "familia": "no_ficcion",
   "bloques": [
     {
-      "modulo": "esta_edicion",
-      "texto": "Alfredo Cahn y Miguel Salazar Barroso firman la traducción de este libro de bolsillo de Penguin Bolsillo, fechado el 4 de septiembre de 2025. Pesa 363 g y mide 12.6 × 2.49 × 18.95 cm.",
+      "modulo": "para_quien",
+      "texto": "La Europa que Stefan Zweig conoció antes del nazismo interesa a lectores de memorias e historia del siglo XX. Desde su experiencia como exiliado, el escritor examina la desaparición del ambiente cultural en el que se formó. El testimonio combina recuerdos personales con reflexiones sobre el nacionalismo y las guerras europeas.",
       "evidencias": [
-        "traduccion",
-        "edicion",
-        "editorial",
-        "fecha_publicacion",
-        "medidas_y_peso",
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "temas_y_enfoque",
-      "texto": "Observa cómo los nacionalismos fracturaron la pluralidad cultural de la Europa central hasta convertir estas páginas en un cierre testamentario. Su mirada une nostalgia y crónica histórica.",
+      "modulo": "esta_edicion",
+      "texto": "El testimonio europeo de Stefan Zweig se presenta aquí con la traducción de Alfredo Cahn y Miguel Salazar Barroso. Esta publicación de Penguin Bolsillo, fechada en septiembre de 2025, también cuenta con versiones en audiolibro. La identificación de los traductores permite distinguirla de El mundo de ayer: Memorias de un europeo, descrita como una nueva traducción.",
       "evidencias": [
+        "titulo",
+        "autores",
+        "traduccion",
+        "editorial",
+        "fecha_publicacion",
+        "formatos_disponibles",
+        "afines_catalogo"
+      ]
+    },
+    {
+      "modulo": "temas_y_enfoque",
+      "texto": "El exilio de Stefan Zweig sirve para examinar la transformación política y cultural de Europa durante el siglo XX. Sus recuerdos relacionan el periodo de entreguerras con el crecimiento del nazismo y el comienzo de la Segunda Guerra Mundial. La pérdida de la convivencia cultural y el avance de los nacionalismos articulan su reflexión.",
+      "evidencias": [
+        "autores",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Momentos estelares de la humanidad condensa episodios puntuales de la historia, mientras aquí pesa el arco biográfico continuo de un testigo. El mundo de ayer: Memorias de un europeo ofrece otra traducción de la misma despedida, sin el sello de bolsillo de este tomo.",
+      "texto": "Momentos estelares de la humanidad también observa los cambios históricos, pero los organiza en catorce episodios decisivos en lugar de seguir una trayectoria personal. De un mundo a otro mundo permite acercarse al mismo escritor mediante su correspondencia con Romain Rolland desde la Primera Guerra Mundial. Aquí domina la memoria retrospectiva de una Europa desaparecida.",
       "evidencias": [
-        "afines_catalogo",
-        "sinopsis_editorial"
+        "autores",
+        "sinopsis_editorial",
+        "afines_catalogo"
       ],
       "enlaces": [
         "isbn-9788466378963",
-        "isbn-9788410313835",
-        "isbn-9788495359490"
+        "isbn-9788419958037",
+        "isbn-9788449342257"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e009e04daa65b5a4",
-  "origen": "gemini-web"
+  "fuente_hash": "165d02dbbbe0e8bc",
+  "origen": "copilot-web"
 }

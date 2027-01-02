@@ -4,19 +4,21 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Quienes necesiten un ejemplar breve de 91 páginas de este clásico de José de Espronceda tienen aquí una opción en rústica. Sirve para repasar el poema sin aparato crítico extenso.",
+      "texto": "El estudiante de Salamanca interesa a lectores de poesía clásica española y a quienes estudian la obra de José de Espronceda. Esta edición de 91 páginas pertenece a una colección de clásicos españoles. Su extensión permite abordar el texto en un volumen breve, dentro de la tradición poética nacional.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
         "numero_paginas",
-        "sinopsis_editorial"
+        "autores"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "El estudiante de Salamanca reúne el mismo poema en el catálogo de Linkgua Ediciones, con una paginación apenas distinta. Ni el tío ni el sobrino ofrece una comedia en prosa o verso en lugar del poema narrativo.",
+      "texto": "Estudiante de Salamanca, en la edición de Alba, presenta la misma obra de José de Espronceda. Esta versión de PML reúne 91 páginas y pertenece a una colección de clásicos españoles. Ni el tío ni el sobrino permite acercarse a otra faceta del autor, la comedia teatral, con una estructura diferente de la poesía de El estudiante de Salamanca.",
       "evidencias": [
         "afines_catalogo",
-        "editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "autores"
       ],
       "enlaces": [
         "isbn-9788490077191",
@@ -27,6 +29,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "efe98f9b817c2a65",
-  "origen": "gemini-web"
+  "fuente_hash": "9bf29449e14cdecf",
+  "origen": "copilot-web"
 }

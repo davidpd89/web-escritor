@@ -1,27 +1,49 @@
 {
   "slug": "editorial-hebras-de-tinta",
   "identificado": true,
-  "intro": "Editorial Hebras de Tinta es un sello editorial independiente español con sede en Madrid, dedicado a la autopublicación asistida y a la edición personalizada. Opera como sello propio sin pertenecer a un grupo editorial mayor y publica narrativa, relatos, poesía, literatura infantil y ensayo, incluyendo títulos como Las ovejas duermen en familia: Relatos de Alcandora de Ricardo Alba Santamaría.",
-  "historia": "Editorial Hebras de Tinta desarrolla su actividad en Madrid con un equipo reducido encabezado por el editor Paco Melero, centrado en el acompañamiento de autores mediante corrección, maquetación, diseño de cubiertas, gestión de ISBN y distribución. De TodosTusLibros figuran más de doscientos títulos asociados al sello, con presencia de primeras ediciones documentadas al menos desde 2014.\n\nSu catálogo abarca relatos, novela, poesía y obras infantiles y juveniles, con autores como Ricardo Alba Santamaría, Agustín García Delestal, José Rico Blázquez y Ana Belén Villadas Yus. Dentro de su oferta de narrativa vinculada a la vida rural, las sagas familiares y la ficción social destaca Las ovejas duermen en familia: Relatos de Alcandora, conectada con Alcandora, sus gentes e historias.",
-  "colecciones": [],
+  "intro": "Editorial Hebras de Tinta es un sello editorial español con sede en Madrid, dedicado a la autopublicación asistida y a la edición personalizada. Opera como sello propio sin pertenecer a un grupo editorial mayor y cuenta con primeras ediciones documentadas al menos desde 2014. Publica narrativa, relatos, poesía, literatura infantil y ensayo, incluyendo títulos como Las ovejas duermen en familia: Relatos de Alcandora, de Ricardo Alba Santamaría.",
+  "historia": "Editorial Hebras de Tinta desarrolla su actividad en Madrid con un equipo reducido encabezado por el editor Francisco o Paco Melero, junto a perfiles como Marta Vega como editora adjunta y Almudena Olivares en comunicación. Según su propia web, el sello nació tras una etapa previa vinculada a la editorial EditaloContigo y centra su trabajo en el acompañamiento a autores mediante revisión, corrección ortotipográfica y de estilo, maquetación, diseño de cubiertas, gestión de ISBN, impresión, libro electrónico y distribución.\n\nEn el catálogo de TodosTusLibros figuran más de doscientos títulos asociados al sello, con presencia de primeras ediciones documentadas al menos desde 2014. Su oferta abarca relatos, novela, poesía y obras infantiles y juveniles, con autores como Ricardo Alba Santamaría, Agustín García Delestal, José Rico Blázquez y Ana Belén Villadas Yus.\n\nDentro de su catálogo narrativo, vinculado a la vida rural, las sagas familiares y la ficción social, destaca Las ovejas duermen en familia: Relatos de Alcandora, de Ricardo Alba Santamaría, con edición de 2026 en la web de referencia.",
+  "colecciones": [
+    {
+      "nombre": "Narrativa y relatos",
+      "descripcion": "Línea principal del catálogo dedicada a novelas, ficciones sociales, sagas familiares y libros de cuentos como Las ovejas duermen en familia: Relatos de Alcandora."
+    },
+    {
+      "nombre": "Poesía",
+      "descripcion": "Apartado editorial destinado a poemarios y obras líricas publicadas mediante edición personalizada y acompañamiento a los autores."
+    },
+    {
+      "nombre": "Literatura infantil y juvenil",
+      "descripcion": "Vertiente orientada a lectores jóvenes y familias, con títulos ilustrados y narraciones adaptadas a distintas franjas de edad."
+    },
+    {
+      "nombre": "Ensayo y no ficción",
+      "descripcion": "Línea que reúne trabajos divulgativos, reflexiones y textos de temática variada gestionados bajo el mismo modelo de autopublicación asistida."
+    }
+  ],
   "faq": [
     {
       "pregunta": "¿A qué grupo editorial pertenece Editorial Hebras de Tinta?",
-      "respuesta": "Opera como un sello independiente con sede en Madrid y no consta integrada en un grupo editorial mayor."
+      "respuesta": "Opera como sello propio con sede en Madrid y no consta integrada en un grupo editorial mayor."
     },
     {
-      "pregunta": "¿Quién dirige o impulsa Editorial Hebras de Tinta?",
-      "respuesta": "El proyecto editorial está encabezado por Francisco o Paco Melero al frente de un equipo reducido en Madrid."
+      "pregunta": "¿Quién dirige Editorial Hebras de Tinta?",
+      "respuesta": "El proyecto está encabezado por el editor Francisco o Paco Melero al frente de un equipo reducido en Madrid."
     },
     {
       "pregunta": "¿Qué autores y obras aparecen vinculados al sello?",
-      "respuesta": "Entre los títulos y autores documentados figuran Ricardo Alba Santamaría con Las ovejas duermen en familia: Relatos de Alcandora, Agustín García Delestal, José Rico Blázquez y Ana Belén Villadas Yus."
+      "respuesta": "Entre los autores y títulos documentados figuran Ricardo Alba Santamaría con Las ovejas duermen en familia: Relatos de Alcandora, Agustín García Delestal, José Rico Blázquez y Ana Belén Villadas Yus."
     },
     {
-      "pregunta": "¿Acepta o valora manuscritos Editorial Hebras de Tinta?",
-      "respuesta": "Sí, el sello contempla la recepción y valoración de manuscritos dentro de su modelo de autopublicación asistida con servicios de edición y distribución."
+      "pregunta": "¿Acepta y valora manuscritos Editorial Hebras de Tinta?",
+      "respuesta": "Sí, contempla la recepción y valoración de manuscritos dentro de su modelo de autopublicación asistida con servicios de edición y distribución."
     }
   ],
+  "sede": "Madrid",
+  "web_leida": {
+    "url": "https://hebrasdetinta.es",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
       "titulo": "Hebras de Tinta. Tu editorial de autopublicación",
@@ -40,6 +62,6 @@
       "url": "https://ricardoalba.es/en-prensa"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "gemini-web"
 }

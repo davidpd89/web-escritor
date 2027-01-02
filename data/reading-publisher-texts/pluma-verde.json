@@ -1,78 +1,91 @@
 {
   "slug": "pluma-verde",
   "identificado": true,
-  "intro": "Pluma Verde es una editorial española que publica obras de narrativa, poesía, ensayo, psicología, historia y divulgación. Su catálogo combina libros de autores contemporáneos con nuevas ediciones de clásicos de la literatura y el pensamiento. Entre sus publicaciones figuran textos de Sigmund Freud, Friedrich Nietzsche, Edgar Allan Poe, George Orwell y Frederick Hadland Davis. También edita obras de psicología aplicada, especialmente relacionadas con el deporte y el bienestar emocional, y desarrolla contenidos divulgativos bajo la denominación Grupo Pluma Verde.",
-  "historia": "Pluma Verde desarrolla su actividad como editorial española con un catálogo que combina creación literaria, ensayo y divulgación. Entre sus publicaciones anteriores figuran obras de narrativa, poesía y psicología, además de libros de autores contemporáneos. Su actividad incluye la edición de originales y la recuperación de textos clásicos. La editorial utiliza también la denominación Grupo Pluma Verde y dispone de una plataforma propia para presentar sus publicaciones y actividades culturales.\n\nUna de sus líneas editoriales está dedicada a la psicología y el desarrollo personal. En ella aparecen títulos como Adicción al pensamiento, del psicólogo Pedro Jara Vera; Edorexia, de José Luis López Morales; Juego Mental 5, de Enrique Javier Garcés de los Fayos; y Escuela de Familias en el Deporte. La editorial organiza parte de estas publicaciones en colecciones como Botiquín Emocional en el Deporte y Bienestar Psicológico. También publica obras relacionadas con la historia, la política, la narrativa contemporánea y la poesía.\n\nEn 2025 incorporó a su catálogo ediciones de Tótem y tabú, de Sigmund Freud, y relatos de Edgar Allan Poe, como La caída de la casa Usher y El cuervo y El gato negro. Durante 2026 publicó Tres ensayos sobre la teoría sexual, de Freud, y Misterios y leyendas de Japón, de Frederick Hadland Davis. Su catálogo también incluye obras de Friedrich Nietzsche, José Ortega y Gasset, Arthur Conan Doyle y George Orwell. La editorial complementa sus publicaciones con contenidos audiovisuales de divulgación mediante el Laboratorio Pluma Verde.",
+  "intro": "Pluma Verde es una editorial española fundada a finales de 2016 por David Ruiz Palazón, que inició sus publicaciones en 2017. Desarrolla su actividad bajo la denominación Grupo Editorial Pluma Verde y está vinculada al sector editorial de la Región de Murcia. Publica narrativa, poesía, ensayo, psicología, historia y arqueología. Su catálogo combina autores contemporáneos con nuevas ediciones de obras de Sigmund Freud, Edgar Allan Poe, Arthur Conan Doyle, Friedrich Nietzsche y George Orwell.",
+  "historia": "Pluma Verde fue fundada a finales de 2016 por David Ruiz Palazón, editor formado en Filología Hispánica y vinculado a Las Torres de Cotillas, en la Región de Murcia. Su primer proyecto editorial comenzó durante el primer trimestre de 2017. Inicialmente, la editorial se especializó en novela y poesía, con una política de selección de originales centrada en escritores de la Comunidad de Madrid y la Región de Murcia. Para su distribución colaboró con Taller de Prensa y Comunicación, participando en presentaciones, ferias del libro y actividades literarias. En 2018 amplió su presencia comercial en Madrid.\n\nCon el tiempo, el catálogo incorporó nuevas líneas de ensayo, psicología, historia, arqueología y recuperación de clásicos. Entre sus autores contemporáneos figuran Pedro Jara Vera, autor de Adicción al pensamiento; José Luis López Morales, autor de Edorexia; Enrique Javier Garcés de los Fayos, vinculado a la psicología deportiva; e Inma Noguera. También ha publicado obras sobre patrimonio arqueológico, historia antigua y divulgación cultural.\n\nEn 2025 editó Tótem y tabú, de Sigmund Freud, y varios relatos de Edgar Allan Poe. Durante 2026 incorporó Tres ensayos sobre la teoría sexual, de Freud, y Dioses y leyendas de Japón, de Frederick Hadland Davis, además de obras de Friedrich Nietzsche, José Ortega y Gasset y Arthur Conan Doyle. El proyecto editorial desarrolla también el Laboratorio Pluma Verde, dedicado a elaborar vídeos y pódcast divulgativos relacionados con sus publicaciones.",
+  "fundacion": 2016,
   "colecciones": [
     {
-      "nombre": "Libre Pensamiento",
-      "descripcion": "Colección de ensayos y textos clásicos de filosofía, psicología y pensamiento, entre ellos Tres ensayos sobre la teoría sexual, de Sigmund Freud."
+      "nombre": "Clásicos",
+      "descripcion": "Publica nuevas ediciones de obras literarias y de pensamiento de autores como Sigmund Freud, Friedrich Nietzsche, Edgar Allan Poe, Arthur Conan Doyle y George Orwell."
     },
     {
-      "nombre": "Botiquín Emocional en el Deporte",
-      "descripcion": "Publica libros de psicología deportiva sobre regulación emocional, entrenamiento mental y acompañamiento psicológico de deportistas."
+      "nombre": "Historia",
+      "descripcion": "Reúne ensayos y libros de divulgación sobre acontecimientos históricos, civilizaciones antiguas, religiones, política y patrimonio cultural."
     },
     {
-      "nombre": "Bienestar Psicológico",
-      "descripcion": "Colección de obras sobre conducta, emociones, salud mental y desarrollo personal."
+      "nombre": "Novela",
+      "descripcion": "Publica narrativa contemporánea de distintos géneros, incluida novela histórica, ciencia ficción y ficción de autores españoles."
     },
     {
-      "nombre": "Narrativa y clásicos literarios",
-      "descripcion": "Línea de publicación de novelas, relatos y reediciones de autores como Edgar Allan Poe, Arthur Conan Doyle y George Orwell."
+      "nombre": "Psicología",
+      "descripcion": "Incluye obras sobre conducta, emociones, salud mental y psicología deportiva, con líneas específicas como Botiquín Emocional en el Deporte y Bienestar Psicológico."
     },
     {
-      "nombre": "Historia y divulgación",
-      "descripcion": "Reúne libros sobre historia, cultura, política y conocimiento, incluidas obras dedicadas a las tradiciones y leyendas de distintas sociedades."
+      "nombre": "Arqueología",
+      "descripcion": "Publica estudios y obras divulgativas sobre yacimientos, arte rupestre, patrimonio arqueológico y culturas antiguas."
+    },
+    {
+      "nombre": "Poesía",
+      "descripcion": "Reúne poemarios de autores contemporáneos y obras centradas en la expresión literaria de experiencias personales y emociones."
     }
   ],
   "faq": [
     {
-      "pregunta": "¿Qué es la editorial Pluma Verde?",
-      "respuesta": "Es una editorial española que publica narrativa, poesía, ensayo, psicología y divulgación. Combina obras de autores contemporáneos con nuevas ediciones de clásicos y desarrolla actividades bajo la denominación Grupo Pluma Verde."
+      "pregunta": "¿Qué es Grupo Editorial Pluma Verde?",
+      "respuesta": "Es un proyecto editorial español fundado en 2016 por David Ruiz Palazón. Publica libros de narrativa, poesía, psicología, historia, arqueología y pensamiento, además de desarrollar contenidos de divulgación mediante el Laboratorio Pluma Verde."
+    },
+    {
+      "pregunta": "¿Quién fundó Editorial Pluma Verde?",
+      "respuesta": "La fundó David Ruiz Palazón a finales de 2016. El proyecto comenzó a publicar en el primer trimestre de 2017 y desarrolló inicialmente su actividad en la Región de Murcia, ampliando después su distribución a Madrid y otros mercados."
     },
     {
       "pregunta": "¿Qué autores publica Pluma Verde?",
-      "respuesta": "Su catálogo incluye obras de Sigmund Freud, Frederick Hadland Davis, Edgar Allan Poe, Friedrich Nietzsche, George Orwell y Arthur Conan Doyle. Entre sus autores contemporáneos figuran Pedro Jara Vera, José Luis López Morales, Enrique Javier Garcés de los Fayos e Inma Noguera."
+      "respuesta": "Su catálogo incluye ediciones de Sigmund Freud, Frederick Hadland Davis, Edgar Allan Poe, Arthur Conan Doyle, Friedrich Nietzsche, José Ortega y Gasset y George Orwell. Entre sus autores contemporáneos figuran Pedro Jara Vera, José Luis López Morales, Enrique Javier Garcés de los Fayos, Inma Noguera y Miguel Ángel Mateo Saura."
     },
     {
       "pregunta": "¿Qué libros de Sigmund Freud ha publicado Pluma Verde?",
-      "respuesta": "La editorial publicó Tótem y tabú en 2025 y Tres ensayos sobre la teoría sexual en 2026. Este último título, de 128 páginas, aborda el desarrollo de la sexualidad humana, el deseo y la formación de la vida psíquica."
-    },
-    {
-      "pregunta": "¿Qué colecciones de psicología tiene Pluma Verde?",
-      "respuesta": "Entre sus líneas de psicología figuran Botiquín Emocional en el Deporte y Bienestar Psicológico. Incluyen libros sobre psicología deportiva, regulación emocional, conducta y salud mental."
+      "respuesta": "La editorial publicó Tótem y tabú en 2025 y Tres ensayos sobre la teoría sexual en 2026. Son nuevas ediciones de textos clásicos del psicoanálisis dedicados, respectivamente, a las relaciones entre cultura y vida psíquica y al estudio de la sexualidad humana."
     },
     {
       "pregunta": "¿Qué es el Laboratorio Pluma Verde?",
-      "respuesta": "Es una iniciativa de divulgación vinculada a la editorial que desarrolla contenidos audiovisuales a partir de sus publicaciones. Incluye vídeos explicativos y pódcast sobre temas científicos y de conocimiento."
+      "respuesta": "Es un espacio de divulgación vinculado al grupo editorial que desarrolla vídeos explicativos y pódcast a partir de sus libros. Sus contenidos abarcan materias como psicología, ciencia y otras áreas de conocimiento presentes en el catálogo."
     }
   ],
+  "manuscritos": {
+    "texto": "Pluma Verde acepta propuestas editoriales y somete los originales a varias fases de evaluación antes de decidir su publicación. Su información editorial indica que está especializada en novela y poesía y que admite autores de la Comunidad de Madrid y la Región de Murcia. Dispone de un formulario general de contacto, pero no establece un plazo concreto de respuesta para los manuscritos.",
+    "url": "https://www.editorialplumaverde.com/nosotros"
+  },
+  "web_leida": {
+    "url": "https://www.editorialplumaverde.com",
+    "fecha": "2027-01-02"
+  },
   "fuentes": [
     {
-      "titulo": "Grupo Pluma Verde - Web oficial",
-      "url": "https://www.editorialplumaverde.com/"
+      "titulo": "Nuestra historia - Grupo Pluma Verde",
+      "url": "https://www.editorialplumaverde.com/nosotros"
+    },
+    {
+      "titulo": "Colecciones - Grupo Pluma Verde",
+      "url": "https://www.editorialplumaverde.com/s-projects-basic"
+    },
+    {
+      "titulo": "Pluma Verde - Gremio de Editores de la Región de Murcia",
+      "url": "https://germurcia.org/pluma-verde/"
+    },
+    {
+      "titulo": "David Ruiz Palazón y Editorial Pluma Verde - Onda 92 Multimedia",
+      "url": "https://www.onda92.com/el-torreno-david-ruiz-palazon-apuesta-por-la-produccion-literaria-de-calidad-en-editorial-pluma-verde"
+    },
+    {
+      "titulo": "Catálogo de Pluma Verde - TodosTusLibros",
+      "url": "https://www.todostuslibros.com/editoriales/pluma-verde_145394"
     },
     {
       "titulo": "Psicología - Grupo Pluma Verde",
       "url": "https://www.editorialplumaverde.com/laboratorio-psicologia"
-    },
-    {
-      "titulo": "Laboratorio - Grupo Pluma Verde",
-      "url": "https://www.editorialplumaverde.com/laboratorio"
-    },
-    {
-      "titulo": "Pluma Verde - Novedades editoriales - TodosTusLibros",
-      "url": "https://www.todostuslibros.com/editoriales/pluma-verde_145394/novedades"
-    },
-    {
-      "titulo": "Tres ensayos sobre la teoría sexual - Agapea",
-      "url": "https://www.agapea.com/libros/Tres-ensayos-sobre-la-teoria-sexual-9791399280098-i.htm"
-    },
-    {
-      "titulo": "Misterios y leyendas de Japón - Margen Libros",
-      "url": "https://www.margenlibros.com/libro/misterios-y-leyendas-de-japon_I0100242503"
     }
   ],
-  "fecha_revision": "2026-12-27",
+  "fecha_revision": "2027-01-02",
   "origen": "copilot-web"
 }

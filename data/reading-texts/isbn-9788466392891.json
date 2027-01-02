@@ -4,37 +4,36 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Fresco histórico de 592 páginas para lectores de tramas corales de época, con Juan Francisco Ferrándiz. Sitúa en la Valencia mercantil del siglo XV al cantero Joan Ibarra y a Francesca.",
+      "texto": "Levantada sobre la Valencia mercantil del siglo XV, esta saga histórica convoca a lectores atraídos por intrigas gremiales y crímenes. Juan Francisco Ferrándiz sigue al cantero Joan Ibarra y a su esposa Francesca entre corrupción y revueltas.",
       "evidencias": [
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "En 632 páginas, convierte la obra de La Lonja de la Seda en un pulso entre el poder eclesiástico y la nueva burguesía portuaria. Combina misterio, venganza familiar y documentación de época con una trama de intriga coral.",
+      "evidencias": [
         "numero_paginas",
         "sinopsis_editorial"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Levantar un edificio civil para comerciantes desata recelos, corrupción y crímenes frente a quienes defienden el orden previo. Mezcla conflicto urbano con venganzas y pasiones privadas.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "lecturas_afines",
-      "texto": "El juicio del agua y Las horas oscuras sostienen la misma firma y ambición histórica, aunque con otros ejes de conflicto. La guardiana de la rosa acota el relato a la biografía de una escritora.",
+      "texto": "Frente a Las horas oscuras, cambia la maldición sombría por una pugna civil y comercial en torno a un edificio emblemático. Con El juicio del agua comparte el pulso histórico valenciano, pero con mayor peso de la intriga urbana.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9788425376597",
-        "isbn-9788425376436",
-        "isbn-9788466394079"
+        "isbn-9788425376436"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "85e13f3362f3a8b6",
-  "origen": "gemini-web",
-  "encargo": 2
+  "encargo": 2,
+  "fuente_hash": "20c9c89e686a42d3",
+  "origen": "gemini-web"
 }

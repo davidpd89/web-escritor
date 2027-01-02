@@ -4,19 +4,16 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "La segunda entrega de La chica invisible reúne 640 páginas para quienes ya conocen a Julia y buscan una pesquisa más larga y sombría. Blue Jeans edita su volumen en Editorial Planeta, en tapa blanda, Kindle o audiolibro.",
+      "texto": "Desde los 14 años, seguidores de La chica invisible continúan aquí con el segundo volumen de la trilogía. Julia recibe la llamada de Hugo Velero por la desaparición de Iván Pardo.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
-        "numero_paginas",
-        "autores",
-        "editorial",
-        "formatos_disponibles",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Desde los 14 años, la novela arrastra el impacto de una explosión en el metro, el desánimo y nuevos homicidios con múltiples sospechosos. Conviene valorar el peso del trauma antes de recomendarla.",
+      "texto": "A partir de 14 años, con una explosión previa en el metro y un nuevo crimen en el horizonte. La inseguridad de Julia y las secuelas de Vanesa dan peso emocional a la desaparición de Iván.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial"
@@ -24,27 +21,28 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Marcada por el estallido anterior, Julia viaja a ver a su abuela Pilar y se ve envuelta en la búsqueda de Iván Pardo y un crimen. El conflicto mezcla la reconstrucción personal con un caso donde todos parecen implicados.",
+      "texto": "Una desaparición y un crimen con todos sospechosos ponen a prueba la memoria prodigiosa de Julia. Su abuela Pilar, septuagenaria y con capacidades parecidas, vive cerca del edificio de Iván.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Con La chica invisible comparte la agudeza deductiva de la protagonista, pero aquí el arco se abre tras un atentado y desplaza el foco hacia una desaparición nueva. Frente a La promesa de Julia, deja el cierre definitivo para tensar el desgaste del grupo.",
+      "texto": "La chica invisible presenta a Aurora Ríos y abre la trilogía que este volumen continúa. El campamento cambia el escenario a diez jóvenes y una muerte extraña, sin Julia ni Iván Pardo.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408224754",
-        "isbn-9788408184782"
+        "isbn-9788408184782",
+        "isbn-9788408254966"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "de34e6d3f65e64a5",
-  "origen": "gemini-web"
+  "fuente_hash": "d61dfbc81d102f2b",
+  "origen": "meta-web"
 }

@@ -4,7 +4,7 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Sanditon permite leer un fragmento narrativo de Jane Austen en inglés y español dentro del mismo volumen. Interesa a lectores que estudian inglés mediante literatura y quieren contrastar ambas lenguas sin cambiar de libro. La organización incluye un prólogo y doce capítulos, por lo que se trata de una obra fragmentaria y no de una novela completa.",
+      "texto": "Quien estudia el inglés con los clásicos puede leer su Sanditon en el texto paralelo bilingüe. La novela de Jane Austen se presenta en sus 12 capítulos, precedidos de un prólogo, para cotejar las dos lenguas.",
       "evidencias": [
         "titulo",
         "sinopsis_editorial",
@@ -13,39 +13,37 @@
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "El carácter fragmentario de Sanditon condiciona la lectura: el volumen reúne un prólogo y doce capítulos, sin presentar una novela terminada. Su disposición bilingüe permite examinar el texto inglés junto a su versión española. El interés está en acceder al material narrativo conservado y observar cómo se expresa en las dos lenguas.",
+      "texto": "Un fragmento de novela en 12 capítulos marca una lectura breve e interrumpida por su propia forma. El prólogo inicial sitúa ese arranque antes de entrar en el texto de Austen.",
       "evidencias": [
-        "titulo",
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "Rosetta Edu presenta Sanditon como texto paralelo en inglés y español dentro de su colección Ediciones Bilingues. El volumen incorpora un prólogo y doce capítulos del fragmento narrativo. Su rasgo distintivo es la posibilidad de consultar ambas versiones lingüísticas en una misma publicación de 160 páginas.",
+      "texto": "Inglés y español en paralelo distinguen este Sanditon, con traducción de Evelyn Eichman. Sus 160 páginas recogen prólogo y los capítulos 1 a 12, el doble de extensión que la versión solo en español.",
       "evidencias": [
         "titulo",
+        "traduccion",
         "sinopsis_editorial",
-        "editorial",
         "numero_paginas"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanditon: Nueva traducción al español recoge el mismo fragmento de doce capítulos, pero se presenta como una versión española. Los Watson también es una narración inacabada de Jane Austen y permite acercarse a su proceso creativo. Esta edición de Sanditon añade la lectura paralela en inglés y español como diferencia principal.",
+      "texto": "Sanditon en nueva traducción al español ofrece los mismos 12 capítulos sin el texto inglés enfrente. Lady Susan presenta en cambio a una protagonista moralmente ambigua de Austen, anterior a Orgullo y prejuicio y Emma.",
       "evidencias": [
         "afines_catalogo",
-        "titulo",
         "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781836472674",
-        "isbn-9791387752224"
+        "isbn-9791387752132"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "9386a386c650cd64",
-  "origen": "copilot-web"
+  "fuente_hash": "37509b6e965e1512",
+  "origen": "meta-web"
 }

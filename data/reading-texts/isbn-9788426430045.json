@@ -4,41 +4,40 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Ruslan y liudmila interesa a lectores de poesía épica con elementos fantásticos y legendarios. La obra de Alexandr Sergueevich Pushkin pertenece a la tradición poética rusa y combina la narración épica con motivos de fantasía. Esta publicación de Lumen incorpora ilustraciones de José Munté.",
+      "texto": "Se recomienda a los lectores de poesía épica rusa que quieren a Alexandr Sergueevich Pushkin en una edición ilustrada y breve. Ruslan y liudmila ocupa 112 páginas en Lumen, con ilustraciones de José Munté, una extensión asumible para acercarse a su vertiente de mitos, leyendas y sagas.",
       "evidencias": [
-        "genero_amazon",
         "autores",
         "sinopsis_editorial",
-        "editorial"
-      ]
-    },
-    {
-      "modulo": "esta_edicion",
-      "texto": "Las ilustraciones de José Munté distinguen esta publicación de Ruslan y liudmila. El volumen de Lumen reúne 112 páginas y se presenta en tapa blanda. Su clasificación combina poesía épica rusa con elementos de fantasía y leyenda.",
-      "evidencias": [
-        "sinopsis_editorial",
         "numero_paginas",
-        "formatos_disponibles",
+        "editorial",
         "genero_amazon"
       ]
     },
     {
+      "modulo": "esta_edicion",
+      "texto": "Las ilustraciones de José Munté son el rasgo visible de esta edición en tapa blanda de Lumen, de 112 páginas. Conviene saber también el estado descrito del ejemplar: procede de un expurgo de biblioteca y presenta marcas de cello por el forro.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "edicion",
+        "numero_paginas"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Dije Luz también utiliza la poesía para construir imágenes de naturaleza, tiempo y pérdida. Ruslan y liudmila pertenece a la poesía épica rusa y combina ese registro con motivos legendarios. La diferencia está en la orientación épica y fantástica de la obra de Pushkin.",
+      "texto": "El viento en las raíces explora la dualidad humana, la memoria y la identidad en un viaje poético por las raíces familiares. Ruslan y liudmila, en cambio, es la obra épica rusa ilustrada por José Munté, mientras que Dije Luz abre su recorrido poético con la imagen de septiembre engulléndolo todo.",
       "evidencias": [
         "afines_catalogo",
-        "genero_amazon",
-        "autores",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788412001549"
+        "isbn-9788412001549",
+        "isbn-9788410195677"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "352fede87e5e9bb8",
-  "origen": "copilot-web"
+  "fuente_hash": "717ff01520601da4",
+  "origen": "meta-web"
 }

@@ -4,45 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Segundo volumen de Crave en rústica de Planeta, pensado para lectores a partir de 14 años que completan el tramo inicial de la serie. Vicky Charques firma la traducción de esta edición.",
+      "texto": "La segunda entrega de Crave, a partir de los 14 años, continúa la historia de Grace y de Hudson para sus seguidoras y sus seguidores. Su fantasía romántica juvenil se sitúa entre Anhelo y la tercera entrega, Ansia.",
       "evidencias": [
         "saga_amazon",
         "edad_recomendada",
-        "traduccion",
-        "editorial"
+        "genero_amazon",
+        "afines_catalogo"
       ]
     },
     {
       "modulo": "edad_y_sensibilidad",
-      "texto": "Situada a partir de 14 años, corresponde a una continuación de fantasía juvenil con tensión de serie. La brevedad de su texto promocional impide precisar avisos de escenas concretas más allá de la etiqueta de edad.",
+      "texto": "La edad indicada parte de los 14 años, dentro de la franja juvenil desde los 12 años de la fantasía y la romántica. Su misterio y su romance paranormal piden haber leído la primera entrega de su serie.",
       "evidencias": [
         "edad_recomendada",
-        "sinopsis_editorial"
-      ]
-    },
-    {
-      "modulo": "encaje_documentado",
-      "texto": "Funciona como bisagra de continuidad dentro de Crave para quienes ya asumieron el arranque de la saga. Su gancho descansa en el seguimiento del arco serial más que en un planteamiento autónomo.",
-      "evidencias": [
-        "sinopsis_editorial",
+        "genero_amazon",
         "saga_amazon"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La lectura ocupa el segundo lugar de las seis entregas de Crave, tras Anhelo y antes de Ansia. Los cuatro meses entre la primera y esta segunda parte se cuentan después en Hechizo, con Grace y Hudson en el centro.",
+      "evidencias": [
+        "saga_amazon",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Con Ansia comparte el mismo universo de Tracy Wolff, pero ocupa el escalón previo en el orden de lectura de la saga. Frente a Tú, yo y la Super Bowl, mantiene la continuidad serial en lugar de virar al romance deportivo.",
+      "texto": "La primera entrega, Anhelo, descubre la serie, y la quinta, Hechizo, rellena los cuatro meses entre Anhelo y Furia. Furia se queda como el paso intermedio que prepara la coronación y el arresto de Ansia.",
       "evidencias": [
         "afines_catalogo",
         "saga_amazon"
       ],
       "enlaces": [
-        "isbn-9788408292432"
+        "isbn-9788408278689",
+        "isbn-9788408232995",
+        "isbn-9788408266914"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "c40df003b2cb3214",
-  "origen": "gemini-web"
+  "fuente_hash": "5bb978f4f0ff228d",
+  "origen": "meta-web"
 }

@@ -4,46 +4,48 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El fragmento de Sanditon interesa a lectores que desean conocer una obra inconclusa de Jane Austen. El volumen presenta un prólogo y doce capítulos, de modo que permite acercarse al texto conservado sin tratarlo como una novela terminada.",
+      "texto": "Lectores de Jane Austen en español tienen aquí Sanditon en traducción nueva de Evelyn Eichman. Son 80 páginas con prólogo y 12 capítulos de un fragmento de novela.",
+      "evidencias": [
+        "traduccion",
+        "sinopsis_editorial",
+        "numero_paginas"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Doce capítulos y un prólogo componen una lectura corta, centrada en el arranque de la novela. Esa forma fragmentaria es lo que define la experiencia frente a las novelas completas de Austen.",
       "evidencias": [
         "sinopsis_editorial",
         "afines_catalogo"
       ]
     },
     {
-      "modulo": "encaje_documentado",
-      "texto": "Sanditon ofrece una lectura fragmentaria, organizada en doce capítulos precedidos de un prólogo. Su carácter inacabado determina la experiencia: se sigue el desarrollo de un proyecto narrativo sin alcanzar el cierre propio de una novela completa.",
-      "evidencias": [
-        "sinopsis_editorial"
-      ]
-    },
-    {
       "modulo": "esta_edicion",
-      "texto": "La nueva traducción al español presenta el fragmento de Sanditon acompañado de un prólogo. Sus 80 páginas reúnen los doce capítulos conservados. El volumen se diferencia de la edición bilingüe por ofrecer una lectura centrada en el texto español.",
+      "texto": "Evelyn Eichman firma la nueva traducción al español que da título a esta versión. Frente al texto paralelo bilingüe, aquí los capítulos 1 a 12 se leen solo en español en 80 páginas.",
       "evidencias": [
+        "traduccion",
         "titulo",
         "sinopsis_editorial",
-        "numero_paginas",
         "afines_catalogo"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Sanditon - Sanditon permite seguir el mismo fragmento mediante textos paralelos en inglés y español. Lady Susan ofrece otra obra de Jane Austen anterior a sus novelas más conocidas, con una protagonista moralmente ambigua. Aquí se presenta únicamente la traducción española del fragmento.",
+      "texto": "Lady Susan y otras novelas reúne historias más breves de Austen además de sus seis grandes novelas. Sanditon se limita a un fragmento en 12 capítulos, mientras Lady Susan destaca por su protagonista ambigua.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
         "isbn-9781836472704",
-        "isbn-9791387752132"
+        "isbn-9791387752132",
+        "isbn-9788413621302"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "bfc4dedba5eebcbd",
-  "origen": "copilot-web"
+  "fuente_hash": "850b6ee7c22a7207",
+  "origen": "meta-web"
 }

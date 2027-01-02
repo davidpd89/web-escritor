@@ -1,36 +1,41 @@
 {
   "id": "isbn-9791387973339",
-  "familia": "residual",
+  "familia": "infantil",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "A partir de 9 años, CRUSH 1 - Un secreto llamado tú se sitúa en ficción literaria de 9 a 12 años. África Vázquez firma 176 páginas en Montena, con el secreto anunciado en el título como gancho central.",
+      "texto": "Desde los 9 años, este arranque de diario atrae a quienes empiezan a notar los primeros flechazos al cerrar primaria. África Vázquez sigue a Anne cuando Leo llega desde Zaragoza a su pueblo y despierta lo que no se atreve a decir.",
       "evidencias": [
         "edad_recomendada",
-        "genero_amazon",
-        "autores",
+        "sinopsis_editorial",
+        "autores"
+      ]
+    },
+    {
+      "modulo": "edad_y_formato",
+      "texto": "Marcado a partir de 9 años, sus 176 páginas en tapa blanda resultan manejables para lectores que ya leen del tirón. El tono de confidencias breves encaja con el tránsito de la niñez a la adolescencia temprana.",
+      "evidencias": [
+        "edad_recomendada",
         "numero_paginas",
-        "editorial",
-        "titulo"
+        "formatos_disponibles",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La balada de la hechicera: Trilogía El clan sin nombre 1 (Fantasía) comparte autora, África Vázquez, y se sitúa en fantasía. CRUSH 1 - Un secreto llamado tú se recomienda a partir de 9 años, mientras El valle de la bruja (Leyendas de los Dos Reinos) (SERIE NARANJA(+10)) marca +10 en su colección.",
+      "texto": "Frente a El valle de la bruja, abandona el hechizo torpe y los reinos fantásticos por un dilema escolar de carne y hueso. Con La balada de la hechicera comparte el pulso juvenil de la autora, pero cambia la épica por el cuaderno secreto.",
       "evidencias": [
         "afines_catalogo",
-        "autores",
-        "edad_recomendada",
-        "titulo"
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788491225881",
         "isbn-9791388365003"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "f4dda0b8aedddf3d",
-  "origen": "meta-web"
+  "encargo": 2,
+  "fuente_hash": "11cd9dfd6305fca4",
+  "origen": "gemini-web"
 }

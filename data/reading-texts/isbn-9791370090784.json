@@ -4,29 +4,35 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Conviene a quien quiere veintisiete cuentos de Andersen de naturaleza muy variada en un solo volumen de 336 páginas. Incluye La sirenita y la historia invernal que da título a la antología. La traducción es de Alberto Martínez Adell y completa el volumen anterior de la colección.",
+      "texto": "A partir de los 14 años, se dirige a quienes leen los cuentos de Hans Christian Andersen más allá de su infancia. Su antología reúne veintisiete relatos, desde su historia invernal hasta La sirenita.",
       "evidencias": [
-        "sinopsis_editorial",
-        "numero_paginas",
-        "traduccion"
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "La edad indicada parte de los 14 años para sus cuentos de magia y de melancolía. Lo delicado está en su deslumbramiento y en su tristeza, como en la balada de Valdemar Daac y de sus hijas.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "La antología mezcla la magia y la experiencia, el deslumbramiento y la melancolía en relatos muy distintos. Junto al desenfadado La pulga y el profesor va la balada melancólica de Valdemar Daac y sus hijas. Esa variedad permite leer a Andersen más allá de sus cuentos más famosos.",
+      "texto": "La lectura combina su naturaleza variada: su cuento invernal, su sirenita famosa y su pulga con su profesor desenfadado. Su síntesis de la experiencia y de la magia completa la antología anterior de su colección.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Cuentos de Andersen selecciona los más representativos de cerca de doscientos. La sirenita & other stories reúne también El ruiseñor. Esta antología suma veintisiete relatos variados.",
+      "texto": "El volumen Cuentos de Andersen selecciona los más representativos de sus cerca de doscientos cuentos en su edición ilustrada. La Reina de las Nieves y otros cuentos ordena sus veintisiete relatos para completar La sombra y otros cuentos.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791370311735",
         "isbn-9788417430740"
       ]
     }
@@ -34,6 +40,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "b66eb5fd12b3d0b6",
+  "fuente_hash": "a7af0843448c98f7",
   "origen": "meta-web"
 }

@@ -4,46 +4,51 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El mar de los Ocultos pertenece al universo de La tormenta de los Eternos, pero cuenta una historia romántica autoconclusiva. Interesa a lectores juveniles de fantasía con intrigas sucesorias, magia y relaciones peligrosas. Iduna amenaza los derechos al poder de su hermano mientras Enok recibe el encargo de eliminarla.",
+      "texto": "Dentro de La tormenta de los Eternos, atrae a jóvenes desde los 14 años que disfrutan intrigas cortesanas con tensión amorosa. La novela sigue a Iduna y a Enok en un entorno de conspiraciones y criaturas mágicas.",
       "evidencias": [
+        "edad_recomendada",
         "saga_amazon",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Catorce años marcan una base razonable para afrontar asesinatos, persecuciones y amenazas de muerte. El conflicto incluye violencia política y vínculos cargados de peligro sin llegar a la crónica forense.",
+      "evidencias": [
+        "edad_recomendada",
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "encaje_documentado",
-      "texto": "La muerte del gobernante de Krissand abre una disputa sucesoria marcada por una antigua profecía. Iduna, hija ilegítima de la familia dirigente, aparece como posible sustituta del heredero. Enok, un Cambiapieles condenado por asesinato, necesita acabar con ella para salvarse, lo que convierte su encuentro en un conflicto entre supervivencia y destino.",
+      "texto": "Plantea un choque directo cuando una profecía señala a Iduna como heredera frente a su hermano y Enok recibe el encargo de eliminarla. La trama combina lealtades forzadas con disputas por el trono de Krissand.",
       "evidencias": [
         "sinopsis_editorial"
       ]
     },
     {
       "modulo": "esta_edicion",
-      "texto": "El mar de los Ocultos se presenta en una edición limitada de la Colección Especial de Booket. Esta publicación de bolsillo reúne la historia autoconclusiva ambientada en las Islas Perdidas de Orelia en 640 páginas. La novela mantiene su vinculación con el universo de La tormenta de los Eternos sin exigir una continuación para cerrar el conflicto.",
+      "texto": "Se presenta como tirada limitada de bolsillo dentro del sello Booket, pensada para quienes coleccionan el universo de las hermanas Greemwood. Su cierre autoconclusivo permite leerla sin depender de un arco abierto largo.",
       "evidencias": [
-        "titulo",
-        "edicion",
-        "editorial",
-        "numero_paginas",
-        "sinopsis_editorial",
-        "saga_amazon"
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "La tierra de los Dorados comparte con El mar de los Ocultos un mundo fantástico donde el destino impone pruebas peligrosas a sus protagonistas. Elyana debe superar la Expiación de los Pecados en Ahéselon, mientras Iduna afronta una conspiración sucesoria en Orelia. La segunda historia añade el enfrentamiento con Enok y una relación marcada por la amenaza.",
+      "texto": "Comparte el pulso de fantasía romántica con La tierra de los Dorados, aunque traslada el tablero a las Islas Perdidas de Orelia con un conflicto sucesorio distinto. Frente a Rose in chains, prioriza la persecución entre cazador y objetivo dentro de una corte.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788408289074"
+        "isbn-9788408289074",
+        "isbn-9788408331551"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "e2f8aa611f9a48cd",
-  "origen": "copilot-web"
+  "fuente_hash": "409460a934cac9c1",
+  "origen": "gemini-web"
 }

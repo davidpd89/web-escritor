@@ -4,21 +4,30 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "El oráculo de Yuggoth interesa a lectores adultos de horror cósmico y terror psicológico ambientado en el espacio. La tripulación de la Perséfone afronta amenazas que afectan a la percepción y a la identidad durante su viaje hacia Plutón. Quico Vicens-Picatto desarrolla un miedo ligado a los límites del conocimiento humano y a la presencia de fuerzas incomprensibles.",
+      "texto": "Una novela corta de 134 páginas en Colección Stellarum encaja con quien busca terror espacial centrado en la disolución del yo. A bordo de la Perséfone, el viaje rebasa los límites conocidos.",
       "evidencias": [
         "sinopsis_editorial",
+        "saga_amazon",
+        "numero_paginas",
         "autores"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "La premisa coloca a una tripulación ante un umbral cósmico ligado a Plutón donde la identidad y la realidad pierden firmeza. El conflicto nace de cruzar una frontera mental sin retorno.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "El olvidado comparte el horror cósmico y la investigación de secretos peligrosos, aunque sitúa su misterio en el valle del Miskatonic. El oráculo de Yuggoth traslada esa inquietud a una expedición espacial y concentra el peligro en la mente de sus tripulantes. Mandíbula también explora el miedo psicológico, pero lo relaciona con la familia, la sexualidad y la violencia.",
+      "texto": "Con En las montañas de la locura y otros relatos comparte la amenaza cósmica sobre la cordura, aunque aquí se concentra en una travesía orbital concreta. Frente a Mandíbula, traslada el miedo de los vínculos cercanos al vacío exterior.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9798188591984",
+        "isbn-9788417430047",
         "isbn-9788415934493"
       ]
     }
@@ -26,6 +35,6 @@
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "765b79f62d272300",
-  "origen": "copilot-web"
+  "fuente_hash": "1d4d59bb12412a8c",
+  "origen": "gemini-web"
 }

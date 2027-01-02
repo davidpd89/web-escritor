@@ -3,34 +3,43 @@
   "familia": "narrativa",
   "bloques": [
     {
-      "modulo": "que_formato_elegir",
-      "texto": "Debolsillo publica este volumen en tapa blanda, con 240 páginas en castellano. La edición tiene fecha de publicación 2026-04-07 y corresponde al ISBN 9786287824331. El formato disponible para esta referencia es el impreso en tapa blanda.",
+      "modulo": "para_quien",
+      "texto": "Tercer volumen de la Poesía completa, para quien sigue la Biblioteca Federico García Lorca en orden. Reúne Poeta en Nueva York con Diván de Tamarit, los Sonetos y el Llanto por Ignacio Sánchez Mejías, además de conferencias.",
       "evidencias": [
-        "editorial",
-        "edicion",
-        "numero_paginas",
-        "idioma",
-        "fecha_publicacion",
-        "isbn13",
-        "formatos_disponibles"
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "encaje_documentado",
+      "texto": "Nueva York no viene solo: el volumen junta poemarios, poemas sueltos, textos en prosa y Seis poemas galegos. La lectura es de conjunto y permite ver cómo conviven el viaje americano, el soneto y el llanto por el torero en un mismo tramo de su obra.",
+      "evidencias": [
+        "sinopsis_editorial"
+      ]
+    },
+    {
+      "modulo": "esta_edicion",
+      "texto": "Miguel García-Posada firma la edición y los prólogos de este tercer tomo. Forma parte de una biblioteca de siete volúmenes, así que su sentido está en completar la Poesía completa junto a Romancero gitano y Poema del cante jondo, que van antes.",
+      "evidencias": [
+        "sinopsis_editorial"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "Poesía completa (Obras Completas) comparte con este volumen la atención a la producción poética de Federico García Lorca, pero su título plantea un conjunto completo de obras frente a la selección identificada como Poesía Completa, 3. Sonnets of Dark Love: Sonetos del amor oscuro (Biblioteca Lorca) centra su título en los sonetos, mientras que este volumen también incorpora Poeta en Nueva York y otras obras.",
+      "texto": "Lorca esencial selecciona lo más representativo de tradición y vanguardia, mientras este tomo acota una etapa y la ordena dentro de la Poesía completa. Obra selecta de Federico García Lorca también escoge piezas emblemáticas; aquí, en cambio, se leen Tierra y luna y los Poemas en prosa junto a Poeta en Nueva York.",
       "evidencias": [
-        "titulo",
-        "afines_catalogo"
+        "afines_catalogo",
+        "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9791388236099",
-        "isbn-9791387766344",
-        "isbn-9791388282409"
+        "isbn-9788441436664",
+        "isbn-9788467036848",
+        "isbn-9791388236099"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
-  "fuente_hash": "64b8ec7d512d9801",
-  "origen": "copilot-web"
+  "encargo": 2,
+  "fuente_hash": "8eaa8018435e37e0",
+  "origen": "meta-web"
 }

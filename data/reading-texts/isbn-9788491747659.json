@@ -1,43 +1,49 @@
 {
   "id": "isbn-9788491747659",
-  "familia": "infantil",
+  "familia": "narrativa",
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Interesa a los lectores desde los 9 años que buscan el manga oficial de la película de Naruto Shippuden. Los Sora-nen-kun del País del Cielo atacan Konoha por venganza tras la última guerra ninja.",
+      "texto": "El ataque sorpresa a Konoha interesa desde los 9 años a quien quiere Naruto Shippuden en manga de película. Los shinobis Sora-nen-kun llegan del País del Cielo buscando venganza por su casi destrucción en la última guerra ninja.",
       "evidencias": [
         "edad_recomendada",
         "sinopsis_editorial",
-        "titulo"
+        "saga_amazon"
       ]
     },
     {
-      "modulo": "edad_y_formato",
-      "texto": "A partir de los 9 años, sus 352 páginas en tapa blanda duplican el tamaño de un tomo habitual de la serie. La traducción de Daruma Serveis Lingüistics S.L. adapta el ataque sorpresa contra Konoha.",
+      "modulo": "edad_y_sensibilidad",
+      "texto": "Desde los 9 años, la venganza del País del Cielo contra Konoha plantea una guerra pasada como motor del ataque actual. Son 352 páginas de conflicto shinobi, una extensión larga y con violencia de combate que conviene tener presente en lectores sensibles.",
       "evidencias": [
         "edad_recomendada",
         "numero_paginas",
-        "formatos_disponibles",
-        "traduccion",
         "sinopsis_editorial"
       ]
     },
     {
+      "modulo": "encaje_documentado",
+      "texto": "Konoha casi destruyó el País del Cielo y ahora recibe la respuesta de los Sora-nen-kun, así que el conflicto nace de una deuda de guerra. Como manga oficial de la película Vínculos, la lectura se apoya en esa revancha colectiva más que en una misión suelta.",
+      "evidencias": [
+        "sinopsis_editorial",
+        "titulo",
+        "afines_catalogo"
+      ]
+    },
+    {
       "modulo": "lecturas_afines",
-      "texto": "Naruto nº 50/72 sigue las aventuras del ninja adolescente en la serie principal, sin adaptar una película. Boruto nº 13/20 pasa a la secuela con Isshiki asaltando la Villa de la Hoja.",
+      "texto": "Naruto Anime Comic La Torre Perdida comparte el formato de película adaptada a manga dentro del mismo universo ninja. Naruto nº 50 sigue en cambio la serie principal del ninja adolescente, con una continuidad más larga que esta historia de venganza.",
       "evidencias": [
         "afines_catalogo",
         "sinopsis_editorial"
       ],
       "enlaces": [
-        "isbn-9788415866503",
-        "isbn-9788491747635"
+        "isbn-9788411612388"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "a5a9db79e4c74dfe",
+  "fuente_hash": "a36db05672727a1f",
   "origen": "meta-web"
 }

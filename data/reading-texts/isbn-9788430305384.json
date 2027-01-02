@@ -4,36 +4,39 @@
   "bloques": [
     {
       "modulo": "para_quien",
-      "texto": "Edición de 1978 en Biblioteca Sopena, pensada para quienes buscan el texto de Francisco de Quevedo en formato económico. Su brevedad de 172 páginas facilita una lectura directa sin aparato moderno.",
+      "texto": "Se recomienda a los lectores de Francisco de Quevedo que buscan Los sueños en una edición popular y breve. El volumen de Ramón Sopena, Biblioteca Sopena 538, se publicó en Barcelona en 1978 y suma 172 páginas en tapa blanda, un formato sencillo para tener el texto a mano.",
       "evidencias": [
-        "editorial",
+        "sinopsis_editorial",
         "numero_paginas",
-        "autores",
-        "sinopsis_editorial"
+        "formatos_disponibles"
       ]
     },
     {
       "modulo": "encaje_documentado",
-      "texto": "Reúne piezas satíricas de Quevedo centradas en el contraste moral y la caricatura social. El interés de la lectura descansa en el ingenio verbal y el desengaño de su época.",
+      "texto": "La propuesta es leer a Quevedo en la Biblioteca Sopena 538, una colección de bolsillo de 1978, sin un aparato extenso que distraiga del texto. Sus 172 páginas y su clasificación en humor lo sitúan como una lectura breve y directa dentro de su obra.",
       "evidencias": [
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas",
+        "genero_amazon"
       ]
     },
     {
       "modulo": "lecturas_afines",
-      "texto": "A diferencia de El buscon, aquí la sátira prescinde del arco biográfico de un pícaro en ruta. Con Poema al pedo comparte la burla descarnada, pero amplía el repertorio en prosa.",
+      "texto": "Poema al pedo es un álbum ilustrado por Miguel Ángel Díez con la ironía y el humor de Quevedo. Los sueños se lee en texto de 172 páginas de Sopena, mientras que Recetario de infortunios lo pone a traducir un texto de Séneca.",
       "evidencias": [
         "afines_catalogo",
-        "sinopsis_editorial"
+        "sinopsis_editorial",
+        "numero_paginas"
       ],
       "enlaces": [
-        "isbn-9788418488764"
+        "isbn-9788418488764",
+        "isbn-9791387789497"
       ]
     }
   ],
   "descartados": [],
   "version": 3,
   "encargo": 2,
-  "fuente_hash": "26d7eebe47d9df6e",
-  "origen": "gemini-web"
+  "fuente_hash": "78c934b15d4a2520",
+  "origen": "meta-web"
 }
