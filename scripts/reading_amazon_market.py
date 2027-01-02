@@ -38,7 +38,7 @@ AMAZON_DAILY_LIMIT=8640
 # them is dropped here, so one odd Amazon price cannot fail the whole publication.
 PRICE_MIN_CENTS,PRICE_MAX_CENTS=100,100000
 # Un Kindle a 0,99 € es un precio de promoción real y se descartaba por «raro»: «El tao para ti» (11/12). Solo el digital.
-DIGITAL_PRICE_MIN_CENTS=99
+DIGITAL_PRICE_MIN_CENTS=50
 BINDINGS={'paperback':'tapa-blanda','tapa blanda':'tapa-blanda','mass market paperback':'tapa-blanda',
           'libro de bolsillo':'bolsillo','hardcover':'tapa-dura','tapa dura':'tapa-dura',
           'kindle':'ebook','formato kindle':'ebook','kindle edition':'ebook','version kindle':'ebook',

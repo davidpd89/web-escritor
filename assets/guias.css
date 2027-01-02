@@ -1,0 +1,11 @@
+/* Guías de /recursos/: encima de entrevista.css y piktochart.css; añade la rejilla de productos. */
+#contenido.solapa .g-rejilla{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(12rem,1fr));gap:var(--space-5);margin:var(--space-5) 0;padding:0}
+#contenido.solapa .g-rejilla li{display:flex;flex-direction:column;align-items:flex-start;margin:0;padding-bottom:var(--space-4);border-bottom:1px solid var(--petroleo)}
+#contenido.solapa .g-rejilla img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff}
+#contenido.solapa .g-rejilla h3{font-size:1.35rem!important;margin:var(--space-3) 0 var(--space-2)}
+#contenido.solapa .g-rejilla p{margin:0 0 var(--space-3);font-size:var(--text-base);line-height:1.5}
+#contenido.solapa .g-rejilla .solapa-boton{margin-top:auto}
+#contenido.solapa .g-enlace{font-weight:700;color:var(--azul)}
+#contenido.solapa .g-dudas{margin:var(--space-6) 0;padding:var(--space-5);background:var(--cielo)}
+#contenido.solapa .g-dudas>:last-child{margin-bottom:0}
+@media (max-width:30rem){#contenido.solapa .g-rejilla{grid-template-columns:1fr}}

@@ -25,11 +25,24 @@ import entrevistas
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def sin_circulo(foto: Image.Image) -> Image.Image:
+    """Un avatar redondo guardado en cuadrado (Goodreads) deja las esquinas blancas: se recorta por dentro del círculo."""
+    ancho, alto = foto.size
+    blanco = lambda x, y: min(foto.getpixel((x, y))) > 245
+    esquinas = all(blanco(x, y) for x in (3, ancho - 4) for y in (3, alto - 4))
+    bordes = all(blanco(x, y) for x, y in ((ancho // 2, 3), (ancho // 2, alto - 4), (3, alto // 2), (ancho - 4, alto // 2)))
+    if abs(ancho - alto) > ancho // 20 or not esquinas or bordes:      # fondo blanco de estudio: no es un círculo
+        return foto
+    lado, largo = int(ancho * .62), int(alto * .775)      # el mayor 4:5 que cabe dentro del círculo
+    return foto.crop(((ancho - lado) // 2, (alto - largo) // 2, (ancho + lado) // 2, (alto + largo) // 2))
+
+
 def imagen(origen: Path, destino: Path, medida: tuple[int, int] | None) -> None:
     """WebP nuevo: endereza la foto del móvil y no arrastra sus metadatos (ubicación incluida). Sin medida, solo limita el tamaño."""
     with Image.open(origen) as original:
         foto = ImageOps.exif_transpose(original).convert('RGB')
     if medida:
+        foto = sin_circulo(foto)
         foto = ImageOps.fit(foto, medida, Image.Resampling.LANCZOS, centering=(.5, .35))
     else:
         foto.thumbnail((800, 1200), Image.Resampling.LANCZOS)
