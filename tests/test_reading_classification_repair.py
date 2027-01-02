@@ -182,11 +182,11 @@ class RepairTests(unittest.TestCase):
 
 
 class RetiradosDeLaWebTests(unittest.TestCase):
-    """Un autopublicado sigue 'publicado' en los datos pero no tiene página: la suya se quita antes de la build (27/12)."""
+    """Un libro con el título provisional sigue 'publicado' en los datos pero no tiene página: la suya se quita (27/12)."""
 
-    def test_autopublicado_pierde_su_ficha(self):
-        libros = [{'id': s, 'slug': s, 'estado': 'publicado', 'titulo': s.title(), 'autores': [], 'editorial': 'Sello',
-                   'portada': f'/assets/images/{s}.webp', 'autopublicado': s == 'fuera'} for s in ('dentro', 'fuera')]
+    def test_sin_sitio_en_la_web_pierde_su_ficha(self):
+        libros = [{'id': s, 'slug': s, 'estado': 'publicado', 'titulo': 'Untitled4687' if s == 'fuera' else s, 'autores': [], 'editorial': 'Sello',
+                   'portada': f'/assets/images/{s}.webp'} for s in ('dentro', 'fuera')]
         with tempfile.TemporaryDirectory() as tmp:
             for s in ('dentro', 'fuera'):
                 ficha = Path(tmp) / f'recomendaciones/libros/{s}/index.html'
