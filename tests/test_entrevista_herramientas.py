@@ -22,6 +22,11 @@ LEIDO = {'titulo': 'El faro', 'formato': 'Formato: Tapa blanda', 'portada': 'htt
 
 
 class Herramientas(unittest.TestCase):
+    def test_adjunto_con_nombre_interminable_cabe_en_windows(self):
+        import entrevista_bajar
+        largo = entrevista_bajar.nombre_seguro('61bw' * 80 + '.jpg', set())
+        self.assertTrue(largo.endswith('.jpg') and len(largo) <= 80)
+
     def test_las_tres_imagenes_salen_a_su_medida(self):
         foto, portada = Image.new('RGB', (800, 1000), 'gray'), Image.new('RGB', (500, 800), 'red')
         for forma, medida in (('enlace', (1200, 630)), ('publicacion', (1080, 1350)), ('historia', (1080, 1920))):

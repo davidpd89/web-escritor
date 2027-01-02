@@ -27,12 +27,32 @@ def sin_cita(texto: str) -> str:
 def nombre_seguro(nombre: str, usados: set) -> str:
     nombre = re.sub(r'[^\w.\- ]', '_', nombre).strip('. ') or 'adjunto'
     base, punto, ext = nombre.rpartition('.')
+    if punto and len(nombre) > 80:      # una imagen copiada de Amazon pasa de los 260 caracteres de ruta de Windows
+        base, ext = base[:60], ext[:10]
+        nombre = f'{base}.{ext}'
     n = 1
     while nombre.lower() in usados:      # dos «image.png» no se pisan
         n += 1
         nombre = f'{base}-{n}.{ext}' if punto else f'{ext}-{n}'
     usados.add(nombre.lower())
     return nombre
+
+
+def desplegar(pagina) -> None:
+    """Abre los mensajes plegados del hilo, de uno en uno: al abrir uno, los demás cambian de posición y una lista
+    tomada antes dejaba de existir (hilos de Marisol, 02/01, 45 s colgado y sin bajar nada)."""
+    plegados = pagina.locator('div.kv:visible')
+    for _ in range(30):
+        antes = plegados.count()
+        if not antes:
+            return
+        try:      # Gmail mueve el mensaje mientras lo pinta y el clic normal esperaba 45 s a que se estuviera quieto
+            plegados.first.click(force=True, timeout=5000)
+        except Exception:
+            plegados.first.dispatch_event('click')
+        pagina.wait_for_timeout(1500)
+        if plegados.count() >= antes:      # no se abre: seguir con lo que hay, sin insistir
+            return
 
 
 def baja(ctx, pagina, de: str, cuenta: int) -> tuple[list[str], list[tuple[str, str]], str]:
@@ -51,9 +71,7 @@ def baja(ctx, pagina, de: str, cuenta: int) -> tuple[list[str], list[tuple[str, 
         pagina.wait_for_timeout(6000)
         pagina.locator('tr.zA:visible span.bog').nth(n).click()
         pagina.wait_for_timeout(8000)
-        for plegado in pagina.locator('div.kv:visible').all():
-            plegado.click()
-            pagina.wait_for_timeout(1500)
+        desplegar(pagina)
         mensajes = pagina.locator('div.adn.ads')
         for i in range(mensajes.count()):
             mensaje = mensajes.nth(i)
