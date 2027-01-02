@@ -5467,6 +5467,12 @@ def regalos_de_mundo(autores):
     return ''
 
 
+def guia_de_idiomas(b):
+    if any(g['nombre'] == 'Idiomas extranjeros' for g in amazon_genres(b)):
+        return '<p class="catalogue-end"><a class="text-action" href="/recursos/aprender-idiomas-leyendo/">Cómo aprender un idioma leyendo</a></p>'
+    return ''
+
+
 @con_dueno(1)
 def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con hash idéntico pendiente)
     canonical=SITE+url(b)
@@ -5527,7 +5533,7 @@ def render_book(data,b,template):  # skipcq: PY-R1000 (orden P2-1: refactor con 
     main+=ficha_pestanas(tabs)
     main+=saga_row+compare+ediciones+edition_data_section(b,technical_rows(data,b))+screen+review+places+near+genre_channel_cta(channel,'book')+author_carousel(data,b)+(author_about(b) or more_author_link(data,b))
     main+=(related if viewed else '')+parecidos_link(data,b)+sold
-    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+'</main>'
+    main+=book_faq_html(b,data,own_text_section(b,data)+start_reading(data,b),compare_faq+isbn_facts_block(data,b)+extra+editorial_signals(b))+regalos_de_mundo(b['autores'])+guia_de_idiomas(b)+'</main>'
     authors=author_records()
     work_props=work_schema(b,anchor)
     saga=book_saga(b,authors,data)
@@ -7532,7 +7538,7 @@ def render_author(a,data,books,template,all_authors=(),anchor=None,page_number=1
         body=books_html
     main=('<main id="contenido" tabindex="-1" class="v1-main reading-catalogue bk bk-perfil" data-family="recomendaciones">'+ficha_migas(crumbs)
           +hero+tabs+body+faq_html+'<div class="catalogue-end"><a class="text-action" href="'+AUTHORS_BASE+'">Ver todos los autores</a> <a class="text-action" href="/recomendaciones/">Explorar todos los libros</a></div>'
-          +(author_photo_credit_line(a) if photo and a.get('foto') else '')+'</main>')
+          +(author_photo_credit_line(a) if photo and a.get('foto') else '')+(regalos_de_mundo([a['nombre']]) if first else '')+'</main>')
     person={'@type':'Organization' if es_organizacion(a) else 'Person','@id':base+'#person','name':a['nombre'],'url':base,'description':bio}
     if a.get('nacimiento'):
         person['birthDate']=a['nacimiento']
@@ -10958,7 +10964,8 @@ def persona_hub_spec(oficio, data=None):
     return {'key': oficio, 'hub_class': 'catalogue-authors-hub catalogue-oficio-hub', 'base': o['base'], 'noun_one': uno, 'noun_many': muchos, 'todos': todos,
             'crumb': o['muchos'], 'h1': o['muchos'], 'h2': ('Las ' if oficio == 'narradores' else 'Los ') + muchos, 'quiz': '', 'min_owners': 2, 'fechas': False,
             'lead': ('Solo salen quienes tienen al menos dos películas o series basadas en libros del catálogo. En la página de cada persona están todas, con los libros de los que salen.' if pantalla else
-                     f'Solo salen quienes tienen al menos {oficios_libro.MIN_OBRAS} obras en el catálogo. En la página de cada persona están todas, con sus autores.'),
+                     f'Solo salen quienes tienen al menos {oficios_libro.MIN_OBRAS} obras en el catálogo. En la página de cada persona están todas, con sus autores.')
+                    + (' ¿Traduces? <a href="/recursos/traductor-autonomo-clientes-directos/">Cómo conseguir clientes directos</a>.' if oficio == 'traductores' else ''),
             'search_label': 'Buscar por nombre, película, serie o libro' if pantalla else 'Buscar por nombre, autor, título o ISBN',
             'search_placeholder': 'Nombre, película o libro' if pantalla else 'Nombre, autor o libro', 'title': titulo + ' | David Porto Díaz',
             'description': '{n} personas ' + ('con dos o más películas o series basadas en libros del catálogo, ' + que + ' y los libros de cada una.' if pantalla else 'en la lista: ' + que + '.'),
