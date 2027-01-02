@@ -39,6 +39,7 @@ def tramos(texto: str) -> set[tuple[str, ...]]:
 def frase(texto: str) -> str:
     """La frase que mejor identifica la respuesta: de 8 a 14 palabras y con las palabras más largas."""
     candidatas = []
+    texto = re.sub(r'«[^»]*»', '. ', texto)      # un título de libro sale en cualquier tienda: no es texto copiado
     for trozo in re.split(r'(?<=[.!?…])\s+|\n+|[:;()«»"“”]|\s[—–]\s', texto):
         p = trozo.split()
         if len(p) >= TRAMO:
