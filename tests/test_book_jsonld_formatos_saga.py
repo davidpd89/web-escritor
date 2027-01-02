@@ -42,7 +42,7 @@ def book_node(html):
     """Book de primer nivel del primer ld+json; el bloque entero tiene que ser JSON válido."""
     blocks = re.findall(r'<script type="application/ld\+json">([\s\S]*?)</script>', html)
     graphs = [json.loads(x) for x in blocks]  # falla el test si algún bloque no parsea
-    return next(n for n in graphs[0]['@graph'] if n['@type'] == 'Book')
+    return next(n for n in graphs[0]['@graph'] if n['@type'] in ('Book', ['Book', 'Product']))
 
 
 def render(b, authors=()):

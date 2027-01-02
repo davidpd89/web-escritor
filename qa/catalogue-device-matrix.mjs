@@ -83,7 +83,7 @@ try {
     const ficha = await open(profile, fichaPath);
     check(await ficha.page.locator('h1').isVisible(), 'la ficha no muestra el título');
     check(await overflow(ficha.page) <= 0, `scroll horizontal en la ficha (${await overflow(ficha.page)} px)`);
-    const book = await ficha.page.evaluate(() => [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(s => JSON.parse(s.textContent)['@graph'] || []).find(n => n['@type'] === 'Book') || null);
+    const book = await ficha.page.evaluate(() => [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap(s => JSON.parse(s.textContent)['@graph'] || []).find(n => [].concat(n['@type']).includes('Book')) || null);
     check(book && /^97[89]\d{10}$/.test(book.isbn || '') && book.name && book.author?.length, 'la ficha no publica un Book con ISBN, título y autoría');
     const detail = await perf(ficha.page);
     check(detail.cls <= budget.cls, `CLS de la ficha ${detail.cls}`);

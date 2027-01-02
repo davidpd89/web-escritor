@@ -62,7 +62,7 @@ class JsonLdIdentityParity(unittest.TestCase):
             parser.feed(path.read_text(encoding='utf-8'))
             try:
                 books = [node for block in parser.blocks for node in nodes(json.loads(block))
-                         if node.get('@type') == 'Book' and node.get('url') == f'{SITE}/recomendaciones/libros/{book["slug"]}/']
+                         if node.get('@type') in ('Book', ['Book', 'Product']) and node.get('url') == f'{SITE}/recomendaciones/libros/{book["slug"]}/']
             except ValueError as exc:
                 bad[book['id']] = f'JSON-LD ilegible: {exc}'
                 continue

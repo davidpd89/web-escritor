@@ -120,7 +120,7 @@ class ExternalRatingOutOfJsonLdTest(unittest.TestCase):
         book = synthetic_book()
         self.write_reviews([review('r1', 5, book), review('r2', 2, book)])
         blocks = jsonld_blocks(self.render(book))
-        books = [v for k, v in walk(blocks) if k == '@graph' for v in v if v.get('@type') == 'Book']
+        books = [v for k, v in walk(blocks) if k == '@graph' for v in v if v.get('@type') in ('Book', ['Book', 'Product'])]
         self.assertEqual(len(books), 1)
         node = books[0]
         self.assertEqual(node['aggregateRating'], {'@type': 'AggregateRating', 'ratingValue': 3.5, 'ratingCount': 2,

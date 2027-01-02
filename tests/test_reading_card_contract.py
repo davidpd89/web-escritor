@@ -112,7 +112,7 @@ class CardContractTest(unittest.TestCase):
                 # El catálogo no crea fichas de autor ni de sello: sin ficha, el nombre va en texto plano.
                 exige(authors.group(1).count('<a ') == sum(n in known_authors for n in b['autores']), 'enlaces de autor')
                 ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page, re.S).group(1))
-                exige(next(x for x in ld['@graph'] if x['@type'] == 'Book')['isbn'] == b['isbn13'], 'isbn del JSON-LD')
+                exige(next(x for x in ld['@graph'] if x['@type'] in ('Book', ['Book', 'Product']))['isbn'] == b['isbn13'], 'isbn del JSON-LD')
                 exige('aggregateRating' not in json.dumps(ld), 'sin aggregateRating')
                 if b.get('editorial_slug') or b.get('editorial_catalogo_slug'):
                     publisher = '/recomendaciones/editoriales/' + (b.get('editorial_catalogo_slug') or b['editorial_slug']) + '/'

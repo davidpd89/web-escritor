@@ -114,7 +114,7 @@ with tempfile.TemporaryDirectory() as tmp:
     assert 'rel="sponsored nofollow noopener noreferrer"' in book
     assert 'Criterio editorial y afiliación' in book
     assert 'compras adscritas' not in book and 'Esta comprobación no implica' not in book
-    assert '"@type": "Book"' in book and '"@type": "BreadcrumbList"' in book
+    assert '"Book"' in book and '"@type": "BreadcrumbList"' in book
     assert 'aggregateRating' not in book and '"@type": "Review"' not in book
     assert 'og:image" content="' + m.SITE + b['portada_local'] in book
     assert 'data-catalogue-speak' not in book and '<audio' not in book and 'Referencia técnica externa' in book
