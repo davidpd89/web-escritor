@@ -72,8 +72,11 @@ def _plain(texto):
 
 @functools.lru_cache(maxsize=1 << 17)
 def nombre_serie(texto):
-    """Clave de una serie: sin tildes, rótulos («Serie…», «Libro») ni artículo inicial. '' si no queda un nombre."""
-    t = re.sub(r'[^a-z0-9]+', ' ', _plain(texto)).strip()
+    """Clave de una serie: sin tildes, rótulos («Serie…», «Libro»), coletilla de tienda ni artículo inicial. '' si no
+    queda un nombre. La coletilla se quita aquí y en `nombre_visible`: si solo la quita una, el nombre limpio se descarta
+    y se enseña la clave («Rey de internet 3 volumenes», 02/01/2027)."""
+    texto = texto.strip()
+    t = re.sub(r'[^a-z0-9]+', ' ', _plain(COLETILLA.sub('', texto) or texto)).strip()
     t = ROTULO.sub('', t).strip()
     t = ARTICULO.sub('', GENERICO.sub('', t)).strip()
     return t if len(t) >= 3 else ''
@@ -230,19 +233,27 @@ def _sin_enlaces(texto):
     return frozenset(nombre_serie(texto).split()) - ENLACES
 
 
+def _es_solo_la_entrega(titulo, serie):
+    """¿El título no dice nada más que `serie` y su número? Entonces puede ser el nombre del libro y no el de la serie."""
+    resto = re.sub(r'\([^()]*\)', ' ', titulo.replace(serie, ' ', 1))
+    return not any(w not in DETRAS for w in re.findall(r'[^\W\d_]{2,}', resto.lower()))
+
+
 def series_de_edicion(libros):
     """{(autor, nombre de Amazon): nombre de la serie} cuando Amazon llama a la serie como a una edición de su primer tomo.
 
     «Especial The Striker Dioses juego» eran los dos primeros tomos de «Dioses del juego» (02/01/2027): la ficha de la
     autora enseñaba dos sagas. El nombre bueno es el que dicen los títulos, y todas sus palabras tienen que estar en el malo.
-    Igual si la llama como a un género («Infantil/Juvenil»), siempre que sus títulos digan una sola serie."""
-    malos = {}
+    Igual si la llama como a un género («Infantil/Juvenil»), siempre que sus títulos digan una sola serie, y que sea la
+    serie: «La batalla del grial (II)» y «Wilf salva el mundo. Libro 1» solo dicen el título de ese libro. Lo prueba que
+    la lleven dos números distintos o que el título diga algo más («La promesa del dragón (Seis grullas, 2)»)."""
+    malos, pruebas = {}, {}
     for libro in libros:
         nombre = (libro.get('saga_amazon') or {}).get('nombre') or ''
         if libro.get('autores') and (ES_EDICION.search(nombre_serie(nombre)) or es_genero(nombre_serie(nombre))):
             malos.setdefault(libro['autores'][0], {}).setdefault(nombre, {})
     for libro in libros:
-        for nombre, dichos in malos.get((libro.get('autores') or [None])[0], {}).items():
+        for nombre, dichos in malos.get(autor_de(libro), {}).items():
             dicho = _dice(libro.get('titulo') or '')
             if es_genero(nombre_serie(nombre)):  # un género no se parece a la serie: solo valen los títulos que lo llevan
                 vale = dicho and (libro.get('saga_amazon') or {}).get('nombre') == nombre and not es_genero(dicho[0])
@@ -251,9 +262,28 @@ def series_de_edicion(libros):
             if vale:
                 visible = nombre_visible(dicho[2])
                 dichos[visible] = dichos.get(visible, 0) + 1
+                prueba = dicho[1] if _es_solo_la_entrega(libro['titulo'], dicho[2]) else 'otro texto'
+                pruebas.setdefault((autor_de(libro), nombre), set()).add(prueba)
     return {(autor, nombre): min(dichos, key=lambda d: (-dichos[d], d))
             for autor, suyos in malos.items() for nombre, dichos in suyos.items()
-            if dichos and (len({nombre_serie(d) for d in dichos}) == 1 or not es_genero(nombre_serie(nombre)))}
+            if dichos and (not es_genero(nombre_serie(nombre)) or (len({nombre_serie(d) for d in dichos}) == 1
+                           and (len(pruebas[autor, nombre]) > 1 or 'otro texto' in pruebas[autor, nombre])))}
+
+
+def autor_de(libro):
+    return (libro.get('autores') or [None])[0]
+
+
+def _serie_buena(libro, series):
+    """El nombre que `series_de_edicion` da a este libro, o None. El género de Amazon («Juvenil») lo comparten también los
+    libros sueltos del autor: ahí solo vale para los que nombran la serie en su título."""
+    nombre = (libro.get('saga_amazon') or {}).get('nombre')
+    buena = series.get((autor_de(libro), nombre))
+    if buena and es_genero(nombre_serie(nombre)):
+        serie = re.compile(r'\b' + r'\W+'.join(map(re.escape, nombre_serie(buena).split())) + r'\b')
+        if not serie.search(_plain(libro.get('titulo') or '')):
+            return None
+    return buena
 
 
 def corrige_numeros(libros):
@@ -261,7 +291,7 @@ def corrige_numeros(libros):
     cambiados, series = 0, series_de_edicion(libros)
     for libro in libros:
         saga = libro.get('saga_amazon')
-        if saga and (buena := series.get(((libro.get('autores') or [None])[0], saga.get('nombre')))):
+        if saga and (buena := _serie_buena(libro, series)):
             libro['saga_amazon'] = saga = {k: v for k, v in {**saga, 'nombre': buena}.items() if k != 'total'}  # contaba solo esa edición
             cambiados += 1
         if saga and (nueva := saga_corregida(libro.get('titulo') or '', saga)) != saga:
