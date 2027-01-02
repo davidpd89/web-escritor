@@ -9,6 +9,8 @@ del citado ya puesta, para que cambiar el CSS cambie también la del JS (orden t
 Motivo (10/12/2026): dos PR que tocan assets chocaban siempre en los `?v=N` de HTML, generadores y
 asset-version-hashes.json (#2075: 20 ficheros en conflicto solo por versiones). La fase 2 retira el bump manual.
 
+A los sprites de iconos (`<use href="….svg#id">`) se les añade el `?v=` aunque en el repo no lo lleven.
+
 Lo que no se resuelve a un fichero del dist (URL externa, asset inexistente, plantilla `?v=${…}`) se deja igual.
 Es idempotente: aplicarlo dos veces da el mismo dist.
 
@@ -18,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import heapq
 import re
 import sys
 from pathlib import Path
@@ -34,10 +37,18 @@ VERSION_RE = re.compile(r'\?v=(?P<v>[A-Za-z0-9_.-]+)(?![\w.%$+{-])')
 RUTA = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789_./~-')
 ASSET_RE = re.compile(r'[A-Za-z0-9_./~-]*[A-Za-z0-9_-]\.(?:css|js|mjs)')
 ANTES_RE = re.compile(r'[\w./~:%-]')
+# Sprites (`<use href="/assets/iconos.svg#id">`): van sin `?v=` en el repo y se les pone aquí. Sin él, quien guardaba
+# el sprite anterior no encontraba un icono nuevo y el botón salía vacío (WhatsApp, 01/01/2027).
+SPRITE_RE = re.compile(r'<use\s+(?:xlink:)?href="(?P<ref>[A-Za-z0-9_./~-]+\.svg)(?:\?v=(?P<v>[A-Za-z0-9_.-]+))?(?=#)')
 
 
 def citas(texto: str):
-    """(inicio, fin, ref, v) de cada `<asset>?v=<valor>`, en orden."""
+    """(inicio, fin, ref, v) de cada cita a un asset, en orden. `v` es None en un sprite que aún no lleva versión."""
+    sprites = ((m.start('ref'), m.end(), m['ref'], m['v']) for m in SPRITE_RE.finditer(texto))
+    return heapq.merge(_citas_con_version(texto), sprites)
+
+
+def _citas_con_version(texto: str):
     hasta = 0
     for m in VERSION_RE.finditer(texto):
         ini = m.start()

@@ -19,7 +19,7 @@ def guia(b) -> dict:
         'descripcion': ('Cómo elegir lecturas por nivel (A1 a C2), qué hacer con las palabras nuevas y cómo practicar la '
                         'conversación que los libros no dan. Inglés, francés, alemán, italiano y más.'),
         'frase': 'Los libros dan vocabulario y oído de la frase. Hablar hay que practicarlo aparte.',
-        'retrato': None,
+        'retrato': ('idiomas/lingzio', 'Profesora ante una pizarra con los idiomas que enseña Lingzio'),
         'acciones': '<a class="solapa-boton" href="#metodo">El método</a><a class="solapa-boton pk-boton2" href="#practicar">Practicar</a>',
         'entradilla': ('Leer en otro idioma es la forma más agradable de aprenderlo, si el libro está a tu altura. Demasiado '
                        'difícil y se abandona en la página diez.'),
