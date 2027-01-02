@@ -91,6 +91,7 @@ def centrado(cara: tuple[int, int] | None, ancho: int, alto: int, hueco_ancho: i
     arriba, abajo = cara
     margen = round((abajo - arriba) * .45)      # pelo y frente, que el detector deja fuera
     corte = min((arriba + abajo) // 2 - round(ventana * .42), arriba - margen)
+    corte = max(corte, min(abajo + margen // 2 - ventana, arriba))      # y la barbilla con aire, sin perder la frente
     return max(0, min(corte, alto - ventana)) / (alto - ventana)
 
 
