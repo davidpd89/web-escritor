@@ -779,7 +779,7 @@ class Comprobar(unittest.TestCase):
         self.assertEqual(len(nombres), len(set(nombres)))
         for c in config['comprobaciones']:
             self.assertEqual(sum(k in c for k in ('tarea', 'patron', 'local', 'workflow', 'main_rojo', 'racha_main',
-                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco',
+                                                'pr_atascada', 'pr_dirty', 'cupo_workers', 'bugs_web', 'slo_ci', 'disco', 'max_mb', 'max_repo_gb',
                                                 'frescura', 'relanzar_despliegue', 'carga_publicada',
                                                 'relanzar_construccion',
                                                 'hueco_novedades', 'veredicto_main')), 1, c)

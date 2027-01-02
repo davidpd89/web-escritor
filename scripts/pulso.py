@@ -732,6 +732,28 @@ def chequear_disco(c, t, libre=None):
     return gb >= c.get('minimo_gb', 10), f'{gb:.1f} GB libres en {ruta} (aviso por debajo de {c.get("minimo_gb", 10)} GB)'
 
 
+def chequear_tamano(c, t, repo=None):
+    """GitHub rechaza un fichero de 100 MB y la publicación entera con él: ninguno de main puede acercarse
+    (data/reading-amazon-audit.json iba por 61 MB el 02/01/2027, ~1,2 KB por libro). Y el .git local, que llegó a
+    26 GB sin mantenimiento automático."""
+    repo = repo or ROOT
+    def git(*args):
+        return subprocess.run(['git', '-C', str(repo), *args], capture_output=True, text=True, encoding='utf-8',
+                              check=True, timeout=300).stdout
+    if 'max_repo_gb' in c:
+        campos = dict(l.split(': ', 1) for l in git('count-objects', '-v').splitlines() if ': ' in l)
+        gb = (int(campos.get('size-pack', 0)) + int(campos.get('size', 0))) * 1024 / 1e9
+        return gb < c['max_repo_gb'], f'.git ocupa {gb:.0f} GB (aviso desde {c["max_repo_gb"]} GB: reempaquetar)'
+    ficheros = []
+    for linea in git('ls-tree', '-r', '-l', c.get('ref', 'origin/main')).splitlines():
+        datos, ruta = linea.split('\t', 1)
+        tam = datos.split()[-1]
+        if tam.isdigit():
+            ficheros.append((int(tam) / 1e6, ruta))
+    mb, ruta = max(ficheros, default=(0, ''))
+    return mb < c['max_mb'], f'fichero mayor de main: {ruta} {mb:.0f} MB (aviso desde {c["max_mb"]} MB; GitHub corta en 100)'
+
+
 def chequear_frescura(c, t, raiz=None):
     """Frescura de un campo de fecha en los libros publicados del catálogo (data/reading-catalogue/libros/).
 
@@ -1230,6 +1252,8 @@ def comprobar(config, estado, t, tarea=None, exito=None, locales=None, cupo=None
                 resultados[n] = (bien, texto)
             elif 'disco' in c:
                 resultados[n] = chequear_disco(c, t)
+            elif 'max_mb' in c or 'max_repo_gb' in c:
+                resultados[n] = chequear_tamano(c, t)
             elif 'frescura' in c:
                 resultados[n] = chequear_frescura(c, t)
             elif 'carga_publicada' in c:
