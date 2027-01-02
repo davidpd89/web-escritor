@@ -99,7 +99,7 @@
    "_motivo": "23/12: el barrido de Libros/castellano va en 1 pestaña del mismo Edge 9275, en un hilo de reading-amazon-audit.py run --barrido 1 (tarea web-escritor-amazon); escribe en su bucle.log y en .local/amazon-barrido del checkout principal. La línea «páginas N vuelta» solo sale si avanzó.",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "barrido",
-   "pausa": "altas-en-pausa",
+   "pausa": "vuelta-del-dia",
    "max_horas": 1
   },
   {
@@ -107,7 +107,7 @@
    "_motivo": "23/12: importar_barrido corre dentro del mismo bucle (amazon_listados.Barredor.fondo_al_listado) cada 3 h y otra vez desde las 21:30 UTC, antes de la carga de las 22:17 UTC; sin ella la carga solo veía lo importado a medianoche.",
    "ruta": "C:/GIT/wt-amazon-edge-lector/.local/amazon-edge/bucle.log",
    "patron": "importar_barrido",
-   "pausa": "altas-en-pausa",
+   "pausa": "vuelta-del-dia",
    "max_horas": 7
   },
   {

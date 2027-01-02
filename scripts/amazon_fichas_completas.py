@@ -329,6 +329,8 @@ class Nuevos:
         r = self.registro.get(isbn)
         if not r:
             return True
+        if r['estado'] == 'autopublicado':  # la regla se quitó (02/01/2027): sin ficha guardada que juzgar, se relee
+            return True
         dias = (hoy - date.fromisoformat(r['fecha'])).days
         if r['estado'] == 'sin_portada' and not portada_real((fila or {}).get('imagen')):
             return False

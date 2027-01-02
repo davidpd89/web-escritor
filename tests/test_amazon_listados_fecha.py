@@ -11,7 +11,8 @@ LIBRO = {'id': 'x', 'isbn13': ISBN}
 
 
 def fila(asin=None, fecha='2027-02-14', visto='2027-01-02'):
-    return {'asin': asin or isbn10(ISBN), 'visto': visto, 'fecha': fecha, 'formato': 'Tapa blanda', 'precio_centimos': 1990}
+    return {'asin': asin or isbn10(ISBN), 'visto': visto, 'fecha': fecha, 'formato': 'Tapa blanda', 'precio_centimos': 1990,
+            'fecha_propia': 1}
 
 
 def ficha(isbn=ISBN):
@@ -32,3 +33,17 @@ def test_otro_formato_otra_edicion_o_una_tarjeta_vieja_no_la_tocan():
     assert leida(ficha(), fila(asin='B0ABCDEFGH'))['fecha_publicacion'] == '2027-01-14'
     assert leida(ficha('9788400000004'), fila())['fecha_publicacion'] == '2027-01-14'
     assert leida(ficha(), fila(visto='2026-12-01'))['fecha_publicacion'] == '2027-01-14'
+
+
+def test_sin_marca_de_fecha_propia_o_de_relleno_no_se_toca():
+    sin_marca = {k: v for k, v in fila().items() if k != 'fecha_propia'}
+    assert leida(ficha(), sin_marca)['fecha_publicacion'] == '2027-01-14'
+    assert leida(ficha(), fila(fecha='1900-01-01'))['fecha_publicacion'] == '2027-01-14'
+
+
+def test_la_tarjeta_kindle_no_presta_su_fecha_al_papel():
+    import amazon_listados
+    tarjeta = {'asin': 'B0ABCDEFGH', 'titulo': 'Libro', 'fecha': '2027-03-01',
+               'formatos': [{'asin': isbn10(ISBN), 'nombre': 'Tapa blanda'}]}
+    filas = amazon_listados.libros({'tarjetas': [tarjeta]}, '1', '2027-01-02')
+    assert filas[0] and not any(f.get('fecha_propia') for f in filas[0].values())

@@ -463,7 +463,7 @@ def barrer(pestanas=4, puerto=9290, horas=None, out=None, perfil=None, cerrar_ed
                     coord.nueva_vuelta()
                 elif time.time() - aviso_espera > AVISO_ESPERA_S:
                     # Se repite cada hora para que el pulso vea una parada a propósito y no un barrido colgado.
-                    log(f'vuelta de hoy terminada, la siguiente mañana; {coord.resumen()}')
+                    log(f'vuelta de hoy terminada ({ahora_iso()}), la siguiente mañana; {coord.resumen()}')
                     aviso_espera = time.time()
             if time.time() - guardado > GUARDAR_S:
                 f.flush()

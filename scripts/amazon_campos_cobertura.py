@@ -19,6 +19,7 @@ import argparse
 import gzip
 import json
 import re
+import zlib
 from collections import Counter
 from datetime import date
 from pathlib import Path
@@ -55,7 +56,7 @@ def muestra_fichas(carpeta, n=MUESTRA):
     for ruta in rutas[::max(1, len(rutas) // n)][:n]:
         try:
             bloque = json.loads(gzip.decompress(ruta.read_bytes())).get('bloque')
-        except (OSError, EOFError, ValueError, AttributeError):
+        except (OSError, EOFError, ValueError, AttributeError, zlib.error):
             continue
         if isinstance(bloque, dict):
             bloques.append(bloque)

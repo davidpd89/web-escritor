@@ -220,6 +220,12 @@ class Turno(unittest.TestCase):
             otra = fc.Nuevos(None, tmp, n.fondo).registro['9788491296027']
             self.assertEqual((otra['estado'], otra['v']), ('descartado', fc.REGLAS_V))
 
+    def test_un_apartado_antiguo_por_autopublicado_se_relee(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            n, _ = self.nuevos(tmp, documento())
+            n.registro = {'9788491296027': {'estado': 'autopublicado', 'fecha': HOY, 'v': 6}}
+            self.assertTrue(n.toca('9788491296027', fc.date.fromisoformat(HOY)))
+
     def test_captcha_deja_el_libro_el_primero_y_un_fallo_no_para_la_cola(self):
         with tempfile.TemporaryDirectory() as tmp:
             n, _ = self.nuevos(tmp, documento(captcha=True))
