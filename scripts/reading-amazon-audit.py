@@ -1170,7 +1170,7 @@ def apply_records(tree, records, tag, fetch_bytes=fetch_amazon_image, convert=No
         from reading_intake_pipeline import amazon_cover_bytes as convert
     today = today or datetime.now(MADRID).date()
     data = catalogue_store.load(tree / 'data/reading-catalogue.json')
-    if filas:
+    if filas is not None:  # {} en los tests: así tampoco entran los precios por ASIN de este equipo
         records = amazon_listados_aplicar.combinar(records, filas, data['libros'], arbol)
     stats = {'formats_added': 0, 'foreign_formats_dropped': 0, 'covers_replaced': 0, 'synopses_added': 0, 'ages_added': 0, 'pvps_added': 0,
              'categories_added': 0, 'pages_added': 0, 'sagas_added': 0, 'ficha_fields': {}, 'retired': {}}

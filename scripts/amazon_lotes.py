@@ -9,6 +9,11 @@ Cada tarjeta se guarda como una fila más de los listados (amazon_listados.FONDO
 (amazon_listados_aplicar). Solo cuenta la tarjeta del libro pedido: por ISBN, por el ASIN que ya tiene en el catálogo o,
 en las tapas con ASIN B0…, por su título si no hay otro igual en el lote.
 
+Repesca (02/01/2027): 11.000 ofertas seguían sin precio porque la tarjeta del papel no lista todos los formatos. Cuando
+no queda ISBN por preguntar, se buscan sus ASIN de 16 en 16 (Amazon devuelve esos productos, de cualquier formato). Esas
+tarjetas no traen una fila completa del libro, así que su precio va aparte (amazon_listados.PRECIOS_ASIN) y no al fondo.
+El audiolibro queda fuera: la tarjeta mezcla el precio de socio con el público.
+
 Detrás de los publicados van los que la carga aparcó (`aparcados`): su tarjeta los mete en el fondo y desde ahí el lector
 de fichas los trata como a cualquiera (amazon_fichas_completas.cola_de).
 """
@@ -30,6 +35,8 @@ APARCADOS_DIAS = 30  # un aparcado visto o no encontrado no se vuelve a pregunta
 CERCA = 60       # días de alrededor de hoy que van primero
 PAGINAS_PESTANA = 100
 HECHOS = amazon_listados.LOCAL / 'lotes.json'  # {isbn13: último día en que se preguntó y Amazon no lo enseñó}
+DEPARTAMENTO = {'ebook': 'digital-text', 'tapa-blanda': 'stripbooks', 'tapa-dura': 'stripbooks', 'bolsillo': 'stripbooks'}
+SIN_PRECIO_DIAS = 30  # una oferta que Amazon no enseña o enseña sin precio no se vuelve a preguntar hasta entonces
 
 
 def aparcados(pendientes, descartados, en_catalogo):
@@ -56,8 +63,46 @@ def de_la_carga(en_catalogo):
         return []
 
 
-def url(isbns):
-    return f'https://www.amazon.es/s?i=stripbooks&k={quote("|".join(isbns))}'
+def url(pedidos, departamento='stripbooks'):
+    return f'https://www.amazon.es/s?i={departamento}&k={quote("|".join(pedidos))}'
+
+
+def sin_precio(libros, preguntados, hoy, en_cola):
+    """[(departamento, [(asin, isbn13, formato)…de LOTE en LOTE])] de las ofertas publicadas cuyo precio no se ve o
+    está a punto de caducar. Los libros que ya van en la cola por ISBN se dejan para después."""
+    dia = date.fromisoformat(hoy)
+    corte = (dia - timedelta(days=CADA_DIAS)).isoformat()
+    hace = (dia - timedelta(days=SIN_PRECIO_DIAS)).isoformat()
+    por_departamento = {}
+    for b in libros:
+        isbn = b.get('isbn13')
+        if b.get('estado') != 'publicado' or not isbn or isbn in en_cola:
+            continue
+        for o in b.get('formatos_compra') or []:
+            fmt = o.get('formato')
+            asin = asin_from_url(o.get('fuente_url') or o.get('url'))
+            if fmt not in DEPARTAMENTO or not asin:
+                continue
+            if o.get('precio_centimos') and (o.get('fecha_verificacion') or '') > corte:
+                continue
+            antes = (preguntados.get(isbn) or {}).get(fmt) or {}
+            if antes.get('asin') == asin and antes.get('visto', '') > (corte if antes.get('precio_centimos') else hace):
+                continue
+            por_departamento.setdefault(DEPARTAMENTO[fmt], []).append((asin, isbn, fmt))
+    return [(dep, pedidos[i:i + LOTE]) for dep, pedidos in sorted(por_departamento.items())
+            for i in range(0, len(pedidos), LOTE)]
+
+
+def precios_de(datos, asins):
+    """{asin: céntimos} de los `asins` pedidos que las tarjetas enseñan con precio."""
+    precios = {}
+    for t in datos.get('tarjetas') or []:
+        if t.get('patrocinado'):
+            continue
+        for f in t.get('formatos') or []:
+            if f.get('asin') in asins and (c := amazon_listados.centimos(f.get('precio'))):
+                precios.setdefault(f['asin'], c)
+    return precios
 
 
 def vistos_en_fondo(isbns, path=None):
@@ -127,6 +172,7 @@ class Lotes:
         self.extractor = amazon_listados.EXTRACTOR.read_text(encoding='utf-8')
         self.hechos = amazon_listados._leer(HECHOS, {})
         self.vistos, self.conocidos, self.cola, self.paginas = {}, set(), [], 0
+        self.precios, self.repesca = amazon_listados._leer(amazon_listados.PRECIOS_ASIN, {}), []
 
     def poner_cola(self, libros, hoy, aparcados=()):
         """Los publicados sin tarjeta de los últimos CADA_DIAS (un día si acaban de salir), los de fecha más cercana a hoy delante, y detrás los
@@ -157,13 +203,17 @@ class Lotes:
         print(f'Precios y formatos: {len(self.cola)} libros publicados y {len(por_ver)} aparcados por la carga por preguntar, '
               f'de {LOTE} en {LOTE}', flush=True)
         self.cola += por_ver
-        return len(self.cola)
+        self.repesca = sin_precio(libros, self.precios, hoy, {b['isbn13'] for b in self.cola})
+        if self.repesca:
+            print(f'Precios y formatos: {sum(len(p) for _, p in self.repesca)} ofertas sin precio por preguntar por ASIN',
+                  flush=True)
+        return len(self.cola) + sum(len(p) for _, p in self.repesca)
 
     def ultimo(self, isbn):
         return max(self.vistos.get(isbn, ''), self.hechos.get(isbn, ''))
 
     def pendiente(self):
-        return bool(self.cola)
+        return bool(self.cola or self.repesca)
 
     def leer(self, direccion):
         if self.lector.ws is None or self.paginas >= PAGINAS_PESTANA:  # una pestaña vieja acumula memoria
@@ -174,21 +224,48 @@ class Lotes:
         self.paginas += 1
         return json.loads(self.lector.evaluar(self.extractor) or '{}')
 
-    def turno(self, hoy):
-        """Una página: 'captcha', 'lote' o None si no queda nada. OSError si se pierde la pestaña (el lote sigue en cola)."""
-        if not self.cola:
-            return None
-        libros = {b['isbn13']: b for b in self.cola[:LOTE]}
+    def pagina(self, direccion):
+        """Las tarjetas de una búsqueda o None si hay captcha. OSError si se pierde la pestaña o no trae nada."""
         try:
-            datos = self.leer(url(libros))
+            datos = self.leer(direccion)
         except Exception as exc:  # noqa: BLE001 - websocket cerrado a mitad
             self.lector.cerrar()
             raise OSError(f'Edge lector: {exc!r}') from exc
         if datos.get('captcha'):
-            return 'captcha'
+            return None
         if not datos.get('tarjetas') and not datos.get('sin_resultados'):
             self.lector.cerrar()
             raise OSError('búsqueda sin tarjetas')
+        return datos
+
+    def turno_repesca(self, hoy):
+        departamento, pedidos = self.repesca[0]
+        datos = self.pagina(url([a for a, _, _ in pedidos], departamento))
+        if datos is None:
+            return 'captcha'
+        precios = precios_de(datos, {a for a, _, _ in pedidos})
+        for asin, isbn, fmt in pedidos:
+            self.precios.setdefault(isbn, {})[fmt] = {'asin': asin, 'visto': hoy,
+                                                      **({'precio_centimos': precios[asin]} if asin in precios else {})}
+        amazon_listados._escribir(amazon_listados.PRECIOS_ASIN, self.precios)
+        self.repesca = self.repesca[1:]
+        print(f'Precios y formatos por ASIN: {len(precios)} de {len(pedidos)} (quedan {len(self.repesca)} búsquedas)', flush=True)
+        return self.hecho()
+
+    def hecho(self):
+        if not self.pendiente():
+            self.lector.cerrar()
+        time.sleep(random.uniform(*self.pausa))
+        return 'lote'
+
+    def turno(self, hoy):
+        """Una página: 'captcha', 'lote' o None si no queda nada. OSError si se pierde la pestaña (el lote sigue en cola)."""
+        if not self.cola:
+            return self.turno_repesca(hoy) if self.repesca else None
+        libros = {b['isbn13']: b for b in self.cola[:LOTE]}
+        datos = self.pagina(url(libros))
+        if datos is None:
+            return 'captcha'
         impresos = {}
         filas, _ = amazon_listados.libros(datos, '', hoy, impresos)
         hechas = repartir(filas, impresos, libros)
@@ -205,7 +282,4 @@ class Lotes:
         amazon_listados._escribir(HECHOS, self.hechos)
         self.cola = self.cola[len(libros):]
         print(f'Precios y formatos: {len(hechas)} de {len(libros)} (quedan {len(self.cola)})', flush=True)
-        if not self.cola:
-            self.lector.cerrar()
-        time.sleep(random.uniform(*self.pausa))
-        return 'lote'
+        return self.hecho()

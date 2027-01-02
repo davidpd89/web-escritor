@@ -63,6 +63,7 @@ LOCAL = ROOT / '.local/amazon-listados'
 ESTADO = LOCAL / 'estado.json'
 SALIDA = LOCAL / 'amazon-listados.json'
 NOMBRE = 'amazon-listados.json'  # en la rama catalogo-estado (scripts/catalogo_estado.py, AJENOS)
+PRECIOS_ASIN = LOCAL / 'precios-asin.json'  # amazon_lotes: {isbn13: {formato: {asin, precio_centimos, visto}}}
 FONDO = LOCAL / 'fondo.jsonl'  # todas las filas del fondo de catálogo, una por línea; se compacta al subir
 CATEGORIAS = 'amazon-categorias.json'  # árbol de departamentos de Libros: nodo -> nombre y padre
 RELEASE = 'amazon-fondo'  # release de GitHub con el fondo comprimido (sin historial: se sustituye cada día)
