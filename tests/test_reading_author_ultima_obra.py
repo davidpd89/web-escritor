@@ -63,6 +63,15 @@ class UltimaObra(unittest.TestCase):
             self.assertIn('Última publicación:</span>', self.ver(libro('Suelta', '2026-09-03'), own=own))
         self.assertIn('Última publicación:</span>', self.ver(libro('Desconocida', '2026-09-03')))
 
+    def test_la_ultima_se_dice_en_su_edicion_de_espana(self):
+        """02/01: Isabel Allende salía con la edición de México teniendo la española, tres semanas anterior."""
+        mexicana = {**libro('Suelta', '2026-11-30', 'Planeta México'), 'isbn13': '9786073912345'}
+        self.assertTrue(m.extranjera(mexicana))
+        for own in (None, OWN):
+            self.assertIn('/libros/s-2026-11-04/', self.ver(mexicana, libro('Suelta', '2026-11-04'), own=own))
+        # Si no hay edición de aquí, se enseña la de fuera y se dice de dónde es.
+        self.assertIn('edición de México', self.ver(mexicana, libro('Vieja', '2026-11-04')))
+
     def test_obras_del_mismo_anio_en_el_orden_de_su_saga(self):
         self.assertEqual([w['titulo'] for w in m.obras_en_orden(OWN)], ['Vieja', 'Uno', 'Dos', 'Suelta'])
 
