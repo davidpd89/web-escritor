@@ -5472,7 +5472,9 @@ def regalos_de_mundo(autores):
 
 
 def guia_de_idiomas(b):
-    if any(g['nombre'] == 'Idiomas extranjeros' for g in amazon_genres(b)):
+    # Solo la ruta principal: como ruta secundaria entran novelas y crónicas.
+    rutas = ordered_routes(b)
+    if rutas and 'aprendizaje-y-ensenanza-de-idiomas' in (rutas[0]['gen'] or ()):
         return '<p class="catalogue-end"><a class="text-action" href="/recursos/aprender-idiomas-leyendo/">Cómo aprender un idioma leyendo</a></p>'
     return ''
 
