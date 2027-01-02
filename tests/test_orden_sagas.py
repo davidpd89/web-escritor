@@ -186,6 +186,24 @@ class NumeroImpreso(unittest.TestCase):
                           {'nombre': 'Dioses del juego', 'numero': 2}, {'nombre': 'Dragon Ball Color', 'numero': 1}])
         self.assertEqual(orden_sagas.corrige_numeros(libros), 0)
 
+    def test_un_genero_no_es_el_nombre_de_una_saga(self):
+        """«Juvenil» y «Novela infantil…» salían como sagas (02/01/2027)."""
+        for nombre in ('Juvenil', 'Novela infantil y juvenil'):
+            self.assertTrue(orden_sagas.es_genero(orden_sagas.nombre_serie(nombre)), nombre)
+        for nombre in ('La biblioteca de los muertos', 'Dioses del juego', 'Bernie Gunther'):
+            self.assertFalse(orden_sagas.es_genero(orden_sagas.nombre_serie(nombre)), nombre)
+
+    def test_una_coleccion_de_editorial_no_es_una_saga(self):
+        def de(nombre):
+            return orden_sagas.colecciones([{'titulo': 'T', 'autores': ['A'], 'estado': 'publicado', 'saga_amazon': {'nombre': nombre, 'numero': 1}}])
+        for nombre in ('La Biblioteca Rosa', 'Para descubrir a los clásicos', 'Juvenil'):
+            self.assertTrue(de(nombre), nombre)
+        self.assertFalse(de('La biblioteca de los muertos'))
+
+    def test_el_nombre_visible_pierde_la_coletilla_de_tienda_y_conserva_lo_demas(self):
+        for nombre, visto in (('Re:Zero', 'Re:Zero'), ('La batalla del grial (II)', 'La batalla del grial'), ('Bernie Gunther', 'Bernie Gunther')):
+            self.assertEqual(orden_sagas.nombre_visible(nombre), visto)
+
     def test_sin_titulo_que_nombre_la_serie_se_queda_el_de_amazon(self):
         saga = {'nombre': 'Especial Navidad Bruma', 'numero': 1}
         libros = [{'titulo': 'Nieve', 'autores': ['A'], 'saga_amazon': dict(saga)}, {'titulo': 'Lluvia (Costa 2)', 'autores': ['A']}]

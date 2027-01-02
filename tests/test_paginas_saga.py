@@ -80,6 +80,21 @@ class PaginasSagaTest(unittest.TestCase):
         ]
         return books, self.data(books)
 
+    def paginas(self, *tomos):
+        """Páginas de «Niebla» con tomos (número, firma, total)."""
+        books = [self.book(f'Niebla {n}', 'Niebla', n, authors=(firma,), total=total) for n, firma, total in tomos]
+        return [[e['numero'] for e in s['entregas']] for s in builder.amazon_sagas(self.data(books))]
+
+    def test_una_serie_repartida_en_dos_firmas_tiene_una_pagina(self):
+        """«Bernie Gunther» salía dos veces: unos tomos los firmaba «Phillip Kerr» (02/01/2027)."""
+        self.assertEqual(self.paginas((1, 'Ana Uno', 5), (2, 'Ana Uno', 5), (3, 'Ana Uno', 5), (4, 'Anna Uno', 5), (5, 'Anna Uno', 5)), [[1, 2, 3, 4, 5]])
+
+    def test_dos_series_homonimas_no_se_juntan(self):
+        iguales = [(n, firma, 3) for firma in ('Ana Uno', 'Berta Dos') for n in (1, 2, 3)]
+        self.assertEqual(self.paginas(*iguales), [[1, 2, 3]] * 2, 'repiten número')
+        self.assertEqual(self.paginas((1, 'Ana Uno', 6), (2, 'Ana Uno', 6), (3, 'Ana Uno', 6), (4, 'Berta Dos', 9), (5, 'Berta Dos', 9), (6, 'Berta Dos', 9)),
+                         [[1, 2, 3], [4, 5, 6]], 'otro total')
+
     def test_positions_without_gaps_or_duplicates(self):
         books, data = self.catalogue()
         sagas = {s['slug']: s for s in builder.amazon_sagas(data)}

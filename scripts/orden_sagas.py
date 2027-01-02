@@ -36,7 +36,22 @@ NO_ENTREGA = re.compile(r'(?:\+[\s,.:;#-]*|(?:^|\s)(?:de|del)[\s,.:;#-]*|[^\W\d_
 PACK = re.compile(r'\b(?:pack|estuche|box ?set)\b|^saga (?!.*\d)\w')
 GENERICO = re.compile(r'^(?:(?:la|el)\s+)?(?:serie|saga|trilogia|bilogia|tetralogia|coleccion)\s+(?:(?:de|del)\s+)?')
 ARTICULO = re.compile(r'^(?:la|el|los|las|the)\s+')
+# Lo que la tienda añade al nombre de la serie: «Akira Color (Nuevo PVP)», «El rey de internet (3 volúmenes)»,
+# «Inspectora Escudero. Novela policíaca negra de misterio y suspense.» (02/01/2027).
+COLETILLA = re.compile(r'[ ]*[(](?:nuevo pvp|[ivx]+|[0-9]+ vol[uú]menes)[)]|[ ]+[-–][ ]*vol[uú]menes$'
+                       r'|(?:[.]|[ ]+[-–])[ ]+(?:novela|fantas[ií]a|lectura|literatura)[ ]+(?:de|infantil|juvenil|polic[ií]aca|negra|rom[aá]ntica|hist[oó]rica)(?=[ .,]|$).*$', re.I)
+SIGLA_FINAL = re.compile(r'[ .][^ .0-9][.]$')  # «Primos S. A.»: ese punto es del nombre
+# Un «nombre de serie» hecho solo de estas palabras es un género, no una serie: Amazon llama «Infantil/Juvenil» a «Ana, la
+# de Tejas Verdes» y «Juvenil» a «Seis grullas» (02/01/2027).
+GENEROS = frozenset('infantil juvenil ficcion literatura romantica narrativa narrativas contemporanea novela novelas historica historicas '
+                    'negra policiaca thriller suspense misterio terror fantasia fantastica poesia ensayo general cuentos libros '
+                    'ilustrados adulto adultos de y'.split())
 _CATALOGO = None
+
+
+def es_genero(clave):
+    """¿La clave de la serie (nombre_serie) son solo palabras de género o formato?"""
+    return bool(clave) and GENEROS.issuperset(clave.split())
 
 
 def catalogo():
@@ -73,12 +88,14 @@ DETRAS = frozenset(('libro', 'tomo', 'vol', 'volumen', 'volume', 'num', 'núm', 
 
 def nombre_visible(texto):
     """El nombre de la serie como se enseña: sin «Serie», «Libro», «vol.» ni la puntuación de alrededor."""
-    palabras = texto.strip(BORDE).split()
+    texto = COLETILLA.sub('', texto.strip()) or texto
+    punto = '.' if SIGLA_FINAL.search(texto) else ''
+    palabras = re.sub(r'(?<=[a-z]{3}):(?=[^ 0-9])', ': ', texto).strip(BORDE).split()  # «Dragon Quest:The Hero»
     if len(''.join(palabras[1:])) > 2 and palabras[0].lower() in DELANTE:  # «Saga Y» no se queda en «Y»
         palabras = palabras[1:]
     if len(palabras) > 1 and palabras[-1].lower().replace('.', '').replace('?', '') in DETRAS:
         palabras = palabras[:-1]
-    t = ' '.join(palabras).strip(BORDE)
+    t = ' '.join(palabras).strip(BORDE) + punto
     if t.isupper() and len(t) > 6:  # «HERO ORGANIZATION»; «MAD» o «GOAT» se quedan
         t = t.lower()
     return t[:1].upper() + t[1:]
@@ -217,20 +234,26 @@ def series_de_edicion(libros):
     """{(autor, nombre de Amazon): nombre de la serie} cuando Amazon llama a la serie como a una edición de su primer tomo.
 
     «Especial The Striker Dioses juego» eran los dos primeros tomos de «Dioses del juego» (02/01/2027): la ficha de la
-    autora enseñaba dos sagas. El nombre bueno es el que dicen los títulos, y todas sus palabras tienen que estar en el malo."""
+    autora enseñaba dos sagas. El nombre bueno es el que dicen los títulos, y todas sus palabras tienen que estar en el malo.
+    Igual si la llama como a un género («Infantil/Juvenil»), siempre que sus títulos digan una sola serie."""
     malos = {}
     for libro in libros:
         nombre = (libro.get('saga_amazon') or {}).get('nombre') or ''
-        if libro.get('autores') and ES_EDICION.search(nombre_serie(nombre)):
+        if libro.get('autores') and (ES_EDICION.search(nombre_serie(nombre)) or es_genero(nombre_serie(nombre))):
             malos.setdefault(libro['autores'][0], {}).setdefault(nombre, {})
     for libro in libros:
         for nombre, dichos in malos.get((libro.get('autores') or [None])[0], {}).items():
             dicho = _dice(libro.get('titulo') or '')
-            if dicho and not ES_EDICION.search(dicho[0]) and _sin_enlaces(dicho[0]) and _sin_enlaces(dicho[0]) < _sin_enlaces(nombre):
+            if es_genero(nombre_serie(nombre)):  # un género no se parece a la serie: solo valen los títulos que lo llevan
+                vale = dicho and (libro.get('saga_amazon') or {}).get('nombre') == nombre and not es_genero(dicho[0])
+            else:
+                vale = dicho and not ES_EDICION.search(dicho[0]) and _sin_enlaces(dicho[0]) and _sin_enlaces(dicho[0]) < _sin_enlaces(nombre)
+            if vale:
                 visible = nombre_visible(dicho[2])
                 dichos[visible] = dichos.get(visible, 0) + 1
     return {(autor, nombre): min(dichos, key=lambda d: (-dichos[d], d))
-            for autor, suyos in malos.items() for nombre, dichos in suyos.items() if dichos}
+            for autor, suyos in malos.items() for nombre, dichos in suyos.items()
+            if dichos and (len({nombre_serie(d) for d in dichos}) == 1 or not es_genero(nombre_serie(nombre)))}
 
 
 def corrige_numeros(libros):
@@ -321,16 +344,22 @@ SELLO_COMUN = frozenset('editorial ediciones edicion editores libros books press
 SERIE_DICHA = re.compile(r'^(?:trilogia|bilogia|tetralogia|saga)\b')
 
 
+# Colecciones de editorial que la regla de las firmas no ve: las firman menos de COLECCION_FIRMAS autores.
+COLECCIONES_VISTAS = frozenset({'biblioteca rosa', 'para descubrir a los clasicos'})
+
+
 def colecciones(libros):
     """Claves de «serie» de Amazon que son una colección de editorial y no una saga: la firman autores sin relación
-    («Andanzas», «Guías De cerca Lonely Planet») o lleva el nombre del sello («Planeta Internacional», «Espasa Narrativa»).
-    Ahí el número no es un orden de lectura."""
+    («Andanzas», «Guías De cerca Lonely Planet») o lleva el nombre del sello («Planeta Internacional», «Espasa Narrativa»),
+    o es un género («Juvenil»). Ahí el número no es un orden de lectura."""
     firmas, claves = {}, set()
     for libro in libros:
         amazon = libro.get('saga_amazon')
         clave = nombre_serie(amazon.get('nombre') or '') if isinstance(amazon, dict) else ''
         if not clave or libro.get('estado') != 'publicado':
             continue
+        if clave in COLECCIONES_VISTAS or es_genero(nombre_serie(nombre_visible(amazon['nombre']))):
+            claves.add(clave)
         autores, grupos = set(libro.get('autores') or ()), firmas.setdefault(clave, [])
         firmas[clave] = [g for g in grupos if not g & autores] + [autores.union(*(g for g in grupos if g & autores))]
         nombre = _plain(amazon['nombre'])
