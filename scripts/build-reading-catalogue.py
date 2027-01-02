@@ -2082,12 +2082,41 @@ def meta_para_quien(b, ident=''):
         return None
     quien = b['autores'][0] + (' y otros' if len(b['autores']) > 1 else '') if b['autores'] else ''
     entradas = [f'{name}, de {quien}. ' for name in short_titles(display_title(b['titulo']))] if quien else []
-    cola = f' {ident}.' if ident else ''
-    for entrada in (*entradas, ''):
-        for n in (2, 1):
-            if len(meta := entrada + ' '.join(frases[:n]) + cola) <= 160 and meta.endswith('.'):
-                return meta
+    edad = edad_en_meta(b, texto)
+    # La edad nunca quita el título de delante: si con ella no cabe, se prueba sin ella.
+    for grupo in (entradas, ['']):
+        for dato in dict.fromkeys((edad, '')):
+            cola = ''.join(f' {x}.' for x in (dato, ident) if x)
+            for entrada in grupo:
+                for n in (2, 1):
+                    if len(meta := entrada + ' '.join(frases[:n]) + cola) <= 160 and meta.endswith('.'):
+                        return meta
     return None
+
+
+def en_prueba_respuesta(b):
+    """Mitad de las fichas (fija por slug, independiente de en_prueba_producto) cuyo título y descripción contestan a lo que
+    más se busca junto al nombre de un libro. Search Console, diciembre de 2026, puestos 8-10: «opiniones», que el título
+    dice, 2,62 % de clics; «edad recomendada» y «sinopsis», que no decía nadie, 0,38 % con 5.000 impresiones. A los 28 días
+    `scripts/medir_prueba_producto.py --prueba respuesta` compara las dos mitades; si gana, se quita esta función."""
+    return (zlib.crc32(b['slug'].encode()) >> 1) % 2 == 0
+
+
+def edad_en_meta(b, texto):
+    """«Edad: a partir de 16 años» para la descripción, si la ficha la tiene y «Para quién es» no da ya una."""
+    edad = b.get('edad_recomendada') or ''
+    if not edad or 'años' in texto or not en_prueba_respuesta(b):
+        return ''
+    return 'Edad: ' + edad[0].lower() + edad[1:]
+
+
+def cola_titulo(b):
+    """Final del <title>: lo que la ficha contesta y se busca con el nombre del libro; nunca algo que la página no tenga."""
+    if b['id'] in READER_REVIEWS:
+        return 'Opiniones y reseña'
+    if not has_real_synopsis(b) or not en_prueba_respuesta(b):
+        return 'Libros recomendados'
+    return 'Sinopsis y edad' if b.get('edad_recomendada') else 'Sinopsis y ficha'
 
 
 def _own_meta(b, ident=''):
@@ -2300,7 +2329,7 @@ def book_title(b, books=()):
             break
         # El sufijo de marca solo si todo cabe en los ~60 caracteres que Google muestra sin cortar.
         # 25/12: «opiniones», «reseña» y «de qué trata» suman 10.000 impresiones al mes; quien ya tiene reseña lo dice.
-        cola = 'Opiniones y reseña' if b['id'] in READER_REVIEWS else 'Libros recomendados'
+        cola = cola_titulo(b)
         for title, limit in ((f'{name} · {authors} | {cola}', 60), (f'{name} · {authors}', 75)):
             if len(title) <= limit:
                 return title
