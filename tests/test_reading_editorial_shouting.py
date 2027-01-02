@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "tests"))
 from contrato_libros import incumplen  # noqa: E402
 from reading_intake_core import clean_author, strip_shouting  # noqa: E402
-from reading_titles import SHOUT_INICIO  # noqa: E402
+from reading_titles import SHOUT_INICIO, cabecera_gritada, cortas_sin_grito, proper_words, tidy_title  # noqa: E402
 
 PLOT = "Tiene siete años y ya conoce el hambre. En la noche polar, su madre ablanda la cuerda."
 
@@ -71,6 +71,32 @@ class CleanAuthorTests(unittest.TestCase):
             self.assertEqual(clean_author(name), name)
 
 
+class CabeceraGritadaTests(unittest.TestCase):
+    def test_baja_la_cabecera_y_respeta_el_resto(self):
+        proper = proper_words({"libros": [{"titulo": "Cartas a Elena y a María", "autores": ["Federico García Lorca"]},
+                                          {"titulo": "LUA Y KAEL: Aprender a decidir", "autores": []}]})
+        for antes, despues in (
+                ("FE Y TRABAJO: Cómo movilizar a la ONU", "Fe y trabajo: Cómo movilizar a la ONU"),
+                ("LAS 10 HERIDAS DEL ALMA: Cómo sanar", "Las 10 heridas del alma: Cómo sanar"),
+                ("¿Y SI ESTA VEZ NOS ELEGIMOS?: segunda parte", "¿Y si esta vez nos elegimos?: segunda parte"),
+                ("MARÍA Y ELENA: Un cuento", "María y Elena: Un cuento"),
+                ("GARCÍA LORCA Y LAS ACTRICES: Teatro", "García Lorca y las actrices: Teatro")):
+            self.assertEqual(tidy_title(antes, proper), despues)
+        self.assertNotIn("kael", proper)
+
+    def test_la_palabra_corta_suelta_no_es_una_sigla(self):
+        for antes, despues in (("Un año de TÉ y magia", "Un año de té y magia"), ("FE para ateos", "Fe para ateos"),
+                               ("The prince OF tennis 5", "The prince of tennis 5")):
+            self.assertEqual(tidy_title(antes), despues)
+        for sano in ("TÚ Y YO: Cómo gestionar", "Dharma: How AI Can Elevate", "Cuentos (EN FORMA)", "Historia de la SS"):
+            self.assertEqual(cortas_sin_grito(sano), sano)
+
+    def test_marcas_siglas_y_titulos_sanos_no_cambian(self):
+        for sano in ("PINK FLOYD: Un caleidoscopio", "IA y UE: Una guía", "ONU: Historia", "Fe y trabajo: Cómo movilizar"):
+            self.assertEqual(cabecera_gritada(sano), 0, sano)
+            self.assertEqual(tidy_title(sano), sano)
+
+
 class PublishedCatalogueTests(unittest.TestCase):
     SHOUT = SHOUT_INICIO.pattern  # la misma regla que repara tidy_title al entrar (reading_titles)
 
@@ -93,6 +119,13 @@ class PublishedCatalogueTests(unittest.TestCase):
                 if shout.match(text):
                     malos[b["id"]] = text[:80]
         incumplen("sinopsis que empieza gritando", malos)
+
+    def test_ningun_titulo_abre_con_la_cabecera_gritada(self):
+        """02/01/2027: 59 publicados como «FE Y TRABAJO: Cómo movilizar…»; la «Y» cortaba la racha de mayúsculas."""
+        incumplen("título con la cabecera gritada", {b["id"]: b["titulo"][:80] for b in self.data["libros"]
+                                                    if b["estado"] == "publicado" and cabecera_gritada(b["titulo"])})
+        incumplen("palabra corta gritada en un título sano", {b["id"]: b["titulo"][:80] for b in self.data["libros"]
+                  if b["estado"] == "publicado" and cortas_sin_grito(b["titulo"]) != b["titulo"]})
 
     def test_glued_shouted_tagline_is_stripped(self):
         """El reparador ve el titular aunque vaya pegado a la frase siguiente sin espacio."""
