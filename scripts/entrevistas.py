@@ -272,7 +272,7 @@ def listado(items, pestanas, pie):
 
 def _donde_seguir(item, ficha_autor, libros):
     """Su web y sus redes (enlace normal, sin nofollow: es su sitio y lo ha dado ella) y sus páginas en esta web."""
-    propias = [(f'{escape(x["nombre"])}{NUEVA_PESTANA}', f'{escape(x["url"])}" target="_blank" rel="noopener') for x in item.get('redes', [])]
+    propias = [(f'{escape(x["nombre"])}{NUEVA_PESTANA}', f'{escape(x["url"])}" target="_blank" rel="noopener noreferrer') for x in item.get('redes', [])]
     propias += [('Su ficha y sus libros', escape(ficha_autor))] if ficha_autor else []
     propias += [(escape(titulo), escape(href)) for titulo, href in libros]
     if not propias:
@@ -323,7 +323,7 @@ def cuerpo(item, url, canales, ficha_autor='', libros=()):
     secciones = ''.join(
         f'<section class="solapa-bloque" id="{ident}"><header><p class="solapa-etiqueta">{n:02d} · {sobre}</p><h2>{titulo}</h2></header>{dentro}</section>'
         for n, (ident, sobre, titulo, dentro) in enumerate((x for x in bloques if x[3]), 1))
-    red = lambda nombre_red, href, que: (f'<li><a href="{escape(href)}" target="_blank" rel="noopener"><span class="solapa-red">{_icono(nombre_red)}</span>'
+    red = lambda nombre_red, href, que: (f'<li><a href="{escape(href)}" target="_blank" rel="noopener noreferrer"><span class="solapa-red">{_icono(nombre_red)}</span>'
                                          f'<span><strong>{nombre_red}</strong><small>{que}</small></span>{NUEVA_PESTANA}</a></li>')
     lado = ('<aside class="solapa-lado" aria-label="Más en la web">' + _donde_seguir(item, ficha_autor, libros) +
             '<div class="solapa-lado__participa"><p class="solapa-etiqueta">Participa</p><h2>¿Nos sentamos a conversar?</h2>'
