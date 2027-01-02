@@ -2,34 +2,34 @@
   "schema_version": 1,
   "reglas": [
     {
+      "regla": "botón de la vista",
+      "ejemplo": "isbn-9781808003448: contrato de datos botón de la vista: pantalla:con-adaptacion: la tarjeta no sale con el botón y el destino de su vista",
+      "veces": 26,
+      "desde": "2027-01-02"
+    },
+    {
       "regla": "enlace a la editorial desde la ficha",
       "ejemplo": "isbn-9780557033164: contrato de datos enlace a la editorial desde la ficha: destino editorial inexistente: /recomendaciones/editoriales/lulu-press/",
       "veces": 827,
-      "desde": "2027-01-01"
-    },
-    {
-      "regla": "entrada del índice llms con los datos de la edición",
-      "ejemplo": "isbn-9780557033164: contrato de datos entrada del índice llms con los datos de la edición: falta en la entrada: Lulu Press",
-      "veces": 886,
-      "desde": "2027-01-01"
-    },
-    {
-      "regla": "ficha publicada conforme al contrato de la tarjeta",
-      "ejemplo": "isbn-9780557033164: contrato de datos ficha publicada conforme al contrato de la tarjeta: ValueError: enlace a la editorial",
-      "veces": 827,
-      "desde": "2027-01-01"
+      "desde": "2027-01-02"
     },
     {
       "regla": "portada-duplicada",
       "ejemplo": "isbn-9788433974662: isbn-9788433974662: portada duplicada (igual que isbn-9791387600679)",
-      "veces": 1,
+      "veces": 2,
       "desde": "2026-12-26"
     },
     {
-      "regla": "py",
-      "ejemplo": "isbn-9788409949762: contrato de datos py: Ficha: https://davidportodiaz.com/recomendaciones/libros/revista-de-occidente-547-ciencia-y-arte-un-mismo-impulso-9788409949762/",
-      "veces": 4,
-      "desde": "2027-01-01"
+      "regla": "test_prices_belong_to_published_books",
+      "ejemplo": "isbn-9798177513492: contrato de datos test_prices_belong_to_published_books (book='isbn-9798177513492', format='ebook'): AssertionError: None is not true : isbn-9798177513492: precio sin fecha de revisión",
+      "veces": 2,
+      "desde": "2027-01-02"
+    },
+    {
+      "regla": "vista de pantalla sin obra",
+      "ejemplo": "isbn-9781808003448: contrato de datos vista de pantalla sin obra: pantalla:con-adaptacion: sin enlace directo a la obra",
+      "veces": 26,
+      "desde": "2027-01-02"
     }
   ]
 }
