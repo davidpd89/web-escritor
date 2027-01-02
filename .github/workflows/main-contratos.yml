@@ -101,6 +101,15 @@ jobs:
         uses: ./.github/actions/materializar
         with:
           pagefind: 'true'
+      # 02/01/2027 (run 53306442909): con cuatro contratos leyendo el catálogo a la vez, los dos runners de Python dejaron
+      # de responder («The hosted runner lost communication») y main quedó horas sin comprobar. La acción de materializar
+      # solo monta intercambio cuando construye; con acierto de caché los contratos corrían sin margen.
+      - name: Margen de memoria para los contratos
+        run: |
+          sudo fallocate -l 8G /mnt/swap-contratos && sudo chmod 600 /mnt/swap-contratos \
+            && sudo mkswap /mnt/swap-contratos >/dev/null && sudo swapon /mnt/swap-contratos \
+            || echo '::warning title=Sin intercambio extra::los contratos quedan con la memoria de la máquina'
+          free -g
       - name: Run contracts
         shell: bash
         run: ${{ matrix.orden }}
