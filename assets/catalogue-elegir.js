@@ -24,6 +24,42 @@ const PREGUNTA_GENERO = {
 const PAPEL = ['tapa-blanda', 'tapa-dura', 'bolsillo'];
 
 const api = () => window.catalogueElegir;
+
+// Cada ficha está en varias secciones de Amazon: sus géneros son los de la sección de su tipo de libro (sin esto
+// Cocina ofrecía «Universitarios»). Las edades valen de cualquiera.
+const SECCION = {novela: ['novela'], comic: ['comic-y-manga'], infantil: ['infantil-y-juvenil'], juvenil: ['infantil-y-juvenil'],
+  poesia: ['poesia', 'teatro'], ensayo: ['historia-y-ensayo'], historia: ['historia-y-ensayo'], crecimiento: ['salud-y-crecimiento'],
+  psicologia: ['salud-y-crecimiento'], cocina: ['cocina'], ocio: ['ocio-y-viajes'], viajes: ['ocio-y-viajes'], manuales: ['estudio-y-trabajo']};
+function info(card) {
+  const {grupo, rutas} = api().ficha(card), own = SECCION[grupo];
+  const de = k => uniq(rutas.flatMap(r => !own || r.grande.some(x => own.includes(x)) ? r[k] : r[k].filter(x => x.startsWith('edad-'))));
+  return {grupo, tipos: de('tipo'), gens: de('gen')};
+}
+const contarValores = list => { const out = new Map(); for (const x of list) out.set(x, (out.get(x) || 0) + 1); return out; };
+function tiposConLibros() {
+  const n = contarValores(api().libros({}).map(card => api().ficha(card).grupo));
+  return api().tiposDeLibro().map(id => ({id, n: n.get(id) || 0})).filter(g => g.n).sort((a, b) => b.n - a.n);
+}
+function generosDe(g) {
+  const list = api().libros({grupo: [g]});
+  return [...contarValores(list.flatMap(card => info(card).tipos))].filter(([id, n]) => id !== 'universitarios' && n >= list.length * .01)
+    .map(([id, n]) => ({id, n, nombre: api().nombre('tipo', id)})).sort((a, b) => b.n - a.n);
+}
+
+// Los estilos viajan con este fichero: quien no abre nada no los descarga.
+const ESTILOS = "html.v1 .elegir-hoja{box-sizing:border-box;flex-direction:column;width:min(34rem,100%);max-width:100%;max-height:90dvh;margin:auto;padding:1rem;border:0;border-radius:16px;background:#fff;color:var(--catalogue-deep,#14294a);overflow:hidden;}\nhtml.v1 .elegir-hoja[open]{display:flex;}\nhtml.v1 .elegir-hoja::backdrop{background:rgba(10,20,40,.55);}\n@media (max-width:600px){html.v1 .elegir-hoja{width:100%;margin:auto 0 0;border-radius:18px 18px 0 0;}html.v1 .elegir-hoja--test{height:100dvh;max-height:100dvh;margin:0;border-radius:0;}}\nhtml.v1 .elegir-hoja h2{margin:.6rem 0 .7rem;font:700 1.3rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;color:inherit;}\nhtml.v1 .elegir-hoja h2:focus{outline:0;}\nhtml.v1 .elegir-hoja h3{margin:.8rem 0 .4rem;font:700 .8rem/1.3 var(--font-ui);text-transform:uppercase;color:#5f646d;}\nhtml.v1 .elegir-no{color:#b3261e;}\nhtml.v1 .elegir-barra{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font:500 .85rem/1.3 var(--font-ui);}\nhtml.v1 .elegir-linea{display:block;width:100%;height:5px;margin:.4rem 0 0;border:0;border-radius:9px;background:#e3e9f3;overflow:hidden;appearance:none;-webkit-appearance:none;}\nhtml.v1 .elegir-linea::-webkit-progress-bar{background:#e3e9f3;}\nhtml.v1 .elegir-linea::-webkit-progress-value{background:var(--catalogue-blue,#1d4f96);}\nhtml.v1 .elegir-linea::-moz-progress-bar{background:var(--catalogue-blue,#1d4f96);}\nhtml.v1 .elegir-cuerpo{flex:1 1 auto;min-height:0;overflow:auto;overscroll-behavior:contain;padding:2px;}\nhtml.v1 .elegir-op{display:flex;align-items:center;gap:.65rem;width:auto;min-height:48px;margin:0 0 .45rem;padding:.55rem .75rem;border:1px solid #c9d3e3;border-radius:10px;background:#fff;color:inherit;font:500 1rem/1.3 var(--font-ui);letter-spacing:0;text-transform:none;cursor:pointer;}\nhtml.v1 .elegir-op input{flex:0 0 20px;width:20px;height:20px;min-height:0;margin:0;accent-color:var(--catalogue-blue,#1d4f96);}\nhtml.v1 .elegir-op small{margin-left:auto;color:#5f646d;font-size:.8rem;}\nhtml.v1 .elegir-op.es-marcada{background:#eaf1fb;border-color:var(--catalogue-blue,#1d4f96);}\nhtml.v1 .elegir-op.es-oculta{background:#eeeff1;color:#5f646d;}\nhtml.v1 .elegir-op:has(input:disabled){opacity:.45;cursor:default;}\nhtml.v1 .elegir-pie{display:flex;flex-direction:column;gap:.2rem;padding-top:.6rem;}\nhtml.v1 .elegir-hoja button{min-height:44px;margin:0;box-shadow:none;letter-spacing:0;text-transform:none;cursor:pointer;}\nhtml.v1 .elegir-hoja button:disabled{opacity:.45;cursor:default;}\nhtml.v1 .elegir-hoja button.elegir-boton{width:100%;border:0;border-radius:10px;background:var(--catalogue-blue,#1d4f96);color:#fff;font:600 1rem/1.3 var(--font-ui);}\nhtml.v1 .elegir-hoja button.elegir-sec{width:100%;border:0;background:none;color:var(--catalogue-blue,#1d4f96);font:500 .95rem/1.3 var(--font-ui);text-decoration:underline;}\nhtml.v1 .elegir-hoja button.elegir-txt{min-width:44px;padding:0 .4rem;border:0;background:none;color:inherit;font:500 .9rem/1.3 var(--font-ui);}";
+let puestos = false;
+function estilos() {
+  if (puestos) return;
+  puestos = true;
+  try {
+    const hojaCss = new CSSStyleSheet();
+    hojaCss.replaceSync(ESTILOS);
+    document.adoptedStyleSheets = [...document.adoptedStyleSheets, hojaCss];
+  } catch {
+    document.head.append(el('style', '', ESTILOS));
+  }
+}
 const miles = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
 const libros = n => miles(n) + (n === 1 ? ' libro' : ' libros');
 const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
@@ -96,10 +132,10 @@ function dinamicas(p, base, cards) {
   const {g, campo} = p.dinamica, cuenta = new Map();
   let total = 0;
   for (const card of cards) {
-    const info = api().info(card);
-    if (info.grupo !== g) continue;
+    const ficha = info(card);
+    if (ficha.grupo !== g) continue;
     total++;
-    const values = campo === 'gens' ? info.gens : info.tipos.filter(t => EDAD.test(t) === (campo === 'edades'));
+    const values = campo === 'gens' ? ficha.gens : ficha.tipos.filter(t => EDAD.test(t) === (campo === 'edades'));
     for (const v of values) cuenta.set(v, (cuenta.get(v) || 0) + 1);
   }
   const minimo = p.negativa ? total * .03 : Math.min(3, total);
@@ -143,6 +179,7 @@ export {sinPregunta, contar};
 // ---- Interfaz ----
 
 function hoja(clase, etiqueta) {
+  estilos();
   const d = el('dialog', 'elegir-hoja ' + clase);
   d.setAttribute('aria-label', etiqueta);
   d.addEventListener('close', () => d.remove());
@@ -270,7 +307,7 @@ export function abrirOcultar() {
   const d = hoja('elegir-hoja--ocultar', 'Quita lo que no quieras ver');
   const actual = api().actual();
   const ocultos = new Set((actual.sin || '').split('|').filter(Boolean));
-  const grupos = api().grupos();
+  const grupos = tiposConLibros();
   const aplicar = () => { d.close(); api().aplicar({...actual, sin: join([...ocultos])}); };
   function pintar(paso) {
     const cabeza = el('div', 'elegir-barra'), cerrar = el('button', 'elegir-txt', '✕'), atras = el('button', 'elegir-txt', '← Volver');
@@ -297,7 +334,7 @@ export function abrirOcultar() {
     if (paso === 1) for (const g of grupos) fila(NOMBRE[g.id] || g.id, g.id, miles(g.n));
     else for (const g of visibles) {
       cuerpo.append(el('h3', '', NOMBRE[g.id] || g.id));
-      for (const t of api().generos(g.id).slice(0, visibles.length > 1 ? 12 : 24)) fila(t.nombre, g.id + ':' + t.id, miles(t.n));
+      for (const t of generosDe(g.id).slice(0, visibles.length > 1 ? 12 : 24)) fila(t.nombre, g.id + ':' + t.id, miles(t.n));
     }
     pie.append(ver);
     if (paso === 1) {

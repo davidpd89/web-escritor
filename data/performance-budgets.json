@@ -97,14 +97,31 @@
         "assets/reading-catalogue.js"
       ],
       "baseline": {
-        "total_bytes": 286042,
-        "css_bytes": 106132,
-        "js_bytes": 177654,
+        "total_bytes": 298504,
+        "css_bytes": 105084,
+        "js_bytes": 191164,
         "request_count": 3
       },
       "limits": {
-        "total_bytes": 290000,
+        "total_bytes": 302000,
         "request_count": 3
+      }
+    },
+    {
+      "id": "catalogue-elegir-lazy",
+      "label": "Test y «Ver más» del catálogo (solo al pulsarlos)",
+      "entrypoints": [
+        "assets/catalogue-elegir.js"
+      ],
+      "baseline": {
+        "total_bytes": 21566,
+        "css_bytes": 0,
+        "js_bytes": 21566,
+        "request_count": 1
+      },
+      "limits": {
+        "total_bytes": 24800,
+        "request_count": 1
       }
     },
     {

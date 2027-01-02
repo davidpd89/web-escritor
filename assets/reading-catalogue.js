@@ -2847,15 +2847,12 @@ const readingOffers = (() => {
     const blank = () => ({...Object.fromEntries(fields.map(f => [f.dataset.filter, ''])), orden: 'editorial', ...Object.fromEntries(FACETS.map(k => [k, []]))});
     const full = c => ({...blank(), ...c});
     const matching = c => cards.filter(matcher(full(c)));
-    const count = list => { const out = new Map(); for (const x of list) out.set(x, (out.get(x) || 0) + 1); return out; };
-    const SECCION = {novela: ['novela'], comic: ['comic-y-manga'], infantil: ['infantil-y-juvenil'], juvenil: ['infantil-y-juvenil'],
-      poesia: ['poesia', 'teatro'], ensayo: ['historia-y-ensayo'], historia: ['historia-y-ensayo'], crecimiento: ['salud-y-crecimiento'],
-      psicologia: ['salud-y-crecimiento'], cocina: ['cocina'], ocio: ['ocio-y-viajes'], viajes: ['ocio-y-viajes'], manuales: ['estudio-y-trabajo']};
     window.catalogueElegir = {
       preparar: () => addRest(),
       libros: matching,
       contar: c => matching(c).length,
-      info: card => ({grupo: cardGroups(card)[0], tipos: facetRoute(card, 'tipo'), gens: facetRoute(card, 'gen')}),
+      ficha: card => ({grupo: cardGroups(card)[0], rutas: cardRoutes(card)}),
+      tiposDeLibro: () => boxesOf('grupo').map(b => b.value),
       nombre: (nivel, valor) => ROUTE_NAMES[nivel]?.get(valor) || valor,
       opciones: name => [...(fields.find(f => f.dataset.filter === name)?.options || [])].filter(o => o.value).map(o => ({label: o.textContent, value: o.value})),
       haceDias: daysAgo,
@@ -2870,12 +2867,6 @@ const readingOffers = (() => {
         if (heading) { heading.tabIndex = -1; heading.focus({preventScroll: true}); heading.scrollIntoView({block: 'start'}); }
       },
     };
-    // Cada ficha está en varias secciones de Amazon: sus géneros son los de la sección de su tipo de libro (sin
-    // esto Cocina ofrecía «Universitarios»). Las edades valen de cualquiera.
-    function facetRoute(card, k) {
-      const own = SECCION[cardGroups(card)[0]];
-      return [...new Set(cardRoutes(card).flatMap(r => !own || r.grande.some(x => own.includes(x)) ? r[k] : r[k].filter(x => x.startsWith('edad-'))))];
-    }
     document.dispatchEvent(new Event('catalogue-elegir-lista'));
   }
   // Con el primer resultado ya pintado se traen los textos
