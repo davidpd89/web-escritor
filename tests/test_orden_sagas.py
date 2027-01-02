@@ -193,6 +193,19 @@ class NumeroImpreso(unittest.TestCase):
         for nombre in ('La biblioteca de los muertos', 'Dioses del juego', 'Bernie Gunther'):
             self.assertFalse(orden_sagas.es_genero(orden_sagas.nombre_serie(nombre)), nombre)
 
+    def test_la_coleccion_cozy_mystery_deja_paso_a_la_serie_del_autor(self):
+        """Alma firma «Cozy Mystery» con autores distintos: el número es del tomo, la serie la dice otro título (02/01/2027)."""
+        def libro(titulo, autor, **saga):
+            return {'titulo': titulo, 'autores': [autor], 'saga_amazon': {'nombre': 'Cozy Mystery Juvenil', **saga}}
+        libros = [libro('Asesinato en el huerto de pepinos (Misterios de Flavia de Luce 1)', 'Alan Bradley', numero=1, total=6),
+                  libro('Secretos entre huesos', 'Alan Bradley', numero=5, total=6), libro('Suelto', 'Alan Bradley'),
+                  libro('Cold Clay', 'Juneau Black', numero=2)]
+        orden_sagas.corrige_numeros(libros)
+        self.assertEqual([x['saga_amazon'] for x in libros],
+                         [{'nombre': 'Misterios de Flavia de Luce', 'numero': 1}, {'nombre': 'Misterios de Flavia de Luce', 'numero': 5},
+                          {'nombre': 'Cozy Mystery Juvenil'}, {'nombre': 'Cozy Mystery Juvenil', 'numero': 2}])
+        self.assertIn(orden_sagas.nombre_serie('Cozy Mystery Juvenil'), orden_sagas.colecciones([{**libros[3], 'estado': 'publicado'}]))
+
     def test_una_coleccion_de_editorial_no_es_una_saga(self):
         def de(nombre):
             return orden_sagas.colecciones([{'titulo': 'T', 'autores': ['A'], 'estado': 'publicado', 'saga_amazon': {'nombre': nombre, 'numero': 1}}])

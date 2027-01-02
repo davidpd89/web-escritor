@@ -45,7 +45,7 @@ SIGLA_FINAL = re.compile(r'[ .][^ .0-9][.]$')  # «Primos S. A.»: ese punto es 
 # de Tejas Verdes» y «Juvenil» a «Seis grullas» (02/01/2027).
 GENEROS = frozenset('infantil juvenil ficcion literatura romantica narrativa narrativas contemporanea novela novelas historica historicas '
                     'negra policiaca thriller suspense misterio terror fantasia fantastica poesia ensayo general cuentos libros '
-                    'ilustrados adulto adultos de y'.split())
+                    'ilustrados adulto adultos cozy mystery de y'.split())
 _CATALOGO = None
 
 
@@ -279,6 +279,9 @@ def _serie_buena(libro, series):
     libros sueltos del autor: ahí solo vale para los que nombran la serie en su título."""
     nombre = (libro.get('saga_amazon') or {}).get('nombre')
     buena = series.get((autor_de(libro), nombre))
+    # «Cozy Mystery» es la colección de Alma y su número sí es el tomo: «Secretos entre huesos», 5, es de Flavia de Luce.
+    if nombre_serie(nombre or '').startswith('cozy mystery') and type(libro['saga_amazon'].get('numero')) is int:
+        return buena
     if buena and es_genero(nombre_serie(nombre)):
         serie = re.compile(r'\b' + r'\W+'.join(map(re.escape, nombre_serie(buena).split())) + r'\b')
         if not serie.search(_plain(libro.get('titulo') or '')):

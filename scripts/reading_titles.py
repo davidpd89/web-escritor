@@ -79,7 +79,7 @@ TITLE_PART = re.compile(r'^(?:(?:y|o|e|u|ni)\s|(?:contiene|incluye)\b)', re.I)
 # (LIBROS PARA TOCAR...) - Otros libros)». Solo para display_title; is_shouting sigue con TRAILING_GROUP.
 DISPLAY_GROUP = re.compile(r'\s*\((?:[^()]|\([^()]*\))*\)\s*$')
 # Edad lectora: su cifra no es un número de serie («a partir de 3 años», «de 6 a 8 años», «0 meses»).
-READER_AGE = re.compile(r'\b(?:a partir de|desde|de)?\s*\d+\s*(?:[-–a]\s*\d+\s*)?(?:años|meses)\b', re.I)
+READER_AGE = re.compile(r'\b(?:a partir de|desde|de)?\s*\d+\s*(?:[-–a/]\s*\d+\s*)?(?:años|meses)\b', re.I)
 # ISBN que la fuente pegó al final del título (22/12, 12 fichas): «Gödel, Escher, Bach (Divulgación) - 9788490660690».
 ISBN_FINAL = re.compile(r'\s*[-–:]?\s*97[89]\d{10}\s*$')
 # Número dentro de la colección que Amazon pone delante de ella (22/12, ~4 000 títulos mostrados acababan en «: N»):
@@ -654,6 +654,28 @@ def sin_campana_en_titulo(titulo):
     if not isinstance(titulo, str):
         return titulo
     return CONTIENE_REPETIDO.sub(r'\1', CAMPANA_PRECIO.sub('', titulo))
+
+
+# Colección «Cozy Mystery» de Alma entre el título y la serie (02/01/2027, 20 fichas): «Asesinato en el huerto de pepinos
+# (Cozy Mystery Juvenil): Misterios de Flavia de Luce / Mysteries of Flavia de Luce Volume 1». Amazon daba la colección
+# por saga y mezclaba autores. Queda la serie como la escriben los demás: «… (Misterios de Flavia de Luce 1)». Un número
+# solo («Mirror Lake (Cozy Mystery): 3») no dice de qué serie es y se va con la colección.
+COLECCION_COZY = re.compile(r'\s*\(Cozy Mystery(?: Juvenil)?\)(?:\s*:\s*(?P<serie>.*))?$', re.I)
+TOMO_COZY = re.compile(r'(?:^|[\s:]+)(?:volumen?\s*)?(\d{1,2})$', re.I)
+
+
+def sin_coleccion_cozy(titulo, numero=None):
+    """El título sin la colección «Cozy Mystery»; `numero`, el tomo que da Amazon, si el título nombra la serie sin él."""
+    if not isinstance(titulo, str) or not (m := COLECCION_COZY.search(titulo)) or not m.start():
+        return titulo
+    serie = (m.group('serie') or '').strip()
+    if tomo := TOMO_COZY.search(serie):
+        serie, numero = serie[:tomo.start()], int(tomo.group(1))
+    serie = re.sub(r'^Los (?=Misterios )', '', serie.split('/')[0].strip(' :'))
+    obra = titulo[:m.start()]
+    if not serie:
+        return obra
+    return f'{obra} ({serie} {numero})' if type(numero) is int else f'{obra} ({serie})'
 
 
 # Valores vacíos o errores de hoja de cálculo que la fuente vuelca como texto (15/12/2026, 5 fichas publicadas):
