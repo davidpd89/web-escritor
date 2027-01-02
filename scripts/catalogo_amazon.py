@@ -353,6 +353,7 @@ TTL_LISTINGS = (('proximas_apariciones', 'asc'), ('novedades', 'desc'))  # de ho
 TTL_CARD_ISBN = re.compile(r'data-gtm-isbn="([\d-]+)"')
 TTL_CARD_LINK = re.compile(r'href="(https://www\.todostuslibros\.com/libros/[^"]+)"')
 TTL_STOP_AFTER_ERRORS = 5
+TTL_LISTING_TRIES = 2  # fallos de un listado en una pasada antes de dejarlo para la siguiente
 
 
 def ttl_listing_url(category, mode, order, page):
@@ -376,6 +377,11 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
     leer es lo más lejano. Cada listado para al salir de [hoy−back, hoy+ahead], al vaciarse o al repetirse.
     Una vez al día: los lotes siguientes de la misma noche ya encuentran la cola hecha.
 
+    02/01/2027: un listado que falla no es un listado terminado. Se reintenta una vez en la misma pasada y, si sigue sin
+    responder (o el sitio cae, o se acaba el cupo), queda en `pendientes` por la página en la que iba: la siguiente llamada
+    del mismo día sigue solo con esos, dentro del cupo diario `max_requests`. Al día siguiente se empieza de nuevo por la
+    página 1, que cubre también lo que quedó.
+
     24/12 (run 51485895680): 1036 peticiones, 504 listados y ~532 fichas solo para leer la fecha de la última tarjeta.
     Con `conocidas` (fechas_conocidas) esa fecha sale de casa si el ISBN ya está en el catálogo o en los listados de
     Amazon, y la pausa de 1 s cuenta desde la petición anterior, no desde su respuesta: el mismo ritmo, sin esperar dos
@@ -383,8 +389,11 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
     from reading_ttl_source import ttl_publication_date, url_isbn
     conocidas = conocidas or {}
     state = read_json(seeds_path(), {})
-    if state.get('fechas', {}).get('dia') == day:
-        return state['fechas'] | {'ya_leidas_hoy': True}
+    hoy = state.get('fechas', {})
+    if hoy.get('dia') != day:
+        hoy = {}
+    elif not hoy.get('pendientes') or hoy['peticiones'] >= max_requests:
+        return {k: v for k, v in hoy.items() if k != 'pendientes'} | {'ya_leidas_hoy': True}
     queue = state.setdefault('cola', {})
     discarded = discarded_isbns()
     today = date.fromisoformat(day)
@@ -392,9 +401,13 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
     # `cota`: la fecha donde empieza la página (hoy en la primera; después, la última de la anterior). Es la
     # más cercana a hoy de todo lo que trae, y la que ordena su resolución en Amazon: la página 1 de «próximas»
     # (del 7 al 11/11) va antes que una de «novedades» que llega del 4 al 2/11.
-    jobs = [{'categoria': c, 'modo': m, 'orden': o, 'pagina': 1, 'antes': None, 'cota': day}
-            for c in TTL_CATEGORIES for m, o in TTL_LISTINGS]
-    used, added, dated, pages, errors, streak, from_home = 0, 0, 0, 0, [], 0, 0
+    jobs = [dict(job) for job in hoy.get('pendientes', ())] or [
+        {'categoria': c, 'modo': m, 'orden': o, 'pagina': 1, 'antes': None, 'cota': day}
+        for c in TTL_CATEGORIES for m, o in TTL_LISTINGS]
+    todos, aparte, fallos = [dict(job) for job in jobs], [], {}
+    used, pages = hoy.get('peticiones', 0), hoy.get('paginas', 0)
+    added, dated, from_home = hoy.get('nuevas', 0), hoy.get('fechadas', 0), hoy.get('fechas_de_casa', 0)
+    errors, streak = list(hoy.get('errores', ())), 0
     last_start = None
 
     def fetch(url):
@@ -417,6 +430,13 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
             if used >= max_requests or streak >= TTL_STOP_AFTER_ERRORS:
                 break
             document = fetch(ttl_listing_url(job['categoria'], job['modo'], job['orden'], job['pagina']))
+            if document is None:  # no respondió: no se sabe si hay más, así que no está terminado
+                clave = (job['categoria'], job['modo'])
+                fallos[clave] = fallos.get(clave, 0) + 1
+                if fallos[clave] >= TTL_LISTING_TRIES:
+                    jobs.remove(job)
+                    aparte.append(job)
+                continue
             isbns = list(dict.fromkeys(i for i in (isbn13(v.replace('-', '')) for v in
                                                    TTL_CARD_ISBN.findall(document or '')) if i))
             if not isbns or isbns == job['antes']:  # final del listado (o la web repite la última página)
@@ -450,11 +470,16 @@ def semillas_fechas(get, day, known, max_requests=300, ahead=30, back=7, pause=1
                 job['pagina'], job['antes'] = job['pagina'] + 1, isbns
                 if stamp:
                     job['cota'] = stamp
+    pendientes = jobs + aparte
+    if not pages and not pendientes:  # 22 categorías sin una sola tarjeta: bloqueo o cambio de la web, no un día sin libros
+        pendientes = todos
+        errors.append('ningún listado trajo tarjetas')
     state['fechas'] = {'dia': day, 'peticiones': used, 'paginas': pages, 'nuevas': added, 'fechadas': dated,
                        'fechas_de_casa': from_home,
-                       'ventana': [first, last], 'listados_sin_terminar': len(jobs), 'errores': errors[-5:]}
+                       'ventana': [first, last], 'listados_sin_terminar': len(pendientes), 'errores': errors[-5:],
+                       'pendientes': pendientes}
     write_json(seeds_path(), state)
-    return state['fechas']
+    return {k: v for k, v in state['fechas'].items() if k != 'pendientes'}
 
 
 # P10-5 (19/12): «presencia en listas» de todostuslibros. /mas_vendidos (permitido por robots) da el Top ~99 semanal de

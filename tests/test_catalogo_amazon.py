@@ -1128,6 +1128,70 @@ class SemillasFechas(unittest.TestCase):
             out = ca.semillas_fechas(down, '2026-11-07', set(), pause=0)
             self.assertEqual((out['peticiones'], len(out['errores'])), (ca.TTL_STOP_AFTER_ERRORS, 5))
 
+    def listings_of(self, asked):
+        return [u for u in asked if '/categoria/' in u]
+
+    def test_a_listing_that_fails_stays_pending_and_resumes_the_same_day(self):
+        b = [isbn('978841114%03d' % n) for n in range(3)]
+        get, asked = self.site({('proximas_apariciones', 1): [(b[0], '2026-11-08')],
+                                ('proximas_apariciones', 2): [(b[1], '2026-12-20')],
+                                ('novedades', 1): [(b[2], '2026-10-20')]})
+        broken = ca.ttl_listing_url(self.CAT, 'proximas_apariciones', 'asc', 2)
+        down = [True]
+
+        def flaky(url):
+            if down[0] and url == broken:
+                asked.append(url)
+                raise OSError('HTTP 503')
+            return get(url)
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            first = ca.semillas_fechas(flaky, '2026-11-07', set(), pause=0)
+            self.assertEqual((first['listados_sin_terminar'], first['nuevas']), (1, 2))
+            self.assertEqual(asked.count(broken), ca.TTL_LISTING_TRIES)  # reintenta, pero no gira en bucle
+            self.assertNotIn('pendientes', first)  # el informe de la noche no crece
+            asked.clear()
+            down[0] = False
+            second = ca.semillas_fechas(flaky, '2026-11-07', {b[0], b[2]}, pause=0)
+            self.assertEqual(self.listings_of(asked), [broken])  # solo lo que faltaba, por su página
+            self.assertEqual((second['listados_sin_terminar'], second['nuevas']), (0, 3))
+            self.assertGreater(second['peticiones'], first['peticiones'])  # el cupo es del día, no de la llamada
+            queue = json.loads(ca.seeds_path().read_text(encoding='utf-8'))['cola']
+            self.assertEqual(queue[b[1]]['fecha'], '2026-11-08')  # conserva la cota de la página anterior
+            asked.clear()
+            self.assertTrue(ca.semillas_fechas(flaky, '2026-11-07', set(), pause=0)['ya_leidas_hoy'])
+            self.assertEqual(asked, [])
+            ca.semillas_fechas(flaky, '2026-11-08', set(), pause=0)  # otro día: todo desde la página 1
+            self.assertEqual(len([u for u in self.listings_of(asked) if 'page=1' in u]), 2 * len(ca.TTL_CATEGORIES))
+
+    def test_a_site_outage_or_a_page_without_cards_does_not_count_as_read(self):
+        b = isbn('978841115000')
+        get, asked = self.site({('proximas_apariciones', 1): [(b, '2026-12-20')]})
+
+        def down(url):
+            raise OSError('HTTP 503')
+        total = 2 * len(ca.TTL_CATEGORIES)
+        for broken in (down, lambda url: '<html>comprobando el navegador</html>'):
+            asked.clear()
+            with tempfile.TemporaryDirectory() as tmp:
+                ca.WORK = Path(tmp)
+                self.assertEqual(ca.semillas_fechas(broken, '2026-11-07', set(), pause=0)['listados_sin_terminar'], total)
+                out = ca.semillas_fechas(get, '2026-11-07', set(), pause=0)
+                self.assertEqual((out['listados_sin_terminar'], out['nuevas']), (0, 1))
+                self.assertEqual(len(self.listings_of(asked)), total)
+
+    def test_the_daily_budget_is_shared_by_every_call(self):
+        b = isbn('978841116000')
+        get, asked = self.site({('proximas_apariciones', 1): [(b, '2026-11-08')]})
+        with tempfile.TemporaryDirectory() as tmp:
+            ca.WORK = Path(tmp)
+            ca.semillas_fechas(get, '2026-11-07', set(), max_requests=3, pause=0)
+            asked.clear()
+            out = ca.semillas_fechas(get, '2026-11-07', set(), max_requests=3, pause=0)
+            self.assertTrue(out['ya_leidas_hoy'])
+            self.assertGreater(out['listados_sin_terminar'], 0)  # cortado por cupo: se dice, no se esconde
+            self.assertEqual(asked, [])
+
     def test_dated_seeds_are_resolved_closest_first_before_sitemap_ones(self):
         queue = {'old': {'primera': '2026-11-01'}, 'new': {'primera': '2026-11-06'},
                  'far': {'primera': '2026-11-07', 'fecha': '2026-12-01'},
