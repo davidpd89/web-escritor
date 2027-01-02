@@ -46,6 +46,15 @@ CASOS = (  # títulos reales del catálogo publicado el 19/12/2026
     # tras « | » y en adjetivo; traducción a la lengua española (catálogo publicado el 23/12/2026)
     ('Los diarios de la boticaria 13 | Edición española', 'Los diarios de la boticaria 13'),
     ('Permafrost (traducción en lengua española) (Best Seller | Ficción)', 'Permafrost (Best Seller | Ficción)'),
+    # entre corchetes (catálogo publicado el 02/01/2027)
+    ('Armada (Nova) [Idioma Inglés]', 'Armada (Nova)'),
+    ('Endymion (Los cantos de Hyperion 3) [Idioma español]', 'Endymion (Los cantos de Hyperion 3)'),
+    ('Mareas de Medianoche (Malaz: El Libro de los Caídos 5) [Idioma Castellano]',
+     'Mareas de Medianoche (Malaz: El Libro de los Caídos 5)'),
+    ('Arrugas [Español]', 'Arrugas'),
+    ('Pack Harry Potter - La serie completa: Harry Potter [ versión en español]',
+     'Pack Harry Potter - La serie completa: Harry Potter'),
+    ('El aguijon del escorpion (Nora Kelly) [Spanish]', 'El aguijon del escorpion (Nora Kelly)'),
     # formato suelto sin paréntesis (catálogo publicado el 22/12/2026)
     ('Gilead- rústica (Narrativa)', 'Gilead (Narrativa)'),
     ('El nacimiento de un mundo nuevo- rústica: Historia de la Revolución francesa',
