@@ -12,6 +12,7 @@ Deja el informe en ~/Entrevistas/<slug>/duplicados.txt. Solo salen de aquí esas
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import unicodedata
 from pathlib import Path
@@ -53,6 +54,15 @@ def respuestas(ruta: Path) -> dict[str, str]:
     salida = {k: v for k, v in dichas.items() if k in SE_PUBLICA}
     salida.update({f'propia {i}': x['r'] for i, x in enumerate(libres, 1)})
     return salida
+
+
+def publicadas(ficha: Path) -> dict[str, str]:
+    """Lo que de verdad sale en su página, si ya está montada: quien contesta en un Word deja respuestas.txt casi vacío."""
+    if not ficha.is_file():
+        return {}
+    item = json.loads(ficha.read_text(encoding='utf-8'))
+    sueltos = {k: item[k] for k in ('entradilla', 'sobre_el_libro', 'chispa', 'lectores', 'empezar') if item.get(k)}
+    return sueltos | {f'{bloque} {n}': q['r'] for bloque in ('preguntas', 'propias') for n, q in enumerate(item.get(bloque, []), 1) if q.get('r')}
 
 
 def suyas(pagina, inicios: list[str]) -> dict[str, str]:
@@ -104,7 +114,7 @@ def main() -> None:
     a = p.parse_args()
     ruta = Path.home() / 'Entrevistas' / a.slug / 'persona.json'
     dato = cuestionario.persona(ruta)
-    dichas = respuestas(ruta)
+    dichas = publicadas(Path(__file__).resolve().parents[1] / f'data/entrevistas/{a.slug}.json') or respuestas(ruta)
     inicios = [*a.url, *dato.get('enlaces', ()), *([dato['web']] if dato.get('web') else []),
                *(d['url'] for d in cuestionario.direcciones(ruta.with_name('respuestas.txt').read_text(encoding='utf-8-sig'))
                  if 'davidportodiaz' not in d['url'])]
@@ -127,7 +137,11 @@ def main() -> None:
                 if not (buscada := frase(texto)):
                     informe.append(f'Google · {clave}: demasiado corta para buscarla')
                     continue
-                estado, urls = google(pagina, buscada)
+                try:      # una búsqueda lenta no tira el informe entero (02/01: caía en la primera y no dejaba nada)
+                    estado, urls = google(pagina, buscada)
+                except Exception as error:
+                    informe.append(f'Google · {clave}: SIN MIRAR ({str(error).splitlines()[0][:60]})')
+                    continue
                 if estado == 'robot':
                     informe.append('Google pide comprobar que no eres un robot: PARADO, lo que falta está sin mirar')
                     break
