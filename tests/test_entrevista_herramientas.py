@@ -45,7 +45,7 @@ class Herramientas(unittest.TestCase):
         b = libro.libro_de('B000000000', 'Ana Prueba', leido, '2027-01-01', kindle='B000000001', tapa_dura='B000000002')
         self.assertIsNone(libro.reparar_en_origen.detecta_precios(b, date(2027, 1, 1)))
         self.assertEqual([(o['formato'], o.get('precio_centimos')) for o in b['formatos_compra']],
-                         [('tapa-blanda', 1790), ('tapa-dura', 2490), ('ebook', None)])
+                         [('tapa-blanda', 1790), ('tapa-dura', 2490), ('ebook', 89)])
         self.assertIn('tag=davidporto-21', b['url_amazon_afiliada'])
 
     def test_busca_una_frase_larga_y_compara_tramos(self):
