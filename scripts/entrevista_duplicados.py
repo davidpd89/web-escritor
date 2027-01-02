@@ -127,7 +127,11 @@ def main() -> None:
                 if not (buscada := frase(texto)):
                     informe.append(f'Google · {clave}: demasiado corta para buscarla')
                     continue
-                estado, urls = google(pagina, buscada)
+                try:      # una búsqueda lenta no tira el informe entero (02/01: caía en la primera y no dejaba nada)
+                    estado, urls = google(pagina, buscada)
+                except Exception as error:
+                    informe.append(f'Google · {clave}: SIN MIRAR ({str(error).splitlines()[0][:60]})')
+                    continue
                 if estado == 'robot':
                     informe.append('Google pide comprobar que no eres un robot: PARADO, lo que falta está sin mirar')
                     break
