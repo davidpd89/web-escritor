@@ -203,6 +203,19 @@ class BuilderTest(unittest.TestCase):
         self.assertIn('Comprobado el 1 de enero de 2027', cuerpo)
         self.assertIn('Oviedo', builder.publisher_origin({}, own))
 
+    def test_enlace_de_manuscritos_en_http_se_publica_en_https(self):
+        # 02/01 (run 53290187877): rayo-verde-editorial traía «manuscritos.url» en http:// y la página de la editorial
+        # quedó con contenido mixto. Lo ya guardado se sube a https al cargar; nunca sale un http:// en el enlace.
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp) / builder.PUBLISHER_TEXTS_DIR
+            folder.mkdir(parents=True)
+            http = {**ENVIO, 'url': 'http://www.sellonorte.es/manuscritos'}
+            (folder / 'sello-norte.json').write_text(json.dumps({**self.text(), 'manuscritos': http}, ensure_ascii=False), encoding='utf-8')
+            envio = builder.load_publisher_texts(Path(tmp))['sello-norte']['manuscritos']
+        self.assertEqual(envio, ENVIO)
+        cuerpo = builder.publisher_text_parts(PUB, {**self.text(), 'manuscritos': envio})['manuscritos'][2]
+        self.assertNotIn('http://', cuerpo)
+
     def test_publisher_without_text_is_unchanged(self):
         template = (ROOT / 'recomendaciones/index.html').read_text(encoding='utf-8')
         data = {'categorias': [], 'libros': [], 'libro_categorias': []}

@@ -1830,9 +1830,17 @@ def _entradas_completas(t):
                for k, campos in PUBLISHER_NESTED_KEYS.items())
 
 
+def a_https(url):
+    """El enlace que sale de una web leída se publica en https: un «http://» en la página es contenido mixto y tumba
+    check-public-html-safety (02/01: Rayo Verde citaba http://www.rayoverde.es/contacto/ y main quedó en rojo)."""
+    return re.sub(r'^http://', 'https://', url.strip(), flags=re.I) if isinstance(url, str) else url
+
+
 def _envio_valido(x):
+    if isinstance(x, dict) and 'url' in x:
+        x['url'] = a_https(x['url'])
     return isinstance(x, dict) and isinstance(x.get('texto'), str) and bool(x['texto'].strip()) \
-        and bool(re.fullmatch(r'https?://[^\s<>"]+', str(x.get('url') or '')))
+        and bool(re.fullmatch(r'https://[^\s<>"]+', str(x.get('url') or '')))
 
 
 def load_publisher_texts(root):
