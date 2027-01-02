@@ -389,7 +389,7 @@ class Demanda(unittest.TestCase):
         catalogo = {i: libro(i) for i in ('famoso', 'buscado')}
         catalogo['futuro'] = libro('futuro', '2999-01-01')
         catalogo['mudo'] = libro('mudo', sinopsis_completa='')
-        catalogo['oculto'] = libro('oculto', autopublicado=True)  # sin página en la web
+        catalogo['oculto'] = libro('oculto', titulo='Untitled4687')  # sin página en la web
         auditoria = {'famoso': {'asin': 'A', 'valoracion': {'numero_valoraciones': 5000}}, 'buscado': {'asin': 'B'},
                      'oculto': {'asin': 'C', 'valoracion': {'numero_valoraciones': 9000}}}
         cola = rl.prioridad(catalogo, auditoria, {'oculto': 120, 'futuro': 99, 'mudo': 80, 'buscado': 7})

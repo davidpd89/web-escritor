@@ -396,7 +396,7 @@ class SoloConPaginaTest(unittest.TestCase):
     def test_sin_ningun_libro_con_pagina_no_se_pide_el_texto(self):
         def libro(i, autor, **extra):
             return {'id': i, 'titulo': i, 'estado': 'publicado', 'autores': [autor], 'fecha_publicacion': '2026-01-01', **extra}
-        books = [libro('a', 'Visible'), libro('b', 'Visible', autopublicado=True), libro('c', 'Oculto', autopublicado=True), libro('d', 'Borrador', estado='borrador')]
+        books = [libro('a', 'Visible'), libro('b', 'Visible', titulo='Untitled4687'), libro('c', 'Oculto', titulo='Untitled4687'), libro('d', 'Borrador', estado='borrador')]
         authors = [{'nombre': n, 'slug': n.lower()} for n in ('Visible', 'Oculto', 'Borrador')]
         with tempfile.TemporaryDirectory() as d, mock.patch.object(builder, 'audit_ratings', return_value={}):
             self.assertEqual([a['slug'] for a in rat.pending({'libros': books}, books, authors, {}, Path(d))], ['visible'])
