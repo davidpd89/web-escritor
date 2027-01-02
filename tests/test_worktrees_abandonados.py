@@ -81,6 +81,27 @@ class Abandonados(unittest.TestCase):
         self.limpiar(estado='OPEN')
         self.assertTrue(path.exists())
 
+    def test_el_que_cambia_durante_la_pasada_se_queda(self):
+        # 02/01: la pasada lo listó en una rama ya fusionada y, al llegarle el turno, ya estaba en otra recién creada.
+        cambios = {'cambia-rama': ('switch', '-qc', 'w/nueva'), 'se-bloquea': ('worktree', 'lock', '.')}
+        for horas in (0, 10 ** 6):   # las dos salidas: la de abandonados y la de PR cerrada
+            for nombre, orden in cambios.items():
+                with self.subTest(nombre=nombre, horas=horas):
+                    path = self.nuevo(f'{nombre}-{horas}', f'w/{nombre}-{horas}')
+                    orden = (*orden[:-1], f'w/nueva-{horas}') if orden[0] == 'switch' else orden
+
+                    def pr(rama, repo, path=path, orden=orden):
+                        if rama == f'w/{path.name}':
+                            git(*orden, cwd=path)
+                        return 'MERGED', ''
+                    with mock.patch.object(wt, 'REPO', self.repo), mock.patch.object(wt, 'pr_de_rama', pr), \
+                            mock.patch.object(wt, 'RESTOS', self.tmp / 'restos.txt'), \
+                            mock.patch.object(wt, 'ABANDONO_HORAS', horas), \
+                            mock.patch.object(wt, 'lineas_de_procesos', lambda: ''):
+                        wt.limpiar(True)
+                    self.assertTrue((path / 'a.txt').exists())
+                    git('worktree', 'lock', str(path), cwd=self.repo) if orden[0] == 'switch' else None
+
     def test_operativo_suelto_con_estado_local_se_queda(self):
         # 22/12: wt-amazon-edge-lector (suelto, en origin/main) salió como «sin PR, ya en main» con su registro en .local.
         with open(self.repo / '.git' / 'info' / 'exclude', 'a') as f:
